@@ -1,0 +1,470 @@
+/* 底部七大历史线时间轴与书卷注脚卡导航栏 */
+/* 底部从创世之前到新约完成 7 大历史线与专属场景直达面板 */
+.bible-timeline-dock {
+  position: absolute;
+  left: 14px;
+  right: 98px;
+  bottom: calc(var(--floating-tabbar-clearance) + 8px);
+  max-width: 980px;
+  margin: 0 auto;
+  z-index: 18;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 8px 13px 7px;
+  border-radius: var(--radius-lg);
+  background: var(--cosmic-hud-bg);
+  border: 1px solid var(--cosmic-hud-border);
+  box-shadow: var(--cosmic-hud-shadow);
+  color: var(--cosmic-hud-text);
+}
+
+.timeline-scene-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--cosmic-hud-track);
+  min-width: 0;
+}
+
+.timeline-scene-copy {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.timeline-scene-headline {
+  font-size: 11.5px;
+  color: var(--cosmic-hud-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.timeline-scene-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.timeline-enter-scene-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-gold);
+  background: var(--cosmic-hud-gold);
+  color: var(--cosmic-void);
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.timeline-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-gold);
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.timeline-all-scenes-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.timeline-all-scenes-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.timeline-all-scenes-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--cosmic-hud-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.timeline-quick-scene-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.timeline-main-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.bible-timeline-dock.is-genesis-theme {
+  flex-direction: row;
+  align-items: center;
+  background: var(--bg-hud-pill);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-hud);
+  color: var(--text-primary);
+}
+
+.timeline-all-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 5px 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.timeline-all-btn strong {
+  font-family: var(--font-serif-title);
+  font-size: 11.5px;
+  color: var(--cosmic-hud-text);
+}
+
+.timeline-all-btn span {
+  font-size: 9px;
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline-all-btn.is-active {
+  border-color: var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+}
+
+.timeline-all-btn.is-active strong {
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-all-btn {
+  border-color: var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-all-btn strong {
+  color: var(--accent-ochre);
+}
+
+.timeline-track-area {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.timeline-track-area::-webkit-scrollbar {
+  display: none;
+}
+
+.timeline-axis-line {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  top: 22px;
+  height: 1.5px;
+  background: var(--cosmic-hud-border-gold);
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-axis-line {
+  background: var(--border-accent);
+}
+
+.timeline-nodes {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(104px, 1fr);
+  gap: 4px;
+}
+
+.timeline-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 4px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.timeline-node:hover {
+  background: var(--cosmic-hud-surface);
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-node:hover {
+  background: var(--bg-card);
+}
+
+.timeline-node.is-active {
+  background: var(--cosmic-hud-surface-accent);
+  border-color: var(--cosmic-hud-border-gold);
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-node.is-active {
+  background: var(--accent-ochre-soft);
+  border-color: var(--accent-ochre);
+}
+
+.timeline-year {
+  font-size: 9.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--cosmic-hud-muted);
+  white-space: nowrap;
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-year {
+  color: var(--text-muted);
+}
+
+.timeline-node.is-active .timeline-year {
+  color: var(--cosmic-hud-gold);
+}
+
+.timeline-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 2px solid var(--cosmic-abyss);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-dot {
+  border-color: var(--bg-hud-pill);
+}
+
+.timeline-dot.tone-primeval {
+  background: var(--world-route-primeval);
+}
+
+.timeline-dot.tone-abraham {
+  background: var(--world-route-abraham);
+}
+
+.timeline-dot.tone-jacob {
+  background: var(--world-route-jacob);
+}
+
+.timeline-dot.tone-esau {
+  background: var(--world-route-esau);
+}
+
+.timeline-dot.tone-joseph {
+  background: var(--world-route-joseph);
+}
+
+.timeline-node.is-active .timeline-dot {
+  transform: scale(1.25);
+}
+
+.timeline-era-name {
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--cosmic-hud-text);
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-era-name {
+  color: var(--text-primary);
+}
+
+.timeline-node.is-active .timeline-era-name {
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-node.is-active .timeline-era-name {
+  color: var(--accent-ochre);
+}
+
+.timeline-world-sync {
+  font-size: 9px;
+  color: var(--cosmic-hud-cyan);
+  white-space: nowrap;
+  opacity: 0.9;
+}
+
+.bible-timeline-dock.is-genesis-theme .timeline-world-sync {
+  color: var(--text-secondary);
+}
+
+@container app (max-width: 640px) {
+  .bible-timeline-dock {
+    left: 10px;
+    right: 10px;
+    bottom: calc(var(--floating-tabbar-clearance) + 8px);
+    padding: 6px 8px;
+    gap: 5px;
+  }
+
+  .timeline-scene-headline {
+    display: none;
+  }
+
+  .timeline-world-sync {
+    display: none;
+  }
+
+}
+/* 桌面宽屏展开左侧 66 卷抽屉时，书卷详情卡自动右移紧邻抽屉零重叠 */
+@container app (min-width: 820px) {
+  .bible-atlas-note.is-beside-drawer {
+    left: 378px;
+    max-width: min(560px, calc(100cqw - 488px));
+  }
+}
+
+.book-note-nav {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.book-step-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-text);
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.book-step-btn:hover:not(:disabled) {
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.book-step-btn:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+
+.book-note-geo-sync {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--cosmic-hud-cyan);
+}
+
+.book-geo-sep {
+  margin: 0 6px;
+  opacity: 0.6;
+}
+
+.book-note-shift {
+  margin: 0;
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  border-left: 2px solid var(--cosmic-hud-gold);
+  background: var(--cosmic-hud-surface-accent);
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--cosmic-hud-gold);
+}
+
+.book-note-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  padding-top: 2px;
+}
+
+.book-route-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-text);
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.book-route-chip.is-active {
+  background: var(--cosmic-hud-gold);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+}
+
+
+.is-mobile-legend-btn {
+  display: none;
+}
+
+/* D-310 手机极简年代条：只留一行时代节点（横滑），场景栏只留「进入 3D」与「路线与图层」 */
+@container app (max-width: 640px) {
+  .bible-timeline-dock { gap: 4px; padding: 5px 8px; }
+  .timeline-scene-bar { padding-bottom: 4px; }
+  .timeline-scene-copy,
+  .timeline-scene-actions .timeline-secondary-btn:not(.is-mobile-legend-btn),
+  .timeline-all-btn span,
+  .timeline-year { display: none; }
+  .is-mobile-legend-btn { display: inline-flex; }
+  .timeline-scene-actions { flex: 1; }
+  .timeline-enter-scene-btn { flex: 1; justify-content: center; }
+  .timeline-track-area { overflow-x: auto; scrollbar-width: none; }
+  .timeline-track-area::-webkit-scrollbar { display: none; }
+}
+/* 有书卷 / 路线卡时卡里已有「进入 3D」，手机上年代条不再重复 */
+@container app (max-width: 640px) {
+  .bible-atlas-note ~ .bible-timeline-dock .timeline-scene-bar { display: none; }
+}

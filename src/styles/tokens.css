@@ -1,0 +1,477 @@
+/* ============================================================================
+ * 唯一设计令牌真源（Single Token Source）
+ * 全应用颜色、背景、边框、文字层级、圆角、阴影、间距与字体栈只允许在此定义。
+ * 业务层严禁硬编码 #hex / rgb() / hsl()、野生字体或未授权毛玻璃。
+ * ============================================================================ */
+
+:root,
+[data-theme='light'] {
+  /* 首帧模糊地图与载入提示，index.html 启动脚本按语言覆盖（D-500） */
+  --boot-cover: none;
+  --boot-label: '';
+  /* 字体栈：大标题粗宋 + TOVCORE 字幕黑体 */
+  --font-serif-title: 'TovCoreTitle', 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  --font-sans-body: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-hebrew: 'SBL Hebrew', 'Ezra SIL', 'Times New Roman', serif;
+
+  /* 背景与表面层级（温润石灰岩羊皮暖底，绝不刺眼死白） */
+  --bg-canvas: #dfd3be;
+  --bg-sheet: #fbf8f3;
+  --bg-sheet-elevated: #f3ede2;
+  --bg-card: #ffffff;
+  --bg-card-subtle: #f5efe4;
+  --bg-hud-pill: rgba(251, 248, 243, 0.94);
+  --bg-scrim: rgba(28, 22, 16, 0.36);
+
+  /* 文字层级 */
+  --text-primary: #221c15;
+  --text-secondary: #5c5042;
+  --text-muted: #766857;
+  --text-on-accent: #fdfaf5;
+  --text-on-world: #241c13;
+  /* 压在图片上的字与托底渐变，明暗两种模式一样 */
+  --text-on-photo: #fdfaf5;
+  --photo-scrim: rgba(20, 12, 4, 0.78);
+
+  /* 语义与古近东主题强调色 */
+  --accent-ochre: #9c5a25;
+  --accent-ochre-soft: rgba(156, 90, 37, 0.12);
+  --accent-river: #2d6f73;
+  --accent-river-soft: rgba(45, 111, 115, 0.12);
+  --accent-olive: #4b6b3c;
+  --accent-olive-soft: rgba(75, 107, 60, 0.13);
+  --accent-covenant: #8a4b2a;
+  --accent-warn: #a64b2a;
+  --accent-warn-soft: rgba(166, 75, 42, 0.12);
+
+  /* 考据确定度分级令牌（对齐 01查到：考古确凿 / 主流拟定 / 两说并陈） */
+  --cert-certain-fg: #2f6142;
+  --cert-certain-bg: rgba(47, 97, 66, 0.12);
+  --cert-mainstream-fg: #8c5423;
+  --cert-mainstream-bg: rgba(140, 84, 35, 0.12);
+  --cert-debated-fg: #5d5375;
+  --cert-debated-bg: rgba(93, 83, 117, 0.12);
+
+  /* 圣经全卷章路线与章号徽章专属色系（御用靛蓝金，与羊皮纸地标彻底区隔） */
+  --chapter-route-line: #315399;
+  --chapter-route-line-approx: #5e7cbb;
+  --chapter-route-casing: #f8f5ef;
+  --chapter-badge-unread-bg: #eef2fa;
+  --chapter-badge-unread-border: #6c85bc;
+  --chapter-badge-unread-text: #274078;
+  --chapter-badge-read-bg: #315399;
+  --chapter-badge-read-border: #f8f5ef;
+  --chapter-badge-read-text: #fdfaf5;
+  --chapter-badge-active-bg: #1e3568;
+  --chapter-badge-active-ring: #f4d378;
+  --chapter-badge-active-text: #fdfaf5;
+
+  /* 边框与分割线 */
+  --border-subtle: rgba(68, 53, 36, 0.11);
+  --border-strong: rgba(68, 53, 36, 0.22);
+  --border-accent: rgba(156, 90, 37, 0.38);
+  --sheet-handle: rgba(92, 80, 66, 0.28);
+
+  /* 3D 世界自然古地貌写实风（Style B）专用渲染色板令牌（由 Canvas 读取） */
+  --world-sky-top: #e2d8c5;
+  --world-sky-horizon: #f5ebd8;
+  --world-fog: #efe2ca;
+  --world-sun: #fff1d6;
+  --world-hemi-sky: #faf0dc;
+  --world-hemi-ground: #967452;
+  --world-rock-deep: #523926;
+  --world-rock-basalt: #8a6443;
+  --world-rock-ochre: #c7955d;
+  --world-rock-sand: #dec095;
+  --world-rock-crest: #f2dcb4;
+  --world-riparian-lush: #4e6e3c;
+  --world-riparian-reed: #738c52;
+  --world-water-deep: #245766;
+  --world-water-shallow: #3b7c87;
+  --world-water-coast: #69a3aa;
+  --world-water-foam: #cfe0dc;
+  --world-trail-active: #d98236;
+  --world-trail-seir: #9e5334;
+  --world-route-primeval: #8b6842;
+  --world-route-abraham: #c96f24;
+  --world-route-jacob: #3c7a4e;
+  --world-route-joseph: #27738a;
+  --world-route-esau: #a84832;
+  --world-route-trunk: #4a8543;
+  --world-route-branch: #2a7491;
+  --world-route-frontier: #b84a32;
+  --route-compare-0: #c86d1f;
+  --route-compare-1: #1e7b84;
+  --route-compare-2: #b84234;
+  --route-compare-3: #4559a6;
+  --world-tent-wool: #231f1c;
+  --world-mudbrick: #c29b6f;
+  --world-altar-stone: #cfc4b2;
+  --world-shadow-core: rgba(24, 18, 12, 0.48);
+  /* 卫星模式现代参考层（国界/地名）与 Apple Maps 1:1 地图地名/圆点/细描边令牌 */
+  --map-ref-label: #ffffff;
+  --map-ref-halo: rgba(12, 14, 18, 0.74);
+  --map-ref-border: rgba(255, 244, 216, 0.68);
+  --map-label-focus: #8c3e14;
+  --map-label-major: #1d1d1f;
+  --map-label-minor: #4d4741;
+  --map-label-route: #2d5435;
+  --map-label-route-sub: #665e55;
+  --map-label-halo: rgba(254, 252, 248, 0.92);
+  --map-label-halo-soft: rgba(254, 252, 248, 0.84);
+  --map-dot-focus: #a64d1d;
+  --map-dot-major: #2c2620;
+  --map-dot-minor: #73685c;
+  --map-dot-ring: #fefcf8;
+  --map-ref-label-light: #6e675f;
+  --map-ref-halo-light: rgba(254, 252, 248, 0.84);
+  --map-ref-border-light: rgba(102, 86, 68, 0.42);
+  --map-label-focus-sat: #ffd98a;
+  --map-label-major-sat: #ffffff;
+  --map-label-minor-sat: #e0e2e8;
+  --map-label-route-sat: #d4f0d8;
+  --map-label-route-sub-sat: #b8bec8;
+  --map-label-halo-sat: rgba(12, 14, 18, 0.82);
+  --map-label-halo-sat-soft: rgba(12, 14, 18, 0.72);
+  --map-dot-focus-sat: #f4b756;
+  --map-dot-major-sat: #ffffff;
+  --map-dot-minor-sat: #c5cbd4;
+  --map-dot-ring-sat: rgba(12, 14, 18, 0.88);
+  --map-settlement-roof: #a2553a;
+  --map-settlement-wall: #e8dcc0;
+  --seek-pct: 0%; /* 进度条填充比例，由 AudioSeekBar 行内覆盖 */
+  --world-shadow-mid: rgba(24, 18, 12, 0.18);
+  --world-shadow-edge: rgba(24, 18, 12, 0);
+  --world-tuft-mask: #f5f5f5;
+  --world-tuft-mask-clear: rgba(245, 245, 245, 0);
+  --world-sprite-tint: #fffcf6;
+
+  /* 宇宙级连续缩放色板令牌（中东地图 / 世界地图 / 地球 / 太阳系 / 银河系 / 万千星云 / 完全黑暗） */
+  --cosmic-void: #04070f;
+  --cosmic-abyss: #000000;
+  --cosmic-route-gold: #f2be63;
+  --cosmic-earth-deep: #0b2b53;
+  --cosmic-earth-shallow: #1d6496;
+  --cosmic-earth-sand: #d8b57c;
+  --cosmic-earth-ochre: #b5834d;
+  --cosmic-earth-lush: #3c6e3f;
+  --cosmic-earth-snow: #f2f6fa;
+  --cosmic-atmo: #4ea8ff;
+  --cosmic-sun-core: #fff9e6;
+  --cosmic-sun-corona: #ff9d2e;
+  --cosmic-orbit-line: #4d78a8;
+  --cosmic-galaxy-core: #ffdf9e;
+  --cosmic-galaxy-arm: #78b7ff;
+  --cosmic-nebula-rose: #d94f8a;
+  --cosmic-nebula-cyan: #3ab7bf;
+  --cosmic-nebula-gold: #e8a948;
+  --cosmic-hud-bg: rgba(8, 12, 22, 0.86);
+  --cosmic-hud-surface: rgba(14, 21, 38, 0.72);
+  --cosmic-hud-surface-accent: rgba(242, 190, 99, 0.11);
+  --cosmic-hud-border: rgba(164, 198, 255, 0.22);
+  --cosmic-hud-border-gold: rgba(242, 190, 99, 0.36);
+  --cosmic-hud-text: #f0f5ff;
+  --cosmic-hud-muted: #9eb4d6;
+  --cosmic-hud-gold: #f3c674;
+  --cosmic-hud-cyan: #57d6e6;
+  --cosmic-hud-track: rgba(158, 180, 214, 0.22);
+  --cosmic-hud-spectrum: linear-gradient(90deg, #4b6cb7 0%, #3ab7bf 28%, #f3c674 52%, #e06d53 76%, #c855b5 100%);
+  --cosmic-hud-shadow: 0 12px 38px rgba(0, 0, 0, 0.56);
+  --cosmic-starfield-text-shadow: 0 2px 14px rgba(2, 5, 14, 0.94), 0 0 26px rgba(2, 5, 14, 0.82);
+  --cosmic-starfield-bar-bg: rgba(6, 10, 20, 0.44);
+  --cosmic-infinity-glow: radial-gradient(circle, rgba(243, 198, 116, 0.14) 0%, rgba(0, 0, 0, 0) 70%);
+
+  /* 圣经核心建筑 1:1 3D PBR 材质色板令牌（会幕、所罗门圣殿、希律圣殿、挪亚方舟、迦百农会堂） */
+  --arch-gold: #d8a83e;
+  --arch-gold-bright: #f4d378;
+  --arch-bronze: #b36b38;
+  --arch-bronze-dark: #6b3d1e;
+  --arch-silver: #cfd4dc;
+  --arch-linen: #f2ead8;
+  --arch-blue: #244b7a;
+  --arch-purple: #612c5f;
+  --arch-scarlet: #a12924;
+  --arch-goat-hair: #383028;
+  --arch-ram-skin: #8e3123;
+  --arch-badger-skin: #4c4036;
+  --arch-acacia: #9c6436;
+  --arch-cedar: #cf9254;
+  --arch-pitch: #543e2e;
+  --arch-limestone: #ede4d2;
+  --arch-limestone-shade: #cfc1a6;
+  --arch-rubble: #c6cad4;
+  --arch-rubble-shade: #adaba8;
+  --arch-basalt: #4d4843;
+  --arch-ember: #f57a2a;
+  --arch-smoke: #ebe6dc;
+  --arch-water: #2e788a;
+  --arch-stage-bg: #e6dbc8;
+  --arch-stage-floor: #d6c7ae;
+  --arch-stage-grid: #b5a387;
+
+  /* 犹大山地（海拔 750–820m 耶路撒冷/橄榄山）真实地中海立体植物色板令牌 */
+  --flora-olive-canopy: #788a54;
+  --flora-olive-silver: #9fb078;
+  --flora-olive-shade: #495936;
+  --flora-cypress-deep: #2e4b33;
+  --flora-cypress-tip: #50764a;
+  --flora-fig-canopy: #62843f;
+  --flora-scrub-dry: #8f8a54;
+  --flora-trunk-olive: #6c5b4a;
+
+  /* 圆角令牌 */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-sheet: 26px;
+  --radius-dock: 30px;
+  --radius-pill: 999px;
+
+  /* 阴影令牌 */
+  --shadow-sheet: 0 -8px 30px rgba(28, 20, 12, 0.16);
+  --shadow-hud: 0 4px 16px rgba(28, 20, 12, 0.13);
+  --shadow-card: 0 2px 8px rgba(28, 20, 12, 0.06);
+  --map-ink-halo: 0 1px 6px rgba(248, 241, 228, 0.96), 0 0 14px rgba(248, 241, 228, 0.9);
+  --map-ink-chip-bg: rgba(248, 242, 232, 0.62);
+  --caption-top-mist: linear-gradient(180deg, rgba(246, 238, 223, 0.94) 0%, rgba(246, 238, 223, 0.8) 46%, rgba(246, 238, 223, 0.36) 76%, rgba(246, 238, 223, 0) 100%);
+  --caption-text-halo: 0 1px 2px rgba(251, 247, 238, 0.98), 0 0 10px rgba(248, 241, 226, 0.95), 0 0 20px rgba(245, 236, 218, 0.85);
+  --caption-top-mist-cosmic: linear-gradient(180deg, rgba(6, 9, 16, 0.88) 0%, rgba(6, 9, 16, 0.66) 50%, rgba(6, 9, 16, 0.24) 78%, rgba(6, 9, 16, 0) 100%);
+  --caption-text-halo-cosmic: 0 1px 3px rgba(0, 0, 0, 0.96), 0 0 14px rgba(0, 0, 0, 0.86);
+
+  /* 独立悬浮胶囊底栏令牌（对齐 AskBible 羊皮纸悬浮胶囊） */
+  --tabbar-pill-bg: #ebe1d1;
+  --tabbar-pill-border: rgba(110, 82, 64, 0.24);
+  --tabbar-item-fg: #2c231b;
+  --tabbar-item-active-bg: rgba(156, 90, 37, 0.16);
+  --shadow-tabbar-pill: 0 8px 26px rgba(28, 20, 12, 0.18), 0 2px 6px rgba(28, 20, 12, 0.07);
+  --floating-tabbar-height: 58px;
+  /* 浮在底栏上方的条 / 面板与底栏之间的统一间距（JOSHUA 2026-12-10「没有统一的间距」） */
+  --floating-stack-gap: 8px;
+
+  /* 间距令牌 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* 原生壳安全区注入兜底（默认跟随系统 env()，原生壳可通过 :root 内联变量覆盖） */
+  --native-safe-top: env(safe-area-inset-top, 0px);
+  --embed-top-offset: 0px;
+  --embed-bottom-offset: 0px;
+  /* 太空段避开 AskBible 外壳底栏+播放坞的抬高量；由 cosmicShellInset.ts 写到 <html>，单独打开恒为 0 */
+  --cosmic-shell-lift: 0px;
+  --native-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --vv-height: 100cqh;
+  --keyboard-inset: 0px;
+
+  /* 地图底角对称胶囊（左「时代」⇄ 右「现场」，都是拉杆的滑块）唯一几何令牌 */
+  /* 全站贴屏幕左右边的统一边距：顶栏、底栏、左右下角按钮、浮层，与 AskBible 播放坞 / 主图标栏 16 对齐（JOSHUA 2026-12-10「顶栏也改成16，统一」） */
+  --screen-side-gutter: 16px;
+  --map-corner-side: var(--screen-side-gutter);
+  --map-corner-pill-width: 116px;
+  --map-corner-pill-height: 48px;
+  /* 运行时令牌（只写在注释里，不进入口 CSS 体积，D-527）：
+   * --journey-card-clear: 路线页底部进度卡片上沿到地图底边的高度，useJourneyCardClearance 实测写到 :root，卡片收起即删，用处一律带 0px 兜底；
+   * --map-corner-floor: 两侧拉杆的落脚线 = max(--map-corner-bottom, --journey-card-clear)，在 scale-ruler.css 的 .seamless-atlas-shell 上声明；
+   * --stage-cast-bottom: 人物立牌栏与收起小圆键的落脚线，在 stage-cast.css 的 .seamless-atlas-shell 上声明；
+   * --stage-cast-left: 人物立牌栏左边让出时代拉杆后的起点，声明处同上；
+   * --scale-rail-top: 右侧远近拉杆地面段实测的上端位置，AltitudeScaleRuler 写到 :root，太空段照着摆（D-538），用处带缺省兜底；
+   * --scale-rail-bottom: 同上，下端位置；
+   * --cast-slot: 人物栏一位人物的最小占位宽，声明在 stage-cast.css（D-575）；
+   * --cast-cw: 图里人物的实际宽度，占 --cast-h 的比例，castSpriteBox.ts 写到图上；
+   * --cast-cx: 同上，左右居中要挪的量 */
+}
+
+/* 播放坞实测高度：StagePlayBar 写在 <html> 的行内样式上，这里只给缺省值（只挂 :root，免得子级把实测值盖回缺省） */
+:root {
+  /* 人物栏立绘：显示高度、脚底在图中的位置、缩放（StageCastStrip 按人物实际像素范围写入，D-556） */
+  --cast-h: 176px;
+  --cast-cb: 1;
+  --cast-cs: 1;
+  --stage-play-h: 112px;
+}
+
+/* 安全区与底栏派生令牌（O-38 / D-373）：同时挂在 :root 与电脑网页的手机 / iPad 框上。
+ * 框里注入真机安全区后，底栏、播放条、底角胶囊整套跟着重算，三端同一套规则。 */
+:root,
+.platform-gate-screen {
+  --safe-top: var(--native-safe-top);
+  --safe-bottom: var(--native-safe-bottom);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --floating-tabbar-bottom: max(10px, var(--safe-bottom));
+  --floating-tabbar-clearance: calc(var(--floating-tabbar-height) + var(--floating-tabbar-bottom));
+  --floating-above-tabbar: calc(var(--floating-tabbar-clearance) + var(--floating-stack-gap));
+  --sheet-top-gap: max(84px, calc(var(--safe-top) + 36px));
+  --sheet-max-height: calc(var(--vv-height, 100cqh) - var(--sheet-top-gap));
+  /* 底角胶囊：播放坞上沿再留一个 stack-gap（与播放坞到底栏同距）；--stage-play-h 由 StagePlayBar 实测写入，缺省 112px 即原来的 +128px */
+  --map-corner-bottom: calc(var(--floating-tabbar-clearance) + var(--floating-stack-gap) * 2 + var(--stage-play-h));
+}
+
+/* 电脑网页预览框：按真机注入安全区（iPhone 390×844：上 47 / 下 34；iPad：上 24 / 下 20） */
+.platform-gate-screen[data-sim-device] {
+  --vv-height: 100cqh;
+  --safe-left: 0px;
+  --safe-right: 0px;
+}
+
+.platform-gate-screen[data-sim-device='phone'] {
+  --native-safe-top: 47px;
+  --native-safe-bottom: 34px;
+}
+
+.platform-gate-screen[data-sim-device='ipad'] {
+  --native-safe-top: 24px;
+  --native-safe-bottom: 20px;
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #171411;
+  --bg-sheet: #1f1b17;
+  --bg-sheet-elevated: #29231d;
+  --bg-card: #26201a;
+  --bg-card-subtle: #2f2820;
+  --bg-hud-pill: rgba(31, 27, 23, 0.94);
+  --bg-scrim: rgba(0, 0, 0, 0.56);
+
+  --text-primary: #f3ece1;
+  --text-secondary: #c4b7a5;
+  --text-muted: #b5a896;
+  --text-on-accent: #19140f;
+  --text-on-world: #f5ede0;
+
+  --accent-ochre: #e09652;
+  --accent-ochre-soft: rgba(224, 150, 82, 0.16);
+  --accent-river: #5eb0b5;
+  --accent-river-soft: rgba(94, 176, 181, 0.16);
+  --accent-olive: #82ab6d;
+  --accent-olive-soft: rgba(130, 171, 109, 0.16);
+  --accent-covenant: #e39b6d;
+  --accent-warn: #e07c58;
+  --accent-warn-soft: rgba(224, 124, 88, 0.16);
+
+  --cert-certain-fg: #7bc494;
+  --cert-certain-bg: rgba(123, 196, 148, 0.15);
+  --cert-mainstream-fg: #e2a468;
+  --cert-mainstream-bg: rgba(226, 164, 104, 0.15);
+  --cert-debated-fg: #b8aad6;
+  --cert-debated-bg: rgba(184, 170, 214, 0.15);
+
+  --chapter-route-line: #6b96f0;
+  --chapter-route-line-approx: #86a9f2;
+  --chapter-route-casing: #141b2b;
+  --chapter-badge-unread-bg: #1c2740;
+  --chapter-badge-unread-border: #6b96f0;
+  --chapter-badge-unread-text: #dce7ff;
+  --chapter-badge-read-bg: #3d63b8;
+  --chapter-badge-read-border: #141b2b;
+  --chapter-badge-read-text: #f5f8ff;
+  --chapter-badge-active-bg: #274587;
+  --chapter-badge-active-ring: #f4d378;
+  --chapter-badge-active-text: #ffffff;
+
+  --border-subtle: rgba(243, 236, 225, 0.14);
+  --border-strong: rgba(243, 236, 225, 0.2);
+  --border-accent: rgba(224, 150, 82, 0.42);
+  --sheet-handle: rgba(243, 236, 225, 0.26);
+
+  --world-sky-top: #18202c;
+  --world-sky-horizon: #3a322c;
+  --world-fog: #2b2622;
+  --world-sun: #f3b574;
+  --world-hemi-sky: #5c687d;
+  --world-hemi-ground: #2b2119;
+  --world-rock-deep: #241c16;
+  --world-rock-basalt: #382c23;
+  --world-rock-ochre: #735134;
+  --world-rock-sand: #8f6b47;
+  --world-rock-crest: #ab865e;
+  --world-riparian-lush: #2f4627;
+  --world-riparian-reed: #455930;
+  --world-water-deep: #183a44;
+  --world-water-shallow: #2a5b66;
+  --world-water-coast: #3f7e8a;
+  --world-water-foam: #7ea3a6;
+  --world-trail-active: #ebb067;
+  --world-trail-seir: #bf6d49;
+  --world-route-primeval: #c59b67;
+  --world-route-abraham: #efa052;
+  --world-route-jacob: #6fb881;
+  --world-route-joseph: #58b3cb;
+  --world-route-esau: #d87259;
+  --world-route-trunk: #74c452;
+  --world-route-branch: #4db3e6;
+  --world-route-frontier: #eb6d50;
+  --route-compare-0: #f0a44b;
+  --route-compare-1: #52c4cf;
+  --route-compare-2: #ec7364;
+  --route-compare-3: #839bf0;
+  --world-tent-wool: #171412;
+  --world-mudbrick: #8c6d4c;
+  --world-altar-stone: #9e9383;
+  --world-sprite-tint: #c8b8a4;
+  --flora-olive-canopy: #556042;
+  --flora-olive-silver: #6f7a5b;
+  --flora-olive-shade: #3a422c;
+  --flora-cypress-deep: #2c3a29;
+  --flora-cypress-tip: #405239;
+  --flora-fig-canopy: #495835;
+  --flora-scrub-dry: #615e41;
+  --flora-trunk-olive: #544638;
+  --map-label-focus: #ffd98a;
+  --map-label-major: #f5f5f7;
+  --map-label-minor: #d4d6dc;
+  --map-label-route: #c8e6cc;
+  --map-label-route-sub: #aeb4be;
+  --map-label-halo: rgba(12, 14, 18, 0.84);
+  --map-label-halo-soft: rgba(12, 14, 18, 0.74);
+  --map-dot-focus: #f4b756;
+  --map-dot-major: #f5f5f7;
+  --map-dot-minor: #b5bbc4;
+  --map-dot-ring: rgba(12, 14, 18, 0.88);
+  --map-ref-label-light: #b8bec8;
+  --map-ref-halo-light: rgba(12, 14, 18, 0.74);
+  --map-ref-border-light: rgba(255, 244, 216, 0.42);
+
+  --shadow-sheet: 0 -8px 32px rgba(0, 0, 0, 0.48);
+  --shadow-hud: 0 4px 18px rgba(0, 0, 0, 0.42);
+  --map-ink-halo: 0 1px 8px rgba(18, 14, 10, 0.96), 0 0 14px rgba(18, 14, 10, 0.88);
+  --map-ink-chip-bg: rgba(28, 23, 18, 0.62);
+  --caption-top-mist: linear-gradient(180deg, rgba(20, 17, 14, 0.9) 0%, rgba(20, 17, 14, 0.68) 48%, rgba(20, 17, 14, 0.24) 78%, rgba(20, 17, 14, 0) 100%);
+  --caption-text-halo: 0 1px 3px rgba(0, 0, 0, 0.96), 0 0 14px rgba(0, 0, 0, 0.86);
+  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.25);
+  --tabbar-pill-bg: #29221c;
+  --tabbar-pill-border: rgba(236, 217, 185, 0.18);
+  --tabbar-item-fg: rgba(243, 236, 225, 0.86);
+  --tabbar-item-active-bg: rgba(224, 150, 82, 0.2);
+  --shadow-tabbar-pill: 0 10px 30px rgba(0, 0, 0, 0.54), 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.boot-splash {
+  min-height: 100cqh;
+  width: 100%;
+  background: var(--bg-canvas);
+}
+
+.boot-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--bg-canvas);
+  pointer-events: none;
+  transition: opacity 200ms ease-out;
+}
+
+.boot-curtain--done {
+  opacity: 0;
+}
+
+.boot-poster-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

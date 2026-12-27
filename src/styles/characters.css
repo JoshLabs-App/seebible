@@ -1,0 +1,567 @@
+/* ============================================================================
+ * 圣经人物馆抽屉内部样式（壳体与列表行由 IosSheet / IosGroup / IosRow 统一提供）
+ * 100% 引用 tokens.css 令牌，零硬编码色值，零 backdrop-filter，适配 390px 竖屏
+ * ============================================================================ */
+
+/* 按章名录两级紧凑级联选择器（16px 防 iOS 聚焦放大） */
+.chars-chapter-picker-ios {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 8px;
+  padding: 10px 14px;
+}
+
+.chars-chapter-select {
+  width: 100%;
+  box-sizing: border-box;
+  height: 38px;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-primary);
+  font-family: var(--font-sans-body);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.ios-sheet.is-dark-surface .chars-chapter-select {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+}
+
+.char-network-group-item + .char-network-group-item,
+.char-lineage-group-item + .char-lineage-group-item,
+.char-cast-group-item + .char-cast-group-item {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.ios-sheet.is-dark-surface .char-network-group-item + .char-network-group-item,
+.ios-sheet.is-dark-surface .char-lineage-group-item + .char-lineage-group-item,
+.ios-sheet.is-dark-surface .char-cast-group-item + .char-cast-group-item {
+  border-top-color: var(--cosmic-hud-border);
+}
+
+.chars-cast-inline-detail {
+  padding: 8px 16px 12px;
+  border-top: 1px dashed var(--border-subtle);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.ios-sheet.is-dark-surface .chars-cast-inline-detail {
+  border-top-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-muted);
+}
+
+/* 列表人物缩略立牌 */
+.char-list-thumb-wrap {
+  width: 38px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-sheet-elevated);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.ios-sheet.is-dark-surface .char-list-thumb-wrap {
+  border-color: var(--cosmic-hud-border);
+  background: var(--cosmic-hud-bg);
+}
+
+.char-list-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+/* 考据确定度徽章 */
+.char-cert-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.cert-certain {
+  color: var(--cert-certain-fg);
+  background: var(--cert-certain-bg);
+}
+
+.cert-mainstream {
+  color: var(--cert-mainstream-fg);
+  background: var(--cert-mainstream-bg);
+}
+
+.cert-debated {
+  color: var(--cert-debated-fg);
+  background: var(--cert-debated-bg);
+}
+
+/* 人物详情面板（在 IosGroup 内排布） */
+.char-detail-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.char-hero-card {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.char-hero-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.char-hero-portrait-frame {
+  position: relative;
+  width: 98px;
+  height: 140px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: linear-gradient(180deg, var(--bg-sheet) 0%, var(--bg-card-subtle) 72%, var(--bg-sheet-elevated) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 6px 6px 8px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.char-hero-portrait-frame::before,
+.char-hero-portrait-frame::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.char-hero-portrait-frame::before {
+  left: 10%;
+  right: 10%;
+  bottom: 4px;
+  height: 1px;
+  background: var(--border-accent);
+  opacity: 0.7;
+}
+
+.char-hero-portrait-frame::after {
+  left: 20%;
+  right: 20%;
+  bottom: 6px;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-scrim);
+  opacity: 0.35;
+}
+
+.ios-sheet.is-dark-surface .char-hero-portrait-frame {
+  border-color: var(--cosmic-hud-border);
+  background: var(--cosmic-hud-bg);
+}
+
+.char-hero-portrait-img {
+  position: relative;
+  z-index: 2;
+  flex: none;
+  width: auto;
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+}
+
+.char-hero-portrait-img.is-wide {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-position: center bottom;
+}
+
+@container app (min-width: 640px) {
+  .char-hero-portrait-frame {
+    width: 114px;
+    height: 162px;
+  }
+}
+
+.char-hero-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.char-hero-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.char-hero-name {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.char-hero-title {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.ios-sheet.is-dark-surface .char-hero-title {
+  color: var(--cosmic-hud-muted);
+}
+
+.char-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.char-meta-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+}
+
+.ios-sheet.is-dark-surface .char-meta-tag {
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-muted);
+}
+
+.char-variant-switcher {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 2px;
+}
+
+.char-variant-note {
+  margin: 0;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.ios-sheet.is-dark-surface .char-variant-note {
+  color: var(--cosmic-hud-muted);
+}
+
+.char-hero-summary {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.ios-sheet.is-dark-surface .char-hero-summary {
+  color: var(--cosmic-hud-text);
+}
+
+.char-key-verse {
+  margin: 0;
+  padding: 8px 10px;
+  border-left: 2.5px solid var(--accent-ochre);
+  border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+  background: var(--bg-card-subtle);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.ios-sheet.is-dark-surface .char-key-verse {
+  border-left-color: var(--cosmic-hud-gold);
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-text);
+}
+
+.char-written-books {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--accent-olive);
+  line-height: 1.45;
+}
+
+.ios-sheet.is-dark-surface .char-written-books {
+  color: var(--cosmic-hud-cyan);
+}
+
+/* 人生足迹进度条 */
+.char-stops-section {
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.char-stops-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.char-stops-heading {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.ios-sheet.is-dark-surface .char-stops-heading {
+  color: var(--cosmic-hud-muted);
+}
+
+.char-stops-nav {
+  display: flex;
+  gap: 6px;
+}
+
+.char-step-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.char-step-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.ios-sheet.is-dark-surface .char-step-btn {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+}
+
+.char-progress-track {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.char-progress-node {
+  flex: 1 0 68px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 4px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.char-progress-node.is-visited {
+  border-color: var(--accent-olive);
+}
+
+.char-progress-node.is-current {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre-soft);
+  color: var(--text-primary);
+}
+
+.ios-sheet.is-dark-surface .char-progress-node {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-muted);
+}
+
+.ios-sheet.is-dark-surface .char-progress-node.is-current {
+  border-color: var(--cosmic-hud-gold);
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+}
+
+.char-node-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-sheet);
+  border: 1px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.char-progress-node.is-current .char-node-dot {
+  background: var(--accent-ochre);
+  border-color: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.ios-sheet.is-dark-surface .char-progress-node.is-current .char-node-dot {
+  background: var(--cosmic-hud-gold);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+}
+
+.char-node-label {
+  font-size: 10.5px;
+  line-height: 1.25;
+  text-align: center;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 当前站详卡 */
+.char-active-stop-card {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border-accent);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ios-sheet.is-dark-surface .char-active-stop-card {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border-gold);
+}
+
+.char-stop-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.char-stop-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.ios-sheet.is-dark-surface .char-stop-badge {
+  background: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+}
+
+.char-stop-place {
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.char-stop-coords {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.ios-sheet.is-dark-surface .char-stop-coords {
+  color: var(--cosmic-hud-muted);
+}
+
+.char-stop-event {
+  margin: 2px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: var(--font-serif-title);
+}
+
+.char-stop-detail {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.ios-sheet.is-dark-surface .char-stop-detail {
+  color: var(--cosmic-hud-text);
+}
+
+.char-stop-written-note {
+  margin-top: 2px;
+  padding: 6px 8px;
+  border-radius: var(--radius-xs);
+  background: var(--accent-olive-soft);
+  color: var(--accent-olive);
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.ios-sheet.is-dark-surface .char-stop-written-note {
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-cyan);
+}
+
+/* 同代交集标签 */
+.char-network-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 0 16px 10px;
+}
+
+.char-network-link-label {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.char-network-peer-pill {
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--accent-river);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ios-sheet.is-dark-surface .char-network-peer-pill {
+  background: var(--cosmic-hud-surface-accent);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-cyan);
+}

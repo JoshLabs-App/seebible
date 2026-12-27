@@ -1,0 +1,756 @@
+/**
+ * 《圣经博物馆资料库》样式表
+ * 100% 消费 src/styles/tokens.css 唯一设计令牌，零硬编码色值，适配 390px 竖屏与 1280px 桌面。
+ */
+
+.museum-wrap {
+  padding: 12px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 820px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.museum-hero-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-accent);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+}
+
+.museum-hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.museum-hero-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.museum-hero-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  flex-shrink: 0;
+}
+
+.museum-hero-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.museum-hero-sub {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.museum-review-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--cert-certain-bg);
+  color: var(--cert-certain-fg);
+  font-size: 11.5px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.museum-hero-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.museum-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.museum-hero-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.museum-city-strip,
+.museum-strip {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  max-width: 100%;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.museum-city-strip::-webkit-scrollbar,
+.museum-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.museum-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.museum-pill.is-active {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+.museum-pill.is-subtle.is-active {
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  border-color: var(--border-accent);
+}
+
+.museum-era-summary {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-sheet-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.museum-era-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.museum-era-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.museum-era-period {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.museum-era-desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.museum-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.museum-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-muted);
+}
+
+.museum-search-input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 13.5px;
+  outline: none;
+}
+
+.museum-filter-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.museum-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 10px;
+}
+
+.museum-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 13px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+  min-width: 0;
+}
+
+.museum-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.museum-card-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.museum-card-name {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 15.5px;
+  line-height: 1.35;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.museum-card-en {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.museum-cert-badge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.museum-cert-badge.is-certain {
+  color: var(--cert-certain-fg);
+  background: var(--cert-certain-bg);
+}
+
+.museum-cert-badge.is-mainstream {
+  color: var(--cert-mainstream-fg);
+  background: var(--cert-mainstream-bg);
+}
+
+.museum-cert-badge.is-debated {
+  color: var(--cert-debated-fg);
+  background: var(--cert-debated-bg);
+}
+
+.museum-term-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card-subtle);
+  font-size: 12px;
+}
+
+.museum-term-script {
+  font-family: var(--font-hebrew);
+  font-size: 14px;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.museum-term-translit {
+  font-size: 11.5px;
+  color: var(--accent-ochre);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.museum-term-meaning {
+  width: 100%;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.museum-spec-box {
+  padding: 7px 10px;
+  border-left: 2px solid var(--accent-ochre);
+  background: var(--bg-sheet-elevated);
+  border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.museum-card-summary {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.museum-refs-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.museum-ref-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-sheet-elevated);
+  border: 1px solid var(--border-subtle);
+  font-size: 11px;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.museum-ref-chip.is-ancient {
+  color: var(--accent-river);
+  background: var(--accent-river-soft);
+  border-color: transparent;
+}
+
+.museum-source-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-sheet);
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.museum-source-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-sheet-elevated);
+  font-size: 11.5px;
+}
+
+.museum-source-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 5px;
+}
+
+.museum-source-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.museum-source-title {
+  color: var(--text-primary);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.museum-source-meta {
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.museum-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.museum-coord-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.museum-card-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.museum-state-box {
+  padding: 36px 16px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.museum-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  font-family: var(--font-sans-body);
+  overflow: hidden;
+}
+
+.museum-modal-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: calc(max(92px, var(--native-safe-bottom, var(--safe-bottom)) + 84px));
+}
+
+.museum-modal-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: calc(max(10px, var(--embed-top-offset, 0px), var(--native-safe-top, var(--safe-top))) + 6px)
+    max(var(--screen-side-gutter), var(--safe-right))
+    10px
+    max(var(--screen-side-gutter), var(--safe-left));
+  background: var(--bg-sheet-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.museum-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.museum-modal-topbar-title {
+  font-family: var(--font-serif-title);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.museum-map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* 馆级「去地图」隐藏时占位，保持标题居中 */
+.museum-map-btn-spacer {
+  display: block;
+  width: 66px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.museum-hero-media,
+.museum-card-media {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  overflow: hidden;
+}
+
+.museum-hero-media img {
+  display: block;
+  width: 100%;
+  max-height: 160px;
+  object-fit: contain;
+}
+
+.museum-card-media img {
+  display: block;
+  width: 100%;
+  max-height: 138px;
+  object-fit: contain;
+}
+
+.museum-media-caption {
+  width: 100%;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.museum-hero-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+.museum-hero-map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-accent);
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.archaeology-site-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-sheet-elevated);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.archaeology-site-btn.is-primary {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.archaeology-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 32px 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.museum-source-link {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 11px;
+  color: var(--accent-river);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+.museum-focus-bar {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: var(--floating-above-tabbar);
+  z-index: 32;
+  width: min(calc(100% - 2 * var(--screen-side-gutter)), 460px);
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-accent);
+  background: var(--bg-sheet-elevated);
+  box-shadow: var(--shadow-card);
+  color: var(--text-primary);
+}
+
+.museum-focus-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.museum-focus-thumb {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  object-fit: contain;
+  padding: 2px;
+}
+
+.museum-focus-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.museum-focus-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.museum-focus-title {
+  font-family: var(--font-serif-title);
+  font-size: 14px;
+  line-height: 1.3;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.museum-focus-cert {
+  flex-shrink: 0;
+  padding: 1px 6px;
+  border-radius: var(--radius-pill);
+  background: var(--cert-certain-bg);
+  color: var(--cert-certain-fg);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.museum-focus-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.museum-focus-close {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.museum-focus-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.museum-focus-step-group,
+.museum-focus-right-group {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.museum-focus-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.museum-focus-btn.is-primary {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+

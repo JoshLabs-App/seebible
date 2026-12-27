@@ -1,0 +1,42 @@
+/* 地图页顶栏书卷下拉（颜色只用令牌） */
+.journey-book-menu {
+  position: relative;
+  flex: 0 0 auto;
+}
+.journey-book-menu-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 60;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  min-width: 148px;
+  max-height: min(60cqh, 420px);
+  overflow-y: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-sheet);
+  box-shadow: var(--shadow-hud);
+}
+.journey-book-menu-list button {
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 15px;
+  text-align: left;
+  cursor: pointer;
+}
+.journey-book-menu-list button:hover,
+.journey-book-menu-list button:focus-visible {
+  background: var(--bg-card-subtle);
+  outline: none;
+}
+.journey-book-menu-list button.is-current {
+  background: var(--tabbar-item-active-bg);
+  font-weight: 600;
+}

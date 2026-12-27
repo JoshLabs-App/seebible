@@ -1,0 +1,83 @@
+name: SeeBible
+options:
+  bundleIdPrefix: com.seebible
+  deploymentTarget:
+    iOS: "15.0"
+  xcodeVersion: "16.0"
+  defaultConfig: Release
+
+settings:
+  base:
+    DEVELOPMENT_TEAM: AJ2998VZH6
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.2.0"
+    CURRENT_PROJECT_VERSION: "3"
+    PRODUCT_BUNDLE_IDENTIFIER: com.seebible.atlas
+    TARGETED_DEVICE_FAMILY: "1,2"
+    SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: YES
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  SeeBible:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: SeeBible
+        excludes:
+          - "app-pack/**"
+          - "app-pack"
+      - path: SeeBible/app-pack
+        type: folder
+        buildPhase: resources
+    resources:
+      - path: SeeBible/Assets.xcassets
+      - path: SeeBible/LaunchScreen.storyboard
+      - path: SeeBible/en.lproj/InfoPlist.strings
+      - path: SeeBible/zh-Hans.lproj/InfoPlist.strings
+    entitlements:
+      path: SeeBible/SeeBible.entitlements
+      properties:
+        keychain-access-groups:
+          - "$(AppIdentifierPrefix)me.askbible.shared"
+        com.apple.developer.associated-domains:
+          - "applinks:kd.askbible.me"
+    info:
+      path: SeeBible/Info.plist
+      properties:
+        CFBundleDisplayName: 看到
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDevelopmentRegion: zh-Hans
+        CFBundleLocalizations:
+          - zh-Hans
+          - en
+        ITSAppUsesNonExemptEncryption: false
+        NSPhotoLibraryAddUsageDescription: "保存分享海报或圣经地图截图到您的系统相册。"
+        UILaunchStoryboardName: LaunchScreen
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        UIViewControllerBasedStatusBarAppearance: true
+        UIRequiresFullScreen: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIBackgroundModes:
+          - audio
+        CFBundleURLTypes:
+          - CFBundleURLName: com.seebible.atlas
+            CFBundleURLSchemes:
+              - seebible
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: false
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_CFBundleDisplayName: 看到
+        PRODUCT_NAME: SeeBible

@@ -1,0 +1,278 @@
+/* ============================================================================
+ * 十二支派分地：地图左侧「十二支派」按钮（时代按钮正下方）+ 支派列表抽屉里的色块
+ * 颜色只消费 tokens.css 与按需子令牌 tribe-tokens.css
+ * ============================================================================ */
+
+.tribes-pill-wrap {
+  position: fixed;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  top: calc(max(12px, var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top)) + 196px);
+  z-index: 27;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.tribes-pill,
+.tribes-pill-clear {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-hud);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    transform 0.14s ease,
+    border-color 0.2s ease;
+}
+
+.tribes-pill {
+  gap: 7px;
+  min-height: 38px;
+  max-width: 46cqw;
+  padding: 4px 12px 4px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.tribes-pill.is-selected {
+  border-color: var(--border-accent);
+}
+
+.tribes-pill:active,
+.tribes-pill-clear:active {
+  transform: scale(0.95);
+}
+
+.tribes-pill-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.tribes-pill-dots {
+  display: inline-grid;
+  grid-template-columns: repeat(3, 6px);
+  gap: 2px;
+}
+
+.tribes-pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.tribes-pill-clear {
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  color: var(--text-muted);
+}
+
+.tribes-swatch {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px var(--border-subtle);
+}
+
+.tribes-sheet .tribes-detail-text .ios-row-title {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+/* 时代面板展开时让位，避免盖在展开的时代标尺上 */
+:root[data-era-open] .tribes-pill-wrap {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@container app (orientation: landscape) and (max-height: 520px) {
+  .tribes-pill-wrap {
+    top: calc(max(12px, var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top)) + 160px);
+  }
+}
+
+/* ============================================================================
+ * 分地旅程卡（路线页底部，位置同现场聚焦条）：四段进度 + 本站支派 + 经文 + 说明 + 上一站/读经/下一站
+ * ============================================================================ */
+
+.tribes-tour {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: var(--floating-above-tabbar);
+  z-index: 32;
+  width: min(calc(100% - 2 * var(--screen-side-gutter)), 460px);
+  max-height: 46cqh;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-accent);
+  background: var(--bg-sheet-elevated);
+  box-shadow: var(--shadow-card);
+  color: var(--text-primary);
+}
+
+.tribes-tour-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tribes-tour-phases {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tribes-tour-phases li {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 0 0;
+  border-top: 3px solid var(--border-subtle);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tribes-tour-phases li.is-done {
+  border-top-color: var(--accent-ochre-soft);
+}
+
+.tribes-tour-phases li.is-current {
+  border-top-color: var(--accent-ochre);
+  color: var(--text-primary);
+}
+
+.tribes-tour-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: var(--bg-card);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.tribes-tour-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.tribes-tour-title {
+  font-family: var(--font-serif-title);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.tribes-tour-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.tribes-tour-verse {
+  margin: 0;
+  padding: 8px 10px;
+  border-left: 3px solid var(--accent-ochre);
+  border-radius: 0 10px 10px 0;
+  background: var(--bg-card);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+.tribes-tour-verse sup {
+  margin-right: 2px;
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.tribes-tour-verse cite {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  font-style: normal;
+  color: var(--text-muted);
+}
+
+.tribes-tour-verse-wait {
+  color: var(--text-muted);
+}
+
+.tribes-tour-note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.tribes-tour-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tribes-tour-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tribes-tour-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.tribes-tour-btn.is-primary {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.tribes-tour-btn:active:not(:disabled),
+.tribes-tour-close:active {
+  transform: scale(0.95);
+}

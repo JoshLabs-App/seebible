@@ -1,0 +1,92 @@
+/* 博物馆与 3D 地图互通（D-382）：展品高亮、顶部大图看全馆照片、展品卡整卡可点、详情卡浮层。颜色只用令牌 */
+/* 从地图卡跳进来时高亮对应展品（D-382） */
+.museum-card.is-highlighted {
+  border-color: var(--accent-ochre);
+  box-shadow: 0 0 0 2px var(--accent-ochre-soft), var(--shadow-card);
+}
+
+.museum-card {
+  scroll-margin-top: 12px;
+}
+
+/* 展馆顶部大图可点：看全馆照片（D-382） */
+.museum-hero-media-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.museum-hero-media-hint {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: var(--shadow-card);
+}
+
+/* 展品卡整卡可点：弹出与地图同一张详情卡 */
+.museum-card.is-tappable {
+  cursor: pointer;
+}
+
+.museum-card.is-tappable:active {
+  border-color: var(--border-strong);
+}
+
+.museum-card-open-hint {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border: 1px solid var(--accent-ochre);
+  border-radius: 999px;
+  background: var(--accent-ochre-soft);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* 来历与争议（D-521）：怎么发现 / 现藏哪里 / 与经文的关系 / 还有什么争议 */
+.museum-story {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+
+.museum-story dt {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.museum-story dd {
+  margin: 2px 0 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-primary);
+}
+
+.museum-card-now {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.museum-card-media .museum-wall-credit {
+  display: inline;
+}

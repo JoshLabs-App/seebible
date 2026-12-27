@@ -1,0 +1,526 @@
+/* ============================================================================
+ * 独立「探索」页（ExplorePageView）与「旅程」目录抽屉（JourneyCatalogDrawer）
+ * ============================================================================ */
+
+.explore-standalone-page {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  background: var(--bg-sheet);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.explore-standalone-inner {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: calc(max(var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top)) + 18px) 0 calc(var(--floating-tabbar-clearance) + 28px);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.explore-hero-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 16px 2px;
+}
+
+.explore-hero-greeting {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.explore-hero-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.explore-hero-sub {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+.explore-hero-sub.is-prompt {
+  color: var(--accent-ochre);
+  font-weight: 500;
+}
+
+.explore-avatar-btn {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+
+.explore-avatar-btn:active {
+  transform: scale(0.94);
+}
+
+.explore-avatar-initial {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent-ochre);
+}
+
+.explore-sibling-section {
+  padding: 0 16px;
+}
+
+.explore-section-head {
+  padding: 0 4px 10px;
+}
+
+.explore-section-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.explore-section-sub {
+  margin: 3px 0 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.explore-sibling-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.explore-sibling-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+}
+
+.explore-sibling-row.is-divided {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.explore-sibling-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--border-subtle);
+}
+
+.explore-sibling-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.explore-sibling-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.explore-sibling-desc {
+  margin: 3px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.explore-sibling-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.explore-sibling-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-sheet-elevated);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.explore-sibling-pill:active {
+  transform: scale(0.95);
+}
+
+.explore-sibling-pill.is-primary {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+/* 旅程目录抽屉（底栏「旅程」Tab） */
+.journey-catalog-drawer {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: var(--floating-above-tabbar);
+  z-index: 28;
+  margin: 0 auto;
+  max-width: 720px;
+  height: min(calc(100cqh - var(--floating-tabbar-clearance) - max(12px, var(--native-safe-top, var(--safe-top))) - 24px), 740px);
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-sheet);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sheet);
+  overflow: hidden;
+}
+
+.journey-catalog-head {
+  flex-shrink: 0;
+  padding: 6px 14px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-sheet);
+}
+
+.journey-catalog-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.journey-catalog-heading {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text-primary);
+}
+
+.journey-catalog-heading h2 {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.journey-catalog-count {
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-sheet-elevated);
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.journey-catalog-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.journey-era-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.journey-era-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.journey-era-chip {
+  flex-shrink: 0;
+  height: 28px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.journey-era-chip.is-active {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+.journey-catalog-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.journey-era-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.journey-era-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 2px;
+}
+
+.journey-era-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.journey-era-title-row h3 {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.journey-era-span {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent-ochre);
+}
+
+.journey-era-years {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.journey-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.journey-item-card {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  padding: 10px 11px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.journey-item-card.is-active {
+  border-color: var(--border-accent);
+  background: var(--bg-card-subtle);
+}
+
+.journey-item-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.journey-item-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+}
+
+.journey-item-num {
+  flex-shrink: 0;
+  margin-top: 1px;
+  padding: 1px 6px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-sheet-elevated);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.journey-item-card.is-active .journey-item-num {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.journey-item-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.journey-item-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.journey-item-ref {
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.journey-item-stage {
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-river-soft);
+  color: var(--accent-river);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.journey-item-meta {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.journey-item-summary {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.journey-item-side {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+.journey-item-read-btn,
+.journey-item-map-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 58px;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: var(--radius-pill);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.journey-item-read-btn {
+  border: 1px solid var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.journey-item-map-btn {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-sheet-elevated);
+  color: var(--text-secondary);
+}
+
+/* 底栏「读经」Tab：复用 AskBible 官方读经页 */
+.askbible-read-tab {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  background: var(--bg-sheet);
+}
+
+.askbible-read-tab.is-hidden {
+  visibility: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.askbible-read-iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: var(--bg-sheet);
+}
+
+.askbible-read-loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--bg-sheet);
+  color: var(--text-secondary);
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.askbible-read-stuck {
+  pointer-events: auto;
+}
+
+.askbible-read-retry {
+  margin-top: 4px;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}

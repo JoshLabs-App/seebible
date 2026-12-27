@@ -1,0 +1,33 @@
+/* 十二支派分地按需子令牌源：每个支派一色（仅随支派图层与支派列表懒加载），不进入入口 CSS 预算 */
+:root,
+[data-theme='light'] {
+  --tribe-reuben: #a8323e;
+  --tribe-gad: #b06a32;
+  --tribe-manasseh: #3a72b8;
+  --tribe-judah: #c58a17;
+  --tribe-ephraim: #4f9a3a;
+  --tribe-benjamin: #c04f86;
+  --tribe-simeon: #7d6a55;
+  --tribe-zebulun: #2f9fbf;
+  --tribe-issachar: #93a82a;
+  --tribe-asher: #c4503a;
+  --tribe-naphtali: #2e7d55;
+  --tribe-dan: #7a52b3;
+  --tribe-levi: #8a7f72;
+}
+
+[data-theme='dark'] {
+  --tribe-reuben: #d45a66;
+  --tribe-gad: #d68f55;
+  --tribe-manasseh: #6a9ce0;
+  --tribe-judah: #e6ad3a;
+  --tribe-ephraim: #78c262;
+  --tribe-benjamin: #e27aab;
+  --tribe-simeon: #a8937c;
+  --tribe-zebulun: #5cc4e0;
+  --tribe-issachar: #b8cd4f;
+  --tribe-asher: #e67a63;
+  --tribe-naphtali: #55a87c;
+  --tribe-dan: #a17fd6;
+  --tribe-levi: #b3a899;
+}

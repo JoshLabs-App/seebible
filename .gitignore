@@ -1,0 +1,47 @@
+node_modules
+dist
+.wrangler
+.DS_Store
+*.local
+apps/seebible-android/.gradle/
+apps/seebible-android/build/
+apps/seebible-android/app/build/
+apps/seebible-android/local.properties
+apps/seebible-android/app/src/main/assets/app-pack/
+apps/seebible-ios/SeeBible/app-pack/
+apps/seebible-ios/build/
+apps/seebible-ios/SeeBible.xcodeproj/xcuserdata/
+assets-source/
+docs/perf/nightly/
+docs/perf/runs/
+docs/links/
+
+# 安卓安装包不进 git（24MB）；本机保留，kd 部署时随 public/ 带上线，下载按钮靠它（2026-12-05）
+public/downloads/*.apk
+__pycache__/
+# 本机临时渲染产物不进 git（大图会撞 check:new-binaries，2026-12-21）
+TEMP/
+
+# 大文件存 R2、不进 Git（assets-manifest.json 清单 + npm run assets:fetch 拉回，见 docs/assets-r2.md）
+# 2026-12-25 仓库瘦身：public 媒体目录整批搬走；同目录的 json/html 真源仍入库，所以按扩展名忽略
+public/sprites/**/*.webp
+public/sprites/**/*.ktx2
+public/banners/**/*.webp
+public/assetlib/**/*.webp
+public/assetlib/**/*.ktx2
+public/models/**/*.glb
+public/audio-bank/**/*.m4a
+public/audio/**/*.m4a
+public/museum-refs/**/*.webp
+public/museum-thumbs/**/*.webp
+public/route-shots/**/*.webp
+public/dem/**/*.webp
+public/dem/**/*.png
+public/dem-tiles/**/*.webp
+public/dem-tiles/**/*.bin
+public/covers/**/*.webp
+public/cosmic/**/*.webp
+public/textures/**/*.webp
+public/textures/**/*.ktx2
+apps/seebible-ios/store-assets/**/*.png
+.assets-fetch-state.json

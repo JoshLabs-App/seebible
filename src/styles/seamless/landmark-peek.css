@@ -1,0 +1,53 @@
+/* 嵌入页按地点打开时的底部小条（D-542）：地名 + 「看资料」，点了才展开资料卡 */
+.landmark-peek-dock {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: calc(max(var(--embed-bottom-offset, 0px), var(--native-safe-bottom, 0px)) + 12px);
+  z-index: 24;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.landmark-peek {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sheet);
+  cursor: pointer;
+}
+
+.landmark-peek-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-serif-title);
+  font-size: 16px;
+}
+
+.landmark-peek-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex: none;
+  color: var(--accent-ochre);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* 按路线打开时小条上的章标（D-548） */
+.landmark-peek-sub {
+  flex: none;
+  color: var(--text-secondary);
+  font-size: 12px;
+}

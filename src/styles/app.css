@@ -1,0 +1,66 @@
+/**
+ * 圣经世界主界面布局与交互样式表
+ * 100% 消费 src/styles/tokens.css 设计令牌，零硬编码色值，零横向溢出。
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans-body);
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 整个 App 的视口容器：全站宽度断点写 @container app (...)、视口单位写 cqh/cqw，
+ * 真机上等于屏幕，电脑网页的手机框里等于框（O-38 / D-373）。 */
+#app {
+  container: app / size;
+}
+
+.world-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.world-canvas-host {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.world-canvas-host canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.seebible-error-fallback {
+  min-height: 100cqh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 12px; padding: 24px;
+  text-align: center; background: var(--bg-canvas); color: var(--text-primary);
+}
+.seebible-error-fallback__title { margin: 0; font-size: 17px; font-weight: 600; }
+.seebible-error-fallback__desc {
+  margin: 0; max-width: 300px; font-size: 13.5px; line-height: 1.5; color: var(--text-secondary);
+}
+.seebible-error-fallback__btn {
+  margin-top: 4px; padding: 10px 20px; border: 1px solid var(--border-subtle); border-radius: 12px;
+  background: var(--accent-ochre); color: var(--text-on-accent); font-size: 14px; font-weight: 600; cursor: pointer;
+}

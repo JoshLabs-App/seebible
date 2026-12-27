@@ -1,0 +1,241 @@
+/* ============================================================================
+ * 底部人物立牌栏与收起 / 展开小圆键（左下角胶囊已让给「时代」拉杆）
+ * ============================================================================ */
+
+/* 人物栏与小圆键的落脚线：名牌底边至少比自带播放坞上沿高 12px，坞变高（多行、展开）也不压上去（D-508） */
+.seamless-atlas-shell {
+  --stage-cast-bottom: max(
+    calc(var(--map-corner-bottom) + var(--map-corner-pill-height) + 8px),
+    calc(var(--floating-tabbar-clearance) + 132px),
+    calc(var(--floating-above-tabbar) + var(--stage-play-h) + 12px)
+  );
+  /* 左边只让出时代拉杆那条细线，五位人物在手机首屏排得下 */
+  --stage-cast-left: calc(max(var(--map-corner-side), var(--safe-left)) + 6px);
+}
+
+.seamless-atlas-shell.is-embedded {
+  --stage-cast-bottom: calc(var(--map-corner-bottom) + var(--map-corner-pill-height) + 8px);
+}
+
+/* 小圆键在左下角、时代拉杆细线右侧，与右下胶囊同一中线：不占人物那一排的位置 */
+.stage-cast-dock {
+  position: fixed;
+  left: calc(max(var(--map-corner-side), var(--safe-left)) + 40px);
+  bottom: calc(var(--map-corner-bottom) + (var(--map-corner-pill-height) - 28px) / 2);
+  z-index: 28;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 小圆键：看上去 28px，点按范围向外扩到 44px */
+.stage-cast-toggle {
+  pointer-events: auto;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border-accent);
+  background: var(--bg-hud-pill);
+  color: var(--accent-ochre);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.16s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.stage-cast-toggle::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+}
+
+.stage-cast-toggle:active {
+  transform: scale(0.92);
+}
+
+.stage-cast-dock.is-dark .stage-cast-toggle {
+  border-color: var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-gold);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+/* 展开后的人物立牌栏：悬浮在播放坞与底角按钮上方，100% 不透明，紧凑排列并支持左右滑动 */
+.stage-cast-panel {
+  position: fixed;
+  left: var(--stage-cast-left);
+  right: max(50px, calc(var(--safe-right) + 46px));
+  bottom: var(--stage-cast-bottom);
+  z-index: 27;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  max-width: 680px;
+  pointer-events: none;
+  animation: ios-fade-in 0.18s ease-out;
+}
+
+.stage-cast-panel ul {
+  width: fit-content;
+  max-width: 100%;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  margin: 0;
+  padding: 8px 54px 4px 28px;
+  list-style: none;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x;
+  scrollbar-width: none;
+  pointer-events: auto;
+  cursor: grab;
+}
+
+/* 停在名牌那一排上方（名牌占底部 28px），不盖住露出来的名字（D-570） */
+.stage-cast-more {
+  position: absolute;
+  bottom: 32px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--accent-ochre);
+  background: var(--bg-sheet);
+  color: var(--accent-ochre);
+  box-shadow: var(--shadow-card);
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+  z-index: 2;
+}
+
+.stage-cast-more.is-right { right: 0; }
+.stage-cast-more.is-left { left: 0; }
+
+.stage-cast-panel.is-dark .stage-cast-more {
+  border-color: var(--cosmic-hud-gold);
+  background: var(--cosmic-void);
+  color: var(--cosmic-hud-gold);
+}
+
+.stage-cast-panel ul.is-dragging {
+  cursor: grabbing;
+}
+
+.stage-cast-panel ul::-webkit-scrollbar {
+  display: none;
+}
+
+.stage-cast-panel li {
+  flex-shrink: 0;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* 人物一律不透明、站在同一条线上（JOSHUA 2026-12-19，D-549）：次要配角不再淡化，在场的人也不上抬；
+ * 主次只靠排位（主要人物在前，在场的更前），名牌只有一种样式。别再给 li / img 加 opacity 或上下位移。 */
+
+.stage-cast-panel li button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 0;
+  border: 0;
+  background: none;
+  pointer-events: auto;
+  cursor: inherit;
+}
+
+.stage-cast-panel img {
+  --cast-h: 176px;
+  --cast-slot: 68px;
+  height: var(--cast-h);
+  width: var(--cast-h);
+  /* 占位 = 图里人物的实际宽度（至少 --cast-slot）：宽的多占，谁也不压谁（D-575）。别改回固定负边距 */
+  margin: 0 calc((max(var(--cast-slot), var(--cast-cw, 0) * var(--cast-h) + 2px) - var(--cast-h)) / 2) -10px;
+  object-fit: contain;
+  /* 按人物实际像素范围对齐（D-556）：缩放围着脚底，脚底落在同一条线；没量出来就原样 */
+  transform-origin: 50% calc(var(--cast-cb, 1) * 100%);
+  translate: calc(var(--cast-cx, 0) * var(--cast-h)) calc((1 - var(--cast-cb, 1)) * var(--cast-h));
+  scale: var(--cast-cs, 1);
+  opacity: 1;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+.stage-cast-panel img.is-flipped {
+  transform: scaleX(-1);
+}
+
+.stage-cast-name-btn {
+  position: relative;
+  z-index: 1;
+  pointer-events: auto;
+  display: inline-block;
+  box-sizing: border-box;
+  /* 名牌只有一种样式：同高、同字号、同行高、单行；名字长短只影响宽度，过长一律省略号（D-549、D-556） */
+  height: 24px;
+  max-width: 112px;
+  padding: 0 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  box-shadow: var(--shadow-card);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 22px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* 深色背景下统一用金底深字；不再用颜色区分在场与否、主要次要 */
+.stage-cast-panel.is-dark .stage-cast-name-btn {
+  border-color: var(--cosmic-hud-gold);
+  background: var(--cosmic-hud-gold);
+  color: var(--cosmic-void);
+}
+
+@container app (max-width: 480px) {
+  .stage-cast-panel ul {
+    padding: 8px 44px 4px 22px;
+  }
+
+  .stage-cast-panel img {
+    --cast-h: 146px;
+    --cast-slot: 58px;
+    margin-bottom: -8px;
+  }
+}
+
+@container app (orientation: landscape) and (max-height: 520px) {
+  .seamless-atlas-shell {
+    --stage-cast-bottom: calc(var(--map-corner-bottom) + var(--map-corner-pill-height) + 6px);
+  }
+
+  .stage-cast-panel ul {
+    padding: 8px 36px 4px 18px;
+  }
+
+  .stage-cast-panel img {
+    --cast-h: 120px;
+    --cast-slot: 48px;
+    margin-bottom: -6px;
+  }
+}

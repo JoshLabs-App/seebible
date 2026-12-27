@@ -1,0 +1,91 @@
+/* 「图片与数据来源」页（事项 243 · T7）。颜色、圆角、间距只用令牌；署名一栏沿用 .museum-wall-credit */
+.cosmos-src-group {
+  margin-top: var(--space-5);
+}
+.cosmos-src-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.cosmos-src-group-head h2 {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 18px;
+  font-weight: 700;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.cosmos-src-kinds {
+  display: inline-flex;
+  gap: var(--space-1);
+}
+.cosmos-src-kinds .cosmos-kind-tag,
+.cosmos-src-name .cosmos-kind-tag {
+  background: var(--cosmic-hud-bg);
+}
+.cosmos-src-intro {
+  margin: var(--space-2) 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+.cosmos-src-row {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--bg-card-subtle);
+  min-width: 0;
+}
+.cosmos-src-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.cosmos-src-name-sub {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+.cosmos-src-use {
+  margin: var(--space-2) 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.cosmos-src-row .cosmos-credit {
+  margin-top: var(--space-2);
+  min-width: 0;
+}
+.cosmos-src-row .museum-wall-credit {
+  overflow-wrap: anywhere;
+}
+.cosmos-src-note {
+  margin: var(--space-2) 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+.cosmos-src-url {
+  display: block;
+  word-break: break-all;
+}
+.cosmos-src-pending {
+  margin: var(--space-2) 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--accent-ochre);
+  overflow-wrap: anywhere;
+}
+.cosmos-src-disclaimer {
+  margin: var(--space-5) 0 var(--space-6);
+  text-align: center;
+}

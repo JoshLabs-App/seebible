@@ -1,0 +1,337 @@
+/**
+ * 《马可福音》第 4 章 / 《马太福音》4–5 章 · 加利利海与迦百农 3D 实景卡带
+ *
+ * 真实圣地地理与考古考据（32.88°N, 35.58°E，海拔 -212m 淡水裂谷盆地湖）：
+ * 1. 西北湖岸为黑玄武岩砌筑的迦百农渔村与低矮石砌渔港（太 4:13, 18）；
+ * 2. 迦百农会堂：1 世纪原址为黑玄武岩地基（现存白石灰岩会堂为 4–5 世纪建于其上，考据卡如实注明）；
+ * 3. 北西缓坡为八福山青翠草坡与橄榄林（太 5:1），视野直落加利利碧湖；
+ * 4. 湖心水深低洼（-212m），冷空气沿戈兰高地峡谷急坠，自古易骤起暴风巨浪（可 4:37）；
+ * 5. 渔舟严格按 1986 年出土「加利利古船（Migdal Boat）」形制还原：雪松橡木平底宽腹、单桅方帆、木桨渔网。
+ */
+
+import type { ChapterCartridge } from '../types';
+
+export const GALILEE_CARTRIDGE: ChapterCartridge = {
+  sceneId: 'galilee',
+  bookId: 'MRK',
+  bookName: '马可福音',
+  chapter: 4,
+  title: '加利利海 · 迦百农与平静风浪',
+  subtitle: '玄武岩渔港呼召门徒 · 八福山坡训众 · 湖心斥责风浪',
+  returnLatLon: [32.88, 35.58],
+  eraStage: 'stage4_galilee_first_century',
+  audioUrl: 'https://media.fhl.net/unvdavid/41/41_004.mp3',
+  durationSec: 168,
+  bigIdea:
+    '在海拔低于海平面 212 米的加利利淡水湖畔，耶稣先呼召撒网的渔夫、在迦百农会堂与山坡教训众人，又在骤起的裂谷暴风中以一句话止息风浪，显明掌管自然与人心的权柄。',
+
+  landmarks: [
+    {
+      id: 'capernaum_shore',
+      name: '迦百农渔港 · 玄武岩岸线',
+      hebrewSub: 'כְּפַר נָחוּם · Kefar Nahum（湖岸 -208m）',
+      wx: -10.5,
+      wz: -6.5,
+      elevationMeters: -208,
+      certainty: 'certain',
+      modernSite: '以色列提比哩亚以北迦百农考古遗址（Tel Hum）',
+      summary:
+        '加利利海西北岸由火山黑玄武岩砌筑的渔村与石码头，是耶稣离开拿撒勒后的加利利传道基地，亦是彼得、安得烈、雅各、约翰整网撒网之处。',
+      biblicalAnchor: '太 4:13, 18–22；可 1:16–20',
+      cameraPreset: {
+        offset: [13.2, 11.4, 15.8],
+        lookAtOffset: [1.5, 0.9, 1.2],
+      },
+    },
+    {
+      id: 'capernaum_synagogue',
+      name: '迦百农会堂 · 第一世纪基址',
+      hebrewSub: 'συναγωγή · 犹太安息日教训处（-204m）',
+      wx: -15.2,
+      wz: -12.0,
+      elevationMeters: -204,
+      certainty: 'certain',
+      modernSite: '迦百农古会堂遗址（4–5 世纪白石会堂下方叠压 1 世纪黑玄武岩地基）',
+      summary:
+        '耶稣在安息日进会堂教训人，众人希奇他的教训「正像有权柄的人，不像文士」。考古发掘已证实宏伟白石灰岩会堂正下方保留着第一世纪黑玄武岩会堂地基。',
+      biblicalAnchor: '可 1:21–28；路 7:5；约 6:59',
+      cameraPreset: {
+        offset: [10.5, 9.5, 11.0],
+        lookAtOffset: [0, 1.0, 0],
+      },
+    },
+    {
+      id: 'beatitudes_hill',
+      name: '八福山坡 · 俯瞰湖湾',
+      hebrewSub: 'הַר הָאוֹשֶׁר · 加利利西北青翠山坡（+125m）',
+      wx: -2.0,
+      wz: -16.8,
+      elevationMeters: 125,
+      certainty: 'mainstream',
+      modernSite: '迦百农与塔布加（Tabgha）上方西北缓坡',
+      summary:
+        '距迦百农湖岸仅两公里余的天然圆形剧场缓坡，借湖面微风形成极佳自然扩音条件，耶稣在此坐下向门徒和众人宣讲登山宝训。',
+      biblicalAnchor: '太 5:1–12；路 6:17–26',
+      cameraPreset: {
+        offset: [11.0, 10.5, 13.5],
+        lookAtOffset: [0, 1.4, 0],
+      },
+    },
+    {
+      id: 'galilee_midlake',
+      name: '加利利海湖心 · 斥责风浪',
+      hebrewSub: 'יָם כִּנֶּרֶת · 约旦裂谷盆地湖面（-212m）',
+      wx: 8.5,
+      wz: 7.2,
+      elevationMeters: -212,
+      certainty: 'certain',
+      modernSite: '加利利海（革尼撒勒湖）湖心航道',
+      summary:
+        '东西宽约 13 公里、南北长约 21 公里的淡水盆地湖。傍晚东侧戈兰高地冷空气沿陡谷直冲低洼暖湿湖面，常在数分钟内掀起猛烈暴风，耶稣在船尾枕睡后起身斥责风海，大大平静。',
+      biblicalAnchor: '可 4:35–41；太 8:23–27；路 8:22–25',
+      cameraPreset: {
+        offset: [12.5, 9.2, 13.8],
+        lookAtOffset: [0, 0.5, 0],
+      },
+    },
+  ],
+
+  jacobRoutePoints: [
+    [-4.8, -1.0],
+    [-0.5, 1.6],
+    [4.2, 4.4],
+    [9.4, 7.6],
+    [16.2, 11.4],
+  ],
+  esauSeirRoutePoints: [
+    [-15.2, -12.0],
+    [-10.5, -6.5],
+    [-2.0, -16.8],
+  ],
+
+  acts: [
+    {
+      id: 'act_call',
+      index: 0,
+      shortLabel: '海边呼召',
+      title: '迦百农湖岸呼召渔夫门徒',
+      versesLabel: '太 4:18–20',
+      startVerse: 1,
+      endVerse: 2,
+      landmarkId: 'capernaum_shore',
+      tagline: '来跟从我，我要叫你们得人如得鱼一样',
+      interactive: {
+        kind: 'sail_galilee',
+        promptTitle: '乘加利利木舟离岸航行',
+        promptHint: '推动渔舟从迦百农黑石渔港驶向湖心',
+      },
+    },
+    {
+      id: 'act_synagogue',
+      index: 1,
+      shortLabel: '会堂权柄',
+      title: '安息日进迦百农会堂教训众人',
+      versesLabel: '可 1:21–22',
+      startVerse: 3,
+      endVerse: 3,
+      landmarkId: 'capernaum_synagogue',
+      tagline: '众人很希奇他的教训，正像有权柄的人',
+    },
+    {
+      id: 'act_beatitudes',
+      index: 2,
+      shortLabel: '山坡训众',
+      title: '八福山坡宣讲天国八福',
+      versesLabel: '太 5:1–9',
+      startVerse: 4,
+      endVerse: 5,
+      landmarkId: 'beatitudes_hill',
+      tagline: '虚心的人有福了，因为天国是他们的',
+    },
+    {
+      id: 'act_storm',
+      index: 3,
+      shortLabel: '平静风浪',
+      title: '湖心骤起暴风，耶稣斥责风和海',
+      versesLabel: '可 4:35–41',
+      startVerse: 6,
+      endVerse: 8,
+      landmarkId: 'galilee_midlake',
+      tagline: '住了吧！静了吧！风就止住，大大地平静了',
+      interactive: {
+        kind: 'calm_storm',
+        promptTitle: '可 4:39 · 平静加利利海暴风',
+        promptHint: '在怒涛暴风与风平浪静之间切换，感受裂谷暴风骤止的瞬间',
+      },
+    },
+  ],
+
+  verses: [
+    {
+      verse: 1,
+      startSec: 0,
+      endSec: 20,
+      text: '耶稣在加利利海边行走，看见弟兄二人，就是那称呼彼得的西门和他兄弟安得烈，在海里撒网；他们本是打鱼的。（太 4:18）',
+      actId: 'act_call',
+      landmarkId: 'capernaum_shore',
+      sceneFact: '迦百农玄武岩渔港边，木舟停泊浅滩，撒网渔夫立于岸畔。',
+      routeProgress: 0.04,
+    },
+    {
+      verse: 2,
+      startSec: 20,
+      endSec: 40,
+      text: '耶稣对他们说：「来跟从我，我要叫你们得人如得鱼一样。」他们就立刻舍了网，跟从了他。（太 4:19–20）',
+      actId: 'act_call',
+      landmarkId: 'capernaum_shore',
+      sceneFact: '彼得与安得烈放下手中渔网，站在耶稣身旁预备同行。',
+      routeProgress: 0.14,
+    },
+    {
+      verse: 3,
+      startSec: 40,
+      endSec: 64,
+      text: '到了迦百农，耶稣就在安息日进了会堂教训人。众人很希奇他的教训；因为他教训他们，正像有权柄的人，不像文士。（可 1:21–22）',
+      actId: 'act_synagogue',
+      landmarkId: 'capernaum_synagogue',
+      sceneFact: '镜头移至迦百农石砌会堂庭院，城中居民汇聚聆听。',
+      routeProgress: 0.22,
+    },
+    {
+      verse: 4,
+      startSec: 64,
+      endSec: 88,
+      text: '耶稣看见这许多的人，就上了山，既已坐下，门徒到他跟前来，他就开口教训他们，说：「虚心的人有福了！因为天国是他们的。」（太 5:1–3）',
+      actId: 'act_beatitudes',
+      landmarkId: 'beatitudes_hill',
+      sceneFact: '西北青翠橄榄山坡上俯瞰整片碧蓝加利利海。',
+      routeProgress: 0.34,
+    },
+    {
+      verse: 5,
+      startSec: 88,
+      endSec: 108,
+      text: '「怜恤人的人有福了！因为他们必蒙怜恤。清心的人有福了！因为他们必得见神。使人和睦的人有福了！因为他们必称为神的儿子。」（太 5:7–9）',
+      actId: 'act_beatitudes',
+      landmarkId: 'beatitudes_hill',
+      sceneFact: '阳光洒过山坡与远方约旦河谷，湖面微波闪烁。',
+      routeProgress: 0.44,
+    },
+    {
+      verse: 6,
+      startSec: 108,
+      endSec: 128,
+      text: '当那天晚上，耶稣对门徒说：「我们渡到那边去吧。」……忽然起了暴风，波浪打入船内，甚至船要满了水。（可 4:35, 37）',
+      actId: 'act_storm',
+      landmarkId: 'galilee_midlake',
+      sceneFact: '木舟行至湖心，冷风从东侧山谷急坠，湖面骤然翻涌起大浪。',
+      routeProgress: 0.72,
+    },
+    {
+      verse: 7,
+      startSec: 128,
+      endSec: 148,
+      text: '耶稣醒了，斥责风，向海说：「住了吧！静了吧！」风就止住，大大地平静了。（可 4:39）',
+      actId: 'act_storm',
+      landmarkId: 'galilee_midlake',
+      sceneFact: '话音落下，汹涌波浪瞬间归于镜面般的平静，云开日出。',
+      routeProgress: 0.84,
+    },
+    {
+      verse: 8,
+      startSec: 148,
+      endSec: 168,
+      text: '他们就大大地惧怕，彼此说：「这到底是谁，连风和海也听从他了。」（可 4:41）',
+      actId: 'act_storm',
+      landmarkId: 'galilee_midlake',
+      sceneFact: '木舟平稳驶向东岸格拉森方向，湖面金光粼粼。',
+      routeProgress: 0.96,
+    },
+  ],
+
+  studyCards: [
+    {
+      id: 'gal_geo_storm',
+      category: 'geo',
+      categoryLabel: '裂谷气象',
+      title: '加利利海为何会「忽然起了暴风」？',
+      verses: '可 4:37',
+      certainty: 'certain',
+      oneLineInsight: '海拔 -212 米的温暖深盆地叠加东岸戈兰峡谷冷气流，几分钟就能刮起两三米狂浪。',
+      detail:
+        '加利利海是地球表面海拔最低的淡水湖。四周被高差超过 400–600 米的山岭（尤其东侧戈兰高地与西侧亚比勒断崖）环抱，傍晚高山冷空气沿峡谷急坠与湖面暖空气剧烈对流，连经验老道的当地渔夫也常猝不及防。',
+      crossRef: '诗 107:25–29；太 8:24',
+      focusLandmarkId: 'galilee_midlake',
+    },
+    {
+      id: 'gal_migdal_boat',
+      category: 'artifact',
+      categoryLabel: '出土器物',
+      title: '1986 年出土「加利利古渔船（Migdal Boat）」',
+      verses: '可 4:36–38',
+      certainty: 'certain',
+      oneLineInsight: '实测长 8.2 米、宽 2.3 米、由 12 种木材（以雪松和橡木为主）拼接，船尾确有高台可枕睡。',
+      detail:
+        '1986 年大旱水位退落，以色列考古团队在迦百农西南湖底淤泥中完整发掘出一艘公元前 1 世纪至公元 1 世纪的木制渔舟。它配有一面方帆与四支桨，可载 13–15 人（正合耶稣与十二门徒同船），船尾微微隆起可置皮枕，与可 4:38 细节高度契合。',
+      crossRef: '路 5:3；约 21:6–8',
+      focusLandmarkId: 'capernaum_shore',
+    },
+    {
+      id: 'gal_greek_siopa',
+      category: 'hebrew',
+      categoryLabel: '希腊原文',
+      title: '「住了吧！静了吧！」的原文力度',
+      verses: '可 4:39',
+      certainty: 'certain',
+      hebrewTerm: 'Σιώπα, πεφίμωσο',
+      hebrewTranslit: 'Siōpa, pephimōso',
+      hebrewMeaning: '静默吧！被勒住口嚼、彻底止息并持续保持平静！',
+      oneLineInsight: '第二个动词采用完成时命令式，仿佛给脱缰猛兽套上口嚼，令风与余浪同时瞬间归零。',
+      detail:
+        '自然界即使大风骤停，湖面涌浪仍会继续摇晃许久；但马可刻意记录「风就止住，大大地平静了」，突出耶稣对自然界的直接主权，呼应旧约诗篇中唯独耶和华「使狂风止息，波浪就平静」的神性作为。',
+      crossRef: '诗 89:9；诗 107:29',
+      focusLandmarkId: 'galilee_midlake',
+    },
+    {
+      id: 'gal_world_sync',
+      category: 'world',
+      categoryLabel: '同期世界',
+      title: '公元 30 年的世界：罗马提庇留与中国东汉光武帝',
+      verses: '路 3:1',
+      certainty: 'certain',
+      oneLineInsight: '当耶稣在加利利海边讲道时，东方洛阳正值汉光武帝刘秀建武六年，百废俱兴。',
+      detail:
+        '地中海世界处于罗马帝国第二任皇帝提庇留（Tiberius）治下，希律安提帕分封治理加利利；同一时期的欧亚大陆东端，中国刚结束王莽新朝动荡，刘秀定都洛阳开启「光武中兴」，丝绸之路正等待几十年后班超重新打通。',
+      crossRef: '路 3:1–2',
+      focusLandmarkId: 'capernaum_synagogue',
+    },
+  ],
+
+  stage: {
+    id: 'galilee_mk4',
+    lat: 32.8803,
+    lon: 35.5753,
+    zoom: 13.21,
+    pitch: 54,
+    bearing: -15,
+    meterScale: 10.5,
+    groundPadSize: [54, 42],
+    focusLandmarkId: 'gp_capernaum',
+    nameTags: true,
+    props: [
+      { id: 'galilee_boat', kind: 'patriarch_tent', spriteUrl: '/sprites/scenes/galilee_boat.webp', x: 7, z: 1, size: 10.0 },
+      { id: 'capernaum_synagogue', kind: 'shepherd_tent', spriteUrl: '/sprites/scenes/capernaum_synagogue_clean.webp', x: -11, z: -6, size: 11.5 },
+    ],
+    actors: [
+      {
+        id: 'jesus',
+        label: '耶稣',
+        spriteUrl: '/sprites/scenes/galilee_teacher.webp',
+        x: -3,
+        z: 3,
+        size: 5.8,
+        visible: true,
+      },
+    ],
+  },
+};

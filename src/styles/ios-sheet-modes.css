@@ -1,0 +1,203 @@
+/* ============================================================================
+ * iPhone 原生抽屉扩展模式：登录态样式、桌面左右停靠、宽版面板与宇宙暗面模式
+ * 100% 消费 src/styles/tokens.css 令牌
+ * ============================================================================ */
+
+.ios-login-pick-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px 16px 18px;
+  gap: 8px;
+}
+
+.ios-login-pick-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+.ios-login-pick-code {
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-ochre);
+}
+
+.ios-login-pick-hint {
+  margin: 2px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  max-width: 280px;
+}
+
+.ios-login-otp-form {
+  margin: 0;
+}
+
+/* 键盘弹起时统一收敛顶部留白并压缩抽屉内边距，优先保住输入框与提交按钮完整露在键盘上方 */
+html.has-soft-keyboard {
+  --sheet-top-gap: max(20px, var(--native-safe-top, var(--safe-top)));
+}
+
+html.has-soft-keyboard .ios-sheet-body {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+html.has-soft-keyboard .ios-group-wrap {
+  margin-bottom: 14px;
+}
+
+/* ---------- 宽屏实验室、桌面端左右停靠与宇宙暗面模式 ---------- */
+.ios-sheet.is-wide {
+  max-width: 740px;
+}
+
+.ios-sheet.is-lab {
+  max-width: 1040px;
+}
+
+@container app (min-width: 820px) {
+  .ios-scrim.is-dock-scrim {
+    background: transparent;
+    pointer-events: none;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 84px) 14px calc(var(--floating-tabbar-clearance) + 14px);
+    animation: none;
+  }
+
+  .ios-scrim.is-dock-scrim.is-dock-right {
+    justify-content: flex-end;
+  }
+
+  .ios-sheet.is-dock-left,
+  .ios-sheet.is-dock-right {
+    pointer-events: auto;
+    width: 372px;
+    max-width: 372px;
+    max-height: 100%;
+    animation: ios-fade-in 0.2s ease-out;
+  }
+
+  .ios-sheet.is-dock-left .ios-grabber,
+  .ios-sheet.is-dock-right .ios-grabber {
+    display: none;
+  }
+}
+
+.ios-sheet.is-dark-surface {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border-gold);
+  box-shadow: var(--cosmic-hud-shadow);
+  color: var(--cosmic-hud-text);
+}
+
+.ios-sheet.is-dark-surface .ios-navbar,
+.ios-sheet.is-dark-surface .ios-pinned-header {
+  background: var(--cosmic-hud-bg);
+  border-bottom-color: var(--cosmic-hud-border);
+}
+
+.ios-sheet.is-dark-surface .ios-navbar-title,
+.ios-sheet.is-dark-surface .ios-row {
+  color: var(--cosmic-hud-text);
+}
+
+.ios-sheet.is-dark-surface .ios-navbar-sub,
+.ios-sheet.is-dark-surface .ios-group-header,
+.ios-sheet.is-dark-surface .ios-group-footer,
+.ios-sheet.is-dark-surface .ios-row-sub,
+.ios-sheet.is-dark-surface .ios-row-value,
+.ios-sheet.is-dark-surface .ios-row-chev {
+  color: var(--cosmic-hud-muted);
+}
+
+.ios-sheet.is-dark-surface .ios-navbar-done,
+.ios-sheet.is-dark-surface .ios-navbar-back {
+  color: var(--cosmic-hud-gold);
+}
+
+.ios-sheet.is-dark-surface .ios-group {
+  background: var(--cosmic-hud-surface);
+  border-color: var(--cosmic-hud-border);
+}
+
+.ios-sheet.is-dark-surface .ios-row + .ios-row::before {
+  background: var(--cosmic-hud-border);
+}
+
+.ios-sheet.is-dark-surface .ios-row.is-selected {
+  background: var(--cosmic-hud-surface-accent);
+}
+
+.ios-sheet.is-dark-surface .ios-search-field,
+.ios-sheet.is-dark-surface .ios-seg {
+  background: var(--cosmic-hud-surface);
+}
+
+.ios-sheet.is-dark-surface .ios-search-input {
+  color: var(--cosmic-hud-text);
+}
+
+.ios-sheet.is-dark-surface .ios-seg-item {
+  color: var(--cosmic-hud-muted);
+}
+
+.ios-sheet.is-dark-surface .ios-seg-item.is-active {
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+}
+
+.ios-sheet.is-dark-surface .ios-filter-pill {
+  background: var(--cosmic-hud-surface);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-muted);
+}
+
+.ios-sheet.is-dark-surface .ios-filter-pill.is-active {
+  background: var(--cosmic-hud-gold);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+}
+
+.ios-sheet.is-dark-surface .ios-order-badge {
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-gold);
+}
+
+.ios-sheet.is-dark-surface .ios-inline-pill {
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+}
+
+.ios-sheet.is-dark-surface .ios-switch {
+  background: var(--cosmic-hud-track);
+}
+
+.ios-sheet.is-dark-surface .ios-switch-knob {
+  background: var(--cosmic-hud-text);
+}
+
+.ios-sheet.is-dark-surface .ios-switch.is-on {
+  background: var(--cosmic-hud-gold);
+}
+
+/* 手机端窄屏收敛：Segmented 保持单行不溢出 */
+@container app (max-width: 760px) {
+  .ios-seg-item {
+    padding: 0 8px;
+    font-size: 13px;
+  }
+
+  .ios-sheet.is-wide,
+  .ios-sheet.is-lab {
+    max-width: 100%;
+  }
+}

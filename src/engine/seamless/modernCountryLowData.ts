@@ -1,0 +1,55 @@
+/**
+ * 低缩放（zoom < 5.5）现代国家名轻量 GeoJSON（零网络请求，替代首屏 5 MB OpenFreeMap 矢量瓦片）
+ */
+
+const COUNTRIES: ReadonlyArray<readonly [lon: number, lat: number, zh: string, en: string]> = [
+  [34.85, 31.05, '以色列', 'Israel'],
+  [35.23, 31.95, '巴勒斯坦', 'Palestine'],
+  [36.24, 31.24, '约旦', 'Jordan'],
+  [35.86, 33.85, '黎巴嫩', 'Lebanon'],
+  [38.99, 34.8, '叙利亚', 'Syria'],
+  [43.68, 33.22, '伊拉克', 'Iraq'],
+  [30.8, 26.82, '埃及', 'Egypt'],
+  [45.08, 23.89, '沙特阿拉伯', 'Saudi Arabia'],
+  [35.24, 38.96, '土耳其', 'Turkey'],
+  [53.69, 32.43, '伊朗', 'Iran'],
+  [33.43, 35.13, '塞浦路斯', 'Cyprus'],
+  [21.82, 39.07, '希腊', 'Greece'],
+  [12.57, 41.87, '意大利', 'Italy'],
+  [-3.75, 40.46, '西班牙', 'Spain'],
+  [2.21, 46.23, '法国', 'France'],
+  [10.45, 51.17, '德国', 'Germany'],
+  [-3.44, 55.38, '英国', 'United Kingdom'],
+  [25.49, 42.73, '保加利亚', 'Bulgaria'],
+  [24.97, 45.94, '罗马尼亚', 'Romania'],
+  [31.17, 48.38, '乌克兰', 'Ukraine'],
+  [43.36, 42.32, '格鲁吉亚', 'Georgia'],
+  [45.04, 40.07, '亚美尼亚', 'Armenia'],
+  [47.58, 40.14, '阿塞拜疆', 'Azerbaijan'],
+  [47.48, 29.31, '科威特', 'Kuwait'],
+  [53.85, 23.42, '阿联酋', 'UAE'],
+  [55.98, 21.47, '阿曼', 'Oman'],
+  [48.52, 15.55, '也门', 'Yemen'],
+  [30.22, 12.86, '苏丹', 'Sudan'],
+  [40.49, 9.15, '埃塞俄比亚', 'Ethiopia'],
+  [17.23, 26.34, '利比亚', 'Libya'],
+  [9.54, 33.89, '突尼斯', 'Tunisia'],
+  [1.66, 28.03, '阿尔及利亚', 'Algeria'],
+  [-7.09, 31.79, '摩洛哥', 'Morocco'],
+  [64.59, 41.38, '乌兹别克斯坦', 'Uzbekistan'],
+  [59.56, 38.97, '土库曼斯坦', 'Turkmenistan'],
+  [67.71, 33.94, '阿富汗', 'Afghanistan'],
+  [69.35, 30.38, '巴基斯坦', 'Pakistan'],
+  [78.96, 20.59, '印度', 'India'],
+  [104.19, 35.86, '中国', 'China'],
+  [105.32, 61.52, '俄罗斯', 'Russia'],
+];
+
+export const MODERN_COUNTRY_LOW_GEOJSON: GeoJSON.FeatureCollection<GeoJSON.Point> = {
+  type: 'FeatureCollection',
+  features: COUNTRIES.map(([lon, lat, zh, en]) => ({
+    type: 'Feature',
+    properties: { zh, en },
+    geometry: { type: 'Point', coordinates: [lon, lat] },
+  })),
+};

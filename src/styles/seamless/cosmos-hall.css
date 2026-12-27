@@ -1,0 +1,223 @@
+/* 宇宙天文馆：馆首页、小卡、讲解卡（事项 243 · T5a）。颜色、圆角、间距只用令牌 */
+.cosmos-topbar-spacer {
+  flex: none;
+  width: 52px;
+}
+.cosmos-wrap {
+  padding-top: var(--space-3);
+}
+.cosmos-intro {
+  margin-top: var(--space-2);
+}
+.cosmos-intro-note {
+  margin: var(--space-2) 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+.cosmos-verse {
+  margin: var(--space-1) 0 var(--space-3);
+}
+.cosmos-verse-line {
+  display: block;
+}
+
+/* 小卡：宽屏下一排挤满 */
+.cosmos-tile {
+  width: 148px;
+}
+.cosmos-tile-pic {
+  position: relative;
+}
+.cosmos-grid .cosmos-tile {
+  width: 100%;
+}
+/* 画面角落的小标签：压在照片上，用深空面板底色保证字看得清 */
+.cosmos-pic-tag {
+  position: absolute;
+  left: var(--space-1);
+  bottom: var(--space-1);
+  padding: 1px var(--space-1);
+  border-radius: var(--radius-xs);
+  background: var(--cosmic-hud-bg);
+  line-height: 1;
+}
+.cosmos-new {
+  position: absolute;
+  top: var(--space-1);
+  right: var(--space-1);
+  padding: 1px var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* 大图浮层挂在页面顶层，要盖住博物馆各层（同 museum-wall-page 的层级） */
+.cosmos-viewer-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+}
+
+/* 讲解卡 */
+.cosmos-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: 720px;
+  margin: 0 auto;
+}
+.cosmos-card-pic {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-height: 70cqh;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--bg-card-subtle);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.cosmos-card-pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.cosmos-card-pic:focus-visible {
+  outline: 2px solid var(--accent-ochre);
+  outline-offset: 2px;
+}
+.cosmos-card-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.cosmos-card-title-en {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+.cosmos-card-what {
+  margin: var(--space-2) 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.cosmos-card-what-sub {
+  display: block;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+.cosmos-card-kind {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: var(--space-2) 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+.cosmos-card-kind .cosmos-kind-tag {
+  flex: none;
+  margin-top: 2px;
+  background: var(--cosmic-hud-bg);
+}
+.cosmos-facts {
+  margin: 0;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--bg-card-subtle);
+}
+.cosmos-facts-row {
+  display: grid;
+  grid-template-columns: 7.5em 1fr;
+  gap: var(--space-2);
+  padding: var(--space-1) 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.cosmos-facts-row dt {
+  color: var(--text-secondary);
+}
+.cosmos-facts-row dd {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+.cosmos-facts-note {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+.cosmos-section h3 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-serif-title);
+  font-size: 16px;
+  font-weight: 700;
+}
+.cosmos-notes {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+.cosmos-notes li + li {
+  margin-top: var(--space-2);
+}
+.cosmos-fly {
+  align-self: flex-start;
+}
+.cosmos-credit .museum-wall-credit {
+  display: flex;
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.cosmos-disclaimer {
+  margin: var(--space-2) 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+@container app (min-width: 900px) {
+  .cosmos-tile {
+    width: 168px;
+  }
+}
+
+/* 页脚：进「图片与数据来源」页（T7） */
+.cosmos-hall-foot {
+  margin: var(--space-5) 0 var(--space-6);
+  text-align: center;
+}
+.cosmos-sources-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.cosmos-intro .cosmos-fly {
+  margin-top: var(--space-3);
+  /* 页首的演示入口：同一个主按钮，只是做大一点，手指好点（T9 补做） */
+  height: 40px;
+  padding: 0 var(--space-4);
+  gap: var(--space-2);
+  font-size: 14px;
+}

@@ -1,0 +1,180 @@
+/* 宇宙之旅路线上的实拍小卡与点开后的整页讲解（事项 243 · T6）。颜色只用令牌。 */
+
+/* 小卡挂在经文块（absolute）里，贴着它的上沿、靠左：不压经文与读数；宽度封顶 250px，手机上右端到不了拉杆档位名（距屏幕右缘约 80px 起） */
+.cosmic-photo-slot {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + var(--space-3));
+  width: min(100%, 250px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.42s ease;
+}
+
+.cosmic-photo-slot.is-in {
+  opacity: 1;
+}
+
+.cosmic-photo-card {
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-1);
+  border: 1px solid var(--cosmic-hud-border);
+  border-radius: var(--radius-sm);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-text);
+  font-family: var(--font-sans-body);
+  text-align: left;
+  cursor: pointer;
+}
+
+.cosmic-photo-slot.is-in .cosmic-photo-card {
+  pointer-events: auto;
+}
+
+.cosmic-photo-card:hover,
+.cosmic-photo-card:focus-visible {
+  border-color: var(--cosmic-hud-border-gold);
+  outline: none;
+}
+
+.cosmic-photo-thumb {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-xs);
+  object-fit: cover;
+  background: var(--cosmic-hud-track);
+}
+
+.cosmic-photo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.cosmic-photo-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cosmic-photo-sub {
+  font-size: 10.5px;
+  line-height: 1.3;
+  color: var(--cosmic-hud-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cosmic-photo-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.cosmic-photo-credit {
+  min-width: 0;
+  font-size: 10px;
+  line-height: 1.3;
+  color: var(--cosmic-hud-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmic-photo-slot {
+    transition: none;
+  }
+}
+
+/* 点开：整页讲解（与天文馆同一张讲解卡）；比看图器（z-index 1000）低一层 */
+.cosmic-photo-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  font-family: var(--font-sans-body);
+  overflow: hidden;
+}
+
+.cosmic-photo-sheet-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: calc(max(10px, var(--embed-top-offset, 0px), var(--native-safe-top, var(--safe-top))) + 6px)
+    max(var(--screen-side-gutter), var(--safe-right)) 10px max(var(--screen-side-gutter), var(--safe-left));
+  background: var(--bg-sheet-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cosmic-photo-sheet-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  flex: none;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cosmic-photo-sheet-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-serif-title);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.cosmic-photo-sheet-spacer {
+  flex: none;
+  width: 32px;
+}
+
+.cosmic-photo-sheet-wait {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.cosmic-photo-sheet-frame {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  border: 0;
+  background: var(--bg-sheet);
+  opacity: 0;
+}
+
+.cosmic-photo-sheet-frame.is-loaded {
+  opacity: 1;
+}

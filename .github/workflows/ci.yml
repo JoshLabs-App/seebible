@@ -1,0 +1,34 @@
+# CI for the open-source snapshot.
+# Content data is excluded from this repo, so CI builds/checks code only
+# (empty structure / example data where a build needs input).
+# Security: no secrets are used or needed; fork PRs get no secrets;
+# pull_request_target is intentionally NOT used.
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - name: Install
+        run: npm ci --ignore-scripts
+      - name: Syntax check all TypeScript sources
+        # The private data layer (src/data datasets, public/data packs, large
+        # assets) is excluded, so a full typecheck/build cannot run here;
+        # CI verifies every included source file parses/transpiles.
+        run: node .github/scripts/syntax-check.mjs
+      - name: Python syntax check (asset/data scripts)
+        run: python3 -m compileall -q scripts

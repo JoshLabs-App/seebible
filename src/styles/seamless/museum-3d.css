@@ -1,0 +1,70 @@
+/* 展品「3D 转着看」全屏查看层（O-64），颜色只用令牌 */
+.museum-3d-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: grid;
+  place-items: center;
+  padding: max(16px, var(--safe-top)) max(16px, var(--safe-right)) max(16px, var(--safe-bottom)) max(16px, var(--safe-left));
+  background: var(--bg-scrim);
+}
+.museum-3d-layer figure {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  box-sizing: border-box;
+  width: min(880px, 100%);
+  margin: 0;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  background: var(--bg-sheet);
+  box-shadow: var(--shadow-sheet);
+  color: var(--text-primary);
+}
+.museum-3d-stage {
+  width: 100%;
+  height: min(70cqh, 560px);
+  border-radius: var(--radius-xs);
+  background: var(--bg-canvas);
+  touch-action: none;
+}
+.museum-3d-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.museum-3d-status {
+  position: absolute;
+  inset: 10px 10px auto;
+  height: min(70cqh, 560px);
+  display: grid;
+  place-items: center;
+  color: var(--text-secondary);
+  font-size: 13px;
+  pointer-events: none;
+}
+.museum-3d-layer figcaption {
+  display: grid;
+  gap: 2px;
+  font-size: 13px;
+}
+.museum-3d-layer figcaption span {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+.museum-3d-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+}

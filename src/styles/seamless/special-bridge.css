@@ -1,0 +1,107 @@
+/* ============================================================================
+ * 真实 3D 圣地大地图 <-> 特别章 3D 奇观舞台 桥接浮层样式（100% 复用 tokens.css 令牌）
+ * ============================================================================ */
+
+.sp-map-entry-pill {
+  position: fixed;
+  left: 50%;
+  top: calc(max(14px, var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top)) + 104px);
+  transform: translateX(-50%);
+  z-index: 25;
+  max-width: calc(100cqw - 24px);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-accent);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-hud);
+  font-family: var(--font-sans-body);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.sp-map-entry-pill:hover {
+  transform: translateX(-50%) translateY(-1px);
+  box-shadow: var(--shadow-tabbar-pill);
+}
+
+.sp-map-entry-pill:active {
+  transform: translateX(-50%) scale(0.98);
+}
+
+.sp-map-entry-icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--accent-ochre);
+  flex-shrink: 0;
+}
+
+.sp-map-entry-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sp-map-entry-tag {
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.sp-flyin-toast {
+  position: fixed;
+  top: calc(max(14px, var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top)) + 54px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 58;
+  max-width: calc(100cqw - 28px);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--cosmic-hud-shadow);
+  font-family: var(--font-sans-body);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.sp-flyin-skip {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.sp-portal-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: var(--cosmic-void);
+  animation: spPortalFadeIn 0.34s ease forwards;
+}
+
+@keyframes spPortalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

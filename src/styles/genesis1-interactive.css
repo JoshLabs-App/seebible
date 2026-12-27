@@ -1,0 +1,506 @@
+/* ============================================================================
+ * 《创世记》第 1 章 · 三维互动圣殿 HUD、创世手势光环、昼夜日晷与独立舞台样式
+ * 100% 使用 tokens.css 设计令牌，零硬编码色值，零 backdrop-filter，零系统 Emoji
+ * ============================================================================ */
+
+.gen1-stage-host {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  background: var(--cosmic-abyss);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.65s ease;
+  overflow: hidden;
+}
+
+.gen1-stage-host.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+.gen1-canvas-mount {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+
+.gen1-canvas-mount:active {
+  cursor: grabbing;
+}
+
+/* ── Florence 风格直觉创世触控引导光环 ── */
+.gen1-gesture-invite {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  max-width: min(320px, calc(100cqw - 32px));
+  text-align: center;
+  pointer-events: none;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.gen1-gesture-invite.is-done {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, -56%) scale(0.92);
+}
+
+.gen1-gesture-invite.is-done .gen1-gesture-ring-btn {
+  pointer-events: none;
+}
+
+.gen1-gesture-ring-btn {
+  pointer-events: auto;
+  position: relative;
+  width: 78px;
+  height: 78px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-gold);
+  box-shadow: var(--cosmic-hud-shadow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.22s ease;
+}
+
+.gen1-gesture-ring-btn:active {
+  transform: scale(0.94);
+}
+
+.gen1-gesture-ring-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.gen1-gesture-ring-track {
+  fill: none;
+  stroke: var(--cosmic-hud-border);
+  stroke-width: 2.5;
+}
+
+.gen1-gesture-ring-fill {
+  fill: none;
+  stroke: var(--cosmic-hud-gold);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.12s linear;
+}
+
+.gen1-gesture-hebrew {
+  font-family: var(--font-hebrew);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--cosmic-hud-gold);
+  text-shadow: var(--cosmic-starfield-text-shadow);
+}
+
+.gen1-gesture-verb {
+  font-family: var(--font-serif-title);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--cosmic-hud-text);
+  text-shadow: var(--cosmic-starfield-text-shadow);
+}
+
+.gen1-gesture-hint {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--cosmic-hud-muted);
+  background: var(--cosmic-hud-bg);
+  border: 1px solid var(--cosmic-hud-border);
+  border-radius: var(--radius-md);
+  padding: 6px 12px;
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+/* ── 悬浮微控条（机位切换 + 24h 日月节令拨盘 + 重演创造） ── */
+.gen1-floating-controls {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: calc(var(--floating-tabbar-clearance) + 140px);
+  z-index: 7;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.gen1-floating-controls.is-standalone {
+  bottom: calc(max(12px, var(--native-safe-bottom, var(--safe-bottom))) + 136px);
+}
+
+.gen1-vista-row {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0;
+}
+
+.gen1-vista-row::-webkit-scrollbar {
+  display: none;
+}
+
+.gen1-chip-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-text);
+  font-family: var(--font-sans-body);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: var(--cosmic-hud-shadow);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.gen1-chip-btn.is-active {
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-hud-gold);
+  background: var(--cosmic-hud-surface);
+}
+
+.gen1-celestial-dial {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: min(366px, 100%);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.gen1-dial-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--cosmic-hud-gold);
+  white-space: nowrap;
+}
+
+.gen1-dial-slider {
+  width: 108px;
+  accent-color: var(--cosmic-route-gold);
+  cursor: pointer;
+}
+
+.gen1-dial-presets {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.gen1-dial-mini {
+  height: 22px;
+  padding: 0 7px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-muted);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gen1-dial-mini.is-active {
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+/* ── 独立全屏创世圣殿外壳（/creation 与 ?sandbox=creation） ── */
+.gen1-standalone-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 78;
+  background: var(--cosmic-abyss);
+  color: var(--cosmic-hud-text);
+  font-family: var(--font-sans-body);
+  overflow: hidden;
+}
+
+.gen1-standalone-header {
+  position: absolute;
+  top: max(12px, var(--native-safe-top, 0px), var(--safe-top));
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  z-index: 12;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.gen1-standalone-toprow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* 独立沙盒模式下自包含的 CreationStepRail 触控交互与深空胶囊样式 */
+.gen1-standalone-header .creation-step-hud {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  pointer-events: none;
+}
+
+.gen1-standalone-header .creation-step-rail {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 1px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.gen1-standalone-header .creation-step-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.gen1-standalone-header .creation-step-pill {
+  pointer-events: auto;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 29px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.gen1-standalone-header .creation-step-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cosmic-hud-muted);
+  opacity: 0.55;
+  flex-shrink: 0;
+}
+
+.gen1-standalone-header .creation-step-pill.is-passed .creation-step-dot {
+  background: var(--cosmic-hud-cyan);
+  opacity: 0.95;
+}
+
+.gen1-standalone-header .creation-step-pill.is-active {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-hud-gold);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.gen1-standalone-header .creation-step-pill.is-active .creation-step-dot {
+  background: var(--cosmic-hud-gold);
+  opacity: 1;
+}
+
+.gen1-standalone-header .creation-scale-plaque {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 23px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-starfield-bar-bg);
+  color: var(--cosmic-hud-gold);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.gen1-top-cluster {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.gen1-icon-circle {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--cosmic-hud-shadow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.gen1-icon-circle.is-gold {
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.gen1-title-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  box-shadow: var(--cosmic-hud-shadow);
+  min-width: 0;
+}
+
+.gen1-title-main {
+  font-family: var(--font-serif-title);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--cosmic-hud-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gen1-title-sub {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--cosmic-hud-gold);
+  white-space: nowrap;
+}
+
+/* ── 独立全屏视图中复用 StagePlayBar 顶部经文字幕与贴底播放坞定位 ── */
+.gen1-standalone-shell .stage-caption-top-mist {
+  height: calc(max(12px, var(--native-safe-top, 0px), var(--safe-top)) + 232px);
+}
+
+.gen1-standalone-shell .stage-caption-top-wrap {
+  top: calc(max(12px, var(--native-safe-top, 0px), var(--safe-top)) + 116px);
+}
+
+.gen1-standalone-shell .stage-play {
+  bottom: max(10px, var(--native-safe-bottom, var(--safe-bottom)));
+  max-height: calc(100cqh - max(12px, var(--native-safe-top, 0px), var(--safe-top)) - 112px);
+}
+
+.gen1-sheet-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-bottom: var(--space-5);
+}
+
+.gen1-note-card {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gen1-note-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent-ochre);
+}
+
+.gen1-note-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.gen1-note-text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.gen1-verse-list-item {
+  width: 100%;
+  text-align: left;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 13.5px;
+  line-height: 1.55;
+  cursor: pointer;
+}
+
+.gen1-verse-list-item.is-current {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre-soft);
+}
+
+@container app (max-width: 480px) {
+  .gen1-title-sub {
+    display: none;
+  }
+  .gen1-dial-slider {
+    width: 78px;
+  }
+  .gen1-floating-controls {
+    bottom: calc(var(--floating-tabbar-clearance) + 140px);
+  }
+  .gen1-floating-controls.is-standalone {
+    bottom: calc(max(10px, var(--native-safe-bottom, var(--safe-bottom))) + 136px);
+  }
+}

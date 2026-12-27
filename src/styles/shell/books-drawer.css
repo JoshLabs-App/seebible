@@ -1,0 +1,55 @@
+/* 全圣经 66 卷双轨书卷目录分组头与时代色点样式（抽屉壳体与列表行由 IosSheet 统一提供） */
+.books-stage-jump {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.books-stage-jump-year {
+  margin-left: auto;
+  font-weight: 500;
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
+.books-stage-jump .era-mini-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.books-stage-jump .era-mini-dot.tone-primeval {
+  background: var(--world-route-primeval);
+}
+
+.books-stage-jump .era-mini-dot.tone-abraham {
+  background: var(--world-route-abraham);
+}
+
+.books-stage-jump .era-mini-dot.tone-jacob {
+  background: var(--world-route-jacob);
+}
+
+.books-stage-jump .era-mini-dot.tone-esau {
+  background: var(--world-route-esau);
+}
+
+.books-stage-jump .era-mini-dot.tone-joseph {
+  background: var(--world-route-joseph);
+}
+
+@container app (max-width: 760px) {
+  .book-note-nav {
+    margin-left: 0;
+  }
+}

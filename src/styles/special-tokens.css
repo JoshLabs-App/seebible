@@ -1,0 +1,182 @@
+/* 特别章（Epic Chapters）按需子令牌源：八套圣经电影情绪色板 + 自审查覆层令牌（仅随 SpecialChapterView 懒加载） */
+:root {
+  --sp-mood-primeval-dawn-sky-top: #0c1424;
+  --sp-mood-primeval-dawn-sky-horizon: #c98349;
+  --sp-mood-primeval-dawn-fog: #6f5242;
+  --sp-mood-primeval-dawn-sun: #ffe2ad;
+  --sp-mood-primeval-dawn-hemi-sky: #9eb7d9;
+  --sp-mood-primeval-dawn-hemi-ground: #453326;
+  --sp-mood-primeval-dawn-water-deep: #14364a;
+  --sp-mood-primeval-dawn-water-shallow: #2e6779;
+  --sp-mood-primeval-dawn-foam: #e3eceb;
+  --sp-mood-primeval-dawn-rock: #73573f;
+  --sp-mood-primeval-dawn-accent: #e8a75c;
+
+  --sp-mood-eden-morning-sky-top: #7ba3b8;
+  --sp-mood-eden-morning-sky-horizon: #efe3cb;
+  --sp-mood-eden-morning-fog: #e3d6bc;
+  --sp-mood-eden-morning-sun: #fff2d1;
+  --sp-mood-eden-morning-hemi-sky: #e7f0f2;
+  --sp-mood-eden-morning-hemi-ground: #61543d;
+  --sp-mood-eden-morning-water-deep: #245f6e;
+  --sp-mood-eden-morning-water-shallow: #478e96;
+  --sp-mood-eden-morning-foam: #edf4ef;
+  --sp-mood-eden-morning-rock: #8c7050;
+  --sp-mood-eden-morning-accent: #689456;
+
+  --sp-mood-deluge-slate-sky-top: #1d2733;
+  --sp-mood-deluge-slate-sky-horizon: #4d5d6b;
+  --sp-mood-deluge-slate-fog: #43525e;
+  --sp-mood-deluge-slate-sun: #b4c2cc;
+  --sp-mood-deluge-slate-hemi-sky: #798b9c;
+  --sp-mood-deluge-slate-hemi-ground: #2f3336;
+  --sp-mood-deluge-slate-water-deep: #152b38;
+  --sp-mood-deluge-slate-water-shallow: #294c5b;
+  --sp-mood-deluge-slate-foam: #cad7de;
+  --sp-mood-deluge-slate-rock: #57524b;
+  --sp-mood-deluge-slate-accent: #7da2b8;
+
+  --sp-mood-exodus-amber-night-sky-top: #0c1629;
+  --sp-mood-exodus-amber-night-sky-horizon: #4d3c36;
+  --sp-mood-exodus-amber-night-fog: #252f3d;
+  --sp-mood-exodus-amber-night-sun: #f2aa63;
+  --sp-mood-exodus-amber-night-hemi-sky: #6f86a8;
+  --sp-mood-exodus-amber-night-hemi-ground: #453022;
+  --sp-mood-exodus-amber-night-water-deep: #0c4866;
+  --sp-mood-exodus-amber-night-water-shallow: #2c96b2;
+  --sp-mood-exodus-amber-night-foam: #e6f7fa;
+  --sp-mood-exodus-amber-night-rock: #9e6e48;
+  --sp-mood-exodus-amber-night-accent: #f09b4a;
+
+  --sp-mood-wilderness-ochre-sky-top: #9cb3c2;
+  --sp-mood-wilderness-ochre-sky-horizon: #ecd9bc;
+  --sp-mood-wilderness-ochre-fog: #dfd0b6;
+  --sp-mood-wilderness-ochre-sun: #fff0cf;
+  --sp-mood-wilderness-ochre-hemi-sky: #f5ebd8;
+  --sp-mood-wilderness-ochre-hemi-ground: #7d5b3d;
+  --sp-mood-wilderness-ochre-water-deep: #1f4f61;
+  --sp-mood-wilderness-ochre-water-shallow: #3b7b8a;
+  --sp-mood-wilderness-ochre-foam: #e4ebe8;
+  --sp-mood-wilderness-ochre-rock: #b07f4f;
+  --sp-mood-wilderness-ochre-accent: #c97834;
+
+  --sp-mood-carmel-ember-sky-top: #261b24;
+  --sp-mood-carmel-ember-sky-horizon: #a85532;
+  --sp-mood-carmel-ember-fog: #613a31;
+  --sp-mood-carmel-ember-sun: #ffb76b;
+  --sp-mood-carmel-ember-hemi-sky: #9c6a5e;
+  --sp-mood-carmel-ember-hemi-ground: #3d2820;
+  --sp-mood-carmel-ember-water-deep: #1c3547;
+  --sp-mood-carmel-ember-water-shallow: #365c6b;
+  --sp-mood-carmel-ember-foam: #dfd9d2;
+  --sp-mood-carmel-ember-rock: #7a5846;
+  --sp-mood-carmel-ember-accent: #e86f33;
+
+  --sp-mood-galilee-mist-sky-top: #283b4d;
+  --sp-mood-galilee-mist-sky-horizon: #899eab;
+  --sp-mood-galilee-mist-fog: #6f828f;
+  --sp-mood-galilee-mist-sun: #f0dfbe;
+  --sp-mood-galilee-mist-hemi-sky: #9eb3c2;
+  --sp-mood-galilee-mist-hemi-ground: #363d3b;
+  --sp-mood-galilee-mist-water-deep: #163747;
+  --sp-mood-galilee-mist-water-shallow: #2d6270;
+  --sp-mood-galilee-mist-foam: #dbe7eb;
+  --sp-mood-galilee-mist-rock: #5b5850;
+  --sp-mood-galilee-mist-accent: #6ea3b5;
+
+  --sp-mood-patmos-gold-sky-top: #1d2642;
+  --sp-mood-patmos-gold-sky-horizon: #deb06f;
+  --sp-mood-patmos-gold-fog: #8e7459;
+  --sp-mood-patmos-gold-sun: #fff1cc;
+  --sp-mood-patmos-gold-hemi-sky: #d6c5a3;
+  --sp-mood-patmos-gold-hemi-ground: #47392b;
+  --sp-mood-patmos-gold-water-deep: #1a3d52;
+  --sp-mood-patmos-gold-water-shallow: #347082;
+  --sp-mood-patmos-gold-foam: #f0eadc;
+  --sp-mood-patmos-gold-rock: #705c49;
+  --sp-mood-patmos-gold-accent: #eab95e;
+
+  --sp-rainbow-1: #c44b45;
+  --sp-rainbow-2: #d6853c;
+  --sp-rainbow-3: #d9ba4c;
+  --sp-rainbow-4: #569959;
+  --sp-rainbow-5: #40859c;
+  --sp-rainbow-6: #5262a6;
+
+  --sp-audit-pass: #358a58;
+  --sp-audit-warn: #cc842b;
+  --sp-audit-fail: #c94438;
+  --sp-audit-safe: #57c2d6;
+  --sp-audit-bg: rgba(15, 20, 30, 0.88);
+  --sp-audit-border: rgba(242, 232, 212, 0.22);
+  /* 章节场景大画面（过红海等）：舞台底色、光影层、标签与说明条 */
+  --tb-stage-bg: #0b0c10;
+  --tb-fx-night: rgba(8, 14, 30, 0.82);
+  --tb-fx-dusk: rgba(96, 52, 34, 0.55);
+  --tb-fx-dark: rgba(4, 6, 12, 0.9);
+  --tb-fx-glow: rgba(255, 196, 120, 0.55);
+  --tb-fx-dust: rgba(176, 158, 128, 0.7);
+  --tb-chip-bg: rgba(16, 18, 24, 0.74);
+  --tb-chip-border: rgba(245, 236, 214, 0.2);
+  --tb-chip-text: #f5ecd6;
+  --tb-chip-muted: rgba(245, 236, 214, 0.74);
+  --tb-chip-accent: #e8b86a;
+  --tb-label-bg: rgba(18, 20, 26, 0.72);
+  --tb-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+
+  /* 章节场景时刻光照（D-501）：time.light=true 的章挂场景时，地图山影、天空、调色罩、立牌色调换成经文时刻 */
+  --scene-sun-dawn-hill-shadow: #3d2f45;
+  --scene-sun-dawn-hill-highlight: #ffd2a6;
+  --scene-sun-dawn-sky-top: #b4bfd6;
+  --scene-sun-dawn-sky-horizon: #f6c9a2;
+  --scene-sun-dawn-fog: #ecd0b8;
+  --scene-sun-dawn-grade-far: #cfcbe0;
+  --scene-sun-dawn-grade-near: #f7dcc6;
+  --scene-sun-dawn-tint: #f4dccb;
+  --scene-sun-dusk-hill-shadow: #3b2631;
+  --scene-sun-dusk-hill-highlight: #ffb985;
+  --scene-sun-dusk-sky-top: #9a97b8;
+  --scene-sun-dusk-sky-horizon: #f0a676;
+  --scene-sun-dusk-fog: #ddae8e;
+  --scene-sun-dusk-grade-far: #d6c2d2;
+  --scene-sun-dusk-grade-near: #f6cfae;
+  --scene-sun-dusk-tint: #f3cfb2;
+  --scene-sun-night-hill-shadow: #141a2c;
+  --scene-sun-night-hill-highlight: #8fa2c6;
+  --scene-sun-night-sky-top: #1c2539;
+  --scene-sun-night-sky-horizon: #3b4868;
+  --scene-sun-night-fog: #2f3952;
+  --scene-sun-night-grade-far: #7d8ab0;
+  --scene-sun-night-grade-near: #9ba7c6;
+  --scene-sun-night-tint: #a3b2d2;
+}
+
+[data-theme='dark'] {
+  --sp-audit-pass: #5cd48c;
+  --sp-audit-warn: #f0ad4e;
+  --sp-audit-fail: #f0675b;
+  --sp-audit-safe: #6ee0f5;
+  --sp-audit-bg: rgba(10, 14, 22, 0.90);
+  --sp-audit-border: rgba(243, 236, 225, 0.24);
+  --scene-sun-dawn-hill-shadow: #1c1622;
+  --scene-sun-dawn-hill-highlight: #c99470;
+  --scene-sun-dawn-sky-top: #2b3349;
+  --scene-sun-dawn-sky-horizon: #7c5442;
+  --scene-sun-dawn-fog: #3f312d;
+  --scene-sun-dawn-grade-far: #ddd6e6;
+  --scene-sun-dawn-grade-near: #f6e3d4;
+  --scene-sun-dusk-hill-shadow: #1e1419;
+  --scene-sun-dusk-hill-highlight: #c4805a;
+  --scene-sun-dusk-sky-top: #2a2a40;
+  --scene-sun-dusk-sky-horizon: #7a4a36;
+  --scene-sun-dusk-fog: #3d2c26;
+  --scene-sun-dusk-grade-far: #e0d2de;
+  --scene-sun-dusk-grade-near: #f6dcc6;
+  --scene-sun-night-hill-shadow: #0b0e18;
+  --scene-sun-night-hill-highlight: #56688c;
+  --scene-sun-night-sky-top: #0e1422;
+  --scene-sun-night-sky-horizon: #222c44;
+  --scene-sun-night-fog: #1b2234;
+  --scene-sun-night-grade-far: #9aa6c4;
+  --scene-sun-night-grade-near: #b4bdd4;
+}

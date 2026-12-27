@@ -1,0 +1,22 @@
+/** 宇宙之旅界面上的字（中英成对，界面用 pickLocaleText 取） */
+export const JOURNEY_STRINGS = {
+  pause: { zh: '暂停', en: 'Pause' },
+  resume: { zh: '继续', en: 'Continue' },
+  skip: { zh: '跳到下一站', en: 'Skip to the next stop' },
+  replay: { zh: '重看', en: 'Replay' },
+  replayAgain: { zh: '再看一次', en: 'Watch again' },
+  backToEarth: { zh: '回到地球', en: 'Back to Earth' },
+  soundOn: { zh: '打开声音', en: 'Turn sound on' },
+  soundOff: { zh: '关闭声音', en: 'Turn sound off' },
+  details: { zh: '展开资料与工具（飞行先停住）', en: 'Show details and tools (the flight holds)' },
+  fromEarth: { zh: '距地球', en: 'From Earth' },
+  lightTime: { zh: '光行', en: 'light takes' },
+  speed: { zh: '速度', en: 'Speed' },
+  ahead: { zh: '前方', en: 'Ahead' },
+  remain: { zh: '还有', en: '' },
+  speedNote: { zh: '飞行速度是示意：真实的飞船远远达不到，只为让人感到距离', en: 'The speed shown is illustrative. No real spacecraft comes close' },
+  skyNote: { zh: '背景星空：NASA 星图', en: 'Background sky: NASA star map' },
+  skyNoteTail: { zh: '按星表实测位置与亮度绘制，不是照片', en: 'plotted from measured catalog positions and brightness, not a photograph' },
+  region: { zh: '宇宙之旅', en: 'Cosmic journey' },
+  controls: { zh: '旅程控制', en: 'Journey controls' },
+} as const;

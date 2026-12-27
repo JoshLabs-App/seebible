@@ -1,0 +1,27 @@
+/* 圣经目录十段分类色，由 01AskBible `npm run shared:sync` 生成（D-392），不要手改 */
+:root {
+  --bcat-accent: var(--bcat-canon-torah);
+  --bcat-canon-torah: #C0504D;
+  --bcat-canon-history: #B47A0C;
+  --bcat-canon-wisdom: #2A8582;
+  --bcat-canon-major-prophets: #4E7D35;
+  --bcat-canon-minor-prophets: #3D6EA6;
+  --bcat-canon-gospels: #7B4FA0;
+  --bcat-canon-church-history: #D0651C;
+  --bcat-canon-pauline: #8C5A2E;
+  --bcat-canon-general-epistles: #B04A82;
+  --bcat-canon-apocalyptic: #45458F;
+}
+
+[data-theme="dark"] {
+  --bcat-canon-torah: color-mix(in srgb, #C0504D 55%, white);
+  --bcat-canon-history: color-mix(in srgb, #B47A0C 55%, white);
+  --bcat-canon-wisdom: color-mix(in srgb, #2A8582 55%, white);
+  --bcat-canon-major-prophets: color-mix(in srgb, #4E7D35 55%, white);
+  --bcat-canon-minor-prophets: color-mix(in srgb, #3D6EA6 55%, white);
+  --bcat-canon-gospels: color-mix(in srgb, #7B4FA0 55%, white);
+  --bcat-canon-church-history: color-mix(in srgb, #D0651C 55%, white);
+  --bcat-canon-pauline: color-mix(in srgb, #8C5A2E 55%, white);
+  --bcat-canon-general-epistles: color-mix(in srgb, #B04A82 55%, white);
+  --bcat-canon-apocalyptic: color-mix(in srgb, #45458F 55%, white);
+}

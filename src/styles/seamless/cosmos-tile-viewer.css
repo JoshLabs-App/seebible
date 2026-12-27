@@ -1,0 +1,67 @@
+/* 分块看图器舞台（事项 243 · T5b）：手势全部归舞台，署名在舞台外面 */
+.cosmos-tv-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  background: var(--bg-card-subtle);
+  touch-action: none;
+  overscroll-behavior: contain;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: grab;
+}
+.cosmos-tv-stage:active {
+  cursor: grabbing;
+}
+.cosmos-tv-stage:focus-visible {
+  outline: 2px solid var(--border-accent);
+  outline-offset: -2px;
+}
+.cosmos-tv-ph,
+.cosmos-tv-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cosmos-tv-ph {
+  object-fit: contain;
+}
+.cosmos-tv-hint {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  padding: 3px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-sheet);
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 1.5;
+  pointer-events: none;
+}
+.cosmos-tv-btn {
+  position: absolute;
+  bottom: 8px;
+  min-height: 28px;
+  padding: 3px 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-card);
+  font-size: 12px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.cosmos-tv-btn.is-reset {
+  right: 8px;
+}
+.cosmos-tv-btn.is-detail {
+  left: 8px;
+}
+.cosmos-tv-btn:focus-visible {
+  outline: 2px solid var(--border-accent);
+  outline-offset: 2px;
+}

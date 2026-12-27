@@ -1,0 +1,380 @@
+/* 宇宙之旅界面（事项 216）：经文、尺度小字与四枚控制键。颜色只用令牌。 */
+
+.cosmic-journey {
+  position: absolute;
+  inset: 0;
+  z-index: 46;
+  pointer-events: none;
+  color: var(--cosmic-hud-text);
+}
+
+/* 旅程画面开着：原来的资料界面整组收起（顶部按钮、四角经文、遥测数字、标注、底栏），只留画面、经文、拉杆 */
+html[data-cosmic-journey] .top-hud,
+html[data-cosmic-journey] .app-bottom-tabbar,
+html[data-cosmic-journey] .cosmic-awe-bar,
+html[data-cosmic-journey] .starfield-top-stage,
+html[data-cosmic-journey] .starfield-scripture-layer,
+html[data-cosmic-journey] .cosmic-onboard-hint,
+html[data-cosmic-journey] .infinity-stage-overlay,
+html[data-cosmic-journey] .cosmic-rail-toggle,
+html[data-cosmic-journey] .cosmic-scale-rail,
+html[data-cosmic-journey] [data-journey-hide] {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transition: opacity 0.5s ease, visibility 0s linear 0.5s;
+}
+
+.cosmic-journey-curtain {
+  position: absolute;
+  inset: 0;
+  background: var(--cosmic-abyss);
+  opacity: 0;
+}
+
+/* 经文底下极淡的一层渐变，保证可读，不盖主体 */
+.cosmic-journey-shade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 46%;
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--cosmic-abyss) 72%, transparent) 0%,
+    color-mix(in srgb, var(--cosmic-abyss) 38%, transparent) 46%,
+    transparent 100%
+  );
+}
+
+/* 经文以屏幕正中为轴，尽量宽、尽量不断行；行是 verseLayout.ts 按小句排好的，这里只管不折行。
+   宽度、字号、字距与 verseLayout.ts 的 VERSE_BOX 一一对应。 */
+.cosmic-journey-verse-wrap {
+  position: absolute;
+  left: 50%;
+  bottom: calc(max(var(--safe-bottom), var(--cosmic-shell-lift)) + 118px);
+  width: min(94%, 1180px);
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.cosmic-journey-verse {
+  margin: 0;
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.cosmic-journey-verse.is-leaving {
+  opacity: 0;
+  transform: translate3d(0, -6px, 0);
+}
+
+.cosmic-journey-verse blockquote {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 21px;
+  line-height: 1.86;
+  letter-spacing: 0.14em;
+  font-weight: 400;
+  color: color-mix(in srgb, var(--cosmic-hud-text) 86%, var(--cosmic-hud-gold));
+  text-shadow: 0 1px 14px var(--cosmic-abyss);
+}
+
+.cosmic-journey.is-en .cosmic-journey-verse blockquote {
+  font-size: 18px;
+  line-height: 1.62;
+  letter-spacing: 0.02em;
+  font-style: italic;
+}
+
+.cosmic-journey-line {
+  display: block;
+  white-space: nowrap;
+  opacity: 0;
+  animation: cosmic-journey-line-in 1.5s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+.cosmic-journey-verse figcaption {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  opacity: 0;
+  animation: cosmic-journey-line-in 1.5s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+.cosmic-journey-verse cite {
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: 0.24em;
+  color: color-mix(in srgb, var(--cosmic-hud-gold) 82%, transparent);
+}
+
+.cosmic-journey-scale {
+  font-family: var(--font-sans-body);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: color-mix(in srgb, var(--cosmic-hud-muted) 82%, transparent);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes cosmic-journey-line-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0);
+  }
+}
+
+/* 自动飞行时拉杆胶囊去掉第二行字、淡一些，不抢画面主角；手一按上去就恢复原样 */
+html[data-cosmic-journey] .scale-ruler[data-mode='cosmos'] .scale-ruler-thumb-sub {
+  display: none;
+}
+html[data-cosmic-journey='playing'] .scale-ruler[data-mode='cosmos']:not(.is-dragging):not(.is-engaged) .scale-ruler-thumb {
+  opacity: 0.62;
+}
+
+/* 控制键：拇指够得着的底部正中；自动飞行时过几秒自己变淡 */
+.cosmic-journey-controls,
+.cosmic-journey-end {
+  pointer-events: auto;
+}
+
+/* 仪表读数：经文下面克制的小字；数字等宽，滚动时不左右抖 */
+.cosmic-journey-tele {
+  margin-top: 12px;
+  font-size: 11.5px;
+  line-height: 1.7;
+  letter-spacing: 0.06em;
+  color: var(--cosmic-hud-muted);
+  font-variant-numeric: tabular-nums;
+  text-shadow: var(--cosmic-starfield-text-shadow);
+}
+
+.cosmic-journey-tele p {
+  margin: 0;
+}
+
+.cosmic-journey-tele-main span + span::before {
+  content: '·';
+  margin: 0 0.7em;
+  opacity: 0.6;
+}
+
+.cosmic-journey-tele-ahead {
+  color: var(--cosmic-hud-gold);
+  opacity: 0.86;
+}
+
+/* 天体名称（两种模式同一个组件）：没开「资料」时只是一个小点加名字，不要底框 */
+.cosmic-anchor-pin.is-compact.is-plain {
+  background: transparent;
+  border-color: transparent;
+  padding: 2px 4px;
+  transition: opacity 0.4s ease;
+}
+
+/* 手动模式（没在自动飞行、「资料」没打开）：同一套经文排版，落在底栏上方 */
+.cosmic-journey.is-still .cosmic-journey-verse-wrap {
+  bottom: calc(max(var(--floating-tabbar-clearance), var(--cosmic-shell-lift)) + 26px);
+}
+
+.cosmic-journey.is-still .cosmic-journey-shade {
+  height: 42%;
+}
+
+.cosmic-journey-controls {
+  position: absolute;
+  left: 50%;
+  bottom: calc(max(var(--safe-bottom), var(--cosmic-shell-lift)) + 26px);
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  opacity: 0.32;
+  transition: opacity 0.6s ease;
+}
+
+.cosmic-journey.is-awake .cosmic-journey-controls,
+.cosmic-journey-controls:focus-within {
+  opacity: 1;
+}
+
+.cosmic-journey-buttons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  pointer-events: auto;
+}
+
+.cosmic-journey-btn {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-pill);
+  border: 1px solid color-mix(in srgb, var(--cosmic-hud-text) 22%, transparent);
+  background: color-mix(in srgb, var(--cosmic-abyss) 62%, transparent);
+  color: color-mix(in srgb, var(--cosmic-hud-text) 82%, transparent);
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.cosmic-journey-btn.is-main {
+  width: 48px;
+  height: 48px;
+  border-color: color-mix(in srgb, var(--cosmic-hud-gold) 60%, transparent);
+  color: var(--cosmic-hud-gold);
+}
+
+.cosmic-journey-btn:hover,
+.cosmic-journey-btn:focus-visible {
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-hud-text);
+  outline: none;
+}
+
+.cosmic-journey-btn:active {
+  transform: scale(0.94);
+}
+
+.cosmic-journey-progress {
+  width: 132px;
+  height: 1px;
+  background: color-mix(in srgb, var(--cosmic-hud-text) 16%, transparent);
+  overflow: hidden;
+}
+
+.cosmic-journey-progress span {
+  display: block;
+  height: 100%;
+  background: color-mix(in srgb, var(--cosmic-hud-gold) 80%, transparent);
+  transform-origin: left center;
+}
+
+.cosmic-journey-hint {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--cosmic-hud-muted);
+}
+
+.cosmic-journey-end {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(max(var(--safe-bottom), var(--cosmic-shell-lift)) + 40px);
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  animation: cosmic-journey-line-in 1.8s ease 1.4s both;
+}
+
+.cosmic-journey-pill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid color-mix(in srgb, var(--cosmic-hud-gold) 46%, transparent);
+  background: color-mix(in srgb, var(--cosmic-abyss) 66%, transparent);
+  color: color-mix(in srgb, var(--cosmic-hud-text) 90%, transparent);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.cosmic-journey-pill:hover,
+.cosmic-journey-pill:focus-visible {
+  border-color: var(--cosmic-hud-gold);
+  outline: none;
+}
+
+@container app (max-width: 520px) {
+  /* 手机：经文仍以屏幕正中为轴；两边各留 34px，右边拉杆的细线离字至少 8px */
+  .cosmic-journey-verse-wrap {
+    bottom: calc(max(var(--safe-bottom), var(--cosmic-shell-lift)) + 112px);
+    width: calc(100% - 68px);
+  }
+  /* 经文在场时收起拉杆最底一档常显的名字（按住拉杆仍会列出全部档位），经文才能居中不被压 */
+  html[data-cosmic-verse] .scale-ruler:not(.is-engaged) .scale-ruler-stop.is-pinned .scale-ruler-stop-label {
+    opacity: 0;
+    pointer-events: none;
+  }
+  /* 英文小句长，窄屏放不下一行时允许在词间折行，不许溢出 */
+  .cosmic-journey.is-en .cosmic-journey-line {
+    white-space: normal;
+    text-wrap: balance;
+  }
+  .cosmic-journey.is-still .cosmic-journey-verse-wrap {
+    bottom: calc(max(var(--floating-tabbar-clearance), var(--cosmic-shell-lift)) + 18px);
+  }
+  .cosmic-journey-verse blockquote {
+    font-size: 16px;
+    line-height: 1.82;
+    letter-spacing: 0.06em;
+  }
+  .cosmic-journey.is-en .cosmic-journey-verse blockquote {
+    font-size: 15px;
+  }
+  /* 小字收紧字距，最长的一行（八大行星那行）不折行 */
+  .cosmic-journey-scale {
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+  }
+  /* 手机：仪表分三行（距离与光行、速度、前方），每行都放得下 */
+  .cosmic-journey-tele {
+    margin-top: 10px;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+  }
+  .cosmic-journey-tele-main .cosmic-journey-tele-speed {
+    display: block;
+  }
+  .cosmic-journey-tele-main .cosmic-journey-tele-speed::before {
+    content: none;
+  }
+  .cosmic-journey-btn {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmic-journey-line,
+  .cosmic-journey-verse figcaption,
+  .cosmic-journey-end {
+    animation-duration: 0.01s;
+    animation-delay: 0s !important;
+  }
+}
+
+/* 小标签（CosmosKindTag）挨着读数与天体名行：标签后的第一段不再加「·」 */
+.cosmic-journey-tele-main .cosmos-kind-tag {
+  margin-right: 0.8em;
+}
+
+.cosmic-journey-tele-main .cosmos-kind-tag + span::before {
+  content: none;
+}
+
+.cosmic-journey-verse figcaption .cosmos-kind-tag {
+  margin-left: 0.8em;
+}
+
+/* 飞行星线（T9）：一块铺满画面的画布，在 3D 画面之上、经文与读数之下，不挡操作 */
+.cosmic-journey-warp {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}

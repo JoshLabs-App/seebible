@@ -1,0 +1,13 @@
+/* 寻到 App 里的整页博物馆（D-526）：底部让开外壳的播放条与主图标栏，高度由外壳实测传入 */
+[data-museum-embed] {
+  --floating-tabbar-clearance: var(--embed-bottom-offset, 0px);
+}
+[data-museum-embed] .museum-modal-scroll,
+[data-museum-embed] .museum-wall-scroll {
+  padding-bottom: calc(var(--embed-bottom-offset, 0px) + 20px);
+}
+
+/* 被太空段实拍卡的外框嵌着（?bare=1，T6）：顶栏由外框管，这里不再出第二条 */
+[data-museum-embed][data-museum-bare] .museum-modal-topbar {
+  display: none;
+}

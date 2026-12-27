@@ -1,0 +1,616 @@
+import type { ArchaeologicalCertainty, SceneId } from '../cartridges/types';
+
+export type ScaleCategory = 'reference' | 'biblical' | 'civilization';
+
+export type ScaleSilhouetteKind =
+  | 'human'
+  | 'boat'
+  | 'house'
+  | 'tabernacle'
+  | 'temple'
+  | 'parthenon'
+  | 'ark'
+  | 'colosseum'
+  | 'pyramid';
+
+export interface ScaleComparisonItem {
+  id: string;
+  name: string;
+  subtitle: string;
+  category: ScaleCategory;
+  /** 真实长度/跨度（米） */
+  lengthM: number;
+  /** 真实宽度/纵深（米） */
+  widthM: number;
+  /** 真实高度（米） */
+  heightM: number;
+  /** 圣经肘制换算（按古近东通用约 0.457 m / 肘） */
+  cubitNote: string;
+  era: string;
+  scripture: string;
+  certainty: ArchaeologicalCertainty;
+  summary: string;
+  architecturalNote: string;
+  spriteUrl: string;
+  silhouetteKind: ScaleSilhouetteKind;
+  sceneId?: SceneId;
+}
+
+export interface CutawayHotspot {
+  id: string;
+  label: string;
+  /** SVG viewBox (800 x 380) 中的定位热点坐标 */
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  /** 标注中心点 */
+  pinX: number;
+  pinY: number;
+  dimensions: string;
+  scripture: string;
+  verseText: string;
+  theology: string;
+  archaeology: string;
+  certainty: ArchaeologicalCertainty;
+}
+
+export type CutawayBuildingId =
+  | 'tabernacle'
+  | 'noah_ark'
+  | 'solomon_vs_herod'
+  | 'capernaum_synagogue';
+
+export interface ArchitectureCutawaySpec {
+  id: CutawayBuildingId;
+  name: string;
+  era: string;
+  dimensionsSummary: string;
+  scripture: string;
+  certainty: ArchaeologicalCertainty;
+  overview: string;
+  viewModeLabel: string;
+  sceneId?: SceneId;
+  hotspots: CutawayHotspot[];
+}
+
+export const SCALE_COMPARISON_ITEMS: ScaleComparisonItem[] = [
+  {
+    id: 'scale_human',
+    name: '古代人类身高基准',
+    subtitle: '古近东与地中海成人平均身高',
+    category: 'reference',
+    lengthM: 0.6,
+    widthM: 0.45,
+    heightM: 1.75,
+    cubitNote: '约 3.8 肘高（1 肘约等于手肘至中指尖 0.457 米）',
+    era: '全圣经各时代',
+    scripture: '创 1:27 · 撒上 16:7',
+    certainty: 'certain',
+    summary: '以人体 1.75 米作为所有圣经建筑与古代奇观的同地平线绝对尺度参照。',
+    architecturalNote: '古希伯来度量衡「肘」（Ammah）即源自前臂长度，所有会幕、方舟与圣殿皆以人体为母尺。',
+    spriteUrl: '/sprites/patriarch.webp',
+    silhouetteKind: 'human',
+  },
+  {
+    id: 'scale_galilee_boat',
+    name: '加利利一世纪渔船',
+    subtitle: '基尼撒勒湖岸出土实测原船',
+    category: 'biblical',
+    lengthM: 8.2,
+    widthM: 2.3,
+    heightM: 1.3,
+    cubitNote: '约 17.9 × 5.0 × 2.8 肘',
+    era: '主后 1 世纪（福音书时期）',
+    scripture: '可 4:35-41 · 路 5:1-11',
+    certainty: 'certain',
+    summary: '1986 年干旱退水后于加利利湖西北岸淤泥中出土，可载十余名渔夫与渔网。',
+    architecturalNote: '雪松木与橡木榫卯拼接，船尾有小甲板，印证耶稣与门徒渡海遇风浪时的真实狭窄空间。',
+    spriteUrl: '/sprites/scenes/galilee_boat.webp',
+    silhouetteKind: 'boat',
+    sceneId: 'galilee',
+  },
+  {
+    id: 'scale_capernaum_house',
+    name: '迦百农玄武岩渔夫院落',
+    subtitle: '加利利典型多户合院民居',
+    category: 'biblical',
+    lengthM: 14.0,
+    widthM: 12.0,
+    heightM: 3.6,
+    cubitNote: '约 30.6 × 26.3 × 7.9 肘',
+    era: '主后 1 世纪（彼得岳母家遗址）',
+    scripture: '可 1:29-34 · 可 2:1-12',
+    certainty: 'certain',
+    summary: '以加利利当地黑色火山玄武岩干砌墙体，木梁铺芦苇泥巴平顶，外设石阶直通屋顶。',
+    architecturalNote: '平顶泥屋顶可轻易拆开（可 2:4 拆通房顶缒下瘫子），院落围绕公共露天中庭而建。',
+    spriteUrl: '/sprites/scenes/capernaum_basalt.webp',
+    silhouetteKind: 'house',
+    sceneId: 'galilee',
+  },
+  {
+    id: 'scale_sinai_tabernacle',
+    name: '西奈旷野会幕院落',
+    subtitle: '外院围幕与可拆卸皂荚木圣幕',
+    category: 'biblical',
+    lengthM: 45.7,
+    widthM: 22.8,
+    heightM: 4.6,
+    cubitNote: '外院 100 × 50 肘；圣幕主体 30 × 10 × 10 肘',
+    era: '约公元前 1446 至 1406 年',
+    scripture: '出 25-27 章 · 出 36-40 章',
+    certainty: 'mainstream',
+    summary: '以色列十二支派安营正中央的移动圣所，外院以细麻帷子围合，内部严格分为圣所与至圣所。',
+    architecturalNote: '圣幕仅高 4.6 米（10 肘），体量精巧可由利未人拆卸扛抬，却确立了圣殿三进圣洁梯度的原型。',
+    spriteUrl: '/sprites/world/sinai_tabernacle.webp',
+    silhouetteKind: 'tabernacle',
+    sceneId: 'exodus',
+  },
+  {
+    id: 'scale_solomon_temple',
+    name: '所罗门第一圣殿',
+    subtitle: '耶路撒冷摩利亚山石砌圣殿主体',
+    category: 'biblical',
+    lengthM: 32.0,
+    widthM: 11.5,
+    heightM: 13.7,
+    cubitNote: '内殿长 60 肘 + 廊 10 肘 × 宽 20 肘 × 高 30 肘（含旁屋总宽约 18 m）',
+    era: '约公元前 966 至 959 年',
+    scripture: '王上 6-7 章 · 代下 3-4 章',
+    certainty: 'mainstream',
+    summary: '在会幕平面比例基础上长宽各放大一倍、高度升至三倍的永久性石木圣殿。',
+    architecturalNote: '外墙采本地白石灰岩，内壁全包黎巴嫩香柏木并贴精金，殿前立雅斤、波阿斯两根铜柱。',
+    spriteUrl: '/sprites/world/solomon_temple.webp',
+    silhouetteKind: 'temple',
+    sceneId: 'kingdom',
+  },
+  {
+    id: 'scale_athens_parthenon',
+    name: '雅典帕特农神庙',
+    subtitle: '雅典卫城多立克式大理石神庙',
+    category: 'civilization',
+    lengthM: 69.5,
+    widthM: 30.9,
+    heightM: 13.7,
+    cubitNote: '约 152 × 67.6 × 30 肘（高度与所罗门圣殿主殿相当）',
+    era: '公元前 447 至 432 年（古典希腊）',
+    scripture: '徒 17:16-34（保罗亚略巴古讲道背景）',
+    certainty: 'certain',
+    summary: '保罗抵达雅典时仰望卫城可见的满城偶像代表建筑，长宽远大于所罗门圣殿，但屋脊高度相近。',
+    architecturalNote: '四周 46 根彭特利库斯大理石柱采用微凸视错觉矫正，保罗在此宣告「神不住人手所造的殿」。',
+    spriteUrl: '/sprites/world/athens_parthenon.webp',
+    silhouetteKind: 'parthenon',
+    sceneId: 'athens',
+  },
+  {
+    id: 'scale_noah_ark',
+    name: '挪亚平顶方舟 Tebah',
+    subtitle: '三层歌斐木涂松香长方体木箱',
+    category: 'biblical',
+    lengthM: 137.0,
+    widthM: 22.9,
+    heightM: 13.7,
+    cubitNote: '300 × 50 × 30 肘（长宽比 6:1，总容积约 43,000 立方米）',
+    era: '洪水时期（上古叙事）',
+    scripture: '创 6:14-16',
+    certainty: 'debated',
+    summary: '希伯来原文 Tebah 意为「方箱/柜」，非带船首船舵的帆船，而是专为抗风浪稳性设计的平顶巨箱。',
+    architecturalNote: '长度相当于约 1.3 个标准足球场，高度与所罗门圣殿同为 30 肘（约四层楼），内分上中下三层。',
+    spriteUrl: '/sprites/genesis/noah_ark.webp',
+    silhouetteKind: 'ark',
+    sceneId: 'creation',
+  },
+  {
+    id: 'scale_rome_colosseum',
+    name: '罗马大斗兽场',
+    subtitle: '弗拉维王朝四层拱券圆形剧场',
+    category: 'civilization',
+    lengthM: 189.0,
+    widthM: 156.0,
+    heightM: 48.5,
+    cubitNote: '约 413 × 341 × 106 肘',
+    era: '主后 72 至 80 年（使徒后期）',
+    scripture: '启 13 章 · 早期教会罗马见证背景',
+    certainty: 'certain',
+    summary: '犹太战争掠夺耶路撒冷圣殿财宝与俘虏后兴建，可容纳五至八万观众，体量远超古代巴勒斯坦建筑。',
+    architecturalNote: '石灰华石与罗马火山灰混凝土拱券结构，地下两层机关通道（Hypogeum）支撑帝国奇观演出。',
+    spriteUrl: '/sprites/world/rome_colosseum_forum.webp',
+    silhouetteKind: 'colosseum',
+  },
+  {
+    id: 'scale_giza_pyramid',
+    name: '吉萨大金字塔',
+    subtitle: '胡夫法老石灰岩巨型陵墓',
+    category: 'civilization',
+    lengthM: 230.4,
+    widthM: 230.4,
+    heightM: 146.6,
+    cubitNote: '约 504 × 504 × 321 肘（古埃及皇家肘约 0.523 m 则为 440 × 280 皇家肘）',
+    era: '约公元前 2560 年（早于亚伯拉罕数百年）',
+    scripture: '创 12:10 · 创 41:41（埃及古文明背景）',
+    certainty: 'certain',
+    summary: '亚伯拉罕下埃及寄居时已矗立逾五百年的古世界奇观，高度为所罗门圣殿的十倍以上。',
+    architecturalNote: '由约 230 万块重达数吨的石灰岩与阿斯旺花岗岩叠砌而成，是人类工业时代前最高的石头建筑。',
+    spriteUrl: '/sprites/genesis/memphis_pyramid.webp',
+    silhouetteKind: 'pyramid',
+  },
+];
+
+export const ARCHITECTURE_CUTAWAYS: ArchitectureCutawaySpec[] = [
+  {
+    id: 'tabernacle',
+    name: '西奈旷野会幕',
+    era: '出埃及记 · 约公元前 1446 年',
+    dimensionsSummary: '外院 45.7 × 22.8 m（100 × 50 肘）· 圣幕 13.7 × 4.6 × 4.6 m（30 × 10 × 10 肘）',
+    scripture: '出 25-27 章 · 来 9:1-12',
+    certainty: 'mainstream',
+    overview:
+      '会幕以严谨的「东向入口、西向至圣」轴线布局，将神圣空间划分为外院、圣所与至圣所三重递进区域，全部由可拆卸皂荚木竖板与四层织物顶盖构成。',
+    viewModeLabel: '三进轴线平面与纵剖结构',
+    sceneId: 'exodus',
+    hotspots: [
+      {
+        id: 'tab_outer_court',
+        label: '外院细麻帷子围栏',
+        x: 44,
+        y: 52,
+        w: 712,
+        h: 276,
+        pinX: 660,
+        pinY: 88,
+        dimensions: '100 × 50 肘（45.7 × 22.8 米），高 5 肘（2.3 米）',
+        scripture: '出 27:9-19',
+        verseText: '「院子的南面要用捻的细麻作帷子，长一百肘。」',
+        theology: '外院面向东升旭日仅设一扇宽二十肘的四色门帘，象征亲近神唯有唯一门路。',
+        archaeology: '结构上沿袭古埃及新王国时期法老行营（如拉美西斯二世战地帐幕）之对称围院比例，但将神像替换为无形圣约。',
+        certainty: 'mainstream',
+      },
+      {
+        id: 'tab_altar_laver',
+        label: '铜祭坛与铜洗濯盆',
+        x: 470,
+        y: 132,
+        w: 175,
+        h: 116,
+        pinX: 556,
+        pinY: 190,
+        dimensions: '铜坛 5 × 5 × 3 肘（2.3 × 2.3 × 1.4 米）',
+        scripture: '出 27:1-8 · 30:17-21',
+        verseText: '「要用皂荚木作坛……用铜包裹，四角要作四个角。」',
+        theology: '入外院先经赎罪祭坛，再经洗濯盆洁净手脚，方能进入圣所事奉。',
+        archaeology: '以色列别是巴与亚拉得遗址出土的四角石坛，证实古以色列祭坛四角突起的真实形制。',
+        certainty: 'mainstream',
+      },
+      {
+        id: 'tab_holy_place',
+        label: '圣所（陈设饼·灯台·香坛）',
+        x: 205,
+        y: 118,
+        w: 195,
+        h: 144,
+        pinX: 302,
+        pinY: 190,
+        dimensions: '20 × 10 × 10 肘（9.1 × 4.6 × 4.6 米）',
+        scripture: '出 25:23-40 · 30:1-10',
+        verseText: '「在幔子外，摆设陈设饼的桌子，在桌子对面安放灯台。」',
+        theology: '北置十二陈设饼（供应）、南立七枝金灯台（光照）、前设金香坛（祈祷），惟祭司每日进出。',
+        archaeology: '亭纳（Timna）古铜矿遗址曾发现米甸人四色织物帐幕圣所遗迹，为旷野便携式金属木框帐幕提供同期旁证。',
+        certainty: 'mainstream',
+      },
+      {
+        id: 'tab_most_holy',
+        label: '至圣所与施恩座约柜',
+        x: 92,
+        y: 118,
+        w: 113,
+        h: 144,
+        pinX: 148,
+        pinY: 190,
+        dimensions: '10 × 10 × 10 肘正立方体（4.6 × 4.6 × 4.6 米）',
+        scripture: '出 25:10-22 · 利 16:2',
+        verseText: '「柜的上面要用精金作施恩座，二基路伯要高张翅膀。」',
+        theology: '以织绣基路伯的厚幔子隔开，大祭司一年仅赎罪日带血进入一次，象征神宝座与脚凳。',
+        archaeology: '古近东条约常将盟约石版置于神明脚凳箱内；约柜尺寸 2.5 × 1.5 × 1.5 肘，为埃及与黎凡特常见木箱形制。',
+        certainty: 'mainstream',
+      },
+      {
+        id: 'tab_coverings',
+        label: '皂荚木竖板与四重顶盖',
+        x: 92,
+        y: 86,
+        w: 308,
+        h: 32,
+        pinX: 246,
+        pinY: 100,
+        dimensions: '48 块包金皂荚木竖板，四层叠盖（细麻、山羊毛、公羊皮、海狗皮）',
+        scripture: '出 26:1-30',
+        verseText: '「你要用细麻和蓝色、紫色、朱红色线制造十幅幔子……又用山羊毛织十一幅幔子。」',
+        theology: '外朴内华：最外层暗色皮盖抵御旷野风沙烈日，最内层基路伯绣幔唯有圣所内祭司仰望可见。',
+        archaeology: '西奈半岛耐旱金合欢木（皂荚木）质地坚硬防虫，自古即为沙漠木构首选。',
+        certainty: 'certain',
+      },
+    ],
+  },
+  {
+    id: 'noah_ark',
+    name: '挪亚平顶方舟 Tebah',
+    era: '创世记 6-8 章 · 上古洪水叙事',
+    dimensionsSummary: '300 × 50 × 30 肘（137 × 22.9 × 13.7 m）· 平顶长方体木箱',
+    scripture: '创 6:14-16 · 7:16',
+    certainty: 'debated',
+    overview:
+      '圣经从未将方舟描述为流线型尖首航船。原文 Tebah 与摩西婴儿篮子同一词根，意为「密封木箱」：6:1 的长宽比例使无帆无舵的方舟在巨浪中极难翻覆。',
+    viewModeLabel: '三层甲板纵剖与稳性结构',
+    sceneId: 'creation',
+    hotspots: [
+      {
+        id: 'ark_hull',
+        label: '平顶歌斐木箱体与松香',
+        x: 84,
+        y: 112,
+        w: 632,
+        h: 186,
+        pinX: 660,
+        pinY: 252,
+        dimensions: '长 137 米 × 宽 22.9 米 × 高 13.7 米（长宽比 6:1）',
+        scripture: '创 6:14-15',
+        verseText: '「你要用歌斐木造一只方舟，分一间一间地造，里外抹上松香。」',
+        theology: '不设船舵与风帆，象征人的得救不靠自主掌舵，全凭神的主权托住与保守。',
+        archaeology: '现代船舶工程水槽实验显示，长宽比 6:1 的平底箱型船在无动力状态下具备极高的横摇稳定与抗倾覆系数。',
+        certainty: 'debated',
+      },
+      {
+        id: 'ark_window',
+        label: '顶下一肘透光通风带',
+        x: 84,
+        y: 92,
+        w: 632,
+        h: 22,
+        pinX: 400,
+        pinY: 103,
+        dimensions: '距平顶上方完成面留出 1 肘（约 0.46 米）高透光环带',
+        scripture: '创 6:16',
+        verseText: '「方舟上边要留透光处，高一肘。」',
+        theology: '悬垂檐口既能防暴雨倒灌，又能提供全船连续自然换气与微光。',
+        archaeology: '原文 Tsohar 兼具「天窗」与「屋脊采光带」之意，配合悬挑屋檐构成被动通风烟囱效应。',
+        certainty: 'debated',
+      },
+      {
+        id: 'ark_upper_deck',
+        label: '上层：居室与禽鸟轻仓',
+        x: 96,
+        y: 116,
+        w: 608,
+        h: 56,
+        pinX: 250,
+        pinY: 144,
+        dimensions: '净高约 4.3 米，总面积约 3,100 平方米',
+        scripture: '创 6:16 · 8:6-12',
+        verseText: '「你要分上、中、下三层。」',
+        theology: '挪亚一家与飞禽居于上层，最接近上方一肘透光口，便于放飞乌鸦与鸽子探看水势。',
+        archaeology: '重物下沉、轻物居上的分层重心分布，符合大型木质漂浮结构的基本力学常识。',
+        certainty: 'debated',
+      },
+      {
+        id: 'ark_middle_deck',
+        label: '中层：分间格舱与粮草',
+        x: 96,
+        y: 174,
+        w: 608,
+        h: 56,
+        pinX: 410,
+        pinY: 202,
+        dimensions: '隔成密集木格间（Qinnim），净高约 4.3 米',
+        scripture: '创 6:14, 21',
+        verseText: '「你要拿各样食物积蓄起来，好作你和它们的食物。」',
+        theology: '每一间格舱兼具结构横纵肋骨支撑作用，防止百米长木箱在波峰波谷间折断。',
+        archaeology: '古近东芦苇与木船普遍采用密集隔舱肋骨，既分区圈养亦提升箱体抗剪强度。',
+        certainty: 'debated',
+      },
+      {
+        id: 'ark_lower_door',
+        label: '下层重舱与船旁单门',
+        x: 96,
+        y: 232,
+        w: 608,
+        h: 60,
+        pinX: 162,
+        pinY: 262,
+        dimensions: '下层净高约 4.3 米，侧壁设一扇密封大门',
+        scripture: '创 6:16 · 7:16',
+        verseText: '「方舟的门要开在旁边……耶和华就把他关在方舟里头。」',
+        theology: '只有一扇侧门供所有活物进入，门由神亲手关闭，开启救恩之门与关闭审判之门同归于神。',
+        archaeology: '全船三层总甲板面积约 9,300 平方米，相当于逾百节标准铁路货运车厢之总容积。',
+        certainty: 'debated',
+      },
+    ],
+  },
+  {
+    id: 'solomon_vs_herod',
+    name: '所罗门圣殿 vs 希律第二圣殿',
+    era: '王国时期（前 966 年）vs 新约福音时期（前 20 年起）',
+    dimensionsSummary: '所罗门主殿 32 × 11.5 × 13.7 m · 希律圣殿山台基 485 × 280 m（主殿高约 45 m）',
+    scripture: '王上 6 章 · 约 2:19-21 · 太 27:51',
+    certainty: 'mainstream',
+    overview:
+      '同处耶路撒冷摩利亚山顶，却跨越千年：所罗门第一圣殿精巧私密（比会幕放大一倍），大希律扩建的第二圣殿则筑起近十五万平方米人工巨台，立面巍峨如山。',
+    viewModeLabel: '千年两殿同比例立面与轴线对比',
+    sceneId: 'kingdom',
+    hotspots: [
+      {
+        id: 'tpl_solomon_core',
+        label: '所罗门第一圣殿主体',
+        x: 78,
+        y: 186,
+        w: 224,
+        h: 118,
+        pinX: 190,
+        pinY: 242,
+        dimensions: '内殿 60 × 20 × 30 肘（27.4 × 9.1 × 13.7 米）',
+        scripture: '王上 6:2, 19-22',
+        verseText: '「所罗门王为耶和华所建的殿，长六十肘，宽二十肘，高三十肘。」',
+        theology: '严格按会幕 2:1 的圣所与至圣所比例放大两倍，见证神从旷野帐幕进入应许之地定居。',
+        archaeology: '叙利亚艾因达拉（Ain Dara）同期铁器时代神庙呈现惊人一致的三段式门廊-主厅-内殿布局。',
+        certainty: 'mainstream',
+      },
+      {
+        id: 'tpl_two_pillars',
+        label: '三层旁屋与铜柱雅斤波阿斯',
+        x: 248,
+        y: 202,
+        w: 58,
+        h: 102,
+        pinX: 278,
+        pinY: 250,
+        dimensions: '两根空心铜柱高 18 肘（约 8.2 米），柱顶饰石榴网纹',
+        scripture: '王上 7:15-22',
+        verseText: '「他将两根柱子立在殿廊前头：右边立一根，起名叫雅斤；左边立一根，起名叫波阿斯。」',
+        theology: '雅斤意为「他必坚立」，波阿斯意为「在他里面有力量」，宣告大卫王室与圣殿的根基在神不在石。',
+        archaeology: '铁器时代迦南与腓尼基神庙门前常立双柱，推罗巧匠户兰将此工艺用于耶路撒冷。',
+        certainty: 'mainstream',
+      },
+      {
+        id: 'tpl_herod_platform',
+        label: '希律圣殿山人工巨型台基',
+        x: 342,
+        y: 256,
+        w: 410,
+        h: 64,
+        pinX: 548,
+        pinY: 288,
+        dimensions: '东西约 280 米 × 南北约 485 米（约 14.4 万平方米），今存西墙/哭墙',
+        scripture: '可 13:1 · 约 2:20',
+        verseText: '「这殿是四十六年才造成的，你三日内就再建立起来吗？」',
+        theology: '门徒赞叹「何等的石头，何等的建筑」，耶稣却预言这石不留在一块石头上的拆毁。',
+        archaeology: '西墙底部重达数百吨的希律方石与南侧朝圣大阶梯已获完整考古发掘证实。',
+        certainty: 'certain',
+      },
+      {
+        id: 'tpl_herod_sanctuary',
+        label: '希律白石贴金主殿立面',
+        x: 472,
+        y: 84,
+        w: 164,
+        h: 172,
+        pinX: 554,
+        pinY: 162,
+        dimensions: '正面门楼高约 100 肘（约 45 米），远高出第一圣殿三倍以上',
+        scripture: '太 24:1-2 · 路 21:5',
+        verseText: '「有人谈论圣殿是用美石和供物妆饰的。」',
+        theology: '约瑟夫记载远望日光照射贴金白大理石犹如雪山耀眼，然而外在荣美难掩属灵僵化。',
+        archaeology: '20 世纪发掘出圣殿西南角「吹号处」石刻与主后 70 年罗马军团焚毁拆落的巨石堆。',
+        certainty: 'certain',
+      },
+      {
+        id: 'tpl_veil_empty',
+        label: '无约柜的至圣所与裂开幔子',
+        x: 492,
+        y: 132,
+        w: 62,
+        h: 124,
+        pinX: 522,
+        pinY: 194,
+        dimensions: '厚重织绣幔子高约 60 肘（27 米），内唯存基石（约柜已于前 586 年失落）',
+        scripture: '太 27:51 · 来 10:19-20',
+        verseText: '「忽然，殿里的幔子从上到下裂为两半，地也震动，磐石也崩裂。」',
+        theology: '第二圣殿至圣所原本空无约柜，却在十架受死时刻幔子由上而下裂开，象征通往神的新活之路敞开。',
+        archaeology: '塔木德与约瑟夫文献一致证实第二圣殿至圣所内并无约柜，仅有一块高三指的基石。',
+        certainty: 'certain',
+      },
+    ],
+  },
+  {
+    id: 'capernaum_synagogue',
+    name: '迦百农第一世纪会堂',
+    era: '主后 1 世纪（加利利传道核心遗址）',
+    dimensionsSummary: '长约 24.5 m × 宽约 18.7 m · 辨析一世纪玄武岩地基与四世纪白石上层',
+    scripture: '可 1:21-28 · 路 7:5 · 约 6:59',
+    certainty: 'certain',
+    overview:
+      '今日在迦百农最醒目的白色石灰岩大殿建于主后四至五世纪；考古学家在其下方约一米处掘出黑色火山玄武岩墙基，确证那才是耶稣讲道与罗马百夫长捐建的一世纪原会堂。',
+    viewModeLabel: '双层叠压地基剖面与平面布局',
+    sceneId: 'galilee',
+    hotspots: [
+      {
+        id: 'syn_basalt_base',
+        label: '一世纪黑色玄武岩原基',
+        x: 112,
+        y: 254,
+        w: 576,
+        h: 58,
+        pinX: 400,
+        pinY: 284,
+        dimensions: '厚约 1.2 米玄武岩卵石墙基，深埋于四世纪白石地板下 1 米',
+        scripture: '路 7:5 · 可 1:21',
+        verseText: '「他爱我们的百姓，给我们建造会堂。」',
+        theology: '耶稣在加利利并非在富丽大理石宫殿，而是在黑石质朴的渔村会堂里教导生命之粮。',
+        archaeology: '1968 年起方济各会考古队在白石地板下探方掘出主后 1 世纪陶片与硬币，锁定玄武岩原基年代。',
+        certainty: 'certain',
+      },
+      {
+        id: 'syn_benches',
+        label: '三面石阶会众长凳',
+        x: 146,
+        y: 158,
+        w: 146,
+        h: 94,
+        pinX: 218,
+        pinY: 204,
+        dimensions: '沿东、西、北三面墙砌二至三层石阶座',
+        scripture: '雅 2:2-3 · 太 23:6',
+        verseText: '「喜爱筵席上的首座，会堂里的高位。」',
+        theology: '会众彼此对望围绕中央诵读席而坐，使讲道与经文讨论成为面对面的群体共学。',
+        archaeology: '抹大拉（Magdala）与迦姆拉（Gamla）同期一世纪会堂均出土一模一样的三面梯级石凳。',
+        certainty: 'certain',
+      },
+      {
+        id: 'syn_bema',
+        label: '诵经席与「摩西的位」',
+        x: 344,
+        y: 186,
+        w: 112,
+        h: 66,
+        pinX: 400,
+        pinY: 218,
+        dimensions: '会堂中轴略偏南向之高台与石制讲席',
+        scripture: '路 4:16-20 · 太 23:2',
+        verseText: '「把书卷卷起来，交还执事，就坐下。会堂里的人都定睛看他。」',
+        theology: '站立诵读圣经，坐下权威讲解；这是耶稣与使徒保罗巡回各地传道最标准的公共平台。',
+        archaeology: '哥拉汛（Korazim）遗址出土刻有亚兰文铭文的玄武岩「摩西座位」石椅实物。',
+        certainty: 'certain',
+      },
+      {
+        id: 'syn_torah_ark',
+        label: '面朝耶路撒冷的妥拉书卷柜',
+        x: 526,
+        y: 162,
+        w: 120,
+        h: 90,
+        pinX: 586,
+        pinY: 206,
+        dimensions: '设于南端正门壁龛，内藏羊皮旧约书卷（律法书与先知书）',
+        scripture: '徒 15:21 · 约 6:59',
+        verseText: '「这些话是耶稣在迦百农会堂里教训人时说的。」',
+        theology: '加利利在耶路撒冷以北，故会堂南端朝向圣城，提醒分散各地的会众心系圣殿敬拜。',
+        archaeology: '迦百农四世纪遗址石楣浮雕出现轮载约柜/妥拉柜图案，印证早期木制轮式经柜传统。',
+        certainty: 'mainstream',
+      },
+      {
+        id: 'syn_limestone_upper',
+        label: '四世纪白色石灰岩重修大殿',
+        x: 112,
+        y: 86,
+        w: 576,
+        h: 72,
+        pinX: 400,
+        pinY: 118,
+        dimensions: '拜占庭早期科林斯柱式白石灰岩双层殿堂（非耶稣时期原貌）',
+        scripture: '（历史考据辨误对照）',
+        verseText: '切勿将地面所见白石废墟直接等同于主后 30 年的一世纪渔村会堂。',
+        theology: '诚实区分考古地层年代，让历史见证经得起最严谨的田野检验。',
+        archaeology: '白石地板下封存的四世纪至五世纪晚期罗马铜币，准确标定了上层白石建筑的完工年代上限。',
+        certainty: 'certain',
+      },
+    ],
+  },
+];

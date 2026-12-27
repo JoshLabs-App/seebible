@@ -1,0 +1,496 @@
+/* 圣经目录选择（全系列共用，寻到 D-392）。正本在 01AskBible components/shared/bible-catalog/，副本不要直接改。
+   颜色、留白、层级由宿主主题文件用 --bcat-* 给；分类色 --bcat-accent 由组件按书卷分类写在节点上。 */
+
+.bcat-root {
+  position: fixed;
+  inset: 0;
+  z-index: var(--bcat-z);
+  pointer-events: none;
+  line-height: 1.625;
+  color: var(--bcat-ink);
+}
+
+.bcat-root.is-open {
+  pointer-events: auto;
+}
+
+.bcat-root *,
+.bcat-root *::before,
+.bcat-root *::after {
+  box-sizing: border-box;
+}
+
+.bcat-root [hidden] {
+  display: none;
+}
+
+.bcat-root button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  appearance: none;
+  cursor: pointer;
+}
+
+.bcat-root .bcat-backdrop {
+  position: absolute;
+  inset: 0;
+  background: var(--bcat-backdrop);
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+
+.bcat-root.is-open .bcat-backdrop {
+  opacity: 1;
+}
+
+/* —— 面板 —— */
+.bcat-panel {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  max-height: min(88cqh, 720px);
+  padding: 0.65rem 0.85rem var(--bcat-pad-bottom);
+  border: 1px solid var(--bcat-panel-border);
+  border-bottom: 0;
+  border-radius: 1rem 1rem 0 0;
+  background-color: var(--bcat-panel-bg);
+  background-image: var(--bcat-panel-image);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  box-shadow: 0 -12px 40px color-mix(in srgb, var(--bcat-shadow) 14%, transparent);
+  transform: translateY(100%);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
+}
+
+.bcat-root.is-open .bcat-panel {
+  transform: translateY(0);
+}
+
+/* 宽屏：同一个样子，缩成居中的小面板 */
+.bcat-root[data-layout="wide"] .bcat-panel {
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  left: 50%;
+  width: min(25rem, calc(100% - 2rem));
+  max-height: min(85cqh, 680px);
+  border-bottom: 1px solid var(--bcat-panel-border);
+  border-radius: 1rem;
+  box-shadow: 0 -8px 36px color-mix(in srgb, var(--bcat-shadow) 16%, transparent),
+    0 16px 48px color-mix(in srgb, var(--bcat-shadow) 10%, transparent);
+  transform: translate(-50%, calc(-50% + 105%));
+}
+
+.bcat-root[data-layout="wide"].is-open .bcat-panel {
+  transform: translate(-50%, -50%);
+}
+
+.bcat-root[data-layout="wide"] .bcat-body {
+  height: min(var(--bcat-body-height), 520px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bcat-root .bcat-backdrop,
+  .bcat-panel {
+    transition: none;
+  }
+}
+
+.bcat-head {
+  display: grid;
+  grid-template-columns: 2rem 1fr 2rem;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 0.25rem;
+  margin-bottom: 0.15rem;
+  padding-bottom: 0.45rem;
+}
+
+.bcat-title {
+  min-width: 0;
+  margin: 0;
+  color: var(--bcat-title-ink);
+  font-family: inherit;
+  font-size: clamp(1.35rem, 4.8cqw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+.bcat-root .bcat-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--bcat-panel-border);
+  border-radius: 999px;
+  background: var(--bcat-button-bg);
+  color: var(--bcat-title-ink);
+}
+
+.bcat-root .bcat-close {
+  align-self: center;
+  flex-shrink: 0;
+  margin-top: 0.35rem;
+  padding: 0.45rem 0.75rem;
+  color: var(--bcat-footer-ink);
+  font-size: 0.875rem;
+}
+
+/* —— 两栏 —— */
+.bcat-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  height: var(--bcat-body-height);
+  overflow: hidden;
+}
+
+.bcat-seg {
+  display: flex;
+  flex: none;
+  gap: 3px;
+  margin: 0.2rem 0 0.4rem;
+  padding: 3px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--bcat-ink-2) 10%, transparent);
+}
+
+.bcat-root .bcat-seg button {
+  flex: 1;
+  height: 32px;
+  border-radius: 9px;
+  color: var(--bcat-ink-2);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.bcat-root .bcat-seg button.is-on {
+  background: var(--bcat-surface);
+  color: var(--bcat-ink);
+  box-shadow: 0 1px 3px color-mix(in srgb, var(--bcat-ink) 14%, transparent);
+}
+
+.bcat-seg-count {
+  margin-left: 0.3em;
+  color: var(--bcat-ink-3);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.bcat-cols {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  border-top: 0.5px solid var(--bcat-line);
+}
+
+.bcat-books,
+.bcat-right {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.bcat-books::-webkit-scrollbar,
+.bcat-right::-webkit-scrollbar {
+  display: none;
+}
+
+.bcat-books {
+  flex: none;
+  width: 144px;
+  padding: 0.4rem 0.4rem 0.75rem 0.35rem;
+  border-right: 0.5px solid var(--bcat-line);
+}
+
+/* 每个分类一块颜色：色条标题 + 浅色底 */
+.bcat-block {
+  margin-bottom: 0.45rem;
+  border: 1px solid color-mix(in srgb, var(--bcat-accent) 22%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--bcat-accent) 9%, var(--bcat-surface));
+  overflow: hidden;
+}
+
+.bcat-block-title {
+  margin: 0;
+  padding: 4px 0 4px 0.25em;
+  background: var(--bcat-accent);
+  color: var(--bcat-on-accent);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.25em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.bcat-root .bcat-book {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  width: 100%;
+  height: 36px;
+  padding: 0 0.45rem 0 0.4rem;
+  border-left: 3px solid transparent;
+  color: var(--bcat-ink);
+  font-size: 16px;
+  text-align: left;
+}
+
+.bcat-book-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 七个字的书名（帖撒罗尼迦前 / 后书）缩小排全，截断了两卷就分不清 */
+.bcat-book-name.is-long {
+  font-size: 13px;
+  letter-spacing: -0.01em;
+}
+
+.bcat-book-count {
+  flex: none;
+  color: var(--bcat-ink-3);
+  font-size: 11px;
+}
+
+.bcat-book-done {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bcat-accent);
+}
+
+.bcat-root .bcat-book.is-reading {
+  color: var(--bcat-accent);
+}
+
+.bcat-root .bcat-book.is-on {
+  border-left-color: var(--bcat-accent);
+  background: var(--bcat-surface);
+  color: var(--bcat-accent);
+  font-weight: 700;
+}
+
+.bcat-book.is-on .bcat-book-count {
+  color: var(--bcat-accent);
+}
+
+.bcat-right {
+  flex: 1;
+  min-width: 0;
+  padding: 0 0 0.75rem 0.6rem;
+}
+
+/* 书卷卡 */
+.bcat-card {
+  margin: 0.45rem 0 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--bcat-accent) 30%, transparent);
+  border-radius: 14px;
+  background: var(--bcat-surface);
+  overflow: hidden;
+}
+
+.bcat-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 0.5rem 0.65rem 0.45rem;
+  background: var(--bcat-accent);
+  color: var(--bcat-on-accent);
+}
+
+.bcat-card-head strong {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.bcat-card-head span {
+  font-size: 12px;
+  line-height: 1.35;
+  opacity: 0.92;
+}
+
+.bcat-card-body {
+  padding: 0.5rem 0.65rem 0.6rem;
+}
+
+.bcat-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0 0 0.35rem;
+}
+
+.bcat-card-tags span {
+  padding: 1px 8px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--bcat-accent) 14%, transparent);
+  color: var(--bcat-accent);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.bcat-card-summary {
+  margin: 0;
+  color: var(--bcat-ink-2);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.bcat-card-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  color: var(--bcat-ink-3);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.bcat-card-track {
+  flex: 1;
+  height: 5px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--bcat-ink-2) 12%, transparent);
+  overflow: hidden;
+}
+
+.bcat-card-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--bcat-accent);
+}
+
+.bcat-root .bcat-card-continue {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 40px;
+  margin-top: 0.5rem;
+  padding: 0 0.7rem;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--bcat-accent) 12%, transparent);
+  color: var(--bcat-accent);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* 章号：固定 4 列 */
+.bcat-chapters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.bcat-root .bcat-chapter {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 40px;
+  padding: 0.5rem 0.25rem;
+  border-radius: 10px;
+  background: var(--bcat-surface);
+  color: var(--bcat-ink);
+  font-size: 16px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.bcat-root .bcat-chapter:focus-visible {
+  outline: 2px solid var(--bcat-focus);
+  outline-offset: 1px;
+}
+
+.bcat-root .bcat-chapter.is-read {
+  background: color-mix(in srgb, var(--bcat-accent) 16%, var(--bcat-surface));
+}
+
+.bcat-chapter.is-read::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--bcat-accent);
+}
+
+.bcat-root .bcat-chapter.is-current {
+  background: var(--bcat-accent);
+  color: var(--bcat-on-accent);
+  font-weight: 700;
+}
+
+/* 没有内容的章 */
+.bcat-root .bcat-chapter:disabled {
+  background: transparent;
+  color: color-mix(in srgb, var(--bcat-ink-3) 55%, transparent);
+  cursor: default;
+}
+
+/* 书卷卡下面的入口 */
+.bcat-card-link {
+  text-align: left;
+}
+
+.bcat-card-link small {
+  display: block;
+  color: var(--bcat-ink-3);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* —— 嵌在页面里 —— */
+.bcat-root.is-embedded {
+  position: static;
+  pointer-events: auto;
+}
+
+.bcat-root.is-embedded .bcat-panel {
+  position: static;
+  max-width: 30rem;
+  margin: 0 auto;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+  overflow: visible;
+}
+
+.bcat-root.is-embedded .bcat-body {
+  flex: none;
+  height: max(340px, calc(var(--bcat-embed-height, 100cqh) - var(--bcat-embed-top, 0px) - var(--bcat-embed-bottom, 0px)));
+}

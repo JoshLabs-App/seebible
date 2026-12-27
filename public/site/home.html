@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>看到 · 圣经世界 · SeeBible 3D Bible Atlas</title>
+  <meta name="description" content="真实 3D 圣地高程、全圣经 32 条历史路线与 7 大时代微缩实景，跟着经文走进现场。" />
+  <link rel="canonical" href="https://kd.askbible.me/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="看到 · 圣经世界" />
+  <meta property="og:title" content="看到 · 圣经世界 · SeeBible 3D Bible Atlas" />
+  <meta property="og:description" content="真实 3D 圣地高程、全圣经 32 条历史路线与 7 大时代微缩实景，跟着经文走进现场。" />
+  <meta property="og:url" content="https://kd.askbible.me/" />
+  <meta property="og:image" content="https://kd.askbible.me/icon-512.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="看到 · 圣经世界 · SeeBible 3D Bible Atlas" />
+  <meta name="twitter:description" content="真实 3D 圣地高程、全圣经 32 条历史路线与 7 大时代微缩实景，跟着经文走进现场。" />
+  <meta name="twitter:image" content="https://kd.askbible.me/icon-512.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #f6f2e9;
+      --surface: #fffdf9;
+      --surface-soft: #efe9dc;
+      --ink: #1f2429;
+      --ink-2: #525960;
+      --border: #ddd4c3;
+      --accent: #0f4c64;
+      --accent-ink: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11161b;
+        --surface: #182026;
+        --surface-soft: #1f2930;
+        --ink: #eef2f5;
+        --ink-2: #9ba8b4;
+        --border: #2a3640;
+        --accent: #4aa3c2;
+        --accent-ink: #081820;
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif; line-height: 1.65; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 20px 18px 48px; padding-top: calc(20px + env(safe-area-inset-top, 0px)); }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+    .back-hub { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--ink); font-size: 13px; font-weight: 500; }
+    .back-hub:hover { text-decoration: none; background: var(--surface-soft); }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; color: var(--ink); }
+    .brand img { width: 28px; height: 28px; border-radius: 7px; border: 1px solid var(--border); }
+    .hero { margin-top: 28px; padding: 28px 24px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; }
+    .eyebrow { margin: 0 0 8px; font-size: 13px; font-weight: 600; color: var(--accent); letter-spacing: .04em; }
+    h1 { margin: 0 0 12px; font-size: clamp(24px, 4vw, 34px); line-height: 1.25; }
+    .lead { margin: 0 0 22px; color: var(--ink-2); font-size: 16px; max-width: 68ch; }
+    .acts { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 12px; font-size: 15px; font-weight: 600; border: 1px solid var(--border); background: var(--surface-soft); color: var(--ink); }
+    .btn:hover { text-decoration: none; opacity: .92; }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 20px; }
+    .card { padding: 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+    .card-h { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 16px; font-weight: 700; }
+    .card p { margin: 0; color: var(--ink-2); font-size: 14px; }
+    .foot { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 13px; color: var(--ink-2); }
+    svg { flex-shrink: 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="back-hub" href="https://askbible.me/">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        <span>AskBible 信仰平台</span>
+      </a>
+      <span class="brand">
+        <img src="/icon-192.png" alt="看到 · 圣经世界" width="28" height="28" />
+        <span>看到 · 圣经世界</span>
+      </span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">SEEBIBLE · 3D BIBLE ATLAS</p>
+        <h1>跟着经文走进真实圣地与历史现场</h1>
+        <p class="lead">基于真实卫星高程重建巴勒斯坦与古近东三维地貌，收录 66 卷历史背景、32 条关键行军与宣教路线，以及 7 大时代的交互微缩实景。</p>
+        <div class="acts">
+          <a class="btn btn-primary" href="/web">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            <span>打开网页版 3D 地图</span>
+          </a>
+          <a class="btn" href="/download">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4"/><path d="M4 17v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2"/></svg>
+            <span>下载桌面 / 手机版</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="grid" aria-label="核心能力">
+        <article class="card">
+          <h2 class="card-h">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 18 6-9 5 6 3-4 4 7H3Z"/></svg>
+            <span>真实 3D 圣地高程</span>
+          </h2>
+          <p>直观理解从耶利哥裂谷到耶路撒冷山地、加利利湖与地中海沿岸的真实地形起伏。</p>
+        </article>
+        <article class="card">
+          <h2 class="card-h">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19a3 3 0 1 0 6 0 3 3 0 0 0-6 0Zm10-14a3 3 0 1 0 6 0 3 3 0 0 0-6 0Z"/><path d="M7 16V9a3 3 0 0 1 3-3h4"/></svg>
+            <span>32 条圣经历史路线</span>
+          </h2>
+          <p>覆盖出埃及、进迦南、大卫逃亡到保罗三次宣教旅程，结合书卷章节同步展开。</p>
+        </article>
+        <article class="card">
+          <h2 class="card-h">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V10l7-5 7 5v10"/><path d="M10 20v-5h4v5"/></svg>
+            <span>7 大时代微缩实景</span>
+          </h2>
+          <p>近距离查看耶路撒冷圣城、迦百农会堂与百夫长聚落等考古复原模型与解说。</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <a href="https://askbible.me/">AskBible 信仰平台</a>
+      <a href="/web">网页版 App</a>
+      <a href="/download">下载与安装</a>
+      <a href="/privacy">隐私政策</a>
+    </footer>
+  </div>
+</body>
+</html>

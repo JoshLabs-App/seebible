@@ -1,0 +1,29 @@
+/* 共用小标签 CosmosKindTag：很小的圆角字标，只用令牌（深空 HUD 令牌；别处用时由外层覆盖令牌即可） */
+.cosmos-kind-tag {
+  display: inline-block;
+  padding: 0 var(--space-1);
+  border: 1px solid var(--cosmic-hud-border);
+  border-radius: var(--radius-xs);
+  font-size: 9.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  vertical-align: baseline;
+  color: var(--cosmic-hud-muted);
+  background: transparent;
+  text-shadow: none;
+}
+
+.cosmos-kind-tag.is-photo {
+  color: var(--cosmic-hud-gold);
+  border-color: var(--cosmic-hud-border-gold);
+}
+
+.cosmos-kind-tag.is-synthetic {
+  color: var(--cosmic-hud-cyan);
+}
+
+.cosmos-kind-tag.is-artist {
+  border-style: dashed;
+}

@@ -1,0 +1,229 @@
+/* ============================================================================
+ * 章节场景大画面（过红海等）：盖在地图上、顶栏与播放条之下（z 3，同创世记画布）
+ * 只在换段时做约 2.4 秒的 CSS 过渡，没有常驻动画。
+ * ============================================================================ */
+
+.chapter-tableau {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 1.4s ease-in-out, visibility 0s linear 1.4s;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.chapter-tableau.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 1.4s ease-in-out, visibility 0s linear 0s;
+}
+
+/* 与地图衔接（D-492）：整幅画面从地图上的渡口那一点放大推进、关闭时缩回那一点 */
+.ct-dive {
+  position: absolute;
+  inset: 0;
+  transition: transform 1.6s cubic-bezier(0.32, 0, 0.2, 1), opacity 1.1s ease-out;
+}
+
+.ct-dive.is-folded {
+  opacity: 0;
+}
+
+.ct-dive.is-snap {
+  transition: none;
+}
+
+.ct-dive.is-leaving {
+  transition: transform 1.3s cubic-bezier(0.5, 0, 0.75, 0.4), opacity 0.9s ease-in 0.35s;
+}
+
+.ct-layer {
+  position: absolute;
+  display: block;
+  max-width: none;
+  transform-origin: 50% 100%;
+  transition: transform 2.4s cubic-bezier(0.42, 0, 0.22, 1), opacity 1.8s ease-in-out;
+  pointer-events: none;
+}
+
+.ct-fx--night {
+  background: var(--tb-fx-night);
+}
+
+.ct-fx--dusk {
+  background: linear-gradient(180deg, transparent 0%, var(--tb-fx-dusk) 75%);
+}
+
+.ct-fx--dark {
+  background: radial-gradient(closest-side, var(--tb-fx-dark), transparent);
+}
+
+.ct-fx--glow {
+  background: radial-gradient(closest-side, var(--tb-fx-glow), transparent);
+  mix-blend-mode: screen;
+}
+
+.ct-fx--dust {
+  background: radial-gradient(closest-side, var(--tb-fx-dust), transparent);
+}
+
+.ct-side {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--tb-stage-bg);
+  pointer-events: none;
+}
+
+.ct-side--left {
+  left: 0;
+}
+
+.ct-side--right {
+  right: 0;
+}
+
+.ct-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: transform 2.4s cubic-bezier(0.42, 0, 0.22, 1);
+  pointer-events: none;
+}
+
+.ct-label-text {
+  display: inline-block;
+  transform: translate(-50%, calc(-100% - 4px));
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--tb-label-bg);
+  color: var(--tb-chip-text);
+  font-family: var(--font-sans-body);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* 段名框 + 回到地图：放在播放坞正上方那一格（地图上「人物 / 现场」胶囊的位置，沉浸时它们已收起），
+ * 不压顶部栏和顶部经文字幕，也不压播放坞。手机、iPad 用 --map-corner-bottom（播放坞上沿 + 一个间距，内嵌壳也已算好）；
+ * 宽屏的底角胶囊挪到了播放坞两侧，所以这里按播放坞实测高度自己算。 */
+.ct-hud {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: var(--map-corner-bottom);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.5s ease-out;
+  pointer-events: none;
+}
+
+@container app (min-width: 900px) {
+  .seamless-atlas-shell:not(.is-embedded) .ct-hud {
+    bottom: calc(var(--floating-tabbar-clearance) + var(--floating-stack-gap) * 2 + var(--stage-play-h));
+  }
+}
+
+.ct-hud.is-settled {
+  opacity: 1;
+}
+
+.ct-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  max-width: min(420px, 100%);
+  padding: 7px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--tb-chip-border);
+  background: var(--tb-chip-bg);
+  color: var(--tb-chip-text);
+  box-shadow: var(--tb-shadow);
+  font-family: var(--font-sans-body);
+  pointer-events: auto;
+}
+
+.ct-caption-ref {
+  color: var(--tb-chip-accent);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.ct-caption-title {
+  font-family: var(--font-serif-title);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ct-note-toggle {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--tb-chip-muted);
+  font-size: 11px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.ct-note {
+  flex-basis: 100%;
+  max-height: 24cqh;
+  overflow-y: auto;
+  color: var(--tb-chip-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.ct-close,
+.ct-reopen-pill {
+  flex-shrink: 0;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans-body);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ct-close {
+  border: 1px solid var(--tb-chip-border);
+  background: var(--tb-chip-bg);
+  color: var(--tb-chip-text);
+  box-shadow: var(--tb-shadow);
+  pointer-events: auto;
+}
+
+.ct-reopen-pill {
+  position: fixed;
+  left: 50%;
+  top: calc(max(14px, var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top)) + 104px);
+  transform: translateX(-50%);
+  z-index: 25;
+  border: 1px solid var(--border-accent);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-hud);
+}
+
+.ct-reopen-pill:active {
+  transform: translateX(-50%) scale(0.98);
+}
+
+/* 沉浸：大画面推进和打开时，地图专用的控件淡出（画面里用不上），回到地图再出现。
+ * 顶部栏、顶部经文字幕、播放坞、底栏照常留着：段名框和画面标签都避开它们（check:tableaux 逐屏检查）。 */
+.seamless-atlas-shell[data-tableau='on'] :is(.era-ruler, .era-browse-banner, .scale-ruler, .stage-cast-dock, .stage-cast-panel, .seamless-compass-btn, .stage-site-note, .sp-map-entry-pill) {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.4s ease, visibility 0s linear 0.4s;
+}

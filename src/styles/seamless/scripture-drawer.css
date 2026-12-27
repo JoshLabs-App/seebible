@@ -1,0 +1,588 @@
+/* ============================================================================
+ * 地标考据卡片、旅程底栏进度卡与逐卷逐章伴读抽屉
+ * ============================================================================ */
+
+.seamless-bottom-dock {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: calc(var(--floating-tabbar-clearance) + 10px);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  pointer-events: none;
+}
+
+/* 读经页点路线 / 地名：资料卡浮在顶栏下方，不挡底部播放条 */
+.seamless-bottom-dock.is-read-pick {
+  top: calc(var(--safe-top) + 64px);
+  bottom: auto;
+  z-index: 30;
+}
+
+.seamless-bottom-dock.is-read-pick .seamless-landmark-card {
+  max-height: 46cqh;
+  overflow-y: auto;
+}
+
+.seamless-landmark-card {
+  pointer-events: auto;
+  width: min(100%, 520px);
+  padding: 14px 16px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sheet);
+}
+
+.seamless-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.seamless-card-title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.seamless-card-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 18px;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.seamless-cert-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.seamless-cert-badge.is-certain {
+  color: var(--cert-certain-fg);
+  background: var(--cert-certain-bg);
+}
+
+.seamless-cert-badge.is-mainstream {
+  color: var(--cert-mainstream-fg);
+  background: var(--cert-mainstream-bg);
+}
+
+.seamless-cert-badge.is-debated {
+  color: var(--cert-debated-fg);
+  background: var(--cert-debated-bg);
+}
+
+.seamless-card-region {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.seamless-card-close {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.seamless-card-summary {
+  margin: 8px 0 6px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.seamless-card-scripture {
+  margin: 0 0 10px;
+  padding: 8px 10px;
+  border-left: 3px solid var(--accent-ochre);
+  background: var(--bg-card-subtle);
+  border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.seamless-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.seamless-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.seamless-action-btn.is-primary {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+/* 旅程页底部进度卡片 */
+.seamless-journey-dock {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: calc(var(--floating-tabbar-clearance) + 10px);
+  z-index: 24;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.seamless-journey-card {
+  pointer-events: auto;
+  width: min(100%, 520px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sheet);
+}
+
+.seamless-journey-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.seamless-journey-meta strong {
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.seamless-journey-meta span {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* 按钮文字不折行（「开始第 1 章」不能断成两行），左边的说明文字让位 */
+.seamless-journey-card .seamless-action-btn {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.seamless-journey-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+/* 逐卷逐章伴读与 3D 地图联动抽屉 */
+.scripture-peek-bar {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: max(14px, var(--native-safe-bottom, var(--safe-bottom)));
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 6px 8px 6px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-hud-pill);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-hud);
+}
+
+.scripture-peek-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+
+.scripture-peek-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scripture-peek-hint {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--accent-ochre);
+  flex-shrink: 0;
+}
+
+.scripture-peek-close {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: var(--accent-ochre-soft);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.ios-sheet.scripture-drawer {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: calc(var(--floating-tabbar-clearance) + 8px);
+  z-index: 25;
+  margin: 0 auto;
+  width: auto;
+  max-width: 720px;
+  max-height: none;
+  transition: height 220ms ease;
+}
+
+.ios-sheet.scripture-drawer.is-half {
+  height: min(46cqh, 420px);
+}
+
+.ios-sheet.scripture-drawer.is-full {
+  height: min(calc(100cqh - var(--floating-tabbar-clearance) - max(12px, var(--native-safe-top, var(--safe-top))) - 24px), 780px);
+}
+
+.ios-sheet.scripture-drawer .ios-sheet-body {
+  padding-bottom: 96px;
+}
+
+.scripture-drawer-head {
+  flex-shrink: 0;
+  padding: 6px 14px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-sheet);
+}
+
+.scripture-handle-btn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 4px 0 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.scripture-handle-bar {
+  width: 38px;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--sheet-handle);
+}
+
+.scripture-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.scripture-book-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.scripture-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.scripture-tool-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.scripture-tool-pill.is-active {
+  background: var(--accent-ochre-soft);
+  border-color: var(--border-accent);
+  color: var(--accent-ochre);
+  font-weight: 600;
+}
+
+.scripture-icon-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.scripture-chapter-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.scripture-step-btn {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.scripture-chapter-pills {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: 5px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.scripture-chapter-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.scripture-ch-chip {
+  flex: 0 0 auto;
+  min-width: 28px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.scripture-ch-chip.is-active {
+  background: var(--accent-ochre);
+  border-color: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+.scripture-book-picker,
+.scripture-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  /* 底部让出主播放条控制行（浮在抽屉上）的高度 */
+  padding: 12px 16px 96px;
+}
+
+.scripture-picker-group + .scripture-picker-group {
+  margin-top: 14px;
+}
+
+.scripture-picker-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.scripture-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 6px;
+}
+
+.scripture-book-chip {
+  height: 32px;
+  padding: 0 6px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scripture-book-chip.is-active {
+  background: var(--accent-ochre);
+  border-color: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+.scripture-meta-banner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.scripture-state-tip {
+  padding: 24px 0;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.scripture-verses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 8px;
+}
+
+.scripture-verse-row {
+  margin: 0;
+  padding: 4px 8px 4px 10px;
+  border-left: 2.5px solid transparent;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.scripture-verse-row.is-active {
+  border-left-color: var(--accent-ochre);
+  background: var(--accent-ochre-soft);
+}
+
+.scripture-verse-num {
+  display: inline-block;
+  min-width: 24px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  vertical-align: 1px;
+}
+
+.scripture-place-link {
+  display: inline;
+  padding: 0 2px;
+  margin: 0 1px;
+  border: none;
+  border-bottom: 1.5px solid var(--accent-ochre);
+  background: var(--accent-ochre-soft);
+  border-radius: 3px;
+  color: var(--accent-ochre);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.scripture-footer-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* 3D 地图点建筑弹出的博物馆展品卡（D-382）：浮在顶栏下方，内容多时卡内滚动 */
+.seamless-bottom-dock.is-read-pick .museum-pick-card {
+  max-height: 62cqh;
+  overscroll-behavior: contain;
+}
+
+.museum-pick-preview {
+  margin: 8px 0 4px;
+}
+
+.museum-pick-meta {
+  margin: 0 0 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+/* 地图点城名弹的展馆预览（D-389）：卡内滚动，上拉或按钮进整页 */
+.seamless-landmark-card.has-museum-hall {
+  max-height: 62cqh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.museum-hall-hint {
+  margin: 4px 0 0;
+  font-size: 11px;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--text-muted);
+}

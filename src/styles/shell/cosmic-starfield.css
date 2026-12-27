@@ -1,0 +1,532 @@
+/* 太阳系星标、星空经文铭文层与首屏操作引导胶囊 */
+/* ============================================================================
+ * 太阳系八大行星紧凑星标 + 透明无框星空浮字经文铭文层 + 极简顶部星体切换条
+ * 100% 消费 tokens.css 深空令牌，零黑框遮挡星空，支持直接透过经文自由旋转缩放宇宙。
+ * ============================================================================ */
+.cosmic-anchor-pin.is-compact {
+  padding: 2px 7px;
+  gap: 4px;
+  background: var(--cosmic-starfield-bar-bg);
+  border-color: var(--cosmic-hud-border);
+  box-shadow: none;
+  text-shadow: var(--cosmic-starfield-text-shadow);
+  transform: translate(-50%, -100%);
+  transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.cosmic-anchor-pin.is-compact.is-below {
+  transform: translate(-50%, 0);
+}
+
+.cosmic-anchor-pin.is-compact:hover,
+.cosmic-anchor-pin.is-compact.is-selected {
+  border-color: var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-gold);
+  transform: translate(-50%, -106%) scale(1.04);
+}
+
+.cosmic-anchor-pin.is-compact.is-below:hover,
+.cosmic-anchor-pin.is-compact.is-below.is-selected {
+  transform: translate(-50%, 2px) scale(1.04);
+}
+
+.cosmic-anchor-pin.is-compact.is-primary {
+  background: var(--cosmic-starfield-bar-bg);
+  color: var(--cosmic-hud-gold);
+  border-color: var(--cosmic-hud-border-gold);
+}
+
+.cosmic-anchor-pin.is-compact.is-primary:hover {
+  background: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+  border-color: var(--cosmic-hud-gold);
+}
+
+.cosmic-planet-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cosmic-hud-cyan);
+  flex-shrink: 0;
+}
+
+.cosmic-anchor-pin.is-primary .cosmic-planet-dot,
+.cosmic-anchor-pin.is-selected .cosmic-planet-dot {
+  background: var(--cosmic-hud-gold);
+}
+
+.cosmic-planet-short {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.starfield-top-stage {
+  position: absolute;
+  top: max(12px, var(--native-safe-top, var(--safe-top)));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 18;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  max-width: calc(100cqw - 360px);
+  pointer-events: none;
+}
+
+.starfield-body-ribbon {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 5px;
+  border-radius: var(--radius-pill);
+  background: var(--cosmic-starfield-bar-bg);
+  border: 1px solid var(--cosmic-hud-border);
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.starfield-body-ribbon::-webkit-scrollbar {
+  display: none;
+}
+
+.starfield-body-tab {
+  padding: 4px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--cosmic-hud-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.starfield-body-tab:hover {
+  color: var(--cosmic-hud-text);
+}
+
+.starfield-body-tab.is-earth {
+  color: var(--cosmic-hud-text);
+}
+
+.starfield-body-tab.is-active {
+  background: var(--cosmic-hud-surface-accent);
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.starfield-ribbon-sep {
+  width: 1px;
+  height: 14px;
+  background: var(--cosmic-hud-border);
+  margin: 0 3px;
+  flex-shrink: 0;
+}
+
+.starfield-orbit-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.starfield-orbit-action:hover {
+  background: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+}
+
+.starfield-body-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 4px 10px;
+  text-align: center;
+  text-shadow: var(--cosmic-starfield-text-shadow);
+  padding: 0 8px;
+}
+
+.starfield-body-caption strong {
+  font-family: var(--font-serif-title);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--cosmic-hud-gold);
+}
+
+.starfield-caption-stats {
+  font-size: 11px;
+  color: var(--cosmic-hud-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 悬浮于星空四隅的透明经文铭文（零边框、零黑底、零点击阻挡，与繁星及星轨融为一体） */
+@keyframes starfieldVerseReveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.starfield-scripture-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 12;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.starfield-verse {
+  position: absolute;
+  max-width: 268px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-shadow: var(--cosmic-starfield-text-shadow);
+  animation: starfieldVerseReveal 0.65s ease both;
+}
+
+.starfield-verse.is-slot-0 {
+  top: calc(max(14px, var(--native-safe-top, var(--safe-top))) + 78px);
+  left: 24px;
+  text-align: left;
+  animation-delay: 0.04s;
+}
+
+.starfield-verse.is-slot-1 {
+  top: calc(max(14px, var(--native-safe-top, var(--safe-top))) + 78px);
+  right: 24px;
+  text-align: right;
+  animation-delay: 0.14s;
+}
+
+.starfield-verse.is-slot-2 {
+  bottom: calc(max(16px, var(--native-safe-bottom, var(--safe-bottom))) + 170px + var(--cosmic-shell-lift));
+  left: 24px;
+  text-align: left;
+  animation-delay: 0.22s;
+}
+
+.starfield-verse.is-slot-3 {
+  bottom: calc(max(16px, var(--native-safe-bottom, var(--safe-bottom))) + 170px + var(--cosmic-shell-lift));
+  right: 24px;
+  text-align: right;
+  animation-delay: 0.3s;
+}
+
+.starfield-verse-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.starfield-verse.is-slot-1 .starfield-verse-head,
+.starfield-verse.is-slot-3 .starfield-verse-head {
+  flex-direction: row-reverse;
+}
+
+.starfield-verse-star {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cosmic-hud-gold);
+  opacity: 0.9;
+  flex-shrink: 0;
+}
+
+.starfield-verse-line {
+  width: 18px;
+  height: 1px;
+  background: var(--cosmic-hud-border-gold);
+  flex-shrink: 0;
+}
+
+.starfield-verse-ref {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--cosmic-hud-gold);
+}
+
+.starfield-verse-theme {
+  font-size: 10.5px;
+  color: var(--cosmic-hud-cyan);
+  opacity: 0.92;
+  letter-spacing: 0.04em;
+}
+
+.starfield-verse-text {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 13px;
+  line-height: 1.72;
+  letter-spacing: 0.03em;
+  color: var(--cosmic-hud-text);
+  opacity: 0.9;
+}
+
+.infinity-scripture-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  max-width: 780px;
+  margin-top: 8px;
+  text-align: left;
+}
+
+.infinity-scripture-card {
+  padding: 6px 4px;
+  background: transparent;
+  border-top: 1px solid var(--cosmic-hud-border-gold);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-shadow: var(--cosmic-starfield-text-shadow);
+}
+
+.infinity-scripture-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.infinity-scripture-head strong {
+  font-size: 11.5px;
+  color: var(--cosmic-hud-gold);
+  letter-spacing: 0.06em;
+}
+
+.infinity-scripture-head span {
+  font-size: 10px;
+  color: var(--cosmic-hud-cyan);
+}
+
+.infinity-scripture-card p {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 12.2px;
+  line-height: 1.66;
+  color: var(--cosmic-hud-text);
+  opacity: 0.9;
+}
+
+/* 宽屏：顶栏一行已被「宇宙尺度巡礼」和工具按钮占满，星体切换条与注脚放到下一行；
+   右侧两段经文让开拉杆胶囊与刻度名（事项 216 第二轮：不许字压字、字压拉杆刻度） */
+@container app (min-width: 961px) {
+  .starfield-top-stage {
+    top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 46px);
+  }
+
+  .starfield-verse.is-slot-0,
+  .starfield-verse.is-slot-1 {
+    top: calc(max(14px, var(--native-safe-top, var(--safe-top))) + 124px);
+  }
+
+  .starfield-verse.is-slot-1,
+  .starfield-verse.is-slot-3 {
+    right: 156px;
+  }
+}
+
+@container app (max-width: 960px) {
+  .starfield-top-stage {
+    top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 44px);
+    left: 16px;
+    right: 16px;
+    transform: none;
+    max-width: none;
+    align-items: flex-start;
+  }
+
+  .starfield-body-caption {
+    justify-content: flex-start;
+    text-align: left;
+    padding: 0;
+  }
+
+  .starfield-verse {
+    max-width: 224px;
+  }
+
+  .starfield-verse.is-slot-0,
+  .starfield-verse.is-slot-1 {
+    top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 112px);
+  }
+
+  .starfield-verse.is-slot-0,
+  .starfield-verse.is-slot-2 {
+    left: 16px;
+  }
+
+  .starfield-verse.is-slot-1,
+  .starfield-verse.is-slot-3 {
+    right: 16px;
+  }
+}
+
+@container app (max-width: 640px) {
+  .starfield-top-stage {
+    top: calc(max(10px, var(--native-safe-top, var(--safe-top))) + 42px);
+    left: 12px;
+    right: 12px;
+  }
+
+  .starfield-caption-stats {
+    display: none;
+  }
+
+  .starfield-verse.is-slot-1,
+  .starfield-verse.is-slot-3 {
+    display: none;
+  }
+
+  .starfield-verse {
+    max-width: 230px;
+  }
+
+  .starfield-verse.is-slot-0 {
+    top: calc(max(10px, var(--native-safe-top, var(--safe-top))) + 102px);
+    left: 14px;
+  }
+
+  .starfield-verse.is-slot-2 {
+    bottom: calc(max(10px, var(--native-safe-bottom, var(--safe-bottom))) + 226px + var(--cosmic-shell-lift));
+    left: 14px;
+  }
+
+  .cosmic-awe-bar {
+    left: 12px;
+    /* 右边留出远近拉杆（宽 36px）的位置，遥测数字条不再被拉杆下端压住（T9 补测） */
+    right: calc(max(var(--map-corner-side), var(--safe-right)) + 44px);
+    bottom: calc(max(var(--floating-tabbar-clearance), var(--cosmic-shell-lift)) + 10px);
+    gap: 8px;
+  }
+
+  .cosmic-awe-numbers {
+    gap: 14px;
+  }
+
+  .awe-stat-value {
+    font-size: 17px;
+  }
+
+  .awe-stat-sub {
+    display: none;
+  }
+
+  .awe-divider {
+    height: 26px;
+  }
+
+  .cosmic-awe-foot {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .awe-micro-actions {
+    justify-content: center;
+  }
+
+  .starfield-verse-text {
+    font-size: 12px;
+    line-height: 1.58;
+  }
+
+  .infinity-scripture-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+/* 首屏简明操作引导胶囊 */
+.cosmic-onboard-hint {
+  position: absolute;
+  left: 50%;
+  top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 52px);
+  transform: translateX(-50%);
+  z-index: 24;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: min(92cqw, 520px);
+  padding: 7px 10px 7px 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-text);
+  font-size: 12px;
+  line-height: 1.35;
+  box-shadow: var(--shadow-hud);
+}
+
+.cosmic-onboard-hint > svg {
+  flex-shrink: 0;
+  color: var(--cosmic-hud-gold);
+}
+
+.cosmic-onboard-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cosmic-onboard-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--cosmic-hud-muted);
+  cursor: pointer;
+}
+
+@container app (max-width: 720px) {
+  /* 手机：靠左放，右边让出拉杆胶囊（拉到「无限」时胶囊在最上面） */
+  .cosmic-onboard-hint {
+    top: calc(max(10px, var(--native-safe-top, var(--safe-top))) + 44px);
+    left: 10px;
+    right: 142px;
+    transform: none;
+    max-width: none;
+    border-radius: var(--radius-md);
+    padding: 6px 8px 6px 11px;
+    font-size: 11.5px;
+  }
+
+  .cosmic-onboard-text {
+    white-space: normal;
+  }
+}
+
+/* 平板宽度：右侧两段经文同样让开拉杆 */
+@container app (min-width: 641px) and (max-width: 960px) {
+  .starfield-verse.is-slot-1,
+  .starfield-verse.is-slot-3 {
+    right: 148px;
+  }
+}

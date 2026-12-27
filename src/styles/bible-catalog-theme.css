@@ -1,0 +1,34 @@
+/* 共用目录组件（src/shared/bible-catalog，正本在 01AskBible，D-392）在看到里的主题。
+   样子和操作在正本里改；这里只把它的 --bcat-* 变量接到看到的令牌上。 */
+.bcat-root {
+  --bcat-z: 90;
+  --bcat-backdrop: var(--bg-scrim);
+  --bcat-panel-bg: var(--bg-sheet);
+  --bcat-panel-image: none;
+  --bcat-panel-border: var(--border-subtle);
+  --bcat-shadow: var(--world-shadow-core);
+  --bcat-ink: var(--text-primary);
+  --bcat-ink-2: var(--text-secondary);
+  --bcat-ink-3: var(--text-muted);
+  --bcat-title-ink: var(--text-primary);
+  --bcat-footer-ink: var(--text-secondary);
+  --bcat-on-accent: var(--text-on-accent);
+  --bcat-line: var(--border-subtle);
+  --bcat-surface: var(--bg-card);
+  --bcat-button-bg: var(--bg-card-subtle);
+  --bcat-focus: var(--border-accent);
+  --bcat-body-height: min(600px, 66cqh);
+  --bcat-pad-bottom: calc(max(var(--space-3), var(--safe-bottom)) + var(--keyboard-inset));
+  font-family: var(--font-sans-body);
+  /* 嵌入页面的形态（查到、听到在用）看到没用到，只按门禁声明默认值 */
+  --bcat-embed-height: 100cqh;
+  --bcat-embed-top: 0px;
+  --bcat-embed-bottom: 0px;
+}
+
+/* 手机横屏：高度矮、宽度够，章号排 8 列 */
+@container app (max-height: 480px) {
+  .bcat-root[data-layout='narrow'] .bcat-chapters {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,686 @@
+/* 宇宙九阶空间尺度控制栏、深空 HUD、极简天文遥测底栏与「无限」静思界面 */
+/* 谷歌地球式右侧空间尺度控制栏（圣地 -> 大景 -> 地球 -> 太阳系 -> 银河系 -> 无限星云） */
+.cosmic-scale-rail {
+  position: absolute;
+  right: 12px;
+  top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 88px);
+  z-index: 14;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 3px;
+  padding: 5px;
+  border-radius: var(--radius-md);
+  background: var(--bg-hud-pill);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-hud);
+}
+
+.scale-step-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 0;
+}
+
+.voyage-play-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-accent);
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+.scale-step-btn:active {
+  transform: scale(0.95);
+}
+
+.scale-tier-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.scale-tier-btn {
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.scale-tier-btn.is-active {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+/* 宇宙天体尺度题铭与回跳锚点 */
+.cosmic-banner {
+  position: absolute;
+  top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 86px);
+  left: 12px;
+  right: 78px;
+  max-width: 520px;
+  z-index: 13;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  border-radius: var(--radius-md);
+  background: var(--cosmic-hud-bg);
+  border: 1px solid var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--shadow-hud);
+  pointer-events: none;
+}
+
+.cosmic-banner-scale {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cosmic-banner-verse {
+  font-size: 11.5px;
+  color: var(--cosmic-hud-muted);
+}
+
+.cosmic-banner.is-abyss {
+  opacity: 0.72;
+}
+
+.cosmic-anchor-pin {
+  position: absolute;
+  transform: translate(-50%, -115%);
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--cosmic-hud-bg);
+  border: 1px solid var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--shadow-hud);
+  cursor: pointer;
+  text-align: left;
+}
+
+.cosmic-anchor-pin.is-primary {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.cosmic-anchor-pin.is-primary .cosmic-anchor-copy span {
+  color: var(--text-on-accent);
+  opacity: 0.9;
+}
+
+.cosmic-anchor-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.cosmic-anchor-copy strong {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cosmic-anchor-copy span {
+  font-size: 10.5px;
+  color: var(--cosmic-hud-muted);
+  white-space: nowrap;
+}
+
+/* ============================================================================
+ * 太空深空模式（地球 -> 太阳系 -> 银河系 -> 万千星云 -> 无限）电影级黑金通透 HUD
+ * 100% 消费 tokens.css 令牌，零硬编码色值，桌面 1280px 与手机 390px 双端零溢出。
+ * ============================================================================ */
+.top-hud.is-space-mode .hud-brand-pill,
+.top-hud.is-space-mode .icon-btn {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.top-hud.is-space-mode .hud-chapter-title {
+  color: var(--cosmic-hud-text);
+}
+
+/* 太空段左上角「宇宙尺度巡礼」是一枚按钮：点它从地球开始自动长镜头 */
+.hud-brand-pill.is-action {
+  font: inherit;
+  cursor: pointer;
+  color: var(--cosmic-hud-gold);
+  transition: border-color 0.2s ease;
+}
+
+.hud-brand-pill.is-action:hover,
+.hud-brand-pill.is-action:focus-visible {
+  border-color: var(--cosmic-hud-border-gold);
+  outline: none;
+}
+
+/* 「资料」开关：手机上也带字（别的顶栏按钮手机上不出现，它是唯一入口） */
+.top-hud .hud-books-trigger.hud-details-toggle {
+  width: auto;
+  padding: 0 12px;
+}
+
+.top-hud .hud-details-toggle .hud-trigger-label {
+  display: inline;
+}
+
+.top-hud.is-space-mode .hud-book-tag {
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+}
+
+.cosmic-scale-rail.is-space-mode {
+  display: none;
+}
+
+.cosmic-scale-rail.is-space-mode .scale-tier-btn {
+  color: var(--cosmic-hud-muted);
+}
+
+.cosmic-scale-rail.is-space-mode .scale-tier-btn.is-active {
+  background: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+}
+
+.cosmic-scale-rail.is-space-mode .scale-step-btn {
+  background: var(--cosmic-hud-surface);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+}
+
+.cosmic-scale-rail.is-space-mode .voyage-play-btn {
+  background: var(--cosmic-hud-surface-accent);
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+
+/* 极简震撼宇宙底栏（零厚重黑框、零频谱仪表盘，仅留直击人心的实时尺度巨数与一根细金标尺） */
+.cosmic-awe-bar {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: calc(max(var(--floating-tabbar-clearance), var(--cosmic-shell-lift)) + 12px);
+  max-width: 720px;
+  margin: 0 auto;
+  z-index: 22;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-shadow: var(--cosmic-starfield-text-shadow);
+}
+
+.cosmic-awe-numbers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+.awe-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.awe-stat-label {
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  color: var(--cosmic-hud-muted);
+}
+
+.awe-stat-value {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--cosmic-hud-text);
+  white-space: nowrap;
+}
+
+.awe-stat.is-gold .awe-stat-value {
+  color: var(--cosmic-hud-gold);
+}
+
+.awe-stat-value small {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--cosmic-hud-muted);
+}
+
+.awe-stat-sub {
+  font-size: 11px;
+  color: var(--cosmic-hud-muted);
+  opacity: 0.9;
+}
+
+.awe-note {
+  margin: 4px 0 0;
+  font-size: 10px;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--cosmic-hud-muted);
+  opacity: 0.8;
+}
+
+/* 「资料」里的入口：图片与数据来源页（T7） */
+.awe-sources-link {
+  display: block;
+  margin: 2px auto 0;
+  padding: var(--space-1) var(--space-2);
+  border: 0;
+  background: transparent;
+  color: var(--cosmic-hud-muted);
+  font: inherit;
+  font-size: 10px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.awe-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--cosmic-hud-border-gold);
+  opacity: 0.55;
+  flex-shrink: 0;
+}
+
+.cosmic-awe-foot {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.awe-progress-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.awe-ticks {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 10.5px;
+  color: var(--cosmic-hud-muted);
+}
+
+.awe-micro-actions {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.awe-micro-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-starfield-bar-bg);
+  color: var(--cosmic-hud-muted);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.awe-micro-btn.is-on {
+  border-color: var(--cosmic-hud-cyan);
+  color: var(--cosmic-hud-cyan);
+}
+
+.awe-micro-btn.is-gold {
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.is-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 细金对数尺度线 */
+.telemetry-log-track {
+  position: relative;
+  height: 2px;
+  border-radius: var(--radius-pill);
+  background: var(--cosmic-hud-track);
+}
+
+.telemetry-log-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: var(--radius-pill);
+  background: var(--cosmic-hud-gold);
+}
+
+.telemetry-log-cursor {
+  position: absolute;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--cosmic-hud-text);
+  border: 2px solid var(--cosmic-hud-gold);
+  transform: translate(-50%, -50%);
+}
+
+.telemetry-tick {
+  white-space: nowrap;
+  opacity: 0.62;
+}
+
+.telemetry-tick.is-near {
+  opacity: 1;
+  color: var(--cosmic-hud-gold);
+  font-weight: 700;
+}
+
+.telemetry-quote {
+  color: var(--cosmic-hud-muted);
+}
+
+.telemetry-verse {
+  color: var(--cosmic-hud-gold);
+  font-family: var(--font-serif-title);
+  font-weight: 600;
+}
+
+/* 「无限」深邃静思全屏画面 */
+.infinity-stage-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 11;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.infinity-center-meditation {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 28px 24px;
+  background: var(--cosmic-infinity-glow);
+}
+
+.infinity-symbol-ring {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.infinity-kicker {
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  color: var(--cosmic-hud-muted);
+}
+
+.infinity-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 0.36em;
+  padding-left: 0.36em;
+  color: var(--cosmic-hud-text);
+}
+
+.infinity-verse {
+  margin: 2px 0 0;
+  font-family: var(--font-serif-title);
+  font-size: 16px;
+  color: var(--cosmic-hud-gold);
+  letter-spacing: 0.06em;
+}
+
+.infinity-live-counters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 6px 0 2px;
+}
+
+.infinity-counter-item {
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  background: var(--cosmic-hud-bg);
+  border: 1px solid var(--cosmic-hud-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 185px;
+}
+
+.infinity-counter-item span {
+  font-size: 10.5px;
+  color: var(--cosmic-hud-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.infinity-counter-item strong {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--cosmic-hud-gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.infinity-reflection {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--cosmic-hud-muted);
+}
+
+.infinity-return-btn {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-gold);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.infinity-passage-stage,
+.infinity-final-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  will-change: opacity, transform;
+}
+
+.infinity-passage-quote {
+  margin: 0;
+  max-width: 34ch;
+  font-family: var(--font-serif-title);
+  font-size: 20px;
+  line-height: 1.85;
+  letter-spacing: 0.04em;
+  color: var(--cosmic-hud-text);
+  font-weight: 400;
+}
+
+.infinity-passage-ref,
+.infinity-final-ref {
+  font-style: normal;
+  font-size: 12.5px;
+  letter-spacing: 0.14em;
+  color: var(--cosmic-hud-gold);
+}
+
+.infinity-final-quote {
+  margin: 4px 0 0;
+  max-width: 30ch;
+  font-family: var(--font-serif-title);
+  font-size: 22px;
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+  color: var(--cosmic-hud-text);
+  font-weight: 500;
+}
+
+.infinity-stage-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 6px;
+}
+
+.infinity-stage-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cosmic-hud-border);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.infinity-stage-dot.is-active {
+  background: var(--cosmic-hud-gold);
+  transform: scale(1.25);
+}
+
+/* 手机竖屏 390px 优雅降级防溢出 */
+@container app (max-width: 640px) {
+  .cosmic-telemetry-dock {
+    left: 10px;
+    right: 10px;
+    bottom: max(10px, var(--native-safe-bottom, var(--safe-bottom)));
+    padding: 10px 11px 9px;
+    gap: 7px;
+  }
+
+  .telemetry-metrics-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+
+  .telemetry-metric-cell.is-wide {
+    grid-column: 1 / -1;
+  }
+
+  .telemetry-log-ticks em {
+    display: none;
+  }
+
+  .telemetry-footnote {
+    gap: 4px;
+  }
+
+  .telemetry-quote {
+    display: none;
+  }
+
+  .telemetry-live-ticker {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  /* 右边让出远近拉杆，免得静思经文压在拉杆上 */
+  .infinity-stage-overlay {
+    padding: 64px 84px 24px 16px;
+  }
+
+  .infinity-counter-item {
+    min-width: 100%;
+  }
+
+  .infinity-title {
+    font-size: 30px;
+  }
+}
+
+@container app (max-width: 760px) {
+  .cosmic-banner {
+    top: calc(max(10px, var(--native-safe-top, var(--safe-top))) + 84px);
+    left: 10px;
+    right: 78px;
+  }
+  .cosmic-scale-rail {
+    display: none;
+    top: calc(max(10px, var(--native-safe-top, var(--safe-top))) + 124px);
+    right: 10px;
+    padding: 4px;
+    gap: 3px;
+  }
+
+  .cosmic-scale-rail.is-mobile-open {
+    display: flex;
+  }
+
+  .scale-step-btn {
+    height: 34px;
+  }
+
+  .scale-tier-btn {
+    padding: 4px 6px;
+    font-size: 10.5px;
+  }
+}

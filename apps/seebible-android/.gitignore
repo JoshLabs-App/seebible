@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+keystore.properties
+*.keystore
+*.jks
+.DS_Store
+app/src/main/assets/app-pack/*
+!app/src/main/assets/app-pack/.gitkeep

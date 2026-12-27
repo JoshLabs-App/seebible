@@ -1,0 +1,568 @@
+/* 创世全图七大古邦国领土水印、10 条路线图例与城邑详情卡 */
+/* ============================================================================
+ * 创世全图 · 七大古邦国领土水印、古邦筛选横条与博物馆级建筑特色卡片
+ * 100% 消费 tokens.css 令牌，手机 390px 与桌面 1280px 双端零溢出。
+ * ============================================================================ */
+.realm-territory-watermark {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 4px 10px;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-accent);
+  background: var(--bg-hud-pill);
+  color: var(--accent-covenant);
+  cursor: pointer;
+  opacity: 0.88;
+  transition: transform 0.16s ease, opacity 0.16s ease, border-color 0.16s ease;
+}
+
+.realm-territory-watermark:hover,
+.realm-territory-watermark.is-focused {
+  opacity: 1;
+  border-style: solid;
+  border-color: var(--accent-ochre);
+  transform: translate(-50%, -50%) scale(1.04);
+}
+
+.realm-wm-name {
+  font-family: var(--font-serif-title);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+.realm-wm-sub {
+  font-size: 10px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.genesis-realms-strip {
+  position: absolute;
+  top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 48px);
+  left: 12px;
+  right: 84px;
+  z-index: 12;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.genesis-realms-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.realm-chip {
+  flex-shrink: 0;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  white-space: nowrap;
+}
+
+.realm-chip.is-active {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  border-color: var(--accent-ochre);
+}
+
+.genesis-spot-card {
+  position: absolute;
+  left: 14px;
+  bottom: max(16px, var(--native-safe-bottom, var(--safe-bottom)));
+  width: min(440px, calc(100cqw - 96px));
+  max-height: min(62cqh, 470px);
+  overflow-y: auto;
+  z-index: 24;
+  padding: 15px 16px 14px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-sheet);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sheet);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.genesis-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.genesis-card-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.genesis-realm-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+}
+
+.genesis-era-tag {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.genesis-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.genesis-card-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.genesis-feature-strip {
+  padding: 9px 11px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.genesis-feature-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.genesis-feature-label {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: var(--radius-xs);
+  background: var(--accent-river-soft);
+  color: var(--accent-river);
+}
+
+.genesis-scripture-quote {
+  margin: 0;
+  padding: 8px 11px;
+  border-left: 3px solid var(--accent-ochre);
+  border-radius: var(--radius-xs);
+  background: var(--bg-card-subtle);
+  font-family: var(--font-serif-title);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--accent-covenant);
+}
+
+.genesis-card-desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.56;
+  color: var(--text-secondary);
+}
+
+.genesis-card-desc strong {
+  color: var(--text-primary);
+}
+
+.genesis-spot-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.genesis-mini-spot-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.genesis-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.genesis-action-primary,
+.genesis-action-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.genesis-action-primary {
+  border: none;
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.genesis-action-secondary {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+
+.realm-chip.is-route-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+}
+
+/* 直接印在三维古商道丝带上的无框可点击路标 */
+.map-route-callout {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-primary);
+  text-shadow: var(--map-ink-halo);
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.14s ease;
+}
+
+.map-route-callout:hover,
+.map-route-callout.is-active {
+  background: var(--map-ink-chip-bg);
+  border-color: var(--border-accent);
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+.map-route-callout-name {
+  letter-spacing: 0.03em;
+}
+
+.map-route-callout-era {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: var(--accent-covenant);
+}
+
+/* 展开时的创世记 10 条路线清单（默认收起零遮挡，展开带温润清晰底色与边框，字迹一目了然！） */
+.genesis-map-legend {
+  position: absolute;
+  left: 14px;
+  top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 88px);
+  max-height: calc(100cqh - 210px);
+  z-index: 20;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: min(264px, calc(100cqw - 96px));
+  padding: 10px 10px 9px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-hud-pill);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-hud);
+  overflow: hidden;
+}
+
+.genesis-legend-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 0 2px 6px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.genesis-legend-title {
+  font-family: var(--font-serif-title);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+}
+
+.genesis-legend-mode {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.genesis-legend-mode.is-on {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.genesis-legend-close {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.genesis-legend-rows {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.genesis-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 7px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 11.5px;
+  line-height: 1.25;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.genesis-legend-row:hover {
+  background: var(--bg-card);
+}
+
+.genesis-legend-row.is-selected {
+  background: var(--accent-ochre-soft);
+  border-color: var(--accent-ochre);
+}
+
+.legend-order {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.legend-name {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.legend-era {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: var(--accent-covenant);
+  white-space: nowrap;
+}
+
+/* 聚焦单条路线时，在左下海面空白处印刻的透明无框经文与城邑链 */
+.genesis-route-map-note {
+  position: absolute;
+  left: 16px;
+  bottom: max(16px, var(--native-safe-bottom, var(--safe-bottom)));
+  max-width: min(460px, calc(100cqw - 112px));
+  z-index: 17;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-shadow: var(--map-ink-halo);
+}
+
+.route-note-head {
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.route-note-head strong {
+  font-family: var(--font-serif-title);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.route-note-meta {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--accent-covenant);
+}
+
+.route-note-clear {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--map-ink-chip-bg);
+  color: var(--text-primary);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.route-note-quote {
+  margin: 0;
+  padding-left: 8px;
+  border-left: 2px solid var(--accent-ochre);
+  font-family: var(--font-serif-title);
+  font-size: 12px;
+  line-height: 1.54;
+  color: var(--text-primary);
+}
+
+.genesis-route-waypoints {
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.genesis-wp-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.genesis-waypoint-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2.5px 7px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--map-ink-chip-bg);
+  color: var(--text-primary);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.genesis-wp-idx {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  font-size: 9.5px;
+  font-weight: 700;
+}
+
+.genesis-wp-sep {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+@container app (max-width: 640px) {
+  .genesis-realms-strip {
+    right: 12px;
+  }
+
+  .genesis-map-legend {
+    left: 10px;
+    top: calc(max(10px, var(--native-safe-top, var(--safe-top))) + 114px);
+    max-width: 185px;
+  }
+
+  .legend-era {
+    display: none;
+  }
+
+  .genesis-route-map-note {
+    left: 10px;
+    right: 72px;
+    max-width: none;
+    bottom: max(12px, var(--native-safe-bottom, var(--safe-bottom)));
+  }
+
+  .genesis-spot-card {
+    left: 10px;
+    right: 10px;
+    width: auto;
+    bottom: max(10px, var(--native-safe-bottom, var(--safe-bottom)));
+    max-height: 54cqh;
+    padding: 12px 13px;
+  }
+
+  .realm-wm-sub {
+    display: none;
+  }
+}
+
+@container app (max-width: 760px) {
+  .genesis-realms-strip {
+    top: calc(max(10px, var(--native-safe-top, var(--safe-top))) + 44px);
+    left: 10px;
+    right: 10px;
+    gap: 6px;
+  }
+}

@@ -1,0 +1,502 @@
+/* ============================================================================
+ * 历史纵深、耶路撒冷千年时光与圣地海拔剖面内部控件样式（容器与行由 IosSheet 统一提供）
+ * 100% 使用 src/styles/tokens.css 令牌，零硬编码色值，零 backdrop-filter，
+ * 严保 390px 手机端零横向溢出，适配浅色/深色主题。
+ * ============================================================================ */
+
+.history-stepper-inner,
+.history-bars-group-ios,
+.history-svg-card-ios {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ios-check-ico {
+  color: var(--accent-ochre);
+  flex-shrink: 0;
+}
+
+.ios-sheet.is-dark-surface .ios-check-ico {
+  color: var(--cosmic-hud-gold);
+}
+
+.history-stepper-head,
+.history-card-top,
+.history-svg-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.history-year-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.history-stepper-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.history-step-btn {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card-subtle);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.history-step-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.history-step-counter {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.history-range-slider {
+  width: 100%;
+  accent-color: var(--accent-ochre);
+  cursor: pointer;
+}
+
+.history-chip-strip,
+.history-profile-switcher,
+.history-point-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.history-epoch-chip,
+.history-profile-pill,
+.history-point-chip {
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.history-epoch-chip.is-intertestamental {
+  border-color: var(--border-accent);
+  color: var(--accent-ochre);
+  font-weight: 700;
+}
+
+.history-epoch-chip.is-active,
+.history-profile-pill.is-active,
+.history-point-chip.is-active {
+  background: var(--accent-ochre);
+  border-color: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.history-point-chip.is-below-sea:not(.is-active) {
+  border-color: var(--accent-river);
+  color: var(--accent-river);
+  background: var(--accent-river-soft);
+}
+
+.history-card-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.history-cert-badge,
+.history-distance-badge {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.history-cert-badge.cert-certain {
+  background: var(--cert-certain-bg);
+  color: var(--cert-certain-fg);
+}
+
+.history-cert-badge.cert-mainstream {
+  background: var(--cert-mainstream-bg);
+  color: var(--cert-mainstream-fg);
+}
+
+.history-cert-badge.cert-debated {
+  background: var(--cert-debated-bg);
+  color: var(--cert-debated-fg);
+}
+
+.history-distance-badge {
+  background: var(--accent-river-soft);
+  color: var(--accent-river);
+}
+
+.history-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.history-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.history-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.history-info-box,
+.history-shift-callout {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.history-shift-callout {
+  border-left: 3px solid var(--accent-ochre);
+}
+
+.history-info-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent-ochre);
+}
+
+.history-info-text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.history-subphases {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--accent-ochre-soft);
+  border: 1px solid var(--border-accent);
+}
+
+.history-subphases-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-ochre);
+}
+
+.history-subphase-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.history-subphase-item {
+  padding: var(--space-2);
+  border-radius: var(--radius-xs);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.history-subphase-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-size: 12px;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+}
+
+.history-subphase-head span {
+  font-size: 11px;
+  color: var(--accent-ochre);
+  font-weight: 600;
+}
+
+.history-subphase-item p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.history-timeline-nodes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+  gap: 6px;
+}
+
+.history-timeline-node {
+  padding: 6px 8px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.history-timeline-node.is-active {
+  background: var(--accent-ochre-soft);
+  border-color: var(--accent-ochre);
+  color: var(--text-primary);
+}
+
+.history-node-year {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--accent-ochre);
+}
+
+.history-node-name {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.history-bars-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.history-metric-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.history-metric-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.history-metric-head strong {
+  font-size: 12px;
+  color: var(--text-primary);
+}
+
+.history-progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-card-subtle);
+  overflow: hidden;
+}
+
+.history-progress-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+}
+
+.history-progress-fill.is-area {
+  background: var(--accent-ochre);
+}
+
+.history-progress-fill.is-height {
+  background: var(--accent-river);
+}
+
+.history-svg-subtitle {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.history-svg-wrap {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border-subtle);
+  padding: var(--space-2);
+  box-sizing: border-box;
+}
+
+.history-elevation-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.elev-grid-line {
+  stroke: var(--border-subtle);
+  stroke-width: 1;
+}
+
+.elev-sea-line {
+  stroke: var(--accent-river);
+  stroke-width: 1.25;
+  stroke-dasharray: 4 3;
+}
+
+.elev-axis-text {
+  font-size: 9px;
+  fill: var(--text-muted);
+  text-anchor: end;
+}
+
+.elev-sea-text {
+  font-size: 9px;
+  font-weight: 700;
+  fill: var(--accent-river);
+  text-anchor: end;
+}
+
+.elev-sea-tag {
+  font-size: 9px;
+  font-weight: 600;
+  fill: var(--accent-river);
+  text-anchor: end;
+}
+
+.elev-area-fill {
+  fill: var(--accent-ochre-soft);
+}
+
+.elev-line-stroke {
+  fill: none;
+  stroke: var(--accent-ochre);
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.elev-node-group {
+  cursor: pointer;
+}
+
+.elev-node-hit {
+  fill: transparent;
+}
+
+.elev-node-dot {
+  stroke: var(--bg-card);
+  stroke-width: 1.8;
+}
+
+.elev-node-dot.is-above-sea {
+  fill: var(--accent-ochre);
+}
+
+.elev-node-dot.is-below-sea {
+  fill: var(--accent-river);
+}
+
+.elev-node-dot.is-selected {
+  stroke: var(--text-primary);
+  stroke-width: 2.2;
+}
+
+.elev-node-val {
+  font-size: 8.5px;
+  font-weight: 600;
+  fill: var(--text-secondary);
+  text-anchor: middle;
+}
+
+.history-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.history-btn-primary,
+.history-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.history-btn-primary {
+  border: 1px solid var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.history-btn-secondary {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card-subtle);
+  color: var(--text-primary);
+}
+
+.ios-sheet.is-dark-surface .history-timeline-node {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-muted);
+}
+
+.ios-sheet.is-dark-surface .history-timeline-node.is-active {
+  background: var(--cosmic-hud-surface-accent);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-hud-text);
+}
+
+.ios-sheet.is-dark-surface .history-svg-wrap {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+}
+
+.ios-sheet.is-dark-surface .elev-node-val {
+  fill: var(--cosmic-hud-text);
+}

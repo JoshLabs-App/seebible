@@ -1,0 +1,760 @@
+/* ============================================================================
+ * iPhone 原生式界面：底部抽屉 / 导航栏 / 分组列表 / 系统开关 / 分段控件
+ * 全部只消费 tokens.css 令牌，禁止野生色值。加载顺序在 app.css 之后，可覆盖旧的网页式样式。
+ * ============================================================================ */
+
+/* ---------- 遮罩与抽屉（从底部弹起，手机端占满宽度） ---------- */
+.ios-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: var(--bg-scrim);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 8px calc(max(var(--floating-tabbar-clearance), var(--keyboard-inset, 0px)) + var(--floating-stack-gap));
+  transition: padding-bottom 0.18s ease-out;
+  animation: ios-fade-in 0.22s ease-out;
+}
+
+.seamless-atlas-shell.is-embedded .ios-scrim {
+  padding: 0 0 var(--keyboard-inset, 0px);
+}
+
+.ios-sheet {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  max-height: calc(var(--sheet-max-height) - var(--floating-tabbar-clearance) - var(--floating-stack-gap));
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-sheet);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sheet);
+  overflow: hidden;
+  animation: ios-sheet-up 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.seamless-atlas-shell.is-embedded .ios-sheet {
+  max-height: var(--sheet-max-height);
+  border-radius: 14px 14px 0 0;
+  border: none;
+}
+
+/* 抽屉顶部小横条（grabber）：系统 Sheet 的标志 */
+.ios-grabber-btn {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 6px 0 2px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.ios-grabber-btn .ios-grabber {
+  margin: 0;
+}
+
+.ios-grabber {
+  width: 36px;
+  height: 5px;
+  margin: 6px auto 0;
+  border-radius: 3px;
+  background: var(--border-strong);
+  flex-shrink: 0;
+}
+
+/* 导航栏：可选左侧返回 + 标题 + 右侧纯文字「完成」 */
+.ios-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 50px;
+  padding: 6px 16px 6px 20px;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ios-navbar-leading {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ios-navbar-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 40px;
+  padding: 0 6px 0 0;
+  margin-left: -6px;
+  border: none;
+  background: transparent;
+  color: var(--accent-ochre);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ios-navbar-titles {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.ios-navbar-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ios-navbar-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ios-navbar-done {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0 4px 0 12px;
+  border: none;
+  background: transparent;
+  color: var(--accent-ochre);
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ios-sheet-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 14px 0 18px;
+  min-height: 0;
+}
+
+.ios-pinned-header {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-sheet);
+}
+
+.ios-search-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 10px;
+  border-radius: 10px;
+  background: var(--bg-card-subtle);
+  color: var(--text-muted);
+}
+
+.ios-search-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+.ios-search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.ios-search-clear {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background: var(--border-subtle);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.ios-chip-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.ios-chip-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.ios-filter-pill {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ios-filter-pill.is-active {
+  background: var(--accent-ochre);
+  border-color: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+/* ---------- 分组列表（inset grouped） ---------- */
+.ios-group-wrap {
+  margin: 0 16px 20px;
+}
+
+.ios-group-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 4px 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.ios-group {
+  background: var(--bg-card);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.ios-group-footer {
+  margin: 6px 16px 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.ios-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 16px;
+  text-align: left;
+  text-decoration: none;
+  cursor: default;
+}
+
+.ios-row + .ios-row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 16px;
+  right: 0;
+  height: 1px;
+  background: var(--border-subtle);
+}
+
+.ios-row.is-button,
+.ios-row.is-link {
+  cursor: pointer;
+}
+
+.ios-row.is-button:active,
+.ios-row.is-link:active {
+  background: var(--bg-card-subtle);
+}
+
+.ios-row.is-selected {
+  background: var(--accent-ochre-soft);
+}
+
+.ios-row:disabled {
+  opacity: 0.5;
+}
+
+.ios-row-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ios-order-badge {
+  flex-shrink: 0;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 5px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card-subtle);
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.ios-row.is-selected .ios-order-badge {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.ios-inline-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.ios-inline-pill.is-river {
+  background: var(--accent-river-soft);
+  color: var(--accent-river);
+}
+
+.ios-inline-pill.is-certain {
+  background: var(--cert-certain-bg);
+  color: var(--cert-certain-fg);
+}
+
+.ios-inline-pill.is-mainstream {
+  background: var(--cert-mainstream-bg);
+  color: var(--cert-mainstream-fg);
+}
+
+.ios-inline-pill.is-debated {
+  background: var(--cert-debated-bg);
+  color: var(--cert-debated-fg);
+}
+
+.ios-row-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+}
+
+.ios-row-main {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ios-row-title {
+  line-height: 1.3;
+  font-weight: 500;
+}
+
+.ios-row-sub {
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--text-muted);
+  word-break: break-word;
+}
+
+.ios-row-value {
+  flex-shrink: 0;
+  font-size: 16px;
+  color: var(--text-muted);
+}
+
+.ios-row-chev {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.ios-row-note {
+  font-size: 12.5px;
+  color: var(--accent-river);
+  margin-top: 2px;
+}
+
+/* ---------- 系统开关 51×31 ---------- */
+.ios-switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 51px;
+  height: 31px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: var(--border-strong);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.ios-switch.is-on {
+  background: var(--accent-ochre);
+}
+
+.ios-switch-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s ease;
+}
+
+.ios-switch.is-on .ios-switch-knob {
+  transform: translateX(20px);
+}
+
+/* ---------- 分段控件（UISegmentedControl） ---------- */
+.ios-seg {
+  display: flex;
+  padding: 2px;
+  border-radius: 9px;
+  background: var(--bg-card-subtle);
+  flex-shrink: 0;
+}
+
+.ios-seg-item {
+  flex: 1;
+  min-width: 0;
+  min-height: 30px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.ios-seg-item.is-active {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-weight: 600;
+  box-shadow: var(--shadow-card);
+}
+
+/* 建筑近赏：图片区占满，取消网页式内边距感 */
+.ios-sheet.is-monument .ios-sheet-body {
+  padding-top: 12px;
+}
+
+.ios-monument-stage {
+  margin: 0 16px;
+  border-radius: 12px;
+  background: var(--bg-card-subtle);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+}
+
+.ios-monument-stage img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ios-monument-text {
+  margin: 12px 20px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.ios-monument-sync {
+  margin: 10px 20px 0;
+  font-size: 12.5px;
+  color: var(--accent-river);
+}
+
+.ios-monument-action {
+  margin: 16px 16px 0;
+}
+
+.ios-monument-action .ios-row {
+  justify-content: center;
+  color: var(--accent-ochre);
+  font-weight: 600;
+}
+
+/* ---------- 动效 ---------- */
+@keyframes ios-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ios-sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ios-scrim,
+  .ios-sheet {
+    animation: none;
+  }
+}
+
+/* ============================================================================
+ * 手机端顶部：Apple Maps 风格 36px 圆形磨砂图标按钮（统一圆角/边框/字色，零黑方框）
+ * ============================================================================ */
+@container app (max-width: 760px) {
+  .top-hud .hud-brand-pill {
+    height: 36px;
+    padding: 0 11px;
+  }
+
+  .top-hud .hud-books-trigger,
+  .top-hud .icon-btn,
+  .top-hud .hud-share-btn {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    justify-content: center;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-hud-pill);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-hud);
+  }
+
+  .top-hud.is-space-mode .hud-books-trigger,
+  .top-hud.is-space-mode .icon-btn,
+  .top-hud.is-space-mode .hud-share-btn {
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--cosmic-hud-border);
+    background: var(--cosmic-hud-bg);
+    color: var(--cosmic-hud-text);
+    box-shadow: var(--cosmic-hud-shadow);
+  }
+
+  .top-hud .hud-books-trigger .hud-trigger-label {
+    display: none;
+  }
+
+  .top-hud .hud-books-trigger.is-active,
+  .top-hud .hud-share-btn.is-copied {
+    border-color: var(--accent-ochre);
+    background: var(--bg-hud-pill);
+    color: var(--accent-ochre);
+  }
+
+  .top-hud.is-space-mode .hud-books-trigger.is-active,
+  .top-hud.is-space-mode .hud-share-btn.is-copied {
+    border-color: var(--cosmic-hud-border-gold);
+    background: var(--cosmic-hud-bg);
+    color: var(--cosmic-hud-gold);
+  }
+
+  .top-hud .icon-btn:active,
+  .top-hud .hud-books-trigger:active,
+  .top-hud .hud-share-btn:active {
+    opacity: 0.65;
+    transform: scale(0.94);
+  }
+
+  .top-hud .hud-actions {
+    gap: 6px;
+  }
+
+  /* 分幕切换：iOS 分段控件式（底色轨道 + 白色选中块），取代一排描边小胶囊 */
+  .acts-strip {
+    display: flex;
+    align-self: flex-start;
+    width: max-content;
+    max-width: calc(100% - 24px);
+    padding: 3px;
+    border-radius: 999px;
+    background: var(--bg-hud-pill);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-hud);
+  }
+
+  .acts-strip .act-chip {
+    min-height: 32px;
+    padding: 0 12px;
+    border: none;
+    border-radius: 999px;
+    background: transparent;
+    box-shadow: none;
+    color: var(--text-secondary);
+    font-weight: 500;
+  }
+
+  .acts-strip .act-chip.is-active {
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font-weight: 600;
+    box-shadow: var(--shadow-card);
+  }
+}
+
+/* 整行分段（如语言）：控件独占一行、等宽铺满 */
+.ios-row.is-stacked {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+
+.ios-row.is-stacked > .ios-row-main,
+.ios-row.is-stacked > .ios-row-badge {
+  flex-basis: auto;
+}
+
+.ios-row.is-stacked > .ios-row-main {
+  flex: 1 1 calc(100% - 40px);
+}
+
+.ios-row.is-stacked > .ios-seg {
+  width: 100%;
+  flex-basis: 100%;
+}
+
+.ios-row.is-stacked > .ios-seg .ios-seg-item {
+  flex: 1;
+}
+
+/* 已合并至上方 @container app (max-width: 760px) 统一圆形浮层按钮组 */
+
+/* ---------- iPhone 原生表单行、识别码登录与操作按钮 ---------- */
+.ios-input-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 6px 16px;
+  background: var(--bg-card);
+}
+
+.ios-input-label {
+  flex-shrink: 0;
+  width: 56px;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.ios-field-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 36px;
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+.ios-field-input::placeholder {
+  color: var(--text-muted);
+}
+
+.ios-form-error {
+  margin: -10px 20px 14px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--accent-warn);
+}
+
+.ios-form-actions {
+  margin: 0 16px 20px;
+}
+
+.ios-primary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 12px;
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+
+.ios-primary-btn:active {
+  opacity: 0.85;
+  transform: scale(0.99);
+}
+
+.ios-primary-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.ios-row-center {
+  justify-content: center;
+  color: var(--accent-ochre);
+  font-weight: 500;
+}
+
+.ios-row-center.is-destructive {
+  color: var(--accent-warn);
+}
+
+.ios-row-center.is-muted {
+  color: var(--text-secondary);
+}

@@ -1,0 +1,392 @@
+/* 博物馆「十二使徒」专辑：入口卡、目录页、人物页（颜色只取 tokens） */
+
+.museum-album-entry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--accent-olive);
+  background: var(--accent-olive-soft);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.museum-album-entry-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill);
+  background: var(--accent-olive);
+  color: var(--text-on-accent);
+}
+
+.museum-album-entry-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.museum-album-entry-text strong {
+  font-family: var(--font-serif-title);
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.apostle-topbar-spacer {
+  width: 72px;
+  flex-shrink: 0;
+}
+
+.apostle-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+}
+
+.apostle-hero-kicker {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-olive);
+}
+
+.apostle-hero-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.apostle-hero-desc,
+.apostle-hero-note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.apostle-hero-note {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.apostle-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.apostle-legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.apostle-kind {
+  display: inline-flex;
+  align-items: center;
+  height: 18px;
+  padding: 0 7px;
+  border-radius: var(--radius-pill);
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.apostle-kind.is-nt {
+  background: var(--accent-olive-soft);
+  color: var(--accent-olive);
+}
+
+.apostle-kind.is-early {
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+}
+
+.apostle-kind.is-late {
+  background: var(--accent-river-soft);
+  color: var(--accent-river);
+}
+
+.apostle-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@container app (min-width: 620px) {
+  .apostle-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.apostle-tile {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.apostle-tile-portrait,
+.apostle-head-portrait {
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--bg-card-subtle);
+}
+
+.apostle-tile-portrait {
+  width: 64px;
+  height: 84px;
+}
+
+.apostle-tile-portrait img,
+.apostle-head-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.apostle-tile-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.apostle-tile-no {
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.apostle-tile-name {
+  font-family: var(--font-serif-title);
+  font-size: 16px;
+}
+
+.apostle-tile-alias {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.apostle-tile-line {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.apostle-tile-regions {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 3px;
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--accent-ochre);
+}
+
+.apostle-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.apostle-head {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.apostle-head-portrait {
+  width: 96px;
+  height: 128px;
+}
+
+.apostle-head-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.apostle-name {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 22px;
+  color: var(--text-primary);
+}
+
+.apostle-name-en {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.apostle-tagline {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.apostle-portrait-note {
+  margin: -4px 0 0;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.apostle-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.apostle-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+
+.apostle-section-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.apostle-debate {
+  background: var(--bg-card-subtle);
+}
+
+.apostle-debate p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.apostle-claims,
+.apostle-places {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.apostle-claim {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.apostle-claim-text {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.apostle-refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.apostle-place {
+  display: grid;
+  grid-template-columns: 14px 1fr auto;
+  grid-template-rows: auto auto;
+  column-gap: 8px;
+  row-gap: 1px;
+  align-items: center;
+}
+
+.apostle-place-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.apostle-place-sub {
+  grid-column: 2 / 4;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.apostle-place .apostle-kind {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.apostle-swatch,
+.apostle-dot {
+  width: 12px;
+  height: 12px;
+  grid-row: 1;
+}
+
+.apostle-swatch {
+  border-radius: var(--radius-sm);
+  border: 2px dashed var(--accent-ochre);
+  background: var(--accent-ochre-soft);
+}
+
+.apostle-swatch.is-nt {
+  border-style: solid;
+  border-color: var(--accent-olive);
+  background: var(--accent-olive-soft);
+}
+
+.apostle-swatch.is-late {
+  border-color: var(--accent-river);
+  background: var(--accent-river-soft);
+}
+
+.apostle-dot {
+  border-radius: var(--radius-pill);
+  background: var(--accent-ochre);
+}
+
+.apostle-dot.is-nt {
+  background: var(--accent-olive);
+}
+
+.apostle-dot.is-late {
+  background: var(--accent-river);
+}
+
+.apostle-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}

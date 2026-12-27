@@ -1,0 +1,698 @@
+/* ============================================================================
+ * 无缝 3D 圣经世界地图：全局壳层、宇宙背景、顶栏 HUD、时代筛条与底部 TabBar
+ * ============================================================================ */
+
+.seamless-atlas-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: var(--cosmic-void);
+  overflow: hidden;
+  font-family: var(--font-sans-body);
+}
+
+/* 交给太空前的退场：整屏盖一层深空色渐显，随后与「沉入深空」幕布（同色）无缝接上。
+ * 不再把整页调成透明——透明会露出底下的浅色页底，暗场里闪一下米色（D-538） */
+.seamless-atlas-shell::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 90;
+  background: var(--cosmic-void);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease-in;
+}
+
+.seamless-atlas-shell.is-exiting-space::after {
+  opacity: 1;
+}
+
+.seamless-space-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--cosmic-void);
+  background-image:
+    radial-gradient(1.6px 1.6px at 14% 18%, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 29% 11%, var(--cosmic-hud-gold) 50%, transparent 100%),
+    radial-gradient(1.8px 1.8px at 46% 24%, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 67% 14%, var(--cosmic-hud-cyan) 50%, transparent 100%),
+    radial-gradient(1.6px 1.6px at 84% 22%, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(1.4px 1.4px at 9% 46%, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 22% 68%, var(--cosmic-hud-gold) 50%, transparent 100%),
+    radial-gradient(1.6px 1.6px at 78% 42%, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(1.4px 1.4px at 91% 64%, var(--cosmic-hud-cyan) 50%, transparent 100%),
+    radial-gradient(1.2px 1.2px at 56% 79%, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(circle at 50% 62%, var(--cosmic-hud-surface-accent) 0%, transparent 62%);
+  transition: opacity 0.25s linear;
+}
+
+/* 远景细密星点：小块平铺，缩到太空时整屏都是星空 */
+.seamless-space-backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.7;
+  background-image:
+    radial-gradient(1px 1px at 12px 20px, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(1px 1px at 70px 64px, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(1px 1px at 132px 18px, var(--cosmic-hud-cyan) 50%, transparent 100%),
+    radial-gradient(1px 1px at 40px 118px, var(--cosmic-hud-text) 50%, transparent 100%),
+    radial-gradient(1px 1px at 104px 150px, var(--cosmic-hud-gold) 50%, transparent 100%),
+    radial-gradient(1px 1px at 160px 96px, var(--cosmic-hud-text) 50%, transparent 100%);
+  background-size: 180px 180px;
+}
+
+.seamless-atlas-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  transition: opacity 0.45s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seamless-atlas-canvas {
+    transition: none;
+  }
+}
+
+.seamless-cloud-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.genesis-creation-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 2.35s ease-in-out;
+}
+
+.genesis-creation-canvas.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+/* 创世记第 1 章深空/山海双境自适应顶栏与九幕导览胶囊 */
+.seamless-topbar.is-cosmic-stage .seamless-pill-btn {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-pill-btn.is-active-pill {
+  border-color: var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-gold);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-read-chapter-pill {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-read-chapter-pill:hover {
+  border-color: var(--cosmic-hud-border-gold);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-read-chapter-book {
+  color: var(--cosmic-hud-text);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-read-chapter-num {
+  color: var(--cosmic-hud-gold);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-read-chapter-pill svg {
+  color: var(--cosmic-hud-muted);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-nav-icon {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-nav-icon.is-sound-muted {
+  color: var(--cosmic-hud-muted);
+}
+
+.seamless-topbar.is-cosmic-stage .seamless-nav-icon.is-tool-active,
+.seamless-topbar.is-cosmic-stage .seamless-nav-icon:hover {
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.creation-step-hud {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  pointer-events: none;
+}
+
+.creation-step-rail {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 1px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.creation-step-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.creation-step-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+.creation-step-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  opacity: 0.55;
+  flex-shrink: 0;
+}
+
+.creation-step-pill.is-passed .creation-step-dot {
+  background: var(--accent-olive);
+  opacity: 0.9;
+}
+
+.creation-step-pill.is-active {
+  background: var(--accent-ochre);
+  border-color: var(--accent-ochre);
+  color: var(--text-on-accent);
+  box-shadow: var(--shadow-hud);
+}
+
+.creation-step-pill.is-active .creation-step-dot {
+  background: var(--text-on-accent);
+  opacity: 1;
+}
+
+.creation-step-hud.is-cosmic .creation-step-pill {
+  background: var(--cosmic-hud-surface);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-muted);
+}
+
+.creation-step-hud.is-cosmic .creation-step-pill.is-passed .creation-step-dot {
+  background: var(--cosmic-hud-cyan);
+  opacity: 0.95;
+}
+
+.creation-step-hud.is-cosmic .creation-step-pill.is-active {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-hud-gold);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.creation-step-hud.is-cosmic .creation-step-pill.is-active .creation-step-dot {
+  background: var(--cosmic-hud-gold);
+}
+
+.creation-scale-plaque {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 23px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--accent-ochre);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background-color 0.45s ease, color 0.45s ease, border-color 0.45s ease;
+}
+
+.creation-step-hud.is-cosmic .creation-scale-plaque {
+  background: var(--cosmic-starfield-bar-bg);
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.seamless-topbar {
+  position: absolute;
+  top: max(12px, var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top));
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.seamless-topbar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.seamless-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.seamless-pill-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow-hud);
+  cursor: pointer;
+}
+
+.seamless-pill-btn:hover {
+  border-color: var(--border-accent);
+  color: var(--accent-ochre);
+}
+
+.seamless-pill-btn.is-active-pill {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  border-color: var(--accent-ochre);
+}
+
+/* 听看/播放页顶栏左上角当前书卷与章号胶囊（高度 38px 对齐右侧圆形工具按钮，点击选章） */
+.seamless-read-chapter-pill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0 12px 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-hud);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    border-color 0.16s ease,
+    background-color 0.16s ease,
+    color 0.16s ease,
+    transform 0.12s ease;
+}
+
+.seamless-read-chapter-pill:hover {
+  border-color: var(--border-accent);
+}
+
+.seamless-read-chapter-pill:active {
+  transform: scale(0.97);
+}
+
+.seamless-read-chapter-book {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-serif-title);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.seamless-read-chapter-num {
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--accent-ochre);
+  font-variant-numeric: tabular-nums;
+}
+
+.seamless-read-chapter-pill svg {
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+/* 顶栏右侧工具按钮（声景开关 / 地名字号）：与左侧胶囊及罗盘统一的 HUD 语言（38×38 圆盘 + 44pt+ 隐形热区） */
+.seamless-nav-icon {
+  position: relative;
+  pointer-events: auto;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-hud);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    border-color 0.16s ease,
+    background-color 0.16s ease,
+    color 0.16s ease,
+    transform 0.12s ease;
+}
+
+.seamless-nav-icon::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+}
+
+.seamless-nav-icon.is-sound-muted {
+  color: var(--text-muted);
+}
+
+.seamless-nav-icon.is-tool-active {
+  border-color: var(--border-accent);
+  color: var(--accent-ochre);
+}
+
+.seamless-nav-icon:hover {
+  border-color: var(--border-accent);
+  color: var(--accent-ochre);
+}
+
+.seamless-nav-icon:active {
+  transform: scale(0.94);
+}
+
+/* 路线页顶栏横向书卷胶囊条 */
+/* 书卷条占满顶栏左侧到声音图标之间的全部宽度，不在半路截断 */
+.seamless-topbar-row > .seamless-topbar-actions:first-child {
+  flex: 1 1 0;
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+
+.seamless-topbar-row > .seamless-topbar-actions:last-child {
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+}
+
+.seamless-topbar-row {
+  flex-wrap: nowrap;
+}
+
+.seamless-route-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.seamless-route-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.seamless-route-strip .seamless-pill-btn {
+  flex-shrink: 0;
+}
+
+.seamless-telemetry-pill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  font-size: 12px;
+  box-shadow: var(--shadow-hud);
+  max-width: min(100%, 420px);
+}
+
+.seamless-telemetry-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-ochre);
+  flex-shrink: 0;
+}
+
+.seamless-telemetry-title {
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.seamless-telemetry-meta {
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.seamless-quick-strip {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+
+.seamless-quick-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.seamless-quick-chip {
+  flex: 0 0 auto;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  box-shadow: var(--shadow-hud);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.seamless-quick-chip.is-active,
+.seamless-quick-chip:hover {
+  border-color: var(--accent-ochre);
+  background: var(--bg-sheet);
+  color: var(--accent-ochre);
+  font-weight: 600;
+}
+
+.seamless-quick-chip.is-space-link {
+  border-color: var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-gold);
+  font-weight: 600;
+}
+
+.seamless-compass-btn {
+  position: absolute;
+  top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 46px);
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  z-index: 26;
+}
+
+.seamless-icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-hud);
+  cursor: pointer;
+}
+
+.seamless-icon-btn:hover {
+  border-color: var(--accent-ochre);
+  color: var(--accent-ochre);
+}
+
+.seamless-era-bar {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 5px 6px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  box-shadow: var(--shadow-hud);
+  scrollbar-width: none;
+}
+
+.seamless-era-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.seamless-era-chip {
+  flex: 0 0 auto;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.seamless-era-chip.is-active {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+/* 底部五栏独立悬浮胶囊导航（路线 · 听看 · 读经 · 旅程 · 探索） */
+.seamless-tabbar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: var(--floating-tabbar-bottom);
+  z-index: 80;
+  width: min(calc(100% - 2 * var(--screen-side-gutter)), 436px);
+  height: var(--floating-tabbar-height);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: center;
+  gap: 2px;
+  padding: 4px 5px;
+  border-radius: var(--radius-pill);
+  background: var(--tabbar-pill-bg);
+  border: 1px solid var(--tabbar-pill-border);
+  box-shadow: var(--shadow-tabbar-pill);
+  transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.seamless-tabbar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  height: 48px;
+  min-width: 0;
+  padding: 0 4px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--tabbar-item-fg);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.seamless-tabbar-item:hover {
+  opacity: 0.92;
+}
+
+.seamless-tabbar-item:active {
+  transform: scale(0.95);
+}
+
+.seamless-tabbar-item.is-active {
+  background: var(--tabbar-item-active-bg);
+  color: var(--accent-ochre);
+  font-weight: 600;
+}
+
+/* 示意舞台说明：经文没有记下可确指的地点时，左上角一行小字照实注明（不加底色与边框） */
+.stage-site-note {
+  position: absolute;
+  top: calc(max(12px, var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top)) + 44px);
+  left: max(16px, var(--safe-left));
+  z-index: 9;
+  margin: 0;
+  max-width: calc(100% - 96px);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-primary);
+  text-shadow: var(--caption-text-halo);
+  pointer-events: none;
+}
+
+/* 顶部经文雾换成深色（卫星底图）时，这行字跟着换浅色 */
+.seamless-atlas-shell:has(.stage-caption-top-mist.is-cosmic) .stage-site-note {
+  color: var(--cosmic-hud-text);
+  text-shadow: var(--caption-text-halo-cosmic);
+}

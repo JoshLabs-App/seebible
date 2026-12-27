@@ -1,0 +1,325 @@
+/* 博物馆首页三排货架与完整列表（D-524）：颜色、圆角、阴影只用令牌 */
+.mh-layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-sheet);
+}
+.mh-layer.is-covered {
+  visibility: hidden;
+}
+.mh-wrap {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px max(var(--screen-side-gutter), var(--safe-left)) 20px;
+}
+.mh-wrap.is-home {
+  padding-top: calc(max(10px, var(--embed-top-offset, 0px), var(--native-safe-top, var(--safe-top))) + 10px);
+}
+.mh-title-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.mh-exit {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: -6px 0 -6px -14px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.mh-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.mh-search {
+  height: 42px;
+  max-width: 560px;
+  box-sizing: border-box;
+  border-color: transparent;
+  background: var(--bg-sheet-elevated);
+}
+.mh-search:focus-within {
+  border-color: var(--border-accent);
+}
+/* 16px 以下 iOS 点输入框会自动放大页面 */
+.mh-search .museum-search-input {
+  font-size: 16px;
+}
+
+.mh-shelf {
+  margin-top: 22px;
+}
+.mh-shelf-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.mh-shelf-head h2 {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.mh-shelf-head p {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+.mh-more {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  min-height: 44px;
+  margin: -12px -6px -12px 0;
+  padding: 0 6px;
+  border: 0;
+  background: none;
+  color: var(--accent-ochre);
+  font-size: 13.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* 货架左右滑到屏幕边 */
+.mh-row {
+  display: flex;
+  gap: 12px;
+  margin-inline: calc(-1 * max(var(--screen-side-gutter), var(--safe-left)));
+  padding-inline: max(var(--screen-side-gutter), var(--safe-left));
+  scroll-padding-inline: max(var(--screen-side-gutter), var(--safe-left));
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+.mh-row::-webkit-scrollbar {
+  display: none;
+}
+.mh-row > * {
+  flex: none;
+  scroll-snap-align: start;
+}
+
+.mh-person,
+.mh-card,
+.mh-scene {
+  display: block;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-primary);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.mh-person strong,
+.mh-card strong {
+  display: block;
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mh-sub {
+  display: block;
+  overflow: hidden;
+  margin-top: 1px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mh-person {
+  width: 78px;
+  text-align: center;
+}
+.mh-face {
+  display: block;
+  box-sizing: border-box;
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 6px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  background: var(--bg-card-subtle);
+  overflow: hidden;
+}
+.mh-face img,
+.mh-card-pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mh-card {
+  width: 140px;
+}
+.mh-card-pic {
+  display: block;
+  aspect-ratio: 9 / 8;
+  margin-bottom: 6px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card-subtle);
+  overflow: hidden;
+}
+
+.mh-scene {
+  position: relative;
+  width: 268px;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  background: var(--bg-card-subtle);
+  overflow: hidden;
+}
+.mh-scene img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mh-scene-text {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 34px 14px 10px;
+  background: linear-gradient(transparent, var(--photo-scrim));
+  color: var(--text-on-photo);
+  font-size: 12px;
+}
+.mh-scene-text strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.mh-count {
+  flex: none;
+  min-width: 52px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-align: right;
+}
+.mh-pills {
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.mh-halls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.mh-halls .mh-pills {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+.mh-halls-label {
+  flex: none;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+.mh-wrap .museum-album-entry {
+  box-sizing: border-box;
+  max-width: 560px;
+  margin-bottom: 16px;
+}
+
+.mh-grid {
+  display: grid;
+  align-items: start;
+  gap: 16px 12px;
+}
+.mh-grid.is-people {
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+}
+.mh-grid.is-cards {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+.mh-grid.is-scenes {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+}
+.mh-grid > * {
+  width: 100%;
+}
+.mh-grid .mh-person strong,
+.mh-grid .mh-card strong {
+  display: -webkit-box;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.mh-scene-full {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+}
+.mh-verse {
+  margin: 4px 0;
+  font-family: var(--font-serif-title);
+  font-size: 17px;
+  line-height: 1.8;
+}
+.mh-verse cite {
+  display: block;
+  font-family: var(--font-sans-body);
+  font-size: 12.5px;
+  font-style: normal;
+  color: var(--text-secondary);
+}
+
+.mh-person:focus-visible,
+.mh-card:focus-visible,
+.mh-scene:focus-visible,
+.mh-more:focus-visible {
+  outline: 2px solid var(--accent-ochre);
+  outline-offset: 2px;
+}
+
+@container app (min-width: 900px) {
+  .mh-face {
+    width: 92px;
+    height: 92px;
+  }
+  .mh-person {
+    width: 100px;
+  }
+  .mh-card {
+    width: 168px;
+  }
+  .mh-scene {
+    width: 320px;
+  }
+  .mh-grid.is-people {
+    grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  }
+  .mh-grid.is-cards {
+    grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+  }
+}

@@ -1,0 +1,742 @@
+/* 圣经世界主壳层：顶栏、地标锚点、操控切换、弹窗底座与底部悬浮胶囊导航 */
+/* 3D 地标锚点浮标 */
+.pins-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 5;
+}
+
+.world-pin {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-hud);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.world-pin.is-genesis-pin {
+  transform: translate(-50%, 6px);
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 4px 10px 3.5px;
+  border-radius: var(--radius-md);
+  font-size: 11px;
+  line-height: 1.24;
+}
+
+.world-pin-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 3.5px;
+}
+
+.world-pin.is-active {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  border-color: var(--accent-ochre);
+}
+
+.world-pin-elev {
+  font-size: 10.5px;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.world-pin.is-genesis-pin .world-pin-elev {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: var(--accent-covenant);
+  opacity: 0.92;
+  letter-spacing: 0.02em;
+}
+
+.world-pin.is-genesis-pin.is-active .world-pin-elev {
+  color: var(--text-on-accent);
+  opacity: 0.94;
+}
+
+/* 顶部悬浮导航胶囊栏 */
+.top-hud {
+  position: absolute;
+  top: max(12px, var(--native-safe-top, var(--safe-top)));
+  left: 12px;
+  right: 12px;
+  z-index: 12;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  pointer-events: none;
+}
+
+.hud-brand-pill {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-hud-pill);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-hud);
+}
+
+.hud-book-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-ochre-soft);
+  color: var(--accent-ochre);
+  flex-shrink: 0;
+}
+
+.hud-chapter-title {
+  font-family: var(--font-serif-title);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hud-actions {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-hud);
+  cursor: pointer;
+  padding: 0;
+}
+
+.icon-btn:active {
+  transform: scale(0.95);
+}
+
+.hud-lang-btn {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* 分幕快速跳转横条 */
+.acts-strip {
+  position: absolute;
+  top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 46px);
+  left: 12px;
+  right: 12px;
+  z-index: 11;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.acts-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.act-chip {
+  flex-shrink: 0;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+}
+
+.act-chip.is-active {
+  background: var(--text-primary);
+  color: var(--bg-sheet);
+  border-color: var(--text-primary);
+}
+
+/* 设置弹窗（收纳版本号与手动检查更新，严守主界面不外露规则） */
+.modal-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: var(--bg-scrim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.settings-dialog {
+  width: 100%;
+  max-width: 360px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-sheet);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sheet);
+  padding: 18px;
+}
+
+.settings-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.settings-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.settings-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 13.5px;
+}
+
+.settings-item > div {
+  min-width: 0;
+}
+
+.settings-muted {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.settings-status-line {
+  margin-top: 3px;
+  font-size: 11.5px;
+  color: var(--accent-river);
+  line-height: 1.4;
+}
+
+.legend-swatch {
+  width: 14px;
+  height: 3.5px;
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+}
+
+.legend-swatch.tone-primeval {
+  background: var(--world-route-primeval);
+}
+
+.legend-swatch.tone-abraham {
+  background: var(--world-route-abraham);
+}
+
+.legend-swatch.tone-jacob {
+  background: var(--world-route-jacob);
+}
+
+.legend-swatch.tone-esau {
+  background: var(--world-route-esau);
+}
+
+.legend-swatch.tone-joseph {
+  background: var(--world-route-joseph);
+}
+
+.act-chip.is-return-globe {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-color: var(--border-strong);
+  font-weight: 700;
+}
+
+.act-chip.is-scene-tab.is-current-scene {
+  background: var(--accent-river);
+  border-color: var(--accent-river);
+  color: var(--text-on-accent);
+}
+
+/* 高清世界文明与圣经奇观建筑放大鉴赏弹窗 */
+.monument-inspect-dialog {
+  width: min(480px, calc(100cqw - 28px));
+  max-height: calc(100cqh - 48px);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px 18px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-sheet);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sheet);
+  color: var(--text-primary);
+}
+
+.monument-inspect-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.monument-inspect-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.monument-inspect-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.monument-inspect-sub {
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.monument-inspect-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-sheet-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.monument-inspect-img {
+  width: min(310px, 72cqw);
+  height: min(310px, 72cqw);
+  object-fit: contain;
+  filter: drop-shadow(var(--shadow-hud));
+}
+
+.monument-inspect-sync {
+  margin: 0;
+  padding-left: 10px;
+  border-left: 2px solid var(--accent-ochre);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--accent-ochre);
+}
+
+.monument-inspect-body {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.monument-inspect-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+/* 顶栏触控板单指拖动模式清晰分段切换（平移 / 旋转） */
+.drag-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-hud-pill);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-hud);
+}
+
+.drag-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.drag-mode-btn.is-active {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+/* ============================================================================
+ * 全圣经 66 卷书卷找地图与历史年代排布抽屉 + 书卷地理考据卡（100% 消费 tokens.css）
+ * ============================================================================ */
+.hud-books-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-accent);
+  background: var(--bg-hud-pill);
+  color: var(--accent-ochre);
+  box-shadow: var(--shadow-hud);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.hud-books-trigger:hover {
+  border-color: var(--accent-ochre);
+}
+
+.hud-books-trigger.is-active {
+  background: var(--accent-ochre);
+  border-color: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+.top-hud.is-space-mode .hud-books-trigger {
+  background: var(--cosmic-hud-surface);
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.top-hud.is-space-mode .hud-books-trigger.is-active {
+  background: var(--cosmic-hud-gold);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+}
+.hud-mobile-only {
+  display: none;
+}
+
+.cosmic-rail-toggle {
+  display: none;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cosmic-rail-toggle.is-space-mode {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+}
+
+.cosmic-rail-toggle.is-open {
+  background: var(--accent-ochre);
+  border-color: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+/* AskBible.me 双向联动：返回读经胶囊 + 抽屉完整经文反哺条 */
+.hud-left-cluster {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.hud-back-askbible {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 36px;
+  padding: 0 11px 0 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: var(--shadow-hud);
+}
+
+.hud-back-askbible:hover {
+  border-color: var(--accent-ochre);
+  color: var(--accent-ochre);
+}
+
+.top-hud.is-space-mode .hud-back-askbible {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+}
+
+.hud-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-hud-pill);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: var(--shadow-hud);
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.hud-share-btn:hover,
+.hud-share-btn.is-copied {
+  border-color: var(--accent-ochre);
+  color: var(--accent-ochre);
+}
+
+.top-hud.is-space-mode .hud-share-btn {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  color: var(--cosmic-hud-text);
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.explore-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.explore-tile strong {
+  font-size: 13.5px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.explore-tile span {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+/* 常驻底部四栏独立悬浮胶囊导航（路线 · 读经 · 旅程 · 探索） */
+.app-bottom-tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: var(--floating-tabbar-bottom);
+  z-index: 80;
+  width: min(calc(100% - 32px), 376px);
+  height: var(--floating-tabbar-height);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+  border-radius: var(--radius-pill);
+  background: var(--tabbar-pill-bg);
+  border: 1px solid var(--tabbar-pill-border);
+  box-shadow: var(--shadow-tabbar-pill);
+  transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.app-bottom-tabbar.is-cosmic-stage {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border);
+  box-shadow: var(--cosmic-hud-shadow);
+}
+
+.app-bottom-tabbar.is-cosmic-stage .app-bottom-tabbar-item {
+  color: var(--cosmic-hud-muted);
+}
+
+.app-bottom-tabbar.is-cosmic-stage .app-bottom-tabbar-item.is-active {
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+}
+
+.app-bottom-tabbar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  height: 48px;
+  min-width: 0;
+  padding: 0 4px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--tabbar-item-fg);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.app-bottom-tabbar-item:hover {
+  opacity: 0.92;
+}
+
+.app-bottom-tabbar-item:active {
+  transform: scale(0.95);
+}
+
+.app-bottom-tabbar-item.is-active {
+  background: var(--tabbar-item-active-bg);
+  color: var(--accent-ochre);
+  font-weight: 600;
+}
+@container app (max-width: 760px) {
+  .hud-desktop-only {
+    display: none !important;
+  }
+
+  .hud-mobile-only {
+    display: inline-flex;
+  }
+
+  .top-hud {
+    top: max(10px, var(--native-safe-top, var(--safe-top)));
+    left: 10px;
+    right: 10px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hud-left-cluster {
+    width: auto;
+    min-width: 0;
+    flex: 1 1 auto;
+    justify-content: flex-start;
+  }
+
+  .hud-brand-pill {
+    max-width: 100%;
+    padding: 5px 10px;
+    gap: 6px;
+  }
+
+  .hud-book-tag {
+    font-size: 10px;
+    padding: 1px 6px;
+  }
+
+  .hud-chapter-title {
+    font-size: 12.5px;
+  }
+
+  .hud-back-askbible {
+    height: 30px;
+    padding: 0 9px 0 6px;
+    font-size: 11.5px;
+  }
+
+  .hud-actions {
+    width: auto;
+    flex: 0 0 auto;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .drag-mode-toggle {
+    padding: 2px;
+  }
+
+  .drag-mode-btn {
+    padding: 4px 7px;
+    font-size: 11px;
+  }
+
+  .acts-strip {
+    display: none;
+  }
+
+  .cosmic-rail-toggle {
+    display: none;
+  }
+
+  .sheet-sub-caption {
+    display: none;
+  }
+
+  .hud-books-trigger {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    justify-content: center;
+    font-size: 11px;
+  }
+
+  .hud-trigger-label {
+    display: none;
+  }
+
+}

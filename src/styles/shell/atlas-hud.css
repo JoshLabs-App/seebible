@@ -1,0 +1,755 @@
+/* 全圣经 32 条路线、111 处实测地标、世界同期文明对照与左下详情注脚 */
+/* ============================================================================
+ * 全圣经 32 条路线 + 111 处实测地标 + 22 处同时期世界文明对照（化在 4K 地球之上！）
+ * 100% 消费 tokens.css 令牌，零大白框遮挡、零硬编码色值。
+ * ============================================================================ */
+.bible-era-strip {
+  position: absolute;
+  top: calc(max(12px, var(--native-safe-top, var(--safe-top))) + 48px);
+  left: 14px;
+  right: 92px;
+  z-index: 18;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.bible-era-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.bible-era-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-starfield-bar-bg);
+  color: var(--cosmic-hud-text);
+  text-shadow: var(--cosmic-starfield-text-shadow);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+.bible-era-chip:hover {
+  border-color: var(--cosmic-hud-border-gold);
+}
+
+.bible-era-chip.is-active {
+  background: var(--cosmic-hud-gold);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+  text-shadow: none;
+}
+
+.bible-era-chip.is-on {
+  border-color: var(--cosmic-hud-cyan);
+  color: var(--cosmic-hud-cyan);
+}
+
+.era-mini-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.era-mini-dot.tone-primeval {
+  background: var(--world-route-primeval);
+}
+
+.era-mini-dot.tone-abraham {
+  background: var(--world-route-abraham);
+}
+
+.era-mini-dot.tone-jacob {
+  background: var(--world-route-jacob);
+}
+
+.era-mini-dot.tone-esau {
+  background: var(--world-route-esau);
+}
+
+.era-mini-dot.tone-joseph {
+  background: var(--world-route-joseph);
+}
+
+/* 路线图例颜色块（IosRow 内复用） */
+.ios-sheet .legend-swatch {
+  width: 14px;
+  height: 3px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.ios-sheet .legend-swatch.tone-primeval {
+  background: var(--world-route-primeval);
+}
+
+.ios-sheet .legend-swatch.tone-abraham {
+  background: var(--world-route-abraham);
+}
+
+.ios-sheet .legend-swatch.tone-jacob {
+  background: var(--world-route-jacob);
+}
+
+.ios-sheet .legend-swatch.tone-esau {
+  background: var(--world-route-esau);
+}
+
+.ios-sheet .legend-swatch.tone-joseph {
+  background: var(--world-route-joseph);
+}
+
+.ios-sheet .legend-swatch.is-maritime {
+  background: transparent;
+  border-bottom: 2px dashed var(--cosmic-hud-text);
+  height: 2px;
+}
+
+.ios-sheet .civ-diamond {
+  width: 8px;
+  height: 8px;
+  transform: rotate(45deg);
+  background: var(--cosmic-hud-cyan);
+  flex-shrink: 0;
+}
+
+.bible-legend-section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 0;
+}
+
+.bible-legend-section.is-civ-section {
+  padding-top: 8px;
+  border-top: 1px solid var(--cosmic-hud-border);
+}
+
+.bible-legend-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+
+.bible-legend-head-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.bible-legend-title {
+  font-family: var(--font-serif-title);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-legend-pill {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-text);
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bible-legend-pill.is-on {
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-legend-close {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-surface);
+  color: var(--cosmic-hud-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.bible-legend-scroll,
+.bible-civ-rows {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  max-height: 30cqh;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.bible-legend-scroll::-webkit-scrollbar,
+.bible-civ-rows::-webkit-scrollbar {
+  display: none;
+}
+
+.bible-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4.5px 7px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--cosmic-hud-text);
+  font-size: 11.5px;
+  line-height: 1.26;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.bible-legend-row:hover {
+  background: var(--cosmic-hud-surface);
+}
+
+.bible-legend-row.is-selected {
+  background: var(--cosmic-hud-surface-accent);
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.legend-swatch.is-maritime {
+  border-bottom: 2px dashed var(--cosmic-hud-text);
+  height: 2px;
+}
+
+.bible-legend-order {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--cosmic-hud-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bible-legend-name {
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bible-legend-book {
+  font-size: 9.5px;
+  color: var(--cosmic-hud-cyan);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.civ-diamond {
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  background: var(--cosmic-hud-cyan);
+  flex-shrink: 0;
+}
+
+/* 圣经地标 vs 非圣经同期世界文明：一眼可辨的差异化视觉层次！
+   - 圣经地标：实线暖金边框 + 书卷图标 + 粗宋书卷体（点进去就是圣经现场与经文）
+   - 同期世界文明：清淡虚线冷青石刻注记 + 无衬线斜体 + 微型「史」角标（一眼知道是同期世界史对照） */
+.bible-landmark-pin {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  pointer-events: auto;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 4px 9px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-gold);
+  font-family: var(--font-serif-title);
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.22;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: var(--shadow-hud);
+}
+
+.bible-landmark-pin.is-primary,
+.bible-landmark-pin.is-selected,
+.bible-landmark-pin.has-3d-scene {
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-hud-text);
+  background: var(--cosmic-hud-surface);
+}
+
+.bible-pin-3d-dot {
+  padding: 0 4px;
+  border-radius: var(--radius-pill);
+  background: var(--cosmic-hud-gold);
+  color: var(--cosmic-void);
+  font-family: var(--font-sans-body);
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.bible-civ-pin {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  pointer-events: auto;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 2px 7px;
+  border-radius: var(--radius-xs);
+  border: 1px dashed var(--cosmic-hud-cyan);
+  background: var(--cosmic-starfield-bar-bg);
+  color: var(--cosmic-hud-muted);
+  font-family: var(--font-sans-body);
+  font-size: 10px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.18;
+  white-space: nowrap;
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.bible-civ-pin.is-selected {
+  border-style: solid;
+  border-color: var(--cosmic-hud-cyan);
+  background: var(--cosmic-hud-bg);
+  color: var(--cosmic-hud-text);
+  opacity: 1;
+}
+
+.civ-tag-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--cosmic-hud-cyan);
+  color: var(--cosmic-hud-cyan);
+  font-style: normal;
+  font-size: 8.5px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.bible-civ-pin-name {
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.bible-landmark-pin-head,
+.bible-civ-pin-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.bible-landmark-pin-sub {
+  font-family: var(--font-sans-body);
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--cosmic-hud-gold);
+  opacity: 0.92;
+}
+
+.bible-civ-pin-sub {
+  font-size: 8.5px;
+  font-style: normal;
+  color: var(--cosmic-hud-cyan);
+  opacity: 0.85;
+}
+
+.bible-globe-route-tag {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--cosmic-hud-text);
+  text-shadow: var(--cosmic-starfield-text-shadow);
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.bible-globe-route-tag:hover,
+.bible-globe-route-tag.is-active {
+  background: var(--cosmic-hud-bg);
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-sea-watermark {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  font-family: var(--font-serif-title);
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  color: var(--cosmic-hud-muted);
+  opacity: 0.62;
+  text-shadow: var(--cosmic-starfield-text-shadow);
+  white-space: nowrap;
+}
+
+/* 左下悬浮详情注脚（稳居底部年代线正上方，圣经实线暖金 vs 非圣经虚线冷青清晰区分！） */
+.bible-atlas-note {
+  position: absolute;
+  left: 14px;
+  bottom: calc(var(--floating-tabbar-clearance) + 124px);
+  max-width: min(610px, calc(100cqw - 116px));
+  z-index: 21;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 13px;
+  border-radius: var(--radius-lg);
+  background: var(--cosmic-hud-bg);
+  border: 1.5px solid var(--cosmic-hud-border-gold);
+  box-shadow: var(--cosmic-hud-shadow);
+  color: var(--cosmic-hud-text);
+}
+
+.bible-atlas-note.is-civ-note {
+  border: 1px dashed var(--cosmic-hud-cyan);
+}
+
+.bible-atlas-note .certainty-badge.cert-certain {
+  color: var(--cosmic-hud-cyan);
+  background: var(--cosmic-hud-surface);
+  border: 1px solid var(--cosmic-hud-border);
+}
+
+.bible-atlas-note .certainty-badge.cert-mainstream {
+  color: var(--cosmic-hud-gold);
+  background: var(--cosmic-hud-surface-accent);
+  border: 1px solid var(--cosmic-hud-border-gold);
+}
+
+.bible-atlas-note .certainty-badge.cert-debated {
+  color: var(--cosmic-hud-text);
+  background: var(--cosmic-hud-surface);
+  border: 1px dashed var(--cosmic-hud-border);
+}
+
+.bible-scripture-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--cosmic-hud-surface-accent);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+  font-family: var(--font-sans-body);
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.civ-history-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: var(--radius-xs);
+  border: 1px dashed var(--cosmic-hud-cyan);
+  color: var(--cosmic-hud-cyan);
+  font-family: var(--font-sans-body);
+  font-size: 10px;
+  font-style: italic;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bible-note-head strong.civ-note-title {
+  font-family: var(--font-sans-body);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--cosmic-hud-text);
+}
+
+.bible-note-layout {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.bible-note-monument-thumb {
+  width: 92px;
+  height: 92px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(var(--shadow-hud));
+}
+
+.bible-note-col {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.bible-note-head {
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.bible-note-head strong {
+  font-family: var(--font-serif-title);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-note-tag {
+  font-size: 10.5px;
+  color: var(--cosmic-hud-cyan);
+}
+
+.bible-note-close {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-starfield-bar-bg);
+  color: var(--cosmic-hud-text);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bible-note-quote {
+  margin: 0;
+  padding-left: 9px;
+  border-left: 2px solid var(--cosmic-hud-gold);
+  font-family: var(--font-serif-title);
+  font-size: 12.2px;
+  line-height: 1.56;
+  color: var(--cosmic-hud-text);
+}
+
+.bible-note-sync {
+  margin: 0;
+  padding-left: 9px;
+  border-left: 2px solid var(--cosmic-hud-cyan);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.52;
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-note-body {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.54;
+  color: var(--cosmic-hud-muted);
+}
+
+.bible-note-body strong {
+  color: var(--cosmic-hud-text);
+}
+
+.bible-note-stops {
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.bible-stop-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-starfield-bar-bg);
+  color: var(--cosmic-hud-text);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bible-stop-chip:hover {
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-stop-idx {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-stop-sep {
+  color: var(--cosmic-hud-muted);
+  flex-shrink: 0;
+}
+
+@container app (max-width: 640px) {
+  .bible-era-strip {
+    display: none;
+  }
+
+  .bible-map-legend {
+    left: 10px;
+    top: calc(max(10px, var(--native-safe-top, var(--safe-top))) + 114px);
+    max-width: 210px;
+  }
+
+  .bible-legend-book {
+    display: none;
+  }
+
+  .bible-atlas-note {
+    left: 10px;
+    right: 10px;
+    max-width: none;
+    bottom: calc(var(--floating-tabbar-clearance) + 108px);
+  }
+
+  .bible-note-monument-thumb {
+    width: 64px;
+    height: 64px;
+  }
+}
+/* ── 建筑可点击放大近赏、3D 实景快捷入口与多场景顶栏切换 ── */
+.bible-era-chip.is-3d-entry {
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+  background: var(--cosmic-hud-surface-accent);
+}
+
+.bible-note-monument-btn {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--cosmic-hud-border);
+  background: var(--cosmic-hud-surface);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.bible-note-monument-btn:hover {
+  transform: scale(1.04);
+  border-color: var(--cosmic-hud-border-gold);
+}
+
+.bible-note-zoom-tag {
+  margin-top: 2px;
+  font-size: 9.5px;
+  font-weight: 600;
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-enter-3d-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cosmic-hud-border-gold);
+  background: var(--cosmic-hud-surface-accent);
+  color: var(--cosmic-hud-gold);
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bible-era-chip.is-books-trigger {
+  border-color: var(--cosmic-hud-border-gold);
+  color: var(--cosmic-hud-gold);
+}
+
+.bible-era-chip.is-books-trigger.is-active {
+  background: var(--cosmic-hud-gold);
+  border-color: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+}
+@container app (max-width: 760px) {
+  .bible-era-strip {
+    display: none;
+  }
+
+  .bible-era-chip {
+    height: 28px;
+    padding: 0 11px;
+    font-size: 11.5px;
+    font-weight: 500;
+  }
+
+  .bible-era-chip .era-mini-dot,
+  .bible-era-chip .era-count {
+    display: none;
+  }
+}
+
+/* D-310 路线卡极简：标题可点展开，经文默认一行，经停城邑一行横滑 */
+.bible-atlas-note.is-route-note .bible-note-head { flex-wrap: nowrap; }
+.route-note-toggle {
+  display: inline-flex; align-items: center; gap: 6px; min-width: 0; flex: 1;
+  padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+}
+.route-note-toggle strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bible-note-close.is-icon {
+  flex: none; width: 28px; height: 28px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.bible-atlas-note.is-route-note:not(.is-open) .bible-note-quote {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.bible-note-meta {
+  margin: 0; display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  font-size: 11px; color: var(--cosmic-hud-muted);
+}
+.bible-atlas-note.is-route-note .bible-note-stops {
+  flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+}
+.bible-atlas-note.is-route-note .bible-note-stops::-webkit-scrollbar { display: none; }
+.bible-atlas-note.is-route-note .bible-stop-chip { flex: none; }
+@container app (max-width: 640px) {
+  .bible-atlas-note.is-route-note { right: 10px; bottom: calc(var(--floating-tabbar-clearance) + 64px); }
+  .bible-atlas-note.is-route-note.is-open .bible-note-body { max-height: 30cqh; overflow-y: auto; }
+}
+.bible-atlas-note.is-book-note .bible-note-head { flex-wrap: nowrap; }
+.bible-atlas-note.is-book-note:not(.is-open) .bible-note-quote { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bible-atlas-note.is-book-note .book-note-links { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.bible-atlas-note.is-book-note .book-note-links::-webkit-scrollbar { display: none; }
+.bible-atlas-note.is-book-note .book-note-links > * { flex: none; }
+@container app (max-width: 640px) {
+  .bible-atlas-note.is-book-note { right: 10px; bottom: calc(var(--floating-tabbar-clearance) + 64px); }
+  .bible-atlas-note.is-book-note.is-open .bible-note-body { max-height: 30cqh; overflow-y: auto; }
+}

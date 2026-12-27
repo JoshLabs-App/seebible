@@ -1,0 +1,295 @@
+/* ============================================================================
+ * 「本章演出」浮层
+ *
+ * 一章圣经在真实 3D 地图上的观看入口：分镜条 + 本章地点 + 考据微卡。
+ * 与既有 seamless 卡片同族（--bg-sheet / --border-strong / --accent-ochre）。
+ * ============================================================================ */
+
+.chapter-stage-panel {
+  position: absolute;
+  left: max(var(--screen-side-gutter), var(--safe-left));
+  right: max(var(--screen-side-gutter), var(--safe-right));
+  bottom: calc(var(--floating-tabbar-clearance) + 10px);
+  z-index: 30;
+  margin: 0 auto;
+  pointer-events: auto;
+  width: min(100%, 560px);
+  max-height: min(72cqh, 640px);
+  overflow-y: auto;
+  padding: 14px 16px 16px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sheet);
+  -webkit-overflow-scrolling: touch;
+}
+
+.csp-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.csp-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.csp-title {
+  margin: 0;
+  font-family: var(--font-serif-title);
+  font-size: 18px;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.csp-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.csp-close {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+/* ---------- 分镜条 ---------- */
+
+.csp-acts {
+  display: flex;
+  gap: 6px;
+  margin: 12px 0 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+}
+
+.csp-act {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.csp-act.is-primary {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre-soft);
+  color: var(--text-primary);
+}
+
+.csp-act-no {
+  display: grid;
+  place-items: center;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--bg-hud-pill);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.csp-act.is-primary .csp-act-no {
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+}
+
+/* ---------- 当前幕详情 ---------- */
+
+.csp-act-detail {
+  padding: 10px 12px;
+  border-radius: var(--radius-md, 10px);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+}
+
+.csp-act-title {
+  margin: 0 0 4px;
+  font-family: var(--font-serif-title);
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.csp-act-tagline {
+  margin: 0 0 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.csp-act-verses {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 区块 ---------- */
+
+.csp-section {
+  margin-top: 14px;
+}
+
+.csp-section-title {
+  margin: 0 0 7px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+/* ---------- 本章地点 ---------- */
+
+.csp-landmarks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 6px;
+}
+
+.csp-landmark {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.csp-landmark.is-focus {
+  border-color: var(--accent-ochre);
+  background: var(--accent-ochre-soft);
+}
+
+.csp-lm-name {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.csp-lm-meta {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.csp-lm-modern {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+/* ---------- 考据微卡 ---------- */
+
+.csp-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.csp-card {
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-subtle);
+  padding: 8px 10px;
+}
+
+.csp-card summary {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.csp-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.csp-card-cat {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--bg-hud-pill);
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.csp-card-title {
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.csp-card-verses {
+  margin-left: auto;
+  flex: 0 0 auto;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.csp-card-heb {
+  margin-top: 7px;
+  font-size: 17px;
+  line-height: 1.4;
+  color: var(--accent-ochre);
+  unicode-bidi: isolate;
+}
+
+.csp-card-trans {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.csp-card-insight {
+  margin: 7px 0 4px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.csp-card-detail {
+  margin: 0 0 4px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.csp-card-cross {
+  margin: 0;
+  font-size: 11px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* 桌面宽屏：靠右停靠，地图主体留在左边不被遮。
+   断点用 @container app（跟手机框走），尺寸用 cqw（同样跟框走）。 */
+@container app (min-width: 820px) {
+  .chapter-stage-panel {
+    left: auto;
+    right: max(var(--screen-side-gutter), var(--safe-right));
+    bottom: calc(var(--floating-tabbar-clearance) + 10px);
+    width: min(46cqw, 560px);
+    max-height: min(82cqh, 760px);
+  }
+}

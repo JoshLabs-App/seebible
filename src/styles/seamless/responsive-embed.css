@@ -1,0 +1,163 @@
+/* ============================================================================
+ * 响应式断点与 AskBible 内嵌模式（.is-embedded）覆盖样式
+ * ============================================================================ */
+
+@container app (max-width: 640px) {
+  .seamless-telemetry-meta {
+    display: none;
+  }
+
+  .seamless-zoom-controls {
+    top: auto;
+    bottom: 84px;
+    transform: none;
+  }
+}
+
+/* 横屏放着看：舞台占满，底栏压成一条（左字幕、右控制） */
+@container app (orientation: landscape) and (max-height: 520px) {
+  .seamless-atlas-shell {
+    --map-corner-bottom: calc(48px + var(--floating-tabbar-bottom) + 74px);
+  }
+
+  .stage-play-card {
+    max-width: 880px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--space-3);
+    row-gap: 2px;
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .stage-play-beat,
+  .stage-play-detail,
+  .stage-play-subtitle {
+    grid-column: 1;
+  }
+
+  .stage-play-controls {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    display: flex;
+  }
+
+  .stage-play-subtitle {
+    min-height: 1.65em;
+    -webkit-line-clamp: 2;
+    font-size: 15px;
+  }
+
+  .stage-play-detail {
+    max-height: 30cqh;
+    overflow-y: auto;
+  }
+
+  .stage-play {
+    bottom: calc(48px + var(--floating-tabbar-bottom) + 6px);
+  }
+
+  .seamless-tabbar {
+    height: 48px;
+    padding: 3px 6px;
+  }
+
+  .seamless-tabbar-item {
+    height: 40px;
+    flex-direction: row;
+    gap: 5px;
+    font-size: 11.5px;
+  }
+}
+
+/* AskBible 嵌壳覆盖样式 */
+.seamless-atlas-shell.is-embedded {
+  /* 自带播放坞在宿主底栏上方 6px：坞变高时胶囊跟着上移，始终留一个间距（D-508） */
+  --map-corner-bottom: max(
+    calc(var(--embed-bottom-offset, 0px) + 126px),
+    calc(var(--embed-bottom-offset, 0px) + 6px + var(--stage-play-h) + var(--floating-stack-gap))
+  );
+}
+
+.seamless-atlas-shell.is-embedded .seamless-bottom-dock {
+  bottom: 10px;
+}
+
+.seamless-atlas-shell.is-embedded .ios-sheet.scripture-drawer {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-bottom: none;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.seamless-atlas-shell.is-embedded .ios-sheet.scripture-drawer.is-full {
+  height: min(88cqh, 820px);
+}
+
+.seamless-atlas-shell.is-embedded .scripture-book-picker,
+.seamless-atlas-shell.is-embedded .scripture-drawer .ios-sheet-body {
+  padding-bottom: max(20px, var(--native-safe-bottom, var(--safe-bottom)));
+}
+
+.seamless-atlas-shell.is-embedded .stage-play {
+  bottom: 6px;
+  max-height: calc(100cqh - max(12px, var(--embed-top-offset, 0px), var(--native-safe-top, 0px), var(--safe-top)) - 56px);
+}
+
+.seamless-atlas-shell.is-embedded .person-card-scrim {
+  padding: 0 0 var(--keyboard-inset, 0px);
+}
+
+.seamless-atlas-shell.is-embedded .person-card {
+  max-height: var(--sheet-max-height);
+  padding-bottom: max(var(--space-4), var(--native-safe-bottom, var(--safe-bottom)));
+  border-radius: 14px 14px 0 0;
+  border: none;
+}
+
+.seamless-atlas-shell.is-embedded .seamless-journey-dock {
+  bottom: 10px;
+}
+
+.seamless-atlas-shell.is-embedded .journey-catalog-drawer {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: min(82cqh, 760px);
+  border-bottom: none;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.seamless-atlas-shell.is-embedded .journey-catalog-body {
+  padding-bottom: 20px;
+}
+
+/* 外壳接管统一播放坞：隐藏自带底部 StagePlayBar，胶囊直接对齐宿主实测底栏高度。
+ * 宿主只报了底栏高度（如冷开预建地址 bottomOffset=68、没算播放坞）时，胶囊和人物名牌会压在宿主播放坞上：
+ * 只要宿主报了偏移（>0），胶囊至少放在「底栏 + 宿主播放坞 + 间距」之上，与自带播放坞时同一位置（D-508）。
+ * 76px：AskBible 统一播放坞实测高度（与本站播放坞卡片同款）。偏移为 0（无宿主底栏）时 min() 取 0，不抬高。 */
+.seamless-atlas-shell.is-embedded.is-dock-hidden {
+  --map-corner-bottom: max(
+    calc(max(var(--embed-bottom-offset, 0px), var(--native-safe-bottom, 0px)) + 12px),
+    min(
+      calc(var(--embed-bottom-offset, 0px) * 1000),
+      calc(var(--floating-tabbar-clearance) + var(--floating-stack-gap) * 2 + 76px)
+    )
+  );
+}
+
+.seamless-atlas-shell.is-embedded.is-dock-hidden .seamless-bottom-dock,
+.seamless-atlas-shell.is-embedded.is-dock-hidden .seamless-journey-dock {
+  bottom: calc(max(var(--embed-bottom-offset, 0px), var(--native-safe-bottom, 0px)) + 10px);
+}
+
+.seamless-atlas-shell.is-embedded.is-dock-hidden .scale-ruler[data-mode='cosmos'] {
+  bottom: var(--map-corner-bottom);
+}
+
+/* 嵌入页按地点打开（D-542）：小窗口里只留地图和底部小条（landmark-peek.css），顶栏、两侧拉杆、全卷路线卡先收起；展开资料卡后恢复 */
+.seamless-atlas-shell.is-landmark-peek .seamless-topbar,
+.seamless-atlas-shell.is-landmark-peek .scale-ruler,
+.seamless-atlas-shell.is-landmark-peek .seamless-journey-dock {
+  display: none;
+}
