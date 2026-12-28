@@ -1,14 +1,21 @@
-# SeeBible 看到 (open-source snapshot)
+# SeeBible 看到
 
 A mobile-first 3D Bible atlas: TypeScript/Three.js engine, scene cartridges/packs, and native shells.
 
 手机优先的 3D 圣经地图集：TypeScript/Three.js 引擎、场景卡带/包与原生壳。
 
-> This repository is a clean open-source snapshot: **code and empty content
-> structure only**, with no commit history. Content data, internal documents
-> and credentials are excluded.
+> This is the **main repository** for this project (migrated 2026-12-27
+> from the former private repo, now frozen as the private archive
+> `seebible-old`). It contains **code and empty content structure only**:
+> person/place datasets, archaeology dossiers, large 3D/map assets (served from R2) and internal docs are excluded and kept private.
+> Live site: https://kd.askbible.me — deployment is unchanged (maintainer
+> publishes from Mac; this repo does not auto-deploy).
 >
-> 本仓为干净开源快照：**只含代码与空内容结构**，无提交历史；内容数据、内部文档与凭证均已排除。
+> 本仓为本项目的**主仓**（2026-12-27 自原私有仓迁移，原仓已冻结为
+> 私有归档 `seebible-old`）。本仓**只含代码与空内容结构**：
+> 人物/地点数据集、考古档案、大体积 3D/地图资产（经 R2 分发）与内部文档已排除并保留私有。
+> 线上站点：https://kd.askbible.me；部署路线不变（维护者 Mac 直传，
+> 本仓不自动部署）。
 
 ## Run / 运行
 
