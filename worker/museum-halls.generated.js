@@ -1,0 +1,22 @@
+// 由 scripts/gen-museum-packs.mjs 生成（npm run museum:pack），与 public/data/packs/archaeology/index.json 同源；不要手改。
+export const MUSEUM_CITY_META = {
+  "jerusalem": {"zh":"耶路撒冷","en":"Jerusalem"},
+  "artifact_witness": {"zh":"文物印证圣经","en":"Artifacts and the Bible"},
+  "ur_shinar": {"zh":"吾珥与示拿","en":"Ur & Shinar"},
+  "egypt_goshen": {"zh":"埃及与歌珊","en":"Egypt & Goshen"},
+  "ritual_traditions": {"zh":"礼仪与后世传统","en":"Ritual Objects and Later Traditions"},
+  "byzantine_holy_land": {"zh":"拜占庭圣地与早期教会遗迹","en":"Byzantine Holy Land and Early Church Remains"},
+  "sites_excavations": {"zh":"圣经遗址与发掘现场","en":"Biblical Sites and Excavations"},
+  "rome_early_church": {"zh":"罗马世界与早期教会","en":"Roman World and the Early Church"},
+  "seals_coins_finds": {"zh":"钱币、印章与出土小物","en":"Coins, Seals and Small Finds"},
+  "near_east_records": {"zh":"古近东碑铭与泥版","en":"Ancient Near Eastern Inscriptions and Tablets"},
+  "manuscripts_codices": {"zh":"古卷与抄本","en":"Scrolls, Papyri and Codices"},
+  "sinai_tabernacle": {"zh":"西奈与旷野会幕","en":"Sinai & Wilderness Tabernacle"},
+  "jericho_shiloh": {"zh":"耶利哥与示罗","en":"Jericho & Shiloh"},
+  "babylon": {"zh":"巴比伦","en":"Babylon"},
+  "nineveh_susa": {"zh":"尼尼微与书珊","en":"Nineveh & Susa"},
+  "bethlehem_nazareth": {"zh":"伯利恒与拿撒勒","en":"Bethlehem & Nazareth"},
+  "capernaum": {"zh":"迦百农","en":"Capernaum"},
+  "athens_ephesus": {"zh":"雅典与以弗所","en":"Athens & Ephesus"},
+  "rome_patmos": {"zh":"罗马与拔摩岛","en":"Rome & Patmos"},
+};

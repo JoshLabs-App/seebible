@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "耶和华在西奈山借摩西与以色列人立约：重申不可作偶像、当守安息日并敬圣所，陈明遵行律例必蒙降雨丰收平安之福，背约必遭灾荒荒凉与被掳，惟若谦卑认罪神仍记念列祖之约。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山营地",
+  "ref": "利 26:46"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 26:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 26:46",
+   "verses": "1-46",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 26:1",
+   "verses": "1-46",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.5
+   ],
+   "action": "西奈山下以色列营地",
+   "ref": "利 26:46",
+   "verses": "1-46",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-46",
+   "title": "遵命蒙福与悖逆遭灾之约",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "camp_tent"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 47,
+ "status": "reviewed",
+ "description": "法老攻迦萨前论非利士预言：北方如涨溢大水涌来，马蹄战车隆隆震耳，父亲手软不顾儿女，迦萨秃头、亚实基伦静默，耶和华之刀奉派执行海边毁灭直至成命。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（论非利士预言）",
+  "ref": "耶 47:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 47:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 47:1",
+   "verses": "1-7",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 47:1",
+   "verses": "1-7",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "论非利士：北方大水战车毁灭",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

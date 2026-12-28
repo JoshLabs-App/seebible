@@ -1,0 +1,118 @@
+{
+  "book": "job",
+  "chapter": 32,
+  "status": "reviewed",
+  "description": "三友因约伯自以为义不再回答，布西人兰族巴拉迦的儿子以利户向约伯与三友发怒；他因年少一直忍耐听老者发言，至此终决定凭灵启发陈言。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 32:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "elihu",
+      "asset": "person.elihu.young",
+      "anchor": "front-left",
+      "at": [
+        -1.8,
+        0.3
+      ],
+      "action": "年轻的以利户见三友无词遂开口陈言",
+      "ref": "伯 32:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "以利户"
+    },
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        -0.4
+      ],
+      "action": "静听以利户陈言",
+      "ref": "伯 32:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "eliphaz",
+      "asset": "person.eliphaz.elder",
+      "anchor": "right",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "三友不再回答，在旁静听",
+      "ref": "伯 32:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "以利法"
+    },
+    {
+      "id": "bildad",
+      "asset": "person.bildad.elder",
+      "anchor": "right",
+      "at": [
+        2.2,
+        -0.3
+      ],
+      "action": "三友不再回答，在旁静听",
+      "ref": "伯 32:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "比勒达"
+    },
+    {
+      "id": "zophar",
+      "asset": "person.zophar.elder",
+      "anchor": "right",
+      "at": [
+        1.6,
+        -1
+      ],
+      "action": "三友不再回答，在旁静听",
+      "ref": "伯 32:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "琐法"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "三友停辩以利户向双方发怒",
+      "focus": [
+        "elihu",
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-22",
+      "title": "以利户因年少忍耐终要陈言",
+      "focus": [
+        "elihu",
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

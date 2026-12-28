@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 50,
+ "status": "reviewed",
+ "description": "宣告彼勒与米罗达蒙羞、北方大国摆阵射箭如海浪匉訇攻取巴比伦使其永成荒凉，唤被掳以色列人逃出巴比伦流泪寻求耶和华立永约；曾经打散全地的大锤必被砍断破坏。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（论巴比伦预言）",
+  "ref": "耶 50:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 50:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 50:1",
+   "verses": "1-46",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 50:1",
+   "verses": "1-46",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-46",
+   "title": "论巴比伦：北方大国攻取报仇",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

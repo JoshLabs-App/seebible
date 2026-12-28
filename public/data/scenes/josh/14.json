@@ -1,0 +1,147 @@
+{
+ "book": "josh",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "祭司以利亚撒、约书亚与各支派族长开始为九个半支派拈阄分地，利未人只得城邑与郊野。那时犹大人来到吉甲见约书亚，八十五岁的迦勒述说四十五年前从加低斯巴尼亚窥探回来专心跟从神之誓，自言力量犹存求攻亚衲族山地，约书亚便为他祝福并将希伯仑赐他为业，国中于是太平。",
+ "place": {
+  "id": "ex_gilgal",
+  "zh": "吉甲",
+  "ref": "书 14:6"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 14:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.4
+   ],
+   "action": "祭司协同约书亚与各支派族长开始拈阄分地",
+   "ref": "书 14:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "以利亚撒"
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.4
+   ],
+   "action": "主持拈阄分地，后在吉甲为迦勒祝福并将希伯仑赐他",
+   "ref": "书 14:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -0.8,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tribal_leaders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.1
+   ],
+   "action": "以色列各支派族长同参拈阄分地",
+   "ref": "书 14:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "支派族长"
+  },
+  {
+   "id": "allotment_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "照神借摩西吩咐拈阄分给九个半支派之名录",
+   "ref": "书 14:2",
+   "verses": "1-5",
+   "registered": true
+  },
+  {
+   "id": "gilgal_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "犹大人与迦勒来到见约书亚的吉甲营地",
+   "ref": "书 14:6",
+   "verses": "6-15",
+   "registered": true
+  },
+  {
+   "id": "caleb",
+   "asset": "person.caleb.elder",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.1
+   ],
+   "action": "八十五岁的迦勒到吉甲见约书亚，求赐希伯仑山地为业",
+   "ref": "书 14:6",
+   "verses": "6-15",
+   "registered": true,
+   "label": "迦勒"
+  },
+  {
+   "id": "judah_people",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "随迦勒一同来到吉甲见约书亚的犹大人",
+   "ref": "书 14:6",
+   "verses": "6-15",
+   "registered": true,
+   "label": "犹大人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "以利亚撒与约书亚准备拈阄分地",
+   "focus": [
+    "eleazar",
+    "joshua",
+    "tribal_leaders",
+    "allotment_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-15",
+   "title": "八十五岁迦勒在吉甲获赐希伯仑",
+   "focus": [
+    "gilgal_camp",
+    "joshua",
+    "caleb",
+    "judah_people"
+   ]
+  }
+ ]
+}

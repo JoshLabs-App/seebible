@@ -1,0 +1,260 @@
+{
+ "book": "2chr",
+ "chapter": 31,
+ "status": "reviewed",
+ "description": "逾越节完毕，在那里的以色列众人到犹大的城邑打碎柱像、砍断木偶、拆毁邱坛和祭坛，各回各城。希西家派定祭司利未人的班次，从自己的产业中定出分来作各样燔祭，又吩咐住耶路撒冷的百姓把祭司利未人应得的分给他们；百姓就把初熟的五谷、新酒、油、蜜和田地的出产，并牛羊的十分之一多多送来，积成堆垒，从三月积到七月。希西家和众首领看见就称颂耶和华；撒督家的大祭司亚撒利雅说所剩下的甚多。希西家吩咐在殿里预备仓房，歌楠雅掌管，示每为副管，守东门的可利掌管乐意献与神的礼物；希西家凡所行的都尽心去行，无不亨通。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 31:1-2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 31:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hezekiah",
+   "asset": "person.hezekiah.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "派定班次、吩咐百姓送供物的希西家",
+   "ref": "代下 31:2",
+   "verses": "2-21",
+   "registered": true,
+   "label": "希西家"
+  },
+  {
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "到犹大的城邑拆毁偶像和邱坛的以色列众人",
+   "ref": "代下 31:1",
+   "verses": "1",
+   "registered": true,
+   "label": "以色列人"
+  },
+  {
+   "id": "hill_altars",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "被拆毁的邱坛和祭坛",
+   "ref": "代下 31:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "priests",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被派定班次的祭司",
+   "ref": "代下 31:2",
+   "verses": "2-4",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "levites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被派定班次、在殿门内事奉的利未人",
+   "ref": "代下 31:2",
+   "verses": "2-4",
+   "registered": true,
+   "label": "利未人",
+   "count": 5,
+   "spread": 0.9
+  },
+  {
+   "id": "burnt_altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "早晚、安息日、月朔和节期献燔祭的坛",
+   "ref": "代下 31:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "wine",
+   "asset": "prop.skin_bottle",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "百姓送来的新酒",
+   "ref": "代下 31:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "honey",
+   "asset": "fauna.wild_honeycomb",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "百姓送来的蜜",
+   "ref": "代下 31:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "grain_heaps",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.85
+   ],
+   "action": "百姓送来积成堆垒的五谷",
+   "ref": "代下 31:5",
+   "verses": "5-8",
+   "registered": true,
+   "count": 8,
+   "spread": 0.9
+  },
+  {
+   "id": "tithe_cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "住犹大各城的人送来十分取一的牛",
+   "ref": "代下 31:6",
+   "verses": "6",
+   "registered": true,
+   "count": 6,
+   "spread": 0.9
+  },
+  {
+   "id": "tithe_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "住犹大各城的人送来十分取一的羊",
+   "ref": "代下 31:6",
+   "verses": "6",
+   "registered": true,
+   "count": 8,
+   "spread": 0.9
+  },
+  {
+   "id": "azariah",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "回答希西家说所剩下的甚多的撒督家大祭司亚撒利雅",
+   "ref": "代下 31:10",
+   "verses": "9-10",
+   "registered": true,
+   "label": "亚撒利雅"
+  },
+  {
+   "id": "storerooms",
+   "asset": "building.granary_egyptian",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "在耶和华殿里预备的仓房",
+   "ref": "代下 31:11",
+   "verses": "11-12",
+   "registered": true
+  },
+  {
+   "id": "conaniah",
+   "asset": "person.levite_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "掌管供物的利未人歌楠雅",
+   "ref": "代下 31:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "歌楠雅"
+  },
+  {
+   "id": "kore",
+   "asset": "person.jonathan_levite.prime",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "守东门、掌管乐意献与神的礼物的利未人可利",
+   "ref": "代下 31:14",
+   "verses": "14",
+   "registered": true,
+   "label": "可利"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "拆毁偶像，百姓送来供物",
+   "focus": [
+    "hezekiah",
+    "israelites",
+    "hill_altars",
+    "priests",
+    "levites",
+    "burnt_altar",
+    "wine",
+    "honey",
+    "grain_heaps",
+    "tithe_cattle",
+    "tithe_sheep",
+    "azariah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-21",
+   "title": "预备仓房，分发供物",
+   "focus": [
+    "hezekiah",
+    "storerooms",
+    "conaniah",
+    "kore"
+   ]
+  }
+ ]
+}

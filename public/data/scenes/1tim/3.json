@@ -1,0 +1,56 @@
+{
+  "book": "1tim",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "列出作监督须无可指责、善管己家、教外有好名声，及作执事与女执事端庄固守真道奥秘之条件；盼望快去探望，先写信指示在永生神家里当怎样行，并颂赞敬虔大奥秘。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿一带（拟）",
+    "ref": "提前 1:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提前 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "提前 3:14",
+      "verses": "1-16",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "提前 3:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "监督执事资格与敬虔奥秘",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

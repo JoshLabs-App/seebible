@@ -1,0 +1,200 @@
+{
+ "book": "john",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "住棚节近了，耶稣在加利利游行，他不信的弟兄催他上犹太去，他说时候还没有到仍旧住在加利利。弟兄上去后，他也暗暗上去过节。节期中耶稣上殿里去教训人，众人希奇他未曾学过却明白书；祭司长和法利赛人打发差役去捉拿他，却因他的时候还没有到无人下手。节期的末日，耶稣站着高声呼召人若渴了可以到他这里来喝，信他的人腹中要流出活水的江河来；差役空手回报，尼哥底母依律法为耶稣申辩，反被同僚讥讽。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "加利利 · 耶路撒冷圣殿",
+  "ref": "约 7:14"
+ },
+ "time": {
+  "zh": "住棚节期间",
+  "ref": "约 7:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus_galilee",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "在加利利游行，答复弟兄说自己的时候还没有到",
+   "ref": "约 7:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "brothers",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    0.8,
+    -0.2
+   ],
+   "count": 1,
+   "action": "劝耶稣上犹太显明给世人看",
+   "ref": "约 7:3",
+   "verses": "3-9",
+   "registered": true,
+   "label": "耶稣弟兄"
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.8
+   ],
+   "action": "耶路撒冷圣殿",
+   "ref": "约 7:14",
+   "verses": "10-52",
+   "registered": true
+  },
+  {
+   "id": "jesus_temple",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.6
+   ],
+   "action": "暗暗上耶路撒冷，14节上殿教训人，37节站着高声呼召",
+   "ref": "约 7:14",
+   "verses": "10-44",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      0.0,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_jews",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    1.4,
+    0.2
+   ],
+   "action": "节期寻找并纷纷议论耶稣，因他的话起了纷争",
+   "ref": "约 7:12",
+   "verses": "11-44",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "jerusalem_people",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -0.4
+   ],
+   "action": "议论官长是否真知道这是基督",
+   "ref": "约 7:25",
+   "verses": "25-44",
+   "registered": true,
+   "label": "耶城百姓"
+  },
+  {
+   "id": "pharisees_priests",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "left",
+   "at": [
+    -1.8,
+    -0.2
+   ],
+   "count": 1,
+   "action": "祭司长和法利赛人打发差役捉拿，后质问差役并讥讽尼哥底母",
+   "ref": "约 7:32",
+   "verses": "32-52",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "officers",
+   "asset": "person.prophet.placeholder",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    0.5
+   ],
+   "action": "奉差去捉拿耶稣却无人下手，45节回到祭司长和法利赛人那里",
+   "ref": "约 7:32",
+   "verses": "32-49",
+   "registered": true,
+   "label": "差役",
+   "walk": [
+    {
+     "from": 45,
+     "at": [
+      -1.2,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nicodemus",
+   "asset": "person.nicodemus.elder",
+   "anchor": "right",
+   "at": [
+    0.3,
+    -0.3
+   ],
+   "action": "依律法为耶稣申辩，问岂可不先听本人就定罪",
+   "ref": "约 7:50",
+   "verses": "50-52",
+   "registered": true,
+   "label": "尼哥底母"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "加利利游行回应弟兄",
+   "focus": [
+    "jesus_galilee",
+    "brothers"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-36",
+   "title": "住棚节殿里教训差役无人下手",
+   "focus": [
+    "temple",
+    "jesus_temple",
+    "crowd_jews",
+    "jerusalem_people",
+    "pharisees_priests",
+    "officers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "37-52",
+   "title": "末日高声呼召与尼哥底母申辩",
+   "focus": [
+    "temple",
+    "jesus_temple",
+    "crowd_jews",
+    "pharisees_priests",
+    "officers",
+    "nicodemus"
+   ]
+  }
+ ]
+}

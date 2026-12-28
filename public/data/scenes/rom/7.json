@@ -1,0 +1,56 @@
+{
+  "book": "rom",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "以妻子因丈夫死脱离婚姻律法为喻，说明借基督身体向律法死了好归属复活的主；述说律法本圣洁却被罪借机显出，肉体与内心之律交战唯靠主得救。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "罗 7:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 7:1",
+      "verses": "1-25",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-25",
+      "title": "向律法死脱离捆绑与肉体交战",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

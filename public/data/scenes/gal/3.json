@@ -1,0 +1,65 @@
+{
+  "book": "gal",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "责备加拉太人既靠圣灵入门岂能靠肉身成全；引亚伯拉罕信神算为义及万国因他得福的应许，阐明凡靠律法行不全者反受咒诅，唯基督受咒诅赎出人叫人因信得福。说明神预先向亚伯拉罕所立之约不被四百三十年后的律法废掉；律法原为过犯添上并作训蒙师傅引人到基督，既因信基督披戴基督，就不分犹太希利尼、为奴自主皆为一。",
+  "place": {
+    "id": "ap_antioch_syria",
+    "zh": "叙利亚安提阿（拟）",
+    "ref": "加 3:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "加 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "加 3:1",
+      "verses": "1-29",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "加 3:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "受圣灵本乎信与基督赎罪",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "15-29",
+      "title": "律法作师傅引人归基督",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

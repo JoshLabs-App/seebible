@@ -1,0 +1,70 @@
+{
+  "book": "rev",
+  "chapter": 17,
+  "status": "reviewed",
+  "description": "七碗天使中一位带约翰到旷野，见穿紫朱衣饰金珠、手握秽杯额写大巴比伦且醉喝圣徒血的大淫妇骑七头十角兽上；解说七山十王及十角烧尽淫妇。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 17:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰在拔摩海岛奉命记录所见异象所用的书卷与苇笔（启 1:19）",
+      "ref": "启 1:19",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛领受并忠实记录所见的异象（异象意象不画成实物）",
+      "ref": "启 17:3",
+      "verses": "1-18",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "旷野见骑朱红兽大淫妇巴比伦",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "eccl",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "传道者颂述天下万务皆有定时，神造万物各按其时成为美好，并将永生安置世人心里，人当在所经营之事上喜乐。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "传 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "传 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "preacher",
+      "asset": "person.solomon_elder_ecclesiastes",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧言语",
+      "ref": "传 3:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "传道者"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "万务有定时且神将永生置心",
+      "focus": [
+        "preacher"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

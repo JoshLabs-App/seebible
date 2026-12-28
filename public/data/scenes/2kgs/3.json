@@ -1,0 +1,337 @@
+{
+  "book": "2kgs",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "犹大王约沙法十八年，亚哈的儿子约兰在撒玛利亚作了以色列王，行恶但除去父所造的巴力柱像。摩押王米沙牧养许多羊，每年向以色列进贡羊毛，亚哈死后背叛。约兰约犹大王约沙法同攻摩押，与以东王一同从以东旷野绕行七日，军队与牲畜没有水喝。约沙法提议求问先知，以利沙奉耶和华之名，在弹琴时降下神的灵，吩咐在谷中挖沟，应许有水并将摩押交在他们手中。次日早晨水从以东而来，摩押人看见日光照在水上红如血，以为三王自相击杀，前去抢夺，被以色列人击败，追杀入摩押境内，拆毁城邑、塞住水泉，只剩吉珥哈列设的石墙。摩押王率七百拿刀的兵冲不过去，将长子献为燔祭，三王离开回国。",
+  "place": {
+    "id": "ke_engedi",
+    "zh": "撒玛利亚 · 摩押 · 以东旷野",
+    "ref": "王下 3:1"
+  },
+  "time": {
+    "zh": "约沙法十八年起（约兰作王十二年间）",
+    "ref": "王下 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.6
+      ],
+      "action": "约兰在撒玛利亚登基",
+      "ref": "王下 3:1",
+      "verses": "1-3",
+      "registered": true
+    },
+    {
+      "id": "joram1",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.3
+      ],
+      "action": "在撒玛利亚作以色列王十二年",
+      "ref": "王下 3:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "约兰"
+    },
+    {
+      "id": "mesha1",
+      "asset": "person.mesha.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -0.1
+      ],
+      "action": "摩押王米沙牧养许多羊，进贡后背叛",
+      "ref": "王下 3:4",
+      "verses": "4-5",
+      "registered": true,
+      "label": "米沙"
+    },
+    {
+      "id": "sheep",
+      "asset": "fauna.sheep",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.2
+      ],
+      "action": "米沙牧养的羊（小群示意）",
+      "ref": "王下 3:4",
+      "verses": "4-5",
+      "registered": true,
+      "count": 6,
+      "spread": 0.9
+    },
+    {
+      "id": "joram2",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        -0.1
+      ],
+      "action": "出撒玛利亚，召集同攻摩押，在无水处哀叹",
+      "ref": "王下 3:6",
+      "verses": "6-19",
+      "registered": true,
+      "label": "约兰"
+    },
+    {
+      "id": "jehoshaphat",
+      "asset": "person.jehoshaphat.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -0.1
+      ],
+      "action": "愿同去攻打摩押，提议求问耶和华的先知",
+      "ref": "王下 3:7",
+      "verses": "7-19",
+      "registered": true,
+      "label": "约沙法"
+    },
+    {
+      "id": "edom_king",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.1
+      ],
+      "action": "以东王，同行绕七日路程",
+      "ref": "王下 3:9",
+      "verses": "9-19",
+      "registered": true,
+      "label": "以东王"
+    },
+    {
+      "id": "army",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.6
+      ],
+      "action": "没有水喝的军队（小群示意）",
+      "ref": "王下 3:9",
+      "verses": "9",
+      "registered": true,
+      "label": "军队",
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "tents",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "三王的营帐（示意）",
+      "ref": "王下 3:9",
+      "verses": "9",
+      "registered": true,
+      "count": 3,
+      "spread": 0.8
+    },
+    {
+      "id": "livestock",
+      "asset": "fauna.donkey",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.7
+      ],
+      "action": "没有水喝的牲畜（小群示意）",
+      "ref": "王下 3:9",
+      "verses": "9",
+      "registered": true,
+      "count": 3,
+      "spread": 0.8
+    },
+    {
+      "id": "elisha",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -0.2
+      ],
+      "action": "沙法的儿子，三王下去见他；弹琴时耶和华的灵降在他身上",
+      "ref": "王下 3:11",
+      "verses": "11-19",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "harpist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "弹琴的人",
+      "ref": "王下 3:15",
+      "verses": "15",
+      "registered": true,
+      "label": "弹琴者"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "center",
+      "at": [
+        1.1,
+        0.0
+      ],
+      "action": "弹琴的时候耶和华的灵降在以利沙身上",
+      "ref": "王下 3:15",
+      "verses": "15",
+      "registered": true
+    },
+    {
+      "id": "moab_men",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.0
+      ],
+      "action": "凡能顶盔贯甲的摩押人聚集站在边界上（小群示意）",
+      "ref": "王下 3:21",
+      "verses": "21-23",
+      "registered": true,
+      "label": "摩押兵",
+      "count": 12,
+      "spread": 0.8
+    },
+    {
+      "id": "israel_men",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.3
+      ],
+      "action": "以色列人起来攻打摩押人，追杀入摩押境内（小群示意）",
+      "ref": "王下 3:24",
+      "verses": "24-25",
+      "registered": true,
+      "label": "以色列兵",
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "kir_wall",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -1.4
+      ],
+      "action": "只剩下吉珥哈列设的石墙，甩石的兵在四围攻打",
+      "ref": "王下 3:25",
+      "verses": "25-26",
+      "registered": true
+    },
+    {
+      "id": "mesha2",
+      "asset": "person.mesha.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.6
+      ],
+      "action": "见阵势甚大，率七百拿刀的兵要冲过去不能",
+      "ref": "王下 3:26",
+      "verses": "26-27",
+      "registered": true,
+      "label": "米沙"
+    },
+    {
+      "id": "swordsmen",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.2
+      ],
+      "action": "摩押王率领的七百拿刀的兵（小群示意）",
+      "ref": "王下 3:26",
+      "verses": "26",
+      "registered": true,
+      "label": "拿刀兵",
+      "count": 12,
+      "spread": 0.8
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "约兰在撒玛利亚登基",
+      "focus": [
+        "palace",
+        "joram1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "4-5",
+      "title": "摩押王米沙进贡后背叛",
+      "focus": [
+        "mesha1",
+        "sheep"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "6-12",
+      "title": "三王绕行七日无水求问以利沙",
+      "focus": [
+        "joram2",
+        "jehoshaphat",
+        "edom_king",
+        "army",
+        "tents",
+        "livestock",
+        "elisha"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "13-19",
+      "title": "以利沙弹琴时传耶和华的话",
+      "focus": [
+        "joram2",
+        "jehoshaphat",
+        "edom_king",
+        "elisha",
+        "harpist",
+        "harp"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "20-27",
+      "title": "摩押被击败吉珥哈列设被围",
+      "focus": [
+        "moab_men",
+        "israel_men",
+        "kir_wall",
+        "mesha2",
+        "swordsmen"
+      ]
+    }
+  ]
+}

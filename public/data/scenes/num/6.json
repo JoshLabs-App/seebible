@@ -1,0 +1,56 @@
+{
+ "book": "num",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "耶和华对摩西晓谕离俗归耶和华作拿细耳人的条例，并吩咐摩西告诉亚伦和他儿子奉耶和华的名如此为以色列人祝福。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野会幕",
+  "ref": "民 6:10"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 6:10",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-27",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.1
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "民 6:10",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-27",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "领受拿细耳人条例与祭司祝福辞",
+   "ref": "民 6:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-27",
+   "title": "拿细耳人之愿与祭司祝福",
+   "focus": [
+    "tabernacle",
+    "moses"
+   ]
+  }
+ ]
+}

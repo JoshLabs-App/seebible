@@ -1,0 +1,413 @@
+{
+ "book": "mark",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "一到早晨，全公会把耶稣捆绑解交给彼拉多；众人受祭司长挑唆求释巴拉巴，喊着把耶稣钉十字架，彼拉多鞭打后交去钉。全营兵丁在衙门院里给他穿紫袍、戴荆棘冠冕戏弄后带出，勉强古利奈人西门背着耶稣的十字架到各各他。巳初将主与两个强盗同钉；午正到申初遍地黑暗，申初主大声喊叫断气，殿里的幔子从上到下裂为两半，百夫长惊呼这人真是神的儿子，抹大拉的马利亚等众妇女远远观看。预备日晚上亚利马太的约瑟向彼拉多求尸，买细麻布裹好安放磐石坟墓并滚石挡门。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 彼拉多衙门、各各他与磐石坟墓",
+  "ref": "可 15:1"
+ },
+ "time": {
+  "zh": "早晨至巳初、午正、申初并晚上",
+  "ref": "可 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "judgment_seat",
+   "asset": "building.judgment_seat_pilate_hd",
+   "anchor": "left",
+   "at": [
+    -3.2,
+    -1.8
+   ],
+   "scale": 1.35,
+   "action": "巡抚彼拉多审问耶稣与兵丁戏弄的衙门",
+   "ref": "可 15:1",
+   "verses": "1-20",
+   "registered": true
+  },
+  {
+   "id": "crown_thorns",
+   "asset": "prop.prop_crown_of_thorns_hd",
+   "anchor": "left",
+   "at": [
+    -2.3,
+    0.5
+   ],
+   "action": "兵丁用荆棘编作戴在耶稣头上的冠冕",
+   "ref": "可 15:17",
+   "verses": "17-20",
+   "registered": true
+  },
+  {
+   "id": "jesus_trial",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -3.1,
+    -0.3
+   ],
+   "action": "彼拉多前认是犹太人的王，后在院内穿紫袍戴荆棘冠受戏弄",
+   "ref": "可 15:2",
+   "verses": "1-20",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "pilate",
+   "asset": "person.pilate.prime",
+   "anchor": "left",
+   "at": [
+    -3.9,
+    -0.7
+   ],
+   "action": "审问耶稣，为叫众人喜悦释放巴拉巴并将耶稣交去钉",
+   "ref": "可 15:15",
+   "verses": "1-15",
+   "registered": true,
+   "label": "彼拉多"
+  },
+  {
+   "id": "barabbas",
+   "asset": "person.barabbas.prime",
+   "anchor": "front-left",
+   "at": [
+    -3.8,
+    0.4
+   ],
+   "action": "和作乱杀人的人一同捆绑，众人求释放巴拉巴",
+   "ref": "可 15:7",
+   "verses": "6-15",
+   "registered": true,
+   "label": "巴拉巴"
+  },
+  {
+   "id": "sanhedrin_pilate",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-left",
+   "at": [
+    -2.7,
+    1.1
+   ],
+   "count": 1,
+   "action": "解耶稣交彼拉多并挑唆众人宁求释放巴拉巴",
+   "ref": "可 15:11",
+   "verses": "1-15",
+   "registered": true,
+   "label": "祭司众人"
+  },
+  {
+   "id": "soldiers_trial",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "left",
+   "at": [
+    -2.0,
+    -0.1
+   ],
+   "count": 1,
+   "action": "叫齐全营兵丁在衙门院里穿紫袍拿苇子戏弄耶稣",
+   "ref": "可 15:16",
+   "verses": "16-20",
+   "registered": true,
+   "label": "罗马兵丁"
+  },
+  {
+   "id": "cross",
+   "asset": "building.cross.golgotha",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.5
+   ],
+   "scale": 1.35,
+   "action": "各各他（髑髅地）的十字架",
+   "ref": "可 15:22",
+   "verses": "21-41",
+   "registered": true
+  },
+  {
+   "id": "temple_veil_torn",
+   "asset": "prop.temple_veil_torn",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -1.7
+   ],
+   "action": "耶稣断气时殿里从上到下裂为两半的幔子",
+   "ref": "可 15:38",
+   "verses": "38-41",
+   "registered": true
+  },
+  {
+   "id": "jesus_cross",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.65
+   ],
+   "action": "巳初在各各他被钉十字架，申初大声喊叫气就断了",
+   "ref": "可 15:25",
+   "verses": "21-41",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_trial"
+  },
+  {
+   "id": "simon_cyrene",
+   "asset": "person.simon_cyrene.adult",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.0
+   ],
+   "action": "从乡下来经过那地方，被勉强背着耶稣的十字架",
+   "ref": "可 15:21",
+   "verses": "21-24",
+   "registered": true,
+   "label": "西门"
+  },
+  {
+   "id": "thief_right",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.85
+   ],
+   "action": "与耶稣同钉在右边的一个强盗",
+   "ref": "可 15:27",
+   "verses": "27-32",
+   "registered": true,
+   "label": "强盗甲"
+  },
+  {
+   "id": "thief_left",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.85
+   ],
+   "action": "与耶稣同钉在左边的一个强盗",
+   "ref": "可 15:27",
+   "verses": "27-32",
+   "registered": true,
+   "label": "强盗乙"
+  },
+  {
+   "id": "soldiers_cross",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "center",
+   "at": [
+    1.25,
+    0.1
+   ],
+   "count": 1,
+   "action": "将耶稣钉在十字架上并拈阄分他的衣服",
+   "ref": "可 15:24",
+   "verses": "21-37",
+   "registered": true,
+   "label": "罗马兵丁",
+   "enterFrom": "soldiers_trial"
+  },
+  {
+   "id": "centurion",
+   "asset": "person.centurion_cross.prime",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.35
+   ],
+   "action": "对面站着见耶稣断气喊「这人真是神的儿子」，后向彼拉多回报",
+   "ref": "可 15:39",
+   "verses": "39-45",
+   "registered": true,
+   "label": "百夫长"
+  },
+  {
+   "id": "mary_magdalene",
+   "asset": "person.mary_magdalene",
+   "anchor": "front-right",
+   "at": [
+    1.1,
+    1.1
+   ],
+   "action": "远远观看耶稣受难，并看见安放他的坟墓",
+   "ref": "可 15:40",
+   "verses": "40-47",
+   "registered": true,
+   "label": "抹大拉",
+   "walk": [
+    {
+     "from": 46,
+     "at": [
+      2.3,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary_james",
+   "asset": "person.mary_james.adult",
+   "anchor": "front-right",
+   "at": [
+    0.3,
+    1.25
+   ],
+   "action": "小雅各和约西的母亲马利亚，远远观看并见安放处",
+   "ref": "可 15:40",
+   "verses": "40-47",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 46,
+     "at": [
+      1.6,
+      1.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salome",
+   "asset": "person.salome.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.5,
+    1.2
+   ],
+   "action": "同在加利利跟随服事耶稣的撒罗米，远远观看",
+   "ref": "可 15:40",
+   "verses": "40-41",
+   "registered": true,
+   "label": "撒罗米"
+  },
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -1.5
+   ],
+   "scale": 1.25,
+   "action": "在磐石中凿出来安放耶稣并滚石挡门的坟墓",
+   "ref": "可 15:46",
+   "verses": "46-47",
+   "registered": true
+  },
+  {
+   "id": "linen",
+   "asset": "prop.linen_wrapping",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -0.1
+   ],
+   "action": "约瑟买来包裹耶稣身体的细麻布",
+   "ref": "可 15:46",
+   "verses": "46-47",
+   "registered": true
+  },
+  {
+   "id": "pilate_burial",
+   "asset": "person.pilate.prime",
+   "anchor": "right",
+   "at": [
+    2.0,
+    -0.6
+   ],
+   "action": "向百夫长问明耶稣死讯后将尸首赐给约瑟",
+   "ref": "可 15:45",
+   "verses": "43-45",
+   "registered": true,
+   "label": "彼拉多",
+   "enterFrom": "pilate"
+  },
+  {
+   "id": "joseph_arimathea",
+   "asset": "person.joseph_arimathea.mid",
+   "anchor": "right",
+   "at": [
+    2.7,
+    0.4
+   ],
+   "action": "尊贵的议士亚利马太约瑟放胆求尸，裹细麻布安葬滚石挡门",
+   "ref": "可 15:43",
+   "verses": "43-47",
+   "registered": true,
+   "label": "约瑟",
+   "walk": [
+    {
+     "from": 46,
+     "at": [
+      3.5,
+      0.5
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "解交彼拉多审问释巴拉巴",
+   "focus": [
+    "judgment_seat",
+    "jesus_trial",
+    "pilate",
+    "barabbas",
+    "sanhedrin_pilate"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-20",
+   "title": "衙门院内兵丁穿紫袍戏弄",
+   "focus": [
+    "judgment_seat",
+    "jesus_trial",
+    "soldiers_trial",
+    "crown_thorns"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "21-41",
+   "title": "西门背十架与各各他受难",
+   "focus": [
+    "cross",
+    "temple_veil_torn",
+    "jesus_cross",
+    "simon_cyrene",
+    "thief_right",
+    "thief_left",
+    "soldiers_cross",
+    "centurion",
+    "mary_magdalene",
+    "mary_james",
+    "salome"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "42-47",
+   "title": "约瑟求尸裹细麻布安葬",
+   "focus": [
+    "tomb",
+    "linen",
+    "pilate_burial",
+    "centurion",
+    "joseph_arimathea",
+    "mary_magdalene",
+    "mary_james"
+   ]
+  }
+ ]
+}

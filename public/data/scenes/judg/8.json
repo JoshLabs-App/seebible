@@ -1,0 +1,345 @@
+{
+ "book": "judg",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "基甸以谦言平息以法莲人的争吵后，率三百人疲乏渡河追赶米甸二王西巴和撒慕拿；疏割与毗努伊勒拒供饼食。基甸在加各击溃敌军生擒二王，回程以荆条责打疏割七十七长老、拆毁毗努伊勒楼；查明二王曾杀其同母弟兄，因长子益帖年幼不敢拔刀，基甸亲手刃二王并夺骆驼月牙圈。后他辞谢作王却征金耳环造以弗得设于俄弗拉成网罗，基甸在世太平四十年。",
+ "place": {
+  "id": "ke_mahanaim",
+  "zh": "以法莲渡口 · 疏割 · 毗努伊勒 · 俄弗拉",
+  "ref": "士 8:5"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "gideon_s1",
+   "asset": "person.gideon.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.2
+   ],
+   "action": "以谦言盛赞以法莲人擒杀二首领之功，平息争吵",
+   "ref": "士 8:2",
+   "verses": "1-3",
+   "registered": true,
+   "label": "基甸"
+  },
+  {
+   "id": "ephraimites",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1,
+    0.1
+   ],
+   "action": "质问基甸未召同战，听其谦言后怒气遂消",
+   "ref": "士 8:1",
+   "verses": "1-3",
+   "registered": true,
+   "label": "以法莲人"
+  },
+  {
+   "id": "gideon_s2",
+   "asset": "person.gideon.prime",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0
+   ],
+   "action": "率三百人渡河追赶，在加各破敌擒二王，回程罚疏割拆毗努伊勒楼",
+   "ref": "士 8:5",
+   "verses": "4-17",
+   "registered": true,
+   "label": "基甸",
+   "enterFrom": "gideon_s1",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      0.4,
+      -0.2
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      -0.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_300",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.4
+   ],
+   "action": "疲乏渡约旦河跟随基甸追赶西巴与撒慕拿的三百人",
+   "ref": "士 8:4",
+   "verses": "4-17",
+   "registered": true,
+   "label": "三百人",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -1.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zebah_s2",
+   "asset": "person.zebah.prime",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.5
+   ],
+   "action": "米甸王在加各军败逃跑被捉住",
+   "ref": "士 8:12",
+   "verses": "10-17",
+   "registered": true,
+   "label": "西巴"
+  },
+  {
+   "id": "zalmunna_s2",
+   "asset": "person.zalmunna.prime",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.4
+   ],
+   "action": "米甸王在加各军败逃跑被捉住",
+   "ref": "士 8:12",
+   "verses": "10-17",
+   "registered": true,
+   "label": "撒慕拿"
+  },
+  {
+   "id": "succoth_youth",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.9
+   ],
+   "action": "疏割被捉的少年人，写出七十七位首领长老的名字",
+   "ref": "士 8:14",
+   "verses": "14",
+   "registered": true,
+   "label": "少年人"
+  },
+  {
+   "id": "succoth_elders",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.2
+   ],
+   "action": "拒供饼食后遭荆条责打的疏割七十七位首领长老",
+   "ref": "士 8:14",
+   "verses": "6-16",
+   "registered": true,
+   "label": "疏割长老"
+  },
+  {
+   "id": "penuel_tower",
+   "asset": "building.tower_penuel",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -2.1
+   ],
+   "action": "毗努伊勒的楼，基甸归来时将之拆毁",
+   "ref": "士 8:9",
+   "verses": "8-17",
+   "registered": true
+  },
+  {
+   "id": "thorns",
+   "asset": "flora.thorns_and_thistles",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.9
+   ],
+   "action": "基甸用以责打疏割长老的野地荆条与枳棘",
+   "ref": "士 8:16",
+   "verses": "7-16",
+   "registered": true
+  },
+  {
+   "id": "gideon_s3",
+   "asset": "person.gideon.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.2
+   ],
+   "action": "查明二王曾在他泊山杀其同母弟兄，亲手杀了西巴与撒慕拿",
+   "ref": "士 8:19",
+   "verses": "18-21",
+   "registered": true,
+   "label": "基甸",
+   "enterFrom": "gideon_s2"
+  },
+  {
+   "id": "jether",
+   "asset": "person.jether.youth",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.2
+   ],
+   "action": "基甸长子年幼害怕，不敢拔刀杀二王",
+   "ref": "士 8:20",
+   "verses": "20",
+   "registered": true,
+   "label": "益帖"
+  },
+  {
+   "id": "zebah_s3",
+   "asset": "person.zebah.prime",
+   "anchor": "center",
+   "at": [
+    1,
+    -0.2
+   ],
+   "action": "被基甸亲手所杀",
+   "ref": "士 8:21",
+   "verses": "18-21",
+   "registered": true,
+   "label": "西巴",
+   "enterFrom": "zebah_s2"
+  },
+  {
+   "id": "zalmunna_s3",
+   "asset": "person.zalmunna.prime",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0
+   ],
+   "action": "被基甸亲手所杀",
+   "ref": "士 8:21",
+   "verses": "18-21",
+   "registered": true,
+   "label": "撒慕拿",
+   "enterFrom": "zalmunna_s2"
+  },
+  {
+   "id": "camels",
+   "asset": "fauna.camel",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.9
+   ],
+   "count": 2,
+   "action": "项上戴着月牙圈的米甸二王骆驼",
+   "ref": "士 8:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "gideon_s4",
+   "asset": "person.gideon.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.2
+   ],
+   "action": "辞谢作王，用所夺金耳环造以弗得设于俄弗拉，年迈寿终",
+   "ref": "士 8:23",
+   "verses": "22-32",
+   "registered": true,
+   "label": "基甸",
+   "enterFrom": "gideon_s3"
+  },
+  {
+   "id": "israel_s4",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "请基甸管理并献上金耳环，后拜以弗得与巴力比利土",
+   "ref": "士 8:22",
+   "verses": "22-35",
+   "registered": true,
+   "label": "以色列人"
+  },
+  {
+   "id": "ephod",
+   "asset": "prop.ephod_breastplate",
+   "anchor": "center",
+   "at": [
+    0.1,
+    -0.9
+   ],
+   "action": "基甸以千七百舍客勒金耳环所造、设于俄弗拉的以弗得",
+   "ref": "士 8:27",
+   "verses": "27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "基甸谦言平息以法莲人争吵",
+   "focus": [
+    "gideon_s1",
+    "ephraimites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-17",
+   "title": "渡河追二王责打疏割拆毗努伊勒",
+   "focus": [
+    "gideon_s2",
+    "israel_300",
+    "zebah_s2",
+    "zalmunna_s2",
+    "succoth_youth",
+    "succoth_elders",
+    "penuel_tower",
+    "thorns"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-21",
+   "title": "基甸手刃西巴与撒慕拿报杀兄仇",
+   "focus": [
+    "gideon_s3",
+    "jether",
+    "zebah_s3",
+    "zalmunna_s3",
+    "camels"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "22-35",
+   "title": "辞谢作王却造以弗得设于俄弗拉",
+   "focus": [
+    "gideon_s4",
+    "israel_s4",
+    "ephod"
+   ]
+  }
+ ]
+}

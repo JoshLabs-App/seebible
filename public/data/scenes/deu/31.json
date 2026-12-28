@@ -1,0 +1,229 @@
+{
+ "book": "deu",
+ "chapter": 31,
+ "status": "reviewed",
+ "description": "摩西年一百二十岁，向以色列众人宣告自己不得过约旦河，并在众人眼前召约书亚来勉励他刚强壮胆。摩西写完律法交给抬约柜的祭司利未人和众长老；随后摩西与约书亚站在会幕里，耶和华在云柱中停在会幕门以上显现，嘱咐写见证之歌并勉励约书亚。摩西写完律法书命利未人放在约柜旁，招聚众长老与全会众宣读见证之歌。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原会幕",
+  "ref": "申 31:14"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "申 31:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.5
+   ],
+   "action": "摩押平原会幕，摩西与约书亚进去站立",
+   "ref": "申 31:14",
+   "verses": "1-30",
+   "registered": true
+  },
+  {
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "anchor": "center",
+   "at": [
+    0,
+    -1.6
+   ],
+   "action": "云柱停在会幕门以上，耶和华在云柱中显现",
+   "ref": "申 31:15",
+   "verses": "15-23",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "id": "ark_covenant",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.6
+   ],
+   "action": "耶和华的约柜，律法书放在约柜旁作见证",
+   "ref": "申 31:9",
+   "verses": "9-30",
+   "registered": true
+  },
+  {
+   "id": "law_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.3
+   ],
+   "action": "摩西写完的律法书，交付祭司利未人放在约柜旁",
+   "ref": "申 31:24",
+   "verses": "9-30",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "action": "勉励约书亚、交托律法书、进会幕领命并宣读见证之歌",
+   "ref": "申 31:1",
+   "verses": "1-30",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      -0.5,
+      -1
+     ]
+    },
+    {
+     "from": 24,
+     "at": [
+      -1.1,
+      0.2
+     ]
+    },
+    {
+     "from": 30,
+     "at": [
+      0,
+      0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.8
+   ],
+   "action": "受摩西在众人前勉励，同进会幕受耶和华嘱咐",
+   "ref": "申 31:7",
+   "verses": "7-23",
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      0.5,
+      -1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "levite_a",
+   "asset": "person.eleazar.prime",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.4
+   ],
+   "action": "抬约柜的祭司利未子孙领受律法书（暂用祭司通用像）",
+   "ref": "申 31:9",
+   "verses": "9-29",
+   "label": "祭司",
+   "registered": true
+  },
+  {
+   "id": "levite_b",
+   "asset": "person.levite_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    -3.1,
+    0.5
+   ],
+   "action": "抬约柜的利未人将律法书放在约柜旁（暂用利未人通用像）",
+   "ref": "申 31:25",
+   "verses": "9-29",
+   "label": "利未人",
+   "registered": true
+  },
+  {
+   "id": "elders_people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.2,
+    2.2
+   ],
+   "action": "以色列众长老官长与全会众聚集听讲与听歌",
+   "ref": "申 31:1",
+   "verses": "1-30",
+   "label": "长老众民",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "在众人眼前勉励约书亚",
+   "focus": [
+    "moses",
+    "joshua",
+    "elders_people"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-13",
+   "title": "写律法交祭司利未人与长老",
+   "focus": [
+    "moses",
+    "law_scroll",
+    "ark_covenant",
+    "levite_a",
+    "levite_b",
+    "elders_people"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "14-23",
+   "title": "同立会幕与云柱显现嘱咐",
+   "focus": [
+    "tabernacle",
+    "pillar_cloud",
+    "moses",
+    "joshua"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "24-30",
+   "title": "律法放约柜旁并宣读见证之歌",
+   "focus": [
+    "ark_covenant",
+    "law_scroll",
+    "moses",
+    "levite_a",
+    "levite_b",
+    "elders_people"
+   ]
+  }
+ ]
+}

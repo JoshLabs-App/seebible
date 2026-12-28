@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "约雅敬四年尼布甲尼撒元年，耶利米总结二十三年宣讲未获听从，预言全地荒凉服事巴比伦七十年后示沙克亦必受罚，并宣告神必令犹大埃及推罗西顿等万国共饮忿怒之酒杯。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "耶 25:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 25:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 25:1",
+   "verses": "1-38",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 25:1",
+   "verses": "1-38",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-38",
+   "title": "宣服事巴比伦七十年与怒杯",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

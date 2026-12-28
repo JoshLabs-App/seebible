@@ -1,0 +1,433 @@
+{
+ "book": "1chr",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "众人将约柜安放在大卫所搭的帐幕里，献燔祭和平安祭；大卫给民祝福并分饼，派利未人在约柜前事奉，亚萨为首。大卫初次借亚萨和他的弟兄以诗歌称颂耶和华，众民说「阿们」。大卫派亚萨与俄别以东等在约柜前事奉，又派撒督和众祭司在基遍的帐幕前献燔祭；众民各归各家，大卫回去为家眷祝福。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "大卫城与基遍",
+  "ref": "代上 16:1"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 16:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tent_a",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    -0.8
+   ],
+   "action": "大卫所搭、安放约柜的帐幕",
+   "ref": "代上 16:1",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "ark_a",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    -0.2
+   ],
+   "action": "安放在大卫所搭帐幕里的神的约柜",
+   "ref": "代上 16:1",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "altar_a",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.6
+   ],
+   "action": "在神面前献燔祭和平安祭的坛",
+   "ref": "代上 16:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "david_a",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "献完祭、奉耶和华的名给民祝福的大卫",
+   "ref": "代上 16:2",
+   "verses": "1-6",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "people_a",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.3,
+    0.3
+   ],
+   "action": "领到饼、肉和葡萄饼的以色列人",
+   "ref": "代上 16:3",
+   "verses": "2-3",
+   "registered": true,
+   "label": "以色列人",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "bread_a",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.9
+   ],
+   "action": "分给每人的一个饼、一块肉、一个葡萄饼",
+   "ref": "代上 16:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "asaph_a",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.7
+   ],
+   "action": "奉派在约柜前领首鼓瑟弹琴、敲钹的亚萨",
+   "ref": "代上 16:5",
+   "verses": "4-6",
+   "registered": true,
+   "label": "亚萨"
+  },
+  {
+   "id": "levites_a",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    0.4
+   ],
+   "action": "奉派在约柜前事奉、颂扬的利未人",
+   "ref": "代上 16:4",
+   "verses": "4-6",
+   "registered": true,
+   "label": "利未人"
+  },
+  {
+   "id": "priests_a",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.7
+   ],
+   "action": "常在约柜前吹号的祭司比拿雅和雅哈悉",
+   "ref": "代上 16:6",
+   "verses": "6",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "harp_a",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.9
+   ],
+   "action": "利未人在约柜前所鼓的琴瑟",
+   "ref": "代上 16:5",
+   "verses": "4-6",
+   "registered": true
+  },
+  {
+   "id": "trumpets_a",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.95
+   ],
+   "action": "祭司在约柜前所吹的号",
+   "ref": "代上 16:6",
+   "verses": "6",
+   "registered": true
+  },
+  {
+   "id": "david_b",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.3
+   ],
+   "action": "初次借亚萨和他弟兄以诗歌称颂耶和华的大卫",
+   "ref": "代上 16:7",
+   "verses": "7-36",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "asaph_b",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "奉大卫之命领唱诗歌的亚萨",
+   "ref": "代上 16:7",
+   "verses": "7-36",
+   "registered": true,
+   "label": "亚萨"
+  },
+  {
+   "id": "harp_b",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    0.8
+   ],
+   "action": "亚萨和他的弟兄鼓瑟弹琴",
+   "ref": "代上 16:7",
+   "verses": "7-36",
+   "registered": true
+  },
+  {
+   "id": "people_b",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.5,
+    0.4
+   ],
+   "action": "说「阿们」并赞美耶和华的众民",
+   "ref": "代上 16:36",
+   "verses": "36",
+   "registered": true,
+   "label": "众民",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "asaph_c",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.5
+   ],
+   "action": "奉派在约柜前常常事奉的亚萨和他的弟兄",
+   "ref": "代上 16:37",
+   "verses": "37-38",
+   "registered": true,
+   "label": "亚萨"
+  },
+  {
+   "id": "ark_c",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.1
+   ],
+   "action": "约柜前的事奉所对的约柜",
+   "ref": "代上 16:37",
+   "verses": "37-38",
+   "registered": true
+  },
+  {
+   "id": "obed_gate_c",
+   "asset": "person.ittai.gathite",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.5
+   ],
+   "action": "被派作守门的俄别以东",
+   "ref": "代上 16:38",
+   "verses": "37-38",
+   "registered": true,
+   "label": "俄别以东"
+  },
+  {
+   "id": "tent_gibeon",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.9
+   ],
+   "action": "在基遍邱坛的耶和华的帐幕",
+   "ref": "代上 16:39",
+   "verses": "39-42",
+   "registered": true
+  },
+  {
+   "id": "altar_gibeon",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    0.7,
+    -0.2
+   ],
+   "action": "在基遍帐幕前、每日早晚献燔祭的燔祭坛",
+   "ref": "代上 16:40",
+   "verses": "39-42",
+   "registered": true
+  },
+  {
+   "id": "zadok_d",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.6
+   ],
+   "action": "在基遍帐幕前每日献燔祭的祭司撒督",
+   "ref": "代上 16:39",
+   "verses": "39-42",
+   "registered": true,
+   "label": "撒督"
+  },
+  {
+   "id": "priests_d",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.5
+   ],
+   "action": "同撒督在基遍献燔祭的众祭司",
+   "ref": "代上 16:39",
+   "verses": "39-42",
+   "registered": true,
+   "label": "众祭司"
+  },
+  {
+   "id": "heman_d",
+   "asset": "person.urijah_priest.priest",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    0.5
+   ],
+   "action": "同被派吹号敲钹的希幔",
+   "ref": "代上 16:42",
+   "verses": "41-42",
+   "registered": true,
+   "label": "希幔"
+  },
+  {
+   "id": "trumpets_d",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.7
+   ],
+   "action": "希幔、耶杜顿吹的号",
+   "ref": "代上 16:42",
+   "verses": "42",
+   "registered": true
+  },
+  {
+   "id": "david_e",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.4
+   ],
+   "action": "回去为家眷祝福的大卫",
+   "ref": "代上 16:43",
+   "verses": "43",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "people_e",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.4
+   ],
+   "action": "各归各家的众民",
+   "ref": "代上 16:43",
+   "verses": "43",
+   "registered": true,
+   "label": "众民",
+   "count": 4,
+   "spread": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "约柜入帐幕，献祭分饼",
+   "focus": [
+    "david_a",
+    "ark_a",
+    "altar_a",
+    "people_a",
+    "asaph_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-36",
+   "title": "大卫以诗歌称颂耶和华",
+   "focus": [
+    "david_b",
+    "asaph_b",
+    "harp_b",
+    "people_b"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "37-38",
+   "title": "约柜前的事奉",
+   "focus": [
+    "asaph_c",
+    "ark_c",
+    "obed_gate_c"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "39-42",
+   "title": "基遍帐幕前的燔祭",
+   "focus": [
+    "tent_gibeon",
+    "altar_gibeon",
+    "zadok_d",
+    "priests_d",
+    "heman_d"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "43",
+   "title": "众民各归各家",
+   "focus": [
+    "david_e",
+    "people_e"
+   ]
+  }
+ ]
+}

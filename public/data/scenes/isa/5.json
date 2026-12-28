@@ -1,0 +1,74 @@
+{
+ "book": "isa",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "先知唱所亲爱者葡萄园之歌，请耶路撒冷和犹大人断定是非：园主尽心修筑却结野葡萄，指望公平反见暴虐冤声，必撤篱笆荒废。；连声宣告祸哉：谴责以房接房侵占田地、清早追逐浓酒宴乐不顾神作为、以虚假牵罪孽、颠倒善恶明暗、自以为智及受贿屈枉义人者。；宣告百姓因厌弃神训诲必遭烈怒击打尸横街市，主必竖大旗发咝声招远方军兵急奔而来，马蹄如石、吼叫如狮，大地陷入黑暗。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 5:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 5:1",
+   "verses": "1-30",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 5:1",
+   "verses": "1-30",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "葡萄园之歌责犹大结野葡萄",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-23",
+   "title": "连发六祸斥贪地醉酒与冤屈",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "24-30",
+   "title": "竖大旗招远方凶猛大军来攻",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

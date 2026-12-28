@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 133,
+  "status": "reviewed",
+  "description": "大卫上行之诗赞美弟兄和睦同居是何等善美：好比贵重的油浇在亚伦头上流到胡须与衣襟，又好比黑门的甘露降在锡安山，因为在那里有耶和华所命定永远生命的福。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "锡安山（推拟）",
+    "ref": "诗 133:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 133:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 133:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "弟兄和睦同居如黑门甘露降锡安",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

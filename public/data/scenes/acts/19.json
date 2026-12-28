@@ -1,0 +1,214 @@
+{
+  "book": "acts",
+  "chapter": 19,
+  "status": "reviewed",
+  "description": "保罗回到以弗所遇见约十二个仅受过约翰悔改洗礼的门徒，为他们奉主耶稣名施洗并按手，圣灵降在他们身上说方言预言。保罗在会堂讲论三月后转往推喇奴学房天天辩论两年；士基瓦七子擅称主名赶鬼被制服，众人惧怕认罪并当众焚烧五万银邪术书。保罗定意赴耶路撒冷并往罗马，先差提摩太以拉都赴马其顿；造亚底米神银龛的底米丢聚集同行鼓动全城，捉该犹亚里达古进戏园。门徒与亚西亚首领拦住保罗不许进戏园，众人乱喊两小时；城里书记晓谕众人不可造次且自有公堂可告，遂安抚众人散去。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所 · 推喇奴学房与大戏园",
+    "ref": "徒 19:1,9,29"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 19:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "synagogue",
+      "asset": "building.synagogue",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -2.1
+      ],
+      "action": "保罗在以弗所会堂放胆讲道三个月",
+      "ref": "徒 19:8",
+      "verses": "8",
+      "registered": true
+    },
+    {
+      "id": "tyrannus",
+      "asset": "building.ephesus_tyrannus_hall",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        -2.1
+      ],
+      "action": "保罗在推喇奴学房天天辩论两年之久",
+      "ref": "徒 19:9",
+      "verses": "9-20",
+      "registered": true
+    },
+    {
+      "id": "theater",
+      "asset": "building.ephesus_theater",
+      "anchor": "center",
+      "at": [
+        2,
+        -2.1
+      ],
+      "action": "满城轰动众人齐奔以弗所大戏园",
+      "ref": "徒 19:29",
+      "verses": "29-41",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.2
+      ],
+      "action": "保罗在以弗所按手施洗、在学房辩道两年，被门徒拦住不进戏园",
+      "ref": "徒 19:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.3
+      ],
+      "action": "提摩太奉保罗差遣先往马其顿去",
+      "ref": "徒 19:22",
+      "verses": "22",
+      "registered": true,
+      "label": "提摩太"
+    },
+    {
+      "id": "erastus",
+      "asset": "person.erastus.helper",
+      "anchor": "center",
+      "at": [
+        -1,
+        0.5
+      ],
+      "action": "以拉都同提摩太奉差往马其顿去",
+      "ref": "徒 19:22",
+      "verses": "22",
+      "registered": true,
+      "label": "以拉都"
+    },
+    {
+      "id": "demetrius",
+      "asset": "person.demetrius.silversmith",
+      "anchor": "center",
+      "at": [
+        1.1,
+        0.2
+      ],
+      "action": "银匠底米丢聚集同行煽动满城骚乱",
+      "ref": "徒 19:24",
+      "verses": "24-29",
+      "registered": true,
+      "label": "底米丢"
+    },
+    {
+      "id": "gaius_m",
+      "asset": "person.gaius_macedonia.adult",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.4
+      ],
+      "action": "马其顿人该犹被众人拿住拉进戏园",
+      "ref": "徒 19:29",
+      "verses": "29",
+      "registered": true,
+      "label": "该犹"
+    },
+    {
+      "id": "aristarchus",
+      "asset": "person.aristarchus.adult",
+      "anchor": "center",
+      "at": [
+        2.5,
+        -0.4
+      ],
+      "action": "马其顿人亚里达古被众人拿住拉进戏园",
+      "ref": "徒 19:29",
+      "verses": "29",
+      "registered": true,
+      "label": "亚里达古"
+    },
+    {
+      "id": "alexander",
+      "asset": "person.alexander_ephesus.adult",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.4
+      ],
+      "action": "犹太人推亚力山大上前摆手分诉",
+      "ref": "徒 19:33",
+      "verses": "33-34",
+      "registered": true,
+      "label": "亚力山大"
+    },
+    {
+      "id": "town_clerk",
+      "asset": "person.town_clerk_ephesus.official",
+      "anchor": "center",
+      "at": [
+        2.1,
+        0.4
+      ],
+      "action": "以弗所城里书记安抚众人并叫聚会散去",
+      "ref": "徒 19:35",
+      "verses": "35-41",
+      "registered": true,
+      "label": "城里书记"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "以弗所约十二门徒奉主名受洗",
+      "focus": [
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-20",
+      "title": "推喇奴学房讲论两年焚烧邪术书",
+      "focus": [
+        "synagogue",
+        "tyrannus",
+        "paul"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "21-29",
+      "title": "银匠底米丢聚众鼓噪拥进戏园",
+      "focus": [
+        "theater",
+        "paul",
+        "timothy",
+        "erastus",
+        "demetrius",
+        "gaius_m",
+        "aristarchus"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "30-41",
+      "title": "城里书记安抚乱众两小时后散会",
+      "focus": [
+        "theater",
+        "paul",
+        "alexander",
+        "town_clerk"
+      ]
+    }
+  ]
+}

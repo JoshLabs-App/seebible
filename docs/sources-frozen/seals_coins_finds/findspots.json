@@ -1,0 +1,35 @@
+{
+  "note": "出土地坐标（WGS84，定位到遗址或现址，不是发掘坑位）",
+  "spots": {
+    "tyrian_shekel": {
+      "nameZh": "迦密山区伊斯菲亚村",
+      "lat": 32.7167,
+      "lon": 35.0667
+    },
+    "lmlk_jar_handle": {
+      "nameZh": "拉吉遗址",
+      "lat": 31.5645,
+      "lon": 34.8478
+    },
+    "trumpeting_place_inscription": {
+      "nameZh": "耶路撒冷圣殿山西南角",
+      "lat": 31.7762,
+      "lon": 35.2339
+    },
+    "judean_pillar_figurine": {
+      "nameZh": "伯示麦遗址",
+      "lat": 31.7525,
+      "lon": 34.9769
+    },
+    "hezekiah_servant_bullae": {
+      "nameZh": "拉吉（泰尔拉希什）",
+      "lat": 31.5656,
+      "lon": 34.8478
+    },
+    "nero_coins": {
+      "nameZh": "罗马（皇帝所在，钱币出土地不详）",
+      "lat": 41.8902,
+      "lon": 12.4922
+    }
+  }
+}

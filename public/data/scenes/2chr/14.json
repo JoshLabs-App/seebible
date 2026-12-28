@@ -1,0 +1,287 @@
+{
+ "book": "2chr",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "亚比雅与列祖同睡葬在大卫城，儿子亚撒接续作王，国中太平十年。亚撒行耶和华眼中看为善为正的事，除掉外邦神的坛和邱坛，打碎柱像，砍下木偶，除掉日像，在犹大建造坚固城，四围筑墙、盖楼、安门、作闩，军兵出自犹大拿盾牌拿枪的和便雅悯拿盾牌拉弓的。古实王谢拉率军兵一百万、战车三百辆，到了玛利沙；亚撒在玛利沙的洗法谷与他摆阵，呼求耶和华，耶和华使古实人败逃，亚撒追赶到基拉耳，犹大人夺了许多财物，又夺取许多羊和骆驼，回耶路撒冷去了。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 玛利沙",
+  "ref": "代下 14:1"
+ },
+ "time": {
+  "zh": "亚撒年间国中太平十年",
+  "ref": "代下 14:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "asa",
+   "asset": "person.asa.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "亚撒行耶和华眼中看为善为正的事，除掉外邦神的坛和邱坛",
+   "ref": "代下 14:2",
+   "verses": "1-8",
+   "registered": true,
+   "label": "亚撒"
+  },
+  {
+   "id": "foreign_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.2
+   ],
+   "action": "亚撒除掉的外邦神的坛和邱坛",
+   "ref": "代下 14:3",
+   "verses": "3-5",
+   "registered": true
+  },
+  {
+   "id": "broken_pillars",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    0.6
+   ],
+   "action": "被打碎的柱像",
+   "ref": "代下 14:3",
+   "verses": "3-3",
+   "registered": true
+  },
+  {
+   "id": "fortified_towns",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -1.3
+   ],
+   "action": "亚撒在犹大建造的坚固城，四围筑墙盖楼",
+   "ref": "代下 14:6",
+   "verses": "6-7",
+   "registered": true
+  },
+  {
+   "id": "town_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.6
+   ],
+   "action": "安门作闩的城门",
+   "ref": "代下 14:7",
+   "verses": "7-7",
+   "registered": true
+  },
+  {
+   "id": "judah_spearmen",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.9
+   ],
+   "action": "出自犹大拿盾牌拿枪的军兵（以小队代表）",
+   "ref": "代下 14:8",
+   "verses": "8-8",
+   "registered": true,
+   "label": "犹大兵",
+   "count": 5
+  },
+  {
+   "id": "benjamin_archers",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.8
+   ],
+   "action": "出自便雅悯拿盾牌拉弓的军兵（以小队代表）",
+   "ref": "代下 14:8",
+   "verses": "8-8",
+   "registered": true,
+   "label": "便雅悯兵",
+   "count": 5
+  },
+  {
+   "id": "asa_battle",
+   "asset": "person.asa.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "在玛利沙的洗法谷摆阵，呼求耶和华，追赶古实人到基拉耳",
+   "ref": "代下 14:10",
+   "verses": "9-15",
+   "registered": true,
+   "label": "亚撒",
+   "enterFrom": "asa",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      1.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "judah_troops",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.7
+   ],
+   "action": "跟随亚撒的犹大军兵（以小队代表）",
+   "ref": "代下 14:10",
+   "verses": "10-15",
+   "registered": true,
+   "label": "犹大兵",
+   "count": 6,
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      0.6,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zerah",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.1
+   ],
+   "action": "古实王谢拉率军来攻击犹大人",
+   "ref": "代下 14:9",
+   "verses": "9-13",
+   "registered": true,
+   "label": "谢拉",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      3.8,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cushite_army",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    3.0,
+    0.8
+   ],
+   "action": "古实王谢拉的军兵（以小队代表一百万）",
+   "ref": "代下 14:9",
+   "verses": "9-13",
+   "registered": true,
+   "label": "古实兵",
+   "count": 6,
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      3.9,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cushite_chariots",
+   "asset": "prop.egypt_chariot",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.7
+   ],
+   "action": "古实人的战车三百辆（以小队代表）",
+   "ref": "代下 14:9",
+   "verses": "9-12",
+   "registered": true,
+   "count": 3
+  },
+  {
+   "id": "plunder_camels",
+   "asset": "fauna.camel",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    1.2
+   ],
+   "action": "犹大人夺取的骆驼",
+   "ref": "代下 14:15",
+   "verses": "15-15",
+   "registered": true,
+   "count": 3
+  },
+  {
+   "id": "plunder_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    1.3
+   ],
+   "action": "犹大人夺取的羊",
+   "ref": "代下 14:15",
+   "verses": "15-15",
+   "registered": true,
+   "count": 4
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "亚撒除去邱坛偶像并建造坚固城",
+   "focus": [
+    "asa",
+    "foreign_altar",
+    "broken_pillars",
+    "fortified_towns",
+    "town_gate",
+    "judah_spearmen",
+    "benjamin_archers"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-15",
+   "title": "玛利沙洗法谷击败古实王谢拉",
+   "focus": [
+    "asa_battle",
+    "judah_troops",
+    "zerah",
+    "cushite_army",
+    "cushite_chariots",
+    "plunder_camels",
+    "plunder_sheep"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

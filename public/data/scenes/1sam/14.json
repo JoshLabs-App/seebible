@@ -1,0 +1,404 @@
+{
+ "book": "1sam",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "扫罗坐在基比亚尽边石榴树下时，约拿单与拿兵器的少年暗过密抹两峰险隘，凭神征兆攀岩杀倒二十个防兵使敌营大乱。扫罗与六百人赶赴战场，希伯来人转回追杀直到伯亚文与亚雅仑。扫罗严誓禁食致民困惫，约拿单不知而以杖蘸食野蜜；晚间民急宰牛羊吃带血肉，扫罗滚大石初筑坛，掣签查出约拿单后百姓起誓救他免死。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "基比亚 · 密抹险隘 · 亚雅仑",
+  "ref": "撒上 14:2"
+ },
+ "time": {
+  "zh": "白昼攀岩突袭至夜间筑坛掣签",
+  "ref": "撒上 14:34",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "pomegranate_tree",
+   "asset": "flora.pomegranate",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.2
+   ],
+   "action": "基比亚尽边米矶仑的石榴树，扫罗坐在其下",
+   "ref": "撒上 14:2",
+   "verses": "1-19",
+   "registered": true
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.4
+   ],
+   "action": "坐石榴树下，见敌乱率众追击，严誓禁食并在战后初筑坛掣签",
+   "ref": "撒上 14:2",
+   "verses": "2-46",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      -0.4,
+      -0.2
+     ]
+    },
+    {
+     "from": 33,
+     "at": [
+      0.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahijah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.6
+   ],
+   "action": "穿着以弗得在扫罗身旁求问神的祭司亚希亚",
+   "ref": "撒上 14:3",
+   "verses": "3-19",
+   "registered": true,
+   "label": "亚希亚"
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.9
+   ],
+   "action": "当时在以色列人那里、扫罗呼召运来的神约柜",
+   "ref": "撒上 14:18",
+   "verses": "18-19",
+   "registered": true
+  },
+  {
+   "id": "crags_bozez_seneh",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -1.2
+   ],
+   "action": "密抹与迦巴之间隘口两峰——播薛与西尼险岩",
+   "ref": "撒上 14:4",
+   "verses": "1-15",
+   "registered": true
+  },
+  {
+   "id": "philistine_outpost",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.5
+   ],
+   "action": "密抹隘口边上的非利士人防营",
+   "ref": "撒上 14:1",
+   "verses": "1-15",
+   "registered": true
+  },
+  {
+   "id": "philistine_garrison",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.4
+   ],
+   "action": "傲慢招呼希伯来人上山，随即被杀乱窜溃逃的非利士军",
+   "ref": "撒上 14:11",
+   "verses": "1-23",
+   "registered": true,
+   "label": "敌人防兵",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      3.8,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonathan",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "与少年攀岩杀倒二十人破敌营，树林以杖蘸蜜尝之险被处死",
+   "ref": "撒上 14:1",
+   "verses": "1-46",
+   "registered": true,
+   "label": "约拿单",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      0.4,
+      -0.3
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      1.6,
+      -0.3
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      0.2,
+      0.6
+     ]
+    },
+    {
+     "from": 41,
+     "at": [
+      1.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "armor_bearer",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.5
+   ],
+   "action": "同心跟随约拿单攀过险隘杀敌的拿兵器少年",
+   "ref": "撒上 14:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "拿兵器人",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      1.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_people",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.9
+   ],
+   "action": "聚集追杀敌军至亚雅仑，晚间宰牛羊吃肉又救出约拿单的百姓",
+   "ref": "撒上 14:20",
+   "verses": "20-46",
+   "registered": true,
+   "label": "以色列众",
+   "walk": [
+    {
+     "from": 32,
+     "at": [
+      0.2,
+      1.1
+     ]
+    },
+    {
+     "from": 45,
+     "at": [
+      1.6,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forest_honeycomb",
+   "asset": "fauna.wild_honeycomb",
+   "anchor": "center",
+   "at": [
+    0.6,
+    1.2
+   ],
+   "action": "树林中流在地上的野蜜蜂房",
+   "ref": "撒上 14:25",
+   "verses": "25-27",
+   "registered": true
+  },
+  {
+   "id": "night_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.6
+   ],
+   "action": "扫罗滚大石宰牛羊并初次为耶和华筑的坛",
+   "ref": "撒上 14:35",
+   "verses": "33-35",
+   "registered": true
+  },
+  {
+   "id": "spoiled_cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "count": 2,
+   "spread": 0.5,
+   "at": [
+    -0.2,
+    1.4
+   ],
+   "action": "从非利士人所夺在大石上急忙宰吃的牛群",
+   "ref": "撒上 14:32",
+   "verses": "32-34",
+   "registered": true
+  },
+  {
+   "id": "spoiled_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "count": 3,
+   "spread": 0.5,
+   "at": [
+    1.2,
+    1.4
+   ],
+   "action": "从非利士人所夺在大石上宰吃的羊群",
+   "ref": "撒上 14:32",
+   "verses": "32-34",
+   "registered": true
+  },
+  {
+   "id": "saul_summary",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.2
+   ],
+   "action": "执掌以色列国权攻击四围仇敌并常招募勇士跟随",
+   "ref": "撒上 14:47",
+   "verses": "47-52",
+   "registered": true,
+   "label": "扫罗",
+   "enterFrom": "saul"
+  },
+  {
+   "id": "abner",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0
+   ],
+   "action": "尼珥的儿子、扫罗的叔叔与军中元帅押尼珥",
+   "ref": "撒上 14:50",
+   "verses": "47-52",
+   "registered": true,
+   "label": "押尼珥"
+  },
+  {
+   "id": "ahinoam",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    -3,
+    0.2
+   ],
+   "action": "亚希玛斯的女儿、扫罗的妻亚希暖",
+   "ref": "撒上 14:50",
+   "verses": "49-50",
+   "registered": true,
+   "label": "亚希暖"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "密抹险隘 · 约拿单攀岩杀二十敌",
+   "focus": [
+    "pomegranate_tree",
+    "saul",
+    "ahijah",
+    "crags_bozez_seneh",
+    "philistine_outpost",
+    "philistine_garrison",
+    "jonathan",
+    "armor_bearer"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-23",
+   "title": "敌营大乱 · 追杀直到伯亚文",
+   "focus": [
+    "saul",
+    "ahijah",
+    "ark",
+    "jonathan",
+    "philistine_garrison",
+    "israel_people"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "24-35",
+   "title": "林间蘸蜜 · 滚大石初筑石坛",
+   "focus": [
+    "saul",
+    "jonathan",
+    "israel_people",
+    "forest_honeycomb",
+    "night_altar",
+    "spoiled_cattle",
+    "spoiled_sheep"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "36-46",
+   "title": "掣签查罪 · 百姓起誓救约拿单",
+   "focus": [
+    "saul",
+    "jonathan",
+    "israel_people"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "47-52",
+   "title": "执掌国权 · 家室与元帅押尼珥",
+   "focus": [
+    "saul_summary",
+    "abner",
+    "ahinoam"
+   ]
+  }
+ ]
+}

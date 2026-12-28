@@ -1,0 +1,168 @@
+{
+ "book": "num",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "米利暗和亚伦因摩西娶古实女子而毁谤他，耶和华忽召三人到会幕前，在云柱中降临称赞摩西全家尽忠。云彩挪开，米利暗长了大麻风；亚伦求情、摩西哀求医治，米利暗关锁营外七天后领回，百姓起行安营巴兰旷野。",
+ "place": {
+  "id": "ex_paran",
+  "zh": "哈洗录与巴兰旷野",
+  "ref": "民 12:16"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 12:16",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.4
+   ],
+   "action": "三人受召出到的会幕",
+   "ref": "民 12:4",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "5-10",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.5
+   ],
+   "action": "耶和华在云柱中降临站在会幕门口",
+   "ref": "民 12:5",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "14-16",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.3,
+    -0.5
+   ],
+   "action": "哈洗录营地与营外关锁处",
+   "ref": "民 12:15",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1,
+    0.4
+   ],
+   "action": "受召到会幕，后哀求神医治米利暗",
+   "ref": "民 12:4",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.4,
+    0.5
+   ],
+   "action": "与米利暗毁谤摩西，见妹长麻风向摩西求情",
+   "ref": "民 12:1",
+   "label": "亚伦",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      0.3,
+      -0.3
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      -0.2,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "miriam",
+   "asset": "person.miriam.prime",
+   "at": [
+    1.3,
+    0.6
+   ],
+   "action": "毁谤摩西受罚长麻风，关锁营外七天后再领回",
+   "ref": "民 12:1",
+   "label": "米利暗",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      1.1,
+      -0.3
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      -3.6,
+      1.3
+     ]
+    }
+   ],
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "米利暗亚伦毁谤与受召赴幕",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "miriam"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-10",
+   "title": "云柱降临责备与米利暗长麻风",
+   "focus": [
+    "tabernacle",
+    "pillar_cloud",
+    "moses",
+    "aaron",
+    "miriam"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "11-16",
+   "title": "摩西哀求医治与关营七日",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "aaron",
+    "miriam"
+   ]
+  }
+ ]
+}

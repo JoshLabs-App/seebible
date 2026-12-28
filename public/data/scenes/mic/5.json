@@ -1,0 +1,50 @@
+{
+ "book": "mic",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "面对仇敌围攻，预言犹大诸城中为小的伯利恒以法他必出一位在以色列中作掌权的，其根源从亘古就有，必倚靠神大能牧养羊群、拯救脱离亚述。；雅各余民在列国中如甘露又如百兽中狮子；神宣告必剪除马匹战车、保障、邪术占卜与雕刻偶像柱像，向不听从之列国在怒中施报。（非叙事神谕章，安静宣讲背景，不将比喻与未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "弥 5:1"
+ },
+ "time": {
+  "zh": "约坦亚哈斯希西家年间",
+  "ref": "弥 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "micah",
+   "asset": "person.micah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "摩利沙先知弥迦宣讲默示",
+   "ref": "弥 5:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "弥迦"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "预言伯利恒必出亘古掌权牧者",
+   "focus": [
+    "micah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-15",
+   "title": "余民如露如狮必除偶像与邪术",
+   "focus": [
+    "micah"
+   ]
+  }
+ ]
+}

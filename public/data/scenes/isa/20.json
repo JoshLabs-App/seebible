@@ -1,0 +1,66 @@
+{
+ "book": "isa",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "亚述王撒珥根打发他珥探攻取亚实突的那年，耶和华命以赛亚解去腰间麻布脱下脚上鞋，露身赤脚行走三年，作为埃及人和古实人必被亚述王掳去的预兆。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 20:2"
+ },
+ "time": {
+  "zh": "攻取亚实突之年起三年",
+  "ref": "赛 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jlm_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "耶路撒冷城垣街道背景",
+   "ref": "赛 20:2",
+   "verses": "1-6",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "以赛亚照神吩咐露身赤脚行走三年作埃及古实被掳预兆",
+   "ref": "赛 20:2",
+   "verses": "1-6",
+   "registered": true,
+   "label": "以赛亚",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      1.0,
+      0.2
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "他珥探攻亚实突年赤脚行走作兆",
+   "focus": [
+    "jlm_wall",
+    "isaiah"
+   ]
+  }
+ ]
+}

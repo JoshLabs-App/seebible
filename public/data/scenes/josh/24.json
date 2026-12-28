@@ -1,0 +1,197 @@
+{
+ "book": "josh",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "约书亚将以色列众支派聚集在示剑，追述神从亚伯拉罕、出埃及、过红海至进迦南一路领受的恩典，宣告「至于我和我家，我们必定事奉耶和华」。众民立誓专心事奉耶和华，约书亚将这些话写在神律法书上，将一块大石头立在橡树下圣所旁作见证。此后一百一十岁的约书亚逝世葬亭拿西拉，以色列人将约瑟骸骨葬于示剑，以利亚撒亦离世归葬。",
+ "place": {
+  "id": "ex_shechem_ebal",
+  "zh": "示剑 · 亭拿西拉",
+  "ref": "书 24:1"
+ },
+ "time": {
+  "zh": "立约当日（时辰未明示）",
+  "ref": "书 24:25",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "sanctuary",
+   "asset": "building.shiloh_tabernacle_court",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    -2.3
+   ],
+   "action": "示剑立约处旁边的耶和华圣所",
+   "ref": "书 24:26",
+   "verses": "1-28",
+   "registered": true,
+   "scale": 1.15
+  },
+  {
+   "id": "oak_tree",
+   "asset": "flora.oak_of_mamre",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -2.1
+   ],
+   "action": "耶和华圣所旁边的橡树，约书亚在其下立大石作证",
+   "ref": "书 24:26",
+   "verses": "1-33",
+   "registered": true,
+   "scale": 1.25
+  },
+  {
+   "id": "witness_stone",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -0.9
+   ],
+   "action": "约书亚立在橡树下耶和华圣所旁边作见证的大石头",
+   "ref": "书 24:26",
+   "verses": "26-33",
+   "registered": true
+  },
+  {
+   "id": "law_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.2
+   ],
+   "action": "约书亚将示剑立约之话写在其上的神律法书",
+   "ref": "书 24:26",
+   "verses": "25-28",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.5
+   ],
+   "action": "聚众支派于示剑宣誓事奉耶和华，立约写书并在橡树下立大石",
+   "ref": "书 24:1",
+   "verses": "1-28",
+   "registered": true,
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 26,
+     "at": [
+      0.4,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.1
+   ],
+   "action": "站在神面前立约并在约书亚死后仍事奉神的长老、族长、审判官并官长",
+   "ref": "书 24:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "众长老"
+  },
+  {
+   "id": "israelites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.3
+   ],
+   "action": "在示剑立誓事奉耶和华，后安葬约书亚、约瑟骸骨与以利亚撒",
+   "ref": "书 24:16",
+   "verses": "1-33",
+   "registered": true,
+   "label": "众支派",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      1.4,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shechem_field",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.7
+   ],
+   "action": "雅各从前用一百块银子向示剑父亲哈抹子孙所买的示剑那块地",
+   "ref": "书 24:32",
+   "verses": "29-33",
+   "registered": true
+  },
+  {
+   "id": "joseph_bones",
+   "asset": "prop.coffin_egyptian",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.5
+   ],
+   "action": "以色列人从埃及所带来、葬埋在示剑雅各所买之地里的约瑟骸骨",
+   "ref": "书 24:32",
+   "verses": "29-33",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "示剑聚众立誓 · 事奉耶和华",
+   "focus": [
+    "sanctuary",
+    "joshua",
+    "elders",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "25-28",
+   "title": "立约记入律法书 · 橡树下立大石",
+   "focus": [
+    "sanctuary",
+    "oak_tree",
+    "witness_stone",
+    "law_scroll",
+    "joshua",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "29-33",
+   "title": "约书亚与以利亚撒离世及葬约瑟",
+   "focus": [
+    "shechem_field",
+    "joseph_bones",
+    "israelites",
+    "elders",
+    "oak_tree",
+    "witness_stone"
+   ]
+  }
+ ]
+}

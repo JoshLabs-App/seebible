@@ -1,0 +1,178 @@
+{
+ "book": "exo",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "摩西、亚伦初次见法老求容百姓往旷野守节，法老傲慢不认耶和华，反下令督工不再给草却要以色列人照常交砖。以色列官长遭责打入宫哀求被拒，出宫遇见摩西、亚伦就埋怨他们，摩西回到耶和华面前呼求。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及王宫与砖窑",
+  "ref": "出 5:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "throne",
+   "asset": "prop.throne_egyptian",
+   "at": [
+    2.2,
+    -1.2
+   ],
+   "action": "埃及王宫法老宝座",
+   "ref": "出 5:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-23",
+   "id": "brick_kiln",
+   "asset": "building.goshen_brick_kiln",
+   "at": [
+    -3.2,
+    -1.4
+   ],
+   "action": "以色列人自捡碎秸照数作砖的苦工处",
+   "ref": "出 5:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_exodus.prime",
+   "at": [
+    1.4,
+    -0.3
+   ],
+   "action": "拒绝放人并加重作砖苦工的法老",
+   "ref": "出 5:2",
+   "label": "法老",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-9",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "同亚伦见法老，后听官长责备并向神呼求",
+   "ref": "出 5:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-9",
+   "id": "aaron",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    -0.1,
+    0.5
+   ],
+   "action": "同摩西向法老传耶和华的话",
+   "ref": "出 5:1",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-23",
+   "id": "moses_out",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.4,
+    0.8
+   ],
+   "action": "宫外遇以色列官长埋怨，转而向神呼求",
+   "ref": "出 5:20",
+   "label": "摩西",
+   "enterFrom": "moses",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-21",
+   "id": "aaron_out",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    -0.5,
+    0.9
+   ],
+   "action": "同摩西在宫外遇官长",
+   "ref": "出 5:20",
+   "label": "亚伦",
+   "enterFrom": "aaron",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "14-21",
+   "id": "foremen",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.4,
+    1.6
+   ],
+   "action": "以色列官长入宫哀求被拒，出宫责备摩西亚伦",
+   "ref": "出 5:15",
+   "label": "官长",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-14",
+   "id": "taskmaster",
+   "asset": "person.egyptian.placeholder",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "催逼百姓照数交砖的埃及督工",
+   "ref": "出 5:10",
+   "label": "督工",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "初次见法老与下令加重苦工",
+   "focus": [
+    "throne",
+    "pharaoh",
+    "moses",
+    "aaron"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-19",
+   "title": "督工催逼与以色列官长入宫哀求",
+   "focus": [
+    "brick_kiln",
+    "taskmaster",
+    "pharaoh",
+    "foremen"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-23",
+   "title": "官长宫外责备与摩西向神呼求",
+   "focus": [
+    "moses_out",
+    "aaron_out",
+    "foremen"
+   ]
+  }
+ ]
+}

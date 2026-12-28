@@ -1,0 +1,231 @@
+{
+ "book": "2chr",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "所罗门定意为耶和华的名建殿，又为自己的国建造宫室，挑选扛抬的七万、凿石的八万、督工的三千六百，差人去见推罗王希兰，求他运香柏木并差巧匠。希兰写信回答，称颂耶和华，差遣但支派妇人之子、精于各样工艺的巧匠，并答应从利巴嫩砍伐树木扎成筏子浮海运到约帕。所罗门数点以色列地的外邦寄居者共十五万三千六百名，分派扛抬、凿石与督工。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 推罗",
+  "ref": "代下 2:1,11"
+ },
+ "time": {
+  "zh": "所罗门定意建殿的时候",
+  "ref": "代下 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "solomon",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "定意为耶和华的名建造殿宇，差人去见希兰",
+   "ref": "代下 2:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "porters",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.6
+   ],
+   "action": "挑选的七万扛抬的（以小群代表）",
+   "ref": "代下 2:2",
+   "verses": "2-10",
+   "registered": true,
+   "label": "扛抬的",
+   "count": 4
+  },
+  {
+   "id": "quarrymen",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.5
+   ],
+   "action": "八万在山上凿石头的（以小群代表）",
+   "ref": "代下 2:2",
+   "verses": "2-10",
+   "registered": true,
+   "label": "凿石的",
+   "count": 3
+  },
+  {
+   "id": "overseers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.6
+   ],
+   "action": "三千六百督工的（以小群代表）",
+   "ref": "代下 2:2",
+   "verses": "2-10",
+   "registered": true,
+   "label": "督工的",
+   "count": 2
+  },
+  {
+   "id": "quarry_stone",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -1.1
+   ],
+   "action": "在山上凿出的石头",
+   "ref": "代下 2:2",
+   "verses": "2-10",
+   "registered": true
+  },
+  {
+   "id": "hiram",
+   "asset": "person.hiram.king",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.3
+   ],
+   "action": "推罗王希兰写信回答所罗门",
+   "ref": "代下 2:11",
+   "verses": "11-16",
+   "registered": true,
+   "label": "希兰"
+  },
+  {
+   "id": "hiram_letter",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.4
+   ],
+   "action": "希兰写给所罗门的回信",
+   "ref": "代下 2:11",
+   "verses": "11-16",
+   "registered": true
+  },
+  {
+   "id": "solomon_census",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "仿照他父大卫数点住在以色列地的外邦寄居者",
+   "ref": "代下 2:17",
+   "verses": "17-18",
+   "registered": true,
+   "label": "所罗门",
+   "enterFrom": "solomon"
+  },
+  {
+   "id": "aliens_porters",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.6
+   ],
+   "action": "使七万人扛抬材料（以小群代表）",
+   "ref": "代下 2:18",
+   "verses": "17-18",
+   "registered": true,
+   "label": "扛抬的",
+   "count": 4
+  },
+  {
+   "id": "aliens_quarry",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.5
+   ],
+   "action": "使八万人在山上凿石头（以小群代表）",
+   "ref": "代下 2:18",
+   "verses": "17-18",
+   "registered": true,
+   "label": "凿石的",
+   "count": 3
+  },
+  {
+   "id": "aliens_overseers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.6
+   ],
+   "action": "使三千六百人督理工作（以小群代表）",
+   "ref": "代下 2:18",
+   "verses": "17-18",
+   "registered": true,
+   "label": "督工的",
+   "count": 2
+  },
+  {
+   "id": "quarry_stone2",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -1.1
+   ],
+   "action": "山上凿出的石头",
+   "ref": "代下 2:18",
+   "verses": "17-18",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "所罗门定意建殿并求希兰助木料",
+   "focus": [
+    "solomon",
+    "porters",
+    "quarrymen",
+    "overseers",
+    "quarry_stone"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-16",
+   "title": "希兰回信称颂并差巧匠",
+   "focus": [
+    "hiram",
+    "hiram_letter"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-18",
+   "title": "数点外邦人分派扛抬凿石督工",
+   "focus": [
+    "solomon_census",
+    "aliens_porters",
+    "aliens_quarry",
+    "aliens_overseers",
+    "quarry_stone2"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

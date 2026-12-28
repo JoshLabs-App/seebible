@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "bookId": "2thess",
+  "people": {
+    "paul": {
+      "zh": "保罗",
+      "figureId": "paul"
+    },
+    "silas": {
+      "zh": "西拉"
+    },
+    "timothy": {
+      "zh": "提摩太",
+      "figureId": "提摩太"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "赞逼迫中忍耐与主来报应",
+        "event": "保罗、西拉、提摩太再致信帖撒罗尼迦教会，为他们在逼迫患难中信心格外增长、彼此相爱充足感恩夸口；阐明神公义审判必在主耶稣同大能天使从天显现时使受苦者得平安。",
+        "placeId": "ap_corinth",
+        "placeLabel": "哥林多（致帖撒罗尼迦）",
+        "placeRef": "帖后 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "paul",
+          "silas",
+          "timothy"
+        ],
+        "toPlaceId": "ap_thessalonica",
+        "placeNote": "经文记保罗、西拉、提摩太同写信（帖后 1:1），承接帖前背景，主流拟定写于哥林多。"
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "澄清主日未到先显大罪人",
+        "event": "劝勉莫因灵、言语或冒名书信说主日子现在到了而惊慌动心，指出必先有离道反教并大罪人显露坐在神殿自称为神，主降临必用口中气灭绝之；勉励站稳持守所领教训。",
+        "placeId": "ap_corinth",
+        "placeLabel": "哥林多（致帖撒罗尼迦教会）",
+        "placeRef": "帖后 2:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "paul",
+          "silas",
+          "timothy"
+        ],
+        "placeNote": "经文记保罗、西拉、提摩太同写信（帖后 1:1），承接帖前背景，主流拟定写于哥林多。"
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "求代祷并嘱游手者作工",
+        "event": "请教会为道理快快行开并脱离恶人代祷，吩咐远离不按规矩游手好闲者，重申自己昼夜辛苦作工未白吃人饭以立榜样，定下若不肯作工就不可吃饭之规；亲笔签名落款问安。",
+        "placeId": "ap_corinth",
+        "placeLabel": "哥林多（致帖撒罗尼迦）",
+        "placeRef": "帖后 3:17",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "paul",
+          "silas",
+          "timothy"
+        ],
+        "toPlaceId": "ap_thessalonica",
+        "placeNote": "经文记保罗、西拉、提摩太同写信（帖后 1:1），承接帖前背景，主流拟定写于哥林多。"
+      }
+    ]
+  }
+}

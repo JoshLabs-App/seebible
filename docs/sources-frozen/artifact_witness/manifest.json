@@ -1,0 +1,326 @@
+{
+  "cityId": "artifact_witness",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-16",
+  "sources": [
+    {
+      "id": "src_aw_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "referenceUrls": [
+        "https://xd.askbible.me/"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "primary-texts.md",
+      "sha256": "0407cede7b837969fb14355785976a4a3590ec5ec3292fc589f1e3c54ce9dea5"
+    },
+    {
+      "id": "src_aw_findspots",
+      "title": "出土地坐标",
+      "authority": "OpenBible.info 与各遗址公开坐标",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "findspots.json",
+      "sha256": "e714dcc35ad7888843fa1a55bdae0d72bc4c29b883cd2255757c25b1325b76d5"
+    },
+    {
+      "id": "src_aw_merneptah_stele",
+      "title": "梅伦普塔石碑（以色列石碑）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Merneptah_Stele"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_tel_dan_stele",
+      "title": "但丘石碑（“大卫家”石碑）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tel_Dan_stele"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_mesha_stele",
+      "title": "卢浮宫藏品库 AO 5066",
+      "authority": "卢浮宫",
+      "referenceUrls": [
+        "https://collections.louvre.fr/en/ark:/53355/cl010120339"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_kurkh_monolith",
+      "title": "库尔克石碑（提到亚哈王）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_black_obelisk",
+      "title": "黑方尖碑（耶户进贡）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_samaria_ivories",
+      "title": "撒玛利亚象牙：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Samaria_(ancient_city)"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_sargon_relief",
+      "title": "撒珥根二世王宫浮雕：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Dur-Sharrukin"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_siloam_inscription",
+      "title": "西罗亚铭文：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Siloam_inscription"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_hezekiah_bulla",
+      "title": "希西家王印泥印：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/King_Hezekiah_bulla"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_shebna_lintel",
+      "title": "“家宰”墓门楣铭文：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Shebna_inscription"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_taylor_prism",
+      "title": "泰勒棱柱（西拿基立年代记）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Sennacherib%27s_Annals"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_lachish_letters",
+      "title": "拉吉书信：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Lachish_letters"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_ketef_hinnom_scrolls",
+      "title": "欣嫩子肩膀银卷：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_nebuchadnezzar_chronicle",
+      "title": "巴比伦编年史第五号（耶路撒冷编年史）译文",
+      "authority": "Livius 古代史资料库",
+      "referenceUrls": [
+        "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_nebo_sarsekim_tablet",
+      "title": "撒西金泥板：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Nebo-Sarsekim_Tablet"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_nabonidus_cylinder",
+      "title": "拿波尼度吾珥圆柱译文",
+      "authority": "Livius 古代史资料库",
+      "referenceUrls": [
+        "https://www.livius.org/sources/content/nabonidus-cylinder-from-ur/"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_great_isaiah_scroll",
+      "title": "大以赛亚书卷数字版",
+      "authority": "以色列博物馆",
+      "referenceUrls": [
+        "http://dss.collections.imj.org.il/isaiah"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_pilate_stone",
+      "title": "彼拉多石碑：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Pilate_stone"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_caiaphas_ossuary",
+      "title": "该亚法骨匣：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Caiaphas_ossuary"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_temple_warning",
+      "title": "圣殿警告石碑：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Temple_Warning_inscription"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_theodotos_inscription",
+      "title": "狄奥多图斯会堂铭文：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Theodotos_inscription"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_gallio_inscription",
+      "title": "迦流铭文（德尔斐）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Delphi_Inscription"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_politarch_inscription",
+      "title": "帖撒罗尼迦“地方官”铭文：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Politarch"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_crucified_heel_bone",
+      "title": "钉着铁钉的脚跟骨：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Jehohanan"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_arch_of_titus_relief",
+      "title": "提多拱门圣殿器皿浮雕：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Arch_of_Titus"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_rylands_p52",
+      "title": "约翰福音残片 P52：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    },
+    {
+      "id": "src_aw_tiberius_denarius",
+      "title": "提庇留银币（“纳税的银钱”）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tribute_penny"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "5a136ad252dbfd9ffd85356dd537c5c7faafd9c229f87454a80ddbfd6965d6f0"
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+ "book": "matt",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "到了早晨，众祭司长和长老把耶稣捆绑解交巡抚彼拉多；卖主的犹大后悔把三十块钱丢在殿里出去吊死。彼拉多依例释放巴拉巴，洗手后把耶稣鞭打交给人钉十字架；兵丁带进衙门给他穿朱红袍子、戴荆棘冠冕戏弄后带出，勉强古利奈人西门背着十字架到各各他。耶稣与两个强盗同钉十架，午正到申初遍地黑暗，主大声喊叫断气，殿里的幔子从上到下裂为两半，百夫长惊呼这真是神的儿子，有抹大拉的马利亚、雅各和约西的母亲马利亚并西庇太两个儿子的母亲远远观看。晚上亚利马太财主约瑟向彼拉多求来身体，用细麻布裹好安放凿在磐石里的新坟墓，滚石堵门；次日祭司长请准派兵封石把守。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷巡抚衙门、各各他与新坟墓",
+  "ref": "太 27:2"
+ },
+ "time": {
+  "zh": "早晨至午正、申初并晚上",
+  "ref": "太 27:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "back-left",
+   "at": [
+    -5.2,
+    -2.5
+   ],
+   "action": "犹大把三十块钱丢在其中的圣殿",
+   "ref": "太 27:5",
+   "verses": "3-10",
+   "registered": true
+  },
+  {
+   "id": "thirty_silver_coins",
+   "asset": "prop.thirty_silver_coins",
+   "anchor": "left",
+   "at": [
+    -4.8,
+    -1.0
+   ],
+   "action": "犹大拿回来丢在殿里、祭司长用以买窑户田的三十块钱",
+   "ref": "太 27:5",
+   "verses": "3-10",
+   "registered": true
+  },
+  {
+   "id": "judas_iscariot",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "left",
+   "at": [
+    -5.5,
+    -1.1
+   ],
+   "action": "看见耶稣已经定了罪就后悔，把三十块钱丢在殿里出去吊死",
+   "ref": "太 27:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "犹大"
+  },
+  {
+   "id": "sanhedrin_temple",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "left",
+   "at": [
+    -4.1,
+    -0.9
+   ],
+   "count": 1,
+   "action": "早晨商议治死耶稣解交彼拉多，后拾起血价买了窑户的一块田",
+   "ref": "太 27:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "祭司长老"
+  },
+  {
+   "id": "judgment_seat",
+   "asset": "building.judgment_seat_pilate_hd",
+   "anchor": "left",
+   "at": [
+    -2.2,
+    -2.2
+   ],
+   "action": "巡抚彼拉多坐堂审判的公堂与衙门",
+   "ref": "太 27:11",
+   "verses": "2-31",
+   "registered": true
+  },
+  {
+   "id": "crown_thorns",
+   "asset": "prop.prop_crown_of_thorns_hd",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.3
+   ],
+   "action": "兵丁用荆棘编作戴在耶稣头上的冠冕",
+   "ref": "太 27:29",
+   "verses": "27-31",
+   "registered": true
+  },
+  {
+   "id": "jesus_trial",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -2.0,
+    -0.4
+   ],
+   "action": "站在巡抚面前受审，遭鞭打、戴荆棘冠冕被戏弄后带去钉十架",
+   "ref": "太 27:11",
+   "verses": "1-31",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "pilate",
+   "asset": "person.pilate.prime",
+   "anchor": "left",
+   "at": [
+    -2.9,
+    -0.7
+   ],
+   "action": "坐堂审问耶稣，在众人面前洗手后释放巴拉巴并将耶稣交人钉十架",
+   "ref": "太 27:24",
+   "verses": "2-26",
+   "registered": true,
+   "label": "彼拉多"
+  },
+  {
+   "id": "barabbas",
+   "asset": "person.barabbas.prime",
+   "anchor": "front-left",
+   "at": [
+    -3.1,
+    0.6
+   ],
+   "action": "出名的囚犯巴拉巴，众人喊求彼拉多释放他",
+   "ref": "太 27:16",
+   "verses": "16-26",
+   "registered": true,
+   "label": "巴拉巴"
+  },
+  {
+   "id": "crowd_trial",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-left",
+   "at": [
+    -2.1,
+    1.1
+   ],
+   "count": 1,
+   "action": "祭司长和长老挑唆众人极力喊着「把他钉十字架」",
+   "ref": "太 27:20",
+   "verses": "11-26",
+   "registered": true,
+   "label": "祭司众人"
+  },
+  {
+   "id": "soldiers_trial",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    -0.2
+   ],
+   "count": 1,
+   "action": "全营兵丁聚集给耶稣穿朱红袍子、戴荆棘冠、拿苇子戏弄他",
+   "ref": "太 27:27",
+   "verses": "26-31",
+   "registered": true,
+   "label": "罗马兵丁"
+  },
+  {
+   "id": "cross",
+   "asset": "building.cross.golgotha",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -1.6
+   ],
+   "action": "各各他（髑髅地）的十字架",
+   "ref": "太 27:33",
+   "verses": "32-56",
+   "registered": true
+  },
+  {
+   "id": "temple_veil_torn",
+   "asset": "prop.temple_veil_torn",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -2.2
+   ],
+   "action": "耶稣断气时忽然从上到下裂为两半的殿里幔子",
+   "ref": "太 27:51",
+   "verses": "51-56",
+   "registered": true
+  },
+  {
+   "id": "simon_cyrene",
+   "asset": "person.simon_cyrene.adult",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.4
+   ],
+   "action": "古利奈人西门，被兵丁勉强同去背着耶稣的十字架",
+   "ref": "太 27:32",
+   "verses": "32-34",
+   "registered": true,
+   "label": "西门"
+  },
+  {
+   "id": "jesus_cross",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -0.6
+   ],
+   "action": "在各各他被钉十字架，午正到申初遍地黑暗，大声喊叫后断气",
+   "ref": "太 27:35",
+   "verses": "32-56",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_trial"
+  },
+  {
+   "id": "soldiers_cross",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.1
+   ],
+   "count": 1,
+   "action": "将耶稣钉在十字架上，拈阄分他的衣服并坐在那里看守",
+   "ref": "太 27:35",
+   "verses": "32-56",
+   "registered": true,
+   "label": "兵丁",
+   "enterFrom": "soldiers_trial"
+  },
+  {
+   "id": "centurion",
+   "asset": "person.centurion_cross.prime",
+   "anchor": "front-right",
+   "at": [
+    1.6,
+    0.6
+   ],
+   "action": "看见地震并所经历的事极其害怕，说「这真是神的儿子了」",
+   "ref": "太 27:54",
+   "verses": "54-56",
+   "registered": true,
+   "label": "百夫长"
+  },
+  {
+   "id": "mary_magdalene",
+   "asset": "person.mary_magdalene",
+   "anchor": "front-right",
+   "at": [
+    0.3,
+    1.0
+   ],
+   "action": "抹大拉的马利亚，远远观看受难，后对着坟墓坐着",
+   "ref": "太 27:56",
+   "verses": "55-61",
+   "registered": true,
+   "label": "抹大拉",
+   "walk": [
+    {
+     "from": 61,
+     "at": [
+      3.9,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary_james",
+   "asset": "person.mary_james.adult",
+   "anchor": "front-right",
+   "at": [
+    1.0,
+    1.3
+   ],
+   "action": "雅各和约西的母亲马利亚，远远观看后对着坟墓坐着",
+   "ref": "太 27:56",
+   "verses": "55-61",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 61,
+     "at": [
+      4.7,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salome",
+   "asset": "person.salome.adult",
+   "anchor": "front-right",
+   "at": [
+    1.8,
+    1.5
+   ],
+   "action": "西庇太两个儿子的母亲，同从加利利跟随上来远远观看",
+   "ref": "太 27:56",
+   "verses": "55-56",
+   "registered": true,
+   "label": "西庇太妻"
+  },
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "right",
+   "at": [
+    4.6,
+    -1.6
+   ],
+   "action": "亚利马太人约瑟凿在磐石里的新坟墓",
+   "ref": "太 27:60",
+   "verses": "57-66",
+   "registered": true
+  },
+  {
+   "id": "linen",
+   "asset": "prop.linen_wrapping",
+   "anchor": "right",
+   "at": [
+    4.6,
+    -0.2
+   ],
+   "action": "约瑟用来裹好耶稣身体的干净细麻布",
+   "ref": "太 27:59",
+   "verses": "59-66",
+   "registered": true
+  },
+  {
+   "id": "joseph_arimathea",
+   "asset": "person.joseph_arimathea.mid",
+   "anchor": "right",
+   "at": [
+    3.8,
+    0.3
+   ],
+   "action": "向彼拉多求来耶稣身体，用细麻布裹好安放新墓并滚石堵门",
+   "ref": "太 27:57",
+   "verses": "57-60",
+   "registered": true,
+   "label": "约瑟"
+  },
+  {
+   "id": "pilate_guard",
+   "asset": "person.pilate.prime",
+   "anchor": "right",
+   "at": [
+    3.5,
+    -1.1
+   ],
+   "action": "准约瑟取身体，次日命祭司长带看守的兵去把守坟墓",
+   "ref": "太 27:58",
+   "verses": "58-65",
+   "registered": true,
+   "label": "彼拉多",
+   "enterFrom": "pilate"
+  },
+  {
+   "id": "sanhedrin_guard",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    5.4,
+    0.4
+   ],
+   "count": 1,
+   "action": "次日祭司长和法利赛人聚集见彼拉多求把守坟墓并同去封石",
+   "ref": "太 27:62",
+   "verses": "62-66",
+   "registered": true,
+   "label": "祭司法利"
+  },
+  {
+   "id": "soldiers_guard",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "right",
+   "at": [
+    5.5,
+    -0.5
+   ],
+   "count": 1,
+   "action": "随祭司长同去封了石头，将坟墓把守妥当",
+   "ref": "太 27:66",
+   "verses": "65-66",
+   "registered": true,
+   "label": "看守兵丁"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "解交彼拉多与犹大还银吊死",
+   "focus": [
+    "temple",
+    "thirty_silver_coins",
+    "judas_iscariot",
+    "sanhedrin_temple",
+    "jesus_trial",
+    "pilate"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-26",
+   "title": "彼拉多洗手释放巴拉巴鞭打主",
+   "focus": [
+    "judgment_seat",
+    "jesus_trial",
+    "pilate",
+    "barabbas",
+    "crowd_trial"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "27-31",
+   "title": "衙门内兵丁戴荆棘冠戏弄主",
+   "focus": [
+    "judgment_seat",
+    "crown_thorns",
+    "jesus_trial",
+    "soldiers_trial"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "32-56",
+   "title": "各各他被钉十架断气殿幔裂开",
+   "focus": [
+    "cross",
+    "temple_veil_torn",
+    "simon_cyrene",
+    "jesus_cross",
+    "soldiers_cross",
+    "centurion",
+    "mary_magdalene",
+    "mary_james",
+    "salome"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "57-66",
+   "title": "约瑟安葬新墓并封石派兵把守",
+   "focus": [
+    "tomb",
+    "linen",
+    "joseph_arimathea",
+    "pilate_guard",
+    "mary_magdalene",
+    "mary_james",
+    "sanhedrin_guard",
+    "soldiers_guard"
+   ]
+  }
+ ]
+}

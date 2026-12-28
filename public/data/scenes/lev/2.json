@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "耶和华在西奈山会幕晓谕摩西素祭的条例：以细面浇油加乳香，或烤无酵饼、初熟轧穗为供物，不可用酵和蜜，必配盐烧在坛上作纪念。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 2:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 2:1",
+   "verses": "1-16",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 2:1",
+   "verses": "1-16",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "烧素祭作纪念的坛",
+   "ref": "利 2:2",
+   "verses": "1-16",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "素祭的条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "altar_burnt"
+   ]
+  }
+ ]
+}

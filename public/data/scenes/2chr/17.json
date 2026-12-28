@@ -1,0 +1,261 @@
+{
+ "book": "2chr",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "亚撒的儿子约沙法接续作王，奋勇自强，防备以色列人，在犹大一切坚固城里和他父亲亚撒所得的以法莲城邑中安置军兵，行他祖大卫初行的道，不寻求巴力，从犹大除掉邱坛和木偶。他作王第三年，差遣臣子便亥伊勒、俄巴底等五人，同利未人和祭司，带着耶和华的律法书走遍犹大各城教训百姓。耶和华使四围列国恐惧，非利士人送礼物纳贡银，亚拉伯人送公绵羊和公山羊各七千七百只；约沙法日渐强大，在犹大建造营寨和积货城，在耶路撒冷有大能的勇士，按宗族数目记在下面。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 犹大各城",
+  "ref": "代下 17:1"
+ },
+ "time": {
+  "zh": "约沙法作王最初几年",
+  "ref": "代下 17:7",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jehoshaphat",
+   "asset": "person.jehoshaphat.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "接续亚撒作王，奋勇自强，防备以色列人",
+   "ref": "代下 17:1",
+   "verses": "1-19",
+   "registered": true,
+   "label": "约沙法"
+  },
+  {
+   "id": "garrison_towns",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    -1.2
+   ],
+   "action": "犹大一切坚固城和以法莲城邑",
+   "ref": "代下 17:2",
+   "verses": "2-2",
+   "registered": true,
+   "count": 2
+  },
+  {
+   "id": "garrison_troops",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.7
+   ],
+   "action": "安置在坚固城里的军兵与防兵（以小群代表）",
+   "ref": "代下 17:2",
+   "verses": "2-2",
+   "registered": true,
+   "label": "防兵",
+   "count": 4
+  },
+  {
+   "id": "royal_officials",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.6
+   ],
+   "action": "约沙法差遣的五位臣子，往犹大各城教训百姓",
+   "ref": "代下 17:7",
+   "verses": "7-9",
+   "registered": true,
+   "label": "五臣子"
+  },
+  {
+   "id": "teaching_levites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.9
+   ],
+   "action": "同着臣子去的利未人（以小群代表）",
+   "ref": "代下 17:8",
+   "verses": "8-9",
+   "registered": true,
+   "label": "利未人",
+   "count": 3
+  },
+  {
+   "id": "teaching_priests",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.8
+   ],
+   "action": "同去的祭司以利沙玛、约兰",
+   "ref": "代下 17:8",
+   "verses": "8-9",
+   "registered": true,
+   "label": "祭司",
+   "count": 2
+  },
+  {
+   "id": "law_book",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.9
+   ],
+   "action": "耶和华的律法书",
+   "ref": "代下 17:9",
+   "verses": "9-9",
+   "registered": true
+  },
+  {
+   "id": "teach_town",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.1
+   ],
+   "action": "犹大各城",
+   "ref": "代下 17:7",
+   "verses": "7-9",
+   "registered": true
+  },
+  {
+   "id": "philistine_tribute",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.9
+   ],
+   "action": "非利士人送的礼物和贡银",
+   "ref": "代下 17:11",
+   "verses": "11-11",
+   "registered": true,
+   "count": 3
+  },
+  {
+   "id": "arab_rams",
+   "asset": "fauna.ram",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.8
+   ],
+   "action": "亚拉伯人送的公绵羊（以小群代表七千七百只）",
+   "ref": "代下 17:11",
+   "verses": "11-11",
+   "registered": true,
+   "count": 4
+  },
+  {
+   "id": "arab_goats",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.9
+   ],
+   "action": "亚拉伯人送的公山羊（以小群代表七千七百只）",
+   "ref": "代下 17:11",
+   "verses": "11-11",
+   "registered": true,
+   "count": 4
+  },
+  {
+   "id": "garrison_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.9,
+    -0.7
+   ],
+   "action": "约沙法在犹大建造的营寨",
+   "ref": "代下 17:12",
+   "verses": "12-13",
+   "registered": true
+  },
+  {
+   "id": "judah_mighty",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.8
+   ],
+   "action": "犹大族大能的勇士，千夫长押拿、约哈难、亚玛斯雅等所率领（以小队代表）",
+   "ref": "代下 17:14",
+   "verses": "14-19",
+   "registered": true,
+   "label": "犹大勇士",
+   "count": 6
+  },
+  {
+   "id": "benjamin_mighty",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.7
+   ],
+   "action": "便雅悯族大能的勇士，拿弓箭和盾牌（以小队代表）",
+   "ref": "代下 17:17",
+   "verses": "17-19",
+   "registered": true,
+   "label": "便雅悯",
+   "count": 5
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "约沙法自强并安置军兵",
+   "focus": [
+    "jehoshaphat",
+    "garrison_towns",
+    "garrison_troops"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-9",
+   "title": "带律法书教训百姓",
+   "focus": [
+    "jehoshaphat",
+    "royal_officials",
+    "teaching_levites",
+    "teaching_priests",
+    "law_book",
+    "teach_town"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "10-19",
+   "title": "列国纳贡约沙法日渐强大",
+   "focus": [
+    "jehoshaphat",
+    "philistine_tribute",
+    "arab_rams",
+    "arab_goats",
+    "garrison_camp",
+    "judah_mighty",
+    "benjamin_mighty"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

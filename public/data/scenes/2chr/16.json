@@ -1,0 +1,319 @@
+{
+ "book": "2chr",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "亚撒三十六年，以色列王巴沙上来攻击犹大，修筑拉玛，不许人从犹大出入。亚撒从耶和华殿和王宫的府库拿出金银，送给住大马色的亚兰王便哈达，求他废掉与巴沙所立的约；便哈达派军长攻破以云、但、亚伯玛音和拿弗他利的积货城，巴沙就停工。亚撒将拉玛的石头木头运去修筑迦巴和米斯巴。先见哈拿尼责备亚撒仰赖亚兰王，亚撒恼恨他，将他囚在监里。亚撒作王三十九年脚上有病，只求医生，四十一年而死，葬在大卫城自己所凿的坟墓里，床上堆满香料。",
+ "place": {
+  "id": "ex_ramah",
+  "zh": "拉玛 · 耶路撒冷 · 但城",
+  "ref": "代下 16:1"
+ },
+ "time": {
+  "zh": "亚撒三十六年",
+  "ref": "代下 16:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "baasha",
+   "asset": "person.baasha.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "以色列王巴沙上来攻击犹大，修筑拉玛",
+   "ref": "代下 16:1",
+   "verses": "1-1",
+   "registered": true,
+   "label": "巴沙"
+  },
+  {
+   "id": "ramah_fort",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -1.1
+   ],
+   "action": "巴沙修筑的拉玛",
+   "ref": "代下 16:1",
+   "verses": "1-1",
+   "registered": true
+  },
+  {
+   "id": "ramah_builders",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.6
+   ],
+   "action": "修筑拉玛的以色列人（以小群代表）",
+   "ref": "代下 16:1",
+   "verses": "1-1",
+   "registered": true,
+   "label": "筑城者",
+   "count": 3
+  },
+  {
+   "id": "asa_treasury",
+   "asset": "person.asa.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.4
+   ],
+   "action": "从耶和华殿和王宫的府库里拿出金银，送给便哈达",
+   "ref": "代下 16:2",
+   "verses": "2-3",
+   "registered": true,
+   "label": "亚撒"
+  },
+  {
+   "id": "temple_treasury",
+   "asset": "building.temple",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    -1.2
+   ],
+   "action": "耶和华殿的府库",
+   "ref": "代下 16:2",
+   "verses": "2-3",
+   "registered": true
+  },
+  {
+   "id": "silver_gold",
+   "asset": "prop.caravan_packs",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.3
+   ],
+   "action": "送给亚兰王便哈达的金银",
+   "ref": "代下 16:2",
+   "verses": "2-3",
+   "registered": true
+  },
+  {
+   "id": "aram_commanders",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.6
+   ],
+   "action": "便哈达所派去攻击以色列城邑的军长",
+   "ref": "代下 16:4",
+   "verses": "4-5",
+   "registered": true,
+   "label": "亚兰军长",
+   "count": 3
+  },
+  {
+   "id": "northern_town",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    1.0,
+    -1.1
+   ],
+   "action": "被攻破的以云、但、亚伯玛音和拿弗他利积货城",
+   "ref": "代下 16:4",
+   "verses": "4-5",
+   "registered": true,
+   "count": 2
+  },
+  {
+   "id": "asa_mizpah",
+   "asset": "person.asa.king",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "action": "率领犹大众人运走拉玛的石头木头，修筑迦巴和米斯巴",
+   "ref": "代下 16:6",
+   "verses": "6-6",
+   "registered": true,
+   "label": "亚撒"
+  },
+  {
+   "id": "judah_hauler",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.8
+   ],
+   "action": "跟从亚撒运石头木头的犹大人（以小群代表）",
+   "ref": "代下 16:6",
+   "verses": "6-6",
+   "registered": true,
+   "label": "犹大人",
+   "count": 3
+  },
+  {
+   "id": "ramah_stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "action": "从拉玛运来的石头",
+   "ref": "代下 16:6",
+   "verses": "6-6",
+   "registered": true
+  },
+  {
+   "id": "asa_rebuked",
+   "asset": "person.asa.king",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "action": "仰赖亚兰王，被先见责备，恼恨先见",
+   "ref": "代下 16:7",
+   "verses": "7-10",
+   "registered": true,
+   "label": "亚撒"
+  },
+  {
+   "id": "hanani",
+   "asset": "person.hanani.adult",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "action": "先见哈拿尼，责备亚撒后被囚在监里",
+   "ref": "代下 16:7",
+   "verses": "7-10",
+   "registered": true,
+   "label": "哈拿尼"
+  },
+  {
+   "id": "prison_chains",
+   "asset": "prop.prison_chains",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.3
+   ],
+   "action": "哈拿尼被囚的监",
+   "ref": "代下 16:10",
+   "verses": "10-10",
+   "registered": true
+  },
+  {
+   "id": "asa_sick",
+   "asset": "person.asa.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "脚上有病，没有求耶和华，只求医生",
+   "ref": "代下 16:12",
+   "verses": "11-14",
+   "registered": true,
+   "label": "亚撒"
+  },
+  {
+   "id": "asa_tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -0.6
+   ],
+   "action": "亚撒在大卫城自己所凿的坟墓",
+   "ref": "代下 16:14",
+   "verses": "13-14",
+   "registered": true
+  },
+  {
+   "id": "spices",
+   "asset": "prop.anointing_oil_horn",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.9
+   ],
+   "action": "堆满床上的各样香料",
+   "ref": "代下 16:14",
+   "verses": "14-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-1",
+   "title": "巴沙修筑拉玛封锁犹大",
+   "focus": [
+    "baasha",
+    "ramah_fort",
+    "ramah_builders"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "2-3",
+   "title": "亚撒取府库金银送便哈达",
+   "focus": [
+    "asa_treasury",
+    "temple_treasury",
+    "silver_gold"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "4-5",
+   "title": "便哈达攻破以色列北境城邑",
+   "focus": [
+    "aram_commanders",
+    "northern_town"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "6-6",
+   "title": "运石木修筑迦巴米斯巴",
+   "focus": [
+    "asa_mizpah",
+    "judah_hauler",
+    "ramah_stones"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "7-10",
+   "title": "先见哈拿尼责备亚撒被囚在监",
+   "focus": [
+    "asa_rebuked",
+    "hanani",
+    "prison_chains"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "11-14",
+   "title": "亚撒脚上有病去世葬在大卫城",
+   "focus": [
+    "asa_sick",
+    "asa_tomb",
+    "spices"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

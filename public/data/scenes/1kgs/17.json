@@ -1,0 +1,288 @@
+{
+  "book": "1kgs",
+  "chapter": 17,
+  "status": "reviewed",
+  "description": "提斯比人以利亚对亚哈宣告这几年不降露不下雨；耶和华叫他藏在约但河东的基立溪旁，乌鸦早晚给他叼饼和肉，直到溪水干了。他往西顿的撒勒法去，在城门见寡妇捡柴，向她要水和饼；寡妇坛内的面不减少、瓶里的油不缺短，她和家人并以利亚吃了许多日子。寡妇的儿子病重身无气息，以利亚将他抱到楼上，三次伏在他身上求告耶和华，孩子就活了。",
+  "place": {
+    "id": "ke_sidon_zarephath",
+    "zh": "撒勒法 · 基立溪",
+    "ref": "王上 17:10"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 17:10",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.0
+      ],
+      "action": "亚哈的王宫",
+      "ref": "王上 17:1",
+      "verses": "1",
+      "registered": true
+    },
+    {
+      "id": "elijah_a",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "对亚哈说我若不祷告必不降露不下雨",
+      "ref": "王上 17:1",
+      "verses": "1",
+      "registered": true,
+      "label": "以利亚"
+    },
+    {
+      "id": "ahab",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "听以利亚宣告的以色列王",
+      "ref": "王上 17:1",
+      "verses": "1",
+      "registered": true,
+      "label": "亚哈"
+    },
+    {
+      "id": "elijah_b",
+      "asset": "person.elijah_prime_kerith_brook",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "住在约但河东基立溪旁，喝溪里的水",
+      "ref": "王上 17:5",
+      "verses": "2-7",
+      "registered": true,
+      "label": "以利亚",
+      "enterFrom": "elijah_a"
+    },
+    {
+      "id": "ravens",
+      "asset": "fauna.raven",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.4
+      ],
+      "count": 2,
+      "spread": 0.6,
+      "action": "早晚给以利亚叼饼和肉来的乌鸦",
+      "ref": "王上 17:6",
+      "verses": "4-6",
+      "registered": true
+    },
+    {
+      "id": "raven_food",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.6
+      ],
+      "action": "乌鸦叼来的饼和肉",
+      "ref": "王上 17:6",
+      "verses": "6",
+      "registered": true
+    },
+    {
+      "id": "gate",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.9
+      ],
+      "action": "撒勒法的城门",
+      "ref": "王上 17:10",
+      "verses": "10-16",
+      "registered": true
+    },
+    {
+      "id": "elijah_c",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "往撒勒法去，向寡妇要水要饼",
+      "ref": "王上 17:10",
+      "verses": "8-16",
+      "registered": true,
+      "label": "以利亚",
+      "enterFrom": "elijah_b"
+    },
+    {
+      "id": "widow_a",
+      "asset": "person.tekoa_woman.elder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "action": "在城门捡柴的寡妇，照以利亚的话作饼",
+      "ref": "王上 17:10",
+      "verses": "10-16",
+      "registered": true,
+      "label": "寡妇"
+    },
+    {
+      "id": "flour_jar",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.4
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "寡妇坛内的面与瓶里的油",
+      "ref": "王上 17:12",
+      "verses": "12-16",
+      "registered": true
+    },
+    {
+      "id": "small_cake",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.8
+      ],
+      "action": "寡妇先给以利亚作的小饼",
+      "ref": "王上 17:13",
+      "verses": "13-16",
+      "registered": true
+    },
+    {
+      "id": "widow_house",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.8
+      ],
+      "action": "寡妇的家，以利亚所住的楼",
+      "ref": "王上 17:19",
+      "verses": "17-24",
+      "registered": true
+    },
+    {
+      "id": "elijah_d",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "把孩子抱到楼上，三次伏在孩子身上求告",
+      "ref": "王上 17:19",
+      "verses": "17-24",
+      "registered": true,
+      "label": "以利亚",
+      "enterFrom": "elijah_c"
+    },
+    {
+      "id": "widow_b",
+      "asset": "person.tekoa_woman.elder",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.5
+      ],
+      "action": "儿子病重身无气息，后从以利亚手里接回活孩子",
+      "ref": "王上 17:18",
+      "verses": "17-24",
+      "registered": true,
+      "label": "寡妇",
+      "enterFrom": "widow_a"
+    },
+    {
+      "id": "widow_son",
+      "asset": "person.child.placeholder",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.2
+      ],
+      "action": "病重没有气息、后来复活的寡妇的儿子",
+      "ref": "王上 17:17",
+      "verses": "17-23",
+      "registered": true,
+      "label": "寡妇之子"
+    },
+    {
+      "id": "elijah_bed",
+      "asset": "prop.bed_mat_paralytic",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -0.2
+      ],
+      "action": "以利亚放孩子的自己的床",
+      "ref": "王上 17:19",
+      "verses": "19-21",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-1",
+      "title": "以利亚向亚哈宣告不降露不下雨",
+      "focus": [
+        "palace",
+        "elijah_a",
+        "ahab"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "2-7",
+      "title": "基立溪旁乌鸦供养以利亚",
+      "focus": [
+        "elijah_b",
+        "ravens",
+        "raven_food"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "8-16",
+      "title": "撒勒法寡妇的面与油",
+      "focus": [
+        "gate",
+        "elijah_c",
+        "widow_a",
+        "flour_jar",
+        "small_cake"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "17-24",
+      "title": "以利亚使寡妇的儿子复活",
+      "focus": [
+        "widow_house",
+        "elijah_d",
+        "widow_b",
+        "widow_son",
+        "elijah_bed"
+      ]
+    }
+  ]
+}

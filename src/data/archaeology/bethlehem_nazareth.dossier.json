@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "bethlehem_nazareth",
+  "tier": "S",
+  "nameZh": "伯利恒与拿撒勒",
+  "nameEn": "Bethlehem & Nazareth",
+  "decisionRef": "D-362",
+  "anchor": {
+    "lat": 31.704400,
+    "lon": 35.207500,
+    "elevationM": 775,
+    "climateZone": "犹大山地南麓（伯利恒 775 m）与下加利利山谷农牧盆地（拿撒勒 350 m）"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/bethlehem_nazareth/manifest.json",
+  "museumProfile": {
+    "summaryZh": "还原主耶稣降生、幼年隐居与开始传道前夕的一世纪真实巴勒斯坦乡村风貌：打破中世纪欧式木头牛棚想象，呈现伯利恒凿在石灰岩下层的圈畜食槽、东南遥望的希律堡要塞、拿撒勒一世纪简朴石洞农宅、迦拿洁净用白石灰岩大水缸与约旦河伯大巴喇渡口。",
+    "historicalArcSummary": "一世纪的犹大与加利利村落缺少森林木材而盛产石灰岩，所以马槽是凿石食槽，水缸是防不洁的白石器，民居依岩洞外接泥石墙，并不是后世图画里常见的欧式木屋或谷仓。",
+    "eraOverviews": {
+      "nativity_bethlehem": {
+        "titleZh": "伯利恒降生与希律末期（犹大山地）",
+        "periodLabel": "约前 6–前 4 年（大希律执政末期）",
+        "summaryZh": "路 2:7 记客店（katalyma）里没有地方，马利亚把婴孩放在马槽（phatne）里；按当地民居的样式，多认为是下层畜室的凿石食槽。牧羊人夜间在伯利恒东缘向旷野倾斜的坡地看守羊群，东南约 5 公里外就是大希律的希律堡锥形要塞。",
+        "keyScriptures": ["太 2:1–18", "路 2:4–20"],
+        "certainty": "主流拟定"
+      },
+      "galilee_hidden_years": {
+        "titleZh": "拿撒勒隐居成长与加利利早年传道启始",
+        "periodLabel": "约公元 1–28 年（一世纪早期罗马加利利）",
+        "summaryZh": "拿撒勒为约几百人口的小村落，约瑟与耶稣是工匠（tekton）；一小时路程之外就是正在重建的加利利大城塞佛瑞斯，有学者推测他们可能到那里做工，圣经没有记载。后来耶稣在约旦河伯大巴喇受洗，并在迦拿婚筵把六口石缸里的水变成酒。",
+        "keyScriptures": ["路 2:39, 51", "可 6:3", "约 1:28", "约 2:1–11"],
+        "certainty": "主流拟定"
+      }
+    },
+    "cards": [
+      {
+        "id": "bethlehem_limestone_manger_cave",
+        "nameZh": "伯利恒石灰岩下层圈畜洞与石凿马槽",
+        "nameEn": "Bethlehem Limestone Cave & Stone Manger",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "φάτνη / κατάλυμα",
+          "transliteration": "phatne / katalyma",
+          "meaningZh": "路 2:7 所记底层石头饲料槽（phatne）与上层客居房间（katalyma）"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["nativity_bethlehem"],
+        "dimensions": {
+          "approxMeters": "巴勒斯坦典型整块白石灰岩凿就之马槽长约 0.7–1.0 m、宽约 0.45 m",
+          "note": "以色列几乎不见中世纪欧式孤立木制小马厩，而多是将房屋依山洞而建、底层圈牲畜上层居人"
+        },
+        "scriptureRefs": ["路 2:7, 12, 16"],
+        "ancientTextRefs": ["殉道者游斯丁《与特里弗对话》78（约 155 年记录降生于岩洞）"],
+        "archaeologySummary": "公元 2 世纪中期游斯丁即明言救主生于伯利恒附近山洞；当地出土的饲槽多是厚重的凿石槽，不是木制。具体主诞堂地下洞穴位置属早期连续传承之「主流拟定」。",
+        "certainty": "主流拟定",
+        "coordinates": { "lat": 31.704400, "lon": 35.207500 },
+        "sourceIds": ["src_bethlehem_nazareth_openbible_geo", "src_bethlehem_nazareth_primary_texts", "src_bethlehem_nazareth_arch_benchmarks"]
+      },
+      {
+        "id": "bethlehem_shepherds_field",
+        "nameZh": "伯利恒东坡牧羊草场与大卫井牧区",
+        "nameEn": "Shepherds' Field (Beit Sahour)",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "בֵּית לֶחֶם / מִגְדַּל עֵדֶר",
+          "transliteration": "Beit Lechem / Migdal Eder",
+          "meaningZh": "伯利恒（「粮仓之家」）东郊向犹大旷野坡地延伸之羊群守夜牧场"
+        },
+        "category": "site_outside",
+        "eraPhases": ["nativity_bethlehem"],
+        "dimensions": {
+          "approxMeters": "位于伯利恒东侧约 2–3 km 的缓坡梯田，海拔约 600–680 m，背风暖冬宜牧放羊群",
+          "note": "邻近耶路撒冷南路，传统亦联系弥 4:8 与路 2:8 所载夜间更次牧羊场景"
+        },
+        "scriptureRefs": ["路 2:8–20", "弥 4:8", "弥 5:2"],
+        "ancientTextRefs": ["圣赫罗尼莫 / 犹太拉比传统（《米示拿》羊群近耶路撒冷献祭牧场讨论）"],
+        "archaeologySummary": "伯利恒以东坡地地势开阔向犹大旷野过渡，自古遍布牧羊人夜栖避风天然浅岩窟与蓄水井（拜特萨胡尔遗址保留公元 4 世纪牧羊人纪念遗存）；具体哪块牧坡属早期纪念，标「主流拟定」。",
+        "certainty": "主流拟定",
+        "coordinates": { "lat": 31.701000, "lon": 35.228000 },
+        "sourceIds": ["src_bethlehem_nazareth_openbible_geo", "src_bethlehem_nazareth_arch_benchmarks"]
+      },
+      {
+        "id": "bethlehem_herodium_backdrop",
+        "nameZh": "希律堡（Herodium）锥形要塞宫殿",
+        "nameEn": "Herodium Fortress Palace",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Ἡρώδειον",
+          "transliteration": "Herodeion",
+          "meaningZh": "大希律于伯利恒东南 5 公里处修筑的人工山巅要塞宫殿与陵墓"
+        },
+        "category": "wall_gate",
+        "eraPhases": ["nativity_bethlehem"],
+        "dimensions": {
+          "approxMeters": "山顶圆形双层石墙要塞直径 63 m，东建巨型塔楼，下环山麓池塘花园宫城（海拔 758 m）",
+          "note": "太 2 章记大希律晚年下令杀伯利恒男婴；这座要塞就在伯利恒近旁，是他在当地留下的实物遗迹"
+        },
+        "scriptureRefs": ["太 2:1–18"],
+        "ancientTextRefs": ["约瑟夫斯《犹太战记》1.419–421", "Ehud Netzer 希律堡发掘报告"],
+        "archaeologySummary": "站在伯利恒高处向东南望，就能看见大希律的人工锥山要塞。约瑟夫斯记载希律死后葬在这里；以色列考古学家 Ehud Netzer 在山坡发掘出陵墓和石棺碎片，他认定是希律之墓。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 31.665800, "lon": 35.241600 },
+        "sourceIds": ["src_bethlehem_nazareth_openbible_geo", "src_bethlehem_nazareth_primary_texts", "src_bethlehem_nazareth_arch_benchmarks"]
+      },
+      {
+        "id": "nazareth_first_century_house",
+        "nameZh": "拿撒勒一世纪石洞农宅遗址（2009 IAA 发掘）",
+        "nameEn": "Nazareth 1st-Century Stone House",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Ναζαρέθ / τέκτων",
+          "transliteration": "Nazareth / tekton",
+          "meaningZh": "拿撒勒加利利山村与耶稣/约瑟所操之「建筑工匠（木石兼通）」行业"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["galilee_hidden_years"],
+        "dimensions": {
+          "approxMeters": "2009 年发掘揭露两间连院小石室，墙厚约 0.5–0.6 m，后连天然与人工扩凿石灰岩洞室",
+          "note": "出土 1 世纪初至中期加利利陶罐碎片、纺锤及仅用于犹太家庭洁净的白石灰岩器皿残片"
+        },
+        "scriptureRefs": ["太 2:23", "路 2:39, 51", "可 6:3"],
+        "ancientTextRefs": ["Yardenna Alexandre (IAA) 2009 拿撒勒首次科学房屋发掘报告"],
+        "archaeologySummary": "2009 年首次以现代田野考古在拿撒勒圣母领报堂邻侧发现一世纪的平民石屋遗迹与白石灰岩器皿残片，说明 1 世纪初拿撒勒已是一处犹太人的小村；至于具体「耶稣童年旧居」归属，学界尚无实证而列「两说并陈」。",
+        "certainty": "两说并陈",
+        "coordinates": { "lat": 32.702100, "lon": 35.297800 },
+        "sourceIds": ["src_bethlehem_nazareth_openbible_geo", "src_bethlehem_nazareth_primary_texts", "src_bethlehem_nazareth_arch_benchmarks"]
+      },
+      {
+        "id": "nazareth_rock_winepress_cistern",
+        "nameZh": "拿撒勒凿石葡萄榨池与地下蓄水窖",
+        "nameEn": "Nazareth Rock-Cut Cistern & Agricultural Press",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "גַּת / בּוֹר מַיִם",
+          "transliteration": "Gat / Bor Mayim",
+          "meaningZh": "凿在白色石灰岩坡上的踏酒榨池与收集冬雨的地下隐蔽蓄水井"
+        },
+        "category": "water",
+        "eraPhases": ["galilee_hidden_years"],
+        "dimensions": {
+          "approxMeters": "地下梨形石灰岩蓄水窖深约 3–4 m；相邻梯田葡萄榨池踩踏槽约 2.5 m × 2.5 m",
+          "note": "拿撒勒古井山泉水量有限，村落高度依赖屋院下伏白垩/石灰岩开凿之蓄水窖保存雨季淡水"
+        },
+        "scriptureRefs": ["太 13:44（田里藏宝比喻）", "路 2:51"],
+        "ancientTextRefs": ["拿撒勒农庄（Nazareth Village Farm）现场一世纪梯田榨池考古报告"],
+        "archaeologySummary": "拿撒勒南坡保存一世纪原址凿岩葡萄榨池、农庄瞭望小石塔与灌溉石槽，并重现耶稣比喻中常见「田里宝贝」及家院储藏的农业生活底座。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 32.701500, "lon": 35.298400 },
+        "sourceIds": ["src_bethlehem_nazareth_openbible_geo", "src_bethlehem_nazareth_arch_benchmarks"]
+      },
+      {
+        "id": "sepphoris_herodian_city",
+        "nameZh": "塞佛瑞斯（拿撒勒北六公里加利利首府）",
+        "nameEn": "Sepphoris (Zippori)",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Σέπφωρις",
+          "transliteration": "Sepphoris",
+          "meaningZh": "希律安提帕重修的「全加利利之装饰」都市中心"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["galilee_hidden_years"],
+        "dimensions": {
+          "approxMeters": "距拿撒勒以北仅约 6 km，公元 1 世纪初安提帕重修山城含犹太石器/浸礼池居住区（下城列柱大街与 4,500 座剧场主要属 1 世纪后期至 2 世纪扩建）",
+          "note": "耶稣青少年时代（约公元 1–28 年）正值安提帕建城，仅公元 1 世纪早期城区与石木工匠语境为确定背景；剧场始建年代（安提帕 vs 2 世纪初）学界仍有讨论"
+        },
+        "scriptureRefs": ["太 5:14（城造在山上是不能隐藏的）", "可 6:3（木石建筑匠人）"],
+        "ancientTextRefs": ["约瑟夫斯《犹太古史》18.27", "Eric Meyers / Ehud Netzer 塞佛瑞斯发掘"],
+        "archaeologySummary": "塞佛瑞斯山城雄踞拿撒勒正北山岗上，天气晴朗时肉眼可望（「城造在山上」）。1 世纪初安提帕重建此城，需用不少石木工匠；城中出土的犹太洁净石器与浸礼池（Mikveh）比例很高；列柱大街是 2 世纪才扩建的，不属于耶稣的时代。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 32.753000, "lon": 35.280000 },
+        "sourceIds": ["src_bethlehem_nazareth_openbible_geo", "src_bethlehem_nazareth_arch_benchmarks"]
+      },
+      {
+        "id": "cana_stone_water_jars",
+        "nameZh": "加利利迦拿婚筵洁净用白石灰岩大水缸",
+        "nameEn": "Cana Limestone Ritual Purification Jars",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "ὑδρίαι λίθιναι",
+          "transliteration": "hydriai lithinai",
+          "meaningZh": "按犹太人洁净规矩以白石灰石车削而成、不会沾染仪文不洁的大石缸（约 2:6）"
+        },
+        "category": "sacred_vessel",
+        "eraPhases": ["galilee_hidden_years"],
+        "dimensions": {
+          "approxMeters": "加利利一世纪实测大型车床石缸（Kalal）高约 65–80 cm、盛水约 70–100 升（合两三希腊计量桶）",
+          "note": "拿撒勒东北仅 2 km 之 Reina 村考古发掘出一世纪专用大型石缸石坯采石作坊"
+        },
+        "scriptureRefs": ["约 2:1–11"],
+        "ancientTextRefs": ["Reina 一世纪犹太石灰石器皿作坊发掘", "Roland Deines *Jüdische Steingefäße*"],
+        "archaeologySummary": "《约翰福音》写明这六口缸是「石头做的」，正合第二圣殿末期犹太法典中只有石器不受仪文玷污之特殊规矩（陶器沾染则须打破）。实物作坊已获发掘，但迦拿确址在 Kafr Kanna 与 Khirbet Qana 间存「两说并陈」。",
+        "certainty": "两说并陈",
+        "coordinates": { "lat": 32.747000, "lon": 35.339000 },
+        "sourceIds": ["src_bethlehem_nazareth_openbible_geo", "src_bethlehem_nazareth_primary_texts", "src_bethlehem_nazareth_arch_benchmarks"]
+      },
+      {
+        "id": "jordan_bethabara_baptism",
+        "nameZh": "约旦河外伯大尼 / 伯大巴喇施洗渡口",
+        "nameEn": "Bethany beyond the Jordan (Al-Maghtas / Qasr el-Yahud)",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Βηθανία πέραν τοῦ Ἰορδάνου",
+          "transliteration": "Bethania peran tou Iordanou",
+          "meaningZh": "施洗约翰宣讲悔改并施洗之约旦河下游浅滩渡口（约 1:28）"
+        },
+        "category": "water",
+        "eraPhases": ["galilee_hidden_years"],
+        "dimensions": {
+          "approxMeters": "位于死海北岸以北约 8 km 的约旦河下游荒原绿带，海拔约 -390 m（地球最低河岸）",
+          "note": "早期拜占庭朝圣路与圣洗石阶发现于河东 El-Maghtas 涌泉谷口及西岸 Qasr el-Yahud"
+        },
+        "scriptureRefs": ["约 1:28", "太 3:1–17", "可 1:9–11"],
+        "ancientTextRefs": ["奥利金《约翰福音注释》（首辨伯大巴喇）", "M. Waheeb Al-Maghtas 发掘报告"],
+        "archaeologySummary": "在约旦河下游东岸 El-Maghtas 遗址已发掘出早期基督教朝圣石阶、浸礼水池与修院遗迹，说明早期教会一直把这一带认作施洗之处，与耶利哥近旁荒原条件相符。",
+        "certainty": "主流拟定",
+        "coordinates": { "lat": 31.837000, "lon": 35.547000 },
+        "sourceIds": ["src_bethlehem_nazareth_openbible_geo", "src_bethlehem_nazareth_primary_texts", "src_bethlehem_nazareth_arch_benchmarks"]
+      }
+    ]
+  },
+  "engineeringLocks": {
+    "singleMeterScale": true,
+    "eras": {
+      "nativity_bethlehem": {
+        "wallShape": "open_limestone_village",
+        "forbidRectWall": true,
+        "requiredGates": [],
+        "requiredLandmarks": [
+          { "id": "bethlehem_manger_cave", "nameZh": "伯利恒石灰岩洞宅与石槽", "relToWall": "inside", "quadrant": "CENTER", "certainty": "主流拟定", "sourceIds": ["src_bethlehem_nazareth_arch_benchmarks"] }
+        ],
+        "requiredCrowds": [],
+        "forbiddenTags": ["roman_colosseum", "modern_concrete", "medieval_castle"],
+        "allowedTempleModel": "/models/bethlehem-manger-cave.glb",
+        "altarForm": "none"
+      },
+      "galilee_hidden_years": {
+        "wallShape": "open_limestone_village",
+        "forbidRectWall": true,
+        "requiredGates": [],
+        "requiredLandmarks": [
+          { "id": "nazareth_1c_house", "nameZh": "拿撒勒一世纪石农宅", "relToWall": "inside", "quadrant": "CENTER", "certainty": "两说并陈", "sourceIds": ["src_bethlehem_nazareth_arch_benchmarks"] }
+        ],
+        "requiredCrowds": [],
+        "forbiddenTags": ["roman_colosseum", "modern_concrete", "medieval_castle"],
+        "allowedTempleModel": null,
+        "altarForm": "none"
+      }
+    },
+    "valleys": [
+      { "id": "jordan_bethabara_rift", "nameZh": "约旦河谷下游低洼岸带", "flowMode": "perennial_river_canal", "note": "约旦河两岸柽柳芦苇伴水带", "sourceIds": ["src_bethlehem_nazareth_openbible_geo"] }
+    ],
+    "topologyConstraints": [],
+    "glbEmbeddedManifest": [
+      { "modelUrl": "/models/bethlehem-manger-cave.glb", "embeddedParts": ["bethlehem_cave_rock", "bethlehem_hay_straw", "bethlehem_olive_timber", "bethlehem_stone_manger", "bethlehem_terracotta_props"], "forbidExternalIds": [], "note": "石灰岩下层圈畜洞室与整石马槽，禁止画欧式木谷仓" }
+    ],
+    "globalForbiddenTags": ["roman_colosseum", "modern_concrete", "medieval_castle"],
+    "allowedAbstractions": [
+      {
+        "id": "bethlehem_cave_open_cutaway",
+        "scope": "以剖开正面的白石灰岩浅洞呈示内部石凿马槽与陶罐（犹大山地与下加利利村宅严禁生成黑玄武岩砌石）",
+        "reason": "伯利恒（犹大山地）与拿撒勒（下加利利白垩石灰岩盆地，南邻陡峭山崖，路 4:29）地质全属浅米白石灰岩，有别于加利利湖畔黑玄武岩；正交剖面展示农宅底层结构",
+        "hardBoundary": "洞顶及马槽必须坚持巴勒斯坦白石灰岩材质，严禁换成欧洲原木栅栏屋顶或黑玄武岩砌石；拿撒勒南缘保持山崖落差地貌"
+      }
+    ]
+  }
+}

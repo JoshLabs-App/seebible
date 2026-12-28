@@ -1,0 +1,1571 @@
+{
+  "version": 1,
+  "bookId": "judg",
+  "people": {
+    "adonibezek": {
+      "zh": "亚多尼比色"
+    },
+    "caleb": {
+      "zh": "迦勒",
+      "figureId": "caleb"
+    },
+    "othniel": {
+      "zh": "俄陀聂"
+    },
+    "achsah": {
+      "zh": "押撒"
+    },
+    "joshua": {
+      "zh": "约书亚",
+      "figureId": "joshua"
+    },
+    "ehud": {
+      "zh": "以笏"
+    },
+    "eglon": {
+      "zh": "伊矶伦"
+    },
+    "shamgar": {
+      "zh": "珊迦"
+    },
+    "deborah": {
+      "zh": "底波拉",
+      "figureId": "deborah"
+    },
+    "barak": {
+      "zh": "巴拉"
+    },
+    "sisera": {
+      "zh": "西西拉"
+    },
+    "jael": {
+      "zh": "雅亿"
+    },
+    "gideon": {
+      "zh": "基甸",
+      "figureId": "gideon"
+    },
+    "joash_gideon": {
+      "zh": "约阿施"
+    },
+    "purah": {
+      "zh": "普拉"
+    },
+    "zebah": {
+      "zh": "西巴"
+    },
+    "zalmunna": {
+      "zh": "撒慕拿"
+    },
+    "jether": {
+      "zh": "益帖"
+    },
+    "abimelech": {
+      "zh": "亚比米勒"
+    },
+    "jotham": {
+      "zh": "约坦"
+    },
+    "gaal": {
+      "zh": "迦勒"
+    },
+    "zebul": {
+      "zh": "西布勒"
+    },
+    "tola": {
+      "zh": "陀拉"
+    },
+    "jair": {
+      "zh": "睚珥"
+    },
+    "jephthah": {
+      "zh": "耶弗他"
+    },
+    "jephthah_daughter": {
+      "zh": "耶弗他的女儿"
+    },
+    "ibzan": {
+      "zh": "以比赞"
+    },
+    "elon": {
+      "zh": "以伦"
+    },
+    "abdon": {
+      "zh": "押顿"
+    },
+    "manoah": {
+      "zh": "玛挪亚"
+    },
+    "manoah_wife": {
+      "zh": "玛挪亚的妻"
+    },
+    "samson": {
+      "zh": "参孙",
+      "figureId": "samson"
+    },
+    "samson_wife": {
+      "zh": "亭拿女子"
+    },
+    "delilah": {
+      "zh": "大利拉"
+    },
+    "micah_ephraim": {
+      "zh": "米迦"
+    },
+    "micah_mother": {
+      "zh": "米迦的母亲"
+    },
+    "jonathan_levite": {
+      "zh": "利未人约拿单"
+    },
+    "levite_ephraim": {
+      "zh": "以法莲利未人"
+    },
+    "concubine": {
+      "zh": "利未人的妾"
+    },
+    "gibeah_old_man": {
+      "zh": "基比亚老年人"
+    },
+    "phinehas": {
+      "zh": "非尼哈"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "犹大与西缅在比色败亚多尼比色",
+        "event": "约书亚死后犹大当先上阵，与西缅同在比色杀敌万人，捉拿亚多尼比色砍手脚大拇指带至耶路撒冷，并攻取烧毁该城。",
+        "placeId": "gen_moriah",
+        "placeLabel": "比色与耶路撒冷",
+        "placeRef": "士 1:8",
+        "approx": true,
+        "placeNote": "比色未单设地标，战后将亚多尼比色带至耶路撒冷并放火烧城（士 1:7–8），以建殿前耶路撒冷（gen_moriah）示意。",
+        "cast": [
+          "adonibezek"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 1:4"
+          },
+          {
+            "kind": "ruins",
+            "ref": "士 1:8"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 20,
+        "title": "攻希伯仑与俄陀聂夺底璧娶押撒",
+        "event": "犹大攻希伯仑杀示筛、亚希幔、挞买；俄陀聂夺基列西弗娶迦勒之女押撒，押撒下驴求田得上下泉；犹大西缅灭洗法，迦勒赶出亚衲三族长。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑与底璧",
+        "placeRef": "士 1:10",
+        "cast": [
+          "caleb",
+          "othniel",
+          "achsah"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "count": 1,
+            "ref": "士 1:14"
+          }
+        ]
+      },
+      {
+        "from": 21,
+        "to": 26,
+        "title": "便雅悯未逐耶布斯约瑟取伯特利",
+        "event": "便雅悯未能赶出耶路撒冷耶布斯人；约瑟家派人窥探伯特利，获城中一人指路破城，唯放走那人全家往赫人地另建路斯。",
+        "placeId": "gen_bethel",
+        "placeLabel": "伯特利（路斯）",
+        "placeRef": "士 1:22",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 1:25"
+          }
+        ]
+      },
+      {
+        "from": 27,
+        "to": 36,
+        "title": "北方诸支派未逐迦南人仅令服苦",
+        "event": "玛拿西、以法莲、西布伦、亚设、拿弗他利与但未能赶出平原和沿海诸城居民，日后仅使迦南人服苦而杂居其间。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "迦南各支派地",
+        "placeRef": "士 1:27",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "分述玛拿西、以法莲、西布伦、亚设、拿弗他利与但诸支派未逐出平原居民之处，以米吉多（士 1:27）代表众城。",
+        "cast": []
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "使者在波金责备百姓痛哭献祭",
+        "event": "耶和华的使者从吉甲上波金责备以色列人未拆外邦祭坛反与立约；百姓放声大哭，给那地方起名叫波金并向神献祭。",
+        "placeId": "gen_bethel",
+        "placeLabel": "波金",
+        "placeRef": "士 2:1",
+        "approx": true,
+        "placeNote": "波金确址未定，传统多拟于伯特利附近（士 2:1、5），在伯特利（gen_bethel）东北侧高地设露天台口示意。",
+        "stage": {
+          "lat": 31.938,
+          "lon": 35.228,
+          "label": "波金",
+          "clearKm": 4
+        },
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 2:4"
+          },
+          {
+            "kind": "altar",
+            "ref": "士 2:5"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 10,
+        "title": "约书亚葬亭拿希烈后世离弃神",
+        "event": "约书亚正一百一十岁逝世葬在以法莲山地亭拿希烈；那世代归列祖后，兴起的后代不认识耶和华也不知他所行大事。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "亭拿希烈",
+        "placeRef": "士 2:9",
+        "approx": true,
+        "placeNote": "亭拿希烈在以法莲山地迦实山北边（士 2:9），地标库未单列，以示罗（ex_shiloh）就近示意。",
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 2:7"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 23,
+        "title": "拜巴力受压呼求兴士师循环总纲",
+        "event": "记述士师时代循环：百姓行恶拜巴力遭仇敌抢夺、苦极哀求神便兴士师拯救，士师死后又转去行恶，神留各族试验以色列。",
+        "placeId": null,
+        "placeLabel": "以色列全地",
+        "placeRef": "士 2:11",
+        "quiet": true,
+        "placeNote": "全书导论总纲，概括以色列各支派世代循环",
+        "cast": []
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "俄陀聂击败古珊利萨田",
+        "event": "以色列人与迦南通婚拜偶像，服事米所波大米王八年后呼求神；神兴起俄陀聂作士师胜古珊利萨田，国中太平四十年。",
+        "placeId": null,
+        "placeLabel": "以色列地",
+        "placeRef": "士 3:8",
+        "placeNote": "经文未指明俄陀聂与古珊利萨田交战的具体地点",
+        "cast": [
+          "othniel"
+        ]
+      },
+      {
+        "from": 12,
+        "to": 30,
+        "title": "以笏左手刺死伊矶伦扼守渡口",
+        "event": "摩押王伊矶伦占棕树城压制十八年；左手便利的以笏献礼后密室拔剑刺死肥王，吹角率民守约旦河渡口击杀摩押万人。",
+        "placeId": "ex_jericho",
+        "placeLabel": "棕树城与约旦河渡口",
+        "placeRef": "士 3:13",
+        "cast": [
+          "ehud",
+          "eglon"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 3:29"
+          },
+          {
+            "kind": "shofar",
+            "ref": "士 3:27"
+          }
+        ]
+      },
+      {
+        "from": 31,
+        "to": 31,
+        "title": "珊迦赶牛棍击杀六百非利士人",
+        "event": "以笏之后有亚拿的儿子珊迦兴起，用赶牛的棍子打死六百名非利士人，也拯救了以色列人。",
+        "placeId": null,
+        "placeLabel": "非利士边境",
+        "placeRef": "士 3:31",
+        "placeNote": "经文未指明珊迦击杀非利士人的具体地点",
+        "cast": [
+          "shamgar"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "底波拉召巴拉往基低斯聚兵",
+        "event": "夏琐王耶宾铁车欺压二十年；士师底波拉在拉玛伯特利间棕树下召唤巴拉率万人往基低斯，并应允同行赴他泊山。",
+        "placeId": "ex_ramah",
+        "toPlaceId": "ex_hazor",
+        "placeLabel": "拉玛伯特利间 → 基低斯",
+        "placeRef": "士 4:5",
+        "approx": true,
+        "placeNote": "底波拉坐于拉玛与伯特利之间（近 ex_ramah），后随巴拉往拿弗他利的基低斯（近夏琐 ex_hazor 北侧）。",
+        "cast": [
+          "deborah",
+          "barak"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 4:10"
+          },
+          {
+            "kind": "palm",
+            "ref": "士 4:5"
+          },
+          {
+            "kind": "wagon",
+            "ref": "士 4:3"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 16,
+        "title": "巴拉下他泊山基顺河大败西西拉",
+        "event": "西西拉聚九百铁车至基顺河；巴拉依底波拉话率万人冲下他泊山，神使敌军溃乱尽倒刀下，西西拉下车步行逃跑。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "他泊山与基顺河",
+        "placeRef": "士 4:13",
+        "approx": true,
+        "placeNote": "他泊山与基顺河位于耶斯列谷东至西段（米吉多 ex_megiddo 东北侧），于他泊山南麓基顺河岸设露天台口示意。",
+        "stage": {
+          "lat": 32.655,
+          "lon": 35.315,
+          "label": "他泊山与基顺河",
+          "clearKm": 4
+        },
+        "cast": [
+          "deborah",
+          "barak",
+          "sisera"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 4:14"
+          },
+          {
+            "kind": "tent",
+            "ref": "士 4:11"
+          },
+          {
+            "kind": "tree",
+            "ref": "士 4:11"
+          },
+          {
+            "kind": "wagon",
+            "ref": "士 4:13"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 24,
+        "title": "西西拉逃入雅亿帐棚被橛钉毙",
+        "event": "西西拉逃至基尼人希百妻雅亿帐棚，喝奶睡熟后被雅亿用锤子将帐棚橛子钉入鬓边而死；巴拉追至，耶宾从此被灭。",
+        "placeId": "ex_hazor",
+        "placeLabel": "撒拿音橡树旁帐棚",
+        "placeRef": "士 4:17",
+        "approx": true,
+        "placeNote": "撒拿音橡树靠近拿弗他利的基低斯（士 4:11），以夏琐（ex_hazor）西北侧设露天台口示意。",
+        "stage": {
+          "lat": 33.1,
+          "lon": 35.53,
+          "label": "撒拿音帐棚",
+          "clearKm": 4
+        },
+        "cast": [
+          "jael",
+          "sisera",
+          "barak"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "士 4:17"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "底波拉与巴拉凯歌颂赞耶和华",
+        "event": "底波拉与巴拉作歌颂赞耶和华亲临助战，赞扬勇敢支派、责备旁观者，歌咏基顺古河冲没敌军及雅亿手诛西西拉，太平四十年。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "米吉多水旁与基顺河",
+        "placeRef": "士 5:19",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "本章为底波拉与巴拉凯歌颂赞（士 5:1），诗歌回顾米吉多水旁与基顺古河之战，按诗歌规则仅留歌者与地点。",
+        "cast": [
+          "deborah",
+          "barak"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "米甸人劫掠七年百姓穴居呼求",
+        "event": "米甸、亚玛力与东方人带帐棚骆驼牲畜毁坏全地土产直到迦萨七年，以色列人挖洞穴居苦极呼求，神差先知指出违约之罪。",
+        "placeId": null,
+        "placeLabel": "以色列地",
+        "placeRef": "士 6:4",
+        "placeNote": "记述米甸人遍地劫掠直到迦萨，无单一固定地点",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "士 6:5"
+          },
+          {
+            "kind": "camels",
+            "ref": "士 6:5"
+          },
+          {
+            "kind": "fortress",
+            "ref": "士 6:2"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 24,
+        "title": "俄弗拉橡树下基甸蒙召火烧礼物",
+        "event": "耶和华使者坐俄弗拉橡树下向酒榨打麦的基甸显现呼召拯救以色列；基甸献肉饼在磐石上，使者杖触生火烧尽，基甸筑耶和华沙龙坛。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "亚比以谢族俄弗拉",
+        "placeRef": "士 6:11",
+        "approx": true,
+        "placeNote": "亚比以谢族俄弗拉确址未定，在米吉多（ex_megiddo）东南高地设橡树酒榨露天台口示意。",
+        "stage": {
+          "lat": 32.55,
+          "lon": 35.24,
+          "label": "俄弗拉橡树酒榨",
+          "clearKm": 4
+        },
+        "cast": [
+          "gideon"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "士 6:11"
+          },
+          {
+            "kind": "altar",
+            "ref": "士 6:24"
+          },
+          {
+            "kind": "wheat",
+            "ref": "士 6:11"
+          },
+          {
+            "kind": "goat",
+            "count": 1,
+            "ref": "士 6:19"
+          }
+        ]
+      },
+      {
+        "from": 25,
+        "to": 32,
+        "title": "基甸夜拆巴力坛约阿施护子得名",
+        "event": "基甸率十仆夜间拆毁父家巴力坛并砍木偶筑新坛献牛；城人清晨索杀基甸，其父约阿施反诘让巴力自争，遂称他耶路巴力。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "俄弗拉",
+        "placeRef": "士 6:24",
+        "approx": true,
+        "placeNote": "承上幕亚比以谢族俄弗拉（士 6:24），以米吉多（ex_megiddo）就近示意。",
+        "cast": [
+          "gideon",
+          "joash_gideon"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "士 6:26"
+          },
+          {
+            "kind": "cattle",
+            "count": 1,
+            "ref": "士 6:26"
+          },
+          {
+            "kind": "men",
+            "ref": "士 6:30"
+          }
+        ]
+      },
+      {
+        "from": 33,
+        "to": 40,
+        "title": "吹角聚兵并在禾场两次羊毛试露",
+        "event": "米甸联军过河屯耶斯列平原，基甸吹角招聚四支派；两度放羊毛于禾场求露水湿干印证，神均照所求成就。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "耶斯列平原与禾场",
+        "placeRef": "士 6:33",
+        "approx": true,
+        "placeNote": "米甸联军过河屯于耶斯列平原（士 6:33），在米吉多（ex_megiddo）东侧平原设禾场露天台口示意。",
+        "stage": {
+          "lat": 32.59,
+          "lon": 35.28,
+          "label": "耶斯列平原禾场",
+          "clearKm": 4
+        },
+        "cast": [
+          "gideon"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 6:35"
+          },
+          {
+            "kind": "shofar",
+            "ref": "士 6:34"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "哈律泉旁减兵选出捧水舔三百人",
+        "event": "在哈律泉旁，神吩咐令二万二千胆怯者回去，又在水旁借喝水方式淘汰其余众人，唯留下用手捧水舔的三百人随基甸。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "哈律泉旁",
+        "placeRef": "士 7:1",
+        "approx": true,
+        "placeNote": "哈律泉在基利波山北麓、摩利冈以南谷地（士 7:1），以米吉多（ex_megiddo）东侧隐哈律一带设露天台口示意。",
+        "stage": {
+          "lat": 32.56,
+          "lon": 35.355,
+          "label": "哈律泉",
+          "clearKm": 4
+        },
+        "cast": [
+          "gideon"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "士 7:8"
+          },
+          {
+            "kind": "men",
+            "ref": "士 7:8"
+          },
+          {
+            "kind": "shofar",
+            "ref": "士 7:8"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 15,
+        "title": "基甸携普拉夜探敌营闻大麦饼梦",
+        "event": "基甸带仆人普拉夜潜摩利冈下米甸营旁，听见敌兵述说大麦饼滚入撞倒帐幕之梦并听解梦言归基甸之刀，随即敬拜神。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "摩利冈旁米甸营",
+        "placeRef": "士 7:1",
+        "approx": true,
+        "placeNote": "米甸营在哈律泉北边摩利冈下平原（士 7:1、8），设露天台口于摩利冈南坡谷地示意。",
+        "stage": {
+          "lat": 32.595,
+          "lon": 35.35,
+          "label": "摩利冈谷地",
+          "clearKm": 4
+        },
+        "cast": [
+          "gideon",
+          "purah"
+        ],
+        "scene": [
+          {
+            "kind": "camels",
+            "ref": "士 7:12"
+          },
+          {
+            "kind": "men",
+            "ref": "士 7:15"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 25,
+        "title": "三百人吹角破瓶举火把溃敌",
+        "event": "基甸分三百人为三队，三更换更时在营四围吹角破空瓶亮火把呐喊；敌军惊乱自相击杀溃逃，以法莲人扼守渡口杀俄立与西伊伯。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "米甸营至约旦河渡口",
+        "placeRef": "士 7:22",
+        "approx": true,
+        "placeNote": "从摩利冈谷地夜袭溃敌，直追至约旦河渡口（士 7:19–24），承上幕米吉多（ex_megiddo）示意。",
+        "cast": [
+          "gideon"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 7:20"
+          },
+          {
+            "kind": "shofar",
+            "ref": "士 7:18"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "基甸谦言平息以法莲人争吵",
+        "event": "以法莲人质问未召同战，基甸盛赞他们擒杀二首领、拾剩葡萄强过亚比以谢所摘的，以法莲人怒气遂消。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "以法莲渡口一带",
+        "placeRef": "士 8:1",
+        "approx": true,
+        "placeNote": "经文未指明以法莲人与基甸争论的具体地点，承上章追击渡口一带示意。",
+        "cast": [
+          "gideon"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 8:1"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 17,
+        "title": "渡河追二王责打疏割拆毗努伊勒",
+        "event": "基甸三百人疲乏渡河追西巴撒慕拿，疏割与毗努伊勒拒供饼；基甸在加各破敌万五千余军擒二王，回程荆条打疏割长老并拆毗努伊勒楼。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "疏割、毗努伊勒与加各",
+        "placeRef": "士 8:5",
+        "approx": true,
+        "placeNote": "疏割与毗努伊勒位于约旦河东雅博河谷（近玛哈念 ke_mahanaim）。",
+        "cast": [
+          "gideon",
+          "zebah",
+          "zalmunna"
+        ],
+        "scene": [
+          {
+            "kind": "tower",
+            "ref": "士 8:9"
+          },
+          {
+            "kind": "men",
+            "ref": "士 8:16"
+          },
+          {
+            "kind": "thornbush",
+            "ref": "士 8:7"
+          },
+          {
+            "kind": "tent",
+            "ref": "士 8:11"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 21,
+        "title": "基甸手刃西巴与撒慕拿报杀兄仇",
+        "event": "查明二王在他泊山杀害其同母弟兄，长子益帖年幼不敢拔刀，基甸亲手杀了西巴与撒慕拿，夺其骆驼项上月牙圈。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "疏割与外约旦归途",
+        "placeRef": "士 8:15",
+        "approx": true,
+        "placeNote": "在约旦河东外约旦归途处决二王，承上幕玛哈念（ke_mahanaim）示意。",
+        "cast": [
+          "gideon",
+          "zebah",
+          "zalmunna",
+          "jether"
+        ],
+        "scene": [
+          {
+            "kind": "camels",
+            "ref": "士 8:21"
+          }
+        ]
+      },
+      {
+        "from": 22,
+        "to": 35,
+        "title": "辞谢作王却造以弗得设于俄弗拉",
+        "event": "以色列人请基甸祖孙管理，他辞谢称惟有耶和华管理；却征金耳环造以弗得设俄弗拉成网罗；太平四十年死后百姓复拜巴力。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "俄弗拉",
+        "placeRef": "士 8:27",
+        "approx": true,
+        "placeNote": "俄弗拉确址未定，承第 6 章以米吉多（ex_megiddo）就近示意。",
+        "cast": [
+          "gideon"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 8:22"
+          },
+          {
+            "kind": "tomb",
+            "ref": "士 8:32"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "亚比米勒杀七十弟兄在示剑称王",
+        "event": "亚比米勒借示剑母舅与巴力庙银雇匪，在俄弗拉磐石上杀尽七十弟兄（唯幼弟约坦躲藏逃生），示剑人遂在橡树柱旁立他为王。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑与俄弗拉",
+        "placeRef": "士 9:6",
+        "cast": [
+          "abimelech",
+          "jotham"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "士 9:6"
+          },
+          {
+            "kind": "pillar",
+            "ref": "士 9:6"
+          }
+        ]
+      },
+      {
+        "from": 7,
+        "to": 21,
+        "title": "约坦在基利心山讲荆棘为王寓言",
+        "event": "约坦站在基利心山顶向示剑人高呼，以百树请橄榄、无花果、葡萄树不成终由荆棘出火之寓言咒诅忘恩乱党，随即逃往比珥。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "基利心山顶",
+        "placeRef": "士 9:7",
+        "approx": true,
+        "placeNote": "基利心山位于示剑城南侧（ex_shechem_ebal 南坡山顶），约坦站山顶讲寓言（士 9:7–20），设露天台口示意；寓言树木不作实物。",
+        "stage": {
+          "lat": 32.199,
+          "lon": 35.273,
+          "label": "基利心山顶",
+          "clearKm": 4
+        },
+        "cast": [
+          "jotham"
+        ]
+      },
+      {
+        "from": 22,
+        "to": 49,
+        "title": "示剑叛乱与亚比米勒屠城烧楼",
+        "event": "三年后示剑人信靠迦勒反叛，邑宰西布勒密报亚比米勒；他伏兵破示剑杀民撒盐，又砍撒们山树枝纵火烧死示剑楼庙内约千人。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑城与撒们山",
+        "placeRef": "士 9:45",
+        "cast": [
+          "abimelech",
+          "gaal",
+          "zebul"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "士 9:35"
+          },
+          {
+            "kind": "tower",
+            "ref": "士 9:46"
+          },
+          {
+            "kind": "ruins",
+            "ref": "士 9:45"
+          },
+          {
+            "kind": "men",
+            "ref": "士 9:49"
+          },
+          {
+            "kind": "tree",
+            "ref": "士 9:37"
+          }
+        ]
+      },
+      {
+        "from": 50,
+        "to": 57,
+        "title": "攻提备斯楼顶妇人抛磨石毙命",
+        "event": "亚比米勒攻提备斯迫近城中坚固楼纵火，妇人从楼顶抛下上磨石打破他脑骨；他急命侍卫刺死自己，约坦的咒诅全然应验。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "提备斯",
+        "placeRef": "士 9:50",
+        "approx": true,
+        "placeNote": "提备斯（今图巴斯）位于示剑东北山地，地标库未单列，以示剑（ex_shechem_ebal）就近示意。",
+        "cast": [
+          "abimelech"
+        ],
+        "scene": [
+          {
+            "kind": "tower",
+            "ref": "士 9:51"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "陀拉与睚珥前后作士师四十五年",
+        "event": "以萨迦人陀拉在沙密作士师二十三年；继有基列人睚珥作士师二十二年，三十个儿子骑三十匹驴驹掌管三十座城。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "沙密与基列",
+        "placeRef": "士 10:3",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "沙密与加们均未单设地标，睚珥在约旦河东基列地，以玛哈念（ke_mahanaim）示意。",
+        "cast": [
+          "tola",
+          "jair"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "count": 30,
+            "ref": "士 10:4"
+          },
+          {
+            "kind": "city",
+            "count": 30,
+            "ref": "士 10:4"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 18,
+        "title": "亚扪欺压十八年百姓认罪求帅",
+        "event": "以色列拜诸神遭非利士与亚扪欺压十八年，百姓除掉外邦神恳求拯救；亚扪军屯基列，以色列屯米斯巴寻立领袖出战。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "基列与基列米斯巴",
+        "placeRef": "士 10:17",
+        "approx": true,
+        "placeNote": "此米斯巴在约旦河东基列（士 10:17），地标库未单列，以玛哈念（ke_mahanaim）东侧设露天台口示意。",
+        "stage": {
+          "lat": 32.23,
+          "lon": 35.72,
+          "label": "基列米斯巴",
+          "clearKm": 4
+        },
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 10:17"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "基列长老往陀伯请回耶弗他立帅",
+        "event": "大能勇士耶弗他曾被弟兄赶逐居陀伯；亚扪来犯时基列长老请他回任元帅，双方指神起誓，耶弗他在米斯巴将话陈明神前。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "陀伯与基列米斯巴",
+        "placeRef": "士 11:11",
+        "approx": true,
+        "placeNote": "陀伯与基列米斯巴均在约旦河东基列一带，地标库未单列，以玛哈念（ke_mahanaim）东北侧基列山野设露天台口示意。",
+        "stage": {
+          "lat": 32.28,
+          "lon": 35.84,
+          "label": "基列米斯巴",
+          "clearKm": 4
+        },
+        "cast": [
+          "jephthah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 11:11"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 28,
+        "title": "耶弗他遣使与亚扪王申明史实",
+        "event": "耶弗他遣使反驳亚扪索地之说，详述以色列三百年前击败西宏得亚嫩河至雅博河全地从未夺亚扪地，但亚扪王不肯听从。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "基列米斯巴（遣使答辩）",
+        "placeRef": "士 11:22",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "耶弗他在基列米斯巴遣使与亚扪王交涉（士 11:11-12、29），亚嫩河仅为信使口头辩论所提及的历史边界地名。",
+        "cast": [
+          "jephthah"
+        ],
+        "stage": {
+          "lat": 32.28,
+          "lon": 35.84,
+          "label": "基列米斯巴",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 29,
+        "to": 40,
+        "title": "破亚扪二十城与独生女持鼓迎父",
+        "event": "耶弗他许愿若胜必将凯旋时首出家门迎接者献上；他连克亚扪二十城归来，不料独生女持鼓跳舞相迎，哀哭两月后照愿而行。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "亚扪地与基列米斯巴",
+        "placeRef": "士 11:34",
+        "approx": true,
+        "placeNote": "耶弗他经基列旷野出征亚扪后归回基列米斯巴家中（士 11:29–34），以玛哈念（ke_mahanaim）东侧设露天台口示意。",
+        "stage": {
+          "lat": 32.26,
+          "lon": 35.86,
+          "label": "基列米斯巴与旷野",
+          "clearKm": 4
+        },
+        "cast": [
+          "jephthah",
+          "jephthah_daughter"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "士 11:34"
+          },
+          {
+            "kind": "men",
+            "ref": "士 11:32"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "示播列口音辨杀四万二以法莲人",
+        "event": "以法莲人兴兵责耶弗他未召同战并出言侮辱；基列人败之并把守约旦河渡口，令过河者说「示播列」，咬音不真即杀，共杀四万二千。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "约旦河渡口与基列",
+        "placeRef": "士 12:5",
+        "approx": true,
+        "cast": [
+          "jephthah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 12:5"
+          },
+          {
+            "kind": "house",
+            "ref": "士 12:1"
+          }
+        ],
+        "placeNote": "经文记基列人把守约旦河渡口（士 12:5），确址未定，取约旦河中游基列西缘渡口作示意。",
+        "stage": {
+          "lat": 32.15,
+          "lon": 35.56,
+          "label": "约旦河渡口",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 8,
+        "to": 15,
+        "title": "以比赞、以伦、押顿先后作士师",
+        "event": "伯利恒人以比赞作士师七年，西布伦人以伦十年，比拉顿人押顿八年（有四十子三十孙骑七十匹驴驹）。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "伯利恒、亚雅仑与比拉顿",
+        "placeRef": "士 12:8",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "ibzan",
+          "elon",
+          "abdon"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "count": 70,
+            "ref": "士 12:14"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 25,
+        "title": "使者向玛挪亚夫妇预告生参孙",
+        "event": "非利士辖制四十年；耶和华使者两次在琐拉向玛挪亚夫妇显现预告生拿细耳人，从坛上火焰升去；妇人生参孙，在玛哈尼但受圣灵感动。",
+        "placeId": "ex_kiriath_jearim",
+        "placeLabel": "琐拉与玛哈尼但",
+        "placeRef": "士 13:2",
+        "approx": true,
+        "cast": [
+          "manoah",
+          "manoah_wife",
+          "samson"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "士 13:20"
+          },
+          {
+            "kind": "goat",
+            "count": 1,
+            "ref": "士 13:15"
+          }
+        ],
+        "placeNote": "经文记玛挪亚家在琐拉，使者在田间显现（士 13:2、9），取琐拉山坡田野作示意。",
+        "stage": {
+          "lat": 31.78,
+          "lon": 34.99,
+          "label": "琐拉田间",
+          "clearKm": 4
+        }
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "往亭拿求娶徒手撕狮从狮尸取蜜",
+        "event": "参孙在亭拿见非利士女子求父母聘娶；往亭拿葡萄园途中被灵感动徒手撕裂少壮狮子，后再过见蜂在狮尸内酿蜜便取吃。",
+        "placeId": "ex_kiriath_jearim",
+        "placeLabel": "琐拉至亭拿葡萄园",
+        "placeRef": "士 14:5",
+        "approx": true,
+        "cast": [
+          "samson",
+          "manoah",
+          "manoah_wife"
+        ],
+        "scene": [
+          {
+            "kind": "lion",
+            "count": 1,
+            "ref": "士 14:5"
+          },
+          {
+            "kind": "vineyard",
+            "ref": "士 14:5"
+          }
+        ],
+        "placeNote": "经文记参孙下到亭拿葡萄园（士 14:5），取梭烈谷亭拿一带露天台口作示意。",
+        "stage": {
+          "lat": 31.78,
+          "lon": 34.91,
+          "label": "亭拿葡萄园",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 10,
+        "to": 20,
+        "title": "婚筵出谜被泄亚实基伦杀三十人",
+        "event": "参孙在七日婚筵向三十陪伴出谜语；新妇受威胁哭逼得答案泄密，参孙往亚实基伦杀三十人偿衣裳怒归，其妻被另嫁陪伴。",
+        "placeId": "ex_ashdod",
+        "placeLabel": "亭拿与亚实基伦",
+        "placeRef": "士 14:19",
+        "approx": true,
+        "cast": [
+          "samson",
+          "samson_wife",
+          "manoah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 14:11"
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "放三百狐狸烧非利士禾稼橄榄园",
+        "event": "参孙见妻被另嫁，捉三百狐狸成对绑火把烧毁非利士禾稼橄榄园；非利士人烧死妇人父女，参孙大杀敌军后居以坦磐穴。",
+        "placeId": "ke_gath",
+        "placeLabel": "亭拿与以坦磐穴",
+        "placeRef": "士 15:5",
+        "approx": true,
+        "cast": [
+          "samson"
+        ],
+        "scene": [
+          {
+            "kind": "goat",
+            "count": 1,
+            "ref": "士 15:1"
+          },
+          {
+            "kind": "house",
+            "ref": "士 15:1"
+          },
+          {
+            "kind": "wheat",
+            "ref": "士 15:5"
+          },
+          {
+            "kind": "fox",
+            "count": 300,
+            "ref": "士 15:4"
+          },
+          {
+            "kind": "olive",
+            "ref": "士 15:5"
+          }
+        ],
+        "placeNote": "经文记参孙住以坦磐穴并下至利希（士 15:8-9），确址未定，取犹大丘陵西缘作示意。",
+        "stage": {
+          "lat": 31.73,
+          "lon": 35.02,
+          "label": "利希与以坦",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 9,
+        "to": 20,
+        "title": "利希挣脱绑绳以驴腮骨击杀千人",
+        "event": "三千犹大人绑参孙交非利士人；到利希时绑绳如火烧麻脱落，参孙拾未干驴腮骨杀千人，口渴求告神使洼处裂开涌泉，作士师二十年。",
+        "placeId": "ke_gath",
+        "placeLabel": "犹大利希与隐哈歌利泉",
+        "placeRef": "士 15:14",
+        "approx": true,
+        "cast": [
+          "samson"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 15:11"
+          }
+        ],
+        "placeNote": "经文记利希洼处裂开涌水（士 15:19），取犹大丘陵西缘露天台口作示意。",
+        "stage": {
+          "lat": 31.73,
+          "lon": 35.02,
+          "label": "利希洼处",
+          "clearKm": 4
+        }
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "夜拆迦萨城门扛上希伯仑山顶",
+        "event": "参孙入迦萨遭全城终夜埋伏城门；半夜他起来连门扇门框门闩一齐拆下，扛在肩上走上希伯仑前的山顶。",
+        "placeId": "ex_ashdod",
+        "toPlaceId": "gen_hebron",
+        "placeLabel": "迦萨 → 希伯仑前山顶",
+        "placeRef": "士 16:3",
+        "approx": true,
+        "cast": [
+          "samson"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "士 16:3"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 21,
+        "title": "梭烈谷大利拉剃发参孙被剜眼",
+        "event": "非利士首领重金贿赂大利拉；三次欺哄后参孙终吐露拿细耳人剃发秘辛，睡梦中被剃七发绺力气离开，被剜双眼锁入迦萨监推磨。",
+        "placeId": "ex_ashdod",
+        "placeLabel": "梭烈谷与迦萨",
+        "placeRef": "士 16:21",
+        "approx": true,
+        "cast": [
+          "samson",
+          "delilah"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "士 16:9"
+          }
+        ],
+        "placeNote": "经文记大利拉住梭烈谷（士 16:4），取梭烈谷中段作示意。",
+        "stage": {
+          "lat": 31.76,
+          "lon": 34.93,
+          "label": "梭烈谷",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 22,
+        "to": 31,
+        "title": "大衮庙抱柱倾倒与非利士人同死",
+        "event": "头发渐长；非利士首领与三千男女聚大衮庙献祭戏耍参孙，参孙祷告抱住托房两柱尽力屈身拉倒大殿同死，葬在琐拉以实陶间。",
+        "placeId": "ex_ashdod",
+        "placeLabel": "迦萨大衮庙",
+        "placeRef": "士 16:23",
+        "approx": true,
+        "cast": [
+          "samson"
+        ],
+        "scene": [
+          {
+            "kind": "pillar",
+            "count": 2,
+            "ref": "士 16:29"
+          },
+          {
+            "kind": "house",
+            "ref": "士 16:27"
+          },
+          {
+            "kind": "men",
+            "ref": "士 16:27"
+          },
+          {
+            "kind": "tomb",
+            "ref": "士 16:31"
+          }
+        ]
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "米迦私设神堂雇利未人作祭司",
+        "event": "以法莲山地米迦还母银后铸像设神堂造以弗得；伯利恒少年利未人路经此地，米迦年给十银衣食留他作私家祭司，当时以色列无王。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "以法莲山地米迦家",
+        "placeRef": "士 17:1",
+        "approx": true,
+        "cast": [
+          "micah_ephraim",
+          "micah_mother",
+          "jonathan_levite"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "士 17:4"
+          }
+        ],
+        "placeNote": "经文只记以法莲山地米迦之家（士 17:1），确址未定，取以法莲山地中部作示意。",
+        "stage": {
+          "lat": 32.08,
+          "lon": 35.22,
+          "label": "以法莲山地",
+          "clearKm": 4
+        }
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "但支派五探子宿米迦家往窥拉亿",
+        "event": "未得地业的但人派五勇士窥地，宿米迦家请利未祭司求问，随后北上见拉亿居民安居无防，遂返琐拉以实陶呼族人夺取。",
+        "placeId": "ke_dan",
+        "placeLabel": "以法莲山地至拉亿",
+        "placeRef": "士 18:7",
+        "approx": true,
+        "cast": [
+          "jonathan_levite"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "士 18:2"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 31,
+        "title": "六百但人夺像带走祭司攻占拉亿",
+        "event": "六百带兵器但人经米迦家劫去神像以弗得并拉拢利未人约拿单同行，米迦追讨遭胁迫返家；但人杀焚拉亿重修立像并改名为但。",
+        "placeId": "ex_shiloh",
+        "toPlaceId": "ke_dan",
+        "placeLabel": "以法莲山地 → 但（拉亿）",
+        "placeRef": "士 18:29",
+        "approx": true,
+        "cast": [
+          "micah_ephraim",
+          "jonathan_levite"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "士 18:15"
+          },
+          {
+            "kind": "men",
+            "ref": "士 18:16"
+          }
+        ]
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "利未人赴伯利恒接回离去之妾",
+        "event": "以法莲山地利未人的妾回伯利恒父家四月；丈夫带仆人与两驴前去劝回，岳父挽留吃喝五日后于傍晚备驴启程北返。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "犹大伯利恒",
+        "placeRef": "士 19:2",
+        "cast": [
+          "levite_ephraim",
+          "concubine"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "count": 2,
+            "ref": "士 19:3"
+          },
+          {
+            "kind": "house",
+            "ref": "士 19:3"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 21,
+        "title": "过耶布斯抵基比亚老人迎入家",
+        "event": "利未人不住外邦耶布斯城，日落抵便雅悯基比亚街上无人接待；做工回来的以法莲老人迎他们入家，喂驴洗脚吃喝。",
+        "placeId": "ex_ramah",
+        "placeLabel": "便雅悯基比亚",
+        "placeRef": "士 19:14",
+        "approx": true,
+        "cast": [
+          "levite_ephraim",
+          "concubine",
+          "gibeah_old_man"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "士 19:19"
+          },
+          {
+            "kind": "house",
+            "ref": "士 19:21"
+          },
+          {
+            "kind": "market",
+            "ref": "士 19:15"
+          }
+        ]
+      },
+      {
+        "from": 22,
+        "to": 30,
+        "title": "基比亚匪徒凌辱致死切尸传四境",
+        "event": "城中匪徒围屋欲辱利未人，那人将妾推出任他们终夜凌辱至死；晨起驮尸回以法莲家，切成十二块传送以色列四境震动全国。",
+        "placeId": "ex_ramah",
+        "placeLabel": "基比亚至以法莲山地",
+        "placeRef": "士 19:25",
+        "approx": true,
+        "cast": [
+          "levite_ephraim",
+          "concubine",
+          "gibeah_old_man"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "士 19:22"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "士 19:28"
+          }
+        ]
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "众支派聚米斯巴便雅悯护匪拒交",
+        "event": "以色列四十万步兵如同一人聚米斯巴听控诉，决定征讨基比亚；便雅悯人拒交恶徒，反而聚集二万六千七百战士守基比亚。",
+        "placeId": "ex_mizpah",
+        "placeLabel": "米斯巴",
+        "placeRef": "士 20:1",
+        "cast": [
+          "levite_ephraim"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 20:2"
+          },
+          {
+            "kind": "tent",
+            "ref": "士 20:8"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 28,
+        "title": "连败两日死四万上伯特利哭求神",
+        "event": "以色列人连续两日攻基比亚阵亡四万，乃上伯特利在约柜与祭司非尼哈前禁食哭号献祭求问，蒙神应许明日必交付仇敌。",
+        "placeId": "gen_bethel",
+        "placeLabel": "伯特利与基比亚",
+        "placeRef": "士 20:26",
+        "cast": [
+          "phinehas"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 20:26"
+          },
+          {
+            "kind": "ark_covenant",
+            "ref": "士 20:27"
+          }
+        ]
+      },
+      {
+        "from": 29,
+        "to": 48,
+        "title": "设伏火烧基比亚击溃便雅悯军",
+        "event": "第三日以色列人在基比亚外设伏诈败，引敌出城后伏兵入城放火以烟为号，击杀便雅悯二万五千人并焚各城，唯六百人逃往临门磐。",
+        "placeId": "ex_ramah",
+        "placeLabel": "基比亚与临门磐",
+        "placeRef": "士 20:37",
+        "approx": true,
+        "cast": [],
+        "scene": [
+          {
+            "kind": "ruins",
+            "ref": "士 20:40"
+          },
+          {
+            "kind": "men",
+            "ref": "士 20:34"
+          },
+          {
+            "kind": "city",
+            "ref": "士 20:48"
+          }
+        ]
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "伯特利痛哭诛基列雅比留四百女",
+        "event": "百姓在伯特利筑坛哀哭将绝一支派，因曾起誓不嫁女给便雅悯，遂派万人诛灭未赴会的基列雅比，带四百处女回示罗招和余民。",
+        "placeId": "gen_bethel",
+        "toPlaceId": "ex_shiloh",
+        "placeLabel": "伯特利 → 示罗",
+        "placeRef": "士 21:12",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "士 21:4"
+          },
+          {
+            "kind": "men",
+            "ref": "士 21:10"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 25,
+        "title": "示罗葡萄园抢舞女存留便雅悯",
+        "event": "长老指示便雅悯余民在示罗节期葡萄园埋伏，各抢一名出来跳舞的女子为妻不违誓言；众民各归地业，那时以色列无王各人任意而行。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗",
+        "placeRef": "士 21:19",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "士 21:20"
+          },
+          {
+            "kind": "vineyard",
+            "ref": "士 21:20"
+          },
+          {
+            "kind": "city",
+            "ref": "士 21:23"
+          }
+        ]
+      }
+    ]
+  }
+}

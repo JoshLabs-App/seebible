@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 17,
+  "status": "reviewed",
+  "description": "大卫发出公义祈祷，求神垂听不出于诡诈嘴唇的呼吁；他谨守神嘴唇的言语不行强暴之路，恳求神保护他如眼中的瞳人、藏在翅膀荫下，脱离围困窥伺如蹲伏暗处少壮狮子的恶人，深信醒来得见神形像必心满意足。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 17:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 17:3",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 17:1",
+      "verses": "1-15",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "求神如保护瞳人护卫公义",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

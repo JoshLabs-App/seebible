@@ -1,0 +1,182 @@
+{
+ "book": "2sam",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "大卫念及与约拿单的盟约，叫来扫罗家仆人洗巴寻访扫罗后裔，遂派人从罗底巴玛吉家里召来双腿瘸了的米非波设。大卫归还扫罗一切田地与家产，命洗巴及其十五个儿子和二十个仆人耕种供养，使米非波设住在耶路撒冷常与王同席吃饭。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 王宫",
+  "ref": "撒下 9:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 9:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1.8
+   ],
+   "action": "耶路撒冷大卫王宫",
+   "ref": "撒下 9:1",
+   "verses": "1-13",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -1.0
+   ],
+   "action": "王的饭席，米非波设常在此与王同席吃饭",
+   "ref": "撒下 9:7",
+   "verses": "7-13",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.4
+   ],
+   "action": "因约拿单恩待扫罗家，归还田地并使米非波设常与王同席",
+   "ref": "撒下 9:7",
+   "verses": "1-13",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "ziba",
+   "asset": "person.ziba.servant",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.5
+   ],
+   "action": "扫罗家仆人洗巴来见王，受命率众子仆耕种田地供养米非波设",
+   "ref": "撒下 9:2",
+   "verses": "2-12",
+   "registered": true,
+   "label": "洗巴",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      -1.5,
+      0.1
+     ]
+    },
+    {
+     "from": 9,
+     "at": [
+      -1.8,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "royal_messenger",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.8
+   ],
+   "action": "大卫王打发往罗底巴玛吉家里召米非波设的使者",
+   "ref": "撒下 9:5",
+   "verses": "5",
+   "registered": true,
+   "label": "王使者",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      3.4,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mephibosheth",
+   "asset": "person.mephibosheth.lame",
+   "anchor": "center",
+   "at": [
+    3.0,
+    0.3
+   ],
+   "action": "约拿单的儿子米非波设瘸腿前来伏地叩拜，得蒙恩典常与王同席",
+   "ref": "撒下 9:6",
+   "verses": "6-13",
+   "registered": true,
+   "label": "米非波设",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      1.0,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ziba_household",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    1.1
+   ],
+   "action": "洗巴的十五个儿子和二十个仆人，为主人的儿子耕种田地",
+   "ref": "撒下 9:10",
+   "verses": "10-12",
+   "registered": true,
+   "label": "洗巴子仆"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "访得米非波设 · 归还田产施恩",
+   "focus": [
+    "palace",
+    "david",
+    "ziba",
+    "royal_messenger",
+    "mephibosheth"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-13",
+   "title": "命洗巴子仆耕种 · 常与王同席",
+   "focus": [
+    "palace",
+    "dining_table",
+    "david",
+    "mephibosheth",
+    "ziba",
+    "ziba_household"
+   ]
+  }
+ ]
+}

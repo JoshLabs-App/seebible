@@ -1,0 +1,97 @@
+{
+  "book": "1thess",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "提醒主的日子来到像夜间贼一样，人正说平安稳妥时灾祸忽临；信徒既属白昼光明之子就不当沉睡而要警醒谨守，以信爱作护心镜、救恩盼望作头盔彼此劝慰。劝勉敬重劳苦治理的领袖，警戒不守规矩者勉励灰心者，常常喜乐不住祷告凡事谢恩，不消灭圣灵的感动并凡事察验善美；祝福灵与魂与身子蒙保守并嘱把信念给众弟兄听。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致帖撒罗尼迦教会）",
+    "ref": "帖前 5:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "帖前 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "帖前 5:1",
+      "verses": "1-28",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "保罗同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 5:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.5
+      ],
+      "action": "西拉同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 5:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "西拉"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "提摩太同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 5:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "提摩太"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "主的日子如贼作光明之子",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-28",
+      "title": "敬重领袖凡事谢恩嘱宣读",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    }
+  ]
+}

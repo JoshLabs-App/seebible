@@ -1,0 +1,95 @@
+{
+  "book": "eph",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "自述为外邦人作基督被囚的，阐明历代隐藏如今启示的奥秘就是外邦人借福音同为后嗣、同为一体、同蒙应许，神借教会使天上执政掌权者得知他百般智慧。在父面前屈膝祈求按丰盛荣耀借圣灵刚强心里，叫基督因信住心里，与众圣徒一同明白基督测不透的爱；颂赞神能充充足足成就一切超过所求所想。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中（致以弗所教会）",
+    "ref": "弗 3:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "弗 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "rome_house_arrest",
+      "asset": "building.rome_house_arrest",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "罗马监禁寓所（非叙事书信写作现场）",
+      "ref": "弗 3:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "弗 3:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "prison_chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.55
+      ],
+      "action": "保罗为外邦人作基督耶稣被囚的（弗 3:1）",
+      "ref": "弗 3:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "弗 3:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "外邦同为后嗣的福音奥秘",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-21",
+      "title": "屈膝求明白基督长阔高深",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul"
+      ]
+    }
+  ]
+}

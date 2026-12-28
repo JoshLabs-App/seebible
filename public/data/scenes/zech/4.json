@@ -1,0 +1,56 @@
+{
+ "book": "zech",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "撒迦利亚被唤醒见纯金七盏灯台与左右两棵橄榄树，明示所罗巴伯不倚靠势力才能乃倚靠神的灵必立殿根基且完成此工，两树乃站在主旁的两受膏者。（夜间异象章，按规则不将异象景物画成实物，保持先知领受默示的安静背景。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 4:1"
+ },
+ "time": {
+  "zh": "大利乌王二年夜间异象",
+  "ref": "亚 4:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 4:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 4:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "金灯台与两橄榄树异象",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

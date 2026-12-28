@@ -1,0 +1,56 @@
+{
+ "book": "hos",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "劝以色列带言语归向神，不向亚述埃及求救、不拜手造之物；神应许医治背道、甘心爱民并如甘露滋润使之发旺，劝智慧人行在神正直之道上。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 14:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 14:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 14:1",
+   "verses": "1-9",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "呼召归回悔改应许医治如露",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

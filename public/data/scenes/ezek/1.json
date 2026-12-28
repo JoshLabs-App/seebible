@@ -1,0 +1,42 @@
+{
+ "book": "ezek",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "三十年四月初五日，以西结在迦勒底地迦巴鲁河边被掳的人中，天就开了，得见神的异象：狂风大云、四活物与高而可畏的轮子及穹苍之上的宝座荣光，他一看见就俯伏在地。（天上四活物与宝座异象不画成实物，呈现河岸静观场景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边",
+  "ref": "结 1:1"
+ },
+ "time": {
+  "zh": "约雅斤被掳第五年四月初五",
+  "ref": "结 1:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.2
+   ],
+   "action": "祭司布西的儿子以西结在迦巴鲁河边领受神荣耀异象",
+   "ref": "结 1:3",
+   "verses": "1-28",
+   "registered": true,
+   "label": "以西结"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-28",
+   "title": "迦巴鲁河边见四活物与荣耀宝座",
+   "focus": [
+    "ezekiel"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "劝戒替朋友作保当速求脱身如鹿与鸟脱离网罗，勉励懒惰人向夏天聚粮的蚂蚁学习；列举耶和华所恨恶的七样恶事，重申父母诫命是灯是光，怀火炭必烧、近邻舍之妻必受刑罚。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 6:1",
+      "verses": "1-35",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-35",
+      "title": "戒作保懒惰与神所憎七样恶",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

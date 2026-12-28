@@ -1,0 +1,226 @@
+{
+ "book": "2chr",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "神的灵感动俄德的儿子亚撒利雅，他出来迎接亚撒，劝犹大、便雅悯众人顺从耶和华，并要刚强。亚撒听见就壮起胆来，在犹大、便雅悯全地和以法莲山地所夺的各城除掉可憎之物，在耶和华殿的廊前重新修筑耶和华的坛；又招聚犹大、便雅悯与寄居的以法莲人、玛拿西人、西缅人，亚撒十五年三月聚集在耶路撒冷，从掳物中献牛七百、羊七千，立约寻求耶和华，大声欢呼吹号吹角起誓。亚撒贬了祖母玛迦太后的位，因她造了亚舍拉偶像，亚撒砍下偶像捣碎烧在汲沦溪边；又将金银器皿奉到神的殿里。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 15:1"
+ },
+ "time": {
+  "zh": "亚撒十五年三月",
+  "ref": "代下 15:10",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "asa",
+   "asset": "person.asa.king",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.4
+   ],
+   "action": "出去迎接的亚撒，听见预言就壮起胆来",
+   "ref": "代下 15:2",
+   "verses": "1-19",
+   "registered": true,
+   "label": "亚撒"
+  },
+  {
+   "id": "azariah",
+   "asset": "person.azariah_prophet.prime",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "神的灵感动的俄德的儿子亚撒利雅，出来迎接亚撒",
+   "ref": "代下 15:1",
+   "verses": "1-7",
+   "registered": true,
+   "label": "亚撒利雅"
+  },
+  {
+   "id": "judah_men",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.6
+   ],
+   "action": "犹大、便雅悯众人，听亚撒利雅的话",
+   "ref": "代下 15:2",
+   "verses": "2-15",
+   "registered": true,
+   "label": "犹大人"
+  },
+  {
+   "id": "rebuilt_altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    2.0,
+    -0.3
+   ],
+   "action": "亚撒在耶和华殿的廊前重新修筑的耶和华的坛",
+   "ref": "代下 15:8",
+   "verses": "8-15",
+   "registered": true
+  },
+  {
+   "id": "temple_porch",
+   "asset": "building.temple",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.3
+   ],
+   "action": "耶和华的殿，坛筑在殿廊前",
+   "ref": "代下 15:8",
+   "verses": "8-15",
+   "registered": true
+  },
+  {
+   "id": "offering_cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    2.7,
+    0.7
+   ],
+   "action": "从掳物中献给耶和华的牛（以小群代表七百只）",
+   "ref": "代下 15:11",
+   "verses": "11-11",
+   "registered": true,
+   "count": 4
+  },
+  {
+   "id": "offering_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    3.2,
+    1.1
+   ],
+   "action": "从掳物中献给耶和华的羊（以小群代表七千只）",
+   "ref": "代下 15:11",
+   "verses": "11-11",
+   "registered": true,
+   "count": 5
+  },
+  {
+   "id": "covenant_trumpets",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.8
+   ],
+   "action": "众人吹号吹角，向耶和华起誓",
+   "ref": "代下 15:14",
+   "verses": "14-14",
+   "registered": true,
+   "count": 2
+  },
+  {
+   "id": "maacah",
+   "asset": "person.wife.placeholder",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.5
+   ],
+   "action": "被亚撒贬了太后位的祖母玛迦，因她造了亚舍拉偶像",
+   "ref": "代下 15:16",
+   "verses": "16-16",
+   "registered": true,
+   "label": "玛迦"
+  },
+  {
+   "id": "kidron_brook",
+   "asset": "building.brook_kidron",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.5
+   ],
+   "action": "汲沦溪，亚撒把捣碎的偶像烧在溪边",
+   "ref": "代下 15:16",
+   "verses": "16-16",
+   "registered": true
+  },
+  {
+   "id": "burning_fire",
+   "asset": "prop.charcoal_fire",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.4
+   ],
+   "action": "烧偶像的火",
+   "ref": "代下 15:16",
+   "verses": "16-16",
+   "registered": true
+  },
+  {
+   "id": "dedicated_vessels",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.2
+   ],
+   "action": "亚撒与他父亲分别为圣、奉到神殿里的金银和器皿",
+   "ref": "代下 15:18",
+   "verses": "18-19",
+   "registered": true,
+   "count": 3
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "先知亚撒利雅迎接亚撒",
+   "focus": [
+    "asa",
+    "azariah",
+    "judah_men"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-15",
+   "title": "重修坛立约寻求耶和华",
+   "focus": [
+    "asa",
+    "judah_men",
+    "rebuilt_altar",
+    "temple_porch",
+    "offering_cattle",
+    "offering_sheep",
+    "covenant_trumpets"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-19",
+   "title": "贬祖母玛迦砍毁亚舍拉偶像",
+   "focus": [
+    "asa",
+    "maacah",
+    "kidron_brook",
+    "burning_fire",
+    "dedicated_vessels"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

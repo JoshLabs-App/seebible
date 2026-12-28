@@ -1,0 +1,93 @@
+{
+ "book": "jer",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "耶和华命耶利米下到窑匠家里，见窑匠正转轮做器皿，做坏了就用泥另做别的器皿，神借此晓谕以色列家在神手中正像泥在窑匠手中；百姓却图谋用舌头击打耶利米。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷窑匠家里",
+  "ref": "耶 18:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "耶 18:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "potter_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "耶路撒冷窑匠作坊",
+   "ref": "耶 18:2",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "potter_wheel",
+   "asset": "prop.potter_wheel",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -0.3
+   ],
+   "action": "窑匠正在转轮重捏泥器皿的陶轮",
+   "ref": "耶 18:3",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "potter",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.1
+   ],
+   "action": "在轮前重新揉泥作器的窑匠",
+   "ref": "耶 18:3",
+   "verses": "3-6",
+   "registered": true,
+   "label": "窑匠"
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "下到窑匠家观看并向犹大人传神谕",
+   "ref": "耶 18:2",
+   "verses": "1-23",
+   "registered": true,
+   "label": "耶利米"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "下窑匠家观转轮重捏泥器皿",
+   "focus": [
+    "potter_house",
+    "potter_wheel",
+    "potter",
+    "jeremiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-23",
+   "title": "责民忘真神先知遭谋求伸冤",
+   "focus": [
+    "jeremiah"
+   ]
+  }
+ ]
+}

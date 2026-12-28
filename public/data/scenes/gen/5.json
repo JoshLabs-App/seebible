@@ -1,0 +1,116 @@
+{
+ "book": "gen",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "亚当的后代记在下面：亚当活到一百三十岁，生了塞特；亚当共活了九百三十岁就死了。以诺与神同行三百年，神将他取去，他就不在世了。玛土撒拉共活了九百六十九岁就死了。拉麦生了一个儿子，起名叫挪亚。挪亚五百岁生了闪、含、雅弗。",
+ "place": {
+  "id": "gen_antediluvian_wilderness",
+  "zh": "洪水以前 · 地点经文未记",
+  "ref": "创 5:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-5",
+   "id": "adam",
+   "asset": "person.adam.prime",
+   "at": [
+    -2.4,
+    0.5
+   ],
+   "action": "亚当活到一百三十岁，生了塞特，共活九百三十岁就死了",
+   "ref": "创 5:1",
+   "label": "亚当",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-8",
+   "id": "seth",
+   "asset": "person.seth.prime",
+   "at": [
+    -1.0,
+    0.5
+   ],
+   "action": "亚当生的儿子塞特，共活九百一十二岁",
+   "ref": "创 5:3",
+   "label": "塞特",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-23",
+   "id": "enoch",
+   "asset": "person.enoch.prime",
+   "at": [
+    0.2,
+    0.5
+   ],
+   "action": "以诺与神同行三百年",
+   "ref": "创 5:22",
+   "label": "以诺",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-27",
+   "id": "methuselah",
+   "asset": "person.methuselah.elder",
+   "at": [
+    -1.2,
+    0.5
+   ],
+   "action": "玛土撒拉共活了九百六十九岁就死了",
+   "ref": "创 5:27",
+   "label": "玛土撒拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "29-32",
+   "id": "noah",
+   "asset": "person.noah.prime",
+   "at": [
+    1.2,
+    0.5
+   ],
+   "action": "拉麦生的儿子，起名叫挪亚",
+   "ref": "创 5:29",
+   "label": "挪亚",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "亚当的后代",
+   "focus": [
+    "adam",
+    "seth"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-24",
+   "title": "以诺与神同行",
+   "focus": [
+    "enoch"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "25-32",
+   "title": "玛土撒拉到挪亚",
+   "focus": [
+    "methuselah",
+    "noah"
+   ]
+  }
+ ]
+}

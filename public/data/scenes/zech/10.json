@@ -1,0 +1,56 @@
+{
+ "book": "zech",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "劝民春雨时向神求雨莫信家神卜士；神责恶劣牧人并眷顾犹大羊群使如骏马，应许坚固犹大家与约瑟家，领他们从埃及与亚述归回居住。（非叙事复兴与末世神谕章，安静宣讲背景，不将比喻与预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 10:1"
+ },
+ "time": {
+  "zh": "大利乌王年间",
+  "ref": "亚 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 10:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 10:1",
+   "verses": "1-12",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "劝向神求春雨必领犹大约瑟归回",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

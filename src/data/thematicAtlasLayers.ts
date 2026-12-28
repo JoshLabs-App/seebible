@@ -46,7 +46,7 @@ export const CITIES_OF_REFUGE: CityOfRefugeSpec[] = [
     lat: 33.11,
     lon: 35.53,
     bookRef: '书 20:7',
-    summary: '拿弗他利山地之加利利的基低斯，守护约旦河上游谷地与北疆通道。',
+    summary: '拿弗他利山地之加利利的基低斯，守望约旦河上游谷地与北疆通道。',
   },
   {
     id: 'refuge_shechem',
@@ -73,7 +73,7 @@ export const CITIES_OF_REFUGE: CityOfRefugeSpec[] = [
     lat: 31.67,
     lon: 35.89,
     bookRef: '书 20:8',
-    summary: '流便支派在约旦河东旷野高地上的比悉，守护摩押平原与王道南段。',
+    summary: '流便支派在约旦河东旷野高地上的比悉，守望摩押平原与王道南段。',
   },
   {
     id: 'refuge_ramoth_gilead',

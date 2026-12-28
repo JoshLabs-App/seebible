@@ -1,0 +1,292 @@
+{
+ "version": 1,
+ "bookId": "lam",
+ "people": {
+  "jeremiah": {
+   "zh": "耶利米",
+   "figureId": "jeremiah"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "锡安城破独坐哭泣",
+    "event": "哀叹昔日满有人民的城今如寡妇独坐、城门凄凉、百姓迁往外邦，外邦人夺取美物进入圣所，呼吁主观看其苦难。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "哀 1:7",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 1:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 12,
+    "to": 22,
+    "title": "认罪叹息求主伸冤",
+    "event": "向过路之人诉说耶和华降罚之苦，承认主是公义、自己因违背命令与祭司长老绝气而受困，求主照恶待仇敌。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "哀 1:17",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 1:12"
+     }
+    ],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "主怒倾覆圣所与城墙",
+    "event": "哀述主发烈怒使黑云遮蔽锡安，吞灭宫殿保障、拆毁圣所祭坛与城墙，长老与处女皆披麻撒灰静默悲哀。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安",
+    "placeRef": "哀 2:1",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 2:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 11,
+    "to": 22,
+    "title": "城破饥荒哀号向主举手",
+    "event": "描写城中街上孩童发昏绝气、过路人嗤笑摇头，呼唤锡安昼夜流泪举手向主祷告，求主垂看刀剑饥荒惨状。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "哀 2:15",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 2:11"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 21,
+    "title": "苦难幽暗中想起指望",
+    "event": "诉说身受困苦如行黑暗幽暗、被围困并饱用茵陈苦胆，自觉力量衰败无指望，但转念想起一事心里便有指望。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "哀 3:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 3:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 22,
+    "to": 39,
+    "title": "每早晨更新的慈爱与忍耐",
+    "event": "颂赞我们不至消灭全因耶和华诸般慈爱与怜悯不绝、每早晨都是新的，劝人静默等候救恩，因主不甘心使人受苦。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "哀 3:22",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 3:22"
+     }
+    ],
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 40,
+    "to": 66,
+    "title": "考察己行深牢求告伸冤",
+    "event": "呼吁深深考察行为归向神、认罪求告，复因本城毁灭流泪如河并深牢求告主名，求主听见冤屈按公义报应仇敌。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "哀 3:51",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 3:40"
+     }
+    ],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "饥荒惨象与圣所石头倾倒",
+    "event": "痛陈黄金失光、圣所石头倒在市口，锡安贵胄枯干黑如煤炭，妇人饥极煮子为食，列王原不信敌能入耶路撒冷城门。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "哀 4:12",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 4:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 13,
+    "to": 22,
+    "title": "先知祭司流血与受膏者被捉",
+    "event": "指明惨祸因先知祭司在城中流义人血，百姓盼望外邦援助枉然、受膏者在坑中被捉，宣告锡安刑罚受足而以东必喝苦杯。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "哀 4:13",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 4:13"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 22,
+    "title": "祈求主记念并复新日子",
+    "event": "历数产业归外邦、出钱买水买柴、饥荒燥热、锡安山荒凉野狗行其上之辱，仰望永远坐宝座的主使百姓回转并复新日子。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安山",
+    "placeRef": "哀 5:18",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "ruins",
+      "ref": "哀 5:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

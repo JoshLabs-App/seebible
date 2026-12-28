@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 74,
+  "status": "reviewed",
+  "description": "亚萨哀哭仇敌在神向来居住的锡安山圣所中吼叫、竖立旗号并用斧锤打坏雕刻又放火烧毁居所，先知也不再见；求昔日分开海打破大鱼与鳄鱼头、立定白昼黑夜四季疆界的神顾念所立的约，救护受欺压的斑鸠与困苦人。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 74:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 74:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 74:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-23",
+      "title": "哀叹圣所被毁求神记念古约",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "74:16为白昼黑夜并列赞美句，时间改回未明示"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "嘱咐将训诲系在指头、刻在心版；描写从窗户望见无知少年于黄昏黑暗中走近妓女巷口，被多言谄媚与绣花床榻引诱，如同牛往宰杀之地、雀鸟入网罗，不知她家乃是下到死亡之宫。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 7:1",
+      "verses": "1-27",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-27",
+      "title": "慎防淫妇诡计免如牛入死路",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

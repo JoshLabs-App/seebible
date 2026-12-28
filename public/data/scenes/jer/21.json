@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "尼布甲尼撒攻打耶路撒冷时，西底家差巴施户珥与祭司西番雅求问耶和华；耶利米答神必亲自交战并使西底家与城归巴比伦手，惟出去归降迦勒底人必得存活。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "耶 21:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 21:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 21:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 21:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "西底家求问反闻围城降敌生路",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

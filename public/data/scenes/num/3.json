@@ -1,0 +1,115 @@
+{
+ "book": "num",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "耶和华在西奈旷野晓谕摩西将利未支派赐给亚伦作事奉之助，按革顺、哥辖、米拉利三族安营看守帐幕与圣具，并数点利未男丁代替以色列一切头生的。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "民 3:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "利未三族围绕看守的会幕",
+   "ref": "民 3:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "ark_covenant",
+   "asset": "prop.ark_covenant",
+   "at": [
+    2.4,
+    -1
+   ],
+   "action": "哥辖子孙看守的约柜",
+   "ref": "民 3:31",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.1,
+    0.4
+   ],
+   "action": "照命数点利未人与头生男子",
+   "ref": "民 3:14",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "与摩西守在帐幕前东边",
+   "ref": "民 3:38",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "at": [
+    1.3,
+    0.5
+   ],
+   "action": "亚伦子祭司以利亚撒作利未众首领领袖",
+   "ref": "民 3:32",
+   "label": "以利亚撒",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "ithamar",
+   "asset": "person.levite_ephraim.prime",
+   "at": [
+    2.3,
+    0.6
+   ],
+   "action": "亚伦子祭司以他玛供祭司职分（暂用利未人通用像）",
+   "ref": "民 3:4",
+   "label": "以他玛",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-51",
+   "title": "利未人代以色列头生归神",
+   "focus": [
+    "tabernacle",
+    "ark_covenant",
+    "moses",
+    "aaron",
+    "eleazar",
+    "ithamar"
+   ]
+  }
+ ]
+}

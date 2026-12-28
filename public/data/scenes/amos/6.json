@@ -1,0 +1,56 @@
+{
+ "book": "amos",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "斥在锡安和撒玛利亚山安逸无虑、卧象牙床食羊羔饮大碗酒却不为约瑟苦难担忧的权贵，宣告他们必首先被掳，城邑宫殿尽交敌人。（非叙事神谕与异象章，安静宣讲背景，不将异象或比喻画成实物。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "撒玛利亚山",
+  "ref": "摩 6:1"
+ },
+ "time": {
+  "zh": "大地震前二年",
+  "ref": "摩 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "amos",
+   "asset": "person.amos.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "提哥亚牧人先知阿摩司宣讲神谕",
+   "ref": "摩 6:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "阿摩司"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录阿摩司所宣讲默示的书卷",
+   "ref": "摩 6:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "斥锡安撒玛利亚安逸必先被掳",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  }
+ ]
+}

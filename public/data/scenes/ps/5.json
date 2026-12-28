@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "大卫用吹的乐器向神祈祷，早晨向耶和华陈明心意并警醒等候；深知狂傲说谎、流人血弄诡诈之恶人必被定罪，立志凭神丰盛慈爱进入神居所向圣殿下拜，祈求神凭公义引领，用恩惠如盾牌护卫义人。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 5:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 5:3",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 5:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "晨间向圣殿祈祷求引领",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

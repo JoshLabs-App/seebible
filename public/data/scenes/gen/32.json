@@ -1,0 +1,330 @@
+{
+ "book": "gen",
+ "chapter": 32,
+ "status": "reviewed",
+ "description": "雅各仍旧行路，神的使者遇见他，他就给那地方起名玛哈念。他打发人去见哥哥以扫，回来说以扫带着四百人迎着他来；雅各甚惧怕，把人口、羊群、牛群、骆驼分作两队，又向耶和华祷告。他从所有的物中拿礼物送给以扫，每样各分一群，交在仆人手下。当夜他带着两个妻子、两个使女、十一个儿子过了雅博渡口，自己独留；有一个人与他摔跤直到黎明，摸了他的大腿窝，给他改名叫以色列，他就给那地方起名毗努伊勒。日头刚出来，他瘸着腿走过毗努伊勒。",
+ "place": {
+  "id": "penuel_jabbok",
+  "zh": "玛哈念 · 雅博渡口 · 毗努伊勒",
+  "ref": "创 32:22"
+ },
+ "time": {
+  "zh": "夜间摔跤直到黎明",
+  "ref": "创 32:31",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-24",
+   "id": "jacob",
+   "asset": "person.jacob.adult",
+   "at": [
+    -1.0,
+    0.7
+   ],
+   "action": "雅各行路，打发人去见以扫，惧怕祷告，分队、备礼物",
+   "ref": "创 32:1",
+   "label": "雅各",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-6",
+   "id": "messengers",
+   "asset": "person.visitor.placeholder",
+   "at": [
+    1.4,
+    0.9
+   ],
+   "action": "雅各打发先去见以扫的人，回来报信",
+   "ref": "创 32:3",
+   "count": 2,
+   "spread": 0.7,
+   "label": "差人",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      3.3,
+      0.9
+     ]
+    },
+    {
+     "from": 6,
+     "at": [
+      1.4,
+      0.9
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-12",
+   "id": "sheep_company",
+   "asset": "fauna.sheep",
+   "at": [
+    -3.0,
+    -0.2
+   ],
+   "action": "分作两队中的羊群",
+   "ref": "创 32:7",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-12",
+   "id": "cattle_company",
+   "asset": "fauna.calf",
+   "at": [
+    -2.0,
+    -0.7
+   ],
+   "action": "分作两队中的牛群",
+   "ref": "创 32:7",
+   "count": 2,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-12",
+   "id": "camels_company",
+   "asset": "fauna.camel",
+   "at": [
+    2.8,
+    -0.3
+   ],
+   "action": "分作另一队的骆驼",
+   "ref": "创 32:7",
+   "count": 2,
+   "spread": 0.8,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-21",
+   "id": "goats_gift",
+   "asset": "fauna.goat",
+   "at": [
+    -3.2,
+    -0.4
+   ],
+   "action": "送给以扫的母山羊二百只、公山羊二十只",
+   "ref": "创 32:14",
+   "count": 3,
+   "spread": 0.5,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-21",
+   "id": "sheep_gift",
+   "asset": "fauna.sheep",
+   "at": [
+    -1.8,
+    -0.9
+   ],
+   "action": "送给以扫的母绵羊二百只、公绵羊二十只",
+   "ref": "创 32:14",
+   "count": 3,
+   "spread": 0.5,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-21",
+   "id": "camels_gift",
+   "asset": "fauna.camel",
+   "at": [
+    0.0,
+    -0.9
+   ],
+   "action": "送给以扫的奶崽子的母骆驼三十只",
+   "ref": "创 32:15",
+   "count": 2,
+   "spread": 0.8,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-21",
+   "id": "cattle_gift",
+   "asset": "fauna.calf",
+   "at": [
+    1.8,
+    -0.9
+   ],
+   "action": "送给以扫的母牛四十只、公牛十只",
+   "ref": "创 32:15",
+   "count": 2,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-21",
+   "id": "donkeys_gift",
+   "asset": "fauna.donkey",
+   "at": [
+    3.2,
+    -0.4
+   ],
+   "action": "送给以扫的母驴二十匹、驴驹十匹",
+   "ref": "创 32:15",
+   "count": 2,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "16-21",
+   "id": "servants",
+   "asset": "person.nations.placeholder",
+   "at": [
+    1.4,
+    0.9
+   ],
+   "action": "奉雅各命各赶一群在前头过去的仆人",
+   "ref": "创 32:16",
+   "count": 2,
+   "spread": 0.7,
+   "label": "仆人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-23",
+   "id": "leah",
+   "asset": "person.leah.young",
+   "at": [
+    1.2,
+    0.5
+   ],
+   "action": "夜间随雅各过雅博渡口",
+   "ref": "创 32:22",
+   "label": "利亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-23",
+   "id": "rachel",
+   "asset": "person.rachel.young",
+   "at": [
+    2.3,
+    0.5
+   ],
+   "action": "夜间随雅各过雅博渡口",
+   "ref": "创 32:22",
+   "label": "拉结",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-23",
+   "id": "bilhah",
+   "asset": "person.bilhah.maidservant",
+   "at": [
+    1.2,
+    1.6
+   ],
+   "action": "夜间随雅各过雅博渡口",
+   "ref": "创 32:22",
+   "label": "辟拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-23",
+   "id": "zilpah",
+   "asset": "person.zilpah.maidservant",
+   "at": [
+    2.3,
+    1.6
+   ],
+   "action": "夜间随雅各过雅博渡口",
+   "ref": "创 32:22",
+   "label": "悉帕",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-23",
+   "id": "sons",
+   "asset": "person.child.placeholder",
+   "at": [
+    3.3,
+    1.0
+   ],
+   "action": "雅各的十一个儿子",
+   "ref": "创 32:22",
+   "count": 3,
+   "spread": 0.5,
+   "label": "十一子",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-32",
+   "id": "jacob_limp",
+   "asset": "person.jacob_prime_jabbok_limp",
+   "at": [
+    -0.4,
+    0.7
+   ],
+   "action": "独留渡口，与人摔跤到黎明，大腿窝被摸，改名以色列",
+   "ref": "创 32:25",
+   "label": "雅各",
+   "enterFrom": "jacob",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "玛哈念",
+   "focus": [
+    "jacob"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-12",
+   "title": "惧怕与祷告",
+   "focus": [
+    "jacob",
+    "messengers",
+    "sheep_company",
+    "camels_company"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-21",
+   "title": "预备礼物",
+   "focus": [
+    "jacob",
+    "servants",
+    "goats_gift",
+    "camels_gift"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "22-32",
+   "title": "雅博渡口摔跤",
+   "focus": [
+    "jacob",
+    "jacob_limp",
+    "rachel",
+    "leah"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 110,
+  "status": "reviewed",
+  "description": "大卫述说耶和华对我主所发神谕：坐于右边等仇敌作脚凳，从锡安伸出能力的杖；掌权之日圣民以圣洁妆饰为衣甘心献身多如清晨甘露；耶和华又起誓立他按麦基洗德等次永远为祭司，得胜饮路旁河水抬起头来。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 110:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 110:3",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 110:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "按麦基洗德等次作王与祭司",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 128,
+  "status": "reviewed",
+  "description": "上行之诗祝福敬畏耶和华、遵行他道的人必吃劳碌得来的、事情顺利；比喻妻子在内室好像多结果子的葡萄树，儿女围绕桌子好像橄榄栽子，祝愿一生看见耶路撒冷的好处并见儿女的儿女。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "锡安与耶路撒冷",
+    "ref": "诗 128:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 128:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 128:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "敬畏神行他道者全家如橄榄繁茂",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

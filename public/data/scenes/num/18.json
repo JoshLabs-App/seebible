@@ -1,0 +1,85 @@
+{
+ "book": "num",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "耶和华晓谕亚伦和摩西：祭司与利未人当共同看守圣所与坛，以色列人所献十分之一归利未人为业，利未人又当从十分之一中取十分之一作举祭归给祭司亚伦。",
+ "place": {
+  "id": "ex_kadesh",
+  "zh": "旷野会幕",
+  "ref": "民 18:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 18:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-32",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "利未人帮同看守的法柜帐幕",
+   "ref": "民 18:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-32",
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "at": [
+    -2.4,
+    -0.5
+   ],
+   "action": "亚伦子孙专司供职的坛",
+   "ref": "民 18:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-32",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "action": "领受祭司与利未人职分条例",
+   "ref": "民 18:1",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-32",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "领受利未人十分之一举祭条例",
+   "ref": "民 18:25",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-32",
+   "title": "祭司与利未人的职分和供给",
+   "focus": [
+    "tabernacle",
+    "altar_burnt",
+    "aaron",
+    "moses"
+   ]
+  }
+ ]
+}

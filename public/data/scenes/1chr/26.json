@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "记利未人守门的班次：米施利米雅、俄别以东及其子孙、何萨等，按宗族掣签分守各门；又列掌管殿中府库与圣物的利未人，以及办理以色列外事的官长和壮士。按名录章处理，只用一册名录示意。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代上 26:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 26:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "roll_26",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "记守门班次、府库掌管与官长的册",
+   "ref": "代上 26:1",
+   "verses": "1-32",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-32",
+   "title": "守门班次与府库",
+   "focus": [
+    "roll_26"
+   ]
+  }
+ ]
+}

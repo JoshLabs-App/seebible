@@ -1,0 +1,241 @@
+{
+ "book": "1sam",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "亚扪王拿辖围攻基列雅比，勒索剜众人右眼才肯立约；使者到基比亚报信，百姓放声而哭。扫罗正从田间赶牛回来，被神的灵大大感动发怒，将一对牛切块传遍全境号召出战，在比色点兵三十三万，次日晨更分三队突袭亚扪营大胜解围。随后撒母耳领众百姓往吉甲去，在耶和华面前立扫罗为王并献平安祭。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "基比亚 · 基列雅比 · 吉甲",
+  "ref": "撒上 11:4"
+ },
+ "time": {
+  "zh": "晨更突袭至太阳近午",
+  "ref": "撒上 11:11",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "jabesh_tents",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.6
+   ],
+   "action": "对着基列雅比安营的亚扪人营寨",
+   "ref": "撒上 11:1",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "nahash",
+   "asset": "person.nahash.ammonite",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.4
+   ],
+   "action": "围攻基列雅比欲剜众人右眼，晨更被扫罗击溃逃散的亚扪王",
+   "ref": "撒上 11:1",
+   "verses": "1-11",
+   "registered": true,
+   "label": "拿辖",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      3.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jabesh_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.3
+   ],
+   "action": "求宽容七日打发人向全以色列求援的基列雅比长老",
+   "ref": "撒上 11:3",
+   "verses": "1-10",
+   "registered": true,
+   "label": "雅比长老"
+  },
+  {
+   "id": "messengers",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.4
+   ],
+   "action": "急奔基比亚求援并带回解救佳音的雅比使者",
+   "ref": "撒上 11:4",
+   "verses": "3-9",
+   "registered": true,
+   "label": "报信使者",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -1.8,
+      0.2
+     ]
+    },
+    {
+     "from": 9,
+     "at": [
+      0.8,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.2
+   ],
+   "action": "田间赶牛归来闻讯发怒，切牛传召点兵、晨更破敌并在吉甲受立为王",
+   "ref": "撒上 11:6",
+   "verses": "5-15",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -0.6,
+      0
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      1.2,
+      -0.3
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      2.8,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yoke_oxen",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "count": 2,
+   "spread": 0.5,
+   "at": [
+    -2.9,
+    0.5
+   ],
+   "action": "扫罗正从田间赶回的一对牛，切块传送以色列全境",
+   "ref": "撒上 11:5",
+   "verses": "5-7",
+   "registered": true
+  },
+  {
+   "id": "israel_three_companies",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1,
+    0.5
+   ],
+   "action": "在比色数点后分为三队晨更杀入亚扪营的以色列军",
+   "ref": "撒上 11:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      1,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samuel",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.6
+   ],
+   "action": "领众百姓往吉甲去在耶和华面前立国",
+   "ref": "撒上 11:14",
+   "verses": "12-15",
+   "registered": true,
+   "label": "撒母耳"
+  },
+  {
+   "id": "gilgal_altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    3.3,
+    -0.8
+   ],
+   "action": "众百姓在吉甲耶和华面前献平安祭之坛",
+   "ref": "撒上 11:15",
+   "verses": "15",
+   "registered": true
+  },
+  {
+   "id": "gilgal_people",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.5,
+    0.5
+   ],
+   "action": "到吉甲在耶和华面前立扫罗为王、大大欢喜的以色列众",
+   "ref": "撒上 11:15",
+   "verses": "12-15",
+   "registered": true,
+   "label": "吉甲众民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "切牛传召 · 晨更解基列雅比之围",
+   "focus": [
+    "jabesh_tents",
+    "nahash",
+    "jabesh_elders",
+    "messengers",
+    "saul",
+    "yoke_oxen",
+    "israel_three_companies"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-15",
+   "title": "往吉甲立国 · 献平安祭大欢喜",
+   "focus": [
+    "samuel",
+    "saul",
+    "gilgal_altar",
+    "gilgal_people"
+   ]
+  }
+ ]
+}

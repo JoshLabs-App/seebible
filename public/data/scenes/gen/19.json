@@ -1,0 +1,500 @@
+{
+  "book": "gen",
+  "chapter": 19,
+  "status": "reviewed",
+  "description": "那两个天使晚上到了所多玛，罗得坐在城门口迎接他们到屋里，预备筵席；城里的人围住房子，天使使门外的人眼都昏迷。天明天使催逼罗得带妻子和两个女儿出城，拉着手领他们出来，罗得求往小城琐珥去。日头出来时罗得到了琐珥，耶和华将硫磺与火降与所多玛和蛾摩拉，罗得的妻子回头一看就变成盐柱；亚伯拉罕清早起来向那地观看，烟气上腾。罗得怕住在琐珥，同两个女儿上山住在洞里，两个女儿叫父亲喝酒，生了摩押和便亚米。",
+  "place": {
+    "id": "gen_sodom",
+    "zh": "所多玛 · 琐珥",
+    "ref": "创 19:1"
+  },
+  "time": {
+    "zh": "晚上到天明",
+    "ref": "创 19:1",
+    "sun": "dusk"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-3",
+      "id": "gate_1",
+      "asset": "building.gate_city",
+      "at": [
+        -2.8,
+        -0.8
+      ],
+      "action": "所多玛城门口，罗得坐在那里",
+      "ref": "创 19:1",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-11",
+      "id": "lot_1",
+      "asset": "person.lot.young",
+      "at": [
+        -1.8,
+        0.4
+      ],
+      "action": "坐在所多玛城门口，迎接客人到屋里；出来关上门劝众人，被拉进屋去",
+      "ref": "创 19:1",
+      "label": "罗得",
+      "walk": [
+        {
+          "from": 3,
+          "at": [
+            1.0,
+            0.3
+          ]
+        },
+        {
+          "from": 6,
+          "at": [
+            2.6,
+            1.0
+          ]
+        },
+        {
+          "from": 10,
+          "at": [
+            1.8,
+            0.2
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "3-11",
+      "id": "house_1",
+      "asset": "building.house_nomad",
+      "at": [
+        2.4,
+        -0.8
+      ],
+      "action": "罗得的屋子，城里的人围住房子",
+      "ref": "创 19:3",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "3-4",
+      "id": "table_1",
+      "asset": "prop.dining_table",
+      "at": [
+        3.2,
+        0.3
+      ],
+      "action": "罗得为客人预备的筵席和无酵饼",
+      "ref": "创 19:3",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "4-11",
+      "id": "crowd_1",
+      "asset": "person.group_sodomite_crowd",
+      "at": [
+        4.6,
+        1.5
+      ],
+      "action": "所多玛城里各处的人，连老带少，围住房子，要攻破房门",
+      "ref": "创 19:4",
+      "label": "城里人",
+      "scale": 1.2,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-16",
+      "id": "city_2",
+      "asset": "building.akkad_city",
+      "at": [
+        -3.8,
+        -1.2
+      ],
+      "action": "所多玛城，罗得被领出城外",
+      "ref": "创 19:15",
+      "scale": 1.3,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-22",
+      "id": "lot_2",
+      "asset": "person.lot.young",
+      "at": [
+        -1.0,
+        0.5
+      ],
+      "action": "告诉女婿们离开这地方，迟延不走，被拉着手领出城外，求往小城琐珥去",
+      "ref": "创 19:12",
+      "label": "罗得",
+      "enterFrom": "lot_1",
+      "walk": [
+        {
+          "from": 16,
+          "at": [
+            2.0,
+            0.6
+          ]
+        },
+        {
+          "from": 22,
+          "at": [
+            4.2,
+            0.6
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14",
+      "id": "son_a",
+      "asset": "person.nations.placeholder",
+      "at": [
+        -3.2,
+        0.9
+      ],
+      "action": "罗得的女婿，以为他说的是戏言",
+      "ref": "创 19:14",
+      "label": "女婿甲",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14",
+      "id": "son_b",
+      "asset": "person.prophet.placeholder",
+      "at": [
+        -2.2,
+        1.5
+      ],
+      "action": "罗得的女婿，以为他说的是戏言",
+      "ref": "创 19:14",
+      "label": "女婿乙",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-22",
+      "id": "wife_2",
+      "asset": "person.abram_wife",
+      "at": [
+        -2.2,
+        0.9
+      ],
+      "action": "罗得的妻子，被领出城外",
+      "ref": "创 19:15",
+      "label": "罗得妻",
+      "walk": [
+        {
+          "from": 16,
+          "at": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-22",
+      "id": "daughter_a",
+      "asset": "person.dinah.young",
+      "at": [
+        -0.6,
+        1.4
+      ],
+      "action": "罗得在城里的两个女儿之一",
+      "ref": "创 19:15",
+      "label": "大女儿",
+      "walk": [
+        {
+          "from": 16,
+          "at": [
+            3.0,
+            1.2
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-22",
+      "id": "daughter_b",
+      "asset": "person.tamar.young",
+      "at": [
+        0.4,
+        1.8
+      ],
+      "action": "罗得在城里的两个女儿之一",
+      "ref": "创 19:15",
+      "label": "小女儿",
+      "walk": [
+        {
+          "from": 16,
+          "at": [
+            3.8,
+            1.6
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "20-22",
+      "id": "zoar",
+      "asset": "building.hut_ancient",
+      "at": [
+        6.0,
+        -0.6
+      ],
+      "action": "又小又近的小城，因此名叫琐珥",
+      "ref": "创 19:20",
+      "scale": 1.2,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "23-26",
+      "id": "lot_3",
+      "asset": "person.lot.young",
+      "at": [
+        0.4,
+        0.7
+      ],
+      "action": "日头出来时到了琐珥",
+      "ref": "创 19:23",
+      "label": "罗得",
+      "enterFrom": "lot_2",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "23-25",
+      "id": "wife_3",
+      "asset": "person.abram_wife",
+      "at": [
+        -2.0,
+        1.1
+      ],
+      "action": "随罗得一家到琐珥，在后边（26 节回头一看变成盐柱）",
+      "ref": "创 19:23",
+      "label": "罗得妻",
+      "enterFrom": "wife_2",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "26",
+      "id": "pillar_3",
+      "asset": "prop.salt_pillar",
+      "at": [
+        -2.0,
+        1.1
+      ],
+      "action": "罗得的妻子变成的盐柱",
+      "ref": "创 19:26",
+      "scale": 1.1,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "23-26",
+      "id": "daughter_a3",
+      "asset": "person.dinah.young",
+      "at": [
+        1.8,
+        1.0
+      ],
+      "action": "随父亲到琐珥的大女儿",
+      "ref": "创 19:23",
+      "label": "大女儿",
+      "enterFrom": "daughter_a",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "23-26",
+      "id": "daughter_b3",
+      "asset": "person.tamar.young",
+      "at": [
+        2.8,
+        1.4
+      ],
+      "action": "随父亲到琐珥的小女儿",
+      "ref": "创 19:23",
+      "label": "小女儿",
+      "enterFrom": "daughter_b",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "25-26",
+      "id": "ruins_3",
+      "asset": "building.ruins",
+      "at": [
+        -5.0,
+        -1.4
+      ],
+      "action": "被毁灭的平原诸城",
+      "ref": "创 19:25",
+      "scale": 1.4,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-29",
+      "id": "abraham_4",
+      "asset": "person.abraham.prime",
+      "at": [
+        0.0,
+        0.7
+      ],
+      "action": "清早起来，到从前站在耶和华面前的地方，向所多玛和蛾摩拉与平原的全地观看",
+      "ref": "创 19:27",
+      "label": "亚伯拉罕",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "30-38",
+      "id": "lot_5",
+      "asset": "person.lot.young",
+      "at": [
+        -0.6,
+        0.7
+      ],
+      "action": "怕住在琐珥，同两个女儿上去住在山里的洞中，被女儿灌酒",
+      "ref": "创 19:30",
+      "label": "罗得",
+      "enterFrom": "lot_3",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "30-38",
+      "id": "daughter_a5",
+      "asset": "person.dinah.young",
+      "at": [
+        1.6,
+        0.9
+      ],
+      "action": "大女儿，叫父亲喝酒，后来生了摩押",
+      "ref": "创 19:31",
+      "label": "大女儿",
+      "enterFrom": "daughter_a3",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "30-38",
+      "id": "daughter_b5",
+      "asset": "person.tamar.young",
+      "at": [
+        2.8,
+        1.4
+      ],
+      "action": "小女儿，叫父亲喝酒，后来生了便亚米",
+      "ref": "创 19:31",
+      "label": "小女儿",
+      "enterFrom": "daughter_b3",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "30-38",
+      "id": "cave_5",
+      "asset": "building.cave_adullam",
+      "at": [
+        -2.8,
+        -1.0
+      ],
+      "action": "罗得和两个女儿所住的山洞",
+      "ref": "创 19:30",
+      "scale": 1.3,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "32-35",
+      "id": "wineskin_5",
+      "asset": "prop.skin_bottle",
+      "at": [
+        0.4,
+        0.2
+      ],
+      "action": "两个女儿叫父亲喝的酒",
+      "ref": "创 19:32",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "罗得接待客人，众人围屋",
+      "focus": [
+        "lot_1",
+        "gate_1",
+        "house_1",
+        "table_1",
+        "crowd_1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-22",
+      "title": "天明催逼出城",
+      "focus": [
+        "lot_2",
+        "wife_2",
+        "daughter_a",
+        "daughter_b",
+        "son_a",
+        "son_b",
+        "zoar"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "23-26",
+      "title": "到琐珥，妻子变盐柱",
+      "focus": [
+        "lot_3",
+        "wife_3",
+        "pillar_3",
+        "ruins_3",
+        "daughter_a3",
+        "daughter_b3"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "27-29",
+      "title": "亚伯拉罕清早远望",
+      "focus": [
+        "abraham_4"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "30-38",
+      "title": "山洞里的罗得",
+      "focus": [
+        "lot_5",
+        "daughter_a5",
+        "daughter_b5",
+        "cave_5",
+        "wineskin_5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0",
+  "id": "herod_palace",
+  "nameZh": "希律王宫与三塔（希皮克、法萨兹、米利暗尼）",
+  "cityId": "jerusalem",
+  "cardId": "herod_palace",
+  "era": "herod",
+  "decisionRef": "D-395",
+  "notes": "3D 希律王宫的唯一标准（四步法第三批，D-377 顺序末处）。尺寸以约瑟夫《犹太战记》5.4.3 至 5.4.4（5.161 至 183 节）为准：三塔各节高度、王宫外墙高 30 肘、墙上等距设塔、内有两座大厅与柱廊、庭院、林园、水池。警示：这一段原文尚未冻结进 docs/sources-frozen/jerusalem/（现有冻结只含 5.238 至 246 与城墙段），本标准的肘数是按通行译本转写，合并后应补冻结原文再核一遍。古籍没写的尺寸（外墙厚、墙上小塔的高与间距、两座大厅的占地与高、柱廊柱高与柱距、水池与林园数量）在构件里一律标「估」并写理由。王宫整体占地 110×300 米沿用规划 her-palace（约瑟夫没给长宽，亚美尼亚区花园发掘的平台基础只给大致范围）。希律三塔的肘数与 herod_walls.json 的 herod_towers 同源，规划尺寸那边已有门禁，这里再核各节分层。希律之前、之后的时代规划里都没有这几座，只在希律时代出现。",
+  "cubitM": 0.525,
+  "certainty": "主流拟定",
+  "monumentIds": {
+    "palace": "her-palace",
+    "towers": ["her-hippicus", "her-phasael", "her-mariamne"]
+  },
+  "components": [
+    {
+      "id": "palace_wall",
+      "zh": "王宫外墙",
+      "sides": 4,
+      "heightCubits": 30,
+      "thicknessM": 4,
+      "thicknessNote": "估：约瑟夫只说高 30 肘，没给厚；按同时期希律要塞城墙厚 4 至 6 米取下限",
+      "source": "约瑟夫 5.176：王宫四周围以高 30 肘的墙"
+    },
+    {
+      "id": "wall_towers",
+      "zh": "外墙上等距小塔",
+      "spacingM": 50,
+      "widthM": 6,
+      "totalHeightCubits": 40,
+      "spacingNote": "估：原文只说「等距」，没给间距与塔高；间距 50 米是让 300 米长边上约有 5 座、110 米短边上约有 2 座，塔比墙高 10 肘（与同书城墙塔高出墙 20 肘的做法相比取小，因为这是宫墙不是城墙）",
+      "source": "约瑟夫 5.176：墙上有塔，彼此距离相等；间距与塔高为估"
+    },
+    {
+      "id": "great_halls",
+      "zh": "两座大厅（凯撒厅与阿格里帕厅）",
+      "count": 2,
+      "names": ["凯撒厅", "阿格里帕厅"],
+      "widthRatio": 0.6,
+      "depthM": 55,
+      "heightCubits": 25,
+      "sizeNote": "估：约瑟夫只写两座建筑最大、以奥古斯都与阿格里帕命名，没给尺寸；宽取院宽 0.6，进深 55 米，高 25 肘（低于外墙，院外看不到大厅屋面）",
+      "source": "约瑟夫 5.178：宫内两座最大的建筑，以凯撒和阿格里帕命名（命名另见《战记》1.402，未冻结）；尺寸为估"
+    },
+    {
+      "id": "colonnades",
+      "zh": "院内柱廊（柱式各不相同）",
+      "rows": 2,
+      "columnSpacingM": 5,
+      "columnHeightCubits": 15,
+      "columnNote": "估：约瑟夫只写柱廊各用不同柱式，没给柱高与柱距；两排贴长边内壁，柱高 15 肘，柱距 5 米",
+      "source": "约瑟夫 5.181：多道柱廊，柱子各有不同式样"
+    },
+    {
+      "id": "ponds",
+      "zh": "院内水池",
+      "count": 2,
+      "sizeM": [20, 12],
+      "countNote": "估：约瑟夫写有许多水池和水渠，池边铜像喷水；两个只是代表，尺寸为估",
+      "source": "约瑟夫 5.181 至 182：水池与水渠，铜像口出水"
+    },
+    {
+      "id": "groves",
+      "zh": "林园（长廊小径间的树丛）",
+      "count": 6,
+      "sizeM": [10, 10, 5],
+      "countNote": "估：约瑟夫写草地、林园与长长的林荫路；六块深色树丛是代表，高 5 米为估",
+      "source": "约瑟夫 5.181：草木、林荫路，水渠浇灌"
+    },
+    {
+      "id": "hippicus_tower",
+      "zh": "希皮克塔",
+      "monumentId": "her-hippicus",
+      "sizeCubits": 25,
+      "sections": [
+        { "id": "solid_base", "zh": "实心塔基", "heightCubits": 30, "widthRatio": 1 },
+        { "id": "cistern", "zh": "蓄水池层（外观同塔身）", "heightCubits": 20, "widthRatio": 1 },
+        { "id": "house", "zh": "两层居室", "heightCubits": 25, "widthRatio": 0.88, "widthNote": "估：原文只说上面是居室，没给收分" },
+        { "id": "battlement_turrets", "zh": "垛墙 2 肘与角楼 3 肘", "heightCubits": 5, "widthRatio": 1 }
+      ],
+      "totalHeightCubits": 80,
+      "source": "约瑟夫 5.4.3（5.161 至 164）：25 肘见方、实心 30 肘，其上蓄水池深 20 肘，再上两层居室 25 肘，垛墙 2 肘、角楼 3 肘，通高 80 肘"
+    },
+    {
+      "id": "phasael_tower",
+      "zh": "法萨兹塔（今大卫塔底座）",
+      "monumentId": "her-phasael",
+      "sizeCubits": 40,
+      "sections": [
+        { "id": "solid_base", "zh": "实心塔基", "heightCubits": 40, "widthRatio": 1 },
+        { "id": "cloister", "zh": "塔基上的回廊（有垛墙）", "heightCubits": 10, "widthRatio": 0.92, "widthNote": "估：原文写回廊在实心基上，没给收分" },
+        { "id": "inner_tower", "zh": "回廊中央的内塔（王室居室与浴室）", "heightCubits": 40, "widthRatio": 0.5, "widthNote": "估：高度是通高 90 肘减去基 40 与回廊 10 所得，宽取塔基 0.5" }
+      ],
+      "totalHeightCubits": 90,
+      "source": "约瑟夫 5.4.3（5.166 至 169）：40 肘见方、实心 40 肘，其上高 10 肘的回廊，回廊中央再起一座塔，内有王室居室与浴室，通高 90 肘；内塔高按差额推出"
+    },
+    {
+      "id": "mariamne_tower",
+      "zh": "米利暗尼塔",
+      "monumentId": "her-mariamne",
+      "sizeCubits": 20,
+      "sections": [
+        { "id": "solid_base", "zh": "实心塔基", "heightCubits": 20, "widthRatio": 1 },
+        { "id": "upper_house", "zh": "上层居室（比他塔更华丽）", "heightCubits": 30, "widthRatio": 0.9, "widthNote": "估：高度是通高 50 肘减实心 20 肘所得，收分为估" }
+      ],
+      "totalHeightCubits": 50,
+      "source": "约瑟夫 5.4.3（5.170 至 175）：20 肘见方、实心 20 肘，其上居室，通高 50 肘；上层高按差额推出"
+    }
+  ],
+  "colorRef": {
+    "spec": "herod_temple",
+    "key": "limestone",
+    "note": "三塔白石（约瑟夫 5.174：石料巨大、色白如大理石）与王宫墙同一张按参考照片取色的凿石贴图；颜色只在 herod_temple.json 记一份，不另取色"
+  },
+  "referencePhotos": [],
+  "noPhotoReason": "仓库现有参考照片里没有王宫或三塔的特写：以色列博物馆 1:50 模型的整体照片（herod_temple_platform_and_stoa-1/2）里王宫在远景，看不清外墙与塔分层；大卫塔遗址的现存底座照片还没入库，本环境连不上维基也不新找。因此本标准只按约瑟夫尺寸，外观细节（垛口、窗）不作比对，只比体量与颜色。后续补到现场照片后，把路径加进 referencePhotos 再重跑对拍。",
+  "cameras": [
+    {
+      "id": "towers_from_west",
+      "zh": "从西面看三塔与宫墙（今雅法门一带）",
+      "lat": 31.7766,
+      "lon": 35.2293,
+      "zoom": 17.8,
+      "pitch": 58,
+      "bearing": 80,
+      "book": "john",
+      "chapter": 19
+    },
+    {
+      "id": "palace_from_south",
+      "zh": "从南面看王宫全院（两座大厅与林园）",
+      "lat": 31.7754,
+      "lon": 35.2285,
+      "zoom": 17.5,
+      "pitch": 60,
+      "bearing": 5,
+      "book": "john",
+      "chapter": 19
+    }
+  ]
+}

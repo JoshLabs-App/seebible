@@ -1,0 +1,107 @@
+{
+ "book": "dan",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "尼布甲尼撒王晓谕万民述说大树被伐七期之梦，但以理在王宫为王解梦并劝王施行公义怜悯穷人；十二个月后王游行巴比伦王宫顶夸耀己功，立时应验被赶离开世人吃草如牛，七期满后举目望天恢复聪明称颂至高者。（梦中大树与鹰毛比喻不画为实物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦王宫与郊野",
+  "ref": "但 4:29"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "但 4:29",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -2.4
+   ],
+   "action": "尼布甲尼撒游行夸耀的大巴比伦王宫",
+   "ref": "但 4:29",
+   "verses": "1-37",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "nebuchadnezzar",
+   "asset": "person.nebuchadnezzar.king",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.1
+   ],
+   "action": "述梦听解、夸耀后被赶往野地，七期满复国颂神",
+   "ref": "但 4:1",
+   "verses": "1-37",
+   "registered": true,
+   "label": "巴比伦王",
+   "walk": [
+    {
+     "from": 33,
+     "at": [
+      2.4,
+      0.8
+     ]
+    },
+    {
+     "from": 36,
+     "at": [
+      -0.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daniel",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "但以理为王解大树之梦并劝王断罪行义",
+   "ref": "但 4:8",
+   "verses": "8-27",
+   "registered": true,
+   "label": "但以理"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-18",
+   "title": "王述大树被伐七期之梦",
+   "focus": [
+    "palace",
+    "nebuchadnezzar",
+    "daniel"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "19-27",
+   "title": "但以理解梦劝王施行公义",
+   "focus": [
+    "palace",
+    "nebuchadnezzar",
+    "daniel"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "28-37",
+   "title": "王夸大巴比伦失位七期满复国",
+   "focus": [
+    "palace",
+    "nebuchadnezzar"
+   ]
+  }
+ ]
+}

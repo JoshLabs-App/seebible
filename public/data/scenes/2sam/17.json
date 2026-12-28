@@ -1,0 +1,384 @@
+{
+ "book": "2sam",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "亚希多弗献策今夜率一万二千人单杀大卫，户筛劝聚全军缓攻，众人遂采纳户筛之谋。户筛急托撒督与亚比亚他报信；亚希玛斯与约拿单在巴户琳院中井内躲过追兵，脱身报知大卫连夜全军渡过约旦河。亚希多弗见计不从备驴归回本城。大卫抵达玛哈念，押沙龙亦立亚玛撒渡河营于基列；朔比、玛吉和巴西莱备粮饷器皿绵羊供给大卫军民。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 巴户琳 · 玛哈念",
+  "ref": "撒下 17:1"
+ },
+ "time": {
+  "zh": "夜间至天亮",
+  "ref": "撒下 17:22",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "absalom",
+   "asset": "person.absalom.prince",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.6
+   ],
+   "action": "与长老听亚希多弗和户筛献策，后渡河领亚玛撒安营基列",
+   "ref": "撒下 17:5",
+   "verses": "1-26",
+   "registered": true,
+   "label": "押沙龙",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      3.1,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahithophel",
+   "asset": "person.ahithophel.elder",
+   "anchor": "center",
+   "at": [
+    -3.1,
+    -0.1
+   ],
+   "action": "献急袭之策未获采纳，备驴归回本城",
+   "ref": "撒下 17:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "亚希多弗",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      -3.6,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahithophel_donkey",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    -3.9,
+    1.1
+   ],
+   "action": "亚希多弗备上归回本城所骑的驴",
+   "ref": "撒下 17:23",
+   "verses": "23",
+   "registered": true
+  },
+  {
+   "id": "hushai",
+   "asset": "person.hushai.adviser",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    -0.1
+   ],
+   "action": "陈辞破亚希多弗之谋，随即托二祭司急报大卫",
+   "ref": "撒下 17:7",
+   "verses": "5-16",
+   "registered": true,
+   "label": "户筛"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.6
+   ],
+   "action": "在耶路撒冷听计议事的以色列长老",
+   "ref": "撒下 17:4",
+   "verses": "4-14",
+   "registered": true,
+   "label": "众长老"
+  },
+  {
+   "id": "zadok",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.6
+   ],
+   "action": "受户筛托急遣二子往报大卫",
+   "ref": "撒下 17:15",
+   "verses": "15-17",
+   "registered": true,
+   "label": "撒督"
+  },
+  {
+   "id": "abiathar",
+   "asset": "person.abiathar.young",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.9
+   ],
+   "action": "与撒督同受户筛所托传递消息",
+   "ref": "撒下 17:15",
+   "verses": "15-17",
+   "registered": true,
+   "label": "亚比亚他"
+  },
+  {
+   "id": "ahimaaz",
+   "asset": "person.ahimaaz.runner",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.3
+   ],
+   "action": "与约拿单藏于巴户琳井中躲过追兵，脱身奔报大卫",
+   "ref": "撒下 17:18",
+   "verses": "17-21",
+   "registered": true,
+   "label": "亚希玛斯",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      1.3,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonathan_priest",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.2
+   ],
+   "action": "亚比亚他之子，同亚希玛斯藏井并前往报信",
+   "ref": "撒下 17:18",
+   "verses": "17-21",
+   "registered": true,
+   "label": "约拿单",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      1.7,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bahurim_well",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -1.2
+   ],
+   "action": "巴户琳某人院中二使藏身的水井",
+   "ref": "撒下 17:18",
+   "verses": "18-21",
+   "registered": true
+  },
+  {
+   "id": "bahurim_woman",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -1
+   ],
+   "action": "用盖盖上井口并在上头铺碎麦，掩护二使脱险",
+   "ref": "撒下 17:19",
+   "verses": "19-20",
+   "registered": true,
+   "label": "井旁妇人"
+  },
+  {
+   "id": "absalom_pursuers",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.4
+   ],
+   "action": "到巴户琳追寻亚希玛斯和约拿单的押沙龙仆人",
+   "ref": "撒下 17:20",
+   "verses": "20",
+   "registered": true,
+   "label": "追兵仆人"
+  },
+  {
+   "id": "jordan_bank",
+   "asset": "building.jordan_river_bank",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.7
+   ],
+   "action": "大卫和跟随之人连夜渡过的约旦河渡口",
+   "ref": "撒下 17:22",
+   "verses": "22-24",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.6
+   ],
+   "action": "接报后连夜率众渡过约旦河抵达玛哈念",
+   "ref": "撒下 17:22",
+   "verses": "21-29",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      2.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amasa",
+   "asset": "person.amasa",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -0.4
+   ],
+   "action": "被押沙龙立作元帅率军安营在基列地",
+   "ref": "撒下 17:25",
+   "verses": "25-26",
+   "registered": true,
+   "label": "亚玛撒"
+  },
+  {
+   "id": "barzillai",
+   "asset": "person.barzillai.aged",
+   "anchor": "center",
+   "at": [
+    2.7,
+    0.7
+   ],
+   "action": "基列的罗基琳人巴西莱带着粮饷到玛哈念供给大卫",
+   "ref": "撒下 17:27",
+   "verses": "27-29",
+   "registered": true,
+   "label": "巴西莱"
+  },
+  {
+   "id": "shobi_machir",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.8
+   ],
+   "action": "同巴西莱带来器皿、谷豆与绵羊的朔比与玛吉",
+   "ref": "撒下 17:27",
+   "verses": "27-29",
+   "registered": true,
+   "label": "朔比玛吉"
+  },
+  {
+   "id": "provision_grain",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    2.1,
+    1.3
+   ],
+   "action": "小麦、大麦、麦面、炒谷、豆子等军粮供给",
+   "ref": "撒下 17:28",
+   "verses": "28",
+   "registered": true
+  },
+  {
+   "id": "provision_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "count": 6,
+   "at": [
+    2.9,
+    1.5
+   ],
+   "action": "送来供给大卫和跟随之人吃的绵羊",
+   "ref": "撒下 17:29",
+   "verses": "29",
+   "registered": true
+  },
+  {
+   "id": "tomb_ahithophel",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    -3.8,
+    -1.4
+   ],
+   "action": "亚希多弗葬在他父亲的坟墓里",
+   "ref": "撒下 17:23",
+   "verses": "23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "户筛巧破亚希多弗急袭之计",
+   "focus": [
+    "absalom",
+    "ahithophel",
+    "hushai",
+    "elders"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-23",
+   "title": "二使藏井报信大卫渡约旦河",
+   "focus": [
+    "zadok",
+    "abiathar",
+    "bahurim_well",
+    "bahurim_woman",
+    "ahimaaz",
+    "jonathan_priest",
+    "absalom_pursuers",
+    "jordan_bank",
+    "david",
+    "ahithophel",
+    "ahithophel_donkey",
+    "tomb_ahithophel"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "24-29",
+   "title": "大卫抵玛哈念巴西莱等供粮",
+   "focus": [
+    "david",
+    "absalom",
+    "amasa",
+    "barzillai",
+    "shobi_machir",
+    "provision_grain",
+    "provision_sheep"
+   ]
+  }
+ ]
+}

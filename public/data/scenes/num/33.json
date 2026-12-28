@@ -1,0 +1,70 @@
+{
+ "book": "num",
+ "chapter": 33,
+ "status": "reviewed",
+ "description": "摩西遵耶和华吩咐将以色列人从兰塞起行至摩押平原的四十二站路程逐一记录下来；耶和华又在摩押平原晓谕摩西，叮嘱百姓过约旦河后务要赶出当地居民、毁灭偶像丘坛并按拈阄分地。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "民 33:50"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 33:50",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-56",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3,
+    -1.5
+   ],
+   "action": "约旦河边从伯耶西末到亚伯什亭的以色列营地",
+   "ref": "民 33:49",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-56",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.3,
+    0.3
+   ],
+   "action": "遵命记下旷野四十二站路程并领受进地嘱咐",
+   "ref": "民 33:2",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-56",
+   "id": "itinerary_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "at": [
+    1.3,
+    0.1
+   ],
+   "action": "摩西遵耶和华吩咐写下的站口路程记录",
+   "ref": "民 33:2",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-56",
+   "title": "重述出埃及至摩押四十二站路程",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "itinerary_scroll"
+   ]
+  }
+ ]
+}

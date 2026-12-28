@@ -1,0 +1,305 @@
+{
+ "book": "judg",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "迦南王耶宾有九百辆铁车欺压以色列二十年。女先知士师底波拉在棕树下召巴拉聚一万人上他泊山；巴拉下山冲入基顺河大败西西拉全军。西西拉下车步行逃入基尼人希百之妻雅亿的帐棚，喝奶沉睡后被雅亿用锤子把帐棚橛子钉入鬓边毙命；巴拉追至，耶宾从此被灭。",
+ "place": {
+  "id": "ex_megiddo",
+  "zh": "棕树下 · 他泊山 · 基顺河 · 撒拿音",
+  "ref": "士 4:13"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 4:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "deborah_palm",
+   "asset": "person.deborah.prime",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "在拉玛与伯特利间棕树下审断，召巴拉并同往基低斯",
+   "ref": "士 4:4",
+   "verses": "4-10",
+   "registered": true,
+   "label": "底波拉"
+  },
+  {
+   "id": "palm",
+   "asset": "flora.palm_branch",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.2
+   ],
+   "action": "底波拉坐于其下的棕树",
+   "ref": "士 4:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "barak_gather",
+   "asset": "person.barak.prime",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.1
+   ],
+   "action": "往基低斯招聚一万拿弗他利和西布伦人",
+   "ref": "士 4:6",
+   "verses": "6-10",
+   "registered": true,
+   "label": "巴拉",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      0,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_gather",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "action": "拿弗他利与西布伦一万壮士",
+   "ref": "士 4:10",
+   "verses": "10",
+   "registered": true,
+   "label": "以色列兵"
+  },
+  {
+   "id": "deborah_tabor",
+   "asset": "person.deborah.prime",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.6
+   ],
+   "action": "催促巴拉起身下他泊山击杀西西拉",
+   "ref": "士 4:14",
+   "verses": "11-16",
+   "registered": true,
+   "label": "底波拉",
+   "enterFrom": "deborah_palm"
+  },
+  {
+   "id": "barak_battle",
+   "asset": "person.barak.prime",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    -0.4
+   ],
+   "action": "率万人冲下他泊山追赶敌军直到夏罗设",
+   "ref": "士 4:14",
+   "verses": "12-16",
+   "registered": true,
+   "label": "巴拉",
+   "enterFrom": "barak_gather",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      0.3,
+      0.3
+     ]
+    },
+    {
+     "from": 16,
+     "at": [
+      1.8,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_charge",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1,
+    0.4
+   ],
+   "action": "跟随巴拉下了他泊山追杀全军",
+   "ref": "士 4:14",
+   "verses": "14-16",
+   "registered": true,
+   "label": "万人军兵",
+   "enterFrom": "israel_gather",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      0.9,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sisera_battle",
+   "asset": "person.sisera.prime",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -0.2
+   ],
+   "action": "聚九百铁车至基顺河，溃乱后下车步行逃跑",
+   "ref": "士 4:13",
+   "verses": "12-16",
+   "registered": true,
+   "label": "西西拉",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      2.8,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iron_chariots",
+   "asset": "prop.canaan_iron_chariot",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1
+   ],
+   "count": 6,
+   "action": "耶宾王的九百辆铁车（摆列代表）",
+   "ref": "士 4:13",
+   "verses": "13-16",
+   "registered": true
+  },
+  {
+   "id": "tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -1.6
+   ],
+   "action": "基尼人希百之妻雅亿的帐棚",
+   "ref": "士 4:17",
+   "verses": "17-22",
+   "registered": true
+  },
+  {
+   "id": "jael",
+   "asset": "person.jael.prime",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.4
+   ],
+   "action": "迎入西西拉给奶子喝，用锤子将帐棚橛子钉入鬓边",
+   "ref": "士 4:17",
+   "verses": "17-22",
+   "registered": true,
+   "label": "雅亿"
+  },
+  {
+   "id": "sisera_tent",
+   "asset": "person.sisera.prime",
+   "anchor": "center",
+   "at": [
+    1,
+    -0.3
+   ],
+   "action": "步行逃入雅亿帐棚，疲乏沉睡被橛钉死",
+   "ref": "士 4:17",
+   "verses": "17-22",
+   "registered": true,
+   "label": "西西拉",
+   "enterFrom": "sisera_battle"
+  },
+  {
+   "id": "milk_skin",
+   "asset": "prop.skin_bottle",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.2
+   ],
+   "action": "雅亿打开盛奶子的皮袋",
+   "ref": "士 4:19",
+   "verses": "19",
+   "registered": true
+  },
+  {
+   "id": "barak_arrive",
+   "asset": "person.barak.prime",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.4
+   ],
+   "action": "追赶西西拉到雅亿帐棚，见他已经死了",
+   "ref": "士 4:22",
+   "verses": "22-24",
+   "registered": true,
+   "label": "巴拉",
+   "enterFrom": "barak_battle",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      -0.9,
+      0.1
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "底波拉召巴拉往基低斯聚兵",
+   "focus": [
+    "deborah_palm",
+    "palm",
+    "barak_gather",
+    "israel_gather"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-16",
+   "title": "巴拉下他泊山基顺河大败西西拉",
+   "focus": [
+    "deborah_tabor",
+    "barak_battle",
+    "israel_charge",
+    "sisera_battle",
+    "iron_chariots"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-24",
+   "title": "西西拉逃入雅亿帐棚被橛钉毙",
+   "focus": [
+    "tent",
+    "jael",
+    "sisera_tent",
+    "milk_skin",
+    "barak_arrive"
+   ]
+  }
+ ]
+}

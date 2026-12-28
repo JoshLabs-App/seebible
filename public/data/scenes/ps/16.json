@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 16,
+  "status": "reviewed",
+  "description": "大卫的金诗。大卫投靠耶和华，宣告好处不在神以外，喜悦世上圣民而不献别神浇奠之血；称颂耶和华为他的产业与杯中之分，用绳量给他的地界坐落佳美之处，深信神必不将他的灵魂撇在阴间，面前有满足的喜乐。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 16:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 16:7",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 16:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "产业坐落佳美之处",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

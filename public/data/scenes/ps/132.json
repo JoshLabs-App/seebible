@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 132,
+  "status": "reviewed",
+  "description": "上行之诗求神记念大卫所受苦难与向雅各的大能者所起之誓：不容眼睡觉誓为神找居所，在以法他听说、于基列耶琳寻见约柜；复述神拣选锡安为永远居所、赐食物、使祭司披上救恩、为大卫预备明灯并使冠冕发光。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "锡安圣所",
+    "ref": "诗 132:13"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 132:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 132:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "记念大卫苦难誓为约柜找居所",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

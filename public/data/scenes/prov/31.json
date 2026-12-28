@@ -1,0 +1,75 @@
+{
+  "book": "prov",
+  "chapter": 31,
+  "status": "reviewed",
+  "description": "利慕伊勒王述说母亲教训：君王不可耽迷妇女与浓酒免忘律例，当开口为哑巴、孤独及困苦人按公义伸冤；后半颂赞才德妇人殷勤寻羊绒与麻、栽种葡萄园、夜间点灯纺线并周济穷乏，丈夫在城门口受敬重，唯敬畏耶和华的妇女必得称赞。",
+  "place": {
+    "id": "prov_unspecified",
+    "zh": "利慕伊勒王宫廷（地名不详）",
+    "ref": "箴 31:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 31:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "lemuel",
+      "asset": "person.lemuel.king",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.4
+      ],
+      "action": "利慕伊勒王领受母亲教训",
+      "ref": "箴 31:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "利慕伊勒"
+    },
+    {
+      "id": "lemuel_mother",
+      "asset": "person.lemuel_mother.elder",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.4
+      ],
+      "action": "教训利慕伊勒王公义治国并颂才德妇人",
+      "ref": "箴 31:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "王母"
+    },
+    {
+      "id": "throne",
+      "asset": "prop.throne_royal",
+      "anchor": "back-left",
+      "at": [
+        -1,
+        -1.5
+      ],
+      "action": "利慕伊勒王宝座",
+      "ref": "箴 31:1",
+      "verses": "1-9",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-31",
+      "title": "利慕伊勒王母训并颂才德妇",
+      "focus": [
+        "lemuel",
+        "lemuel_mother",
+        "throne"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

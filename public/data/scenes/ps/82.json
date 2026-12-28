@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 82,
+  "status": "reviewed",
+  "description": "亚萨记述神站在有权力者的会中行审判，斥责审判官偏徇恶人情面、不顾贫寒孤儿与困苦穷乏人，在黑暗中摇动地的根基；宣告不义的掌权者必如世人死去仆倒，祈求神起来审判万邦。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 82:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 82:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 82:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "神在诸审判者会中斥偏徇",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

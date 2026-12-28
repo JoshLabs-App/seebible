@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 65,
+ "status": "reviewed",
+ "description": "主声明向未寻问之外邦显现却整天招呼悖逆拜园墓食猪之民；因仆人故不尽灭而存留选民承受沙仑亚割谷，严分饥渴蒙羞的悖逆者与欢呼蒙福的仆人。；宣告神造新天新地使前事不再记念，唯因耶路撒冷与百姓欢喜；城中绝无夭折哀哭、人享寿建屋吃果不徒劳，未求已应允，圣山遍处豺狼羊羔同食。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 65:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 65:1",
+   "verses": "1-25",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 65:1",
+   "verses": "1-25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "未求问者遇神与别仆人",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-25",
+   "title": "造新天新地耶路撒冷永乐无哭泣",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

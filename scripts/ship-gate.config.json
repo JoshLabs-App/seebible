@@ -1,0 +1,119 @@
+{
+  "_说明": "上线门禁（速度 + 溢出）标准，规范见 docs/SHIP-GATE.md。limit=硬上限，超了拦下部署；target=目标值，只提示差距。每项必须带 ref（DECISIONS.md 的 D 号）；放宽 limit 只能由 JOSHUA 批准后改这里并在 DECISIONS 写原话，AI 不得自行放宽；收紧不用问。基线 2026-12-08 本机 Mac + 模拟普通4G 实测中位数，limit≈基线+15%；2026-12-09 修复后电脑全项、手机出画/请求/总下载按实测 +30% 收紧（棘轮）。",
+  "runs": 3,
+  "network": {
+    "name": "普通4G",
+    "downloadKbps": 9000,
+    "uploadKbps": 1500,
+    "latencyMs": 60
+  },
+  "profiles": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "cpuSlowdown": 1
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "cpuSlowdown": 4,
+      "isMobile": true,
+      "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+    }
+  },
+  "pages": [
+    {
+      "name": "首页",
+      "path": "/",
+      "livePath": "/web/"
+    },
+    {
+      "name": "章节·迦百农",
+      "path": "/capernaum"
+    }
+  ],
+  "limits": {
+    "desktop": {
+      "fcpMs": {
+        "limit": 500,
+        "target": 500,
+        "ref": "D-359"
+      },
+      "lcpMs": {
+        "limit": 1100,
+        "target": 1100,
+        "ref": "D-359"
+      },
+      "readyMs": {
+        "limit": 2000,
+        "target": 2000,
+        "ref": "D-359"
+      },
+      "tbtMs": {
+        "limit": 200,
+        "target": 200,
+        "ref": "D-359"
+      },
+      "firstKB": {
+        "limit": 800,
+        "target": 800,
+        "ref": "D-359"
+      },
+      "requests": {
+        "limit": 100,
+        "target": 80,
+        "ref": "D-359"
+      },
+      "bg15sKB": {
+        "limit": 1200,
+        "target": 1200,
+        "ref": "D-359"
+      }
+    },
+    "mobile": {
+      "fcpMs": {
+        "limit": 300,
+        "target": 300,
+        "ref": "D-359"
+      },
+      "lcpMs": {
+        "limit": 1900,
+        "target": 1900,
+        "ref": "D-359"
+      },
+      "readyMs": {
+        "limit": 3500,
+        "target": 2500,
+        "ref": "D-359"
+      },
+      "tbtMs": {
+        "limit": 900,
+        "target": 600,
+        "ref": "D-359"
+      },
+      "firstKB": {
+        "limit": 800,
+        "target": 800,
+        "ref": "D-359"
+      },
+      "requests": {
+        "limit": 110,
+        "target": 80,
+        "ref": "D-359"
+      },
+      "bg15sKB": {
+        "limit": 1000,
+        "target": 1000,
+        "ref": "D-359"
+      }
+    }
+  },
+  "overflow": {
+    "tolerancePx": 1,
+    "ignore": [
+      "canvas",
+      ".maplibregl-canvas",
+      "[data-overflow-ok]"
+    ]
+  }
+}

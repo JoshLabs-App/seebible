@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "耶和华在西奈山晓谕摩西赎愆祭、平安祭与感谢祭之礼，禁吃脂油与血，定规摇祭的胸和举祭的右腿归亚伦和众子作永远的分。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山",
+  "ref": "利 7:38"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 7:1",
+   "verses": "1-38",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.5
+   ],
+   "action": "西奈旷野以色列营地",
+   "ref": "利 7:38",
+   "verses": "1-38",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "洒血焚烧脂油的坛",
+   "ref": "利 7:2",
+   "verses": "1-38",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-38",
+   "title": "各祭礼仪与祭司所得",
+   "focus": [
+    "moses",
+    "camp_tent",
+    "altar_burnt"
+   ]
+  }
+ ]
+}

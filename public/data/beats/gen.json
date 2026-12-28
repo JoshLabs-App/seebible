@@ -1,0 +1,4910 @@
+{
+  "version": 1,
+  "bookId": "gen",
+  "people": {
+    "adam": {
+      "zh": "亚当",
+      "figureId": "adam"
+    },
+    "eve": {
+      "zh": "夏娃",
+      "figureId": "eve"
+    },
+    "cain": {
+      "zh": "该隐",
+      "figureId": "figure-cain"
+    },
+    "abel": {
+      "zh": "亚伯",
+      "figureId": "figure-abel"
+    },
+    "lamech_cain": {
+      "zh": "拉麦"
+    },
+    "seth": {
+      "zh": "塞特"
+    },
+    "enoch": {
+      "zh": "以诺"
+    },
+    "methuselah": {
+      "zh": "玛土撒拉"
+    },
+    "noah": {
+      "zh": "挪亚",
+      "figureId": "noah"
+    },
+    "shem": {
+      "zh": "闪"
+    },
+    "ham": {
+      "zh": "含"
+    },
+    "japheth": {
+      "zh": "雅弗"
+    },
+    "nimrod": {
+      "zh": "宁录"
+    },
+    "terah": {
+      "zh": "他拉"
+    },
+    "abram": {
+      "zh": "亚伯兰",
+      "spriteId": "abraham",
+      "figureId": "abraham"
+    },
+    "sarai": {
+      "zh": "撒莱",
+      "spriteId": "sarah",
+      "figureId": "sarah"
+    },
+    "abraham": {
+      "zh": "亚伯拉罕",
+      "figureId": "abraham"
+    },
+    "sarah": {
+      "zh": "撒拉",
+      "figureId": "sarah"
+    },
+    "lot": {
+      "zh": "罗得",
+      "figureId": "lot"
+    },
+    "pharaoh_abram": {
+      "zh": "法老"
+    },
+    "king_sodom": {
+      "zh": "所多玛王"
+    },
+    "melchizedek": {
+      "zh": "麦基洗德"
+    },
+    "hagar": {
+      "zh": "夏甲",
+      "figureId": "hagar"
+    },
+    "ishmael": {
+      "zh": "以实玛利",
+      "figureId": "ishmael"
+    },
+    "isaac": {
+      "zh": "以撒",
+      "figureId": "isaac"
+    },
+    "abimelech": {
+      "zh": "亚比米勒"
+    },
+    "abimelech_isaac": {
+      "zh": "亚比米勒"
+    },
+    "ephron": {
+      "zh": "以弗仑"
+    },
+    "servant_abraham": {
+      "zh": "老仆人"
+    },
+    "rebekah": {
+      "zh": "利百加",
+      "figureId": "rebekah"
+    },
+    "laban": {
+      "zh": "拉班",
+      "figureId": "laban"
+    },
+    "bethuel": {
+      "zh": "彼土利"
+    },
+    "keturah": {
+      "zh": "基土拉"
+    },
+    "esau": {
+      "zh": "以扫",
+      "figureId": "esau"
+    },
+    "jacob": {
+      "zh": "雅各",
+      "figureId": "jacob-patriarch"
+    },
+    "rachel": {
+      "zh": "拉结",
+      "figureId": "rachel"
+    },
+    "leah": {
+      "zh": "利亚",
+      "figureId": "leah"
+    },
+    "bilhah": {
+      "zh": "辟拉"
+    },
+    "zilpah": {
+      "zh": "悉帕"
+    },
+    "dinah": {
+      "zh": "底拿"
+    },
+    "shechem_son_of_hamor": {
+      "zh": "示剑"
+    },
+    "hamor": {
+      "zh": "哈抹"
+    },
+    "simeon": {
+      "zh": "西缅"
+    },
+    "levi": {
+      "zh": "利未"
+    },
+    "reuben": {
+      "zh": "流便"
+    },
+    "judah": {
+      "zh": "犹大",
+      "figureId": "judah-ot"
+    },
+    "joseph": {
+      "zh": "约瑟",
+      "figureId": "joseph-genesis"
+    },
+    "benjamin": {
+      "zh": "便雅悯",
+      "figureId": "benjamin"
+    },
+    "deborah_nurse": {
+      "zh": "底波拉"
+    },
+    "tamar": {
+      "zh": "他玛"
+    },
+    "potiphar": {
+      "zh": "波提乏",
+      "figureId": "figure-potiphar"
+    },
+    "potiphar_wife": {
+      "zh": "波提乏的妻",
+      "figureId": "figure-potiphar-s-wife"
+    },
+    "cupbearer": {
+      "zh": "酒政"
+    },
+    "baker": {
+      "zh": "膳长"
+    },
+    "pharaoh_joseph": {
+      "zh": "法老",
+      "figureId": "pharaoh-joseph"
+    },
+    "asenath": {
+      "zh": "亚西纳"
+    },
+    "manasseh": {
+      "zh": "玛拿西"
+    },
+    "ephraim": {
+      "zh": "以法莲"
+    },
+    "chedorlaomer": {
+      "zh": "基大老玛"
+    },
+    "king_gomorrah": {
+      "zh": "蛾摩拉王"
+    },
+    "phicol": {
+      "zh": "非各"
+    },
+    "ahuzzath": {
+      "zh": "亚户撒"
+    },
+    "hirah": {
+      "zh": "希拉"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "太初 · 神的灵",
+        "event": "起初神创造天地；地是空虚混沌，渊面黑暗，神的灵运行在水面上。",
+        "placeId": null,
+        "placeLabel": "太初渊面",
+        "placeRef": "创 1:2",
+        "cast": []
+      },
+      {
+        "from": 3,
+        "to": 5,
+        "title": "头一日 · 要有光",
+        "event": "神说要有光，就有了光；神把光暗分开，称光为昼，称暗为夜。",
+        "placeId": null,
+        "placeLabel": "光暗昼夜",
+        "placeRef": "创 1:3",
+        "cast": []
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "title": "第二日 · 诸水与天",
+        "event": "神在诸水之间造出空气，将空气以下的水与以上的水分开，称空气为天。",
+        "placeId": null,
+        "placeLabel": "空气穹苍",
+        "placeRef": "创 1:6",
+        "cast": []
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "title": "第三日 · 聚水露地",
+        "event": "天下的水聚在一处，旱地露出来；神称旱地为地，称水的聚处为海。",
+        "placeId": null,
+        "placeLabel": "旱地与海",
+        "placeRef": "创 1:9",
+        "cast": []
+      },
+      {
+        "from": 11,
+        "to": 13,
+        "title": "第三日 · 青草果树",
+        "event": "地发生了青草和结种子的菜蔬，并结果子的树木，各从其类。",
+        "placeId": null,
+        "placeLabel": "全地草木",
+        "placeRef": "创 1:11",
+        "cast": []
+      },
+      {
+        "from": 14,
+        "to": 19,
+        "title": "第四日 · 日月众星",
+        "event": "神造两个大光，大的管昼，小的管夜，又造众星摆列在天空，分昼夜，定节令日子年岁。",
+        "placeId": null,
+        "placeLabel": "太阳系与星空",
+        "placeRef": "创 1:14",
+        "cast": []
+      },
+      {
+        "from": 20,
+        "to": 23,
+        "title": "第五日 · 大鱼飞鸟",
+        "event": "神造出大鱼和水中各样有生命的动物，又造出各样飞鸟，赐福叫它们滋生繁多。",
+        "placeId": null,
+        "placeLabel": "碧海与天空",
+        "placeRef": "创 1:20",
+        "cast": []
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "title": "第六日 · 地上活物",
+        "event": "神造出地上的野兽、牲畜和一切昆虫，各从其类；神看着是好的。",
+        "placeId": null,
+        "placeLabel": "丰饶园野",
+        "placeRef": "创 1:24",
+        "cast": []
+      },
+      {
+        "from": 26,
+        "to": 31,
+        "title": "第六日 · 造人甚好",
+        "event": "神照着自己的形像造男造女，赐福叫他们生养众多、治理这地；神看一切所造的都甚好。",
+        "placeId": null,
+        "placeLabel": "伊甸园",
+        "placeRef": "创 1:26",
+        "cast": []
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "第七日 · 安息",
+        "event": "天地万物都造齐了；到第七日神歇了一切的工，赐福给第七日，定为圣日。",
+        "placeId": null,
+        "placeLabel": "太初",
+        "placeRef": "创 2:2",
+        "cast": []
+      },
+      {
+        "from": 4,
+        "to": 17,
+        "title": "伊甸园",
+        "event": "耶和华神用地上的尘土造人，把他安置在东方的伊甸园里，吩咐他不可吃分别善恶树上的果子。",
+        "placeId": null,
+        "placeLabel": "伊甸",
+        "placeRef": "创 2:8",
+        "cast": [
+          "adam"
+        ],
+        "placeNote": "伊甸的位置经文未能确指"
+      },
+      {
+        "from": 18,
+        "to": 25,
+        "title": "造女人",
+        "event": "神使那人沉睡，取下他的一条肋骨造成一个女人，领她到那人跟前。",
+        "placeId": null,
+        "placeLabel": "伊甸",
+        "placeRef": "创 2:8",
+        "cast": [
+          "adam",
+          "eve"
+        ],
+        "placeNote": "伊甸的位置经文未能确指"
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "蛇的引诱",
+        "event": "蛇引诱女人吃了园当中那棵树上的果子，她又给丈夫，他也吃了；二人眼睛明亮，拿无花果树的叶子编作裙子。",
+        "placeId": null,
+        "placeLabel": "伊甸",
+        "placeRef": "创 2:8",
+        "cast": [
+          "adam",
+          "eve"
+        ],
+        "placeNote": "伊甸的位置经文未能确指",
+        "scene": [
+          {
+            "kind": "serpent",
+            "count": 1,
+            "ref": "创 3:1"
+          },
+          {
+            "kind": "fig",
+            "ref": "创 3:7"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 19,
+        "title": "神的呼唤与判语",
+        "event": "天起凉风，二人听见神的声音就藏在树木中；耶和华神呼唤那人，又向蛇、女人和亚当宣告判语。",
+        "placeId": null,
+        "placeLabel": "伊甸",
+        "placeRef": "创 2:8",
+        "cast": [
+          "adam",
+          "eve"
+        ],
+        "placeNote": "伊甸的位置经文未能确指",
+        "scene": [
+          {
+            "kind": "serpent",
+            "count": 1,
+            "ref": "创 3:14"
+          },
+          {
+            "kind": "tree",
+            "ref": "创 3:8"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 24,
+        "title": "离开伊甸",
+        "event": "亚当给妻子起名夏娃；神用皮子作衣服给他们穿，把他们赶出伊甸园，又在园东安设基路伯和发火焰的剑把守生命树的道路。",
+        "placeId": null,
+        "placeLabel": "伊甸",
+        "placeRef": "创 2:8",
+        "cast": [
+          "adam",
+          "eve"
+        ],
+        "placeNote": "伊甸的位置经文未能确指",
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "创 3:22"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "该隐与亚伯献祭",
+        "event": "亚伯牧羊，该隐种地；亚伯献上羊群中头生的蒙了看中，该隐献地里的出产不蒙看中，就大大发怒。",
+        "placeId": null,
+        "placeLabel": "伊甸以东",
+        "placeRef": "创 3:24",
+        "cast": [
+          "adam",
+          "eve",
+          "cain",
+          "abel"
+        ],
+        "placeNote": "洪水以前的地点经文未记",
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 4:4"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 16,
+        "title": "该隐杀弟",
+        "event": "该隐在田间杀了兄弟亚伯；耶和华给该隐立一个记号，他就离开耶和华的面，住在伊甸东边的挪得之地。",
+        "placeId": null,
+        "placeLabel": "伊甸以东",
+        "placeRef": "创 4:16",
+        "cast": [
+          "cain",
+          "abel"
+        ],
+        "placeNote": "洪水以前的地点经文未记"
+      },
+      {
+        "from": 17,
+        "to": 24,
+        "title": "该隐的后代",
+        "event": "该隐建造了一座城；后代拉麦的儿子们成了住帐棚牧养牲畜、弹琴吹箫和打造铜铁器的祖师。",
+        "placeId": null,
+        "placeLabel": "挪得之地",
+        "placeRef": "创 4:16",
+        "cast": [
+          "cain",
+          "lamech_cain"
+        ],
+        "placeNote": "洪水以前的地点经文未记",
+        "scene": [
+          {
+            "kind": "city",
+            "count": 1,
+            "ref": "创 4:17"
+          },
+          {
+            "kind": "tent",
+            "ref": "创 4:20"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 4:20"
+          }
+        ]
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "title": "塞特出生",
+        "event": "亚当又与妻子同房，生了一个儿子，起名叫塞特；那时候人才求告耶和华的名。",
+        "placeId": null,
+        "placeLabel": "伊甸以东",
+        "placeRef": "创 4:25",
+        "cast": [
+          "adam",
+          "eve",
+          "seth"
+        ],
+        "placeNote": "洪水以前的地点经文未记"
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "亚当的后代",
+        "event": "从亚当、塞特到雅列，一代一代生儿养女，就死了。",
+        "placeId": null,
+        "placeLabel": "洪水以前",
+        "placeRef": "创 5:1",
+        "cast": [
+          "adam",
+          "seth"
+        ],
+        "quiet": true,
+        "placeNote": "洪水以前的地点经文未记"
+      },
+      {
+        "from": 21,
+        "to": 24,
+        "title": "以诺与神同行",
+        "event": "以诺与神同行三百年；神将他取去，他就不在世了。",
+        "placeId": null,
+        "placeLabel": "洪水以前",
+        "placeRef": "创 5:24",
+        "cast": [
+          "enoch"
+        ],
+        "quiet": true,
+        "placeNote": "洪水以前的地点经文未记"
+      },
+      {
+        "from": 25,
+        "to": 32,
+        "title": "玛土撒拉到挪亚",
+        "event": "玛土撒拉活了九百六十九岁；拉麦生了挪亚，挪亚五百岁生了闪、含、雅弗。",
+        "placeId": null,
+        "placeLabel": "洪水以前",
+        "placeRef": "创 5:27",
+        "cast": [
+          "methuselah",
+          "noah"
+        ],
+        "quiet": true,
+        "placeNote": "洪水以前的地点经文未记"
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "地上的罪恶",
+        "event": "耶和华见人在地上罪恶很大，就后悔造人在地上；惟有挪亚在耶和华眼前蒙恩。",
+        "placeId": null,
+        "placeLabel": "洪水以前",
+        "placeRef": "创 6:5",
+        "cast": [
+          "noah"
+        ],
+        "placeNote": "洪水以前的地点经文未记"
+      },
+      {
+        "from": 9,
+        "to": 22,
+        "title": "吩咐造方舟",
+        "event": "神吩咐挪亚用歌斐木造一只方舟，长三百肘、宽五十肘、高三十肘，带全家和各样活物进去；挪亚都照样行了。",
+        "placeId": null,
+        "placeLabel": "洪水以前",
+        "placeRef": "创 6:14",
+        "cast": [
+          "noah",
+          "shem",
+          "ham",
+          "japheth"
+        ],
+        "placeNote": "洪水以前的地点经文未记",
+        "scene": [
+          {
+            "kind": "ark",
+            "ref": "创 6:14"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "进入方舟",
+        "event": "挪亚六百岁，遵着耶和华所吩咐的，带着全家和洁净、不洁净的活物进入方舟；过了七天，洪水泛滥在地上。",
+        "placeId": null,
+        "placeLabel": "洪水以前",
+        "placeRef": "创 7:7",
+        "cast": [
+          "noah",
+          "shem",
+          "ham",
+          "japheth"
+        ],
+        "placeNote": "洪水以前的地点经文未记",
+        "scene": [
+          {
+            "kind": "ark",
+            "ref": "创 7:7"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 24,
+        "title": "洪水泛滥",
+        "event": "大渊的泉源都裂开，天上的窗户也敞开，四十昼夜降大雨在地上；水势浩大，共一百五十天。",
+        "placeId": null,
+        "placeLabel": "方舟之中",
+        "placeRef": "创 7:11",
+        "cast": [
+          "noah",
+          "shem",
+          "ham",
+          "japheth"
+        ],
+        "placeNote": "洪水期间经文未记地点，方舟在水面上漂来漂去，台前只示意方舟，不画水面与人物",
+        "scene": [
+          {
+            "kind": "ark",
+            "ref": "创 7:17"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "方舟停在亚拉腊山",
+        "event": "神记念挪亚，叫风吹地，水势渐落；七月十七日，方舟停在亚拉腊山上。",
+        "placeId": "gen_ararat",
+        "placeLabel": "亚拉腊山",
+        "placeRef": "创 8:4",
+        "cast": [
+          "noah"
+        ],
+        "approx": true,
+        "placeNote": "经文只记方舟停在亚拉腊山上，具体山坡未记；台口取亚拉腊山地一处旱地示意，人物与坛一律立于陆地。",
+        "stage": {
+          "lat": 39.66,
+          "lon": 44.24,
+          "clearKm": 4,
+          "label": "亚拉腊山坡"
+        },
+        "scene": [
+          {
+            "kind": "ark",
+            "ref": "创 8:4"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 14,
+        "title": "乌鸦与鸽子",
+        "event": "挪亚放出乌鸦和鸽子；鸽子嘴里叼着一个新拧下来的橄榄叶子回来，后来就不再回来，地都干了。",
+        "placeId": "gen_ararat",
+        "placeLabel": "亚拉腊山",
+        "placeRef": "创 8:4",
+        "cast": [
+          "noah"
+        ],
+        "approx": true,
+        "placeNote": "经文只记方舟停在亚拉腊山上，具体山坡未记；台口取亚拉腊山地一处旱地示意，人物与坛一律立于陆地。",
+        "stage": {
+          "lat": 39.66,
+          "lon": 44.24,
+          "clearKm": 4,
+          "label": "亚拉腊山坡"
+        },
+        "scene": [
+          {
+            "kind": "ark",
+            "ref": "创 8:6"
+          },
+          {
+            "kind": "raven",
+            "count": 1,
+            "ref": "创 8:7"
+          },
+          {
+            "kind": "dove",
+            "count": 1,
+            "ref": "创 8:8"
+          },
+          {
+            "kind": "olive",
+            "ref": "创 8:11"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 22,
+        "title": "出方舟筑坛",
+        "event": "神吩咐挪亚出方舟；挪亚和儿子们并一切活物都出来了，挪亚为耶和华筑了一座坛，献上燔祭。",
+        "placeId": "gen_ararat",
+        "placeLabel": "亚拉腊山",
+        "placeRef": "创 8:4",
+        "cast": [
+          "noah",
+          "shem",
+          "ham",
+          "japheth"
+        ],
+        "approx": true,
+        "placeNote": "经文只记方舟停在亚拉腊山上，具体山坡未记；台口取亚拉腊山地一处旱地示意，人物与坛一律立于陆地。",
+        "stage": {
+          "lat": 39.66,
+          "lon": 44.24,
+          "clearKm": 4,
+          "label": "亚拉腊山坡"
+        },
+        "scene": [
+          {
+            "kind": "ark",
+            "ref": "创 8:16"
+          },
+          {
+            "kind": "altar",
+            "ref": "创 8:20"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "彩虹之约",
+        "event": "神赐福给挪亚和他的儿子；把虹放在云彩中作立约的记号，水不再泛滥毁坏一切有血肉的活物。",
+        "placeId": "gen_ararat",
+        "placeLabel": "出方舟之后",
+        "placeRef": "创 8:18",
+        "cast": [
+          "noah",
+          "shem",
+          "ham",
+          "japheth"
+        ],
+        "approx": true,
+        "placeNote": "经文只说出方舟之后，未记确切地点；承上文取亚拉腊山地旱地示意，人物与帐棚一律立于陆地。",
+        "stage": {
+          "lat": 39.66,
+          "lon": 44.24,
+          "clearKm": 4,
+          "label": "出方舟之后"
+        }
+      },
+      {
+        "from": 18,
+        "to": 29,
+        "title": "挪亚醉酒",
+        "event": "挪亚栽了葡萄园，喝酒醉了；含看见父亲赤身，闪和雅弗倒退着进去给父亲盖上；挪亚醒了，咒诅迦南，祝福闪和雅弗。",
+        "placeId": "gen_ararat",
+        "placeLabel": "出方舟之后",
+        "placeRef": "创 9:20",
+        "cast": [
+          "noah",
+          "shem",
+          "ham",
+          "japheth"
+        ],
+        "approx": true,
+        "placeNote": "经文只说出方舟之后，未记确切地点；承上文取亚拉腊山地旱地示意，人物与帐棚一律立于陆地。",
+        "stage": {
+          "lat": 39.66,
+          "lon": 44.24,
+          "clearKm": 4,
+          "label": "挪亚的帐棚"
+        },
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 9:21"
+          },
+          {
+            "kind": "vineyard",
+            "ref": "创 9:20"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "雅弗的后代",
+        "event": "雅弗的后代分开居住海岛，各随各的方言、宗族立国。",
+        "placeId": null,
+        "placeLabel": "列国",
+        "placeRef": "创 10:5",
+        "cast": [
+          "japheth"
+        ],
+        "quiet": true,
+        "placeNote": "列国分布经文未指定单一地点"
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "title": "含的儿子",
+        "event": "含的儿子是古实、麦西、弗、迦南；古实的儿子有西巴、哈腓拉、撒弗他、拉玛。",
+        "placeId": null,
+        "placeLabel": "列国",
+        "placeRef": "创 10:6",
+        "cast": [
+          "ham"
+        ],
+        "quiet": true,
+        "placeNote": "列国分布经文未指定单一地点"
+      },
+      {
+        "from": 8,
+        "to": 12,
+        "title": "宁录建国示拿",
+        "event": "古实生宁录，他是世上英雄之首，在耶和华面前是个英勇的猎户；他国的起头是巴别、以力、亚甲、甲尼，都在示拿地，又往亚述建造尼尼微。",
+        "placeId": "gen_babel",
+        "placeLabel": "巴别 · 示拿地",
+        "placeRef": "创 10:10",
+        "cast": [
+          "nimrod"
+        ],
+        "approx": true,
+        "placeNote": "经文记宁录之国起头在示拿地的巴别，台口取巴别一带旱地示意；尼尼微在北方，只作所提城邑，不在此立。",
+        "stage": {
+          "lat": 32.54,
+          "lon": 44.42,
+          "label": "示拿地",
+          "clearKm": 4
+        },
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "创 10:10"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 20,
+        "title": "含的后代",
+        "event": "麦西生路低人、亚拿米人等；迦南生西顿和赫，迦南人的境界从西顿到基拉耳、所多玛、蛾摩拉。",
+        "placeId": null,
+        "placeLabel": "列国",
+        "placeRef": "创 10:13",
+        "cast": [
+          "ham"
+        ],
+        "quiet": true,
+        "placeNote": "列国分布经文未指定单一地点"
+      },
+      {
+        "from": 21,
+        "to": 32,
+        "title": "闪的后代",
+        "event": "闪是希伯来全族之祖；闪的后代各随宗族、方言，所住的地土、邦国；洪水以后，他们在地上分为邦国。",
+        "placeId": null,
+        "placeLabel": "列国",
+        "placeRef": "创 10:21",
+        "cast": [
+          "shem"
+        ],
+        "quiet": true,
+        "placeNote": "列国分布经文未指定单一地点"
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "巴别塔",
+        "event": "那时天下人口音言语都一样；他们在示拿地平原作砖，要建造一座城和一座塔，耶和华变乱他们的口音，众人分散，就停工不造那城了。",
+        "placeId": "gen_babel",
+        "placeLabel": "示拿地 · 巴别",
+        "placeRef": "创 11:2",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "tower",
+            "ref": "创 11:4"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只说示拿地的平原，巴别确址不明；台口取地标示意，众人一律立于平地。",
+        "stage": {
+          "lat": 32.54,
+          "lon": 44.42,
+          "label": "示拿平原",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 10,
+        "to": 26,
+        "title": "闪到亚伯兰的家谱",
+        "event": "从闪一代一代记到他拉；他拉七十岁生了亚伯兰、拿鹤、哈兰。",
+        "placeId": null,
+        "placeLabel": "闪的后代",
+        "placeRef": "创 11:10",
+        "cast": [
+          "shem",
+          "terah"
+        ],
+        "quiet": true
+      },
+      {
+        "from": 27,
+        "to": 32,
+        "title": "他拉出吾珥",
+        "event": "他拉带着儿子亚伯兰、孙子罗得和儿妇撒莱出了迦勒底的吾珥，要往迦南地去；他们走到哈兰，就住在那里，他拉死在哈兰。",
+        "placeId": "gen_ur",
+        "placeLabel": "迦勒底的吾珥",
+        "placeRef": "创 11:31",
+        "cast": [
+          "terah",
+          "abram",
+          "sarai",
+          "lot"
+        ],
+        "toPlaceId": "gen_haran",
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "创 11:31"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记出吾珥城、往迦南、到哈兰；台口取吾珥城外旷地示意，人物立于陆地。",
+        "stage": {
+          "lat": 30.96,
+          "lon": 46.1,
+          "label": "迦勒底的吾珥",
+          "clearKm": 5
+        }
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "蒙召离开哈兰",
+        "event": "耶和华吩咐亚伯兰离开本地、本族、父家；亚伯兰七十五岁出哈兰，带着撒莱、罗得和所积蓄的财物、所得的人口往迦南地去。",
+        "placeId": "gen_haran",
+        "placeLabel": "哈兰",
+        "placeRef": "创 12:4",
+        "cast": [
+          "abram",
+          "sarai",
+          "lot"
+        ],
+        "toPlaceId": "ex_shechem_ebal",
+        "approx": true,
+        "placeNote": "经文记哈兰启程，台口取哈兰城外旷地示意；人物立于陆地。",
+        "stage": {
+          "lat": 36.86,
+          "lon": 39.03,
+          "label": "哈兰",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "title": "示剑摩利橡树下",
+        "event": "亚伯兰经过那地，到了示剑地方摩利橡树那里；耶和华向他显现，应许把这地赐给他的后裔，他就在那里筑了一座坛。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑 · 摩利橡树",
+        "placeRef": "创 12:6",
+        "cast": [
+          "abram"
+        ],
+        "toPlaceId": "gen_bethel",
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "创 12:6"
+          },
+          {
+            "kind": "altar",
+            "ref": "创 12:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记示剑地方摩利橡树，台口取示剑平地示意；人物立于陆地。",
+        "stage": {
+          "lat": 32.21,
+          "lon": 35.28,
+          "label": "示剑 · 摩利橡树",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "title": "伯特利东边筑坛",
+        "event": "亚伯兰迁到伯特利东边的山，支搭帐棚，西边是伯特利，东边是艾；他又筑坛求告耶和华的名，后来渐渐迁往南地去。",
+        "placeId": "gen_bethel",
+        "placeLabel": "伯特利东边的山",
+        "placeRef": "创 12:8",
+        "cast": [
+          "abram"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 12:8"
+          },
+          {
+            "kind": "altar",
+            "ref": "创 12:8"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记伯特利东边的山，台口取伯特利与艾之间的山坡示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.93,
+          "lon": 35.26,
+          "label": "伯特利东边的山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 10,
+        "to": 20,
+        "title": "下埃及",
+        "event": "那地遭遇饥荒，亚伯兰下埃及暂居，称撒莱为妹子；撒莱被带进法老的宫，耶和华降大灾与法老全家，法老就把亚伯兰和他妻子并所有的都送走。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及",
+        "placeRef": "创 12:10",
+        "cast": [
+          "abram",
+          "sarai",
+          "pharaoh_abram"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "创 12:15"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 12:16"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 12:16"
+          },
+          {
+            "kind": "camels",
+            "ref": "创 12:16"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "创 12:16"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记「埃及」与「法老的宫」，没有写具体城邑；台口取孟菲斯一带尼罗河东岸旱地示意，人物立于陆地。",
+        "stage": {
+          "lat": 30.05,
+          "lon": 31.35,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "回到伯特利",
+        "event": "亚伯兰带着妻子、罗得和一切所有的从埃及上南地，到了伯特利和艾的中间他起先筑坛的地方，在那里求告耶和华的名。",
+        "placeId": "gen_bethel",
+        "placeLabel": "伯特利与艾中间",
+        "placeRef": "创 13:3",
+        "cast": [
+          "abram",
+          "sarai",
+          "lot"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "创 13:4"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记伯特利和艾的中间，台口取两地之间的山坡示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.93,
+          "lon": 35.245,
+          "label": "伯特利与艾中间",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 5,
+        "to": 11,
+        "title": "与罗得分离",
+        "event": "两家牲畜帐棚甚多，牧人相争；亚伯兰让罗得先选，罗得举目看见约但河的全平原，就选了往东迁移，两人彼此分离。",
+        "placeId": "gen_bethel",
+        "placeLabel": "伯特利与艾中间",
+        "placeRef": "创 13:5",
+        "cast": [
+          "abram",
+          "lot"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 13:5"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 13:5"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 13:5"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记伯特利和艾的中间，台口取两地之间的山坡示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.93,
+          "lon": 35.245,
+          "label": "伯特利与艾中间",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "title": "罗得住到所多玛",
+        "event": "亚伯兰住在迦南地，罗得住在平原的城邑，渐渐挪移帐棚直到所多玛；所多玛人在耶和华面前罪大恶极。",
+        "placeId": "gen_sodom",
+        "placeLabel": "平原的城邑 · 所多玛",
+        "placeRef": "创 13:12",
+        "cast": [
+          "lot"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 13:12"
+          },
+          {
+            "kind": "city",
+            "ref": "创 13:12"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记罗得挪移帐棚直到所多玛；台口取死海南端平原干地示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.05,
+          "lon": 35.38,
+          "label": "平原的城邑",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 14,
+        "to": 17,
+        "title": "耶和华应许这地",
+        "event": "罗得离别后，耶和华对亚伯兰说：举目向东西南北观看，凡所看见的地都要赐给你和你的后裔，要使你的后裔如同地上的尘沙那样多。",
+        "placeId": "gen_bethel",
+        "placeLabel": "伯特利与艾中间",
+        "placeRef": "创 13:14",
+        "cast": [
+          "abram"
+        ],
+        "approx": true,
+        "placeNote": "经文记伯特利和艾的中间，台口取两地之间的山坡示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.93,
+          "lon": 35.245,
+          "label": "伯特利与艾中间",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 18,
+        "to": 18,
+        "title": "迁到希伯仑",
+        "event": "亚伯兰搬了帐棚，来到希伯仑幔利的橡树那里居住，在那里为耶和华筑了一座坛。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑 · 幔利橡树",
+        "placeRef": "创 13:18",
+        "cast": [
+          "abram"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 13:18"
+          },
+          {
+            "kind": "tree",
+            "ref": "创 13:18"
+          },
+          {
+            "kind": "altar",
+            "ref": "创 13:18"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记希伯仑幔利的橡树；台口取幔利一带平地示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑 · 幔利橡树",
+          "clearKm": 5
+        }
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "四王与五王之战",
+        "event": "四王与所多玛等五王在西订谷交战，所多玛王和蛾摩拉王逃跑，有的掉在石漆坑里；四王掳掠了所多玛的财物，连罗得也掳了去。",
+        "placeId": "gen_sodom",
+        "placeLabel": "西订谷 · 盐海",
+        "placeRef": "创 14:3",
+        "cast": [
+          "lot",
+          "king_sodom",
+          "chedorlaomer",
+          "king_gomorrah"
+        ],
+        "scene": [
+          {
+            "kind": "pit",
+            "ref": "创 14:10"
+          }
+        ],
+        "approx": true,
+        "placeNote": "西订谷即盐海，经文未写确址；台口取死海南端旱地示意，人物与石漆坑一律立于陆地。",
+        "stage": {
+          "lat": 31.05,
+          "lon": 35.38,
+          "label": "西订谷",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 13,
+        "to": 13,
+        "title": "逃脱者来报信",
+        "event": "有一个逃出来的人告诉希伯来人亚伯兰；亚伯兰正住在亚摩利人幔利的橡树那里。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑 · 幔利橡树",
+        "placeRef": "创 14:13",
+        "cast": [
+          "abram"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "创 14:13"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记亚摩利人幔利的橡树；台口取希伯仑幔利一带平地示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑 · 幔利橡树",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 14,
+        "to": 16,
+        "title": "追到但救回罗得",
+        "event": "亚伯兰率领家里生养的精练壮丁三百一十八人追到但，夜间分队杀败敌人，又追到大马色左边的何把，夺回罗得和财物。",
+        "placeId": "gen_galilee",
+        "placeLabel": "但",
+        "placeRef": "创 14:14",
+        "cast": [
+          "abram",
+          "lot"
+        ],
+        "approx": true,
+        "placeNote": "经文记追到但、又追到大马色左边的何把；台口取但城一带平地示意，人物立于陆地。",
+        "stage": {
+          "lat": 33.22,
+          "lon": 35.62,
+          "label": "但 · 追击处",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 17,
+        "to": 24,
+        "title": "麦基洗德祝福",
+        "event": "撒冷王麦基洗德带着饼和酒迎接并为亚伯兰祝福，亚伯兰把所得的十分之一给他；所多玛王来迎接，亚伯兰连一根线、一根鞋带都不取。",
+        "placeId": "gen_moriah",
+        "placeLabel": "沙微谷 · 撒冷",
+        "placeRef": "创 14:17",
+        "cast": [
+          "abram",
+          "melchizedek",
+          "king_sodom"
+        ],
+        "approx": true,
+        "placeNote": "沙微谷即王谷，撒冷传统指耶路撒冷；台口取耶路撒冷一带谷旁平地示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.8,
+          "lon": 35.24,
+          "label": "沙微谷（王谷）",
+          "clearKm": 5
+        }
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "数算众星",
+        "event": "耶和华的话临到亚伯兰，他说出无子的忧虑；耶和华领他到外边数算天上的众星，他信耶和华，耶和华就以此为他的义。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑（承上文）",
+        "placeRef": "创 15:1",
+        "cast": [
+          "abram"
+        ],
+        "approx": true,
+        "placeNote": "经文未写具体地点，承上文（创 14:13）取希伯仑幔利一带台口示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 7,
+        "to": 21,
+        "title": "肉块中间的立约",
+        "event": "亚伯兰照吩咐把牲畜每样劈开摆列，赶走落在肉上的鸷鸟；日头正落时他沉睡，当日耶和华与他立约，把这地赐给他的后裔。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑（承上文）",
+        "placeRef": "创 15:7",
+        "cast": [
+          "abram"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "创 15:9",
+            "count": 2
+          },
+          {
+            "kind": "goat",
+            "ref": "创 15:9",
+            "count": 2
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 15:9",
+            "count": 2
+          },
+          {
+            "kind": "dove",
+            "ref": "创 15:9"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文未写具体地点，承上文（创 14:13）取希伯仑幔利一带台口示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑（承上文）",
+          "clearKm": 5
+        }
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "夏甲怀孕",
+        "event": "撒莱把使女埃及人夏甲给了丈夫亚伯兰为妾；夏甲怀了孕就小看主母，撒莱苦待她，她就从撒莱面前逃走了。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑（承上文）",
+        "placeRef": "创 16:1",
+        "cast": [
+          "abram",
+          "sarai",
+          "hagar"
+        ],
+        "approx": true,
+        "placeNote": "经文未写具体地点，只说亚伯兰在迦南已住十年；承上文取希伯仑幔利一带台口示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 7,
+        "to": 14,
+        "title": "书珥路上的水泉",
+        "event": "耶和华的使者在旷野书珥路上的水泉旁遇见夏甲，叫她回到主母手下，并说她要生儿子起名叫以实玛利；那井名叫庇耳拉海莱。",
+        "placeId": "gen_sinai_shur",
+        "placeLabel": "书珥路上的水泉",
+        "placeRef": "创 16:7",
+        "cast": [
+          "hagar"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "创 16:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记旷野书珥路上的水泉，在加低斯和巴列中间，确址不明；台口取书珥旷野干地示意，人物立于陆地。",
+        "stage": {
+          "lat": 30.45,
+          "lon": 34.3,
+          "label": "书珥路上的水泉",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "title": "以实玛利出生",
+        "event": "夏甲给亚伯兰生了一个儿子，亚伯兰给他起名叫以实玛利；那时亚伯兰年八十六岁。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑（承上文）",
+        "placeRef": "创 16:15",
+        "cast": [
+          "abram",
+          "hagar",
+          "ishmael"
+        ],
+        "approx": true,
+        "placeNote": "经文未写具体地点，只说亚伯兰在迦南已住十年；承上文取希伯仑幔利一带台口示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑（承上文）",
+          "clearKm": 5
+        }
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "改名与割礼之约",
+        "event": "亚伯兰九十九岁时，耶和华向他显现，与他立约，给他改名叫亚伯拉罕，以割礼作为立约的证据。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑（承上文）",
+        "placeRef": "创 17:1",
+        "cast": [
+          "abraham"
+        ],
+        "approx": true,
+        "placeNote": "经文未写具体地点，承上下文（创 14:13、18:1）取希伯仑幔利一带台口示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 22,
+        "title": "应许撒拉生子",
+        "event": "神给撒莱改名叫撒拉，应许她必生一个儿子叫以撒；亚伯拉罕俯伏在地喜笑，又求以实玛利活在神面前。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑（承上文）",
+        "placeRef": "创 17:15",
+        "cast": [
+          "abraham"
+        ],
+        "approx": true,
+        "placeNote": "经文未写具体地点，承上下文（创 14:13、18:1）取希伯仑幔利一带台口示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 23,
+        "to": 27,
+        "title": "当日行割礼",
+        "event": "正当那日，亚伯拉罕遵着神的命，给儿子以实玛利和家里的一切男子都行了割礼。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑（承上文）",
+        "placeRef": "创 17:23",
+        "cast": [
+          "abraham",
+          "ishmael"
+        ],
+        "approx": true,
+        "placeNote": "经文未写具体地点，承上下文（创 14:13、18:1）取希伯仑幔利一带台口示意；人物立于陆地。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑（承上文）",
+          "clearKm": 5
+        }
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "幔利橡树下的客人",
+        "event": "天正热的时候，亚伯拉罕坐在帐棚门口，见有三个人站在对面，就跑去迎接，预备饼、奶油、奶和牛犊款待；撒拉在帐棚门口听见明年必生儿子，心里暗笑。",
+        "placeId": "gen_hebron",
+        "placeLabel": "幔利橡树",
+        "placeRef": "创 18:1",
+        "cast": [
+          "abraham",
+          "sarah"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 18:1"
+          },
+          {
+            "kind": "tree",
+            "ref": "创 18:1"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 18:7",
+            "count": 1
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记幔利橡树那里的帐棚；台口取希伯仑幔利一带平地示意。三位客人与耶和华不立像，只写亚伯拉罕的迎接与款待。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "幔利橡树",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 16,
+        "to": 33,
+        "title": "为所多玛代求",
+        "event": "三人起行向所多玛观看，亚伯拉罕同行相送；他仍旧站在耶和华面前，为所多玛求情，从五十个义人一直求到十个。",
+        "placeId": "gen_hebron",
+        "placeLabel": "幔利附近 · 送行路上",
+        "placeRef": "创 18:16",
+        "cast": [
+          "abraham"
+        ],
+        "approx": true,
+        "placeNote": "经文记亚伯拉罕送客一程，并站在耶和华面前代求，没有写具体地点；台口取幔利以东向所多玛眺望的高地示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.55,
+          "lon": 35.14,
+          "label": "幔利以东的高地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "罗得接待两位客人",
+        "event": "那两个天使晚上到了所多玛，罗得坐在城门口迎接，请他们到家里预备筵席；城里的人围住房子要见客人，罗得出去劝阻，门外的人眼都昏迷。",
+        "placeId": "gen_sodom",
+        "placeLabel": "所多玛",
+        "placeRef": "创 19:1",
+        "cast": [
+          "lot"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "创 19:1"
+          },
+          {
+            "kind": "house",
+            "ref": "创 19:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记所多玛城门口与罗得的屋子；台口取死海南端平原干地示意，人物立于陆地。两位天使不立像。",
+        "stage": {
+          "lat": 31.05,
+          "lon": 35.38,
+          "label": "所多玛城门",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 22,
+        "title": "天明催逼出城",
+        "event": "天明了，天使催逼罗得带着妻子和两个女儿出去，拉着他们的手领出城外；罗得求往又小又近的城逃去。",
+        "placeId": "gen_sodom",
+        "placeLabel": "所多玛城外",
+        "placeRef": "创 19:15",
+        "cast": [
+          "lot"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "创 19:15"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记罗得一家被领出城外，往小城琐珥去；台口取所多玛城外平地示意，人物立于陆地。天使不立像。",
+        "stage": {
+          "lat": 31.06,
+          "lon": 35.4,
+          "label": "所多玛城外",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 23,
+        "to": 26,
+        "title": "所多玛倾覆，妻成盐柱",
+        "event": "罗得到了琐珥，日头已经出来；耶和华将硫磺与火从天上降与所多玛和蛾摩拉，罗得的妻子在后边回头一看，就变成了一根盐柱。",
+        "placeId": "gen_sodom",
+        "placeLabel": "琐珥",
+        "placeRef": "创 19:23",
+        "cast": [
+          "lot"
+        ],
+        "scene": [
+          {
+            "kind": "ruins",
+            "ref": "创 19:25"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记罗得到了琐珥，诸城倾覆；台口取死海东南岸平地示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.0,
+          "lon": 35.5,
+          "label": "琐珥",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 27,
+        "to": 29,
+        "title": "亚伯拉罕清早远望",
+        "event": "亚伯拉罕清早起来，到从前站在耶和华面前的地方，向所多玛和蛾摩拉与平原的全地观看，见烟气上腾，如同烧窑一般。",
+        "placeId": "gen_hebron",
+        "placeLabel": "幔利附近的高地",
+        "placeRef": "创 19:27",
+        "cast": [
+          "abraham"
+        ],
+        "approx": true,
+        "placeNote": "亚伯拉罕是在幔利一带从前站在耶和华面前的地方远望（创 18:22、19:27-28）；台口取幔利以东高地示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.55,
+          "lon": 35.14,
+          "label": "幔利以东的高地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 30,
+        "to": 38,
+        "title": "山洞里的罗得",
+        "event": "罗得怕住在琐珥，就同两个女儿上去住在山里的洞中；两个女儿叫父亲喝酒，从他怀孕，生了摩押和便亚米。",
+        "placeId": "gen_sodom",
+        "placeLabel": "琐珥附近的山里",
+        "placeRef": "创 19:30",
+        "cast": [
+          "lot"
+        ],
+        "scene": [
+          {
+            "kind": "cave",
+            "ref": "创 19:30"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记琐珥以上的山里一个洞，确址不明；台口取死海东南岸山坡示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.0,
+          "lon": 35.55,
+          "label": "琐珥附近的山里",
+          "clearKm": 5
+        }
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "基拉耳的亚比米勒",
+        "event": "亚伯拉罕寄居在基拉耳，称撒拉为妹子；基拉耳王亚比米勒把撒拉取了去，夜间神在梦中警戒他，要他归还。",
+        "placeId": "gen_gerar",
+        "placeLabel": "基拉耳",
+        "placeRef": "创 20:1",
+        "cast": [
+          "abraham",
+          "sarah",
+          "abimelech"
+        ],
+        "approx": true,
+        "placeNote": "经文记加低斯和书珥中间的基拉耳；台口取基拉耳附近平地示意，人物立于陆地。神在梦中的话不立像。",
+        "stage": {
+          "lat": 31.38,
+          "lon": 34.62,
+          "label": "基拉耳",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 18,
+        "title": "归还撒拉",
+        "event": "亚比米勒清早召臣仆并责问亚伯拉罕，赐他牛、羊、仆婢，归还撒拉；亚伯拉罕祷告神，神就医好了亚比米勒和他的妻子并众女仆。",
+        "placeId": "gen_gerar",
+        "placeLabel": "基拉耳",
+        "placeRef": "创 20:8",
+        "cast": [
+          "abraham",
+          "sarah",
+          "abimelech"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 20:14"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 20:14"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记加低斯和书珥中间的基拉耳；台口取基拉耳附近平地示意，人物立于陆地。",
+        "stage": {
+          "lat": 31.38,
+          "lon": 34.62,
+          "label": "基拉耳",
+          "clearKm": 5
+        }
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "以撒出生",
+        "event": "耶和华照先前的话眷顾撒拉，到神所说的日期，撒拉给一百岁的亚伯拉罕生了一个儿子，起名叫以撒，第八日给他行了割礼。",
+        "placeId": "gen_gerar",
+        "placeLabel": "非利士人的地",
+        "placeRef": "创 21:34",
+        "cast": [
+          "abraham",
+          "sarah",
+          "isaac"
+        ],
+        "approx": true,
+        "placeNote": "经文未记以撒出生与断奶设筵的地点；承 20:1 亚伯拉罕寄居基拉耳，台口取基拉耳一带旷地示意。",
+        "stage": {
+          "lat": 31.4,
+          "lon": 34.66,
+          "label": "非利士人的地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 13,
+        "title": "撒拉要赶走夏甲母子",
+        "event": "以撒断奶那日亚伯拉罕设摆丰盛的筵席；撒拉见夏甲的儿子戏笑，就要亚伯拉罕把使女和她儿子赶出去。亚伯拉罕忧愁，神吩咐他听撒拉的话。",
+        "placeId": "gen_gerar",
+        "placeLabel": "非利士人的地",
+        "placeRef": "创 21:34",
+        "cast": [
+          "abraham",
+          "sarah",
+          "isaac",
+          "hagar",
+          "ishmael"
+        ],
+        "approx": true,
+        "placeNote": "经文未记筵席的地点；承 20:1 与 21:34，台口取基拉耳一带旷地示意。",
+        "stage": {
+          "lat": 31.4,
+          "lon": 34.66,
+          "label": "非利士人的地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 14,
+        "to": 21,
+        "title": "别是巴旷野的水井",
+        "event": "亚伯拉罕清早拿饼和一皮袋水给了夏甲，打发她走；她在别是巴的旷野走迷了路，皮袋的水用尽了，神使她的眼睛明亮，看见一口水井。童子渐长，成了弓箭手。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴的旷野",
+        "placeRef": "创 21:14",
+        "cast": [
+          "abraham",
+          "hagar",
+          "ishmael"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "创 21:19"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记别是巴的旷野与一口水井，台口取别是巴南面旷地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 31.17,
+          "lon": 34.8,
+          "label": "别是巴的旷野",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 22,
+        "to": 34,
+        "title": "别是巴之约",
+        "event": "亚比米勒与军长非各见亚伯拉罕，二人为水井彼此立约；亚伯拉罕给那地方起名叫别是巴，栽上垂丝柳树，求告耶和华永生神的名。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴",
+        "placeRef": "创 21:31",
+        "cast": [
+          "abraham",
+          "abimelech",
+          "phicol"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "创 21:30"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 21:27"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 21:27"
+          },
+          {
+            "kind": "lamb",
+            "ref": "创 21:28",
+            "count": 7
+          },
+          {
+            "kind": "tree",
+            "ref": "创 21:33"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在别是巴；台口取别是巴城外旷地示意。",
+        "stage": {
+          "lat": 31.235,
+          "lon": 34.82,
+          "label": "别是巴",
+          "clearKm": 5
+        }
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "往摩利亚地去",
+        "event": "神试验亚伯拉罕，吩咐他带独生子以撒往摩利亚地献为燔祭；他清早起来，带着两个仆人和以撒上路，第三日远远看见那地方，路上以撒问燔祭的羊羔在哪里。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "往摩利亚地的路上",
+        "placeRef": "创 22:3",
+        "cast": [
+          "abraham",
+          "isaac"
+        ],
+        "toPlaceId": "gen_moriah",
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "创 22:3",
+            "count": 1
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文未记启程之地与三日路程的途经处；承 21:33 与 22:19 取别是巴往北的旷野示意；终点为摩利亚地。",
+        "stage": {
+          "lat": 31.45,
+          "lon": 34.98,
+          "label": "往摩利亚地的路上",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 9,
+        "to": 14,
+        "title": "耶和华以勒",
+        "event": "亚伯拉罕筑坛摆柴，捆绑以撒，伸手拿刀；耶和华的使者从天上呼叫阻止，他看见两角扣在小树中的公羊，取来代替儿子献为燔祭。",
+        "placeId": "gen_moriah",
+        "placeLabel": "摩利亚地的山上",
+        "placeRef": "创 22:2",
+        "cast": [
+          "abraham",
+          "isaac"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "创 22:9"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 22:13",
+            "count": 1
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记神所指示的摩利亚地一座山，确切位置未记；台口取摩利亚地标示意。",
+        "stage": {
+          "lat": 31.775,
+          "lon": 35.245,
+          "label": "摩利亚地的山上",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 15,
+        "to": 19,
+        "title": "再次应许",
+        "event": "使者第二次从天上呼叫，耶和华指着自己起誓应许赐福；亚伯拉罕回到仆人那里，一同往别是巴去，住在别是巴。",
+        "placeId": "gen_moriah",
+        "placeLabel": "摩利亚地的山上",
+        "placeRef": "创 22:2",
+        "cast": [
+          "abraham"
+        ],
+        "toPlaceId": "gen_beersheba",
+        "approx": true,
+        "placeNote": "确切山头经文未记；台口取摩利亚地标示意。",
+        "stage": {
+          "lat": 31.775,
+          "lon": 35.245,
+          "label": "摩利亚地的山上",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 20,
+        "to": 24,
+        "title": "拿鹤的后代",
+        "event": "有人告诉亚伯拉罕，他兄弟拿鹤的妻子密迦也给拿鹤生了儿子，其中彼土利生了利百加。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴",
+        "placeRef": "创 22:19",
+        "cast": [
+          "abraham"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记亚伯拉罕住在别是巴；台口取别是巴城外示意。",
+        "stage": {
+          "lat": 31.235,
+          "lon": 34.82,
+          "label": "别是巴",
+          "clearKm": 5
+        }
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "撒拉去世",
+        "event": "撒拉享寿一百二十七岁，死在迦南地的基列亚巴，就是希伯仑；亚伯拉罕为她哀恸哭号。",
+        "placeId": "gen_hebron",
+        "placeLabel": "基列亚巴 希伯仑",
+        "placeRef": "创 23:2",
+        "cast": [
+          "abraham"
+        ],
+        "approx": true,
+        "placeNote": "经文记在基列亚巴，就是希伯仑；台口取希伯仑城外示意。",
+        "stage": {
+          "lat": 31.535,
+          "lon": 35.095,
+          "label": "基列亚巴",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 3,
+        "to": 16,
+        "title": "向赫人买地",
+        "event": "亚伯拉罕向赫人下拜，求以弗仑把麦比拉洞卖给他作坟地；以弗仑在城门口当众愿送，亚伯拉罕坚持给价，平了四百舍客勒银子。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑城门",
+        "placeRef": "创 23:10",
+        "cast": [
+          "abraham",
+          "ephron"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "创 23:10"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在赫人进城的城门口；台口取希伯仑城外示意。",
+        "stage": {
+          "lat": 31.535,
+          "lon": 35.095,
+          "label": "希伯仑城门口",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 17,
+        "to": 20,
+        "title": "安葬撒拉",
+        "event": "麦比拉田连田间的洞和四围的树木，都在赫人面前定准归与亚伯拉罕；他把妻子撒拉埋葬在幔利前麦比拉田间的洞里。",
+        "placeId": "gen_hebron",
+        "placeLabel": "麦比拉洞",
+        "placeRef": "创 23:19",
+        "cast": [
+          "abraham",
+          "ephron"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "创 23:17"
+          },
+          {
+            "kind": "cave",
+            "ref": "创 23:19"
+          },
+          {
+            "kind": "tomb",
+            "ref": "创 23:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在幔利前的麦比拉田；台口取希伯仑近郊示意。",
+        "stage": {
+          "lat": 31.545,
+          "lon": 35.115,
+          "label": "幔利前的麦比拉田",
+          "clearKm": 5
+        }
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "老仆人起誓",
+        "event": "亚伯拉罕年纪老迈，叫管理他全业最老的仆人起誓，不可在迦南女子中为以撒娶妻，要往他本地本族去娶。",
+        "placeId": "gen_hebron",
+        "placeLabel": "迦南地（地点经文未记）",
+        "placeRef": "创 24:3",
+        "cast": [
+          "abraham",
+          "servant_abraham"
+        ],
+        "approx": true,
+        "placeNote": "经文未记立誓的地点；承 23 章亚伯拉罕居希伯仑，台口取希伯仑近郊示意。",
+        "stage": {
+          "lat": 31.55,
+          "lon": 35.08,
+          "label": "迦南地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 10,
+        "to": 27,
+        "title": "井旁遇见利百加",
+        "event": "仆人带着十匹骆驼到了拿鹤的城，天将晚在城外水井旁祷告；利百加出来打水，给他喝，又为骆驼打水，他便低头向耶和华下拜。",
+        "placeId": "gen_haran",
+        "placeLabel": "拿鹤城外的水井",
+        "placeRef": "创 24:11",
+        "cast": [
+          "servant_abraham",
+          "rebekah"
+        ],
+        "scene": [
+          {
+            "kind": "camels",
+            "ref": "创 24:10",
+            "count": 10
+          },
+          {
+            "kind": "well",
+            "ref": "创 24:11"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在美索不达米亚拿鹤的城外；台口取哈兰一带示意。",
+        "stage": {
+          "lat": 36.85,
+          "lon": 39.0,
+          "label": "拿鹤城外的水井",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 28,
+        "to": 60,
+        "title": "在彼土利家提亲",
+        "event": "利百加跑去告诉母家，拉班出来迎接仆人，请进房屋；仆人述说来意，拉班和彼土利说这事出于耶和华，利百加说愿意去，家人给她祝福后打发她走。",
+        "placeId": "gen_haran",
+        "placeLabel": "拿鹤的城",
+        "placeRef": "创 24:10",
+        "cast": [
+          "servant_abraham",
+          "rebekah",
+          "laban",
+          "bethuel"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "创 24:29"
+          },
+          {
+            "kind": "house",
+            "ref": "创 24:31"
+          },
+          {
+            "kind": "camels",
+            "ref": "创 24:32"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记拿鹤的城在美索不达米亚；台口取哈兰一带示意。",
+        "stage": {
+          "lat": 36.86,
+          "lon": 39.03,
+          "label": "拿鹤的城",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 61,
+        "to": 67,
+        "title": "以撒迎娶利百加",
+        "event": "利百加骑上骆驼跟着仆人去了；天将晚，以撒在田间默想，举目见骆驼来了，利百加见他便蒙上帕子；以撒领她进了母亲撒拉的帐棚，娶她为妻，并且爱她。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "南地",
+        "placeRef": "创 24:62",
+        "cast": [
+          "isaac",
+          "rebekah",
+          "servant_abraham"
+        ],
+        "scene": [
+          {
+            "kind": "camels",
+            "ref": "创 24:61"
+          },
+          {
+            "kind": "tent",
+            "ref": "创 24:67"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记以撒住在南地、在田间默想；台口取别是巴以南旷地示意。",
+        "stage": {
+          "lat": 31.2,
+          "lon": 34.82,
+          "label": "南地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "基土拉的儿子",
+        "event": "亚伯拉罕又娶了基土拉，生了几个儿子；他将一切所有的都给了以撒，趁自己还在世，把礼物分给庶出的众子，打发他们往东方去。",
+        "placeId": null,
+        "placeLabel": "亚伯拉罕的晚年",
+        "placeRef": "创 25:1",
+        "cast": [
+          "abraham",
+          "keturah"
+        ],
+        "quiet": true,
+        "placeNote": "经文未记亚伯拉罕娶基土拉与分产的地点。"
+      },
+      {
+        "from": 7,
+        "to": 11,
+        "title": "亚伯拉罕去世",
+        "event": "亚伯拉罕享寿一百七十五岁，气绝而死；他两个儿子以撒、以实玛利把他埋葬在麦比拉洞里。亚伯拉罕死后，神赐福给以撒。",
+        "placeId": "gen_hebron",
+        "placeLabel": "麦比拉洞",
+        "placeRef": "创 25:9",
+        "cast": [
+          "abraham",
+          "isaac",
+          "ishmael"
+        ],
+        "scene": [
+          {
+            "kind": "cave",
+            "ref": "创 25:9"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在幔利前的麦比拉洞；台口取希伯仑近郊示意。",
+        "stage": {
+          "lat": 31.545,
+          "lon": 35.115,
+          "label": "幔利前的麦比拉洞",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 18,
+        "title": "以实玛利的后代",
+        "event": "以实玛利有十二个儿子，作了十二族的族长；他享寿一百三十七岁，气绝而死。",
+        "placeId": null,
+        "placeLabel": "以实玛利的后代",
+        "placeRef": "创 25:12",
+        "cast": [
+          "ishmael"
+        ],
+        "quiet": true,
+        "placeNote": "经文只记以实玛利诸子的名字与居处，未记确切地点。"
+      },
+      {
+        "from": 19,
+        "to": 26,
+        "title": "双子出生",
+        "event": "以撒为不生育的妻子祈求耶和华；孩子们在她腹中彼此相争。先产的身体发红，起名叫以扫；随后手抓住以扫脚跟的，起名叫雅各。",
+        "placeId": "gen_sinai_shur",
+        "placeLabel": "庇耳拉海莱附近",
+        "placeRef": "创 25:11",
+        "cast": [
+          "isaac",
+          "rebekah"
+        ],
+        "approx": true,
+        "placeNote": "经文记以撒靠近庇耳拉海莱居住（25:11），确切位置未记；台口取南地旷野示意。",
+        "stage": {
+          "lat": 30.6,
+          "lon": 34.45,
+          "label": "庇耳拉海莱附近",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 27,
+        "to": 34,
+        "title": "红豆汤换长子名分",
+        "event": "孩子渐长，以扫善于打猎，雅各常住在帐棚里；以扫从田野回来累昏了，向雅各要红汤喝，起了誓把长子的名分卖给雅各。",
+        "placeId": "gen_sinai_shur",
+        "placeLabel": "庇耳拉海莱附近",
+        "placeRef": "创 25:11",
+        "cast": [
+          "esau",
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 25:27"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记以撒靠近庇耳拉海莱居住，雅各熬汤之处未记；台口取南地旷野示意。",
+        "stage": {
+          "lat": 30.6,
+          "lon": 34.45,
+          "label": "庇耳拉海莱附近",
+          "clearKm": 5
+        }
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "以撒在基拉耳",
+        "event": "那地有饥荒，耶和华吩咐以撒不要下埃及去；他住在基拉耳，称利百加为妹子，亚比米勒从窗户里往外观看，见以撒和利百加戏玩。",
+        "placeId": "gen_gerar",
+        "placeLabel": "基拉耳",
+        "placeRef": "创 26:6",
+        "cast": [
+          "isaac",
+          "rebekah",
+          "abimelech_isaac"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "创 26:8"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在基拉耳；台口取基拉耳城外旷地示意。",
+        "stage": {
+          "lat": 31.39,
+          "lon": 34.64,
+          "label": "基拉耳",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 22,
+        "title": "争井",
+        "event": "以撒在那地耕种，那一年有百倍的收成，非利士人就嫉妒他；他在基拉耳谷支搭帐棚，重新挖井，为埃色、西提拿两口井相争，到利河伯才不争竞。",
+        "placeId": "gen_gerar",
+        "placeLabel": "基拉耳谷",
+        "placeRef": "创 26:17",
+        "cast": [
+          "isaac",
+          "abimelech_isaac"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 26:14"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 26:14"
+          },
+          {
+            "kind": "tent",
+            "ref": "创 26:17"
+          },
+          {
+            "kind": "well",
+            "ref": "创 26:19"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在基拉耳谷，确切位置未记；台口取基拉耳近郊示意。",
+        "stage": {
+          "lat": 31.36,
+          "lon": 34.58,
+          "label": "基拉耳谷",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 23,
+        "to": 33,
+        "title": "别是巴筑坛立约",
+        "event": "以撒上别是巴去，当夜耶和华向他显现，他就筑了一座坛；亚比米勒同亚户撒、非各来与他起誓立约，那一天仆人挖井得了水。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴",
+        "placeRef": "创 26:23",
+        "cast": [
+          "isaac",
+          "abimelech_isaac",
+          "phicol",
+          "ahuzzath"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "创 26:25"
+          },
+          {
+            "kind": "tent",
+            "ref": "创 26:25"
+          },
+          {
+            "kind": "well",
+            "ref": "创 26:25"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在别是巴；台口取别是巴城外旷地示意。",
+        "stage": {
+          "lat": 31.235,
+          "lon": 34.82,
+          "label": "别是巴",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "title": "以扫娶赫人女子",
+        "event": "以扫四十岁的时候娶了两个赫人的女子为妻；她们常使以撒和利百加心里愁烦。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴",
+        "placeRef": "创 26:33",
+        "cast": [
+          "esau"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文未记以扫娶妻的地点；承上文取别是巴示意。",
+        "stage": {
+          "lat": 31.235,
+          "lon": 34.82,
+          "label": "别是巴",
+          "clearKm": 5
+        }
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "以撒吩咐以扫",
+        "event": "以撒年老，眼睛昏花，叫大儿子以扫拿弓箭往田野去打猎，照他所爱的作成美味，好在未死之先给他祝福。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴（承上文）",
+        "placeRef": "创 28:10",
+        "cast": [
+          "isaac",
+          "esau"
+        ],
+        "approx": true,
+        "placeNote": "经文未记这一章的地点；承 26:33 与 28:10，台口取别是巴一带示意。",
+        "stage": {
+          "lat": 31.25,
+          "lon": 34.82,
+          "label": "以撒的帐棚",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 5,
+        "to": 17,
+        "title": "利百加的计谋",
+        "event": "利百加听见了，叫雅各从羊群里拿两只肥山羊羔来作成美味，又给他穿上以扫上好的衣服，用山羊羔皮包在他手上和颈项的光滑处。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴（承上文）",
+        "placeRef": "创 28:10",
+        "cast": [
+          "rebekah",
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "goat",
+            "ref": "创 27:9",
+            "count": 2
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文未记这一章的地点；承 26:33 与 28:10，台口取别是巴一带示意。",
+        "stage": {
+          "lat": 31.25,
+          "lon": 34.82,
+          "label": "以撒的帐棚",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 18,
+        "to": 29,
+        "title": "雅各得了祝福",
+        "event": "雅各到父亲那里；以撒摸着他说，声音是雅各的声音，手却是以扫的手，吃了喝了，就给他祝福。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴（承上文）",
+        "placeRef": "创 28:10",
+        "cast": [
+          "isaac",
+          "jacob"
+        ],
+        "approx": true,
+        "placeNote": "经文未记这一章的地点；承 26:33 与 28:10，台口取别是巴一带示意。",
+        "stage": {
+          "lat": 31.25,
+          "lon": 34.82,
+          "label": "以撒的帐棚",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 30,
+        "to": 40,
+        "title": "以扫痛哭",
+        "event": "雅各刚出来，以扫就打猎回来；以撒大大地战兢，以扫放声痛哭，说我父啊，求你也为我祝福。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴（承上文）",
+        "placeRef": "创 28:10",
+        "cast": [
+          "isaac",
+          "esau"
+        ],
+        "approx": true,
+        "placeNote": "经文未记这一章的地点；承 26:33 与 28:10，台口取别是巴一带示意。",
+        "stage": {
+          "lat": 31.25,
+          "lon": 34.82,
+          "label": "以撒的帐棚",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 41,
+        "to": 46,
+        "title": "利百加打发雅各",
+        "event": "以扫因父亲给雅各祝的福就怨恨他，心里说要杀死雅各；利百加叫雅各逃往哈兰她哥哥拉班那里去，又对以撒说她厌烦赫人的女子。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴（承上文）",
+        "placeRef": "创 28:10",
+        "cast": [
+          "rebekah",
+          "jacob",
+          "isaac"
+        ],
+        "approx": true,
+        "placeNote": "经文未记这一章的地点；承 26:33 与 28:10，台口取别是巴一带示意。",
+        "stage": {
+          "lat": 31.25,
+          "lon": 34.82,
+          "label": "以撒的帐棚",
+          "clearKm": 5
+        }
+      }
+    ],
+    "28": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "以撒打发雅各",
+        "event": "以撒叫了雅各来给他祝福，嘱咐他不要娶迦南的女子，要往巴旦亚兰，在母舅拉班的女儿中娶一女为妻。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴（承上文）",
+        "placeRef": "创 28:10",
+        "cast": [
+          "isaac",
+          "jacob"
+        ],
+        "approx": true,
+        "placeNote": "经文未记这一幕的地点；承 28:10 雅各出别是巴，台口取别是巴一带示意。",
+        "stage": {
+          "lat": 31.25,
+          "lon": 34.82,
+          "label": "以撒的帐棚",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 6,
+        "to": 9,
+        "title": "以扫又娶妻",
+        "event": "以扫见迦南的女子不合父亲的心意，就往以实玛利那里去，又娶了亚伯拉罕儿子以实玛利的女儿玛哈拉为妻。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴（承上文）",
+        "placeRef": "创 28:10",
+        "cast": [
+          "esau"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文未记以扫往以实玛利处的路程与地点；承上文取别是巴示意。",
+        "stage": {
+          "lat": 31.25,
+          "lon": 34.82,
+          "label": "以撒的帐棚",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 10,
+        "to": 10,
+        "title": "雅各离开别是巴",
+        "event": "雅各出了别是巴，向哈兰走去。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴",
+        "placeRef": "创 28:10",
+        "cast": [
+          "jacob"
+        ],
+        "toPlaceId": "gen_bethel",
+        "approx": true,
+        "placeNote": "经文记雅各出别是巴向哈兰去；台口取别是巴城外示意，终点为伯特利。",
+        "stage": {
+          "lat": 31.25,
+          "lon": 34.82,
+          "label": "别是巴",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 11,
+        "to": 22,
+        "title": "伯特利枕石而卧",
+        "event": "雅各因太阳已落，在一个地方拾起石头枕在头下睡了；清早起来，把枕的石头立作柱子，浇油在上面，给那地方起名叫伯特利。",
+        "placeId": "gen_bethel",
+        "placeLabel": "路斯（伯特利）",
+        "placeRef": "创 28:19",
+        "cast": [
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "stone_heap",
+            "ref": "创 28:11"
+          },
+          {
+            "kind": "pillar",
+            "ref": "创 28:18"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记那地方起先名叫路斯，后称伯特利；台口取伯特利近郊旷野示意；梦中梯子与使者不画实体。",
+        "stage": {
+          "lat": 31.935,
+          "lon": 35.225,
+          "label": "路斯（伯特利）",
+          "clearKm": 5
+        }
+      }
+    ],
+    "29": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "井旁遇见拉结",
+        "event": "雅各到了东方人之地，在田间的井旁向牧人打听拉班；拉结领着羊来了，雅各把石头转离井口，饮他母舅的羊，与拉结亲嘴，就放声而哭。",
+        "placeId": "gen_haran",
+        "placeLabel": "东方人之地的井",
+        "placeRef": "创 29:4",
+        "cast": [
+          "jacob",
+          "rachel",
+          "laban"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "创 29:2"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 29:2",
+            "count": 3
+          },
+          {
+            "kind": "stone_heap",
+            "ref": "创 29:2"
+          },
+          {
+            "kind": "house",
+            "ref": "创 29:13"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记牧人是哈兰来的、井在田间；台口取哈兰近郊田间示意。",
+        "stage": {
+          "lat": 36.83,
+          "lon": 39.0,
+          "label": "东方人之地的井",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "title": "七年又七年",
+        "event": "雅各为拉结服事拉班七年，看这七年如同几天；到晚上拉班却把利亚送来，雅各又为拉结服事了七年。",
+        "placeId": "gen_haran",
+        "placeLabel": "哈兰",
+        "placeRef": "创 29:4",
+        "cast": [
+          "jacob",
+          "laban",
+          "leah",
+          "rachel",
+          "zilpah",
+          "bilhah"
+        ],
+        "approx": true,
+        "placeNote": "经文记在拉班家所在的东方人之地；台口取哈兰一带示意。",
+        "stage": {
+          "lat": 36.86,
+          "lon": 39.03,
+          "label": "拉班的家",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 31,
+        "to": 35,
+        "title": "利亚生四子",
+        "event": "耶和华见利亚失宠，就使她生育；她生了流便、西缅、利未、犹大，这才停了生育。",
+        "placeId": "gen_haran",
+        "placeLabel": "哈兰",
+        "placeRef": "创 29:4",
+        "cast": [
+          "leah",
+          "jacob"
+        ],
+        "approx": true,
+        "placeNote": "经文未记生子的具体地点；承上文取哈兰一带示意。",
+        "stage": {
+          "lat": 36.86,
+          "lon": 39.03,
+          "label": "拉班的家",
+          "clearKm": 5
+        }
+      }
+    ],
+    "30": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "众子出生",
+        "event": "拉结见自己不生育就嫉妒姐姐，把使女辟拉给雅各为妾；利亚也把使女悉帕给雅各；利亚又生了几个儿子和女儿。神顾念拉结，她生了约瑟。",
+        "placeId": "gen_haran",
+        "placeLabel": "哈兰",
+        "placeRef": "创 29:4",
+        "cast": [
+          "jacob",
+          "rachel",
+          "leah",
+          "bilhah",
+          "zilpah"
+        ],
+        "scene": [
+          {
+            "kind": "wheat",
+            "ref": "创 30:14"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文未记生子的具体地点；承 29 章取哈兰一带示意；初生婴孩不上台。",
+        "stage": {
+          "lat": 36.86,
+          "lon": 39.03,
+          "label": "拉班的家",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 25,
+        "to": 43,
+        "title": "有点有斑的羊",
+        "event": "雅各求拉班打发他走，二人约定以有点的、有斑的和黑色的羊为工价；雅各极其发大，得了许多的羊群、仆婢、骆驼和驴。",
+        "placeId": "gen_haran",
+        "placeLabel": "哈兰的牧场",
+        "placeRef": "创 30:25",
+        "cast": [
+          "jacob",
+          "laban"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 30:32"
+          },
+          {
+            "kind": "goat",
+            "ref": "创 30:32"
+          },
+          {
+            "kind": "almond",
+            "ref": "创 30:37"
+          },
+          {
+            "kind": "camels",
+            "ref": "创 30:43"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "创 30:43"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在拉班的羊群牧场，确切位置未记；台口取哈兰近郊牧地示意。",
+        "stage": {
+          "lat": 36.84,
+          "lon": 39.07,
+          "label": "拉班的牧场",
+          "clearKm": 5
+        }
+      }
+    ],
+    "31": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "决定回迦南",
+        "event": "雅各见拉班和他儿子们的脸色不如从前；耶和华吩咐他回去，他就叫拉结和利亚到田野羊群那里商议，她们都同意离开。",
+        "placeId": "gen_haran",
+        "placeLabel": "巴旦亚兰田野",
+        "placeRef": "创 31:4",
+        "cast": [
+          "jacob",
+          "rachel",
+          "leah"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 31:4"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记雅各在田野羊群那里商议；台口取哈兰一带旷野示意。",
+        "stage": {
+          "lat": 36.82,
+          "lon": 39.0,
+          "label": "巴旦亚兰田野",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 17,
+        "to": 21,
+        "title": "背着拉班逃走",
+        "event": "拉班剪羊毛去了，雅各使儿子和妻子都骑上骆驼，赶着一切牲畜，背着拉班渡过大河，面向基列山行去；拉结偷了她父亲家中的神像。",
+        "placeId": "gen_haran",
+        "placeLabel": "哈兰一带 往基列山",
+        "placeRef": "创 31:21",
+        "cast": [
+          "jacob",
+          "rachel",
+          "leah"
+        ],
+        "toPlaceId": "penuel_jabbok",
+        "scene": [
+          {
+            "kind": "camels",
+            "ref": "创 31:17"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 31:18"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记离开拉班、渡大河、向基列山；起点取哈兰一带旷野示意。",
+        "stage": {
+          "lat": 36.82,
+          "lon": 39.0,
+          "label": "巴旦亚兰田野",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 22,
+        "to": 24,
+        "title": "拉班带人追赶",
+        "event": "第三日有人告诉拉班雅各逃走，他带着众弟兄追了七日，到了基列山；夜间神在梦中吩咐拉班不可与雅各说好说歹。",
+        "placeId": "gen_haran",
+        "placeLabel": "哈兰一带 往基列山",
+        "placeRef": "创 31:23",
+        "cast": [
+          "laban"
+        ],
+        "toPlaceId": "penuel_jabbok",
+        "approx": true,
+        "placeNote": "拉班自哈兰一带出发追赶；台口取哈兰一带旷野示意，神在梦中不立像。",
+        "stage": {
+          "lat": 36.82,
+          "lon": 39.0,
+          "label": "巴旦亚兰田野",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 25,
+        "to": 42,
+        "title": "基列山搜神像与申辩",
+        "event": "拉班在基列山追上雅各，摸遍帐棚没有搜出神像；雅各发怒责备，述说自己二十年的劳苦。",
+        "placeId": "penuel_jabbok",
+        "placeLabel": "基列山",
+        "placeRef": "创 31:25",
+        "cast": [
+          "jacob",
+          "laban",
+          "rachel"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 31:25"
+          },
+          {
+            "kind": "camels",
+            "ref": "创 31:34"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在基列山上；台口取基列山地示意，人物立于旱地。",
+        "stage": {
+          "lat": 32.33,
+          "lon": 35.76,
+          "label": "基列山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 43,
+        "to": 55,
+        "title": "立柱堆石为证",
+        "event": "雅各拿石头立作柱子，弟兄们堆起石堆，名叫迦累得，又叫米斯巴；拉班清早起来，与外孙和女儿亲嘴祝福，回往自己的地方去了。",
+        "placeId": "penuel_jabbok",
+        "placeLabel": "基列山 米斯巴",
+        "placeRef": "创 31:49",
+        "cast": [
+          "jacob",
+          "laban",
+          "leah",
+          "rachel"
+        ],
+        "scene": [
+          {
+            "kind": "pillar",
+            "ref": "创 31:45"
+          },
+          {
+            "kind": "stone_heap",
+            "ref": "创 31:46"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在基列山上，石堆名迦累得、米斯巴；台口取基列山地示意。",
+        "stage": {
+          "lat": 32.33,
+          "lon": 35.76,
+          "label": "米斯巴 迦累得",
+          "clearKm": 5
+        }
+      }
+    ],
+    "32": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "玛哈念",
+        "event": "雅各仍旧行路，神的使者遇见他；他说这是神的军兵，就给那地方起名叫玛哈念。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念",
+        "placeRef": "创 32:2",
+        "cast": [
+          "jacob"
+        ],
+        "approx": true,
+        "placeNote": "玛哈念在雅博河北侧；台口取该处旱地示意，神的使者不立像。",
+        "stage": {
+          "lat": 32.19,
+          "lon": 35.67,
+          "label": "玛哈念",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 3,
+        "to": 12,
+        "title": "惧怕与祷告",
+        "event": "雅各打发人去见以扫，回来说以扫带着四百人迎着他来；他甚惧怕，把人口和牲畜分作两队，求耶和华救他。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念",
+        "placeRef": "创 32:7",
+        "cast": [
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 32:7"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 32:7"
+          },
+          {
+            "kind": "camels",
+            "ref": "创 32:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记雅各在玛哈念一带；台口取玛哈念旱地示意。",
+        "stage": {
+          "lat": 32.19,
+          "lon": 35.67,
+          "label": "玛哈念",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 13,
+        "to": 21,
+        "title": "预备礼物",
+        "event": "雅各从所有的物中拿礼物送给以扫，每样各分一群，交在仆人手下，叫他们在前头过去，使群群相离。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念一带",
+        "placeRef": "创 32:13",
+        "cast": [
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "goat",
+            "ref": "创 32:14"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 32:14"
+          },
+          {
+            "kind": "camels",
+            "ref": "创 32:15"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 32:15"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "创 32:15"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记当夜仍住在玛哈念营中；台口取玛哈念旱地示意，牲畜只摆代表数。",
+        "stage": {
+          "lat": 32.19,
+          "lon": 35.67,
+          "label": "玛哈念",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 22,
+        "to": 32,
+        "title": "雅博渡口摔跤",
+        "event": "雅各夜间带妻子、使女、十一个儿子过了雅博渡口，自己独留；有一个人与他摔跤直到黎明，给他改名以色列，他就起名毗努伊勒。",
+        "placeId": "penuel_jabbok",
+        "placeLabel": "雅博渡口 毗努伊勒",
+        "placeRef": "创 32:22",
+        "cast": [
+          "jacob",
+          "leah",
+          "rachel",
+          "bilhah",
+          "zilpah"
+        ],
+        "approx": true,
+        "placeNote": "经文记雅博渡口与毗努伊勒；台口取雅博河岸旱地示意，人物立于河岸，摔跤的那一位不立像。",
+        "stage": {
+          "lat": 32.19,
+          "lon": 35.64,
+          "label": "雅博渡口 毗努伊勒",
+          "clearKm": 5
+        }
+      }
+    ],
+    "33": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "分队与七拜",
+        "event": "雅各举目见以扫带着四百人来了，就把孩子们分开交给利亚、拉结和两个使女，自己在前头过去，一连七次俯伏在地。",
+        "placeId": "penuel_jabbok",
+        "placeLabel": "毗努伊勒附近",
+        "placeRef": "创 33:1",
+        "cast": [
+          "jacob",
+          "esau",
+          "leah",
+          "rachel",
+          "bilhah",
+          "zilpah",
+          "joseph"
+        ],
+        "approx": true,
+        "placeNote": "经文记在毗努伊勒渡口北侧相遇；台口取雅博河岸旱地示意。",
+        "stage": {
+          "lat": 32.19,
+          "lon": 35.65,
+          "label": "毗努伊勒",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 4,
+        "to": 11,
+        "title": "相拥与礼物",
+        "event": "以扫跑来迎接他，抱住他，搂着他的颈项与他亲嘴，两个人就哭了；雅各再三地求，以扫才收下礼物。",
+        "placeId": "penuel_jabbok",
+        "placeLabel": "毗努伊勒附近",
+        "placeRef": "创 33:4",
+        "cast": [
+          "jacob",
+          "esau"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 33:8"
+          },
+          {
+            "kind": "goat",
+            "ref": "创 33:8"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在毗努伊勒渡口北侧相遇；台口取雅博河岸旱地示意。",
+        "stage": {
+          "lat": 32.19,
+          "lon": 35.65,
+          "label": "毗努伊勒",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 16,
+        "title": "分路",
+        "event": "以扫提议同行，雅各说孩子娇嫩，请他先走；以扫当日起行回往西珥去了。",
+        "placeId": "penuel_jabbok",
+        "placeLabel": "毗努伊勒附近",
+        "placeRef": "创 33:16",
+        "cast": [
+          "jacob",
+          "esau"
+        ],
+        "approx": true,
+        "placeNote": "经文记在毗努伊勒渡口北侧相遇；台口取雅博河岸旱地示意。",
+        "stage": {
+          "lat": 32.19,
+          "lon": 35.65,
+          "label": "毗努伊勒",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 17,
+        "to": 17,
+        "title": "疏割盖房搭棚",
+        "event": "雅各往疏割去，在那里为自己盖造房屋，又为牲畜搭棚。",
+        "placeId": "penuel_jabbok",
+        "placeLabel": "疏割",
+        "placeRef": "创 33:17",
+        "cast": [
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "创 33:17"
+          },
+          {
+            "kind": "booth",
+            "ref": "创 33:17"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 33:17"
+          }
+        ],
+        "approx": true,
+        "placeNote": "疏割在约旦河东近雅博河；经文无确切坐标，台口取河谷东侧旱地示意。",
+        "stage": {
+          "lat": 32.2,
+          "lon": 35.6,
+          "label": "疏割",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 18,
+        "to": 20,
+        "title": "示剑买地筑坛",
+        "event": "雅各平平安安地到了迦南地的示剑城，在城东支搭帐棚，用一百块银子买了那块地，在那里筑了一座坛。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑城",
+        "placeRef": "创 33:18",
+        "cast": [
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 33:19"
+          },
+          {
+            "kind": "altar",
+            "ref": "创 33:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "示剑城在以巴路山与基利心山之间；台口取城东旱地示意，不用城邑常驻聚落。",
+        "stage": {
+          "lat": 32.215,
+          "lon": 35.3,
+          "label": "示剑城东",
+          "clearKm": 5
+        }
+      }
+    ],
+    "34": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "底拿受辱",
+        "event": "利亚给雅各所生的女儿底拿出去，要见那地的女子们；那地的主希未人哈抹的儿子示剑玷辱了她，又恋慕她。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑城",
+        "placeRef": "创 34:1",
+        "cast": [
+          "dinah",
+          "shechem_son_of_hamor"
+        ],
+        "approx": true,
+        "placeNote": "示剑城在以巴路山与基利心山之间；台口取城外旱地示意。",
+        "stage": {
+          "lat": 32.215,
+          "lon": 35.3,
+          "label": "示剑",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 5,
+        "to": 19,
+        "title": "提亲与诡诈的条件",
+        "event": "雅各听说，等儿子们从田野回来；哈抹出来提亲，雅各的儿子们用诡诈的话回答，要城里男丁都受割礼。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑城",
+        "placeRef": "创 34:6",
+        "cast": [
+          "jacob",
+          "hamor",
+          "shechem_son_of_hamor"
+        ],
+        "approx": true,
+        "placeNote": "示剑城在以巴路山与基利心山之间；台口取城外旱地示意。",
+        "stage": {
+          "lat": 32.215,
+          "lon": 35.3,
+          "label": "示剑",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 20,
+        "to": 24,
+        "title": "城门口说服本城人",
+        "event": "哈抹和他儿子示剑到本城的门口，对城里的人说，要与雅各一家联姻，只要男丁都受割礼；众人都听从了。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑城门口",
+        "placeRef": "创 34:20",
+        "cast": [
+          "hamor",
+          "shechem_son_of_hamor"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "创 34:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在示剑城门口；台口取城外旱地示意，城门按节摆出。",
+        "stage": {
+          "lat": 32.215,
+          "lon": 35.3,
+          "label": "示剑城门口",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 25,
+        "to": 31,
+        "title": "西缅利未杀城",
+        "event": "第三天众人正在疼痛，西缅和利未各拿刀剑杀了一切男丁，把底拿从示剑家里带出来；雅各说他们连累了自己。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑城",
+        "placeRef": "创 34:25",
+        "cast": [
+          "simeon",
+          "levi",
+          "dinah",
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 34:28"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 34:28"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "创 34:28"
+          }
+        ],
+        "approx": true,
+        "placeNote": "示剑城在以巴路山与基利心山之间；台口取城外旱地示意。",
+        "stage": {
+          "lat": 32.215,
+          "lon": 35.3,
+          "label": "示剑",
+          "clearKm": 5
+        }
+      }
+    ],
+    "35": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "除掉外邦神",
+        "event": "神吩咐雅各上伯特利去；雅各叫家中人除掉外邦神，把神像和耳环藏在示剑的橡树底下，众人起行，没有人追赶。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑",
+        "placeRef": "创 35:4",
+        "cast": [
+          "jacob"
+        ],
+        "toPlaceId": "gen_bethel",
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "创 35:4"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在示剑藏外邦神；台口取示剑城外旱地示意，神吩咐不立像。",
+        "stage": {
+          "lat": 32.215,
+          "lon": 35.3,
+          "label": "示剑橡树",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "title": "伯特利筑坛",
+        "event": "雅各和与他同在的众人到了迦南地的路斯，就是伯特利，在那里筑了一座坛，起名叫伊勒伯特利。",
+        "placeId": "gen_bethel",
+        "placeLabel": "伯特利",
+        "placeRef": "创 35:6",
+        "cast": [
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "创 35:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "伯特利在示剑南面山地；台口取城外旱地示意。",
+        "stage": {
+          "lat": 31.94,
+          "lon": 35.23,
+          "label": "伯特利",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 15,
+        "title": "底波拉与改名以色列",
+        "event": "利百加的奶母底波拉死了，葬在伯特利下边橡树底下；神又向雅各显现赐福，改名以色列，雅各在那里立石柱。",
+        "placeId": "gen_bethel",
+        "placeLabel": "伯特利",
+        "placeRef": "创 35:8",
+        "cast": [
+          "jacob",
+          "deborah_nurse"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "创 35:8"
+          },
+          {
+            "kind": "pillar",
+            "ref": "创 35:14"
+          }
+        ],
+        "approx": true,
+        "placeNote": "伯特利在示剑南面山地；台口取城外旱地示意，神的显现不立像。",
+        "stage": {
+          "lat": 31.94,
+          "lon": 35.23,
+          "label": "伯特利",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 16,
+        "to": 20,
+        "title": "拉结生便雅悯而死",
+        "event": "他们从伯特利起行，离以法他还有一段路程，拉结临产艰难；她生了便雅悯就死了，葬在以法他的路旁，雅各在她的坟上立了一统碑。",
+        "placeId": "gen_moriah",
+        "placeLabel": "往以法他的路旁",
+        "placeRef": "创 35:16",
+        "cast": [
+          "jacob",
+          "rachel",
+          "benjamin"
+        ],
+        "scene": [
+          {
+            "kind": "pillar",
+            "ref": "创 35:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在往以法他的路上，以法他就是伯利恒；台口取伯利恒北路旁示意。",
+        "stage": {
+          "lat": 31.72,
+          "lon": 35.2,
+          "label": "以法他路旁",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 21,
+        "to": 26,
+        "title": "以得台与十二子",
+        "event": "以色列起行，在以得台那边支搭帐棚；流便去与他父亲的妾辟拉同寝，以色列也听见了。雅各共有十二个儿子。",
+        "placeId": "gen_moriah",
+        "placeLabel": "以得台那边",
+        "placeRef": "创 35:21",
+        "cast": [
+          "jacob",
+          "reuben",
+          "bilhah"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "创 35:21"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记「以得台那边」，具体位置不详；取伯利恒与希伯仑途中示意。",
+        "stage": {
+          "lat": 31.67,
+          "lon": 35.19,
+          "label": "以得台那边",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 27,
+        "to": 29,
+        "title": "以撒去世",
+        "event": "雅各来到幔利他父亲以撒那里，就是希伯仑；以撒活了一百八十岁，死了，他两个儿子以扫、雅各把他埋葬了。",
+        "placeId": "gen_hebron",
+        "placeLabel": "幔利 希伯仑",
+        "placeRef": "创 35:27",
+        "cast": [
+          "jacob",
+          "esau",
+          "isaac"
+        ],
+        "approx": true,
+        "placeNote": "幔利在希伯仑北侧；台口取该处旱地示意。",
+        "stage": {
+          "lat": 31.55,
+          "lon": 35.11,
+          "label": "幔利",
+          "clearKm": 5
+        }
+      }
+    ],
+    "36": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "以扫迁往西珥",
+        "event": "以扫带着妻子、儿女和一切货财牲畜，离了他兄弟雅各往别处去，因为二人的财物太多；于是以扫住在西珥山里。",
+        "placeId": "gen_seir",
+        "placeLabel": "西珥山",
+        "placeRef": "创 36:8",
+        "cast": [
+          "esau"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "创 36:6"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 36:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "西珥山即以东山地；台口取该处旱地示意。",
+        "stage": {
+          "lat": 30.35,
+          "lon": 35.45,
+          "label": "西珥山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 9,
+        "to": 43,
+        "title": "以东的族长与君王",
+        "event": "以扫的子孙、西珥的何利人，以及以色列人未有君王治理以先在以东地作王的，都记在这里。",
+        "placeId": "gen_seir",
+        "placeLabel": "西珥山 以东地",
+        "placeRef": "创 36:9",
+        "cast": [
+          "esau"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "世系与名录，只取以东山地示意，不摆名录里的人物与城邑。",
+        "stage": {
+          "lat": 30.35,
+          "lon": 35.45,
+          "label": "西珥山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "37": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "约瑟与彩衣",
+        "event": "约瑟十七岁，与哥哥们一同牧羊；父亲爱他，给他作了一件彩衣，哥哥们就恨他；他述说所作的梦，哥哥们越发嫉妒。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑谷",
+        "placeRef": "创 37:14",
+        "cast": [
+          "joseph",
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 37:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记雅各住在迦南地，37:14 称他住希伯仑谷；台口取希伯仑谷旱地示意，两个梦的内容不摆成实物。",
+        "stage": {
+          "lat": 31.55,
+          "lon": 35.11,
+          "label": "希伯仑谷",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 14,
+        "title": "奉命去看哥哥们",
+        "event": "哥哥们往示剑去放父亲的羊；以色列打发约瑟出希伯仑谷，去看哥哥们和羊群平安不平安。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑谷",
+        "placeRef": "创 37:14",
+        "cast": [
+          "joseph",
+          "jacob"
+        ],
+        "approx": true,
+        "placeNote": "经文记雅各住在希伯仑谷；台口取该处旱地示意。",
+        "stage": {
+          "lat": 31.55,
+          "lon": 35.11,
+          "label": "希伯仑谷",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 17,
+        "title": "示剑田野遇人",
+        "event": "约瑟到了示剑，在田野走迷了路；有人遇见他，告诉他哥哥们已往多坍去了。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑田野",
+        "placeRef": "创 37:15",
+        "cast": [
+          "joseph"
+        ],
+        "toPlaceId": "gen_dothan",
+        "approx": true,
+        "placeNote": "示剑城在以巴路山与基利心山之间；田野取城外旱地示意。",
+        "stage": {
+          "lat": 32.215,
+          "lon": 35.3,
+          "label": "示剑田野",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 18,
+        "to": 28,
+        "title": "坑里与二十舍客勒",
+        "event": "哥哥们剥了彩衣，把约瑟丢在空坑里；有商人经过，哥哥们就把他卖给以实玛利人，得了二十舍客勒银子。",
+        "placeId": "gen_dothan",
+        "placeLabel": "多坍",
+        "placeRef": "创 37:17",
+        "cast": [
+          "joseph",
+          "reuben",
+          "judah"
+        ],
+        "scene": [
+          {
+            "kind": "pit",
+            "ref": "创 37:24"
+          },
+          {
+            "kind": "camels",
+            "ref": "创 37:25"
+          }
+        ],
+        "approx": true,
+        "placeNote": "多坍平原在示剑北面，经文记哥哥们在那里放羊；台口取多坍旱地示意。",
+        "stage": {
+          "lat": 32.41,
+          "lon": 35.24,
+          "label": "多坍",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 29,
+        "to": 32,
+        "title": "染血的彩衣",
+        "event": "流便回到坑边，不见约瑟，就撕裂衣服；哥哥们杀了一只公山羊，把彩衣染了血，打发人送到父亲那里。",
+        "placeId": "gen_dothan",
+        "placeLabel": "多坍",
+        "placeRef": "创 37:29",
+        "cast": [
+          "reuben"
+        ],
+        "scene": [
+          {
+            "kind": "pit",
+            "ref": "创 37:29"
+          },
+          {
+            "kind": "goat",
+            "count": 1,
+            "ref": "创 37:31"
+          }
+        ],
+        "approx": true,
+        "placeNote": "多坍平原在示剑北面；台口取多坍旱地示意。",
+        "stage": {
+          "lat": 32.41,
+          "lon": 35.24,
+          "label": "多坍",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 33,
+        "to": 35,
+        "title": "雅各认衣悲哀",
+        "event": "雅各认出是儿子的外衣，说有恶兽把约瑟吞了；就撕裂衣服，腰间围上麻布，为他儿子悲哀了多日，儿女安慰他也不肯受安慰。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑谷",
+        "placeRef": "创 37:34",
+        "cast": [
+          "jacob"
+        ],
+        "approx": true,
+        "placeNote": "经文记雅各住在希伯仑谷；台口取该处旱地示意。",
+        "stage": {
+          "lat": 31.55,
+          "lon": 35.11,
+          "label": "希伯仑谷",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 36,
+        "to": 36,
+        "title": "卖到波提乏家",
+        "event": "米甸人把约瑟卖到埃及，卖给法老的内臣护卫长波提乏。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及",
+        "placeRef": "创 37:36",
+        "cast": [
+          "joseph",
+          "potiphar"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城邑；台口取孟菲斯东侧旱地示意，不落尼罗河。",
+        "stage": {
+          "lat": 30.04,
+          "lon": 31.38,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "38": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "犹大的家",
+        "event": "犹大离开他弟兄下去，到亚杜兰人希拉那里，娶了迦南人书亚的女儿，生了三个儿子；长子珥、次子俄南相继死了，犹大叫儿妇他玛回父家守寡。",
+        "placeId": "gen_hebron",
+        "placeLabel": "亚杜兰一带",
+        "placeRef": "创 38:1",
+        "cast": [
+          "judah",
+          "hirah",
+          "tamar"
+        ],
+        "approx": true,
+        "placeNote": "经文记犹大下到亚杜兰人希拉那里；台口取犹大山地西侧亚杜兰一带示意。",
+        "stage": {
+          "lat": 31.64,
+          "lon": 35.0,
+          "label": "亚杜兰一带",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 23,
+        "title": "伊拿印城门口",
+        "event": "犹大的妻死后，他和朋友希拉上亭拿剪羊毛；他玛蒙着脸坐在伊拿印城门口，犹大不知是儿妇，留下印、带子和杖作当头。",
+        "placeId": "gen_hebron",
+        "placeLabel": "亭拿路上 伊拿印",
+        "placeRef": "创 38:14",
+        "cast": [
+          "judah",
+          "tamar",
+          "hirah"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "创 38:12"
+          },
+          {
+            "kind": "gate",
+            "ref": "创 38:14"
+          },
+          {
+            "kind": "goat",
+            "count": 1,
+            "ref": "创 38:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "亭拿在犹大山地西侧，经文记伊拿印在往亭拿的路上；台口取该处旱地示意。",
+        "stage": {
+          "lat": 31.78,
+          "lon": 34.92,
+          "label": "亭拿路上伊拿印",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 24,
+        "to": 30,
+        "title": "她比我更有义",
+        "event": "约过了三个月，犹大听说他玛有了身孕；她拿出印、带子和杖，犹大承认说：她比我更有义。她生了双生子，名叫法勒斯和谢拉。",
+        "placeId": "gen_hebron",
+        "placeLabel": "亚杜兰一带",
+        "placeRef": "创 38:24",
+        "cast": [
+          "judah",
+          "tamar"
+        ],
+        "approx": true,
+        "placeNote": "经文未记此段的确切地点；取犹大家所在的亚杜兰一带示意。",
+        "stage": {
+          "lat": 31.64,
+          "lon": 35.0,
+          "label": "亚杜兰一带",
+          "clearKm": 5
+        }
+      }
+    ],
+    "39": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "波提乏家",
+        "event": "约瑟被带下埃及去，法老的内臣护卫长波提乏买了他；约瑟住在主人家里，主人派他管理家务，把一切所有的都交在他手里。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 波提乏家",
+        "placeRef": "创 39:1",
+        "cast": [
+          "joseph",
+          "potiphar"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "创 39:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城邑；台口取孟菲斯东侧旱地示意，不落尼罗河。",
+        "stage": {
+          "lat": 30.04,
+          "lon": 31.38,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 7,
+        "to": 19,
+        "title": "拒绝主母",
+        "event": "主人的妻天天和约瑟说话，约瑟不听从；她拉住他的衣裳，约瑟丢下衣裳跑到外边去了；她反说约瑟要戏弄她，主人听了就怒气发作。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 波提乏家",
+        "placeRef": "创 39:7",
+        "cast": [
+          "joseph",
+          "potiphar_wife",
+          "potiphar"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "创 39:11"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城邑；台口取孟菲斯东侧旱地示意，不落尼罗河。",
+        "stage": {
+          "lat": 30.04,
+          "lon": 31.38,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 20,
+        "to": 23,
+        "title": "监里蒙恩",
+        "event": "主人把约瑟下在王的囚犯被囚的监里；耶和华与约瑟同在，司狱就把监里所有的囚犯都交在约瑟手下。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 王的监里",
+        "placeRef": "创 39:20",
+        "cast": [
+          "joseph"
+        ],
+        "approx": true,
+        "placeNote": "经文只记王的监在埃及，未记具体地点；台口取孟菲斯东侧旱地示意，不落尼罗河。",
+        "stage": {
+          "lat": 30.04,
+          "lon": 31.38,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "40": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "酒政与膳长下监",
+        "event": "埃及王的酒政和膳长得罪了王，被下在护卫长府内约瑟被囚的监里；护卫长派约瑟伺候他们，二人同夜各作一梦。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 王的监里",
+        "placeRef": "创 40:3",
+        "cast": [
+          "joseph",
+          "cupbearer",
+          "baker"
+        ],
+        "approx": true,
+        "placeNote": "经文只记护卫长府内的监在埃及，未记具体地点；台口取孟菲斯东侧旱地示意，不落尼罗河。",
+        "stage": {
+          "lat": 30.04,
+          "lon": 31.38,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 9,
+        "to": 15,
+        "title": "解酒政的梦",
+        "event": "酒政述说自己的梦，约瑟说三天之内酒政必官复原职，求他在法老面前提说自己，救他出这监牢。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 王的监里",
+        "placeRef": "创 40:9",
+        "cast": [
+          "joseph",
+          "cupbearer",
+          "baker"
+        ],
+        "approx": true,
+        "placeNote": "经文只记护卫长府内的监在埃及；台口取孟菲斯东侧旱地示意，梦中的葡萄树与杯不摆成实物。",
+        "stage": {
+          "lat": 30.04,
+          "lon": 31.38,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 16,
+        "to": 19,
+        "title": "解膳长的梦",
+        "event": "膳长见解得吉利，也述说自己的梦；约瑟说三天之内法老必提出你的头，把你挂在木头上。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 王的监里",
+        "placeRef": "创 40:16",
+        "cast": [
+          "joseph",
+          "cupbearer",
+          "baker"
+        ],
+        "approx": true,
+        "placeNote": "经文只记护卫长府内的监在埃及；台口取孟菲斯东侧旱地示意，梦中的筐与飞鸟不摆成实物。",
+        "stage": {
+          "lat": 30.04,
+          "lon": 31.38,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 20,
+        "to": 23,
+        "title": "法老的生日",
+        "event": "第三天是法老的生日，他为众臣仆设摆筵席，提出酒政和膳长；酒政官复原职，把杯递在法老手中，膳长被挂起来；酒政却忘了约瑟。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 法老的宫",
+        "placeRef": "创 40:20",
+        "cast": [
+          "pharaoh_joseph",
+          "cupbearer",
+          "baker"
+        ],
+        "approx": true,
+        "placeNote": "经文只记法老宫中筵席在埃及；台口取孟菲斯东侧旱地示意。",
+        "stage": {
+          "lat": 30.04,
+          "lon": 31.38,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "41": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "法老的两个梦",
+        "event": "法老连作两个梦，早晨心里不安，召了埃及所有的术士和博士，却没有人能给法老圆解。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 法老的宫",
+        "placeRef": "创 41:8",
+        "cast": [
+          "pharaoh_joseph"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 法老的宫",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 9,
+        "to": 36,
+        "title": "酒政荐约瑟，约瑟解梦",
+        "event": "酒政想起约瑟；约瑟剃头刮脸换衣裳，进到法老面前，说神已将所要作的事指示法老：七个丰年之后必有七个荒年。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 法老的宫",
+        "placeRef": "创 41:14",
+        "cast": [
+          "joseph",
+          "pharaoh_joseph",
+          "cupbearer"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 法老的宫",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 37,
+        "to": 45,
+        "title": "约瑟治理埃及全地",
+        "event": "法老派约瑟治理埃及全地，把戒指戴在他手上，给他穿细麻衣、戴金链、坐副车，又将安城祭司波提非拉的女儿亚西纳给他为妻。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 法老的宫",
+        "placeRef": "创 41:41",
+        "cast": [
+          "joseph",
+          "pharaoh_joseph",
+          "asenath"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 法老的宫",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 46,
+        "to": 57,
+        "title": "丰年积粮，荒年开仓",
+        "event": "约瑟三十岁见法老；七个丰年他积蓄五谷如同海边的沙，又生了玛拿西和以法莲；荒年来了，各地的人都往埃及去，到约瑟那里籴粮。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及全地",
+        "placeRef": "创 41:46",
+        "cast": [
+          "joseph",
+          "asenath"
+        ],
+        "scene": [
+          {
+            "kind": "granary",
+            "ref": "创 41:56"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及全地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "42": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "雅各打发儿子籴粮",
+        "event": "雅各见埃及有粮，就打发约瑟的十个哥哥下埃及籴粮，只是不打发约瑟的兄弟便雅悯同去。",
+        "placeId": "gen_hebron",
+        "placeLabel": "迦南地",
+        "placeRef": "创 42:5",
+        "cast": [
+          "jacob"
+        ],
+        "toPlaceId": "gen_memphis_on",
+        "approx": true,
+        "placeNote": "经文记雅各一家在迦南地，未记具体城邑；台口取希伯仑一带示意（创 37:14 雅各住在希伯仑谷）。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "迦南地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 6,
+        "to": 25,
+        "title": "哥哥们下拜，西缅被捆",
+        "event": "约瑟的哥哥们来了，脸伏于地向他下拜；约瑟认得他们，说他们是奸细，把他们下在监里三天，又把西缅捆绑留下。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及",
+        "placeRef": "创 42:6",
+        "cast": [
+          "joseph",
+          "reuben",
+          "simeon"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 26,
+        "to": 28,
+        "title": "路上开口袋见银子",
+        "event": "他们把粮食驮在驴上起行；在住宿的地方，一人开口袋拿料喂驴，见自己的银子仍在口袋里，心里发慌。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "回迦南的路上",
+        "placeRef": "创 42:27",
+        "cast": [],
+        "toPlaceId": "gen_hebron",
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "创 42:26"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记路上住宿的地方，未记地名；台口取埃及起程处陆地示意。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "回迦南的路上",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 29,
+        "to": 38,
+        "title": "回到迦南",
+        "event": "他们回到父亲雅各那里，述说所遭遇的事，倒口袋见各人的银包都在里面；雅各说：我的儿子不可与你们一同下去。",
+        "placeId": "gen_hebron",
+        "placeLabel": "迦南地",
+        "placeRef": "创 42:29",
+        "cast": [
+          "jacob",
+          "reuben"
+        ],
+        "approx": true,
+        "placeNote": "经文记雅各一家在迦南地，未记具体城邑；台口取希伯仑一带示意（创 37:14 雅各住在希伯仑谷）。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "迦南地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "43": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "犹大为便雅悯作保",
+        "event": "饥荒仍重，粮食吃尽；犹大对父亲说他愿为便雅悯作保，雅各便叫他们带着土产、加倍的银子和他们的兄弟下去。",
+        "placeId": "gen_hebron",
+        "placeLabel": "迦南地",
+        "placeRef": "创 43:1",
+        "cast": [
+          "jacob",
+          "judah"
+        ],
+        "approx": true,
+        "placeNote": "经文记雅各一家在迦南地，未记具体城邑；台口取希伯仑一带示意（创 37:14 雅各住在希伯仑谷）。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "迦南地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 34,
+        "title": "在约瑟家里吃饭",
+        "event": "约瑟见便雅悯，吩咐家宰领他们进屋预备午饭；他进屋哭了一场，洗脸出来吩咐摆饭，便雅悯所得的比别人多五倍。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 约瑟的屋里",
+        "placeRef": "创 43:16",
+        "cast": [
+          "joseph",
+          "benjamin",
+          "simeon"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "创 43:16"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "创 43:24"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 约瑟的屋里",
+          "clearKm": 5
+        }
+      }
+    ],
+    "44": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "吩咐家宰放银杯",
+        "event": "约瑟吩咐家宰把各人的银子放在口袋里，又把自己的银杯放在最小的那人的口袋里；天一亮，他们带着驴被打发走了。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 约瑟的屋里",
+        "placeRef": "创 44:1",
+        "cast": [
+          "joseph"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "创 44:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 约瑟的屋里",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 6,
+        "to": 13,
+        "title": "家宰追上，杯在便雅悯袋里",
+        "event": "他们出城走得不远，家宰追上搜查，从年长的搜起，直到年幼的，那杯竟在便雅悯的口袋里搜出来，他们就撕裂衣服，回城去了。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "出城的路上",
+        "placeRef": "创 44:12",
+        "cast": [
+          "benjamin"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "创 44:13"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记出城不远处，未记地名；台口取埃及城外陆地示意。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "出城的路上",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 14,
+        "to": 34,
+        "title": "犹大的恳求",
+        "event": "犹大和弟兄们回到约瑟的住处，俯伏在他面前；犹大挨近他，述说父亲爱这孩子，求留下自己作奴仆，让这童子回去。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 约瑟的屋里",
+        "placeRef": "创 44:14",
+        "cast": [
+          "joseph",
+          "judah",
+          "benjamin"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 约瑟的屋里",
+          "clearKm": 5
+        }
+      }
+    ],
+    "45": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "我是约瑟",
+        "event": "约瑟在左右站着的人面前情不自禁，放声大哭，对弟兄们说：我是约瑟；神差我在你们以先来，为要保全生命。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 约瑟的屋里",
+        "placeRef": "创 45:1",
+        "cast": [
+          "joseph",
+          "benjamin"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 约瑟的屋里",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 16,
+        "to": 24,
+        "title": "法老吩咐接父亲下埃及",
+        "event": "法老和臣仆听见约瑟的弟兄们来了便喜欢，吩咐约瑟打发他们带车辆去接父亲和家眷；约瑟照吩咐给他们车辆、衣裳和路上的食物。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 法老的家",
+        "placeRef": "创 45:16",
+        "cast": [
+          "joseph",
+          "pharaoh_joseph",
+          "benjamin"
+        ],
+        "scene": [
+          {
+            "kind": "wagon",
+            "ref": "创 45:19"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 法老的家",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 25,
+        "to": 28,
+        "title": "雅各听见约瑟还活着",
+        "event": "他们上到迦南地父亲雅各那里，说约瑟还活着；雅各起先不信，后来看见约瑟打发来接他的车辆，心就苏醒，说要趁死以先去见他。",
+        "placeId": "gen_hebron",
+        "placeLabel": "迦南地",
+        "placeRef": "创 45:25",
+        "cast": [
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "wagon",
+            "ref": "创 45:27"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记雅各一家在迦南地，未记具体城邑；台口取希伯仑一带示意（创 37:14 雅各住在希伯仑谷）。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "迦南地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "46": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "别是巴献祭，夜间异象",
+        "event": "以色列带着一切所有的起身来到别是巴，献祭给他父亲以撒的神；夜间神在异象中对他说：你下埃及去，不要害怕。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴",
+        "placeRef": "创 46:1",
+        "cast": [
+          "jacob"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "创 46:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记别是巴，未记祭坛确切位置；台口取别是巴一带示意。",
+        "stage": {
+          "lat": 31.24,
+          "lon": 34.84,
+          "label": "别是巴",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "title": "起行下埃及",
+        "event": "雅各起身离开别是巴；儿子们用法老送来的车载着父亲、孩子和妻子，带着牲畜和在迦南所积蓄的财物到了埃及。",
+        "placeId": "gen_beersheba",
+        "placeLabel": "别是巴",
+        "placeRef": "创 46:5",
+        "cast": [
+          "jacob"
+        ],
+        "toPlaceId": "gen_goshen",
+        "scene": [
+          {
+            "kind": "wagon",
+            "ref": "创 46:5"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 46:6"
+          },
+          {
+            "kind": "cattle",
+            "ref": "创 46:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记别是巴起行；台口取别是巴一带示意。",
+        "stage": {
+          "lat": 31.24,
+          "lon": 34.84,
+          "label": "别是巴",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 27,
+        "title": "下埃及的家眷名单",
+        "event": "来到埃及的以色列人，名字记在这里；雅各家来到埃及的共有七十人。",
+        "placeId": null,
+        "placeLabel": "雅各的家",
+        "placeRef": "创 46:27",
+        "cast": [
+          "jacob"
+        ],
+        "quiet": true,
+        "placeNote": "这是家谱名单，经文不指某一处地点，不虚构地点；镜头安静不换场。"
+      },
+      {
+        "from": 28,
+        "to": 34,
+        "title": "歌珊重逢",
+        "event": "雅各打发犹大先往约瑟那里去；约瑟套车往歌珊迎接父亲，一见面就伏在父亲颈项上哭了许久；约瑟又吩咐弟兄们对法老说明牧羊人的身份。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地",
+        "placeRef": "创 46:28",
+        "cast": [
+          "jacob",
+          "judah",
+          "joseph"
+        ],
+        "scene": [
+          {
+            "kind": "wagon",
+            "ref": "创 46:29"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及的歌珊地一带；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "47": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "朝见法老",
+        "event": "约瑟引五个弟兄见法老，法老把歌珊地给他们居住；约瑟又领父亲雅各进到法老面前，雅各给法老祝福，说自己寄居的年日是一百三十岁。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 法老面前",
+        "placeRef": "创 47:2",
+        "cast": [
+          "joseph",
+          "jacob",
+          "pharaoh_joseph"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 法老面前",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 13,
+        "to": 26,
+        "title": "荒年的治理",
+        "event": "饥荒甚大，埃及人先后用银子、牲畜和田地换粮；约瑟为法老买了埃及所有的地，又定下常例，收成的五分之一归法老。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及全地",
+        "placeRef": "创 47:13",
+        "cast": [
+          "joseph"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "创 47:17"
+          },
+          {
+            "kind": "sheep",
+            "ref": "创 47:17"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "创 47:17"
+          },
+          {
+            "kind": "horse",
+            "ref": "创 47:17"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及全地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 27,
+        "to": 31,
+        "title": "雅各嘱咐后事",
+        "event": "以色列人住在歌珊地，生育甚多；雅各活到一百四十七岁，临终叫约瑟起誓，不要将他葬在埃及，要葬在列祖的坟地里。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "joseph"
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及的歌珊地一带；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "48": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "认两个孙子为自己的儿子",
+        "event": "有人告诉约瑟说父亲病了，他带着玛拿西和以法莲去；雅各坐起来，说这两个儿子是我的，正如流便和西缅是我的一样。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "joseph",
+          "manasseh",
+          "ephraim"
+        ],
+        "approx": true,
+        "placeNote": "经文未记此章的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 22,
+        "title": "交叉按手",
+        "event": "雅各看不清，约瑟把两个儿子领到他跟前；以色列伸右手按在次子以法莲头上，左手按在长子玛拿西头上，约瑟不喜悦，他却不从。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "joseph",
+          "manasseh",
+          "ephraim"
+        ],
+        "approx": true,
+        "placeNote": "经文未记此章的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      }
+    ],
+    "49": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "雅各叫儿子们来",
+        "event": "雅各叫了他的儿子们来，说：你们要聚集，我好把你们日后必遇的事告诉你们。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "reuben",
+          "simeon",
+          "levi",
+          "judah",
+          "joseph",
+          "benjamin"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文未记此章的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 3,
+        "to": 7,
+        "title": "流便、西缅与利未",
+        "event": "雅各对长子流便说他放纵如水，不得居首，又斥责西缅和利未的残暴与怒气。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "reuben",
+          "simeon",
+          "levi",
+          "judah",
+          "joseph",
+          "benjamin"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文未记此章的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 12,
+        "title": "犹大",
+        "event": "雅各说犹大的弟兄必赞美他，圭必不离犹大，直等细罗来到，万民都必归顺。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "reuben",
+          "simeon",
+          "levi",
+          "judah",
+          "joseph",
+          "benjamin"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文未记此章的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 13,
+        "to": 21,
+        "title": "西布伦至拿弗他利",
+        "event": "雅各依次为西布伦、以萨迦、但、迦得、亚设、拿弗他利祝福。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "reuben",
+          "simeon",
+          "levi",
+          "judah",
+          "joseph",
+          "benjamin"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文未记此章的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 22,
+        "to": 27,
+        "title": "约瑟与便雅悯",
+        "event": "雅各为约瑟祝福，说他是多结果子的树枝；又说便雅悯是撕掠的狼。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "reuben",
+          "simeon",
+          "levi",
+          "judah",
+          "joseph",
+          "benjamin"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文未记此章的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 28,
+        "to": 33,
+        "title": "雅各嘱咐后事，气绝而死",
+        "event": "这是以色列的十二支派；雅各嘱咐儿子们将他葬在迦南地麦比拉田间的洞里，就把脚收在床上，气绝而死。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "jacob",
+          "reuben",
+          "simeon",
+          "levi",
+          "judah",
+          "joseph",
+          "benjamin"
+        ],
+        "approx": true,
+        "placeNote": "经文未记此章的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      }
+    ],
+    "50": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "哀哭与薰尸",
+        "event": "约瑟伏在父亲面上哀哭亲嘴，吩咐医生用香料薰他父亲，医生用了四十天，埃及人为他哀哭了七十天。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地（承上文）",
+        "placeRef": "创 47:27",
+        "cast": [
+          "joseph",
+          "jacob"
+        ],
+        "approx": true,
+        "placeNote": "经文未记此处的地点，承上文歌珊地示意；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地（承上文）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 4,
+        "to": 6,
+        "title": "约瑟求法老准他去葬",
+        "event": "哀哭的日子过了，约瑟对法老家的人说，请他们报告法老；法老说：你可以上去，照着你父亲叫你起的誓，将他葬埋。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及 · 法老的家",
+        "placeRef": "创 50:4",
+        "cast": [
+          "joseph"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及 · 法老的家",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 7,
+        "to": 9,
+        "title": "大队人上去葬父",
+        "event": "约瑟上去葬父，法老的臣仆、法老家的长老和埃及地的长老都同他上去；又有车辆马兵，成了很大的一营。",
+        "placeId": "gen_goshen",
+        "placeLabel": "歌珊地",
+        "placeRef": "创 50:7",
+        "cast": [
+          "joseph"
+        ],
+        "toPlaceId": "gen_hebron",
+        "scene": [
+          {
+            "kind": "horse",
+            "ref": "创 50:9"
+          },
+          {
+            "kind": "wagon",
+            "ref": "创 50:9"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及的歌珊地一带；台口取歌珊地陆地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "歌珊地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 10,
+        "to": 14,
+        "title": "葬在麦比拉洞",
+        "event": "到了约旦河外亚达的禾场，在那里大大地号咷痛哭，哀哭七日；雅各的儿子们把他搬到迦南地，葬在幔利前麦比拉田间的洞里；约瑟葬了父亲，回埃及去了。",
+        "placeId": "gen_hebron",
+        "placeLabel": "迦南地 · 麦比拉洞",
+        "placeRef": "创 50:13",
+        "cast": [
+          "joseph"
+        ],
+        "scene": [
+          {
+            "kind": "cave",
+            "ref": "创 50:13"
+          }
+        ],
+        "approx": true,
+        "placeNote": "亚达禾场在约旦河外，位置经文未明；台口取通往希伯仑幔利前麦比拉洞的陆路示意。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "迦南地 · 麦比拉洞",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 21,
+        "title": "神的意思原是好的",
+        "event": "约瑟的哥哥们见父亲死了，怕约瑟怀恨报复；约瑟说：从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及",
+        "placeRef": "创 50:15",
+        "cast": [
+          "joseph"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 22,
+        "to": 26,
+        "title": "约瑟临终，骸骨之约",
+        "event": "约瑟活了一百一十岁，对弟兄们说神必看顾你们，叫以色列的子孙起誓要把他的骸骨搬上去；约瑟死了，人用香料薰了他，把他收殓在棺材里，停在埃及。",
+        "placeId": "gen_memphis_on",
+        "placeLabel": "埃及",
+        "placeRef": "创 50:22",
+        "cast": [
+          "joseph"
+        ],
+        "approx": true,
+        "placeNote": "经文只记埃及，未记具体城名；台口取孟斐斯一带陆地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.02,
+          "lon": 31.22,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ]
+  }
+}

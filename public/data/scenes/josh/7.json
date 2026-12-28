@@ -1,0 +1,273 @@
+{
+ "book": "josh",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "犹大支派亚干私取当灭之物，约书亚派约三千人攻艾城却在敌前败逃，三十六人阵亡。约书亚与长老撕裂衣服把灰撒在头上，在约柜前俯伏至晚，神指示民中藏了当灭物。次日清早掣签逐级取出亚干，他供认藏匿示拿衣服、二百舍客勒银子与金条在帐棚地里；众人将其一家连牲畜带到亚割谷用石头打死焚烧，堆成大石堆。",
+ "place": {
+  "id": "ex_ai",
+  "zh": "艾城 · 营中 · 亚割谷",
+  "ref": "书 7:2"
+ },
+ "time": {
+  "zh": "俯伏至晚与次日清早",
+  "ref": "书 7:16",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "city_ai",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -2
+   ],
+   "action": "伯特利东边靠近伯亚文的艾城",
+   "ref": "书 7:2",
+   "verses": "2-5",
+   "registered": true
+  },
+  {
+   "id": "ai_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -1.5
+   ],
+   "action": "艾城城门，艾城人从城门前追赶击杀以色列三十六人",
+   "ref": "书 7:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.3
+   ],
+   "action": "约三千人上去攻打艾城，竟在艾城人面前败逃（三十六人阵亡）",
+   "ref": "书 7:4",
+   "verses": "2-5",
+   "registered": true,
+   "label": "攻艾兵丁",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -3.6,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai_defenders",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.5
+   ],
+   "action": "出城追赶以色列人直到示巴琳，在下坡杀败他们",
+   "ref": "书 7:5",
+   "verses": "4-5",
+   "registered": true,
+   "label": "艾城人"
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    0,
+    0
+   ],
+   "action": "撕裂衣服在约柜前俯伏求问，次日清早掣签查出亚干并审断刑罚",
+   "ref": "书 7:6",
+   "verses": "2-26",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    1
+   ],
+   "action": "以色列长老把灰撒在头上在约柜前俯伏，次日随众按支派近前并处决亚干",
+   "ref": "书 7:6",
+   "verses": "6-26",
+   "registered": true,
+   "label": "长老众民"
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    -0.3,
+    -1
+   ],
+   "action": "耶和华的约柜，约书亚与长老在其前俯伏在地直到晚上",
+   "ref": "书 7:6",
+   "verses": "6-15",
+   "registered": true
+  },
+  {
+   "id": "achan_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -1.5
+   ],
+   "action": "亚干的帐棚，示拿衣服与二百舍客勒银子曾藏在帐棚内地里",
+   "ref": "书 7:22",
+   "verses": "21-24",
+   "registered": true
+  },
+  {
+   "id": "achan",
+   "asset": "person.achan.prime",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0
+   ],
+   "action": "私取当灭之物，掣签被取出后认罪，连全家牲畜在亚割谷受石刑焚烧",
+   "ref": "书 7:1",
+   "verses": "1-26",
+   "registered": true,
+   "label": "亚干",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      1,
+      0.3
+     ]
+    },
+    {
+     "from": 24,
+     "at": [
+      2.4,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "messengers",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    2.1,
+    -0.4
+   ],
+   "action": "跑进亚干帐棚里取出藏匿的示拿衣服、银子与金条放在耶和华面前",
+   "ref": "书 7:22",
+   "verses": "22-23",
+   "registered": true,
+   "label": "取赃使者"
+  },
+  {
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    3.2,
+    0.3
+   ],
+   "action": "与亚干一同带到亚割谷去的牛",
+   "ref": "书 7:24",
+   "verses": "24-25",
+   "registered": true
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    3.6,
+    0.9
+   ],
+   "action": "与亚干一同带到亚割谷去的驴",
+   "ref": "书 7:24",
+   "verses": "24-25",
+   "registered": true
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    2.9,
+    1.4
+   ],
+   "action": "与亚干一同带到亚割谷去的羊",
+   "ref": "书 7:24",
+   "verses": "24-25",
+   "registered": true
+  },
+  {
+   "id": "stone_heap",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.9,
+    1.4
+   ],
+   "action": "众人在亚干身上堆成的一大堆石头（亚割谷）",
+   "ref": "书 7:26",
+   "verses": "25-26",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "亚干取当灭物致艾城初败",
+   "focus": [
+    "city_ai",
+    "ai_gate",
+    "warriors",
+    "ai_defenders",
+    "joshua",
+    "achan"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-15",
+   "title": "约书亚俯伏哀求神谕查罪",
+   "focus": [
+    "joshua",
+    "elders",
+    "ark"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-26",
+   "title": "查出亚干并在亚割谷处决",
+   "focus": [
+    "joshua",
+    "elders",
+    "achan",
+    "achan_tent",
+    "messengers",
+    "cattle",
+    "donkeys",
+    "sheep",
+    "stone_heap"
+   ]
+  }
+ ]
+}

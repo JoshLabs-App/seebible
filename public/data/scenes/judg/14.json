@@ -1,0 +1,266 @@
+{
+ "book": "judg",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "参孙下亭拿看中非利士女子，求父母聘娶；随父母下亭拿途中在葡萄园被耶和华的灵感动徒手撕裂少壮狮子，后再过见蜂群在死狮内酿蜜便取吃并分给父母。七日婚筵上参孙向三十位陪伴出谜语，新妇啼哭逼问出谜底泄密给本国人；参孙遂下到亚实基伦击杀三十人夺衣偿约后怒归父家，其妻归了陪伴。",
+ "place": {
+  "id": "ex_ashdod",
+  "zh": "琐拉、亭拿葡萄园与亚实基伦",
+  "ref": "士 14:5"
+ },
+ "time": {
+  "zh": "日头未落前（第二幕）",
+  "ref": "士 14:18",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "samson_timnah",
+   "asset": "person.samson.prime",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "随父母下亭拿，到葡萄园徒手撕裂少壮狮子，后从狮尸内取蜜分给父母",
+   "ref": "士 14:5",
+   "verses": "1-9",
+   "registered": true,
+   "label": "参孙",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      0.2,
+      -0.3
+     ]
+    },
+    {
+     "from": 8,
+     "at": [
+      1.2,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manoah_1",
+   "asset": "person.manoah.prime",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.3
+   ],
+   "action": "与妻劝阻不成，随参孙下亭拿并吃所分之蜜",
+   "ref": "士 14:3",
+   "verses": "2-9",
+   "registered": true,
+   "label": "玛挪亚",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -1.2,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manoah_wife_1",
+   "asset": "person.manoah_wife.prime",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    0.5
+   ],
+   "action": "劝阻娶未受割礼非利士女子，随行下亭拿",
+   "ref": "士 14:3",
+   "verses": "2-9",
+   "registered": true,
+   "label": "参孙母",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -2.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vineyard",
+   "asset": "flora.vineyard",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.5
+   ],
+   "action": "亭拿的葡萄园",
+   "ref": "士 14:5",
+   "verses": "5-9",
+   "registered": true
+  },
+  {
+   "id": "lion",
+   "asset": "fauna.lion",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.5
+   ],
+   "count": 1,
+   "action": "亭拿葡萄园道旁向参孙吼叫的少壮狮子",
+   "ref": "士 14:5",
+   "verses": "5-8",
+   "registered": true
+  },
+  {
+   "id": "honeycomb",
+   "asset": "fauna.wild_honeycomb",
+   "anchor": "center",
+   "at": [
+    2.3,
+    0.1
+   ],
+   "action": "死狮之内的一群蜂子和蜜（实有取蜜，不画谜面比喻）",
+   "ref": "士 14:8",
+   "verses": "8-9",
+   "registered": true
+  },
+  {
+   "id": "samson_feast",
+   "asset": "person.samson.prime",
+   "anchor": "center",
+   "at": [
+    0,
+    0
+   ],
+   "action": "设七日婚筵出谜，后下亚实基伦击杀三十人夺衣偿约怒归父家",
+   "ref": "士 14:12",
+   "verses": "10-20",
+   "registered": true,
+   "label": "参孙",
+   "enterFrom": "samson_timnah",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      2.8,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manoah_2",
+   "asset": "person.manoah.prime",
+   "anchor": "center",
+   "at": [
+    -2,
+    -0.4
+   ],
+   "action": "下去见女子，随参孙摆设筵宴",
+   "ref": "士 14:10",
+   "verses": "10",
+   "registered": true,
+   "label": "玛挪亚",
+   "enterFrom": "manoah_1"
+  },
+  {
+   "id": "samson_wife",
+   "asset": "person.samson_wife.prime",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.3
+   ],
+   "action": "七日筵宴内啼哭探出谜底泄密给本国人，后归了陪伴",
+   "ref": "士 14:16",
+   "verses": "15-20",
+   "registered": true,
+   "label": "亭拿妻"
+  },
+  {
+   "id": "companions",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -0.3
+   ],
+   "action": "众人所请三十个陪伴（以一人代表）",
+   "ref": "士 14:11",
+   "verses": "11-20",
+   "registered": true,
+   "label": "三十陪伴"
+  },
+  {
+   "id": "feast_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.3
+   ],
+   "action": "参孙设摆的七日婚筵席桌",
+   "ref": "士 14:10",
+   "verses": "10-18",
+   "registered": true
+  },
+  {
+   "id": "ashkelon_foes",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    3.8,
+    0.4
+   ],
+   "action": "在亚实基伦被参孙击杀夺衣的三十人",
+   "ref": "士 14:19",
+   "verses": "19",
+   "registered": true,
+   "label": "亚实基伦"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "往亭拿求娶 · 徒手撕狮取蜜",
+   "focus": [
+    "samson_timnah",
+    "manoah_1",
+    "manoah_wife_1",
+    "vineyard",
+    "lion",
+    "honeycomb"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-18",
+   "title": "七日婚筵出谜 · 新妇哭探泄密",
+   "focus": [
+    "samson_feast",
+    "manoah_2",
+    "samson_wife",
+    "companions",
+    "feast_table"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-20",
+   "title": "亚实基伦杀三十人 · 怒归父家",
+   "focus": [
+    "samson_feast",
+    "ashkelon_foes",
+    "companions",
+    "samson_wife"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+  "book": "ps",
+  "chapter": 57,
+  "status": "reviewed",
+  "description": "大卫逃避扫罗藏在洞里，面对如狮子般设下网罗和深坑的仇敌，求投靠在神翅膀荫下直到灾害过去，并坚定心志弹奏琴瑟、极早醒起在万民中称谢歌颂神。",
+  "place": {
+    "id": "ke_adullam",
+    "zh": "亚杜兰洞或隐基底洞",
+    "ref": "诗 57:1"
+  },
+  "time": {
+    "zh": "清晨",
+    "ref": "诗 57:8",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 57:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "cave",
+      "asset": "building.cave_adullam",
+      "anchor": "back-left",
+      "at": [
+        -2.2,
+        -1.5
+      ],
+      "action": "大卫逃避扫罗所藏身的山洞",
+      "ref": "诗 57:1",
+      "verses": "1-11",
+      "registered": true
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 57:8",
+      "verses": "8-11",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "藏身山洞逃避扫罗的信靠之歌",
+      "focus": [
+        "david",
+        "cave",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "依诗57:8「我自己要极早醒起」补标清晨"
+    ]
+  }
+}

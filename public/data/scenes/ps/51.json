@@ -1,0 +1,63 @@
+{
+  "book": "ps",
+  "chapter": 51,
+  "status": "reviewed",
+  "description": "大卫与拔示巴同室后，先知拿单来见。大卫痛悔向神呼求涂抹过犯、洗除罪孽、用牛膝草洁净并重造清洁的心；求神善待锡安建造耶路撒冷城墙，届时人必将公牛献在坛上。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "诗 51:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 51:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.4
+      ],
+      "action": "听先知拿单规劝后在神前痛悔祈祷",
+      "ref": "诗 51:1",
+      "verses": "1-19",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "nathan",
+      "asset": "person.nathan.prophet",
+      "anchor": "center",
+      "at": [
+        1,
+        -0.4
+      ],
+      "action": "先知拿单来见大卫指出其罪",
+      "ref": "诗 51:1",
+      "verses": "1-19",
+      "registered": true,
+      "label": "拿单"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-19",
+      "title": "拿单规劝后大卫的痛悔祈祷",
+      "focus": [
+        "david",
+        "nathan"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷冗余2D城墙（主城自带3D真城），避免51:1节号不对应"
+    ]
+  }
+}

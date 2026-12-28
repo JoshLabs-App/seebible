@@ -1,0 +1,146 @@
+{
+ "book": "mark",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "耶稣又在海边上船坐下，向站在岸上的众人用比喻讲道，包括撒种的比喻；无人的时候，跟随他的人和十二个门徒问比喻的意思，耶稣便解说神国的奥秘，又讲灯台、量器、种子发芽渐长与芥菜种等神国比喻。当那天晚上，耶稣对门徒说渡到海那边去，也有别的船同行；途中忽然起大暴风，波浪打入船内，门徒叫醒在船尾枕着枕头睡觉的耶稣，他斥责风和海说「住了吧！静了吧！」，风止海平，门徒大大惧怕惊奇。",
+ "place": {
+  "id": "gp_magdala",
+  "zh": "革尼撒勒海边与渡海",
+  "ref": "可 4:1"
+ },
+ "time": {
+  "zh": "当那天晚上",
+  "ref": "可 4:35",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "boat",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    2.2
+   ],
+   "scale": 1.7,
+   "action": "耶稣上船坐下讲道、夜间又乘船渡海的小船（紧贴岸边水面示意）",
+   "ref": "可 4:1",
+   "verses": "1-41",
+   "registered": true
+  },
+  {
+   "id": "other_boats",
+   "asset": "prop.fishing_boat",
+   "anchor": "front-left",
+   "at": [
+    -2.6,
+    2.4
+   ],
+   "action": "夜间渡海时与耶稣同行的别的船（紧贴岸边水面示意）",
+   "ref": "可 4:36",
+   "verses": "36-41",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.5
+   ],
+   "action": "向岸上众人设喻讲道、私下解说比喻，夜间渡海斥责平静风浪",
+   "ref": "可 4:1",
+   "verses": "1-41",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 35,
+     "at": [
+      0.4,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    1.6,
+    -0.7
+   ],
+   "count": 1,
+   "action": "靠近海站在岸上听耶稣用比喻讲道的众人",
+   "ref": "可 4:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "岸上众人"
+  },
+  {
+   "id": "twelve_apostles",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.4,
+    -0.6
+   ],
+   "count": 1,
+   "action": "无人的时候求问比喻意思，夜间随主渡海在暴风中叫醒耶稣的十二门徒",
+   "ref": "可 4:10",
+   "verses": "10-41",
+   "registered": true,
+   "label": "十二门徒"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.apostle.placeholder",
+   "anchor": "left",
+   "at": [
+    -2.3,
+    -0.7
+   ],
+   "action": "无人的时候同十二个门徒一起求问比喻意思的跟随之人",
+   "ref": "可 4:10",
+   "verses": "10-34",
+   "registered": true,
+   "label": "跟随之人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "海边船上讲撒种的比喻",
+   "focus": [
+    "boat",
+    "jesus",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-34",
+   "title": "私下解说神国奥秘与诸比喻",
+   "focus": [
+    "boat",
+    "jesus",
+    "twelve_apostles",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "35-41",
+   "title": "夜渡加利利海平静风浪",
+   "focus": [
+    "boat",
+    "other_boats",
+    "jesus",
+    "twelve_apostles"
+   ]
+  }
+ ]
+}

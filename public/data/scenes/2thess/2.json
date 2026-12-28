@@ -1,0 +1,86 @@
+{
+  "book": "2thess",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "劝勉莫因灵、言语或冒名书信说主日子现在到了而惊慌动心，指出必先有离道反教并大罪人显露坐在神殿自称为神，主降临必用口中气灭绝之；勉励站稳持守所领教训。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致帖撒罗尼迦教会）",
+    "ref": "帖后 2:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "帖后 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "帖后 2:2",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "保罗同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖后 2:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.5
+      ],
+      "action": "西拉同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖后 2:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "西拉"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "提摩太同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖后 2:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "提摩太"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "澄清主日未到先显大罪人",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+ "book": "luke",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "耶稣同十二门徒周游各城各乡传神国福音，抹大拉的马利亚、约亚拿、苏撒拿和好些妇女用财物供给。众人聚集时设撒种与点灯比喻，又指听神道而遵行的人是他的母亲和弟兄。乘船渡湖时睡着，风浪大起，主醒来斥责风浪使之平静。上岸格拉森地方，赶出住坟茔名「群」的被鬼附者身上的鬼入山坡大群猪投湖淹死。渡回西岸众人迎接，途中十二年血漏妇人摸主衣裳繸子痊愈；随后带彼得、约翰、雅各同父母进睚鲁家呼叫使十二岁女儿复活。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "加利利湖畔、格拉森与睚鲁家",
+  "ref": "路 8:22, 26, 40"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus_itinerant",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.7
+   ],
+   "action": "周游各城各乡传道宣讲神国福音",
+   "ref": "路 8:1",
+   "verses": "1-3",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "twelve_apostles_s1",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -0.5
+   ],
+   "count": 1,
+   "action": "随耶稣周游各城各乡",
+   "ref": "路 8:1",
+   "verses": "1-3",
+   "registered": true,
+   "label": "十二门徒"
+  },
+  {
+   "id": "mary_magdalene",
+   "asset": "person.mary_magdalene",
+   "anchor": "front-right",
+   "at": [
+    0.7,
+    -0.4
+   ],
+   "action": "曾有七个鬼从她身上赶出来，随行供给",
+   "ref": "路 8:2",
+   "verses": "2-3",
+   "registered": true,
+   "label": "马利亚"
+  },
+  {
+   "id": "joanna",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "right",
+   "at": [
+    1.4,
+    -0.5
+   ],
+   "action": "希律家宰苦撒的妻子约亚拿，用财物供给",
+   "ref": "路 8:3",
+   "verses": "3",
+   "registered": true,
+   "label": "约亚拿"
+  },
+  {
+   "id": "jesus_shore",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.7
+   ],
+   "action": "向聚集的众人设撒种与点灯比喻并论神道中的亲属",
+   "ref": "路 8:4",
+   "verses": "4-21",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_itinerant"
+  },
+  {
+   "id": "disciples_shore",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -0.5
+   ],
+   "count": 1,
+   "action": "听主讲解撒种比喻奥秘",
+   "ref": "路 8:9",
+   "verses": "9-21",
+   "registered": true,
+   "label": "门徒",
+   "enterFrom": "twelve_apostles_s1"
+  },
+  {
+   "id": "crowd_shore",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    1.5,
+    -0.4
+   ],
+   "count": 1,
+   "action": "从各城出来聚集听耶稣讲道",
+   "ref": "路 8:4",
+   "verses": "4-21",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "mary_mother",
+   "asset": "person.mary.adult",
+   "anchor": "front-right",
+   "at": [
+    2.5,
+    0.3
+   ],
+   "action": "站在外边要见耶稣",
+   "ref": "路 8:19",
+   "verses": "19-21",
+   "registered": true,
+   "label": "母亲"
+  },
+  {
+   "id": "jesus_brothers",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    3.2,
+    0.4
+   ],
+   "action": "同母亲站在外边要见耶稣",
+   "ref": "路 8:19",
+   "verses": "19-21",
+   "registered": true,
+   "label": "弟兄"
+  },
+  {
+   "id": "boat_crossing",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    1.8
+   ],
+   "scale": 1.6,
+   "action": "耶稣与门徒乘船渡往格拉森对岸的小船（紧贴岸边水面）",
+   "ref": "路 8:22",
+   "verses": "22-25",
+   "registered": true
+  },
+  {
+   "id": "jesus_boat",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.6
+   ],
+   "action": "正行时睡着，醒来斥责狂风大浪使之平静",
+   "ref": "路 8:24",
+   "verses": "22-25",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_shore"
+  },
+  {
+   "id": "disciples_boat",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -0.5
+   ],
+   "count": 1,
+   "action": "暴风中惊呼救命，见风浪平静又惧怕又希奇",
+   "ref": "路 8:24",
+   "verses": "22-25",
+   "registered": true,
+   "label": "门徒",
+   "enterFrom": "disciples_shore"
+  },
+  {
+   "id": "boat_gerasa",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    1.9
+   ],
+   "scale": 1.6,
+   "action": "停靠格拉森岸边的小船，37节主上船回去",
+   "ref": "路 8:37",
+   "verses": "26-37",
+   "registered": true
+  },
+  {
+   "id": "tomb_gerasa",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "back-left",
+   "at": [
+    -2.0,
+    -2.5
+   ],
+   "action": "被鬼附者所住的坟茔",
+   "ref": "路 8:27",
+   "verses": "26-39",
+   "registered": true
+  },
+  {
+   "id": "jesus_gerasa",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.7
+   ],
+   "action": "在格拉森上岸逐出群鬼，打发得救者回家传扬",
+   "ref": "路 8:32",
+   "verses": "26-37",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_boat"
+  },
+  {
+   "id": "demoniac_gerasa",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.3,
+    -1.5
+   ],
+   "action": "住坟茔迎面而来俯伏主前，得救后穿衣明白坐主脚前",
+   "ref": "路 8:35",
+   "verses": "27-39",
+   "registered": true,
+   "label": "被鬼附者",
+   "walk": [
+    {
+     "from": 28,
+     "at": [
+      -0.7,
+      -0.2
+     ]
+    },
+    {
+     "from": 35,
+     "at": [
+      -0.6,
+      -0.05
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swine_gerasa",
+   "asset": "fauna.swine_gadara",
+   "anchor": "right",
+   "at": [
+    2.0,
+    -1.4
+   ],
+   "action": "在山上吃食的大群猪，鬼入猪群闯下山崖投湖淹死",
+   "ref": "路 8:33",
+   "verses": "32-33",
+   "registered": true
+  },
+  {
+   "id": "swineherds",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    1.3,
+    -1.6
+   ],
+   "action": "放猪的看见这事就逃跑去告诉城里乡下人",
+   "ref": "路 8:34",
+   "verses": "34",
+   "registered": true,
+   "label": "放猪的",
+   "walk": [
+    {
+     "from": 34,
+     "at": [
+      3.5,
+      -2.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_gerasa",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-right",
+   "at": [
+    1.8,
+    -0.4
+   ],
+   "count": 1,
+   "action": "格拉森四围的人出来观看，因害怕求耶稣离开",
+   "ref": "路 8:35",
+   "verses": "35-37",
+   "registered": true,
+   "label": "格拉森人"
+  },
+  {
+   "id": "house_jairus",
+   "asset": "building.house_nomad",
+   "anchor": "right",
+   "at": [
+    2.0,
+    -2.5
+   ],
+   "action": "管会堂的睚鲁的家",
+   "ref": "路 8:51",
+   "verses": "49-56",
+   "registered": true
+  },
+  {
+   "id": "jesus_capernaum",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.6
+   ],
+   "action": "渡回被众人迎接，医血漏妇人并入屋拉手叫睚鲁女儿起来",
+   "ref": "路 8:54",
+   "verses": "40-56",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_gerasa",
+   "walk": [
+    {
+     "from": 51,
+     "at": [
+      1.4,
+      -1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_welcome",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -2.0,
+    -0.2
+   ],
+   "count": 1,
+   "action": "迎接耶稣、拥挤同行并在睚鲁家外哀哭",
+   "ref": "路 8:40",
+   "verses": "40-53",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "jairus",
+   "asset": "person.jairus.prime",
+   "anchor": "front-right",
+   "at": [
+    -0.1,
+    -0.4
+   ],
+   "action": "管会堂的睚鲁俯伏求主往家里去救独生女儿",
+   "ref": "路 8:41",
+   "verses": "41-56",
+   "registered": true,
+   "label": "睚鲁",
+   "walk": [
+    {
+     "from": 51,
+     "at": [
+      2.1,
+      -1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bleeding_woman",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.5,
+    -1.0
+   ],
+   "action": "患十二年血漏从背后摸主衣裳繸子痊愈，俯伏述说得医",
+   "ref": "路 8:44",
+   "verses": "43-48",
+   "registered": true,
+   "label": "血漏妇人",
+   "walk": [
+    {
+     "from": 47,
+     "at": [
+      -0.3,
+      -1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter_jairus",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -1.7,
+    0.3
+   ],
+   "action": "对主说众人拥挤紧靠你，后同入睚鲁家",
+   "ref": "路 8:45",
+   "verses": "45-56",
+   "registered": true,
+   "label": "彼得",
+   "walk": [
+    {
+     "from": 51,
+     "at": [
+      0.8,
+      -1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "john_jairus",
+   "asset": "person.john.apostle",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.2
+   ],
+   "action": "同耶稣进睚鲁家见证女孩复活",
+   "ref": "路 8:51",
+   "verses": "51-56",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "james_jairus",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -1.7
+   ],
+   "action": "同耶稣进睚鲁家见证女孩复活",
+   "ref": "路 8:51",
+   "verses": "51-56",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "jairus_daughter",
+   "asset": "person.jairus_daughter.prime",
+   "anchor": "right",
+   "at": [
+    2.7,
+    -1.6
+   ],
+   "action": "约十二岁独生女儿，听主呼叫立刻起来",
+   "ref": "路 8:54",
+   "verses": "51-56",
+   "registered": true,
+   "label": "睚鲁女儿"
+  },
+  {
+   "id": "jairus_wife",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "right",
+   "at": [
+    2.9,
+    -1.0
+   ],
+   "action": "女儿的母亲在屋内惊奇得很",
+   "ref": "路 8:51",
+   "verses": "51-56",
+   "registered": true,
+   "label": "女儿母亲"
+  },
+  {
+   "id": "susanna",
+   "asset": "person.salome.adult",
+   "anchor": "right",
+   "at": [
+    2.4,
+    -0.6
+   ],
+   "action": "用自己的财物供给耶稣和门徒",
+   "ref": "路 8:3",
+   "verses": "1-3",
+   "registered": true,
+   "label": "苏撒拿"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "周游传道与众妇女财物供给",
+   "focus": [
+    "jesus_itinerant",
+    "twelve_apostles_s1",
+    "mary_magdalene",
+    "joanna",
+    "susanna"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-21",
+   "title": "设撒种点灯喻论神道亲属",
+   "focus": [
+    "jesus_shore",
+    "disciples_shore",
+    "crowd_shore",
+    "mary_mother",
+    "jesus_brothers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-25",
+   "title": "渡海平静狂风大浪",
+   "focus": [
+    "boat_crossing",
+    "jesus_boat",
+    "disciples_boat"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "26-39",
+   "title": "格拉森赶群鬼入猪群投湖",
+   "focus": [
+    "boat_gerasa",
+    "tomb_gerasa",
+    "jesus_gerasa",
+    "demoniac_gerasa",
+    "swine_gerasa",
+    "swineherds",
+    "crowd_gerasa"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "40-56",
+   "title": "医血漏女并复活睚鲁女儿",
+   "focus": [
+    "house_jairus",
+    "jesus_capernaum",
+    "jairus",
+    "bleeding_woman",
+    "peter_jairus",
+    "john_jairus",
+    "james_jairus",
+    "jairus_daughter",
+    "jairus_wife",
+    "crowd_welcome"
+   ]
+  }
+ ]
+}

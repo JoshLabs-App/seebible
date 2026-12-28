@@ -1,0 +1,80 @@
+{
+  "book": "col",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "使徒保罗和兄弟提摩太致信歌罗西忠心圣徒，因从忠心仆人以巴弗听闻他们信爱之德而常祷告感恩，赞颂父救人脱离黑暗权势迁入爱子国度得蒙救赎赦罪。颂赞爱子是不能见之神的像、万有借他所造并为教会之首，借十架流血成就和平；保罗自述在外邦中传扬基督在人心里成荣耀盼望的奥秘，为此尽心劳苦受苦倒觉欢乐。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马（致歌罗西（临近老底嘉））",
+    "ref": "西 1:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "西 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "西 1:2",
+      "verses": "1-29",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.4
+      ],
+      "action": "保罗写信给歌罗西圣徒并为其代祷",
+      "ref": "西 1:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        0.7,
+        -0.5
+      ],
+      "action": "兄弟提摩太同保罗具名写信",
+      "ref": "西 1:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "提摩太"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "问安感恩并提以巴弗传道",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "timothy"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "15-29",
+      "title": "颂爱子为万有之首与十架",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

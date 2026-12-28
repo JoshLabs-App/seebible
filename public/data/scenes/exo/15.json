@@ -1,0 +1,119 @@
+{
+ "book": "exo",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "摩西和以色列人在红海东岸向耶和华高唱得胜之歌，女先知米利暗手里拿鼓带领众妇女击鼓跳舞应声赞美。随后进书珥旷野三日无水，至玛拉水苦不能喝，摩西遵神指示把一棵树丢进水里使苦水变甜；又到达有十二股水泉与七十棵棕树的以琳安营。",
+ "place": {
+  "id": "ex_red_sea",
+  "zh": "芦苇海东岸至玛拉以琳",
+  "ref": "出 15:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-27",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "在红海东岸唱得胜之歌，后在玛拉丢树变甜苦水",
+   "ref": "出 15:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-21",
+   "id": "miriam",
+   "asset": "person.miriam_elder_red_sea_timbrel",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "action": "女先知米利暗拿鼓领众妇女跳舞赞美耶和华",
+   "ref": "出 15:20",
+   "label": "米利暗",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-27",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    1.8
+   ],
+   "action": "以色列众民歌颂神大能并随行经玛拉至以琳",
+   "ref": "出 15:1",
+   "label": "以色列众",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-27",
+   "id": "well",
+   "asset": "prop.well_stone",
+   "at": [
+    2.4,
+    -0.8
+   ],
+   "action": "玛拉变甜之水与以琳十二股水泉",
+   "ref": "出 15:25",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "27-27",
+   "id": "palms",
+   "asset": "flora.palm_branch",
+   "at": [
+    3.2,
+    -1.2
+   ],
+   "count": 2,
+   "spread": 0.7,
+   "action": "以琳的棕树（经文七十棵）",
+   "ref": "出 15:27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-19",
+   "title": "红海东岸唱摩西得胜之歌",
+   "focus": [
+    "moses",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "20-21",
+   "title": "米利暗拿鼓领众妇女赞美",
+   "focus": [
+    "miriam",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-27",
+   "title": "玛拉苦水变甜与以琳十二泉",
+   "focus": [
+    "moses",
+    "well",
+    "palms",
+    "israelites"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "book": "mic",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "哀叹虔诚人灭尽、官长要贿赂、骨肉反目；先知决意仰望等候救他的神，信虽跌倒必再起、虽坐黑暗耶和华必作光并为其伸冤。；应许墙垣重修、民自亚述埃及归回；颂赞神赦免余民罪过、不永远怀怒、喜爱施恩，必将一切罪投于深海，按古时誓言向雅各亚伯拉罕施慈爱。（非叙事神谕章，安静宣讲背景，不将比喻与未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "弥 7:1"
+ },
+ "time": {
+  "zh": "约坦亚哈斯希西家年间",
+  "ref": "弥 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "micah",
+   "asset": "person.micah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "摩利沙先知弥迦宣讲默示",
+   "ref": "弥 7:1",
+   "verses": "1-20",
+   "registered": true,
+   "label": "弥迦"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "叹虔诚人灭尽仍仰望神见光明",
+   "focus": [
+    "micah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-20",
+   "title": "应许重修墙垣投一切罪于深海",
+   "focus": [
+    "micah"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "book": "2chr",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "示巴女王听见所罗门的名声，带着驮香料、宝石和许多金子的骆驼来到耶路撒冷，用难解的话试问他；她见所罗门的智慧、宫室、席上的珍馐、群臣侍立、衣服装饰、酒政和他上耶和华殿的台阶，就诧异得神不守舍，称颂耶和华，把一百二十他连得金子和极多香料送给所罗门，又被还礼，与臣仆转回本国。所罗门每年得金六百六十六他连得，用金子打成二百面挡牌、三百面盾牌放在利巴嫩林宫，又用象牙造包金大宝座，饮器都是金的，套车的马四千棚、马兵一万二千，所罗门作王四十年，与列祖同睡，葬在大卫城里，儿子罗波安接续他作王。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 9:1"
+ },
+ "time": {
+  "zh": "所罗门作王四十年间",
+  "ref": "代下 9:30",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "queen",
+   "asset": "person.queen_of_sheba.prime",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    0.6
+   ],
+   "action": "示巴女王来到耶路撒冷，用难解的话试问所罗门",
+   "ref": "代下 9:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "女王",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -3.6,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camels",
+   "asset": "fauna.camel",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    0.9
+   ],
+   "action": "驮着香料、宝石和许多金子的骆驼",
+   "ref": "代下 9:1",
+   "verses": "1-12",
+   "registered": true,
+   "count": 3,
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -3.8,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gifts",
+   "asset": "prop.caravan_packs",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    1.1
+   ],
+   "action": "女王送给所罗门的一百二十他连得金子、宝石与极多香料",
+   "ref": "代下 9:9",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "solomon_throne_room",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.1
+   ],
+   "action": "回答女王所问的，没有一句不明白",
+   "ref": "代下 9:2",
+   "verses": "1-12",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.3
+   ],
+   "action": "所罗门所建造的宫室",
+   "ref": "代下 9:3",
+   "verses": "3-12",
+   "registered": true
+  },
+  {
+   "id": "courtiers",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.6
+   ],
+   "action": "席上的群臣分列而坐，仆人两旁侍立",
+   "ref": "代下 9:4",
+   "verses": "4-7",
+   "registered": true,
+   "label": "群臣"
+  },
+  {
+   "id": "temple_stairs",
+   "asset": "building.temple",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1.4
+   ],
+   "action": "所罗门上去的耶和华殿的台阶",
+   "ref": "代下 9:4",
+   "verses": "4-4",
+   "registered": true
+  },
+  {
+   "id": "solomon_wealth",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.3
+   ],
+   "action": "坐在包金的象牙大宝座上",
+   "ref": "代下 9:17",
+   "verses": "13-28",
+   "registered": true,
+   "label": "所罗门",
+   "enterFrom": "solomon_throne_room"
+  },
+  {
+   "id": "ivory_throne",
+   "asset": "prop.throne_royal",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.7
+   ],
+   "action": "用象牙制造并用精金包裹的大宝座",
+   "ref": "代下 9:17",
+   "verses": "13-28",
+   "registered": true
+  },
+  {
+   "id": "gold_shields",
+   "asset": "prop.round_shield",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    -0.3
+   ],
+   "action": "用锤出来的金子打成的挡牌二百面、盾牌三百面（以小群代表）",
+   "ref": "代下 9:15",
+   "verses": "15-16",
+   "registered": true,
+   "count": 6
+  },
+  {
+   "id": "forest_palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -1.4
+   ],
+   "action": "放金盾牌的利巴嫩林宫",
+   "ref": "代下 9:16",
+   "verses": "15-16",
+   "registered": true
+  },
+  {
+   "id": "war_horses",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.6
+   ],
+   "action": "套车的马四千棚、马兵一万二千（以小队代表）",
+   "ref": "代下 9:25",
+   "verses": "25-28",
+   "registered": true,
+   "count": 4
+  },
+  {
+   "id": "solomon_tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -0.8
+   ],
+   "action": "所罗门葬在他父大卫城里",
+   "ref": "代下 9:31",
+   "verses": "31-31",
+   "registered": true
+  },
+  {
+   "id": "david_city",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    -1.2
+   ],
+   "action": "大卫城，所罗门葬在其中",
+   "ref": "代下 9:31",
+   "verses": "29-31",
+   "registered": true
+  },
+  {
+   "id": "rehoboam",
+   "asset": "person.rehoboam.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "接续父亲所罗门作王的儿子罗波安",
+   "ref": "代下 9:31",
+   "verses": "31-31",
+   "registered": true,
+   "label": "罗波安"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "示巴女王来访试问所罗门",
+   "focus": [
+    "queen",
+    "camels",
+    "gifts",
+    "solomon_throne_room",
+    "palace",
+    "courtiers",
+    "temple_stairs"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-28",
+   "title": "所罗门的金盾牌象牙宝座与车马",
+   "focus": [
+    "solomon_wealth",
+    "ivory_throne",
+    "gold_shields",
+    "forest_palace",
+    "war_horses"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "29-31",
+   "title": "所罗门作王四十年与列祖同睡",
+   "focus": [
+    "solomon_tomb",
+    "david_city",
+    "rehoboam"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

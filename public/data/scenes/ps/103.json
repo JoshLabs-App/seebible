@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 103,
+  "status": "reviewed",
+  "description": "大卫呼唤自己的心不可忘记耶和华赦罪、医治、救命脱离死亡并以仁爱慈悲为冠冕的厚恩，赞美神叫人如鹰返老还童，如父怜恤敬畏他的儿女，思念世人年日如草与野地之花，统管天上宝座万有。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 103:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 103:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 103:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "我的心哪不可忘记他一切恩惠",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

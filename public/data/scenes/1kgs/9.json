@@ -1,0 +1,354 @@
+{
+  "book": "1kgs",
+  "chapter": 9,
+  "status": "reviewed",
+  "description": "所罗门建完耶和华殿和王宫，耶和华二次向他显现，应允他的祷告并晓谕他当守的诫命；二十年后所罗门把加利利地的二十座城给了希兰，希兰察看不喜悦，称为迦步勒，又给所罗门一百二十他连得金子。所罗门挑取服苦的人建造殿、宫、米罗和耶路撒冷城墙等，督工五百五十人，法老的女儿搬进新建的宫里；他每年三次在坛上献祭烧香。他又在以旬迦别制造船只，与希兰的仆人到俄斐运回金子。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷 · 加利利 · 以旬迦别",
+    "ref": "王上 9:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 9:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple_a",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -1.8
+      ],
+      "action": "所罗门建造完毕的耶和华殿",
+      "ref": "王上 9:1",
+      "verses": "1-9",
+      "registered": true
+    },
+    {
+      "id": "palace_a",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -1.6
+      ],
+      "action": "所罗门建造完毕的王宫",
+      "ref": "王上 9:1",
+      "verses": "1-9",
+      "registered": true
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        0.4
+      ],
+      "action": "建完殿宫，耶和华二次向他显现",
+      "ref": "王上 9:2",
+      "verses": "1-9",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "cities",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -1.8
+      ],
+      "action": "所罗门给希兰的加利利地二十座城中的城邑",
+      "ref": "王上 9:11",
+      "verses": "11-13",
+      "registered": true
+    },
+    {
+      "id": "hiram",
+      "asset": "person.hiram.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "从推罗出来察看所给的城邑，不喜悦",
+      "ref": "王上 9:11",
+      "verses": "11-14",
+      "registered": true,
+      "label": "希兰"
+    },
+    {
+      "id": "hiram_attendants",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "随希兰出来察看城邑的臣仆",
+      "ref": "王上 9:12",
+      "verses": "12-13",
+      "registered": true,
+      "label": "随从"
+    },
+    {
+      "id": "wall",
+      "asset": "building.jerusalem_wall",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门建造的耶路撒冷城墙",
+      "ref": "王上 9:15",
+      "verses": "15-24",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.2
+      ],
+      "action": "挑取服苦的人建造殿、宫、米罗、城墙和各城",
+      "ref": "王上 9:15",
+      "verses": "15-24",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "laborers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.5
+      ],
+      "count": 6,
+      "spread": 0.5,
+      "action": "被挑取作服苦奴仆的人",
+      "ref": "王上 9:15",
+      "verses": "15-21",
+      "registered": true,
+      "label": "服苦的人"
+    },
+    {
+      "id": "overseers",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.7
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "监管工人的督工",
+      "ref": "王上 9:23",
+      "verses": "23",
+      "registered": true,
+      "label": "督工"
+    },
+    {
+      "id": "pharaoh_house",
+      "asset": "building.palace.gerarian",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -1.5
+      ],
+      "action": "所罗门为法老的女儿建造的宫",
+      "ref": "王上 9:24",
+      "verses": "24",
+      "registered": true
+    },
+    {
+      "id": "pharaoh_daughter",
+      "asset": "person.egyptian.placeholder",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.4
+      ],
+      "action": "从大卫城搬到所建的宫里的法老的女儿",
+      "ref": "王上 9:24",
+      "verses": "24",
+      "registered": true,
+      "label": "法老女",
+      "walk": [
+        {
+          "from": 24,
+          "at": [
+            2.4,
+            -0.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temple_b",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.8
+      ],
+      "action": "所罗门建造完毕的耶和华殿",
+      "ref": "王上 9:25",
+      "verses": "25",
+      "registered": true
+    },
+    {
+      "id": "altar_c",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.3
+      ],
+      "action": "所罗门每年三次献燔祭平安祭的坛",
+      "ref": "王上 9:25",
+      "verses": "25",
+      "registered": true
+    },
+    {
+      "id": "incense_altar",
+      "asset": "prop.golden_incense_altar",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.3
+      ],
+      "action": "耶和华面前烧香的坛",
+      "ref": "王上 9:25",
+      "verses": "25",
+      "registered": true
+    },
+    {
+      "id": "solomon_c",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.4
+      ],
+      "action": "在坛上献燔祭平安祭并烧香",
+      "ref": "王上 9:25",
+      "verses": "25",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_b"
+    },
+    {
+      "id": "ships",
+      "asset": "prop.phoenician_merchant",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -1.0
+      ],
+      "count": 2,
+      "spread": 1.0,
+      "action": "所罗门在以旬迦别制造的船只",
+      "ref": "王上 9:26",
+      "verses": "26-28",
+      "registered": true
+    },
+    {
+      "id": "hiram_seamen",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.5
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "希兰差来、熟悉泛海的仆人",
+      "ref": "王上 9:27",
+      "verses": "27",
+      "registered": true,
+      "label": "希兰船家"
+    },
+    {
+      "id": "solomon_seamen",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.6
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "与希兰的仆人一同坐船航海的所罗门的仆人",
+      "ref": "王上 9:27",
+      "verses": "27",
+      "registered": true,
+      "label": "所罗门仆"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "耶和华二次向所罗门显现",
+      "focus": [
+        "temple_a",
+        "palace_a",
+        "solomon_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-14",
+      "title": "所罗门以加利利二十城给希兰",
+      "focus": [
+        "cities",
+        "hiram",
+        "hiram_attendants"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "15-24",
+      "title": "所罗门挑取服苦的人建造各城",
+      "focus": [
+        "wall",
+        "solomon_b",
+        "laborers",
+        "overseers",
+        "pharaoh_house",
+        "pharaoh_daughter"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "25-25",
+      "title": "每年三次在坛上献祭",
+      "focus": [
+        "temple_b",
+        "altar_c",
+        "incense_altar",
+        "solomon_c"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "26-28",
+      "title": "以旬迦别造船往俄斐运金",
+      "focus": [
+        "ships",
+        "hiram_seamen",
+        "solomon_seamen"
+      ]
+    }
+  ]
+}

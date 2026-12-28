@@ -1,0 +1,2666 @@
+{
+ "version": 1,
+ "bookId": "isa",
+ "people": {
+  "isaiah": {
+   "zh": "以赛亚",
+   "figureId": "isaiah"
+  },
+  "rezin": {
+   "zh": "利汛"
+  },
+  "pekah": {
+   "zh": "比加"
+  },
+  "ahaz": {
+   "zh": "亚哈斯"
+  },
+  "shear_jashub": {
+   "zh": "施亚雅述"
+  },
+  "urijah_priest": {
+   "zh": "乌利亚"
+  },
+  "zechariah_son_of_jeberechiah": {
+   "zh": "撒迦利亚"
+  },
+  "maher_shalal_hash_baz": {
+   "zh": "玛黑珥沙拉勒哈施罢斯"
+  },
+  "shebna": {
+   "zh": "舍伯那"
+  },
+  "eliakim": {
+   "zh": "以利亚敬"
+  },
+  "sennacherib": {
+   "zh": "西拿基立"
+  },
+  "rabshakeh": {
+   "zh": "拉伯沙基"
+  },
+  "joah": {
+   "zh": "约亚"
+  },
+  "hezekiah": {
+   "zh": "希西家",
+   "figureId": "hezekiah"
+  },
+  "adrammelech": {
+   "zh": "亚得米勒"
+  },
+  "sharezer": {
+   "zh": "沙利色"
+  },
+  "esarhaddon": {
+   "zh": "以撒哈顿"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "责民悖逆荒凉仅存锡安",
+    "event": "乌西雅至希西家年间，以赛亚得默示论犹大和耶路撒冷：天地作证以色列悖逆不识主，全地遭侵吞荒凉，仅存锡安城。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 1:1",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 10,
+    "to": 20,
+    "title": "厌虚浮献祭呼唤洗濯行善",
+    "event": "斥如所多玛蛾摩拉的官长百姓：神厌恶虚浮供物与满手流血之祷，呼唤洗濯自洁、为孤儿寡妇伸冤，罪虽朱红必白如雪。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 1:10",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 21,
+    "to": 31,
+    "title": "忠信之城沦落与炼净救赎",
+    "event": "叹忠信之城变为妓女、官长喜爱贿赂，宣告主必炼尽渣滓复还审判官使锡安因公平得救赎，拜橡树与悖逆者必焚毁。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安",
+    "placeRef": "赛 1:27",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "末后万民奔流登耶和华殿山",
+    "event": "以赛亚得默示论犹大和耶路撒冷：末后耶和华殿的山必高举，万民流归受训诲，将刀打成犁头、枪打成镰刀，不再学习战事。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 2:1",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 6,
+    "to": 22,
+    "title": "斥满地偶像与耶和华降罚日",
+    "event": "责雅各家充斥东方风俗并满地金银车马偶像；宣告耶和华降罚日临到一切高傲之物，地大震动时人藏入岩穴、抛弃金银偶像。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 2:1",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "除所倚靠并审问长老首领",
+    "event": "宣告主必从耶路撒冷和犹大除掉粮食水浆与各等领袖，使孩童辖管、百姓彼此欺压；主起来辩论审问吞吃贫穷人的长老首领。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 3:1",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 16,
+    "to": 26,
+    "title": "责锡安女子狂傲必遭荒凉",
+    "event": "斥锡安女子挺项卖弄，宣告主必除尽一切首饰华服以麻衣绳子代替，男丁倒于刀下、锡安城门悲伤荒凉坐于地上。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安",
+    "placeRef": "赛 3:16",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "耶和华的苗荣华与烟云遮蔽",
+    "event": "预言那日七女拉一男求除羞耻；耶和华发生的苗必华美，主洗去锡安污秽与流血之罪，在锡安全山白日赐烟云黑夜赐火焰遮蔽。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安 / 耶路撒冷",
+    "placeRef": "赛 4:3",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "葡萄园之歌责犹大结野葡萄",
+    "event": "先知唱所亲爱者葡萄园之歌，请耶路撒冷和犹大人断定是非：园主尽心修筑却结野葡萄，指望公平反见暴虐冤声，必撤篱笆荒废。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 5:3",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 23,
+    "title": "连发六祸斥贪地醉酒与冤屈",
+    "event": "连声宣告祸哉：谴责以房接房侵占田地、清早追逐浓酒宴乐不顾神作为、以虚假牵罪孽、颠倒善恶明暗、自以为智及受贿屈枉义人者。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 5:8",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 24,
+    "to": 30,
+    "title": "竖大旗招远方凶猛大军来攻",
+    "event": "宣告百姓因厌弃神训诲必遭烈怒击打尸横街市，主必竖大旗发咝声招远方军兵急奔而来，马蹄如石、吼叫如狮，大地陷入黑暗。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 5:25",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "圣殿见主宝座异象红炭洁口",
+    "event": "乌西雅王崩年，以赛亚见主坐圣殿高宝座、撒拉弗呼圣哉；因自愧嘴唇不洁，一撒拉弗从坛取红炭沾其口赦罪，以赛亚应召愿受差遣。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "赛 6:1",
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "赛 6:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 9,
+    "to": 13,
+    "title": "领受向百姓宣讲荒凉之使命",
+    "event": "主差以赛亚往百姓传话，听而不懂看而不晓，直到城邑房屋荒凉无人、人被迁远方，剩下十分之一如栗树橡树被伐仍留圣洁树根。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "赛 6:11",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 2,
+    "title": "利汛与比加合攻耶路撒冷",
+    "event": "犹大王亚哈斯在位时，亚兰王利汛与以色列王比加同盟上来攻打耶路撒冷却不能攻取；大卫家闻讯，王和百姓的心跳动如树摇。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 7:1",
+    "cast": [
+     "rezin",
+     "pekah",
+     "ahaz"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 3,
+    "to": 9,
+    "title": "携施亚雅述往水沟头迎亚哈斯",
+    "event": "神命以赛亚带儿子施亚雅述往高池上水沟头迎见亚哈斯，勉励其安静勿惧利汛与利玛利的儿子这两个冒烟火把头，宣告二王恶谋必立不住。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷上池水沟头",
+    "placeRef": "赛 7:3",
+    "cast": [
+     "isaiah",
+     "shear_jashub",
+     "ahaz"
+    ],
+    "stage": {
+     "lat": 31.774,
+     "lon": 35.232,
+     "label": "耶路撒冷上池水沟旁",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷上池水沟旁」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 10,
+    "to": 25,
+    "title": "童女怀孕以马内利兆与剃刀",
+    "event": "神命亚哈斯求兆头而王假意推辞；以赛亚宣告主必赐童女怀孕生子名以马内利之兆，二王之地必见弃，又预言亚述王如剃头刀致境荒。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 7:10",
+    "quiet": true,
+    "cast": [
+     "isaiah",
+     "ahaz"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "8": [
+   {
+    "from": 1,
+    "to": 4,
+    "title": "写大牌立见证与次子出生取名",
+    "event": "神命以赛亚取大牌写玛黑珥沙拉勒哈施罢斯，以祭司乌利亚与撒迦利亚作证；妻生子起此名，预兆孩子未学叫父前亚述必掳大马色撒玛利亚。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 8:1",
+    "approx": true,
+    "cast": [
+     "isaiah",
+     "urijah_priest",
+     "zechariah_son_of_jeberechiah",
+     "maher_shalal_hash_baz"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 5,
+    "to": 22,
+    "title": "厌缓水招大河溢漫与封存训诲",
+    "event": "因百姓厌弃西罗亚缓流，主必使大河般的亚述王溢漫犹大；神指教先知专尊神为圣、封住律法训诲，责斥求问交鬼行巫术者必陷黑暗。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 8:6",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "9": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "加利利见大光与赐和平之君",
+    "event": "预言从前被藐视的西布伦拿弗他利沿海之路必得荣耀，死荫之地见大光；因有一婴孩赐下，名为奇妙策士和平之君，坐大卫宝座永掌公义。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 9:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 21,
+    "title": "责以法莲骄傲与神怒仍不转消",
+    "event": "主降言责以法莲和撒玛利亚居民凭骄傲自大不肯归向神，必兴起亚兰与非利士吞吃，剪除长老与谎言先知，怒火烧遍全地弟兄相残。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 9:8",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "10": [
+   {
+    "from": 1,
+    "to": 19,
+    "title": "亚述作怒气之棍后必受自大之罚",
+    "event": "先知斥责设立不义律例屈枉孤寡者；宣告亚述本为神怒气之棍，却心里自高企图灭国，主在锡安成工后必以火焰焚尽亚述王的荣华树林。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 10:12",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 20,
+    "to": 34,
+    "title": "余民归回与亚述兵临锡安前被伐",
+    "event": "安慰锡安余民勿惧亚述重轭，唯有剩下的归回全能神；描绘敌军经亚叶、密抹、迦巴直逼挪伯向锡安山抡手，却必被主如砍高树伐倒。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 10:24",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "11": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "耶西的本发枝与和平安息国度",
+    "event": "预言耶西的本必发一枝、七重圣灵同在，以公义公平审判世界；豺狼与羊羔同居、狮子吃草，认识耶和华的知识充满遍地，立作万民大旗。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 11:9",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 11,
+    "to": 16,
+    "title": "二次伸手招回列国散民的大道",
+    "event": "宣告主必二次伸手从亚述、埃及、示拿、众海岛招回以色列和犹大余民，消散以法莲与犹大嫉妒，并使大河分为七条成归回大道。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 11:11",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "12": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "救恩泉源欢然取水颂赞之歌",
+    "event": "预言那日锡安必唱感恩之歌，称谢主怒气转消反赐安慰拯救，欢然从救恩泉源取水，并在万民中传扬以色列圣者至大美事。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安",
+    "placeRef": "赛 12:6",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "13": [
+   {
+    "from": 1,
+    "to": 22,
+    "title": "论巴比伦默示预告玛代倾覆之",
+    "event": "以赛亚得默示论巴比伦：主竖大旗点齐远方军兵施行耶和华的怒日，星宿无光、天地震动，激动玛代人击碎巴比伦，使其永无人烟成兽穴。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论巴比伦默示）",
+    "placeRef": "赛 13:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "14": [
+   {
+    "from": 1,
+    "to": 23,
+    "title": "雅各归回与嘲讽巴比伦王坠阴间",
+    "event": "宣告主必怜恤雅各使其归回安息，并题诗歌嘲讽强暴的巴比伦王：曾想升天高过众星，终坠入阴间最深处、尸被抛弃，巴比伦必被扫净。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论巴比伦王）",
+    "placeRef": "赛 14:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 24,
+    "to": 27,
+    "title": "起誓必在神地上打折亚述人",
+    "event": "万军之耶和华起誓，必在自己地上打折亚述人、在自己山上践踏他，使重担离开以色列人肩头；既向全地定意，无人能废弃或转回。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 14:25",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 28,
+    "to": 32,
+    "title": "亚哈斯崩年论非利士与建锡安",
+    "event": "亚哈斯王崩年传默示戒非利士勿因杖折而喜，因毒蛇根必生飞龙、饥荒刀兵从北而来；当回答使者说耶和华建立了锡安供困苦人投奔。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 14:32",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "15": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "论摩押默示亚珥基珥一夜荒废",
+    "event": "论摩押的默示：亚珥与基珥一夜荒废，摩押各城光秃披麻号哭逃往琐珥，宁林水干、财物运过柳树河，底们水满血且狮子追杀余民。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论摩押默示）",
+    "placeRef": "赛 15:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "16": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "劝摩押投靠锡安与三年荣耀衰残",
+    "event": "劝摩押从西拉往锡安山奉羊羔求庇于大卫帐幕公义宝座；斥摩押极其骄傲，哀叹西比玛葡萄树与希实本田地衰残，宣告三年内荣耀归尽。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论摩押默示）",
+    "placeRef": "赛 16:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "17": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "论大马色与以法莲荒凉及列邦退",
+    "event": "论大马色的默示：大马色必变为乱堆，以法莲保障同归衰残，余民如打橄榄树梢仅剩二三果；人必仰望造主不拜人手偶像，暴邦晨间消散。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论大马色默示）",
+    "placeRef": "赛 17:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "18": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "论古实河外之民必奉礼归锡安山",
+    "event": "论古实河外差蒲草船使者之地：主在居所静观，收割前必用镰刀削去蔓延枝条撇给鸷鸟野兽；到那时这高大光滑之民必将礼物奉到锡安山。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论古实默示）",
+    "placeRef": "赛 18:7",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "19": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "论埃及默示偶像战兢与尼罗河干",
+    "event": "论埃及的默示：主乘快云临埃及，偶像战兢、内乱自相攻打，尼罗河干涸变臭、渔夫麻工忧伤，琐安与挪弗愚昧首领使埃及走错惊恐。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论埃及默示）",
+    "placeRef": "赛 19:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 18,
+    "to": 25,
+    "title": "埃及筑坛与三国同蒙福",
+    "event": "预言那日埃及五城说迦南语并立坛立柱归主，挨打后求告得救主医治；从埃及通亚述必有大道，埃及、亚述、以色列三国同敬拜神得福。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论埃及默示）",
+    "placeRef": "赛 19:23",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "20": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "他珥探攻亚实突年赤脚行走作兆",
+    "event": "亚述王撒珥根遣他珥探攻取亚实突之年，神命以赛亚解麻布脱鞋露身赤脚行走三年，作埃及与古实将被亚述掳去、犹大所仰望者蒙羞之兆。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 20:2",
+    "approx": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "21": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "海旁旷野异象宣告巴比伦倾倒",
+    "event": "以赛亚见海旁旷野凄惨异象，闻令召以拦玛代上去围困；望楼守望者见成对骑兵驴骆驼队驰来，遂大声宣告巴比伦倾倒、其神像尽碎于地。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（海旁旷野异象）",
+    "placeRef": "赛 21:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 11,
+    "to": 17,
+    "title": "论度玛守望之问与亚拉伯基达衰",
+    "event": "论度玛默示答西珥夜里之问言晨夜交替；论亚拉伯默示嘱提玛居民备饼水接济逃避刀兵的底但客旅，宣告一年之内基达勇士荣耀必归于无。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论度玛与亚拉伯）",
+    "placeRef": "赛 21:11",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "22": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "论异象谷修墙储水却宴乐不仰神",
+    "event": "论异象谷（耶路撒冷）：满城欢呼登房顶，殊不知官长被捆、敌军陈列谷中；众人拆屋补墙蓄池水，却不披麻悔改仰望主，反吃喝宴乐获罪。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 22:1",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 15,
+    "to": 25,
+    "title": "往见舍伯那责之并预立以利亚敬",
+    "event": "神遣以赛亚见高处凿墓的家宰舍伯那，宣其必被神如球抛往宽阔地客死；宣告必召希勒家子以利亚敬接任大卫家钥匙，暂稳后终亦被剪断。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 22:15",
+    "cast": [
+     "isaiah",
+     "shebna",
+     "eliakim"
+    ],
+    "scene": [
+     {
+      "kind": "tomb",
+      "ref": "赛 22:16"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "23": [
+   {
+    "from": 1,
+    "to": 18,
+    "title": "论推罗默示七十年后财货归神",
+    "event": "论推罗默示：他施船只为列国大码头推罗变荒场而哀号，西顿与埃及疼痛，居民逃往基提；主命拆其保障，被忘七十年后复业而货财归神为圣。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论推罗默示）",
+    "placeRef": "赛 23:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "24": [
+   {
+    "from": 1,
+    "to": 23,
+    "title": "全地空虚震动与主在锡安作王",
+    "event": "预言神因居民背约使全地空虚荒凉，宴乐止息、城门拆毁、地如醉汉崩裂震动，囚高处众军与地上列王，唯万军之耶和华在锡安作王显荣。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 24:23",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "25": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "赞美主吞灭死亡并擦去各人眼泪",
+    "event": "颂赞主使强暴高城变乱堆并作贫穷人避风保障；宣告在这山上主必设摆肥甘筵席、除灭帕子吞灭死亡擦去眼泪，并践踏骄傲的摩押。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 25:6",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "26": [
+   {
+    "from": 1,
+    "to": 21,
+    "title": "犹大地之歌倚靠永磐石与复活",
+    "event": "唱犹大地之歌：神以救恩为坚城垣，坚心倚赖永磐石者享十分平安；主审判使世人学习公义，应许死人复活兴起，劝民暂入内室躲避忿怒。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 26:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "27": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "刑罚鳄鱼与从大河至埃及招散民",
+    "event": "预言主以大刀杀海怪鳄鱼，亲手看守灌溉出酒葡萄园，拆毁偶像坛赦免雅各罪；到那日吹大角从亚述和埃及招聚散民回耶路撒冷圣山敬拜。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 27:13",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "28": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "责以法莲酒徒与借异邦舌训民",
+    "event": "斥以法莲高傲酒徒与醉酒错解默示的祭司先知，嘲笑先知命上加命反将借异邦人的嘴唇说话，不听安息者必前行跌倒陷入网罗。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 28:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 14,
+    "to": 29,
+    "title": "锡安安放房角石与务农有节之喻",
+    "event": "责耶路撒冷亵慢掌权者竟与死亡立约，宣告主在锡安立试验宝贵的房角石为根基、以公平为线铊废其谎约；以农夫耕撒打粮喻神谋略奇妙。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 28:14",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "29": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "亚利伊勒被围与嘴唇亲近心远离",
+    "event": "哀叹大卫安营之城亚利伊勒遭困后，敌群反如梦景飞糠骤灭；斥百姓如封住书卷不识、仅以嘴唇亲近心却远离，主必行奇事灭智慧人聪明。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 29:1",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 15,
+    "to": 24,
+    "title": "窑匠泥土之喻与聋盲得听见复兴",
+    "event": "责在暗中深藏谋略、倒置窑匠与泥之辈；预言不日利巴嫩变肥田、聋子听书瞎子看见、谦卑穷乏人因神快乐，雅各家必不再羞愧尊主为圣。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 29:15",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "30": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "责悖逆下埃及求援并令刻版传留",
+    "event": "斥悖逆儿女不求问神反驮宝物经险地往琐安哈内斯投靠徒劳无益的埃及；命以赛亚刻版留证，因民厌听正直言拒平静安稳反恃快马致逃奔。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 30:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 18,
+    "to": 33,
+    "title": "主等候施恩赐教师并与亚述交战",
+    "event": "转而应许主必等候施恩怜悯哭求的锡安百姓，教师不再隐藏、耳闻指路正道，雨降五谷丰登；复宣告主威严之声与硫磺火早已为亚述王备好。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 30:19",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "31": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "倚埃及马匹必跌与神护耶路撒冷",
+    "event": "祸哉下埃及仗赖马匹车辆不仰望神者，埃及人马不过血肉，必一同绊跌；宣告主如狮护食、雀鸟覆雏保护耶路撒冷，亚述必非因人刀倒下。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 31:5",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "32": [
+   {
+    "from": 1,
+    "to": 20,
+    "title": "公义王掌权与圣灵浇灌成肥田",
+    "event": "预言公义王掌权时如干旱河流避风处，眼能看耳能听、愚顽吝啬不再受尊；警诫安逸妇女哀哭城宫荒凉，直至圣灵从上浇灌使旷野变为肥田。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 32:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "33": [
+   {
+    "from": 1,
+    "to": 24,
+    "title": "祸哉毁灭人者与见安静居所锡安",
+    "event": "宣判毁灭诡诈者必自遭毁灭，求主晨作膀臂拯救；先见使臣痛哭地土枯干，旋即主兴起焚灭列邦，义人必见王荣美与安稳不挪移之锡安居所。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 33:20",
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "34": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "向万国发怒并在以东波斯拉审判",
+    "event": "呼召万民侧耳听主向列国全军发烈怒，天象如书卷卷起；主的刀在以东波斯拉献祭杀戮，河变石油土变硫磺，野兽鹈鹕箭猪世世代代住其间。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论列国与以东）",
+    "placeRef": "赛 34:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "35": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "旷野开花圣路开通赎民歌归锡安",
+    "event": "预言旷野沙漠欢喜开花如利巴嫩沙仑，呼吁坚壮软弱手膝；瞎眼开、聋耳通、瘸子跳跃、沙漠涌泉，必有猛兽不登的圣路领赎民歌唱归锡安。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 35:10",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "36": [
+   {
+    "from": 1,
+    "to": 2,
+    "title": "西拿基立遣拉伯沙基从拉吉赴京",
+    "event": "希西家王十四年，亚述王西拿基立攻取犹大一切坚固城，从拉吉差遣拉伯沙基率领大军往耶路撒冷，站立在上池水沟旁漂布地的大路上。",
+    "placeId": "ke_lachish",
+    "placeLabel": "拉吉 → 耶路撒冷",
+    "placeRef": "赛 36:2",
+    "toPlaceId": "ke_jerusalem_temple",
+    "cast": [
+     "sennacherib",
+     "rabshakeh"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "赛 36:2"
+     }
+    ],
+    "stage": {
+     "lat": 31.565,
+     "lon": 34.849,
+     "label": "拉吉（亚述王营）",
+     "clearKm": 4
+    },
+    "approx": true,
+    "placeNote": "台口落于「拉吉（亚述王营）」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 3,
+    "to": 22,
+    "title": "拉伯沙基城下喊话劝降",
+    "event": "家宰以利亚敬、书记舍伯那、史官约亚出见拉伯沙基；对方拒用亚兰语，用犹大语向城上百姓夸耀灭列国之神嘲讽神不能救，臣仆撕衣报王。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷上池水沟旁",
+    "placeRef": "赛 36:3",
+    "cast": [
+     "eliakim",
+     "shebna",
+     "joah",
+     "rabshakeh",
+     "hezekiah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "赛 36:11"
+     }
+    ],
+    "stage": {
+     "lat": 31.774,
+     "lon": 35.232,
+     "label": "耶路撒冷上池水沟旁",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷上池水沟旁」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "37": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "希西家披麻差人问以赛亚",
+    "event": "希西家听闻即撕衣披麻入殿，遣以利亚敬、舍伯那及长老披麻见以赛亚求代祷；先知传神谕勿惧亵渎之言，亚述王必闻风归本土倒于刀下。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "赛 37:1",
+    "cast": [
+     "hezekiah",
+     "eliakim",
+     "shebna",
+     "isaiah"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "赛 37:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 13,
+    "title": "西拿基立攻立拿并再差使者致信",
+    "event": "拉伯沙基归见亚述王正攻打立拿；西拿基立闻古实王特哈加出战，乃再遣使者携书信威吓希西家，夸耀列祖已毁歌散、哈兰等诸国。",
+    "placeId": "ke_lachish",
+    "placeLabel": "立拿",
+    "placeRef": "赛 37:8",
+    "placeNote": "立拿位于拉吉北邻，地标库未单列立拿，台口挂拉吉亚述王营示意。",
+    "cast": [
+     "rabshakeh",
+     "sennacherib"
+    ],
+    "stage": {
+     "lat": 31.565,
+     "lon": 34.849,
+     "label": "拉吉（亚述王营）",
+     "clearKm": 4
+    },
+    "approx": true,
+    "scene": []
+   },
+   {
+    "from": 14,
+    "to": 20,
+    "title": "希西家在殿展开书信向神祷告",
+    "event": "希西家接信读毕，上耶和华的殿在神面前展开，颂赞创造天地的独一真神并承认列国木石神像遭毁，求神救犹大脱离亚述王手使万国认神。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "赛 37:14",
+    "cast": [
+     "hezekiah"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "赛 37:14"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 21,
+    "to": 35,
+    "title": "以赛亚传谕斥西拿基立必护此城",
+    "event": "以赛亚打发人回复希西家，传神谕讥讽西拿基立狂傲亵渎，宣告必用钩环引其原路折回，不得向这城射箭筑垒，主必为大卫缘故保护拯救。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 37:21",
+    "quiet": true,
+    "cast": [
+     "isaiah",
+     "hezekiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 36,
+    "to": 36,
+    "title": "亚述营一夜十八万五千人毙命",
+    "event": "耶和华的使者出去，在亚述营中击杀了十八万五千人；清早有人起来一看，营中遍地都是死尸。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷外亚述营",
+    "placeRef": "赛 37:36",
+    "approx": true,
+    "cast": [],
+    "scene": [
+     {
+      "kind": "tent",
+      "ref": "赛 37:36"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 37,
+    "to": 38,
+    "title": "西拿基立返尼尼微被子杀",
+    "event": "西拿基立拔营回去住在尼尼微；一日在尼斯洛庙里叩拜时，他儿子亚得米勒和沙利色用刀杀了他并逃往亚拉腊地，儿子以撒哈顿接续作王。",
+    "placeId": "ke_nineveh",
+    "placeLabel": "尼尼微",
+    "placeRef": "赛 37:37",
+    "cast": [
+     "sennacherib",
+     "adrammelech",
+     "sharezer",
+     "esarhaddon"
+    ],
+    "stage": {
+     "lat": 36.359,
+     "lon": 43.153,
+     "label": "尼尼微",
+     "clearKm": 4
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「尼尼微」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "38": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "希西家病危痛哭蒙添寿与日影退",
+    "event": "希西家病得要死，以赛亚宣必死遗命；王转脸朝墙痛哭祈求，神即回命以赛亚宣告添寿十五年并救城，且以亚哈斯日晷影退十度为兆。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷王宫",
+    "placeRef": "赛 38:1",
+    "cast": [
+     "hezekiah",
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 9,
+    "to": 20,
+    "title": "希西家痊愈作感恩诗颂扬救恩",
+    "event": "希西家患病痊愈后作诗，追述中年濒临阴间如织布被剪、哀鸣如燕鸽之时主爱拯救涂罪，立志活人必称谢并在耶和华殿中一生弹琴颂赞。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 38:9",
+    "quiet": true,
+    "cast": [
+     "hezekiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 21,
+    "to": 22,
+    "title": "无花果饼贴疮医治与问上殿兆头",
+    "event": "以赛亚吩咐取一块无花果饼贴在疮上使王痊愈，希西家询问自己能上耶和华殿有何兆头。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷王宫",
+    "placeRef": "赛 38:22",
+    "cast": [
+     "isaiah",
+     "hezekiah"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "赛 38:22"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "39": [
+   {
+    "from": 1,
+    "to": 2,
+    "title": "迎巴比伦使者并尽示宝库武库",
+    "event": "巴比伦王米罗达巴拉但听闻希西家病愈送书信礼物；希西家欢喜接待使者，将宝库金银香料膏油并武库军器及家中全国所有无一不给他们看。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷王宫",
+    "placeRef": "赛 39:1",
+    "cast": [
+     "hezekiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 3,
+    "to": 8,
+    "title": "以赛亚责示宝并言掳巴比伦",
+    "event": "以赛亚来问使者所来之处与所见之物，遂宣神谕日后家中一切并列祖积蓄都要被掳巴比伦、众子当太监；希西家暗喜己年日中必有太平稳固。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 39:3",
+    "cast": [
+     "isaiah",
+     "hezekiah"
+    ],
+    "scene": [
+     {
+      "kind": "palace",
+      "ref": "赛 39:4"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "40": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "安慰百姓呼声与旷野修平神道",
+    "event": "宣告安慰百姓、耶路撒冷争战已满罪孽赦免；人声呼喊在旷野沙漠修平神道，万物如草花枯凋唯神话立定，主必如牧人怀抱羊羔领群羊。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 40:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 12,
+    "to": 31,
+    "title": "造物主大能胜偶像赐新力",
+    "event": "赞叹手心量诸水天平称山岭的独一真神，斥人造金银木偶像与虚无列国君王；安慰怀疑冤屈被隐的雅各家，等候耶和华的必如鹰展翅上腾。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 40:22",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "41": [
+   {
+    "from": 1,
+    "to": 20,
+    "title": "东方兴起征服者与扶持虫雅各",
+    "event": "召海岛辩论谁从东方兴起公义得胜者管辖列国；坚固仆人以色列即虫雅各勿惧因神搀扶右手，使成打粮新器，并在净光高处沙漠开泉栽树。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 41:8",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 21,
+    "to": 29,
+    "title": "挑战假神言未来并从北兴起一人",
+    "event": "挑战假神声明先前与将来之事好显为神，揭示偶像皆虚空；宣告神从北方日出之地兴起一人践踏掌权者如泥，并先赐报好信息者给锡安。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 41:27",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "42": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "耶和华仆人柔和传公理作外邦光",
+    "event": "介绍神所喜悦的仆人，不喧嚷、不折压伤芦苇、不熄将残灯火，凭真实将公理传外邦、开瞎眼救被囚者作中保，宣告新事未发以先说明。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 42:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 10,
+    "to": 25,
+    "title": "地极唱新歌与责民耳聋眼瞎",
+    "event": "呼召海岛旷野基达西拉向神唱新歌，主必如勇士喊叫引瞎子行光明直道；转而叹惜仆人以色列虽看见多事却耳聋眼瞎违背训诲，致遭抢掳火烧。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 42:11",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "43": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "救雅各过水火作真神见证",
+    "event": "安慰雅各以色列勿惧因神亲名救赎，过水不漫、行火不烧，以埃及古实作赎价从四方招回众子女；立以色列作见证证神以外再无救主与真神。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 43:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 14,
+    "to": 28,
+    "title": "巴比伦逃窜与沙漠开新路",
+    "event": "宣告已打发人往巴比伦使迦勒底人乘船逃遁；勉勿念古时沧海开道，看神必行新事在沙漠开江河供选民喝；责百姓不求告反累神却仍涂抹其罪。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 43:14",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "44": [
+   {
+    "from": 1,
+    "to": 20,
+    "title": "灵水浇灌后裔与讽刺木匠造偶像",
+    "event": "应许将水浇灌干地、将圣灵赐雅各后裔如柳树生长；严厉讽刺铁匠木匠砍树一半分烤火烤饼烤肉吃，剩下竟雕作神像跪拜求救，心中昏迷。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 44:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 21,
+    "to": 28,
+    "title": "涂抹过犯如云消散与提名召古列",
+    "event": "唤雅各归向因主已如云消散涂抹其过犯，天地众山树木皆歌；创造万物者使占卜癫狂、成就仆人预言，并提名论古列必下令重建耶路撒冷圣殿。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 44:26",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "45": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "神膏古列破铜门释民建城",
+    "event": "耶和华搀扶所膏的古列右手，破铜门断铁闩赐暗中财宝，虽古列不识神却为雅各选民缘故提名召他，修直道路释放被掳之民不求赏赐重建造城。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 45:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 14,
+    "to": 25,
+    "title": "万膝向救主跪拜以民称义",
+    "event": "预言埃及古实西巴货物归服认神；宣告造地给人居的主非隐密说话，地极人都当仰望独一公义救主得救，主指己起誓万膝必跪拜万口起誓。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 45:14",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "46": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "巴比伦偶像被驮神抱余民",
+    "event": "讽刺彼勒尼波偶像自己反成牲畜重驮被掳去，对比耶和华从出胎保抱怀搋雅各家直到年老发白；呼召东方鸷鸟成就筹算，在锡安急速施行救恩。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 46:13",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "47": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "巴比伦处女失宝座并降为奴磨面",
+    "event": "宣告骄傲的巴比伦处女失去宝座要坐在尘埃推磨趟河；因她极重虐待神民且自诩永为主母，丧子寡居转眼临身，占星符咒与贸易伙伴皆无益。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 47:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "48": [
+   {
+    "from": 1,
+    "to": 22,
+    "title": "苦难炉中拣选与欢呼出离巴比伦",
+    "event": "责自称圣城民却颈铁额铜起誓不诚实的雅各家；说明神从古预告免归功偶像，今在苦难炉中熬炼拣选并差神所爱者攻巴比伦，呼召出巴比伦传救赎。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 48:20",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "49": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "仆人作外邦人光施救恩",
+    "event": "仆人述说从母腹蒙召口如快刀，虽劳碌似徒然仍信主赏赐；神定其不仅使雅各复兴，更作外邦人的光施行救恩到地极，使众山成大道无饥渴归回。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 49:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 14,
+    "to": 26,
+    "title": "铭刻锡安于掌上与列王作养父母",
+    "event": "回应锡安哀叹被忘，神言己名铭刻掌上、墙垣常在眼前，岂能忘吃奶婴孩；众子女急速归回令荒地显窄，列国怀抱扛抬，勇士所掳必被耶和华夺回。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 49:14",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "50": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "非无力救与仆人受教忍辱",
+    "event": "质问岂有休书或债主，指出被卖乃因己罪而非神膀臂缩短；仆人见证每晨受教开通耳朵、任人打背拔须吐唾不退后，坚信神必助己且劝畏神者信靠。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 50:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "51": [
+   {
+    "from": 1,
+    "to": 16,
+    "title": "追想祖宗磐石与锡安荒场像伊甸",
+    "event": "勉追求公义者追想磐石岩穴亚伯拉罕与撒拉；宣告神安慰锡安使沙漠像伊甸充满欢歌，公理救恩永存不旧如天消散；呼主膀臂兴起如古辟海领赎民归。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 51:3",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 17,
+    "to": 23,
+    "title": "呼唤耶路撒冷起来不再喝忿怒杯",
+    "event": "呼唤喝尽神忿怒之爵、众子躺卧市口的耶路撒冷兴起站立；宣告主已从她手中接过东倒西歪的杯，转递给那曾践踏苦待她背如街市的仇敌。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 51:17",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "52": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "锡安披华衣报佳音出巴比伦",
+    "event": "唤锡安耶路撒冷兴起披华衣抖尘解锁链，宣告既无价被掳亦必无银被赎；赞美登山报神作王佳音之脚，命令扛抬神圣器皿者自洁从容出离巴比伦。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 52:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "title": "仆人枯槁被高举洗净万民",
+    "event": "宣告神仆人行事有智慧必被高举至高；他面貌比人憔悴枯槁令多人惊奇，却要洗净许多国民，令列王闭口并看见前所未传之事。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 52:13",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "53": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "受苦仆人如羊被牵担当众人罪孽",
+    "event": "述说仆人如干地嫩芽无佳形美容，被人藐视厌弃；实为众人过犯罪孽压伤受死，如羊羔无声与财主同葬，主喜悦他作赎罪祭并使多人因之称义。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 53:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "54": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "扩张帐幕与永不移平安约",
+    "event": "唤不孕的锡安欢呼扩张帐幕放长绳索，造主即为丈夫如收回幼年被弃之妻；起誓如挪亚之水永不再怒，山岳可迁慈爱平安之约永不移，以宝石筑其城。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 54:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "55": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "无银买酒奶与神话不徒返",
+    "event": "呼唤干渴者不用银钱来买酒奶水食美物，侧耳听必得活立永定大卫之约；趁神可寻当求告离恶；赞神话如雨雪润地决不徒然返回，松树番石榴替荆棘。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 55:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "56": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "守安息与万民祷告的圣殿",
+    "event": "劝守公平安息日，安慰太监与外邦联合者必在殿内得永名且圣殿必称万民祷告的殿；转而严斥瞎眼哑巴狗般贪睡贪食醉酒的守望人与牧人招致猛兽。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 56:5",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "57": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "斥林谷拜像与投靠者必承受圣山",
+    "event": "述义人被收去反免祸患得平安，痛斥巫婆后裔在橡树下杀子献祭并向远方求援；宣告风必吹散其偶像，唯投靠主者必承受圣山为业。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 57:13",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 14,
+    "to": 21,
+    "title": "至高圣者与痛悔谦卑人心灵同居",
+    "event": "命修筑预备道路除掉绊脚石；至高永存圣者宣告与心灵痛悔谦卑人同居使之苏醒，不永远相争反要医治安慰；唯恶人如翻腾海涌出淤泥必不得平安。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 57:14",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "58": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "真禁食解重轭与守安息日",
+    "event": "责百姓禁食仍勒逼人作苦工并争竞打人；阐明神所拣选的禁食是解凶恶绳轭、分饼给饥饿者、收留赤身穷人，光必如晨曦发出；复勉敬守安息日享乐。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 58:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "59": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "罪孽使民与神隔绝致黑暗摸索",
+    "event": "申明神手非缩短耳非发沉，实乃手沾血、嘴说谎、脚奔恶之罪孽使民与神隔绝；百姓承认己过，因黑暗中摸索如盲如熊鸽哀鸣，街上诚实仆倒无公平。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 59:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 16,
+    "to": 21,
+    "title": "神披公义铠甲拯救立永约",
+    "event": "主诧异无人代求拯救，乃自披公义铠甲拯救头盔施行报应，使东西方皆敬畏；必有救赎主来到锡安转离过犯者处，并立永约使神灵与话语永不离其后裔。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 59:20",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "60": [
+   {
+    "from": 1,
+    "to": 22,
+    "title": "锡安兴起发光与列国献宝归圣城",
+    "event": "唤锡安兴起发光因主荣耀照耀，万国君王来就其光；远方子女、米甸以法骆驼队、基达羊群、他施船只皆运金银乳香来饰圣殿，主必作她永远的光。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 60:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "61": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "受膏传好信给贫穷人并重修荒城",
+    "event": "述主灵膏抹传好信息给谦卑人、医伤心释被掳、宣恩年并赐华冠赞美衣替悲哀灰尘；应许重修荒城、外邦牧羊作农而选民作神祭司享双倍产业与永约。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 61:3",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "62": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "不息声为锡安祈祷直到公义发亮",
+    "event": "宣告因锡安必不静默直到其公义如光发出，神手立之如冕旒，赐新名不再撇弃荒凉如神喜悦新妇；城墙守望者昼夜呼求，铺平大道迎赎民与拯救者。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 62:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "63": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "穿红衣从以东波斯拉独自踹酒榨",
+    "event": "问答自以东波斯拉大步而来穿红衣者：乃以大能公义拯救的主独自发烈怒踹酒榨，血溅衣裳施行报仇与救赎之年。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 63:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 7,
+    "to": 19,
+    "title": "追念摩西带领求天上垂顾",
+    "event": "追述神古时慈爱同受苦难怀搋选民，后因悖逆使圣灵担忧；回顾摩西领出红海安息岁月，恳求天上圣洁居所的父为仆人支派转回垂顾遭践踏的圣所。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 63:18",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "64": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "愿主裂天降临认主为窑匠",
+    "event": "祷求主裂天而降使山震动水沸，承认己如不洁之人、义如污衣、罪如风吹枯叶；仰望耶和华仍是父与窑匠、民为泥土，痛陈圣邑圣殿被火焚烧求勿静默。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 64:10",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "65": [
+   {
+    "from": 1,
+    "to": 16,
+    "title": "未求问者遇神与别仆人",
+    "event": "主声明向未寻问之外邦显现却整天招呼悖逆拜园墓食猪之民；因仆人故不尽灭而存留选民承受沙仑亚割谷，严分饥渴蒙羞的悖逆者与欢呼蒙福的仆人。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 65:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 17,
+    "to": 25,
+    "title": "造新天新地耶路撒冷永乐无哭泣",
+    "event": "宣告神造新天新地使前事不再记念，唯因耶路撒冷与百姓欢喜；城中绝无夭折哀哭、人享寿建屋吃果不徒劳，未求已应允，圣山遍处豺狼羊羔同食。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 65:18",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "66": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "看顾虚心痛悔者与锡安如母安慰",
+    "event": "宣告天为座地为脚凳，主唯看顾虚心痛悔因神言战兢者，斥假冒伪善献祭；惊叹锡安未劬劳即生国生民，神必如母亲安慰儿女并使平安如河归向耶路撒冷。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 66:10",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 15,
+    "to": 24,
+    "title": "火中审判与万民新天地拜",
+    "event": "宣告主必在火中如旋风降临审判，灭绝园内食可憎物者；必显神迹差逃脱者往他施普勒海岛传荣，万国送回弟兄供献，万民月朔安息日在新天地敬拜。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "赛 66:20",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "isaiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

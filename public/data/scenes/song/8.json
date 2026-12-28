@@ -1,0 +1,63 @@
+{
+  "book": "song",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "新娘嘱耶路撒冷众女子勿惊动爱情，颂赞爱情如死之坚强、众水不能息灭。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "歌 8:4"
+  },
+  "time": {
+    "zh": "未明示（抒情对吟）",
+    "ref": "歌 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "shulammite",
+      "asset": "person.shulammite.young",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中述说对良人的爱情",
+      "ref": "歌 8:1",
+      "verses": "1-14",
+      "registered": true,
+      "label": "书拉密女"
+    },
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "述说园中同伴听见声音并求听见佳偶的声音",
+      "ref": "歌 8:13",
+      "verses": "1-14",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "爱情如死坚强与全卷结语",
+      "focus": [
+        "shulammite",
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "按和合本精准对齐solomon发言节号至歌 8:13"
+    ]
+  }
+}

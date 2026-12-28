@@ -1,0 +1,171 @@
+{
+ "book": "luke",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "耶稣在殿里教训百姓讲福音时，祭司长和文士并长老质问他仗着甚么权柄作这些事，主反问约翰的洗礼从何而来使他们答不出；随设凶恶园户之喻，祭司长和文士看出指自己却惧怕百姓。他们打发奸细装作好人问纳税给该撒可以不可以，主看银钱答「该撒的物当归给该撒，神的物当归给神」；撒都该人设七弟娶寡妇之问难复活，主引摩西荆棘篇明神是活人的神；末了反问大卫既称基督为主他怎么又是大卫的子孙，并嘱门徒防备文士。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷圣殿",
+  "ref": "路 20:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "action": "耶稣天天教训百姓并与公会众首领辩论的圣殿",
+   "ref": "路 20:1",
+   "verses": "1-47",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.3
+   ],
+   "action": "答权柄盘问、设园户喻、答纳税与复活之问、反问基督是谁子孙并斥文士",
+   "ref": "路 20:1",
+   "verses": "1-47",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "sanhedrin",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    -0.1
+   ],
+   "count": 1,
+   "action": "祭司长和长老上前来盘问权柄，听比喻后想拿他却惧怕百姓，打发奸细窥探",
+   "ref": "路 20:1",
+   "verses": "1-26",
+   "registered": true,
+   "label": "祭司长老"
+  },
+  {
+   "id": "scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "count": 1,
+   "action": "同祭司长质问权柄并窥探把柄，后称赞夫子说得好不敢再问",
+   "ref": "路 20:1",
+   "verses": "1-40",
+   "registered": true,
+   "label": "文士"
+  },
+  {
+   "id": "spies",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    0.7,
+    0.6
+   ],
+   "action": "装作好人问纳税给该撒可以不可以，拿银钱给耶稣看后闭口无言",
+   "ref": "路 20:20",
+   "verses": "20-26",
+   "registered": true,
+   "label": "奸细"
+  },
+  {
+   "id": "sadducees",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    0.6
+   ],
+   "action": "素说没有复活，设七弟娶同一寡妇之问难耶稣",
+   "ref": "路 20:27",
+   "verses": "27-40",
+   "registered": true,
+   "label": "撒都该人"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.4,
+    -0.1
+   ],
+   "count": 1,
+   "action": "众百姓听的时候领受防备文士假意祷告与贪婪的警诫",
+   "ref": "路 20:45",
+   "verses": "45-47",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "left",
+   "at": [
+    -1.2,
+    0.8
+   ],
+   "action": "在圣殿听耶稣讲福音、希奇他应对纳税之问并听论基督与文士",
+   "ref": "路 20:1",
+   "verses": "1-47",
+   "registered": true,
+   "label": "百姓"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-19",
+   "title": "殿中权柄之问与凶恶园户之喻",
+   "focus": [
+    "temple",
+    "jesus",
+    "sanhedrin",
+    "scribes",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "20-40",
+   "title": "答纳税该撒与复活之问",
+   "focus": [
+    "temple",
+    "jesus",
+    "sanhedrin",
+    "spies",
+    "sadducees",
+    "scribes",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "41-47",
+   "title": "大卫称基督为主与防备文士",
+   "focus": [
+    "temple",
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  }
+ ]
+}

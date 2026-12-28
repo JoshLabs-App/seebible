@@ -1,0 +1,40 @@
+{
+  "note": "出土地坐标（WGS84，定位到遗址或现址，不是发掘坑位）",
+  "spots": {
+    "temple_scroll": {
+      "nameZh": "昆兰第十一洞一带",
+      "lat": 31.7417,
+      "lon": 35.459
+    },
+    "habakkuk_pesher": {
+      "nameZh": "昆兰第一洞一带",
+      "lat": 31.7417,
+      "lon": 35.459
+    },
+    "copper_scroll": {
+      "nameZh": "昆兰第三洞一带",
+      "lat": 31.7417,
+      "lon": 35.459
+    },
+    "papyrus_1": {
+      "nameZh": "埃及奥克西林库斯（今巴赫纳萨）",
+      "lat": 28.534,
+      "lon": 30.654
+    },
+    "codex_sinaiticus": {
+      "nameZh": "西奈圣加大肋纳修道院",
+      "lat": 28.5562,
+      "lon": 33.9757
+    },
+    "syriac_sinaiticus": {
+      "nameZh": "西奈圣加大肋纳修道院",
+      "lat": 28.5562,
+      "lon": 33.9757
+    },
+    "qumran_scroll_jar": {
+      "nameZh": "昆兰（今西岸死海西北岸）",
+      "lat": 31.7416,
+      "lon": 35.4592
+    }
+  }
+}

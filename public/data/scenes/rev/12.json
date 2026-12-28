@@ -1,0 +1,80 @@
+{
+  "book": "rev",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "天现大异象：披日踏月戴十二星冠妇人产痛生下将牧万国之男婴，七头十角大红龙拖落三分之一星辰欲吞婴，婴被提宝座而妇人逃入旷野。天上起战，米迦勒及使者胜过古蛇魔鬼撒但将其摔落地上，天上歌颂羔羊血得胜；龙下地吐水追妇人却被地吞去，遂去与其余守戒见证者争战。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰在拔摩海岛奉命记录所见异象所用的书卷与苇笔（启 1:19）",
+      "ref": "启 1:19",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛领受并忠实记录所见的异象（异象意象不画成实物）",
+      "ref": "启 12:10",
+      "verses": "1-17",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "披日妇人生男婴与大红龙窥伺",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-17",
+      "title": "天上战龙摔下并龙逼迫妇人",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

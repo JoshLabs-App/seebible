@@ -1,0 +1,399 @@
+{
+ "book": "luke",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "耶稣进了耶利哥，税吏长撒该因身矮人多爬上桑树要看他；主抬头叫撒该快下来今天必住他家，撒该欢喜接待并立志把所有的一半给穷人、讹诈谁还四倍。众人听见时耶稣因将近耶路撒冷设十锭银子之喻。随后往耶路撒冷去，在橄榄山伯法其和伯大尼差二门徒牵来从未骑过的驴驹，众门徒和众人铺衣服欢呼下山，几个法利赛人欲拦阻，主快到耶路撒冷看见城就为它哀哭。进殿赶出作买卖的人，并天天在殿里教训人。",
+ "place": {
+  "id": "gp_jericho_nt",
+  "zh": "耶利哥、橄榄山与耶路撒冷圣殿",
+  "ref": "路 19:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 19:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "sycamore_tree",
+   "asset": "flora.sycamore_fig_zacchaeus",
+   "anchor": "left",
+   "at": [
+    -2.8,
+    -0.3
+   ],
+   "action": "撒该爬上去看耶稣的耶利哥桑树",
+   "ref": "路 19:4",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "zacchaeus_house",
+   "asset": "building.house_nomad",
+   "anchor": "back-left",
+   "at": [
+    -4.2,
+    -1.8
+   ],
+   "action": "耶稣宣布今天必住的撒该之家",
+   "ref": "路 19:5",
+   "verses": "5-10",
+   "registered": true
+  },
+  {
+   "id": "jesus_jericho",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.3
+   ],
+   "action": "进耶利哥抬头呼召撒该到他家住宿，随后设十锭银子之喻",
+   "ref": "路 19:5",
+   "verses": "1-27",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -3.2,
+      -0.9
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      -1.4,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zacchaeus",
+   "asset": "person.zacchaeus.adult",
+   "anchor": "front-left",
+   "at": [
+    -2.8,
+    0.2
+   ],
+   "action": "爬上桑树望耶稣，听见呼召急忙下来欢喜接待并立志赔还",
+   "ref": "路 19:4",
+   "verses": "2-10",
+   "registered": true,
+   "label": "撒该",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -2.4,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_jericho",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "left",
+   "at": [
+    -0.9,
+    0.5
+   ],
+   "action": "私下议论耶稣到罪人家里住宿，并听十锭银子之喻",
+   "ref": "路 19:7",
+   "verses": "3-27",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "disciples_parable",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -2.3,
+    0.2
+   ],
+   "count": 1,
+   "action": "听耶稣将近耶路撒冷时设十锭银子之喻",
+   "ref": "路 19:11",
+   "verses": "11-27",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "jesus_entry",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.2
+   ],
+   "action": "在橄榄山差二门徒牵驴驹，骑上荣入耶路撒冷并看见城哀哭",
+   "ref": "路 19:35",
+   "verses": "28-44",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_jericho",
+   "walk": [
+    {
+     "from": 37,
+     "at": [
+      1.0,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donkey",
+   "asset": "fauna.donkey",
+   "anchor": "front-right",
+   "at": [
+    0.5,
+    0.3
+   ],
+   "count": 1,
+   "action": "从未有人骑过的驴驹，门徒搭衣在其上扶耶稣骑着下橄榄山",
+   "ref": "路 19:30",
+   "verses": "30-40",
+   "registered": true
+  },
+  {
+   "id": "disciple_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.3
+   ],
+   "action": "奉差往对面村子解开驴驹牵到耶稣那里",
+   "ref": "路 19:29",
+   "verses": "29-36",
+   "registered": true,
+   "label": "门徒甲",
+   "walk": [
+    {
+     "from": 32,
+     "at": [
+      0.1,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciple_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.6
+   ],
+   "action": "同去解开驴驹并对主人说主要用它，把衣服搭在驴驹上",
+   "ref": "路 19:34",
+   "verses": "29-36",
+   "registered": true,
+   "label": "门徒乙",
+   "walk": [
+    {
+     "from": 32,
+     "at": [
+      -0.5,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donkey_owner",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    0.5
+   ],
+   "action": "问门徒解驴驹作甚么",
+   "ref": "路 19:33",
+   "verses": "33-34",
+   "registered": true,
+   "label": "驴主人"
+  },
+  {
+   "id": "disciples_entry",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.7
+   ],
+   "count": 1,
+   "action": "正下橄榄山时因见过一切异能欢乐起来，大声赞美神",
+   "ref": "路 19:37",
+   "verses": "37-44",
+   "registered": true,
+   "label": "众门徒"
+  },
+  {
+   "id": "crowd_entry",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-right",
+   "at": [
+    1.7,
+    0.4
+   ],
+   "action": "把衣服铺在路上迎接主下橄榄山",
+   "ref": "路 19:36",
+   "verses": "36-40",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -0.5
+   ],
+   "count": 1,
+   "action": "对耶稣说夫子责备你的门徒吧",
+   "ref": "路 19:39",
+   "verses": "39-40",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -2.0
+   ],
+   "action": "耶稣进殿洁净并天天在里教训人的耶路撒冷圣殿",
+   "ref": "路 19:45",
+   "verses": "45-48",
+   "registered": true
+  },
+  {
+   "id": "jesus_temple",
+   "asset": "person.jesus.adult",
+   "anchor": "right",
+   "at": [
+    2.8,
+    -0.4
+   ],
+   "action": "进了殿赶出买卖的人，此后天天在殿里教训人",
+   "ref": "路 19:45",
+   "verses": "45-48",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_entry"
+  },
+  {
+   "id": "traders",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    3.5,
+    0.2
+   ],
+   "action": "在殿里作买卖却被耶稣赶出",
+   "ref": "路 19:45",
+   "verses": "45-46",
+   "registered": true,
+   "label": "买卖人",
+   "walk": [
+    {
+     "from": 46,
+     "at": [
+      4.6,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sanhedrin",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    3.8,
+    -0.2
+   ],
+   "count": 1,
+   "action": "祭司长、文士与百姓尊长想要杀耶稣却寻不出法子",
+   "ref": "路 19:47",
+   "verses": "47-48",
+   "registered": true,
+   "label": "祭司文士"
+  },
+  {
+   "id": "crowd_temple",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    2.1,
+    0.3
+   ],
+   "action": "在圣殿里侧耳听耶稣教训",
+   "ref": "路 19:48",
+   "verses": "47-48",
+   "registered": true,
+   "label": "百姓"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "耶利哥桑树上呼召税吏长撒该",
+   "focus": [
+    "sycamore_tree",
+    "zacchaeus_house",
+    "jesus_jericho",
+    "zacchaeus",
+    "crowd_jericho"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-27",
+   "title": "近耶路撒冷设十锭银子之喻",
+   "focus": [
+    "jesus_jericho",
+    "disciples_parable",
+    "crowd_jericho"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "28-44",
+   "title": "骑驴下橄榄山荣入耶路撒冷哀哭",
+   "focus": [
+    "jesus_entry",
+    "donkey",
+    "disciple_a",
+    "disciple_b",
+    "donkey_owner",
+    "disciples_entry",
+    "crowd_entry",
+    "pharisees"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "45-48",
+   "title": "洁净圣殿并天天教训百姓",
+   "focus": [
+    "temple",
+    "jesus_temple",
+    "traders",
+    "sanhedrin",
+    "crowd_temple"
+   ]
+  }
+ ]
+}

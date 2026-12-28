@@ -1,0 +1,233 @@
+{
+ "book": "josh",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "基遍的居民设诡计假充远使，把旧口袋与破裂缝补的旧皮酒袋驮在驴上，穿补鞋旧衣并带发霉干饼，到吉甲营中见约书亚和以色列人求立和约；以色列人没有求问耶和华就起誓立约。三日后查明他们是近邻并来到基遍四城，因已指神起誓容其存活，约书亚遂罚他们为会众作劈柴挑水的人。",
+ "place": {
+  "id": "ex_gilgal",
+  "zh": "吉甲营中与基遍诸城",
+  "ref": "书 9:6"
+ },
+ "time": {
+  "zh": "白昼（三日后往基遍诸城）",
+  "ref": "书 9:16",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "camp_tents",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "吉甲以色列营地，基遍使者假充从极远之地来求立和约",
+   "ref": "书 9:6",
+   "verses": "1-15",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.3
+   ],
+   "action": "未求问耶和华与基遍人立和约，三日后查明实情罚其作劈柴挑水人",
+   "ref": "书 9:15",
+   "verses": "6-27",
+   "registered": true,
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      1.6,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leaders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.6
+   ],
+   "action": "会众的首领指着耶和华起誓，三日后到基遍四城仍依誓容其存活",
+   "ref": "书 9:15",
+   "verses": "15-21",
+   "registered": true,
+   "label": "会众首领",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      0.6,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gibeonite_envoy_a",
+   "asset": "person.gibeah_old_man.elder",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.2
+   ],
+   "action": "穿补过的旧鞋与旧衣到吉甲营求约，后召来领罚为会众劈柴挑水",
+   "ref": "书 9:4",
+   "verses": "3-27",
+   "registered": true,
+   "label": "基遍使者",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.4,
+      0.1
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      2.7,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gibeonite_envoy_b",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    3.3,
+    0.8
+   ],
+   "action": "基遍希未人随行假扮远使献干饼求约，后在以色列会众中服役",
+   "ref": "书 9:6",
+   "verses": "3-27",
+   "registered": true,
+   "label": "基遍随从",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      1.2,
+      0.4
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      3.4,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "count": 2,
+   "at": [
+    1.6,
+    1.3
+   ],
+   "action": "基遍使者用来驮旧口袋与破旧皮酒袋的驴",
+   "ref": "书 9:4",
+   "verses": "4-15",
+   "registered": true
+  },
+  {
+   "id": "old_sacks",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    0.8,
+    1.2
+   ],
+   "action": "基遍人拿在驴上驮着的旧口袋",
+   "ref": "书 9:4",
+   "verses": "4-13",
+   "registered": true
+  },
+  {
+   "id": "skin_bottles",
+   "asset": "prop.skin_bottle",
+   "anchor": "center",
+   "at": [
+    0,
+    1.3
+   ],
+   "action": "破裂缝补的旧皮酒袋",
+   "ref": "书 9:4",
+   "verses": "4-13",
+   "registered": true
+  },
+  {
+   "id": "moldy_bread",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    1
+   ],
+   "action": "基遍人所带干了长霉的饼",
+   "ref": "书 9:5",
+   "verses": "5-14",
+   "registered": true
+  },
+  {
+   "id": "gibeon_cities",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.8
+   ],
+   "action": "以色列人第三天到达的基遍、基非拉、比录、基列耶琳四城邑",
+   "ref": "书 9:17",
+   "verses": "17-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "基遍人假扮远使在吉甲立约",
+   "focus": [
+    "camp_tents",
+    "joshua",
+    "leaders",
+    "gibeonite_envoy_a",
+    "gibeonite_envoy_b",
+    "donkeys",
+    "old_sacks",
+    "skin_bottles",
+    "moldy_bread"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-27",
+   "title": "查明近邻罚作劈柴挑水人",
+   "focus": [
+    "gibeon_cities",
+    "joshua",
+    "leaders",
+    "gibeonite_envoy_a",
+    "gibeonite_envoy_b"
+   ]
+  }
+ ]
+}

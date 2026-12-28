@@ -1,0 +1,80 @@
+{
+  "book": "1cor",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "保罗同兄弟所提尼写信给在哥林多神的教会，祝愿恩惠平安，为他们蒙神赐口才知识与恩赐全备感恩，坚信神必坚固他们到底。因革来氏家人提起纷争，责备各人分属保罗、亚波罗、矶法之谬，述说只为基利司布、该犹与司提反家施洗；阐明十字架道理乃神大能，人当指主夸口。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所（致哥林多）",
+    "ref": "林前 1:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "林前 1:2",
+      "verses": "1-31",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.4
+      ],
+      "action": "保罗在以弗所写信给哥林多神的教会",
+      "ref": "林前 1:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "sosthenes",
+      "asset": "person.sosthenes.ruler",
+      "anchor": "center",
+      "at": [
+        0.7,
+        -0.5
+      ],
+      "action": "兄弟所提尼同保罗具名致信",
+      "ref": "林前 1:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "所提尼"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "保罗与所提尼问安及感恩",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "sosthenes"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-31",
+      "title": "责分门结党并传钉十字架的基督",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

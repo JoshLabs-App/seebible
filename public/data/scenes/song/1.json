@@ -1,0 +1,63 @@
+{
+  "book": "song",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "所罗门的雅歌开篇：书拉密女向耶路撒冷众女子自陈虽被日头晒黑却秀美，并与良人互颂爱情与馨香。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "歌 1:5"
+  },
+  "time": {
+    "zh": "晌午（抒情对吟）",
+    "ref": "歌 1:7",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "shulammite",
+      "asset": "person.shulammite.young",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中述说对良人的爱情",
+      "ref": "歌 1:5",
+      "verses": "1-17",
+      "registered": true,
+      "label": "书拉密女"
+    },
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中赞美佳偶",
+      "ref": "歌 1:9",
+      "verses": "1-17",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "雅歌开篇与新娘新郎互颂",
+      "focus": [
+        "shulammite",
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "按和合本精准对齐solomon发言节号至歌 1:9"
+    ]
+  }
+}

@@ -1,0 +1,586 @@
+{
+ "book": "luke",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "耶稣叫齐十二个门徒赐权柄差遣他们走遍各乡宣传神国、医病赶鬼，分封王希律闻讯游移不定想要见他。使徒回来后随主往伯赛大野地，日头快要平西时耶稣祝福擘开五个饼两条鱼叫约五千人吃饱，余碎装满十二篮子。祷告时彼得认信耶稣「是神所立的基督」，主首次预言受苦被杀第三日复活。约八天后带彼得、约翰、雅各上山祷告变像，摩西以利亚在荣光里显现谈论他去世的事；次日下山斥出孩子身上的污鬼交回父亲，随后定意向耶路撒冷去，在撒玛利亚村遭拒并教导跟从之路。",
+ "place": {
+  "id": "gp_bethsaida",
+  "zh": "伯赛大野地、变像高山与往耶路撒冷路上",
+  "ref": "路 9:10, 28, 51"
+ },
+ "time": {
+  "zh": "日头快要平西",
+  "ref": "路 9:12",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "jesus_s1",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.7
+   ],
+   "action": "叫齐十二个门徒赐能力权柄差遣出去",
+   "ref": "路 9:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "twelve_apostles_s1",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    0.8,
+    -0.5
+   ],
+   "count": 1,
+   "action": "受主差遣走遍各乡宣传福音、到处治病",
+   "ref": "路 9:6",
+   "verses": "1-6",
+   "registered": true,
+   "label": "十二门徒",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      2.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "herod_antipas",
+   "asset": "person.herod_antipas.king",
+   "anchor": "right",
+   "at": [
+    2.4,
+    -1.7
+   ],
+   "action": "分封的王希律听见耶稣所作的事游移不定想要见他",
+   "ref": "路 9:7",
+   "verses": "7-9",
+   "registered": true,
+   "label": "希律"
+  },
+  {
+   "id": "jesus_bethsaida",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.8
+   ],
+   "action": "往伯赛大野地讲道医病，拿起五个饼两条鱼望天祝福擘开",
+   "ref": "路 9:16",
+   "verses": "10-17",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_s1"
+  },
+  {
+   "id": "twelve_apostles_bethsaida",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -0.6
+   ],
+   "count": 1,
+   "action": "回来汇报并叫众人一排排坐下，递饼分给众人",
+   "ref": "路 9:16",
+   "verses": "10-17",
+   "registered": true,
+   "label": "十二使徒",
+   "enterFrom": "twelve_apostles_s1"
+  },
+  {
+   "id": "bread_fish",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.3
+   ],
+   "action": "五个饼、两条鱼",
+   "ref": "路 9:16",
+   "verses": "13-17",
+   "registered": true
+  },
+  {
+   "id": "crowd_bethsaida",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    1.8,
+    -0.2
+   ],
+   "count": 1,
+   "action": "约有五千人在野地一排排坐下吃饱",
+   "ref": "路 9:14",
+   "verses": "11-17",
+   "registered": true,
+   "label": "五千人"
+  },
+  {
+   "id": "jesus_s3",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.7
+   ],
+   "action": "独自祷告时问门徒说他是谁，并首言受苦复活",
+   "ref": "路 9:22",
+   "verses": "18-27",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_bethsaida"
+  },
+  {
+   "id": "peter_s3",
+   "asset": "person.peter.apostle",
+   "anchor": "front-right",
+   "at": [
+    0.7,
+    -0.5
+   ],
+   "action": "回答说「是神所立的基督」",
+   "ref": "路 9:20",
+   "verses": "18-27",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "disciples_s3",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -0.5
+   ],
+   "count": 1,
+   "action": "同耶稣在祷告处听主嘱咐与预言",
+   "ref": "路 9:18",
+   "verses": "18-27",
+   "registered": true,
+   "label": "门徒",
+   "enterFrom": "twelve_apostles_bethsaida"
+  },
+  {
+   "id": "crowd_s3",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    1.8,
+    -0.2
+   ],
+   "count": 1,
+   "action": "众人听主讲论天天背起十字架跟从",
+   "ref": "路 9:23",
+   "verses": "23-27",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "transfiguration_radiance",
+   "asset": "prop.transfiguration_radiance",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.1
+   ],
+   "action": "山上变像时衣服洁白放光与显现的荣光",
+   "ref": "路 9:29",
+   "verses": "29-35",
+   "registered": true
+  },
+  {
+   "id": "jesus_mount",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.0
+   ],
+   "action": "上山祷告时面貌改变、衣服洁白放光",
+   "ref": "路 9:29",
+   "verses": "28-36",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_s3"
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "back-left",
+   "at": [
+    -1.0,
+    -1.2
+   ],
+   "action": "在荣光里显现同耶稣谈论他去世的事",
+   "ref": "路 9:30",
+   "verses": "30-35",
+   "registered": true,
+   "label": "摩西"
+  },
+  {
+   "id": "elijah",
+   "asset": "person.elijah.prophet",
+   "anchor": "right",
+   "at": [
+    1.0,
+    -1.2
+   ],
+   "action": "在荣光里显现同耶稣谈论他去世的事",
+   "ref": "路 9:30",
+   "verses": "30-35",
+   "registered": true,
+   "label": "以利亚"
+  },
+  {
+   "id": "peter_mount",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -0.8,
+    0.1
+   ],
+   "action": "醒来见主荣光，提议搭三座棚",
+   "ref": "路 9:33",
+   "verses": "28-36",
+   "registered": true,
+   "label": "彼得",
+   "enterFrom": "peter_s3"
+  },
+  {
+   "id": "john_mount",
+   "asset": "person.john.apostle",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.2
+   ],
+   "action": "同上山见耶稣变像荣光",
+   "ref": "路 9:28",
+   "verses": "28-36",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "james_mount",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "front-right",
+   "at": [
+    0.8,
+    0.1
+   ],
+   "action": "同上山见耶稣变像荣光",
+   "ref": "路 9:28",
+   "verses": "28-36",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "jesus_s5",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.7
+   ],
+   "action": "下山斥出污鬼治好孩子，又领小孩子教导谦卑包容",
+   "ref": "路 9:42",
+   "verses": "37-50",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_mount"
+  },
+  {
+   "id": "father_boy",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    0.8,
+    -0.5
+   ],
+   "action": "喊叫求主看顾独生子并领回治好的儿子",
+   "ref": "路 9:38",
+   "verses": "38-42",
+   "registered": true,
+   "label": "孩子父亲"
+  },
+  {
+   "id": "demoniac_boy",
+   "asset": "person.child.placeholder",
+   "anchor": "right",
+   "at": [
+    1.4,
+    -0.3
+   ],
+   "action": "被污鬼抽疯的独生子，带到主前蒙治好交回父亲",
+   "ref": "路 9:42",
+   "verses": "38-42",
+   "registered": true,
+   "label": "独生子",
+   "walk": [
+    {
+     "from": 42,
+     "at": [
+      0.25,
+      -0.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_s5",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -0.4
+   ],
+   "count": 1,
+   "action": "不能赶鬼并互相议论谁将为大",
+   "ref": "路 9:46",
+   "verses": "37-50",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "john_s5",
+   "asset": "person.john.apostle",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "向耶稣禀报禁阻非同行者奉主名赶鬼",
+   "ref": "路 9:49",
+   "verses": "37-50",
+   "registered": true,
+   "label": "约翰",
+   "enterFrom": "john_mount"
+  },
+  {
+   "id": "little_child",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.8
+   ],
+   "action": "被耶稣领来站在旁边，教导你们中间最小的便为大",
+   "ref": "路 9:47",
+   "verses": "47-48",
+   "registered": true,
+   "label": "小孩子"
+  },
+  {
+   "id": "crowd_s5",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    2.2,
+    0.1
+   ],
+   "count": 1,
+   "action": "迎见耶稣并诧异神的大能",
+   "ref": "路 9:37",
+   "verses": "37-43",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "jesus_s6",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.6
+   ],
+   "action": "定意向耶路撒冷去，责备雅各约翰并教导跟从之道",
+   "ref": "路 9:51",
+   "verses": "51-62",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_s5",
+   "walk": [
+    {
+     "from": 57,
+     "at": [
+      0.4,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "james_s6",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "left",
+   "at": [
+    -1.1,
+    -0.4
+   ],
+   "action": "因撒玛利亚村人不接待欲求火从天降，遭主责备",
+   "ref": "路 9:54",
+   "verses": "51-56",
+   "registered": true,
+   "label": "雅各",
+   "enterFrom": "james_mount"
+  },
+  {
+   "id": "john_s6",
+   "asset": "person.john.apostle",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "同雅各求火降下遭主责备",
+   "ref": "路 9:54",
+   "verses": "51-56",
+   "registered": true,
+   "label": "约翰",
+   "enterFrom": "john_s5"
+  },
+  {
+   "id": "samaritans_s6",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    1.5,
+    -1.0
+   ],
+   "count": 1,
+   "action": "撒玛利亚村庄的人因耶稣面向耶路撒冷不接待他",
+   "ref": "路 9:53",
+   "verses": "52-56",
+   "registered": true,
+   "label": "撒玛村人"
+  },
+  {
+   "id": "enquirer_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    -0.2
+   ],
+   "action": "走路时自言无论往哪里去都要跟从主",
+   "ref": "路 9:57",
+   "verses": "57-58",
+   "registered": true,
+   "label": "跟从者"
+  },
+  {
+   "id": "enquirer_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    -0.2
+   ],
+   "action": "主呼召他跟从，求先回去埋葬父亲",
+   "ref": "路 9:59",
+   "verses": "59-60",
+   "registered": true,
+   "label": "被召者"
+  },
+  {
+   "id": "enquirer_c",
+   "asset": "person.prophet.placeholder",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    -0.2
+   ],
+   "action": "求先去辞别家里的人再跟从主",
+   "ref": "路 9:61",
+   "verses": "61-62",
+   "registered": true,
+   "label": "告别者"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "差遣十二使徒与希律疑惑",
+   "focus": [
+    "jesus_s1",
+    "twelve_apostles_s1",
+    "herod_antipas"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-17",
+   "title": "伯赛大野地五饼二鱼饱五千",
+   "focus": [
+    "jesus_bethsaida",
+    "twelve_apostles_bethsaida",
+    "bread_fish",
+    "crowd_bethsaida"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-27",
+   "title": "彼得认基督主首言受死复活",
+   "focus": [
+    "jesus_s3",
+    "peter_s3",
+    "disciples_s3",
+    "crowd_s3"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "28-36",
+   "title": "上山祷告变像摩西以利亚显现",
+   "focus": [
+    "transfiguration_radiance",
+    "jesus_mount",
+    "moses",
+    "elijah",
+    "peter_mount",
+    "john_mount",
+    "james_mount"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "37-50",
+   "title": "下山医污鬼孩子并教最小为大",
+   "focus": [
+    "jesus_s5",
+    "father_boy",
+    "demoniac_boy",
+    "disciples_s5",
+    "john_s5",
+    "little_child",
+    "crowd_s5"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "51-62",
+   "title": "定意向耶路撒冷遭拒并论跟从",
+   "focus": [
+    "jesus_s6",
+    "james_s6",
+    "john_s6",
+    "samaritans_s6",
+    "enquirer_a",
+    "enquirer_b",
+    "enquirer_c"
+   ]
+  }
+ ]
+}

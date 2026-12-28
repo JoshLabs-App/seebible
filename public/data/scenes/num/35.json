@@ -1,0 +1,56 @@
+{
+ "book": "num",
+ "chapter": 35,
+ "status": "reviewed",
+ "description": "耶和华在摩押平原约旦河边、耶利哥对面晓谕摩西：进入迦南后须分给利未人四十八座城及郊野，其中六座设立为逃城保护误杀人的，严审故杀并定两证人原则。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "民 35:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 35:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-34",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3,
+    -1.5
+   ],
+   "action": "摩押平原约旦河边营地",
+   "ref": "民 35:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-34",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.4
+   ],
+   "action": "领受利未人城邑与六座逃城条例",
+   "ref": "民 35:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-34",
+   "title": "划出利未四十八城与六座逃城",
+   "focus": [
+    "camp_tent",
+    "moses"
+   ]
+  }
+ ]
+}

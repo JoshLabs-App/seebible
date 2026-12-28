@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 115,
+  "status": "reviewed",
+  "description": "诗人求神将荣耀归在自己慈爱诚实的名下，指出外邦人手所造金银偶像有口不能言、有眼不能看，唯独天上的神随己意行事；劝勉以色列、亚伦家与敬畏者倚靠耶和华作帮助与盾牌，从今时直到永远称颂他。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 115:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 115:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 115:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "唯独耶和华是活神非金银偶像",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

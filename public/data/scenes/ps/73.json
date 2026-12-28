@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 73,
+  "status": "reviewed",
+  "description": "亚萨坦言自己看见狂傲恶人常享安逸财宝加增时心怀不平、脚险些滑跌，直到进了神的圣所才明白神把他们安在滑地、转眼间如梦惊醒荒凉，遂定意搀住神手、除神以外在天地间别无爱慕。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 73:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 73:14",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 73:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-28",
+      "title": "进神圣所后明白恶人结局",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

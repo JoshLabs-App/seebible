@@ -1,0 +1,40 @@
+{
+  "cityId": "nineveh_susa",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_nineveh_susa_openbible_geo",
+      "title": "OpenBible.info 尼尼微、拉吉与书珊王宫地理基准",
+      "authority": "OpenBible.info + Layard / Ussishkin / Susa Surveys",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "openbible-geo.json",
+      "sha256": "4eff668bac11015cbf5eeecf57c5d2efb4a3b93606eb245c56e4134ef96cd446"
+    },
+    {
+      "id": "src_nineveh_susa_primary_texts",
+      "title": "亚述与波斯一手原典（约拿书 / 王下 18–19 / 以斯帖 / 棱柱）",
+      "authority": "圣经和合本 + British Museum Taylor Prism + Louvre DSf",
+      "referenceUrls": [
+        "https://www.britishmuseum.org/collection/object/W_1855-1003-1"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "primary-texts.md",
+      "sha256": "34180011e49cf70857c5593f92c590b6fe5d8abaa5dcc448ad09dd78ecb34a30"
+    },
+    {
+      "id": "src_nineveh_susa_arch_benchmarks",
+      "title": "尼尼微城门浮雕、拉吉攻城坡与书珊阿帕达纳宫殿基准",
+      "authority": "British Museum Nineveh Galleries + Louvre Susa",
+      "referenceUrls": [
+        "https://collections.louvre.fr/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "c68651f844ad0f8d543e78047410edd225bc6a6ea4cd61eba1e116cee28f5dac"
+    }
+  ]
+}

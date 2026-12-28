@@ -1,0 +1,181 @@
+{
+ "book": "2chr",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "罗波安往示剑去，以色列人都到示剑要立他作王；先前逃往埃及的尼八的儿子耶罗波安听见，就回来，同以色列众人求罗波安减轻所罗门所加的苦工重轭。罗波安让他们第三日再来，先同老年人商议，老年人劝他恩待百姓，他却不用，依同他长大的少年人的话，用严厉的话回复。以色列众民就说与大卫没有分儿，各回各家去了，惟独住在犹大城邑的人仍归罗波安；罗波安差派掌管服苦之人的哈多兰去，以色列人用石头打死他，罗波安急忙上车逃回耶路撒冷。",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "示剑",
+  "ref": "代下 10:1"
+ },
+ "time": {
+  "zh": "罗波安登基之初",
+  "ref": "代下 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "rehoboam",
+   "asset": "person.rehoboam.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "往示剑去，以色列人要立他作王",
+   "ref": "代下 10:1",
+   "verses": "1-19",
+   "registered": true,
+   "label": "罗波安"
+  },
+  {
+   "id": "israel_people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.6
+   ],
+   "action": "以色列人都到示剑要立罗波安作王",
+   "ref": "代下 10:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "以色列人"
+  },
+  {
+   "id": "jeroboam",
+   "asset": "person.jeroboam.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "从埃及回来，同以色列众人来见罗波安",
+   "ref": "代下 10:2",
+   "verses": "2-16",
+   "registered": true,
+   "label": "耶罗波安"
+  },
+  {
+   "id": "old_men",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.6
+   ],
+   "action": "所罗门在世时侍立的老年人，劝罗波安恩待这民",
+   "ref": "代下 10:6",
+   "verses": "6-7",
+   "registered": true,
+   "label": "老年人"
+  },
+  {
+   "id": "young_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    2.9,
+    -0.2
+   ],
+   "action": "同罗波安一起长大、在他面前侍立的少年人",
+   "ref": "代下 10:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "少年人",
+   "count": 3
+  },
+  {
+   "id": "hadoram",
+   "asset": "person.adoram.official",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.9
+   ],
+   "action": "掌管服苦之人的哈多兰，被以色列人用石头打死",
+   "ref": "代下 10:18",
+   "verses": "18-18",
+   "registered": true,
+   "label": "哈多兰"
+  },
+  {
+   "id": "stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    0.1
+   ],
+   "action": "打死哈多兰的石头",
+   "ref": "代下 10:18",
+   "verses": "18-18",
+   "registered": true
+  },
+  {
+   "id": "flight_chariot",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.8
+   ],
+   "action": "罗波安急忙上车逃回耶路撒冷",
+   "ref": "代下 10:18",
+   "verses": "18-19",
+   "registered": true,
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      3.6,
+      1.2
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "示剑立王求减轻重轭",
+   "focus": [
+    "rehoboam",
+    "israel_people",
+    "jeroboam"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-11",
+   "title": "向老年人少年人商议",
+   "focus": [
+    "rehoboam",
+    "israel_people",
+    "jeroboam",
+    "old_men",
+    "young_men"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "12-19",
+   "title": "严厉回复以色列背叛",
+   "focus": [
+    "rehoboam",
+    "israel_people",
+    "jeroboam",
+    "hadoram",
+    "stones",
+    "flight_chariot"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

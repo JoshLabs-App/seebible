@@ -1,0 +1,74 @@
+{
+  "book": "ps",
+  "chapter": 150,
+  "status": "reviewed",
+  "description": "诗篇终篇哈利路亚交响曲呼召在神的圣所和显能力的穹苍赞美神，以角声、鼓瑟、弹琴、击鼓跳舞、丝弦乐器、箫声以及大响与高声的钹赞美神的大能与大德，宣召凡有气息的都要赞美耶和华。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 150:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 150:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 150:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "会众诗班"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 150:3",
+      "verses": "3-6",
+      "registered": true
+    },
+    {
+      "id": "shofar",
+      "asset": "prop.shofar",
+      "anchor": "front-right",
+      "at": [
+        1.5,
+        0.5
+      ],
+      "action": "经文提及吹角赞美或节期角声",
+      "ref": "诗 150:3",
+      "verses": "3-6",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "一切乐器与有气息的赞美主",
+      "focus": [
+        "psalmist",
+        "harp",
+        "shofar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 36,
+  "status": "reviewed",
+  "description": "耶和华的仆人大卫揭露恶人眼中不怕神、在床上图谋罪孽；转而仰望耶和华上及诸天的慈爱、达到穹苍的信实、如高山的公义和如深渊的判断，救护人民牲畜；赞美世人投靠神翅膀荫下，必因殿里肥甘饱足并饮乐河之水，在神光中必得见光。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 36:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 36:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 36:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "颂赞神慈爱及生命之泉源",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

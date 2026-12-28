@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "大卫用迦特乐器赞美耶和华的名在全地何其美；仰望神手所造的天、月亮与星宿，惊叹微小世人竟蒙神顾念并得荣耀尊贵为冠冕，受派管理一切牛羊、田野之兽、空中的鸟与海里的鱼。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 8:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 8:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "神的名在全地何其美",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

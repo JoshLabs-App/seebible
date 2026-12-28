@@ -1,0 +1,658 @@
+{
+  "version": 1,
+  "bookId": "neh",
+  "people": {
+    "nehemiah": {
+      "zh": "尼希米",
+      "figureId": "nehemiah"
+    },
+    "hanani": {
+      "zh": "哈拿尼"
+    },
+    "artaxerxes": {
+      "zh": "亚达薛西王"
+    },
+    "sanballat": {
+      "zh": "参巴拉"
+    },
+    "tobiah": {
+      "zh": "多比雅"
+    },
+    "geshem": {
+      "zh": "基善"
+    },
+    "eliashib": {
+      "zh": "以利亚实"
+    },
+    "shemaiah": {
+      "zh": "示玛雅"
+    },
+    "ezra": {
+      "zh": "以斯拉",
+      "figureId": "ezra"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "书珊闻城墙拆毁禁食祈祷",
+        "event": "亚达薛西王二十年基斯流月，作王酒政的尼希米在书珊城宫中，从弟兄哈拿尼得闻耶路撒冷城墙拆毁城门被火焚烧，遂哭泣禁食昼夜认罪求恩。",
+        "placeId": "ke_susa",
+        "placeLabel": "书珊城王宫",
+        "placeRef": "尼 1:1",
+        "cast": [
+          "nehemiah",
+          "hanani"
+        ],
+        "scene": [
+          {
+            "kind": "persian_palace",
+            "ref": "尼 1:1"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "面呈愁容蒙王允准往建犹大",
+        "event": "尼散月尼希米奉酒面带愁容，默祷神后恳求亚达薛西王差遣他往列祖坟墓所在之城重建；王与王后旁观允准，赐予通行河西诏书与取木料谕旨。",
+        "placeId": "ke_susa",
+        "placeLabel": "书珊城王宫",
+        "placeRef": "尼 2:1",
+        "cast": [
+          "nehemiah",
+          "artaxerxes"
+        ],
+        "scene": [
+          {
+            "kind": "persian_palace",
+            "ref": "尼 2:1"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "title": "率骑护送入河西遭参巴拉恼怒",
+        "event": "尼希米在王所派军长马兵护送下抵达河西省长处交付诏书；和伦人参巴拉与亚扪人多比雅听闻有人来为以色列人求好处就甚恼怒。",
+        "placeId": "ke_susa",
+        "toPlaceId": "ke_jerusalem_temple",
+        "placeLabel": "书珊至犹大河西",
+        "placeRef": "尼 2:9",
+        "approx": true,
+        "placeNote": "经文记尼希米奉军长马兵护送往河西省长处交付诏书（尼 2:9），未指明中途具体城邑，以书珊往耶路撒冷示其行程。",
+        "cast": [
+          "nehemiah",
+          "sanballat",
+          "tobiah"
+        ],
+        "scene": [
+          {
+            "kind": "horse",
+            "ref": "尼 2:9"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 20,
+        "title": "夜巡毁墙并号召众民起来建造",
+        "event": "尼希米抵耶路撒冷住三日，夜间出谷门经粪厂门、泉门与王池察看荒凉城垣；随后向官长祭司百姓宣告神施恩之手，激励众人奋勇重建并斥责仇敌嗤笑。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城垣",
+        "placeRef": "尼 2:11",
+        "cast": [
+          "nehemiah",
+          "sanballat",
+          "tobiah",
+          "geshem"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "尼 2:13"
+          },
+          {
+            "kind": "well",
+            "ref": "尼 2:13"
+          },
+          {
+            "kind": "donkeys",
+            "count": 1,
+            "ref": "尼 2:12"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 32,
+        "title": "众人分段修造耶路撒冷城门城墙",
+        "event": "大祭司以利亚实与众祭司率先修筑羊门分别为圣，随后耶利哥人、提哥亚人、各城镇百姓、祭司、银匠、作香者与女儿们齐心分段修造城门城楼与墙垣。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城墙各门",
+        "placeRef": "尼 3:1",
+        "cast": [
+          "eliashib"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "尼 3:1"
+          },
+          {
+            "kind": "city",
+            "ref": "尼 3:1"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "仇敌嘲讽同谋攻城众人祷告防备",
+        "event": "参巴拉与多比雅嗤笑犹大人所筑石墙狐狸上去必倒，城墙连络高至一半时四围仇敌同谋攻城；众人祷告神并派人昼夜防备。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城墙",
+        "placeRef": "尼 4:7",
+        "cast": [
+          "sanballat",
+          "tobiah",
+          "nehemiah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "尼 4:2"
+          },
+          {
+            "kind": "city",
+            "ref": "尼 4:6"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 23,
+        "title": "一手作工一手拿兵器昼夜警醒",
+        "event": "犹大人疲乏且闻敌欲偷袭，尼希米令百姓持刀枪弓站立墙后勉励记念神，随后一半仆人持兵器一半作工，佩刀修造吹角呼应，夜宿城内不脱衣。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城墙",
+        "placeRef": "尼 4:22",
+        "cast": [
+          "nehemiah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "尼 4:14"
+          },
+          {
+            "kind": "city",
+            "ref": "尼 4:10"
+          },
+          {
+            "kind": "shofar",
+            "ref": "尼 4:18"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "百姓呼号尼希米斥贵胄免息归田",
+        "event": "饥荒纳税迫使百姓典田卖儿女，尼希米听闻大怒，招聚大会斥责贵胄官长向弟兄取利，劝其归还田产葡萄园房屋并免息，抖襟警诫众皆称阿们。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷大会",
+        "placeRef": "尼 5:7",
+        "approx": true,
+        "placeNote": "经文记尼希米在犹大招聚大会斥责贵胄取利（尼 5:7），未指明具体会址，挂靠耶路撒冷地标。",
+        "cast": [
+          "nehemiah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "尼 5:7"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 19,
+        "title": "任省长十二年不支俸禄并设席",
+        "event": "尼希米任犹大省长十二年间因敬畏神体恤民艰，从未支取省长俸禄亦未买田地，每日却以公牛肥羊飞禽设席款待平民官长一百五十人。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷省长席",
+        "placeRef": "尼 5:14",
+        "approx": true,
+        "placeNote": "经文记尼希米任犹大省长设席款待官长平民（尼 5:14-18），未指明府邸具体位置，挂靠耶路撒冷地标。",
+        "cast": [
+          "nehemiah"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "count": 1,
+            "ref": "尼 5:18"
+          },
+          {
+            "kind": "sheep",
+            "count": 6,
+            "ref": "尼 5:18"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "识破仇敌阿挪相会与谋反谣言",
+        "event": "城墙修完唯未安门扇，参巴拉与基善四次约往阿挪平原相会谋害，尼希米以大工不可停推辞；第五次传未封信诬其谋反，他直斥捏造并求神坚固其手。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城墙",
+        "placeRef": "尼 6:1",
+        "placeNote": "参巴拉与基善约往阿挪平原相会，尼希米未去，仍在耶路撒冷城墙办理大工（尼 6:1-3）。",
+        "cast": [
+          "nehemiah"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "尼 6:1"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 19,
+        "title": "拒入殿避难五十二天修完城墙",
+        "event": "示玛雅受贿假传预言诱尼希米躲入殿内以败坏其名，他断然拒绝；以禄月二十五日城墙历时五十二天完工，仇敌惧怕，犹大贵胄却仍与多比雅通书。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "示玛雅家与耶路撒冷",
+        "placeRef": "尼 6:10",
+        "cast": [
+          "nehemiah",
+          "shemaiah"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "尼 6:10"
+          },
+          {
+            "kind": "city",
+            "ref": "尼 6:15"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "安立门扇派亲弟守卫并查家谱",
+        "event": "城墙修完安了门扇并派定守门歌唱与利未人，尼希米派弟兄哈拿尼与哈拿尼雅日出开门、早闭城门守卫；见城广大民稀，乃招聚众人照家谱计算。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城门",
+        "placeRef": "尼 7:1",
+        "cast": [
+          "nehemiah",
+          "hanani"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "尼 7:3"
+          },
+          {
+            "kind": "house",
+            "ref": "尼 7:3"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 73,
+        "title": "寻得首批归回者家谱与捐输数",
+        "event": "照寻得同所罗巴伯首批归回耶路撒冷与犹大各城者家谱名录，记述民丁祭司利未人及牲畜数目，并省长族长百姓捐入库中之金银礼服。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "尼 7:6",
+        "approx": true,
+        "placeNote": "本段为同所罗巴伯首批归回者家谱与捐输名录，属非叙事名单，挂靠耶路撒冷。",
+        "quiet": true,
+        "cast": [
+          "nehemiah"
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "水门前宣读律法书众民哭后大乐",
+        "event": "七月初一日众民聚集水门前宽阔处，文士以斯拉站在木台上清早至晌午展开律法书诵读，利未人讲解明白；众民听见而哭，尼希米与以斯拉劝其欢庆。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷水门前宽阔处",
+        "placeRef": "尼 8:1",
+        "cast": [
+          "ezra",
+          "nehemiah"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "尼 8:1"
+          },
+          {
+            "kind": "men",
+            "ref": "尼 8:1"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 18,
+        "title": "重守住棚节取树枝搭棚七日",
+        "event": "次日族长祭司利未人再聚听律法，见载七月住棚之例，遂宣传各山取橄榄树棕树枝在房顶院内殿院水门宽阔处搭棚同住七日，自约书亚以来未曾如此喜乐。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城内与殿院",
+        "placeRef": "尼 8:16",
+        "cast": [
+          "ezra"
+        ],
+        "scene": [
+          {
+            "kind": "booth",
+            "ref": "尼 8:16"
+          },
+          {
+            "kind": "men",
+            "ref": "尼 8:17"
+          },
+          {
+            "kind": "olive",
+            "ref": "尼 8:15"
+          },
+          {
+            "kind": "palm",
+            "ref": "尼 8:15"
+          },
+          {
+            "kind": "gate",
+            "ref": "尼 8:16"
+          },
+          {
+            "kind": "house",
+            "ref": "尼 8:16"
+          },
+          {
+            "kind": "temple",
+            "ref": "尼 8:16"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "禁食蒙灰离绝外邦人认罪敬拜",
+        "event": "七月二十四日以色列人聚集禁食穿麻蒙灰，与外邦人离绝站立；四分之一日读律法，四分之一日认罪敬拜，利未人站台大声哀求并呼召称颂神。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "尼 9:1",
+        "approx": true,
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "尼 9:1"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 38,
+        "title": "追溯列祖恩典与悖逆并立约签名",
+        "event": "利未人长篇祷告追溯创造、拣选亚伯拉罕、出埃及赐律法与旷野养育之恩，痛陈列祖至今日背叛遭难并神怜悯；众首领利未人与祭司遂写确实之约签名。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "尼 9:38",
+        "approx": true,
+        "quiet": true,
+        "cast": []
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "签名立约之省长祭司利未首领",
+        "event": "详录在约书上签名之省长尼希米及祭司、利未人与民中首领名单。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "尼 10:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "nehemiah"
+        ]
+      },
+      {
+        "from": 28,
+        "to": 39,
+        "title": "众人起誓守律法并供应圣殿",
+        "event": "余民与妻子儿女发咒起誓遵行摩西律法、不与外邦通婚、谨守安息日与安息年，定例每年捐银三分之一舍客勒、按族轮献祭柴与初熟十一奉献供应圣殿。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷神的殿",
+        "placeRef": "尼 10:32",
+        "quiet": true,
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "尼 10:28"
+          },
+          {
+            "kind": "temple",
+            "ref": "尼 10:32"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "掣签定居圣城耶路撒冷各族名录",
+        "event": "首领住耶路撒冷，余民每十人掣签一人迁入圣城并蒙祝福；详录住在耶路撒冷之犹大人、便雅悯人、祭司、利未人、守门者及王派办事务者名数。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "尼 11:1",
+        "quiet": true,
+        "cast": [],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "尼 11:1"
+          },
+          {
+            "kind": "temple",
+            "ref": "尼 11:11"
+          }
+        ]
+      },
+      {
+        "from": 25,
+        "to": 36,
+        "title": "分居犹大与便雅悯各城名录",
+        "event": "记述住在耶路撒冷以外犹大各城（自别是巴至欣嫩谷，含拉吉等处）与便雅悯各城邑乡村的居民分布。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "犹大与便雅悯诸城",
+        "placeRef": "尼 11:25",
+        "approx": true,
+        "placeNote": "记述耶路撒冷以外犹大与便雅悯各城邑乡村居住名录，按耶路撒冷总括挂靠。",
+        "quiet": true,
+        "cast": []
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 26,
+        "title": "自所罗巴伯至尼希米历代祭司录",
+        "event": "记述随所罗巴伯归回以及大祭司约雅金、以利亚实、耶何耶大至押杜亚各代祭司与利未人族长和守库门者名录。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "尼 12:26",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "nehemiah",
+          "ezra",
+          "eliashib"
+        ]
+      },
+      {
+        "from": 27,
+        "to": 47,
+        "title": "两队绕城行城墙告成礼并献大祭",
+        "event": "城墙告成招聚利未人洁净城门城墙；称谢众分两队绕行城墙会于神殿，以斯拉领一队、尼希米随另一队，吹号奏乐献大祭欢声闻于远处，又派人管库供给供职者。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城墙与神殿",
+        "placeRef": "尼 12:27",
+        "cast": [
+          "nehemiah",
+          "ezra"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "尼 12:31"
+          },
+          {
+            "kind": "men",
+            "ref": "尼 12:43"
+          },
+          {
+            "kind": "shofar",
+            "ref": "尼 12:35"
+          },
+          {
+            "kind": "palace",
+            "ref": "尼 12:37"
+          },
+          {
+            "kind": "temple",
+            "ref": "尼 12:40"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "诵读律法与一切闲杂人绝交",
+        "event": "当日念摩西律法书，见载亚扪人与摩押人永不可入神之会，以色列民听见后即与一切闲杂人绝交。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "尼 13:1",
+        "approx": true,
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "尼 13:3"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 14,
+        "title": "清理殿院多比雅屋并恢复供职",
+        "event": "尼希米向亚达薛西王告假重返耶路撒冷，见祭司以利亚实将殿库大屋予多比雅，遂怒抛其家具洁净屋子；又招回因断供奔散的利未人，恢复十分之一入库。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷神殿院内",
+        "placeRef": "尼 13:7",
+        "cast": [
+          "nehemiah",
+          "eliashib"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "尼 13:5"
+          },
+          {
+            "kind": "temple",
+            "ref": "尼 13:4"
+          },
+          {
+            "kind": "frankincense",
+            "ref": "尼 13:5"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 22,
+        "title": "斥安息日买卖并闭城门守圣日",
+        "event": "见人在安息日榨酒、驴驮禾捆及推罗人进城卖鱼货，尼希米斥责贵胄，于安息日前黄昏关锁城门派仆与利未人把守，驱离城外宿夜商人。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城门",
+        "placeRef": "尼 13:19",
+        "cast": [
+          "nehemiah"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "尼 13:19"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "尼 13:15"
+          },
+          {
+            "kind": "fig",
+            "ref": "尼 13:15"
+          },
+          {
+            "kind": "wheat",
+            "ref": "尼 13:15"
+          },
+          {
+            "kind": "fish",
+            "ref": "尼 13:16"
+          }
+        ]
+      },
+      {
+        "from": 23,
+        "to": 31,
+        "title": "责打杂婚者逐参巴拉女婿定柴献",
+        "event": "见犹大人娶亚实突、亚扪、摩押女子且儿女不谙犹大语，尼希米斥责责打拔发令其起誓，逐出大祭司孙子即参巴拉女婿，重新派定班次及献柴初熟土产。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "尼 13:25",
+        "approx": true,
+        "cast": [
+          "nehemiah"
+        ]
+      }
+    ]
+  }
+}

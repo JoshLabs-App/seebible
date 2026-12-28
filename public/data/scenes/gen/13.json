@@ -1,0 +1,382 @@
+{
+  "book": "gen",
+  "chapter": 13,
+  "status": "reviewed",
+  "description": "亚伯兰带着妻子与罗得并一切所有的从埃及上南地，到伯特利和艾的中间求告耶和华的名。两家牲畜、帐棚甚多，牧人相争，亚伯兰让罗得先选；罗得选了约但河的全平原往东迁移，渐渐挪移帐棚直到所多玛。罗得离别后，耶和华应许把亚伯兰所看见的一切地赐给他和他的后裔，亚伯兰就搬到希伯仑幔利的橡树那里居住，为耶和华筑了一座坛。",
+  "place": {
+    "id": "gen_bethel",
+    "zh": "伯特利和艾的中间",
+    "ref": "创 13:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 13:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-4",
+      "id": "abram_1",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.4,
+        0.5
+      ],
+      "action": "带着妻子与罗得并一切所有的从埃及上南地，渐渐到伯特利和艾的中间，求告耶和华的名",
+      "ref": "创 13:1",
+      "label": "亚伯兰",
+      "walk": [
+        {
+          "from": 4,
+          "at": [
+            0.6,
+            0.7
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-4",
+      "id": "sarai_1",
+      "asset": "person.sarah_prime_haran",
+      "at": [
+        -1.8,
+        0.8
+      ],
+      "action": "亚伯兰的妻子，同上南地",
+      "ref": "创 13:1",
+      "label": "撒莱",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-4",
+      "id": "lot_1",
+      "asset": "person.lot.young",
+      "at": [
+        1.8,
+        1.0
+      ],
+      "action": "与亚伯兰同行的罗得",
+      "ref": "创 13:1",
+      "label": "罗得",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "4",
+      "id": "altar_1",
+      "asset": "building.altar_stone",
+      "at": [
+        1.0,
+        -0.6
+      ],
+      "action": "亚伯兰起先在伯特利和艾之间筑坛的地方",
+      "ref": "创 13:4",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "2-11",
+      "id": "flock_a",
+      "asset": "fauna.sheep",
+      "at": [
+        -3.8,
+        1.2
+      ],
+      "action": "亚伯兰的牲畜极多",
+      "ref": "创 13:2",
+      "count": 3,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-11",
+      "id": "abram_2",
+      "asset": "person.abram.prime",
+      "at": [
+        -1.2,
+        0.5
+      ],
+      "action": "对罗得说你我不可相争，请你离开我，你向左我就向右",
+      "ref": "创 13:8",
+      "label": "亚伯兰",
+      "enterFrom": "abram_1",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-11",
+      "id": "lot_2",
+      "asset": "person.lot.young",
+      "at": [
+        1.8,
+        0.8
+      ],
+      "action": "与亚伯兰同行，也有牛群、羊群、帐棚；举目选择约但河的全平原往东迁移",
+      "ref": "创 13:5",
+      "label": "罗得",
+      "enterFrom": "lot_1",
+      "walk": [
+        {
+          "from": 11,
+          "at": [
+            6.8,
+            0.8
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-10",
+      "id": "tent_2",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        3.2,
+        -0.6
+      ],
+      "action": "罗得的帐棚",
+      "ref": "创 13:5",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-10",
+      "id": "sheep_2",
+      "asset": "fauna.sheep",
+      "at": [
+        3.8,
+        1.8
+      ],
+      "action": "罗得的羊群",
+      "ref": "创 13:5",
+      "count": 3,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-10",
+      "id": "cattle_2",
+      "asset": "fauna.calf",
+      "at": [
+        2.4,
+        2.2
+      ],
+      "action": "罗得的牛群",
+      "ref": "创 13:5",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-8",
+      "id": "herdsman_a",
+      "asset": "person.nations.placeholder",
+      "at": [
+        -0.2,
+        1.7
+      ],
+      "action": "亚伯兰的牧人，与罗得的牧人相争",
+      "ref": "创 13:7",
+      "label": "亚牧人",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-8",
+      "id": "herdsman_l",
+      "asset": "person.prophet.placeholder",
+      "at": [
+        1.0,
+        1.9
+      ],
+      "action": "罗得的牧人，与亚伯兰的牧人相争",
+      "ref": "创 13:7",
+      "label": "罗牧人",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-13",
+      "id": "lot_3",
+      "asset": "person.lot.young",
+      "at": [
+        0.4,
+        0.7
+      ],
+      "action": "住在平原的城邑，渐渐挪移帐棚直到所多玛",
+      "ref": "创 13:12",
+      "label": "罗得",
+      "enterFrom": "lot_2",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-13",
+      "id": "tent_3",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        -1.8,
+        -0.2
+      ],
+      "action": "罗得挪移到所多玛的帐棚",
+      "ref": "创 13:12",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-13",
+      "id": "city_3",
+      "asset": "building.akkad_city",
+      "at": [
+        3.0,
+        -1.4
+      ],
+      "action": "平原的城邑，所多玛在其中",
+      "ref": "创 13:12",
+      "scale": 1.3,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-17",
+      "id": "abram_4",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "罗得离别后，听耶和华说举目观看、起来纵横走遍这地",
+      "ref": "创 13:14",
+      "label": "亚伯兰",
+      "enterFrom": "abram_2",
+      "walk": [
+        {
+          "from": 17,
+          "at": [
+            2.6,
+            1.0
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18",
+      "id": "abram_5",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.8,
+        0.8
+      ],
+      "action": "搬了帐棚来到希伯仑幔利的橡树那里居住，为耶和华筑坛",
+      "ref": "创 13:18",
+      "label": "亚伯兰",
+      "enterFrom": "abram_4",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18",
+      "id": "tent_5",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        -2.8,
+        -0.4
+      ],
+      "action": "亚伯兰在幔利橡树那里的帐棚",
+      "ref": "创 13:18",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18",
+      "id": "oak_5",
+      "asset": "flora.oak.mamre",
+      "at": [
+        2.8,
+        -0.8
+      ],
+      "action": "希伯仑幔利的橡树",
+      "ref": "创 13:18",
+      "scale": 1.2,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18",
+      "id": "altar_5",
+      "asset": "building.altar_stone",
+      "at": [
+        1.0,
+        0.2
+      ],
+      "action": "亚伯兰在幔利橡树那里为耶和华筑的坛",
+      "ref": "创 13:18",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "回到伯特利筑坛处",
+      "focus": [
+        "abram_1",
+        "sarai_1",
+        "lot_1",
+        "altar_1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-11",
+      "title": "牧人相争，罗得选平原",
+      "focus": [
+        "abram_2",
+        "lot_2",
+        "tent_2",
+        "herdsman_a",
+        "herdsman_l"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "12-13",
+      "title": "罗得挪移帐棚到所多玛",
+      "focus": [
+        "lot_3",
+        "tent_3",
+        "city_3"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "14-17",
+      "title": "耶和华应许这地",
+      "focus": [
+        "abram_4"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "18",
+      "title": "迁到希伯仑幔利橡树",
+      "focus": [
+        "abram_5",
+        "tent_5",
+        "oak_5",
+        "altar_5"
+      ]
+    }
+  ]
+}

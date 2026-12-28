@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "bookId": "2john",
+  "people": {
+    "john": {
+      "zh": "约翰",
+      "figureId": "约翰"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "长老致蒙拣选太太劝彼此相爱",
+        "event": "长老因真理爱蒙拣选之太太和她的儿女，见其儿女遵行真理甚欢喜，劝勉大家照起初所受命令彼此相爱并照他的命令行。",
+        "placeId": "ap_ephesus",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "以弗所一带（拟）",
+        "placeRef": "约二 1:1",
+        "cast": [
+          "john"
+        ],
+        "placeNote": "经文未明写写作地，承接约翰晚年牧养亚西亚教会背景，暂取以弗所示意。"
+      },
+      {
+        "from": 7,
+        "to": 13,
+        "title": "戒接迷惑人到家并盼当面谈论",
+        "event": "警戒不认耶稣成肉身来的迷惑人，嘱勿接不守基督教训者到家或问安免分恶行；言不愿用纸墨多写，盼当面谈论并代姐妹儿女问安。",
+        "placeId": "ap_ephesus",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "以弗所一带（拟）",
+        "placeRef": "约二 1:1",
+        "cast": [
+          "john"
+        ],
+        "placeNote": "经文未明写写作地，承接约翰晚年牧养亚西亚教会背景，暂取以弗所示意。"
+      }
+    ]
+  }
+}

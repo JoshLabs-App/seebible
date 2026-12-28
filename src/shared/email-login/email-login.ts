@@ -29,7 +29,7 @@ export interface EmailLoginWait {
   save(p: Omit<PendingEmailLogin, 'expiresAt'>): void;
   /** 登进了、换邮箱：不再等，也不算过期 */
   clear(): void;
-  /** 挂在页面 / App 级；返回停止函数。再次调用会换掉上一个守护 */
+  /** 挂在页面 / App 级；返回停止函数。再次调用会换掉上一个守望 */
   watch<S>(w: EmailLoginWatch<S>): () => void;
 }
 
@@ -90,7 +90,7 @@ export function createEmailLoginWait(storageKey: string): EmailLoginWait {
       const res = await w.poll(p.pendingId).catch((): EmailLinkPoll<S> => ({ status: 'network_error' }));
       inflight = false;
       if (res.status === 'ok') {
-        // 等待期间守护被停掉也照样交出去
+        // 等待期间守望被停掉也照样交出去
         clear();
         stop();
         w.onSession(res.session);

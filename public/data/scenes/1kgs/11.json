@@ -1,0 +1,371 @@
+{
+  "book": "1kgs",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "所罗门在法老的女儿之外宠爱许多外邦女子，妃七百嫔三百，年老时她们诱惑他随从别神，他在耶路撒冷对面的山上为基抹、摩洛建筑邱坛；耶和华发怒，说必将国夺回只留一支派给他的儿子。耶和华使以东人哈达从埃及、利逊在大马色兴起作敌人；耶罗波安被派监管约瑟家工程，先知亚希雅在田野撕新衣为十二片，将十片赐他，所罗门要杀他，他逃往埃及；所罗门作王四十年，葬在大卫城，罗波安接位。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷 · 埃及 · 大马色",
+    "ref": "王上 11:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "宠爱外邦女子，年老时心偏离耶和华，为别神建邱坛",
+      "ref": "王上 11:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "wives",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.6
+      ],
+      "count": 4,
+      "spread": 0.5,
+      "action": "所罗门宠爱的外邦女子、妃嫔",
+      "ref": "王上 11:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "外邦妃嫔"
+    },
+    {
+      "id": "highplace_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.6
+      ],
+      "count": 2,
+      "spread": 1.0,
+      "action": "在耶路撒冷对面的山上为外邦神建筑的邱坛",
+      "ref": "王上 11:7",
+      "verses": "7-8",
+      "registered": true
+    },
+    {
+      "id": "egypt_palace",
+      "asset": "building.palace.gerarian",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.0
+      ],
+      "action": "法老宫，法老为哈达派定房屋田地",
+      "ref": "王上 11:18",
+      "verses": "14-22",
+      "registered": true
+    },
+    {
+      "id": "hadad",
+      "asset": "person.hadad_edom.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "以东王的后裔，幼童时逃往埃及，蒙法老恩惠",
+      "ref": "王上 11:14",
+      "verses": "14-22",
+      "registered": true,
+      "label": "哈达"
+    },
+    {
+      "id": "pharaoh",
+      "asset": "person.egyptian.placeholder",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "为哈达派定粮食房屋田地的埃及王法老",
+      "ref": "王上 11:18",
+      "verses": "18-22",
+      "registered": true,
+      "label": "法老"
+    },
+    {
+      "id": "damascus",
+      "asset": "building.damascus_aram_palace",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.0
+      ],
+      "action": "利逊在其中作王的大马色",
+      "ref": "王上 11:24",
+      "verses": "23-25",
+      "registered": true
+    },
+    {
+      "id": "rezon",
+      "asset": "person.rezon.prime",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.3
+      ],
+      "action": "招聚一群人往大马色居住作王的利逊",
+      "ref": "王上 11:23",
+      "verses": "23-25",
+      "registered": true,
+      "label": "利逊"
+    },
+    {
+      "id": "rezon_band",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "count": 4,
+      "spread": 0.5,
+      "action": "利逊招聚的一群人",
+      "ref": "王上 11:24",
+      "verses": "23-24",
+      "registered": true,
+      "label": "随从"
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门的宫，耶罗波安受命监管工程",
+      "ref": "王上 11:28",
+      "verses": "26-28",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "见耶罗波安殷勤，派他监管约瑟家的一切工程",
+      "ref": "王上 11:28",
+      "verses": "26-28",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "jeroboam_a",
+      "asset": "person.jeroboam.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "尼八的儿子，大有才能的以法莲支派洗利达人",
+      "ref": "王上 11:26",
+      "verses": "26-28",
+      "registered": true,
+      "label": "耶罗波安"
+    },
+    {
+      "id": "jeroboam_b",
+      "asset": "person.jeroboam.prime",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "出了耶路撒冷，在田野路上遇见亚希雅，得十片撕开的衣",
+      "ref": "王上 11:29",
+      "verses": "29-39",
+      "registered": true,
+      "label": "耶罗波安",
+      "enterFrom": "jeroboam_a"
+    },
+    {
+      "id": "ahijah",
+      "asset": "person.ahijah.prophet",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "示罗人先知，穿新衣，将衣撕成十二片",
+      "ref": "王上 11:29",
+      "verses": "29-39",
+      "registered": true,
+      "label": "亚希雅"
+    },
+    {
+      "id": "jeroboam_c",
+      "asset": "person.jeroboam.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "逃往埃及，住在埃及直到所罗门死了",
+      "ref": "王上 11:40",
+      "verses": "40",
+      "registered": true,
+      "label": "耶罗波安",
+      "enterFrom": "jeroboam_b"
+    },
+    {
+      "id": "shishak",
+      "asset": "person.pharaoh_neco",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "耶罗波安所投奔的埃及王示撒",
+      "ref": "王上 11:40",
+      "verses": "40",
+      "registered": true,
+      "label": "示撒"
+    },
+    {
+      "id": "egypt_palace_b",
+      "asset": "building.palace.gerarian",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.0
+      ],
+      "action": "埃及王示撒的宫",
+      "ref": "王上 11:40",
+      "verses": "40",
+      "registered": true
+    },
+    {
+      "id": "city_of_david",
+      "asset": "building.city_of_david",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门葬在他父亲大卫的城里",
+      "ref": "王上 11:43",
+      "verses": "41-43",
+      "registered": true
+    },
+    {
+      "id": "solomon_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.4
+      ],
+      "action": "所罗门与列祖同睡所葬之处",
+      "ref": "王上 11:43",
+      "verses": "43",
+      "registered": true
+    },
+    {
+      "id": "rehoboam",
+      "asset": "person.rehoboam.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "接续所罗门作王的儿子罗波安",
+      "ref": "王上 11:43",
+      "verses": "43",
+      "registered": true,
+      "label": "罗波安"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "所罗门宠爱外邦女子建邱坛",
+      "focus": [
+        "solomon_a",
+        "wives",
+        "highplace_altar"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-22",
+      "title": "哈达逃往埃及蒙法老恩惠",
+      "focus": [
+        "egypt_palace",
+        "hadad",
+        "pharaoh"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "23-25",
+      "title": "利逊在大马色作亚兰王",
+      "focus": [
+        "damascus",
+        "rezon",
+        "rezon_band"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "26-28",
+      "title": "耶罗波安监管约瑟家的工程",
+      "focus": [
+        "palace",
+        "solomon_b",
+        "jeroboam_a"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "29-39",
+      "title": "亚希雅撕新衣赐十支派",
+      "focus": [
+        "jeroboam_b",
+        "ahijah"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "40-40",
+      "title": "耶罗波安逃往埃及",
+      "focus": [
+        "jeroboam_c",
+        "shishak",
+        "egypt_palace_b"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "41-43",
+      "title": "所罗门与列祖同睡罗波安接位",
+      "focus": [
+        "city_of_david",
+        "solomon_tomb",
+        "rehoboam"
+      ]
+    }
+  ]
+}

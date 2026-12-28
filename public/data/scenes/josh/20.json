@@ -1,0 +1,71 @@
+{
+ "book": "josh",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "耶和华晓谕约书亚吩咐以色列人照借摩西所说设立逃城，使无心误杀人者可以逃往城门口向长老陈明并受收容保护，免遭报血仇者杀害，直至站在会众面前听审判并等到那时的大祭司死了。于是以色列人在约旦河西分定基低斯、示剑、希伯仑，在河东设立比悉、基列拉末与哥兰六座逃城。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "以色列全境（设六座逃城）",
+  "ref": "书 20:7"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    -0.3
+   ],
+   "action": "领受神晓谕，吩咐以色列人照摩西所言设立六座逃城",
+   "ref": "书 20:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "israelites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2,
+    0.3
+   ],
+   "action": "在约旦河西与河东分定六座逃城的以色列人",
+   "ref": "书 20:7",
+   "verses": "2-9",
+   "registered": true,
+   "label": "以色列人"
+  },
+  {
+   "id": "refuge_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.5
+   ],
+   "action": "河西基低斯、示剑、希伯仑与河东比悉、基列拉末、哥兰六逃城名录",
+   "ref": "书 20:7",
+   "verses": "1-9",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "设立河西河东六座逃城",
+   "focus": [
+    "joshua",
+    "israelites",
+    "refuge_scroll"
+   ]
+  }
+ ]
+}

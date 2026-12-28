@@ -1,0 +1,416 @@
+{
+  "book": "2kgs",
+  "chapter": 18,
+  "status": "reviewed",
+  "description": "以色列王何细亚第三年，亚哈斯的儿子希西家登基，在耶路撒冷作王二十九年，行耶和华眼中看为正的事，废去邱坛，毁坏柱像，砍下木偶，打碎摩西所造的铜蛇，倚靠耶和华，背叛不肯事奉亚述王。何细亚第九年亚述王攻取撒玛利亚，将以色列人掳到亚述。希西家十四年，亚述王西拿基立上来攻取犹大的坚固城，希西家差人往拉吉见亚述王认罪，给了银三百他连得、金三十他连得，把殿里和府库的银子并殿门上的金子都给了他。亚述王从拉吉差遣他珥探、拉伯撒利和拉伯沙基率领大军到耶路撒冷，站在上池的水沟旁；家宰以利亚敬、书记舍伯那、史官约亚出来见他们，拉伯沙基用犹大言语向城上百姓大声喊话，百姓静默不言；三人撕裂衣服，将拉伯沙基的话告诉了希西家。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷与拉吉",
+    "ref": "王下 18:1"
+  },
+  "time": {
+    "zh": "希西家年间，各段相隔数年",
+    "ref": "王下 18:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "hezekiah",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "在耶路撒冷作王，废去邱坛，打碎铜蛇，倚靠耶和华",
+      "ref": "王下 18:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "希西家"
+    },
+    {
+      "id": "bronze_serpent",
+      "asset": "prop.bronze_serpent_pole",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.2
+      ],
+      "action": "摩西所造的铜蛇，以色列人仍向它烧香，被希西家打碎",
+      "ref": "王下 18:4",
+      "verses": "4",
+      "registered": true
+    },
+    {
+      "id": "samaria_city",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.8
+      ],
+      "action": "被亚述王围困三年、攻取的撒玛利亚",
+      "ref": "王下 18:10",
+      "verses": "9-12",
+      "registered": true
+    },
+    {
+      "id": "assyrian_siege",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.3
+      ],
+      "action": "围困撒玛利亚的亚述军（小群示意）",
+      "ref": "王下 18:9",
+      "verses": "9-10",
+      "registered": true,
+      "label": "亚述军",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "exiles",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.6
+      ],
+      "action": "被亚述王掳去的以色列人（小群示意）",
+      "ref": "王下 18:11",
+      "verses": "11-12",
+      "registered": true,
+      "label": "被掳民",
+      "count": 10,
+      "spread": 0.9
+    },
+    {
+      "id": "lachish_city",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.8
+      ],
+      "action": "亚述王所攻取的犹大坚固城，亚述王驻在拉吉",
+      "ref": "王下 18:13",
+      "verses": "13-14",
+      "registered": true
+    },
+    {
+      "id": "sennacherib",
+      "asset": "person.sennacherib.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "上来攻击犹大的坚固城，在拉吉接见希西家的使者",
+      "ref": "王下 18:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "西拿基立"
+    },
+    {
+      "id": "assyrian_host",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.7
+      ],
+      "action": "随亚述王攻城的军兵（小群示意）",
+      "ref": "王下 18:13",
+      "verses": "13",
+      "registered": true,
+      "label": "亚述军",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "hezekiah_envoys",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "希西家差往拉吉见亚述王的人",
+      "ref": "王下 18:14",
+      "verses": "14",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "temple_jer",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.7
+      ],
+      "action": "耶和华的殿，殿门上的金子被刮下来",
+      "ref": "王下 18:16",
+      "verses": "15-16",
+      "registered": true
+    },
+    {
+      "id": "hezekiah_pay",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "把殿里和府库的银子都给了亚述王，又刮下殿门上的金子",
+      "ref": "王下 18:15",
+      "verses": "15-16",
+      "registered": true,
+      "label": "希西家"
+    },
+    {
+      "id": "silver",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.8
+      ],
+      "action": "从耶和华殿里和王宫府库取出的银子",
+      "ref": "王下 18:15",
+      "verses": "15",
+      "registered": true
+    },
+    {
+      "id": "city_wall",
+      "asset": "building.jerusalem_wall",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -1.7
+      ],
+      "action": "耶路撒冷的城墙，百姓坐在城上",
+      "ref": "王下 18:26",
+      "verses": "17-37",
+      "registered": true
+    },
+    {
+      "id": "rabshakeh",
+      "asset": "person.rabshakeh.prime",
+      "anchor": "center",
+      "at": [
+        1.3,
+        0.3
+      ],
+      "action": "站在上池的水沟旁，用犹大言语向城上百姓大声喊话",
+      "ref": "王下 18:17",
+      "verses": "17-37",
+      "registered": true,
+      "label": "拉伯沙基"
+    },
+    {
+      "id": "tartan",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.0
+      ],
+      "action": "与拉伯沙基同来的他珥探",
+      "ref": "王下 18:17",
+      "verses": "17",
+      "registered": true,
+      "label": "他珥探"
+    },
+    {
+      "id": "rabsaris",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        2.8,
+        0.9
+      ],
+      "action": "与拉伯沙基同来的拉伯撒利",
+      "ref": "王下 18:17",
+      "verses": "17",
+      "registered": true,
+      "label": "拉伯撒利"
+    },
+    {
+      "id": "assyrian_army",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.9
+      ],
+      "action": "随同来的亚述大军（小群示意）",
+      "ref": "王下 18:17",
+      "verses": "17",
+      "registered": true,
+      "label": "亚述军",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "eliakim",
+      "asset": "person.eliakim.prime",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.4
+      ],
+      "action": "家宰，出来见亚述的使臣，后来撕裂衣服告诉希西家",
+      "ref": "王下 18:18",
+      "verses": "18-37",
+      "registered": true,
+      "label": "以利亚敬",
+      "walk": [
+        {
+          "from": 37,
+          "at": [
+            -2.0,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shebna",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.7
+      ],
+      "action": "书记，出来见亚述的使臣，后来撕裂衣服告诉希西家",
+      "ref": "王下 18:18",
+      "verses": "18-37",
+      "registered": true,
+      "label": "舍伯那",
+      "walk": [
+        {
+          "from": 37,
+          "at": [
+            -2.4,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joah",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.4
+      ],
+      "action": "史官，出来见亚述的使臣，后来撕裂衣服告诉希西家",
+      "ref": "王下 18:18",
+      "verses": "18-37",
+      "registered": true,
+      "label": "约亚",
+      "walk": [
+        {
+          "from": 37,
+          "at": [
+            -2.8,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wall_people",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.1,
+        -0.6
+      ],
+      "action": "坐在城上、静默不言的百姓（小群示意）",
+      "ref": "王下 18:26",
+      "verses": "26-36",
+      "registered": true,
+      "label": "城上民",
+      "count": 8,
+      "spread": 0.9
+    },
+    {
+      "id": "hezekiah_hear",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -2.9,
+        -1.1
+      ],
+      "action": "听以利亚敬等人转告拉伯沙基的话",
+      "ref": "王下 18:37",
+      "verses": "37",
+      "registered": true,
+      "label": "希西家"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "希西家废邱坛打碎铜蛇",
+      "focus": [
+        "hezekiah",
+        "bronze_serpent"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-12",
+      "title": "撒玛利亚被亚述攻取",
+      "focus": [
+        "samaria_city",
+        "assyrian_siege",
+        "exiles"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "13-14",
+      "title": "西拿基立攻城希西家认罪",
+      "focus": [
+        "lachish_city",
+        "sennacherib",
+        "assyrian_host",
+        "hezekiah_envoys"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "15-16",
+      "title": "希西家交出殿中银金",
+      "focus": [
+        "temple_jer",
+        "hezekiah_pay",
+        "silver"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "17-37",
+      "title": "拉伯沙基在上池喊话",
+      "focus": [
+        "city_wall",
+        "rabshakeh",
+        "tartan",
+        "rabsaris",
+        "assyrian_army",
+        "eliakim",
+        "shebna",
+        "joah",
+        "wall_people",
+        "hezekiah_hear"
+      ]
+    }
+  ]
+}

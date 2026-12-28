@@ -1,0 +1,85 @@
+{
+ "book": "num",
+ "chapter": 29,
+ "status": "reviewed",
+ "description": "耶和华继续晓谕摩西七月初一吹角节、初十赎罪日与十五日起住棚节八日之献祭定例；摩西遂将一切话告诉以色列人。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原会幕",
+  "ref": "民 29:40"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 29:40",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-40",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "摩押平原会幕",
+   "ref": "民 29:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-40",
+   "id": "shofar",
+   "asset": "prop.shofar",
+   "at": [
+    -2.2,
+    -0.3
+   ],
+   "action": "七月初一吹角圣会之号角",
+   "ref": "民 29:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-40",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "领受并将七月节期献祭条例传给以色列人",
+   "ref": "民 29:40",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "40-40",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "以色列人听摩西传讲节期条例",
+   "ref": "民 29:40",
+   "label": "众民",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-40",
+   "title": "七月吹角、赎罪与住棚节祭",
+   "focus": [
+    "tabernacle",
+    "shofar",
+    "moses",
+    "congregation"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "book": "num",
+ "chapter": 32,
+ "status": "reviewed",
+ "description": "流便与迦得子孙牲畜众多，见雅谢、基列适宜牧放，便来求摩西、以利亚撒与众首领分给河东之地。摩西责备不可叫弟兄灰心，两支派遂起誓必带兵器走在众弟兄前头直待迦南平定；摩西乃嘱咐以利亚撒、约书亚与众族长，将河东之地赐给两支派及玛拿西半支派。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "民 32:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 32:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-42",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    -1.6
+   ],
+   "action": "摩押平原营地",
+   "ref": "民 32:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-42",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "责备并允准两支派起誓助战后得河东地",
+   "ref": "民 32:6",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-42",
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "祭司以利亚撒同听求地并受嘱咐",
+   "ref": "民 32:2",
+   "label": "以利亚撒",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "28-42",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    1,
+    0.2
+   ],
+   "action": "受摩西嘱咐监督两支派过河助战",
+   "ref": "民 32:28",
+   "label": "约书亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-42",
+   "id": "two_tribes",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.4,
+    1.8
+   ],
+   "action": "流便、迦得子孙前来请求并起誓带兵器前去打仗",
+   "ref": "民 32:2",
+   "label": "两支派",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-42",
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "at": [
+    -2.8,
+    0.9
+   ],
+   "action": "流便与迦得子孙众多的牛群",
+   "ref": "民 32:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-42",
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "at": [
+    -2.1,
+    1.5
+   ],
+   "count": 2,
+   "spread": 0.6,
+   "action": "两支派众多的羊群",
+   "ref": "民 32:16",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "流便迦得求河东地与摩西责问",
+   "focus": [
+    "moses",
+    "eleazar",
+    "two_tribes",
+    "cattle",
+    "sheep"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-42",
+   "title": "起誓前去助战并嘱托以利亚撒约书亚",
+   "focus": [
+    "moses",
+    "eleazar",
+    "joshua",
+    "two_tribes",
+    "camp_tent"
+   ]
+  }
+ ]
+}

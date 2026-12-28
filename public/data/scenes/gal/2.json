@@ -1,0 +1,65 @@
+{
+  "book": "gal",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "述十四年后奉启示同巴拿巴和希利尼人提多上耶路撒冷，抵挡窥探自由的假弟兄不勉强提多受割礼；教会柱石雅各、矶法、约翰用右手行相交礼分担外邦与受割礼使命。追述矶法在安提阿因怕割礼人而与外邦人隔开装假连巴拿巴也随伙，保罗当面斥责之；申明人称义非因行律法乃因信耶稣基督，己已与基督同钉十字架向神活着。",
+  "place": {
+    "id": "ap_antioch_syria",
+    "zh": "叙利亚安提阿（拟）",
+    "ref": "加 2:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "加 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "加 2:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "加 2:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "同巴拿巴提多上耶路撒冷",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-21",
+      "title": "安提阿抵矶法与因信称义",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

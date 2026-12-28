@@ -1,0 +1,230 @@
+{
+ "book": "exo",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "摩西写下耶和华一切命令，清早在西奈山下筑坛立十二根柱子，宣读约书、百姓同声遵行，便将祭牲血洒在坛上和百姓身上立约。随后摩西、亚伦、拿答、亚比户与七十长老上山瞻仰以色列的神；摩西和帮手约书亚再上山顶，摩西进入云中在山上四十昼夜。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山下与山顶",
+  "ref": "出 24:4"
+ },
+ "time": {
+  "zh": "清早筑坛立约",
+  "ref": "出 24:4",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "4-8",
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "at": [
+    -2.4,
+    -0.5
+   ],
+   "action": "清早在西奈山下所筑立约之坛",
+   "ref": "出 24:4",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-8",
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "摩西写下并向百姓宣读的约书",
+   "ref": "出 24:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-18",
+   "id": "sinai_cloud",
+   "asset": "prop.sinai_thunder_fire_cloud",
+   "at": [
+    0.5,
+    -2
+   ],
+   "action": "遮盖西奈山六日、第七日神从云中呼叫摩西之荣光云彩",
+   "ref": "出 24:15",
+   "scale": 1.3,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-18",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.5
+   ],
+   "action": "宣读约书洒血立约，后上山进云四十昼夜",
+   "ref": "出 24:4",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      -0.3,
+      -0.5
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      0.3,
+      -1.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "9-14",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.3,
+    0.6
+   ],
+   "action": "同摩西上山瞻仰神，后受托留守与户珥处理争讼",
+   "ref": "出 24:9",
+   "label": "亚伦",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      0.5,
+      -0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "9-11",
+   "id": "nadab",
+   "asset": "person.nadab.prime",
+   "at": [
+    1.1,
+    0.6
+   ],
+   "action": "随摩西亚伦上山瞻仰神",
+   "ref": "出 24:9",
+   "label": "拿答",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      1.2,
+      -0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "9-11",
+   "id": "abihu",
+   "asset": "person.abihu.prime",
+   "at": [
+    1.9,
+    0.7
+   ],
+   "action": "随摩西亚伦上山瞻仰神",
+   "ref": "出 24:9",
+   "label": "亚比户",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      1.9,
+      -0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-15",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    -1.6,
+    0.7
+   ],
+   "action": "摩西帮手约书亚同上神的山",
+   "ref": "出 24:13",
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -0.6,
+      -0.9
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-14",
+   "id": "elders_70",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "山下百姓听约应承，七十长老同上山吃喝瞻仰神",
+   "ref": "出 24:3",
+   "label": "长老百姓",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "清早山下筑坛宣读约书洒血",
+   "focus": [
+    "altar",
+    "scroll",
+    "moses",
+    "elders_70"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-14",
+   "title": "长老同上山与摩西约书亚登顶",
+   "focus": [
+    "moses",
+    "aaron",
+    "nadab",
+    "abihu",
+    "joshua",
+    "elders_70"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-18",
+   "title": "云彩遮山摩西入云四十昼夜",
+   "focus": [
+    "sinai_cloud",
+    "moses",
+    "joshua"
+   ]
+  }
+ ]
+}

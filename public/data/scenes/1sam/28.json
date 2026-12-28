@@ -1,0 +1,248 @@
+{
+ "book": "1sam",
+ "chapter": 28,
+ "status": "reviewed",
+ "description": "亚吉命大卫随同出战并立他作护卫长。此时撒母耳已死葬在拉玛；非利士人安营书念，扫罗聚集以色列人安营基利波，因求问耶和华无果，便改装带两个人夜间前往隐多珥见交鬼妇人求招撒母耳。妇人见老人上来而惊呼认出扫罗，扫罗听闻来日败亡预言仆倒无力，妇人急宰一只肥牛犊并烤无酵饼，扫罗与仆人吃完当夜起身离去。",
+ "place": {
+  "id": "ke_gilboa",
+  "zh": "基利波与隐多珥",
+  "ref": "撒上 28:4"
+ },
+ "time": {
+  "zh": "夜间改装访隐多珥，吃完当夜离去",
+  "ref": "撒上 28:8",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "achish",
+   "asset": "person.achish.king",
+   "anchor": "center",
+   "at": [
+    -4.8,
+    -0.6
+   ],
+   "action": "命大卫随同出战并立他为护卫长的迦特王亚吉",
+   "ref": "撒上 28:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "亚吉"
+  },
+  {
+   "id": "david",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    -3.8,
+    -0.4
+   ],
+   "action": "答复亚吉随同出战的大卫",
+   "ref": "撒上 28:2",
+   "verses": "1-2",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "philistine_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -4.6,
+    -3.2
+   ],
+   "action": "安营在书念的非利士大军营盘",
+   "ref": "撒上 28:4",
+   "verses": "1-5",
+   "registered": true
+  },
+  {
+   "id": "philistine_army",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -5.4,
+    -1.4
+   ],
+   "action": "聚集在书念安营准备争战的非利士军旅",
+   "ref": "撒上 28:4",
+   "verses": "1-5",
+   "registered": true,
+   "label": "非利士军"
+  },
+  {
+   "id": "israel_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -3.2
+   ],
+   "action": "扫罗聚集以色列众人安营在基利波",
+   "ref": "撒上 28:4",
+   "verses": "4-7",
+   "registered": true
+  },
+  {
+   "id": "saul_camp",
+   "asset": "person.saul_elder_endor_weary",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1.0
+   ],
+   "action": "在基利波见敌军惧怕发颤，求问耶和华无果后改装夜行",
+   "ref": "撒上 28:5",
+   "verses": "3-7",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "saul_servants",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.8
+   ],
+   "action": "在基利波向扫罗回报隐多珥有交鬼妇人的臣仆",
+   "ref": "撒上 28:7",
+   "verses": "7",
+   "registered": true,
+   "label": "扫罗臣仆"
+  },
+  {
+   "id": "endor_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -2.8
+   ],
+   "action": "隐多珥交鬼妇人的居所，扫罗改装夜访此处",
+   "ref": "撒上 28:8",
+   "verses": "8-25",
+   "registered": true
+  },
+  {
+   "id": "saul_endor",
+   "asset": "person.saul_elder_endor_weary",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.6
+   ],
+   "action": "改装夜行求问，听见败亡预言猛然仆倒，后进食当夜起身离开",
+   "ref": "撒上 28:8",
+   "verses": "8-25",
+   "registered": true,
+   "label": "扫罗",
+   "enterFrom": "saul_camp"
+  },
+  {
+   "id": "endor_woman",
+   "asset": "person.tekoa_woman.elder",
+   "anchor": "center",
+   "at": [
+    3.9,
+    -0.6
+   ],
+   "action": "隐多珥交鬼妇人，认出扫罗后又急宰肥牛犊烤饼劝扫罗进食",
+   "ref": "撒上 28:8",
+   "verses": "7-25",
+   "registered": true,
+   "label": "交鬼妇人"
+  },
+  {
+   "id": "servant_a",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.2
+   ],
+   "action": "夜间随扫罗前往隐多珥并在旁劝食的随行仆人之一",
+   "ref": "撒上 28:8",
+   "verses": "8-25",
+   "registered": true,
+   "label": "仆人甲"
+  },
+  {
+   "id": "servant_b",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.4
+   ],
+   "action": "夜间随扫罗前往隐多珥并在旁劝食的随行仆人之二",
+   "ref": "撒上 28:8",
+   "verses": "8-25",
+   "registered": true,
+   "label": "仆人乙"
+  },
+  {
+   "id": "calf",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    4.8,
+    -0.9
+   ],
+   "action": "妇人急忙宰了招待扫罗和仆人的一只肥牛犊",
+   "ref": "撒上 28:24",
+   "verses": "24",
+   "registered": true
+  },
+  {
+   "id": "unleavened_bread",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    3.5,
+    0.1
+   ],
+   "action": "妇人拿面抟成无酵饼烤好摆在扫罗面前的食物",
+   "ref": "撒上 28:24",
+   "verses": "24-25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "非利士地 · 亚吉命大卫出战",
+   "focus": [
+    "achish",
+    "david",
+    "philistine_army"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-7",
+   "title": "基利波对峙 · 扫罗求问无果",
+   "focus": [
+    "philistine_camp",
+    "philistine_army",
+    "israel_camp",
+    "saul_camp",
+    "saul_servants"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "8-25",
+   "title": "隐多珥夜间 · 绝境仆倒进食夜归",
+   "focus": [
+    "endor_house",
+    "saul_endor",
+    "endor_woman",
+    "servant_a",
+    "servant_b",
+    "calf",
+    "unleavened_bread"
+   ]
+  }
+ ]
+}

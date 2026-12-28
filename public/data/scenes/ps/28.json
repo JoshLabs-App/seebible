@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 28,
+  "status": "reviewed",
+  "description": "大卫向神的至圣所举手呼求，求磐石莫向他缄默免得如将死之人，也莫将他与口说和平话心怀奸恶的恶人一同除掉；随即称颂耶和华已听恳求作他的力量与盾牌，用诗歌颂赞，并求神拯救牧养他的百姓与产业直到永远。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 28:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 28:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 28:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "向至圣所举手呼求并蒙救护",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

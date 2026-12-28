@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 46,
+  "status": "reviewed",
+  "description": "可拉后裔的诗歌，宣告神是避难所、力量与患难中随时的帮助；地虽改变、山虽摇动到海心，至高者所居的圣城中有河的分汊使城欢喜且不动摇；神发声使外邦列国动摇，止息刀兵直到地极，折弓断枪焚烧战车，呼召万邦休息认耶和华为神。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 46:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 46:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 46:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "可拉后裔"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "神是患难中随时的避难所",
+      "focus": [
+        "korah_sons"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

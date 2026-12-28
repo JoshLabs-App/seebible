@@ -1,0 +1,156 @@
+{
+  "book": "1cor",
+  "chapter": 16,
+  "status": "reviewed",
+  "description": "吩咐照加拉太教会定规每七日第一日抽出进项预备捐资送耶路撒冷；述说自己仍住以弗所直等五旬节因主开广门，后经马其顿前去，并嘱善待提摩太及亚波罗。勉励警醒刚强凭爱心行事，举荐亚该亚初结果子司提反一家并慰福徒拿都、亚该古来访补缺；代亚西亚众教会与亚居拉百基拉及家中教会问安，亲笔落款祝福。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 16:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "林前 16:21",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.35,
+        -0.25
+      ],
+      "action": "保罗亲笔问安并交代捐项与同工行程",
+      "ref": "林前 16:21",
+      "verses": "1-24",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "apollos",
+      "asset": "person.apollos.prime",
+      "anchor": "center",
+      "at": [
+        -0.45,
+        -0.25
+      ],
+      "action": "兄弟亚波罗在以弗所与保罗商议行程",
+      "ref": "林前 16:12",
+      "verses": "12-24",
+      "registered": true,
+      "label": "亚波罗"
+    },
+    {
+      "id": "stephanas",
+      "asset": "person.stephanas.corinth",
+      "anchor": "center",
+      "at": [
+        0.45,
+        -0.25
+      ],
+      "action": "哥林多弟兄司提反来到以弗所探望保罗",
+      "ref": "林前 16:17",
+      "verses": "17-24",
+      "registered": true,
+      "label": "司提反"
+    },
+    {
+      "id": "fortunatus",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        1.35,
+        -0.25
+      ],
+      "action": "福徒拿都同司提反来到保罗这里",
+      "ref": "林前 16:17",
+      "verses": "17-24",
+      "registered": true,
+      "label": "福徒拿都"
+    },
+    {
+      "id": "achaicus",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.95,
+        -1.2
+      ],
+      "action": "亚该古同司提反来到保罗这里",
+      "ref": "林前 16:17",
+      "verses": "17-24",
+      "registered": true,
+      "label": "亚该古"
+    },
+    {
+      "id": "aquila",
+      "asset": "person.aquila.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.2
+      ],
+      "action": "在以弗所的亚居拉向哥林多教会问安",
+      "ref": "林前 16:19",
+      "verses": "19-24",
+      "registered": true,
+      "label": "亚居拉"
+    },
+    {
+      "id": "priscilla",
+      "asset": "person.priscilla.adult",
+      "anchor": "center",
+      "at": [
+        0.95,
+        -1.2
+      ],
+      "action": "在以弗所的百基拉向哥林多教会问安",
+      "ref": "林前 16:19",
+      "verses": "19-24",
+      "registered": true,
+      "label": "百基拉"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "七日捐资与以弗所行程",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "apollos"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-24",
+      "title": "司提反来访与众同工问安",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "apollos",
+        "stephanas",
+        "fortunatus",
+        "achaicus",
+        "aquila",
+        "priscilla"
+      ]
+    }
+  ]
+}

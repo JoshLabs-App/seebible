@@ -1,0 +1,71 @@
+{
+ "book": "deu",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "摩西在摩押平原宣讲公义责打不过四十下、牛踹谷不笼嘴、弟续兄妻留名、公平法码升斗及记念亚玛力人恶行之例。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "申 25:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "申 25:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "摩押平原以色列营帐",
+   "ref": "申 25:1",
+   "verses": "1-19",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.3
+   ],
+   "action": "面向以色列众人宣讲律法与圣约",
+   "ref": "申 25:1",
+   "verses": "1-19",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "elders_people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    1.5
+   ],
+   "action": "以色列众长老与百姓静听摩西晓谕",
+   "ref": "申 25:1",
+   "verses": "1-19",
+   "label": "长老众民",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-19",
+   "title": "责打限四十、立嗣与灭亚玛力",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "elders_people"
+   ]
+  }
+ ]
+}

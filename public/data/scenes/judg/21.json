@@ -1,0 +1,270 @@
+{
+ "book": "judg",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "以色列人来到伯特利筑坛献祭放声痛哭将缺一支派；因曾起誓不将女儿嫁给便雅悯人，查出基列雅比未曾赴会，遂派一万二千勇士击杀之，独留四百未嫁处女带回示罗营里，招回临门磐便雅悯余民说和睦话。仍不够时，长老指示便雅悯余民在示罗节期葡萄园埋伏，各抢出来跳舞的女子为妻回便雅悯重修城邑；众民各归地业，那时以色列中无王，各人任意而行。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "伯特利与示罗",
+  "ref": "士 21:12"
+ },
+ "time": {
+  "zh": "次日清早（第一幕）",
+  "ref": "士 21:4",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "israel_assembly",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.1
+   ],
+   "action": "在伯特利神前痛哭筑坛，后往临门磐招回便雅悯人说和睦的话",
+   "ref": "士 21:2",
+   "verses": "1-15",
+   "registered": true,
+   "label": "以色列众"
+  },
+  {
+   "id": "warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.3
+   ],
+   "action": "往基列雅比并将四百未嫁处女带到示罗营里的一万二千大勇士（以一人代表）",
+   "ref": "士 21:10",
+   "verses": "10-12",
+   "registered": true,
+   "label": "一万二勇",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      -0.4,
+      -0.5
+     ]
+    },
+    {
+     "from": 12,
+     "at": [
+      1.4,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jabesh_maidens",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.3
+   ],
+   "action": "从基列雅比带到迦南地示罗营里的四百个未嫁处女（以一人代表）",
+   "ref": "士 21:12",
+   "verses": "12-14",
+   "registered": true,
+   "label": "雅比处女"
+  },
+  {
+   "id": "benjaminites_1",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.1
+   ],
+   "action": "从临门磐回来领受和睦话的便雅悯余民（以一人代表）",
+   "ref": "士 21:14",
+   "verses": "13-14",
+   "registered": true,
+   "label": "便雅悯人",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      2.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bethel_altar",
+   "asset": "building.bethel_stone_altar",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -1.6
+   ],
+   "action": "次日清早百姓在伯特利新筑献燔祭和平安祭之坛",
+   "ref": "士 21:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "shiloh_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2,
+    -1.6
+   ],
+   "action": "迦南地的示罗营地",
+   "ref": "士 21:12",
+   "verses": "12",
+   "registered": true
+  },
+  {
+   "id": "elders",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0
+   ],
+   "action": "指示便雅悯余民在示罗节期葡萄园埋伏并筹划存留支派的会中长老（以一人代表）",
+   "ref": "士 21:16",
+   "verses": "16-22",
+   "registered": true,
+   "label": "会中长老"
+  },
+  {
+   "id": "benjaminites_2",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.3
+   ],
+   "action": "在示罗葡萄园埋伏各抢跳舞女子为妻，回自己地业重修城邑居住（以一人代表）",
+   "ref": "士 21:23",
+   "verses": "20-23",
+   "registered": true,
+   "label": "便雅悯人",
+   "enterFrom": "benjaminites_1",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1,
+      -0.5
+     ]
+    },
+    {
+     "from": 23,
+     "at": [
+      2.8,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shiloh_dancers",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "center",
+   "at": [
+    2,
+    0.1
+   ],
+   "action": "示罗年年耶和华节期出来跳舞的女子（以一人代表）",
+   "ref": "士 21:21",
+   "verses": "21-23",
+   "registered": true,
+   "label": "示罗舞女",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      3.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_departing",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    0.4
+   ],
+   "action": "离开示罗各归本支派、本宗族、本地业的以色列众民（以一人代表）",
+   "ref": "士 21:24",
+   "verses": "24",
+   "registered": true,
+   "label": "归回众民",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      -4.4,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vineyard",
+   "asset": "flora.vineyard",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -1.6
+   ],
+   "action": "示罗的葡萄园",
+   "ref": "士 21:20",
+   "verses": "20-21",
+   "registered": true
+  },
+  {
+   "id": "rebuilt_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -1.5
+   ],
+   "action": "便雅悯人回去重修居住的城邑",
+   "ref": "士 21:23",
+   "verses": "23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "伯特利痛哭筑坛 · 诛基列雅比留四百女",
+   "focus": [
+    "israel_assembly",
+    "warriors",
+    "jabesh_maidens",
+    "benjaminites_1",
+    "bethel_altar",
+    "shiloh_camp"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-25",
+   "title": "示罗葡萄园 · 重修城邑各归地业",
+   "focus": [
+    "elders",
+    "benjaminites_2",
+    "shiloh_dancers",
+    "israel_departing",
+    "vineyard",
+    "rebuilt_city"
+   ]
+  }
+ ]
+}

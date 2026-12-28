@@ -1,0 +1,65 @@
+{
+  "book": "rom",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "申明神的圣言交托犹太人，纵有人不信也不能废掉神的信实；引经指明犹太人与希利尼人都在罪恶之下，没有义人，律法本叫人知罪而非称义。宣告神的义在律法以外显明，因世人都犯了罪亏缺神荣耀，如今却蒙神恩典借耶稣基督的救赎与挽回祭白白称义，信不仅不废律法反坚固律法。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "罗 3:1",
+      "verses": "1-31",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 3:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "世人皆在罪下无一人因律法称义",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "21-31",
+      "title": "神的义因信耶稣加给一切信者",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

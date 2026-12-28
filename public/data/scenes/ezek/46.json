@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 46,
+ "status": "reviewed",
+ "description": "定明内院东门六日关闭惟安息日月朔敞开，王与百姓敬拜皆须南北门互出不可原路折返，又定每日早献羔羊与王分业规例，末领看内外院四角煮赎罪赎愆和平安祭肉之屋。（新圣殿与新地异象章，按规则不将异象圣殿画为实物，呈现以西结持苇领受并记录异象的安静背景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 46:1"
+ },
+ "time": {
+  "zh": "被掳第二十五年年初",
+  "ref": "结 46:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 46:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 46:1",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "异象定安息日月朔献祭煮肉屋",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

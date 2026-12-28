@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 69,
+  "status": "reviewed",
+  "description": "大卫在深淤泥与大水漫身之苦中为神的殿焦急、拿麻布当衣裳哭泣禁食，遭城门口坐着的人谈论与拿苦胆醋戏弄，恳求神救赎并深信神喜爱诗歌感谢胜过献有角有蹄的公牛，且必拯救锡安、建造犹大城邑。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 69:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 69:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 69:1",
+      "verses": "1-36",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-36",
+      "title": "众水漫身辱骂中仍盼救锡安",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

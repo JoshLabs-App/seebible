@@ -1,0 +1,245 @@
+{
+  "cityId": "ritual_traditions",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-23",
+  "sources": [
+    {
+      "id": "src_rt_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "referenceUrls": [
+        "https://xd.askbible.me/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "primary-texts.md",
+      "sha256": "b180e79cb824b2b22095a4a3438894645970396791ae006400fa971a916c607c"
+    },
+    {
+      "id": "src_rt_findspots",
+      "title": "出土地与现址坐标",
+      "authority": "各遗址与馆藏地公开坐标",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "findspots.json",
+      "sha256": "8104186639c308c1ea2847a91d81dbd9a8ec31041cc64d6168a5afe47a5bc245"
+    },
+    {
+      "id": "src_rt_photo_licenses",
+      "title": "照片作者与授权清单",
+      "authority": "Wikimedia Commons 文件页",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "photo-licenses.json",
+      "sha256": "535f02708a1178c0448a4f49e27828aa8d2cf06e9b482be2ab43d61cd5e27cba"
+    },
+    {
+      "id": "src_rt_gold_glass_bowl_menorah",
+      "title": "金箔玻璃碗残片：七枝灯台、羊角号与妥拉柜（4 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Menorah_(Temple)",
+        "https://en.wikipedia.org/wiki/Gold_glass"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_attarouthi_censer",
+      "title": "阿塔鲁提宝藏的银香炉（6–7 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Censer",
+        "https://en.wikipedia.org/wiki/Incense"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_censer_six_holy_figures",
+      "title": "六位圣者银香炉（约 582–602 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Censer"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_coptic_bone_pendant_cross",
+      "title": "埃及骨制十字架吊坠（5–7 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Christian_cross"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_coptic_bronze_chalice",
+      "title": "埃及铜圣杯（5–6 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Chalice_(cup)"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_byzantine_silver_paten",
+      "title": "拜占庭银盘（圣体盘，5–6 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Paten"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_byzantine_reliquary_cross_11c",
+      "title": "拜占庭十字架：受难基督与圣母子（11 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Reliquary",
+        "https://en.wikipedia.org/wiki/Byzantine_art"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_shofar_nmah",
+      "title": "羊角号（1838 年前，德国）：参考条目",
+      "authority": "史密森尼国家美国历史博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Shofar"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_shofar_met_jewish",
+      "title": "羊角号（约 18 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Shofar"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_torah_mantle_wenkheim",
+      "title": "妥拉外衣（德国，1785–86 年）：参考条目",
+      "authority": "史密森尼国家美国历史博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Torah_scroll"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_torah_crown_keter",
+      "title": "妥拉冠（约 1740–50 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Keter_Torah",
+        "https://en.wikipedia.org/wiki/Torah_scroll"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_torah_finials_rimmonim",
+      "title": "一对妥拉卷轴顶饰（1775–90 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Torah_finials"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_hanukkah_lamp_17c",
+      "title": "哈努卡灯（17 世纪末）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Hanukkah",
+        "https://en.wikipedia.org/wiki/Hanukkah_lamp"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_sabbath_lamp_1771",
+      "title": "安息日吊灯（1771 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Shabbat"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_passover_seder_plate_1824",
+      "title": "逾越节盘（1824 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Passover_Seder_plate",
+        "https://en.wikipedia.org/wiki/Passover"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_besamim_fish_container",
+      "title": "鱼形香料盒（1813 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Havdalah"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_ivory_pyx_lyons",
+      "title": "象牙小圆盒：四个新约场景（6 世纪）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://clevelandart.org/art/1951.114",
+        "https://en.wikipedia.org/wiki/Pyx"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    },
+    {
+      "id": "src_rt_byzantine_cross_lamp_stand",
+      "title": "带十字架的灯与灯座（5 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Oil_lamp"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "3c9b62b3488c1d8407a26350f4c47139bc0aa7d21e4e49388be62f23162f1399"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "本章是家谱：利未三子的世系，亚伦的祭司世系，歌唱人希幔、亚萨、以探的世系，以及利未各族所得的城邑。按非叙事章处理，不摆人物小人，落在耶路撒冷（6:10、6:32 提到殿与会幕）示意。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "利未人谱系",
+  "ref": "代上 6:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 6:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "利未支派谱系名录",
+   "ref": "代上 6:6:32",
+   "verses": "1-81",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-81",
+   "title": "利未支派谱系、歌唱人与利未人城邑",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

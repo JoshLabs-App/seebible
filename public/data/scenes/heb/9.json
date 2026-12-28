@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 9,
+  "status": "reviewed",
+  "description": "详述前约圣幕圣所的灯台陈设饼桌与至圣所金香炉、约柜等物，惟大祭司一年一次带血进去，显明进至圣所的路当时还未显明。基督不用牛羊血乃用己血一次进入真圣所天堂成永远赎罪；如摩西洒血立前约，基督一次献己除罪并将第二次显现拯救等候他的人。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 9:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 9:1",
+      "verses": "1-28",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "前约圣幕礼仪仅作表样",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-28",
+      "title": "基督用己血一次进入圣所",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

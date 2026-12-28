@@ -1,0 +1,589 @@
+{
+ "version": 1,
+ "bookId": "hos",
+ "people": {
+  "hosea": {
+   "zh": "何西阿",
+   "figureId": "hosea"
+  },
+  "gomer": {
+   "zh": "歌篾",
+   "figureId": "gomer"
+  },
+  "jezreel": {
+   "zh": "耶斯列"
+  },
+  "loruhamah": {
+   "zh": "罗路哈玛"
+  },
+  "loammi": {
+   "zh": "罗阿米"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "娶歌篾生子起名耶斯列",
+    "event": "乌西雅至希西家作犹大王、耶罗波安作以色列王时，神命何西阿娶淫妇歌篾；歌篾生子起名耶斯列，神宣告必讨耶户家在耶斯列流血之罪并折断以色列的弓。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 1:1",
+    "approx": true,
+    "cast": [
+     "hosea",
+     "gomer",
+     "jezreel"
+    ],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。",
+    "scene": []
+   },
+   {
+    "from": 6,
+    "to": 9,
+    "title": "生罗路哈玛与罗阿米",
+    "event": "歌篾又生一女起名罗路哈玛，神示不再怜悯以色列却怜悯犹大；断奶后又生一子起名罗阿米，表明以色列非神子民，神也不作他们的神。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 1:6",
+    "approx": true,
+    "cast": [
+     "hosea",
+     "gomer",
+     "loruhamah",
+     "loammi"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   },
+   {
+    "from": 10,
+    "to": 11,
+    "title": "应许以色列人如海沙复归",
+    "event": "宣告日后以色列人数必如海沙不可数，从前称为非我民之处必被称为永生神的儿子；犹大人与以色列人必一同聚集立首领上来。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 1:10",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。",
+    "scene": []
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "责以色列拜巴力忘却恩主",
+    "event": "劝弟兄相称阿米、姐妹相称路哈玛，责辩以色列如不贞之母将五谷新酒金银供奉巴力，神必收回赐物，毁其葡萄无花果树并止息节期喜乐。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 2:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   },
+   {
+    "from": 14,
+    "to": 23,
+    "title": "领入旷野安慰重聘为妻",
+    "event": "神宣告必领她到旷野说安慰的话，赐亚割谷为指望之门；必以仁义、公平、慈爱、怜悯、诚实永远聘归为妻，使素不蒙怜悯的蒙怜悯。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 2:14",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 3,
+    "title": "买回歌篾嘱其多日独居",
+    "event": "神命何西阿再去爱一个淫妇，他便用银子十五舍客勒和大麦一贺梅珥半买她归己，嘱她多日为自己独居不可行淫，自己向她也必如此。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 3:2",
+    "approx": true,
+    "cast": [
+     "hosea",
+     "gomer"
+    ],
+    "scene": [
+     {
+      "kind": "wheat",
+      "ref": "何 3:2"
+     }
+    ],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "title": "预言民多日独居后归回",
+    "event": "预言以色列人必多日无君王、无首领、无祭祀与柱像而独居，后来必回心转意，在末后的日子以敬畏的心寻求耶和华和他们的王大卫。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 3:4",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。",
+    "scene": []
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "与居民争辩无知识必灭亡",
+    "event": "宣告神与这地居民争辩，因地上无诚实良善、充满杀盗奸淫；祭司弃掉知识致民灭亡，神必弃掉祭司不再使其供职，民与祭司必同受罚。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 4:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。",
+    "scene": []
+   },
+   {
+    "from": 11,
+    "to": 19,
+    "title": "斥山顶行淫戒犹大勿效尤",
+    "event": "责民求问木偶、在各山顶树下献祭行淫，戒犹大不可往吉甲伯亚文犯罪，指出以法莲亲近偶像且官长爱羞耻之事，必因所献之祭蒙羞。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 4:13",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "责祭司王家骄傲寻神不见",
+    "event": "呼召众祭司、以色列家与王家听审判，指斥他们在米斯巴与他泊山如网罗；以法莲与以色列因骄傲淫心跌倒，牵牛羊寻神却寻不见。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 5:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   },
+   {
+    "from": 8,
+    "to": 15,
+    "title": "吹角告警求亚述反被撕裂",
+    "event": "呼召基比亚拉玛伯亚文吹角告警，责以法莲与犹大求救亚述耶雷布王却不得医治；神必如狮子撕裂而去，等他们急难时切切寻求神面。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 5:8",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 3,
+    "title": "劝归向神必蒙医治如春雨",
+    "event": "呼召百姓归向耶和华，相信他撕裂必医治、第三天必使他们兴起存活，竭力追求认识神，他出现必如晨光、临到必像甘雨春雨。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 6:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。",
+    "scene": []
+   },
+   {
+    "from": 4,
+    "to": 11,
+    "title": "重良善胜祭祀叹民背约",
+    "event": "神叹以法莲与犹大的良善如早晨云雾速散，宣告喜爱良善不喜爱祭祀、喜爱认识神胜于燔祭，斥祭司结党在示剑路上杀戮行邪恶。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 6:6",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。",
+    "scene": []
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 16,
+    "title": "斥宫廷奸恶投埃及与亚述",
+    "event": "指斥撒玛利亚内盗外扰、君王首领宴乐埋伏心如火炉；责以法莲如未翻过的饼、如愚蠢鸽子求告埃及投奔亚述，首领必因舌狂傲倒在刀下。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚",
+    "placeRef": "何 7:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "8": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "牛犊必打碎民种风收暴风",
+    "event": "吹角警报仇敌如鹰攻打耶和华的家，责以色列擅立君王制造偶像；宣告撒玛利亚的牛犊必被打碎，民所种的是风、所收的是暴风，宫殿必被火烧。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚",
+    "placeRef": "何 8:5",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "9": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "预言被掳节期谷场皆荒凉",
+    "event": "警诫以色列莫效外邦欢乐，宣告谷场酒榨不足、不得住耶和华地，必归回埃及并在亚述吃不洁食物，报应时候已到而民反怨恨先知。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 9:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   },
+   {
+    "from": 10,
+    "to": 17,
+    "title": "追述巴力毗珥与吉甲之恶",
+    "event": "追述初遇以色列如旷野葡萄，惜其在巴力毗珥拜可羞偶像，又在吉甲行尽恶事；神宣告必从地上赶出不再怜爱，使之飘流在列国中。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 9:10",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "10": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "增祭坛必毁伯亚文牛犊悲",
+    "event": "责以色列果实繁多却越发增添祭坛柱像，撒玛利亚民必因伯亚文牛犊被掳献亚述而悲哀；祭坛必生荆棘蒺藜，撒玛利亚王必灭没如水面沫子。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚",
+    "placeRef": "何 10:5",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   },
+   {
+    "from": 9,
+    "to": 15,
+    "title": "劝开垦荒地免遭拆毁灭绝",
+    "event": "责以色列从基比亚以来犯罪，劝民栽种公义、开垦荒地寻求耶和华；因他们耕种奸恶倚赖勇士，保障必被拆毁，到了黎明以色列王必灭绝。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 10:12",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "11": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "慈绳牵引却背道将属亚述",
+    "event": "述神从以色列年幼爱他、从埃及召出、用慈绳爱索牵引并抱行医治，他们却越发离神向巴力献祭，因此亚述人必作王辖制、刀剑临城。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 11:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   },
+   {
+    "from": 8,
+    "to": 12,
+    "title": "怜爱发动不尽毁必召归回",
+    "event": "神不忍舍弃以法莲如押玛洗扁，怜爱发动不发猛烈怒气；将来神如狮子吼叫，子民必如雀鸟鸽子从埃及与亚述急速归回安居房屋。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 11:8",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "12": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "举雅各在伯特利遇神戒诡诈",
+    "event": "责以法莲追赶东风与亚述立约又送油埃及，怀诡诈天平自夸富足；追述祖宗雅各与天使较力在伯特利遇见神，劝民谨守仁爱公平归向神。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 12:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "13": [
+   {
+    "from": 1,
+    "to": 16,
+    "title": "斥铸牛犊忘神撒玛利亚担罪",
+    "event": "责以法莲罪上加罪铸造牛犊、饱足后心高傲忘主，神必如狮豹母熊击打；虽应许救赎脱离阴间死亡，撒玛利亚因悖逆神必倒在刀下。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚",
+    "placeRef": "何 13:16",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ],
+  "14": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "呼召归回悔改应许医治如露",
+    "event": "劝以色列带言语归向神，不向亚述埃及求救、不拜手造之物；神应许医治背道、甘心爱民并如甘露滋润使之发旺，劝智慧人行在神正直之道上。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "何 14:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "hosea"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "经文记何西阿在北国以色列事奉，未逐章指明具体城邑，台口取撒玛利亚北国示意。"
+   }
+  ]
+ }
+}

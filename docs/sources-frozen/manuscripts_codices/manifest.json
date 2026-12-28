@@ -1,0 +1,453 @@
+{
+  "cityId": "manuscripts_codices",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-23",
+  "sources": [
+    {
+      "id": "src_mc_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "referenceUrls": [
+        "https://xd.askbible.me/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "primary-texts.md",
+      "sha256": "41f16bb2411015145d978d322cc00bc8ecfc81665fa160fd8152d2494ac3dc2b"
+    },
+    {
+      "id": "src_mc_findspots",
+      "title": "出土地与现址坐标",
+      "authority": "各遗址与馆藏地公开坐标",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "findspots.json",
+      "sha256": "03a9534e375fa9ea193010de4d4002f387cb7de0bed2f04e39f4f93680375b1b"
+    },
+    {
+      "id": "src_mc_photo_licenses",
+      "title": "照片作者与授权清单",
+      "authority": "Wikimedia Commons 文件页",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "photo-licenses.json",
+      "sha256": "22f7846b746eb0584430bd81356a934083d5e10ef0475f15118f8e338b2c6303"
+    },
+    {
+      "id": "src_mc_temple_scroll",
+      "title": "圣殿卷（死海古卷 11Q19）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Temple_Scroll"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_habakkuk_pesher",
+      "title": "哈巴谷书注释卷（死海古卷 1QpHab）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Habakkuk_Commentary"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_copper_scroll",
+      "title": "铜卷（死海古卷 3Q15）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Copper_Scroll"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_nash_papyrus",
+      "title": "纳什纸草（十诫与“以色列啊，你要听”）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Nash_Papyrus"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_papyrus_1",
+      "title": "奥克西林库斯出土的马太福音纸草（P1）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Papyrus_1",
+        "https://www.penn.museum/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_papyrus_45",
+      "title": "切斯特·比替纸草 I（P45，福音书与使徒行传）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Papyrus_45",
+        "https://chesterbeatty.ie/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_papyrus_46",
+      "title": "切斯特·比替纸草 II（P46，保罗书信）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Papyrus_46",
+        "https://chesterbeatty.ie/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_papyrus_66",
+      "title": "博德默纸草 II（P66，约翰福音）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Papyrus_66",
+        "https://www.fondationbodmer.org/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_papyrus_75",
+      "title": "博德默纸草 XIV–XV（P75，路加福音与约翰福音）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Papyrus_75",
+        "https://www.fondationbodmer.org/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_codex_sinaiticus",
+      "title": "西奈抄本：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Codex_Sinaiticus"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_codex_vaticanus",
+      "title": "梵蒂冈抄本：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Codex_Vaticanus",
+        "https://digi.vatlib.it/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_codex_alexandrinus",
+      "title": "亚历山大抄本：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Codex_Alexandrinus",
+        "https://www.bl.uk/collection-items/codex-alexandrinus"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_codex_bezae",
+      "title": "贝撒抄本（希腊文与拉丁文对照，剑桥）：参考条目",
+      "authority": "剑桥数字图书馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://cudl.lib.cam.ac.uk/view/MS-NN-00002-00041",
+        "https://en.wikipedia.org/wiki/Codex_Bezae"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_codex_washingtonianus",
+      "title": "华盛顿抄本（弗利尔福音书）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Codex_Washingtonianus"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_syriac_sinaiticus",
+      "title": "西奈叙利亚文抄本（古叙利亚文福音书）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Syriac_Sinaiticus",
+        "https://www.sinaimonastery.com/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_leningrad_codex",
+      "title": "列宁格勒抄本（希伯来圣经）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Leningrad_Codex"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_rossano_gospels",
+      "title": "罗萨诺福音书（紫色抄本）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Rossano_Gospels",
+        "https://whc.unesco.org/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_codex_amiatinus",
+      "title": "亚米亚提乌斯抄本（拉丁文武加大圣经）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Codex_Amiatinus"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_gutenberg_bible",
+      "title": "古腾堡圣经（四十二行圣经）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_lindisfarne_gospels",
+      "title": "林迪斯法恩福音书：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_book_of_kells",
+      "title": "凯尔经：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Book_of_Kells"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_codex_argenteus",
+      "title": "银色抄本（哥特语福音书）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Codex_Argenteus"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_garima_gospels",
+      "title": "加里马福音书：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Garima_Gospels"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_complutensian_polyglot",
+      "title": "康普鲁顿多语对照圣经：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Complutensian_Polyglot_Bible"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_kjv_1611",
+      "title": "钦定版英语圣经（1611 年首版）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/King_James_Version"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_genizah_torah_fragment",
+      "title": "开罗藏经库的托拉经卷残片：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Cairo_Geniza"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_papyrus_72",
+      "title": "博德默纸草 VII–VIII（P72：犹大书与彼得前后书）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Papyrus_72"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_qumran_scroll_jar",
+      "title": "死海古卷陶罐与罐盖：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/325659",
+        "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_armenian_gospels_1434",
+      "title": "亚美尼亚文四福音书抄本（1434/35 年）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/478665",
+        "https://en.wikipedia.org/wiki/Gospel_Book"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_carolingian_gospel_book",
+      "title": "加洛林福音书抄本（约 825–850 年）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/693765",
+        "https://en.wikipedia.org/wiki/Eusebian_Canons"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_paris_bible_c1250",
+      "title": "13 世纪中叶法国拉丁文《圣经》：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/466297",
+        "https://en.wikipedia.org/wiki/Paris_Bible"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_aleppo_codex",
+      "title": "阿勒颇抄本（希伯来圣经）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Aleppo_Codex"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_constantinople_gospel_book",
+      "title": "君士坦丁堡希腊文福音书抄本（约 11 世纪，附注释）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://clevelandart.org/art/1942.152",
+        "https://en.wikipedia.org/wiki/Byzantine_illuminated_manuscripts"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_armenian_gospels_amida",
+      "title": "阿米达亚美尼亚文福音书（17 世纪初，沃尔特斯）：参考条目",
+      "authority": "沃尔特斯艺术博物馆（经维基共享资源页面）与维基百科（英文）",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Illuminated_Manuscript,_Amida_Gospels,_Walters_Art_Museum,_Ms_W.541,_fol._11r.jpg",
+        "https://en.wikipedia.org/wiki/Gospel_Book"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_samaritan_pentateuch_add1846",
+      "title": "撒玛利亚五经抄本（剑桥，约 1100 年）：参考条目",
+      "authority": "剑桥数字图书馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://cudl.lib.cam.ac.uk/view/MS-ADD-01846",
+        "https://en.wikipedia.org/wiki/Samaritan_Pentateuch"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    },
+    {
+      "id": "src_mc_ethiopian_psalter_page_david",
+      "title": "埃塞俄比亚羊皮书页：大卫弹琴（15 世纪）：参考条目",
+      "authority": "史密森尼国家非洲艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ethiopian_Orthodox_Tewahedo_Church"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "b3fe7657253f56c1b9c2fbe2a8fd4ccf61d0c86254627f5af33e0fedeb8a6873"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+ "book": "1sam",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "扫罗谋杀大卫，约拿单在田野与王前劝止，扫罗起誓不杀，大卫仍侍立面前。大卫再胜非利士人后，扫罗坐屋里再向弹琴的大卫抡枪刺墙。当夜扫罗派人窥探大卫房屋，米甲将大卫从窗户缒下逃生，床上放神像遮盖。大卫逃到拉玛拿约见撒母耳；扫罗三批使者与扫罗自己途经西沽大井到拿约，皆受神灵感动说话。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "基比亚 · 王宫与大卫房屋",
+  "ref": "撒上 19:1"
+ },
+ "time": {
+  "zh": "当夜缒窗逃亡，一昼一夜受感",
+  "ref": "撒上 19:10",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -1.2
+   ],
+   "action": "起初听劝起誓不杀，后在屋里抡枪，终追往拉玛拿约并受感躺卧",
+   "ref": "撒上 19:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      0.9,
+      -0.5
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      4.0,
+      -1.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonathan",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.8
+   ],
+   "action": "提醒大卫藏身，又向扫罗替大卫说好话并带大卫复立王前",
+   "ref": "撒上 19:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "约拿单",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      0.4,
+      -1.0
+     ]
+    },
+    {
+     "from": 7,
+     "at": [
+      -0.4,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_palace",
+   "asset": "person.david_youth_harp_palace",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.5
+   ],
+   "action": "藏身田野后复立王前，再奏琴躲枪于当夜逃走",
+   "ref": "撒上 19:2",
+   "verses": "1-10",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -0.8,
+      -0.1
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      -2.6,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harp",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.3
+   ],
+   "action": "大卫在屋里用手所弹的琴",
+   "ref": "撒上 19:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "saul_spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.2
+   ],
+   "action": "扫罗坐屋里手持的枪，抡起刺入墙内",
+   "ref": "撒上 19:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "david_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -2.5
+   ],
+   "action": "基比亚的大卫房屋，米甲在此设法放走大卫",
+   "ref": "撒上 19:11",
+   "verses": "11-17",
+   "registered": true
+  },
+  {
+   "id": "michal",
+   "asset": "person.michal.princess",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.9
+   ],
+   "action": "催大卫连夜逃命并从窗户缒下，以神像遮被拖延使者",
+   "ref": "撒上 19:11",
+   "verses": "11-17",
+   "registered": true,
+   "label": "米甲"
+  },
+  {
+   "id": "david_escape",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    -0.4
+   ],
+   "action": "从窗户缒下逃脱，逃往拉玛见撒母耳并同住拿约",
+   "ref": "撒上 19:12",
+   "verses": "11-24",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_palace",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      2.7,
+      -1.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saul_messengers",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    -1.2
+   ],
+   "action": "奉派窥探房屋捉拿大卫，后往拿约见先知亦受感说话",
+   "ref": "撒上 19:11",
+   "verses": "11-21",
+   "registered": true,
+   "label": "扫罗使者",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      3.2,
+      -1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naioth_dwelling",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    4.2,
+    -3.4
+   ],
+   "action": "拉玛的拿约先知聚居之处",
+   "ref": "撒上 19:18",
+   "verses": "18-24",
+   "registered": true
+  },
+  {
+   "id": "sechu_well",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    2.1,
+    -2.5
+   ],
+   "action": "扫罗追寻途中经过的西沽大井",
+   "ref": "撒上 19:22",
+   "verses": "22",
+   "registered": true
+  },
+  {
+   "id": "samuel",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -2.1
+   ],
+   "action": "在拉玛接待逃避的大卫，站立监管众先知",
+   "ref": "撒上 19:18",
+   "verses": "18-24",
+   "registered": true,
+   "label": "撒母耳"
+  },
+  {
+   "id": "prophets_band",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    4.8,
+    -2.3
+   ],
+   "action": "在拿约受感说话的一班先知",
+   "ref": "撒上 19:20",
+   "verses": "20-24",
+   "registered": true,
+   "label": "一班先知"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "约拿单劝止 · 大卫复立王前",
+   "focus": [
+    "saul",
+    "jonathan",
+    "david_palace"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-17",
+   "title": "抡枪刺墙 · 米甲缒窗救夫",
+   "focus": [
+    "david_house",
+    "david_palace",
+    "harp",
+    "saul_spear",
+    "michal",
+    "david_escape",
+    "saul_messengers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-24",
+   "title": "逃往拿约 · 扫罗亦受感说话",
+   "focus": [
+    "naioth_dwelling",
+    "sechu_well",
+    "david_escape",
+    "samuel",
+    "prophets_band",
+    "saul_messengers",
+    "saul"
+   ]
+  }
+ ]
+}

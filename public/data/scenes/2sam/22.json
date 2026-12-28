@@ -1,0 +1,42 @@
+{
+ "book": "2sam",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "当耶和华救大卫脱离一切仇敌和扫罗之手的日子，大卫向耶和华念这赞美之诗，称颂神作他的拯救，垂听急难中的呼求，赐极大的救恩与他的受膏者。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "撒下 22:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 22:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.2
+   ],
+   "action": "脱离仇敌与扫罗之手后，向耶和华念这颂赞之诗",
+   "ref": "撒下 22:1",
+   "verses": "1-51",
+   "registered": true,
+   "label": "大卫"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-51",
+   "title": "大卫脱险向耶和华颂赞之诗",
+   "focus": [
+    "david"
+   ]
+  }
+ ]
+}

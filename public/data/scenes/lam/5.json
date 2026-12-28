@@ -1,0 +1,42 @@
+{
+ "book": "lam",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "历数产业归外邦、出钱买水买柴、饥荒燥热、锡安山荒凉野狗行其上之辱，仰望永远坐宝座的主使百姓回转并复新日子。（城破废墟哀歌，安静背景，不具象化诗歌比喻。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷废墟",
+  "ref": "哀 5:1"
+ },
+ "time": {
+  "zh": "耶路撒冷沦陷后",
+  "ref": "哀 5:1",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米在耶路撒冷废墟前作哀歌哭泣祈求",
+   "ref": "哀 5:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "耶利米"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-22",
+   "title": "祈求主记念并复新日子",
+   "focus": [
+    "jeremiah"
+   ]
+  }
+ ]
+}

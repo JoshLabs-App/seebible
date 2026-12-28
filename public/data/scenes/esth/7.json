@@ -1,0 +1,152 @@
+{
+ "book": "esth",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "王带着哈曼赴王后以斯帖第二次筵席，在酒席筵前再问以斯帖所求；以斯帖恳求王将己命与本族赐给她，并指认仇人敌人就是恶人哈曼。王大怒离席往御园去，哈曼伏在以斯帖所靠榻上求救；王归见而更怒，人即蒙了哈曼的脸。伺候王的太监哈波拿禀明哈曼为末底改作了五丈高的木架现今立在哈曼家里，王命把哈曼挂在其上，忿怒这才止息。",
+ "place": {
+  "id": "ke_susa",
+  "zh": "书珊城王宫酒席处",
+  "ref": "斯 7:1-8"
+ },
+ "time": {
+  "zh": "未明示（第二次筵席）",
+  "ref": "斯 7:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "susa_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -2.5
+   ],
+   "action": "王宫酒席之处与相邻御园",
+   "ref": "斯 7:7",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "banquet_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.2
+   ],
+   "action": "王后以斯帖预备的第二次酒席",
+   "ref": "斯 7:2",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "ahasuerus",
+   "asset": "person.ahasuerus.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.6
+   ],
+   "action": "赴筵闻揭露后大怒出往御园，归来见哈曼伏榻遂命挂木架",
+   "ref": "斯 7:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "亚哈随鲁",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -2.8,
+      -0.9
+     ]
+    },
+    {
+     "from": 8,
+     "at": [
+      -0.9,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esther",
+   "asset": "person.esther.queen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.6
+   ],
+   "action": "恳求王救己命与本族，当面指认仇人就是恶人哈曼",
+   "ref": "斯 7:3",
+   "verses": "1-10",
+   "registered": true,
+   "label": "以斯帖"
+  },
+  {
+   "id": "haman",
+   "asset": "person.haman.official",
+   "anchor": "center",
+   "at": [
+    0.1,
+    0.4
+   ],
+   "action": "闻王怒惊惶，伏于以斯帖所靠榻上求命，终被挂在自备木架上",
+   "ref": "斯 7:6",
+   "verses": "1-10",
+   "registered": true,
+   "label": "哈曼",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      0.6,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harbonah",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.1
+   ],
+   "action": "伺候王的太监，禀明哈曼为末底改所作五丈高木架立在哈曼家里",
+   "ref": "斯 7:9",
+   "verses": "9-10",
+   "registered": true,
+   "label": "哈波拿"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "二次筵席揭露恶人哈曼",
+   "focus": [
+    "susa_palace",
+    "banquet_table",
+    "ahasuerus",
+    "esther",
+    "haman"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-10",
+   "title": "王出御园复归命挂木架",
+   "focus": [
+    "susa_palace",
+    "banquet_table",
+    "ahasuerus",
+    "esther",
+    "haman",
+    "harbonah"
+   ]
+  }
+ ]
+}

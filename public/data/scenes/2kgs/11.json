@@ -1,0 +1,431 @@
+{
+  "book": "2kgs",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "亚哈谢的母亲亚他利雅见儿子死了，剿灭王室；约兰王的女儿约示巴将亚哈谢的儿子约阿施偷出来，和乳母藏在卧房里，后来藏在耶和华的殿里六年，亚他利雅篡了国位。第七年耶何耶大召迦利人和护卫兵的众百夫长进殿立约，将王子指给他们看，吩咐安息日进班出班各自守卫王宫、苏珥门、护卫兵院的后门和殿里；祭司把大卫王的枪和盾牌交给百夫长，护卫兵站在坛和殿旁，从殿右直到殿左，祭司领王子出来，给他戴上冠冕，将律法书交给他，膏他作王，众人拍掌说愿王万岁。亚他利雅听见声音进殿，看见王照例站在柱旁、吹号的人侍立，撕裂衣服喊反了，被赶出殿外，从马路到王宫被杀。耶何耶大使王与民立约作耶和华的民，国民拆毁巴力庙，杀了巴力的祭司玛坦；率领百夫长、护卫兵和众民请王从殿下来，由护卫兵的门进入王宫，坐了王位。约阿施登基时年方七岁。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷 · 耶和华的殿 · 王宫",
+    "ref": "王下 11:3"
+  },
+  "time": {
+    "zh": "亚他利雅篡位六年，第七年起",
+    "ref": "王下 11:4",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.7
+      ],
+      "action": "耶和华的殿，约阿施在这里藏了六年",
+      "ref": "王下 11:3",
+      "verses": "3-18",
+      "registered": true
+    },
+    {
+      "id": "athaliah1",
+      "asset": "person.athaliah.queen",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.3
+      ],
+      "action": "见儿子死了，起来剿灭王室，篡了国位",
+      "ref": "王下 11:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "亚他利雅"
+    },
+    {
+      "id": "jehosheba",
+      "asset": "person.jehosheba.prime",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "约兰王的女儿，将约阿施偷出来藏起",
+      "ref": "王下 11:2",
+      "verses": "2-3",
+      "registered": true,
+      "label": "约示巴"
+    },
+    {
+      "id": "joash1",
+      "asset": "person.joash_judah.king",
+      "anchor": "center",
+      "at": [
+        0.9,
+        0.3
+      ],
+      "action": "亚哈谢的儿子，被偷出来藏在耶和华的殿里",
+      "ref": "王下 11:2",
+      "verses": "2-3",
+      "registered": true,
+      "label": "约阿施"
+    },
+    {
+      "id": "nurse",
+      "asset": "person.abram_wife",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.3
+      ],
+      "action": "和约阿施一同藏起来的乳母",
+      "ref": "王下 11:2",
+      "verses": "2-3",
+      "registered": true,
+      "label": "乳母"
+    },
+    {
+      "id": "jehoiada1",
+      "asset": "person.jehoiada.priest",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.1
+      ],
+      "action": "祭司，召百夫长进殿立约，分派守卫",
+      "ref": "王下 11:4",
+      "verses": "4-18",
+      "registered": true,
+      "label": "耶何耶大"
+    },
+    {
+      "id": "centurions",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.4
+      ],
+      "action": "护卫兵的众百夫长，进殿立约（小群示意）",
+      "ref": "王下 11:4",
+      "verses": "4-9",
+      "registered": true,
+      "label": "百夫长",
+      "count": 5,
+      "spread": 0.7
+    },
+    {
+      "id": "joash2",
+      "asset": "person.joash_judah.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.1
+      ],
+      "action": "王子被指给他们看，被戴冠、交律法书、膏立",
+      "ref": "王下 11:4",
+      "verses": "4-18",
+      "registered": true,
+      "label": "约阿施"
+    },
+    {
+      "id": "guards",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.9,
+        0.2
+      ],
+      "action": "手拿兵器四围护卫王的护卫兵（小群示意）",
+      "ref": "王下 11:8",
+      "verses": "8-16",
+      "registered": true,
+      "label": "护卫兵",
+      "count": 15,
+      "spread": 0.9
+    },
+    {
+      "id": "spear",
+      "asset": "prop.spear",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.7
+      ],
+      "action": "耶何耶大交给百夫长的大卫王的枪",
+      "ref": "王下 11:10",
+      "verses": "10",
+      "registered": true
+    },
+    {
+      "id": "shield",
+      "asset": "prop.round_shield",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.7
+      ],
+      "action": "殿里所藏大卫王的盾牌",
+      "ref": "王下 11:10",
+      "verses": "10",
+      "registered": true
+    },
+    {
+      "id": "altar",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.7
+      ],
+      "action": "护卫兵站在坛和殿那里",
+      "ref": "王下 11:11",
+      "verses": "11",
+      "registered": true
+    },
+    {
+      "id": "crown",
+      "asset": "prop.crown_nezer",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.1
+      ],
+      "action": "祭司给王子戴上的冠冕",
+      "ref": "王下 11:12",
+      "verses": "12",
+      "registered": true
+    },
+    {
+      "id": "law",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.4
+      ],
+      "action": "祭司交给王子的律法书",
+      "ref": "王下 11:12",
+      "verses": "12",
+      "registered": true
+    },
+    {
+      "id": "people",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.7
+      ],
+      "action": "拍掌欢呼、欢乐吹号的国中众民（小群示意）",
+      "ref": "王下 11:12",
+      "verses": "12-14",
+      "registered": true,
+      "label": "众民",
+      "count": 15,
+      "spread": 0.9
+    },
+    {
+      "id": "pillar",
+      "asset": "building.jachin_boaz_bronze_pillars",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        -1.2
+      ],
+      "action": "王照例站在柱旁",
+      "ref": "王下 11:14",
+      "verses": "14",
+      "registered": true
+    },
+    {
+      "id": "trumpets",
+      "asset": "prop.silver_trumpets_pair",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.5
+      ],
+      "action": "侍立在王左右吹号的人所吹的号",
+      "ref": "王下 11:14",
+      "verses": "14",
+      "registered": true
+    },
+    {
+      "id": "athaliah2",
+      "asset": "person.athaliah.queen",
+      "anchor": "center",
+      "at": [
+        1.9,
+        0.5
+      ],
+      "action": "听见声音进殿，撕裂衣服喊反了，被赶出班外",
+      "ref": "王下 11:13",
+      "verses": "13-15",
+      "registered": true,
+      "label": "亚他利雅",
+      "enterFrom": "athaliah1"
+    },
+    {
+      "id": "athaliah3",
+      "asset": "person.athaliah.queen",
+      "anchor": "center",
+      "at": [
+        2.3,
+        -0.9
+      ],
+      "action": "从马路上王宫去，便在那里被杀",
+      "ref": "王下 11:16",
+      "verses": "16",
+      "registered": true,
+      "label": "亚他利雅",
+      "enterFrom": "athaliah2"
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -1.7
+      ],
+      "action": "王宫，亚他利雅在这里被杀，王后来由护卫兵的门进来坐了王位",
+      "ref": "王下 11:16",
+      "verses": "16-20",
+      "registered": true
+    },
+    {
+      "id": "baal_temple",
+      "asset": "building.temple_baal",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -1.5
+      ],
+      "action": "国民拆毁的巴力庙",
+      "ref": "王下 11:18",
+      "verses": "18",
+      "registered": true
+    },
+    {
+      "id": "mattan",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -0.5
+      ],
+      "action": "巴力的祭司，被杀在坛前",
+      "ref": "王下 11:18",
+      "verses": "18",
+      "registered": true,
+      "label": "玛坦"
+    },
+    {
+      "id": "jehoiada2",
+      "asset": "person.jehoiada.priest",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "使王和民与耶和华立约，率领请王下殿",
+      "ref": "王下 11:17",
+      "verses": "17-19",
+      "registered": true,
+      "label": "耶何耶大"
+    },
+    {
+      "id": "joash3",
+      "asset": "person.joash_judah.king",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.0
+      ],
+      "action": "由护卫兵的门进入王宫，坐了王位，登基时年方七岁",
+      "ref": "王下 11:19",
+      "verses": "19-21",
+      "registered": true,
+      "label": "约阿施",
+      "enterFrom": "joash2"
+    },
+    {
+      "id": "throne",
+      "asset": "prop.throne_royal",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.7
+      ],
+      "action": "他就坐了王位",
+      "ref": "王下 11:19",
+      "verses": "19-20",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "亚他利雅剿灭王室约阿施被藏",
+      "focus": [
+        "temple",
+        "athaliah1",
+        "jehosheba",
+        "joash1",
+        "nurse"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "4-12",
+      "title": "耶何耶大立约并膏约阿施作王",
+      "focus": [
+        "temple",
+        "jehoiada1",
+        "centurions",
+        "joash2",
+        "guards",
+        "spear",
+        "shield",
+        "altar",
+        "crown",
+        "law",
+        "people"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "13-16",
+      "title": "亚他利雅被赶出殿外杀死",
+      "focus": [
+        "temple",
+        "jehoiada1",
+        "joash2",
+        "guards",
+        "people",
+        "pillar",
+        "trumpets",
+        "athaliah2",
+        "athaliah3",
+        "palace"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "17-21",
+      "title": "立约拆巴力庙王坐王位",
+      "focus": [
+        "temple",
+        "jehoiada1",
+        "joash2",
+        "palace",
+        "baal_temple",
+        "mattan",
+        "jehoiada2",
+        "joash3",
+        "throne"
+      ]
+    }
+  ]
+}

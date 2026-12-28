@@ -1,0 +1,2460 @@
+{
+  "version": 1,
+  "bookId": "ps",
+  "people": {
+    "david": {
+      "zh": "大卫",
+      "figureId": "david"
+    },
+    "solomon": {
+      "zh": "所罗门",
+      "figureId": "solomon"
+    },
+    "moses": {
+      "zh": "摩西",
+      "figureId": "moses"
+    },
+    "asaph": {
+      "zh": "亚萨"
+    },
+    "korah_sons": {
+      "zh": "可拉后裔"
+    },
+    "heman": {
+      "zh": "希幔"
+    },
+    "ethan": {
+      "zh": "以探"
+    },
+    "nathan": {
+      "zh": "拿单",
+      "figureId": "nathan"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "义人与恶人的两条道路",
+        "event": "颂赞不从恶人计谋、昼夜思想耶和华律法的有福之人如溪水旁果树，对比恶人如糠秕被风吹散。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 1:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "受膏君在锡安作王掌权",
+        "event": "述说世上君王臣宰敌挡耶和华并其受膏者，神在天上发笑并立君在锡安圣山，劝君王当以嘴亲子投靠他。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 2:6",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "逃避押沙龙时的祈祷",
+        "event": "大卫逃避儿子押沙龙、众敌加增围攻时呼求耶和华，称神为四围盾牌与荣耀，躺下醒着皆蒙保佑。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "逃避押沙龙途中（约旦河东一带）",
+        "placeRef": "诗 3:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 32.18,
+          "lon": 35.66,
+          "label": "约旦河东逃亡途中",
+          "clearKm": 5
+        },
+        "placeNote": "诗 3 题注记大卫逃避押沙龙时作此诗，行程涉约旦河东玛哈念一带，台口取旷野作示意。"
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "困苦中求应允与安然躺卧",
+        "event": "大卫求显他为义的神在困苦中使他宽广，劝上流人停止虚妄并倚靠神献公义之祭，宣告必安然躺下睡觉。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 4:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "晨间向圣殿祈祷求引领",
+        "event": "大卫早晨向神陈明心意与呼求，叹恶人诡诈必被定罪，立志凭神丰盛慈爱进入居所向圣殿下拜求引领。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 5:7",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "软弱哀哭中求医治与搭救",
+        "event": "大卫在软弱与骨头发战中求神勿在烈怒中惩罚，夜间流泪湿透床榻，深信神必听哀哭使仇敌羞愧退后。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 6:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "因古实之言呼求公义审判",
+        "event": "大卫因便雅悯人古实的话向神唱流离歌求搭救，自白无辜并仰望察验人心的公义之神，决意歌颂至高者。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 7:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "神的名在全地何其美",
+        "event": "大卫仰望诸天月亮星宿，赞美神的名在全地何其美，惊叹神竟顾念微小世人并赐他荣耀尊贵掌管受造物。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 8:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "一心称谢居锡安的公义主",
+        "event": "大卫一心称谢耶和华奇妙作为，赞美居锡安的神按公义坐宝座审判万邦，为受欺压的人作高台不撇弃寻求者。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 9:11",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "求神起来为孤儿贫民伸冤",
+        "event": "诗人问神在患难时为何站在远处，痛陈恶人骄横设网罗欺压无倚无靠之人，恳求神兴起伸手不忘记困苦人。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 10:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "耶和华在圣殿宝座上鉴察",
+        "event": "面对劝他如鸟逃往山去之言，大卫宣告投靠耶和华，因神在圣殿与天上宝座用慧眼察看世人并喜爱公义。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 11:4",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "言语纯净如银炼七次",
+        "event": "大卫哀叹虔诚人断绝、世人嘴唇油滑说谎，深信神必起来搭救困苦人，赞叹耶和华的言语纯净如精银。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 12:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "愁苦哀问后仰望慈爱歌唱",
+        "event": "大卫连问神忘记与掩面要到几时，求神使眼目光明免得仇敌夸胜，终因倚靠神的慈爱与救恩向神歌唱。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 13:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "世人偏离行恶与盼锡安救恩",
+        "event": "大卫叹愚顽人心里说没有神，神从天垂看世人皆偏离正路，唯神在义人世代中作避难所，盼望救恩从锡安而出。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 14:7",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "谁能寄居耶和华的圣山",
+        "event": "大卫问谁能寄居神的帐幕与圣山，答以行为正直、说实话、不谗谤邻舍、守约不取利也不受贿害无辜之人。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 15:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "产业坐落佳美之处",
+        "event": "大卫投靠神宣告好处不在神以外，赞美神量给他的产业佳美，深信神必不将他撇在阴间，面前有满足喜乐。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 16:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "求神如保护瞳人护卫公义",
+        "event": "大卫发出公义祈祷求神侧耳听闻，恳求神保护他如眼中的瞳人、藏在翅膀荫下，深信醒来见神形像必心满意足。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 17:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 50,
+        "title": "脱离仇敌与扫罗之手的凯歌",
+        "event": "大卫脱离一切仇敌和扫罗之手后向神歌唱，称颂神为岩石山寨盾牌，述说神降临拯救并赐大卫王室永远慈爱。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷（脱众敌后，推拟）",
+        "placeRef": "诗 18:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "诗 18 题注记大卫脱离仇敌与扫罗之手时作此诗，未明记地点，暂以大卫王都耶路撒冷示意。"
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "诸天述说荣耀与律法全备",
+        "event": "大卫颂赞诸天穹苍昼夜述说神荣耀，继而赞美耶和华的律法全备苏醒人心，求神使口中言语心里意念蒙悦纳。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 19:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "出战前在锡安为王代求得胜",
+        "event": "大卫写诗为遭难之王代祷，愿神从锡安圣所救助并悦纳燔祭，宣告不靠车马只靠神名竖立旌旗得胜。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 20:2",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "王因耶和华的能力欢喜",
+        "event": "大卫歌颂王因神的能力与救恩欢喜，神赐王长寿与冠冕荣耀，并必打败一切仇敌，会众同声歌颂神大能。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 21:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "极深苦痛呼号至万国归服",
+        "event": "大卫在被离弃、遭恶党环绕扎手扎脚的苦痛中昼夜呼求，深信神垂听拯救，宣告万民与后代都要敬拜称颂神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 22:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "耶和华是我的牧者",
+        "event": "大卫称颂耶和华是他的牧者，领他到青草地与安歇水边，行过死荫幽谷也不怕遭害，且一生住在神殿中。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 23:6",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "荣耀的王进入圣城",
+        "event": "大卫宣告全地与万物皆属耶和华，唯有手洁心清的人能登神圣山，并呼唤城门举起迎接万军之耶和华荣耀之王。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 24:3",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "仰望神指示道路与赦免罪过",
+        "event": "大卫向神仰望，求神勿记幼年罪愆，指示谦卑人当走的道路，搭救脱离患难并祈求神救赎以色列脱离一切愁苦。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 25:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "手洁心清绕祭坛称谢",
+        "event": "大卫求神察看并伸冤，表明不与恶人同坐，洗手表明无辜而环绕神的祭坛，喜爱神殿宇并在众会中称颂神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 26:6",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "一生一世住在耶和华殿中",
+        "event": "大卫宣告神是他的亮光与拯救，虽有军兵安营也不惧怕，唯求一生住在神殿中瞻仰荣美，劝勉等候神壮胆。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 27:4",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "28": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "向至圣所举手呼求并蒙救护",
+        "event": "大卫向至圣所举手呼求神莫向他缄默，随后称颂神已听恳求作他的盾牌，并求神永远牧养扶持自己的产业。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 28:2",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "29": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "耶和华大水之上发声显荣",
+        "event": "大卫呼召神的众子将荣耀能力归给耶和华，描绘神的声音震动大水、震碎利巴嫩香柏树，终赐力量与平安给百姓。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 29:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "30": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "献殿时感恩医治与哀哭变跳舞",
+        "event": "大卫在献殿之时尊崇提拔他的神，感恩神医治垂死之人、怒气不过转眼、慈爱却是一生，使麻衣脱去转为喜乐。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷献殿处",
+        "placeRef": "诗 30:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true
+      }
+    ],
+    "31": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "将灵魂交在信实神手里",
+        "event": "大卫在四围惊吓与谗谤中投靠神，将灵魂交在救赎他的神手里，赞叹神给敬畏者的恩惠并劝圣民坚固心志。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 31:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "32": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "罪得赦免遮盖之人的福气",
+        "event": "大卫唱训诲诗颂赞罪过得赦免之福，追述闭口不认罪时骨头枯干，一认罪即蒙赦免，劝义人勿如无知骡马须受教导。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 32:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "33": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "义人弹琴唱新歌赞创造与护理",
+        "event": "诗人呼召义人用琴瑟唱新歌赞美耶和华，因神以言语创造诸天与众星，看顾世人筹算归虚，唯独以神为祖国的民有福。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 33:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "34": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "在亚比米勒前装疯脱险后的赞美",
+        "event": "大卫在亚比米勒面前装疯被赶出后作诗，呼召谦卑人同来称颂神，见证敬畏神者必尝主恩滋味且神救赎仆人灵魂。",
+        "placeId": "ke_gath",
+        "placeLabel": "非利士迦特（亚比米勒前）",
+        "placeRef": "诗 34:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 31.7,
+          "lon": 34.84,
+          "label": "非利士迦特外",
+          "clearKm": 4
+        },
+        "placeNote": "诗 34 题注记大卫在亚比米勒（迦特王亚吉）面前装疯被赶出去后作此诗，台口取迦特城外示意。"
+      }
+    ],
+    "35": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "遭无故恨恶时求神伸冤争战",
+        "event": "大卫恳求神拿盾牌起立与无故攻打他、以恶报善的仇敌相争，盼神伸冤使其嘴闭塞，立志终日论说神的公义。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 35:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "36": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "颂赞神慈爱及生命之泉源",
+        "event": "大卫对比恶人眼中不怕神的诡诈，仰望神上及诸天的慈爱与深渊般的公义，宣告在神生命泉源与光中必得见光。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 36:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "37": [
+      {
+        "from": 1,
+        "to": 40,
+        "title": "莫为恶人怀不平当默然倚靠",
+        "event": "大卫劝勉不可因作恶者兴旺而心怀不平，教导当倚靠神、以他为乐、默然等候，因恶人如草快枯、谦卑人必承受地土。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 37:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "38": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "病痛与亲友远离中认罪求救",
+        "event": "大卫在肉体溃烂、良朋密友远离、仇敌设网罗之苦中记念神恩，承认自身罪孽与愚昧，哀求拯救他的主快快帮助。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 38:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "39": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "感叹人生如烟云专心仰望神",
+        "event": "大卫勒口默然忍受愁苦，终开口求神使他晓得自己寿数几何、人不过如影幻化，呼求神勿掩面听他眼泪并复原力量。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 39:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "40": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "从祸坑淤泥被拉起唱新歌",
+        "event": "大卫见证耐性等候神后被从淤泥拉起立在磐石上，宣告神喜悦人遵行旨意胜于祭物，虽困苦穷乏仍求神勿耽延。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 40:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "41": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "眷顾贫穷者遭病与背叛求扶起",
+        "event": "大卫颂赞眷顾贫穷人之福，述说病重时仇敌与知己用脚踢他盼他死去，恳求神怜恤扶起使他永远站在神面前。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 41:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "42": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "如鹿切慕溪水般渴想神",
+        "event": "可拉后裔在约旦地与黑门岭、米萨山一带发声，切慕神如鹿切慕溪水，追忆昔日随众进神殿欢呼，屡次自我勉励仰望神。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "约旦河东至黑门山一带",
+        "placeRef": "诗 42:6",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 32.22,
+          "lon": 35.63,
+          "label": "约旦河地山野",
+          "clearKm": 5
+        },
+        "placeNote": "诗 42:6 记从约旦地、从黑门岭、从米萨山记念神，台口取约旦河东山野示意。"
+      }
+    ],
+    "43": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "求亮光引导回圣山祭坛",
+        "event": "诗人求神向不虔诚的国为他伸冤，发出亮光和真实引导他重返神的圣山与祭坛，要弹琴称赞他脸上的帮助与神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 43:3",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "44": [
+      {
+        "from": 1,
+        "to": 26,
+        "title": "追忆列祖得胜哀诉今遭抛弃",
+        "event": "可拉后裔追述神古时赶出外邦栽培列祖，痛诉如今虽未背约却如将宰羊群分散列邦受笑谈，恳求神醒起凭慈爱救赎。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 44:1",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "45": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "王室婚礼的爱慕赞歌",
+        "event": "可拉后裔为王献上爱慕之歌，称赞王佩刀威荣与公义宝座，劝王后忘记本族父家专心仰慕王，并祝王名被万代记念。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 45:1",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "46": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "神是患难中随时的避难所",
+        "event": "可拉后裔赞美神是避难所与随时的帮助，地虽摇动圣城中有河使人欢喜，宣告神必止息刀兵万国要休息认他为神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 46:4",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "47": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "万民拍掌颂赞治理全地大君王",
+        "event": "可拉后裔呼召万民拍掌欢呼，因神是可畏的至高大君王，在喊声角声中上升坐圣宝座，连列邦君王也归作亚伯拉罕神的民。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 47:1",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "48": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "围绕锡安圣城数点城楼坚固",
+        "event": "可拉后裔歌颂锡安山大君王的城华美坚固，述说列王见城惊奇奔逃，劝人绕行锡安数点城楼与宫殿以传述给后代。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 48:2",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "49": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "劝世人勿倚仗财富当醒悟",
+        "event": "可拉后裔呼召万民无论富足贫穷都当侧耳听智慧言，指出人不能用钱财赎命免死，唯神必救赎灵魂脱离阴间权柄。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 49:1",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "50": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "神从锡安召集审判辨明真祭",
+        "event": "亚萨诗描绘大能神从锡安发光召聚圣民，申明万物皆属神不缺牛羊祭物，斥责恶人嘴述律例却行盗窃，唯感恩祭荣耀神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 50:2",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "51": [
+      {
+        "from": 1,
+        "to": 19,
+        "title": "拿单规劝后大卫的痛悔祈祷",
+        "event": "大卫与拔示巴同室后拿单来见，大卫痛悔求神涂抹过犯洗净罪孽、重造清洁的心，宣告忧伤痛悔的心神必不轻看。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "诗 51:1",
+        "cast": [
+          "david",
+          "nathan"
+        ],
+        "quiet": true
+      }
+    ],
+    "52": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "多益告密后大卫斥恶人夸耀",
+        "event": "以东人多益向扫罗告发大卫到亚希米勒家后，大卫斥责恶人舌头如剃头刀必被神拔除，自己却如青橄榄树倚靠神慈爱。",
+        "placeId": "ke_adullam",
+        "placeLabel": "犹大逃亡地一带（推拟）",
+        "placeRef": "诗 52:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 31.64,
+          "lon": 35.01,
+          "label": "犹大逃亡旷野",
+          "clearKm": 5
+        },
+        "placeNote": "诗 52 题注记以东人多益告密时大卫作此诗，当时正逃亡犹大山地，台口取亚杜兰一带示意。"
+      }
+    ],
+    "53": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "愚顽人心说无神与盼锡安救恩",
+        "event": "大卫重申愚顽人心里说没有神、世人皆败坏吞吃百姓，神必惊散安营攻击圣民者，切望以色列救恩从锡安而出。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 53:6",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "54": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "西弗人报信时大卫求神搭救",
+        "event": "西弗人向扫罗报大卫藏身处时，大卫求神凭大能救他脱离陌生强暴人的手，深信神必扶持他命并要甘心献祭称谢。",
+        "placeId": "sam_ziph",
+        "placeLabel": "西弗旷野",
+        "placeRef": "诗 54:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 31.468,
+          "lon": 35.131,
+          "label": "西弗旷野",
+          "clearKm": 5
+        },
+        "placeNote": "诗 54 题注记西弗人向扫罗报信大卫在那里藏身时作此诗，台口取西弗旷野示意。"
+      }
+    ],
+    "55": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "遭挚友背叛盼如鸽飞往旷野",
+        "event": "大卫因密友倒戈背约心中惊惶，盼有鸽子翅膀飞往旷野安息，随即定意早晚午向神呼求并劝人把重担卸给耶和华。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 55:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "56": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "在迦特被非利士人拿住时祈祷",
+        "event": "非利士人在迦特拿住大卫时，大卫在终日受欺压中倚靠神的话不惧怕血肉之人，求神记数他的流离与眼泪。",
+        "placeId": "ke_gath",
+        "placeLabel": "非利士迦特",
+        "placeRef": "诗 56:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "stage": {
+          "lat": 31.7,
+          "lon": 34.847,
+          "label": "非利士迦特",
+          "clearKm": 4
+        },
+        "approx": true,
+        "placeNote": "诗 56 题注记非利士人在迦特拿住大卫时作此诗，台口取迦特一带示意。"
+      }
+    ],
+    "57": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "藏身山洞逃避扫罗的信靠之歌",
+        "event": "大卫逃避扫罗藏身洞中，求投靠在神翅膀荫下直至灾害过去，虽处狮子与坑网之中仍心坚定要弹琴唤醒黎明赞美神。",
+        "placeId": "ke_adullam",
+        "placeLabel": "亚杜兰洞或隐基底洞",
+        "placeRef": "诗 57:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 31.64,
+          "lon": 35.002,
+          "label": "山洞避难处",
+          "clearKm": 5
+        },
+        "placeNote": "诗 57 题注记大卫逃避扫罗藏在洞里（传统指亚杜兰洞或隐基底洞），台口取亚杜兰洞一带示意。",
+        "scene": [
+          {
+            "kind": "cave",
+            "ref": "诗 57:1"
+          }
+        ]
+      }
+    ],
+    "58": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "斥责不公审判官求神伸张公义",
+        "event": "大卫质问掌权者是否按公义审判，揭露其心中强暴如毒蛇塞耳不听，求神折断少壮狮子牙使世人晓得神果施行判断。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 58:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "59": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "扫罗派人窥探房屋时求神作高台",
+        "event": "扫罗打发人窥探大卫房屋要杀他时，大卫求神救他脱离如恶犬绕城窥伺的强暴人，早晨仍要高歌称颂神作他的高台。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "基比亚",
+        "placeRef": "诗 59:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "stage": {
+          "lat": 31.823,
+          "lon": 35.231,
+          "label": "基比亚大卫家",
+          "clearKm": 3
+        },
+        "approx": true,
+        "placeNote": "诗 59 题注记扫罗打发人窥探大卫房屋要杀他时作此诗，台口取基比亚一带示意。",
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "诗 59:1"
+          }
+        ]
+      }
+    ],
+    "60": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "亚兰与盐谷战事中之复兴祷告",
+        "event": "大卫与亚兰争战、约押在盐谷击杀以东时，大卫哀求神医好国家裂口并竖立旌旗，宣告人的帮助枉然唯靠神得胜。",
+        "placeId": "ke_dan",
+        "placeLabel": "亚兰战地一带（推拟）",
+        "placeRef": "诗 60:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 33.48,
+          "lon": 36.25,
+          "label": "亚兰战地",
+          "clearKm": 5
+        },
+        "placeNote": "诗 60 题注记大卫与亚兰争战、约押在盐谷击杀以东时作此诗，台口取亚兰南境旷野示意。"
+      }
+    ],
+    "61": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "从地极求告并求领上更高磐石",
+        "event": "大卫心里发昏时从地极向神呼求，求领他到更高的磐石、藏在翅膀荫下，祈求延年益寿天天还愿赞美神名。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 61:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "62": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "默默等候神唯他是磐石高台",
+        "event": "大卫述说心灵默默无声专等候神，劝百姓不可倚仗欺压抢夺与增多财宝，唯当倾心吐意归荣耀于兼备大能与慈爱的神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 62:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "63": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "犹大旷野干旱之地切慕神",
+        "event": "大卫在犹大旷野干旱无水之地切切渴想神，如昔日在圣所瞻仰神荣耀，夜间在床上记念神慈爱比生命更好并喜乐欢呼。",
+        "placeId": "ke_engedi",
+        "placeLabel": "犹大旷野（隐基底一带）",
+        "placeRef": "诗 63:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 31.46,
+          "lon": 35.38,
+          "label": "犹大旷野",
+          "clearKm": 5
+        },
+        "placeNote": "诗 63 题注记大卫在犹大旷野时作此诗，台口取隐基底西侧犹大旷野示意。"
+      }
+    ],
+    "64": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "求神保护脱离恶人暗箭诡谋",
+        "event": "大卫在哀叹中求神隐藏他脱离暗设网罗、以舌头如利剑射箭的奸恶人，宣告神必用箭射伤恶人使义人因神欢喜。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 64:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "65": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "锡安赞美神丰年浇灌大地",
+        "event": "大卫在锡安向听祷告的主还愿称谢，赞美神平静海浪与万民喧哗、降下春雨滋润田地，使草场羊群与山谷五谷欢呼。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 65:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "66": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "全地欢呼述说神熬炼与搭救",
+        "event": "诗人呼召全地欢呼记念神分开红海与约旦河的奇事，见证神曾如炼银熬炼并领他们经火经水到达丰富之地，听其祷告。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 66:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "67": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "求神光照赐福使万国敬畏",
+        "event": "诗人祈愿神怜悯赐福并以脸光照百姓，使地上万国得知神道路与救恩而快乐欢呼，地出丰盛土产令四极敬畏。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 67:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "68": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "迎神上圣山得胜的宏伟赞歌",
+        "event": "大卫赞美神兴起驱散仇敌、看顾孤儿寡妇，追述西奈山震动与众圣民排列进圣所的凯旋行列，呼召列国归荣与以色列的神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 68:24",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "69": [
+      {
+        "from": 1,
+        "to": 36,
+        "title": "众水漫身辱骂中仍盼救锡安",
+        "event": "大卫在深淤泥与众水淹没、遭无故恨恶与辱骂吃苦胆喝醋之痛中呼求神拯救，深信神必听穷乏人并拯救锡安建造犹大城邑。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 69:35",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "70": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "急难中恳求神速速搭救",
+        "event": "大卫紧急祈求神快快搭救，愿寻索他命与嘲笑他的人退后受辱，求神使一切寻求他的人欢喜并速速帮助困苦穷乏的自己。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 70:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "71": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "年老发白时求神不离弃扶持",
+        "event": "年迈诗人在愁苦与仇敌围困中回顾自母腹出胎即蒙神扶持，祈求年老发白时神仍不撇弃，好继续向后代传说神公义大能。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 71:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "72": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "为王与公义国度兴盛祈祷",
+        "event": "所罗门为王求神赐判断权柄与公义，愿王按公平牧养困苦人，使疆域远达海与大河、诸王进贡万国称他有福，末附大卫祷结。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 72:1",
+        "cast": [
+          "solomon"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "73": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "进神圣所后明白恶人结局",
+        "event": "亚萨坦言见恶人平安狂傲时脚险些滑跌，直到进神圣所才明白恶人终如梦惊醒被灭，遂立志除神以外在天地间别无爱慕。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 73:17",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "74": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "哀叹圣所被毁求神记念古约",
+        "event": "亚萨痛哭仇敌拿斧锤毁坏圣所雕工并烧毁居所、先知也不再见，求创造昼夜四季的古时君王记念立约而起来伸冤。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 74:2",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "75": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "宣示唯有神能高举与施行审判",
+        "event": "亚萨称谢名相近的神，传达神必按定时正直审判的宣告，警示骄傲人勿举角狂语，因高举非从东西南而来唯神断恶兴义。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 75:1",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "76": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "神在撒冷与锡安折断兵器",
+        "event": "亚萨赞美神在犹大与以色列显名为大，在撒冷立帐幕、锡安立居所，曾在雅各神发怒时折断弓箭刀兵使大地静默畏惧。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 76:2",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "77": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "患难夜思念古时红海大能奇迹",
+        "event": "亚萨在患难之夜哀声呼求疑神是否永远丢弃，转而思想神古时行奇事、借摩西与亚伦的手领百姓如羊群穿过深水之道。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 77:1",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "78": [
+      {
+        "from": 1,
+        "to": 72,
+        "title": "述说神在旷野至拣选大卫之史",
+        "event": "亚萨以训诲诗向后代重述出埃及分红海、降吗哪磐石出水及百姓多次试探背约之史，记叙神弃示罗而拣选锡安与大卫牧养。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 78:68",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "79": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "哀悼圣殿被污耶路撒冷成荒堆",
+        "event": "亚萨哭诉外邦人进入产业污秽圣殿、使耶路撒冷变成荒堆并流圣民之血，恳求神赦免先祖与己罪并向轻蔑列邦显明伸冤。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 79:1",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "80": [
+      {
+        "from": 1,
+        "to": 19,
+        "title": "求大牧者复兴所栽葡萄树",
+        "event": "亚萨祈求领约瑟如羊群的牧者坐基路伯上发光拯救，比喻以色列如神从埃及迁出的葡萄树今遭野猪践踏，恳求主转回看顾。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 80:1",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "81": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "月朔吹角重温出埃及训诫",
+        "event": "亚萨呼召在月朔与月望吹角弹琴守节，传讲神救以色列脱离埃及重担与苦轭的恩典，叹惋百姓若肯听从早获精麦蜂蜜饱足。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 81:1",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "82": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "神在诸审判者会中斥偏徇",
+        "event": "亚萨记述神站在有权力者的会中行审判，严责徇恶人情面、不顾孤儿困苦人之辈虽称为神子仍必像凡人一样死去仆倒。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 82:1",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "83": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "求神溃散同谋剪灭以色列的联军",
+        "event": "亚萨呼求神勿静默，揭发以东、摩押、亚扪、非利士等十族同盟欲灭以色列名号，求神使他们如基顺河边的西西拉与米甸人败亡。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 83:1",
+        "cast": [
+          "asaph"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "84": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "渴想万军之耶和华殿宇院宇",
+        "event": "可拉后裔渴慕神居所的院宇，羡慕麻雀燕子可在祭坛旁安窝，赞美流泪谷中力上加力奔向锡安的朝圣者及看门胜过住恶人帐棚。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 84:1",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "85": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "被掳归回祈盼慈爱与公义相亲",
+        "event": "可拉后裔感恩神已施恩救回被掳的雅各，再祈求神彻底止息怒气、复兴百姓，使慈爱和诚实彼此相遇、公义和平安彼此相亲。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 85:1",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "86": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "大卫困苦中专一敬拜独一主",
+        "event": "大卫自称困苦穷乏，祈求神保佑倾听并指示真理之路使他专一敬畏，宣告除主以外别无真神、万民必来敬拜，求赐恩待凭据。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 86:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "87": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "锡安圣山被列作万民出生之城",
+        "event": "可拉后裔歌颂神所立根基在锡安圣山，宣告连拉哈伯、巴比伦、非利士、推罗与古实人都要点出必生在锡安，泉源都在神里面。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 87:1",
+        "cast": [
+          "korah_sons"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "88": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "绝境深坑中昼夜呼吁的哀歌",
+        "event": "可拉后裔希幔自幼受苦几近垂死、宛如陷于深坑黑暗且良朋密友尽被隔绝，仍昼夜向拯救他的神呼吁不息，未附亮色结语。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 88:1",
+        "cast": [
+          "korah_sons",
+          "heman"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "89": [
+      {
+        "from": 1,
+        "to": 52,
+        "title": "颂神向大卫立约哀今王位蒙羞",
+        "event": "以探先歌颂神借智慧造天地、海浪与黑门他泊山并重申向大卫永远立约，继而哀问为何神竟推倒受膏者的冠冕，求记念所受羞辱。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 89:1",
+        "cast": [
+          "ethan"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "90": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "摩西祈祷求数算短暂年日",
+        "event": "神人摩西称颂神从亘古到永远作世代居所，感叹人一世如草发旺晚间枯干不过七八十岁，求教导数算自己日子得着智慧心。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 90:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "91": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "住在至高者隐密处的平安应许",
+        "event": "诗人见证住在至高者隐密处必免受捕鸟人网罗、黑夜瘟疫与白天飞箭，因神吩咐使者用手托住不碰石头，赐他足享长寿与救恩。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 91:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "92": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "安息日弹琴赞美义人如棕树发旺",
+        "event": "安息日诗歌早晚称谢神极大工作与深奥心思，指出恶人茂盛如草终必灭亡，义人却栽于耶和华殿中如棕树与香柏树年老仍结果。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 92:13",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "93": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "耶和华以威严作王宝座亘古立定",
+        "event": "诗人宣告耶和华作王以能力束腰使世界坚定不动摇，宝座胜过诸水澎湃大浪的响声，赞叹神法度最的确、殿宇永称为圣。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 93:5",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "94": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "呼求伸冤之神审判强横骄傲人",
+        "event": "诗人呼求伸冤的神挺身惩罚凌辱寡妇孤儿与寄居者的恶人，问造耳造眼的主岂不察听看见，深信神必使受管教的义人得享平安。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 94:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "95": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "欢呼跪拜造主警戒勿如旷野硬心",
+        "event": "诗人召人向拯救磐石歌唱跪拜，因神手握深处与高峰又造沧海陆地，末尾发出严肃警戒莫如在米利巴与玛撒旷野硬心试探神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 95:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "96": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "向万民唱新歌传扬神来审判",
+        "event": "诗人呼召全地向耶和华唱新歌，宣称外邦诸神皆属虚无唯耶和华创造诸天，劝人带供物进院宇敬拜，田野树林皆因主来审判欢呼。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 96:8",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "97": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "密云烈火显王权锡安与犹大欢喜",
+        "event": "诗人宣告耶和华作王，烈火与闪电光照世界诸山消化如蜡，雕偶像者尽蒙羞愧，锡安与犹大城邑欢喜，义人领受亮光喜乐。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 97:8",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "98": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "列邦前显公义大水山岭同欢呼",
+        "event": "诗人呼召唱新歌赞美神右手行奇妙救恩并在列邦显出公义，呼吁弹琴吹号与沧海大水诸山拍掌欢呼，迎接他按公义审判全地。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 98:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "99": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "坐二基路伯上的圣洁大君王",
+        "event": "诗人宣告耶和华在锡安为大坐二基路伯上，尊崇其可畏圣名，追忆摩西、亚伦、撒母耳求告蒙应允之史，劝人在圣山下拜。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 99:2",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "100": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "普天下欢呼称谢进入他的门",
+        "event": "称谢诗呼召普天下向耶和华欢呼乐意事奉，宣告我们是他造也是他草场的羊，当称谢进入他的门与院，因他慈爱信实直到万代。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 100:4",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "101": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "大卫立志存完全心治理家国",
+        "event": "大卫歌唱神的慈爱公平，立志在自己家中行完全道、眼不看邪僻事、不许说谎与谗谤人同住，每日早晨从圣城剪除一切恶人。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 101:8",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "102": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "困苦发昏中盼主兴起建造锡安",
+        "event": "困苦人在年日如烟云、形单影只如旷野鹈鹕之苦中哀求神侧耳，确信至高者垂念尘土石头必起来怜恤建造锡安，天地虽灭主不变。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 102:13",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "103": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "我的心哪不可忘记他一切恩惠",
+        "event": "大卫劝勉自己从内心称颂神赦罪、医治、救命脱离死亡、以仁爱冠冕加冕之恩，赞叹神如父怜恤知人本体不过尘土，统管万有。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 103:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "104": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "默想神铺张穹苍养育万物之奇工",
+        "event": "诗人赞美神披亮光、以云彩为车辇、奠立大地界限并使水泉流过山谷滋润走兽飞鸟，利巴嫩香柏树与海中大小活物与鳄鱼皆仰望神按时赐食。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 104:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "105": [
+      {
+        "from": 1,
+        "to": 45,
+        "title": "追述神守亚伯拉罕约领民出埃及",
+        "event": "诗人称谢传扬神记念亚伯拉罕之约，重述饥荒差约瑟先行、埃及降十灾与击杀头生，夜间火柱白昼云柱带领选民欢呼出离。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 105:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "106": [
+      {
+        "from": 1,
+        "to": 48,
+        "title": "认祖宗旷野悖逆赞神屡次施怜悯",
+        "event": "诗人认以色列自红海至旷野忘恩、拜何烈山牛犊、随从可拉党与巴力毗珥流无辜人血之罪，感恩神屡念己约在掳掠地仍动怜悯。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 106:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "107": [
+      {
+        "from": 1,
+        "to": 43,
+        "title": "四大获救群体当以感谢献祭",
+        "event": "诗人呼召蒙赎民称谢神：分别述说旷野迷路、囚牢铁链、愚妄病痛与大海狂风四类绝境呼求蒙救者，劝智慧人留心思想主慈爱。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 107:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "108": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "极早醒起歌颂并靠神胜邻邦",
+        "event": "大卫心坚定极早醒起用琴瑟歌颂神慈爱大过诸天，引述神宣示示剑、疏割谷、基列与犹大皆属己，宣告唯靠神能踩踏仇敌。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 108:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "109": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "遭诡诈恶人控告求神为穷乏伸冤",
+        "event": "大卫遭恶人撒谎怨恨以恶报善围攻，祈求公义审判临到不顾怜悯逼迫穷乏之敌，自己却在众人中间极力称谢站在穷乏人右边的神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 109:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "110": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "按麦基洗德等次作王与祭司",
+        "event": "大卫记叙耶和华对我主说坐在右边等仇敌作脚凳，从锡安伸出能力杖、圣民甘心献身如清晨甘露，并起誓立他永远作麦基洗德等次祭司。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 110:2",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "111": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "在正直人大会中考察神大作为",
+        "event": "诗人立志在正直人大会与公会中称谢耶和华，考察他创造与守约赐外邦地为业的作为，总结敬畏耶和华是智慧的开端。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 111:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "112": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "敬畏神喜爱他命令者蒙福不动摇",
+        "event": "诗人赞美敬畏神、甚喜爱他命令之人的福气：后裔强盛、家道丰富、黑暗中有亮光、施舍周济穷人永不动摇，恶人见必恼恨消化。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 112:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "113": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "坐高处谦卑眷顾灰尘中贫寒人",
+        "event": "诗人呼召神仆从日出到日落之地赞美主名，赞叹坐在至高之处却谦卑观看天地、从灰尘抬举贫寒人与使不育妇人作多子乐母的神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 113:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "114": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "出埃及过红海与约旦河的震动歌",
+        "event": "诗人重温以色列离开埃及、犹大为主圣所时，沧海奔逃、约旦河倒流、大小山踊跃如羊群的敬畏景象，称颂使坚石变泉源的神。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 114:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "115": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "唯独耶和华是活神非金银偶像",
+        "event": "诗人祈愿荣耀归神慈爱诚实名下，对比外邦金银所造无声无息的偶像与天上随己意行事的活神，劝以色列与亚伦家倚靠他得帮助。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 115:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "116": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "死亡绳索脱险后在殿院还愿",
+        "event": "诗人爱耶和华因他垂听恳求救命脱离死亡绳索与眼泪，自问拿什么报答厚恩唯有举救恩杯称扬主名，要在耶路撒冷殿院众民前还愿。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 116:18",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "117": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "万国万民同声赞美慈爱诚实主",
+        "event": "全书最短赞美诗呼召万国万民都当赞美颂赞耶和华，因他向人所施慈爱极大且诚实存到永远。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 117:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "118": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "进入义门称谢房角石的得胜赞歌",
+        "event": "诗人邀以色列、亚伦家与敬畏者同声称谢神慈爱永存，见证急难呼求蒙应允安置宽阔之处，匠人所弃石头成房角头块石头。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 118:26",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "119": [
+      {
+        "from": 1,
+        "to": 176,
+        "title": "按二十二字母爱慕律法之长诗",
+        "event": "全篇分二十二段一百七十六节循字母歌颂神律法典章言语之全备，述说患难与黑夜中仍昼夜思想神的话作脚前灯路光，末自比亡羊求寻。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 119:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "120": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "急难中厌倦寄居争战之地的祈祷",
+        "event": "上行之诗首篇，朝圣者在急难中求神救他脱离说谎嘴唇与诡诈舌头，感叹久居米设与基达帐棚之中，自己愿和睦人却要争战。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷朝圣路",
+        "placeRef": "诗 120:1",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "121": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "向山举目确信造天地主永不打盹",
+        "event": "上行之诗第二篇，朝圣者向山举目问帮助从何而来，宣告保护以色列的造天地之主不打盹不睡觉，白日夜里并出入永远护庇。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷朝圣路",
+        "placeRef": "诗 121:1",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "122": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "踏进耶路撒冷门内为圣城求平安",
+        "event": "大卫上行之诗，听见人邀往耶和华殿去就欢喜，双脚已站在联络整齐的耶路撒冷门内，恳求神为殿与弟兄同伴赐平安与福气。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城门与圣殿",
+        "placeRef": "诗 122:2",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "123": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "如仆婢举目仰望主人的怜悯",
+        "event": "上行之诗中朝圣者向天上宝座举目，比喻如仆人望主人手、使女望主母手般仰望神怜悯，求救脱离安逸与骄傲人极度的藐视。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷朝圣路",
+        "placeRef": "诗 123:1",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "124": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "若非耶和华帮助早已灭没",
+        "event": "大卫上行之诗追述若非耶和华在人攻击时帮助，百姓早被怒火吞吃与狂水淹没，如今如雀鸟脱离捕鸟人网罗得以逃脱。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷朝圣路",
+        "placeRef": "诗 124:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "125": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "如众山围绕耶路撒冷永不动摇",
+        "event": "上行之诗喻倚靠神的人如锡安山永不动摇，众山如何围绕耶路撒冷神也照样护卫百姓，祈求恶人之杖不常落义人分上，愿平安归以色列。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "锡安与耶路撒冷",
+        "placeRef": "诗 125:2",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "126": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "被掳归回如作梦与流泪撒种盼望",
+        "event": "上行之诗回忆神将人带回锡安时欣喜如作梦，列邦也赞叹神行大事，再祈求使余民归回如南地河水复流，流泪撒种必欢呼收割。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "锡安（推拟）",
+        "placeRef": "诗 126:1",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "127": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "若非耶和华建造与看守尽都枉然",
+        "event": "所罗门上行之诗教导若非神建造房屋与看守城池劳力尽都枉然，唯神所亲爱者得安然睡觉，儿女是神赐产业与赏赐使城门口不羞愧。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷（推拟）",
+        "placeRef": "诗 127:1",
+        "cast": [
+          "solomon"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "128": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "敬畏神行他道者全家如橄榄繁茂",
+        "event": "上行之诗祝福敬畏神遵行其道的人必享劳碌成果，妻子如多结果子葡萄树、儿女如橄榄栽子围坐桌旁，愿从锡安蒙福看见耶路撒冷兴旺。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "锡安与耶路撒冷",
+        "placeRef": "诗 128:5",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "129": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "屡遭欺凌背上犁沟甚长却未胜过",
+        "event": "上行之诗追念自幼年屡遭敌人苦害如同在背上扶犁而耕，赞美公义的神砍断恶人绳索，咒诅恨恶锡安者如房顶草未长成即枯干。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "锡安（推拟）",
+        "placeRef": "诗 129:5",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "130": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "从深处向主求告并等候主话",
+        "event": "上行之诗中诗人在深处呼求神若究察罪孽谁能站住，因神有赦免之恩就愈加敬畏，如守夜的等候天亮般专心仰望神必救赎以色列。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷朝圣路",
+        "placeRef": "诗 130:1",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "131": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "心平稳安静如断奶孩子在母怀",
+        "event": "大卫上行之诗自白心不狂傲、眼不高大、不行重大测不透之事，乃平稳安静如断奶孩子在母亲怀中，劝勉以色列仰望神直到永远。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷朝圣路",
+        "placeRef": "诗 131:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "132": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "记念大卫苦难誓为约柜找居所",
+        "event": "上行之诗求神记念大卫立誓不安睡直至在以法他与雅林寻得神居所的苦心，并复述神拣选锡安为永居所、永不收回向大卫所起之誓。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "锡安圣所",
+        "placeRef": "诗 132:13",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "133": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "弟兄和睦同居如黑门甘露降锡安",
+        "event": "大卫上行之诗赞美弟兄和睦同居之善美，比喻贵重膏油流过亚伦胡须衣襟，又如黑门山甘露降在锡安山带来神所命定永远生命的福。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "锡安山（推拟）",
+        "placeRef": "诗 133:3",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "134": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "夜间站耶和华殿中的守夜祝福歌",
+        "event": "上行之诗末篇呼召夜间站在耶和华殿中伺候的仆人向圣所举手称颂主，并从锡安向朝圣会众发出造天地之神的祝福。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷圣殿",
+        "placeRef": "诗 134:1",
+        "cast": [],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "上行之诗，赴耶路撒冷朝圣用诗"
+      }
+    ],
+    "135": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "在殿院赞美拣选以色列的主",
+        "event": "呼召站殿院中的仆人赞美耶和华拣选以色列为产业，述说神发风闪电击杀埃及头生与西宏、噩并夺迦南地，嘲讽列国哑巴偶像。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 135:21",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "136": [
+      {
+        "from": 1,
+        "to": 26,
+        "title": "二十六叠句赞颂慈爱永远长存",
+        "event": "每节以他的慈爱永远长存为叠句，依次称谢神造天地日月星宿、击杀埃及长子分裂红海领民过旷野、败西宏与噩并赐粮食给有血气者。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 136:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "137": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "巴比伦河边挂琴哭泣追想锡安",
+        "event": "被掳百姓坐在巴比伦河边追想锡安哭泣，把琴挂在柳树上拒向掳掠者唱锡安歌，发誓永不忘记耶路撒冷并呼求公义报应以东与巴比伦。",
+        "placeId": "ke_babylon",
+        "placeLabel": "巴比伦河边",
+        "placeRef": "诗 137:1",
+        "cast": [],
+        "quiet": true,
+        "stage": {
+          "lat": 32.53,
+          "lon": 44.41,
+          "label": "巴比伦河边",
+          "clearKm": 5
+        },
+        "approx": true,
+        "placeNote": "诗 137:1 记被掳百姓曾在巴比伦的河边坐下追想锡安，台口取巴比伦河岸作示意。",
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "诗 137:2"
+          }
+        ]
+      }
+    ],
+    "138": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "在诸神前歌颂并向圣殿下拜",
+        "event": "大卫立志在诸神面前歌颂耶和华、向圣殿下拜赞美其话语与慈爱，确信列王都要称谢他，自己虽行在患难中神必救活且成全关乎己之事。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 138:2",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "139": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "神鉴察心思且在母腹中奇妙塑造",
+        "event": "大卫赞叹神已完全鉴察他的坐起意念与话语，无论上天入阴间海极主皆同在，赞美在母腹暗中被联络塑造的奇妙，求主察看引导。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 139:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "140": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "求救脱离口如蛇毒的强暴人",
+        "event": "大卫祈求救他脱离舌头尖利如蛇毒、暗设网罗绳索的强暴凶恶人，在争战日子仰望神遮蔽头颅，深信神必为困苦穷乏人伸冤。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 140:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "141": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "愿祷告如香陈列如献晚祭",
+        "event": "大卫祈求祷告如香陈列、举手如献晚祭，求神把守他的嘴免得心偏向恶，情愿受义人责备当头上膏油，定睛仰望神脱离网罗。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 141:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "142": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "洞中孤立无援时向神吐露苦情",
+        "event": "大卫在洞里无人认识无处避难时发声恳求神，称神为活人之地他的分，求领他出离被囚之地好称赞主名且义人必环绕他。",
+        "placeId": "ke_adullam",
+        "placeLabel": "亚杜兰洞或隐基底洞",
+        "placeRef": "诗 142:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 31.64,
+          "lon": 35.002,
+          "label": "山洞避难处",
+          "clearKm": 5
+        },
+        "placeNote": "诗 142 题注记大卫在洞里作此训诲诗，台口取亚杜兰洞一带示意。",
+        "scene": [
+          {
+            "kind": "cave",
+            "ref": "诗 142:1"
+          }
+        ]
+      }
+    ],
+    "143": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "在神前无一人为义求指当行路",
+        "event": "大卫承认凡活着的人在神前没有一个是义的，在被敌打倒如同死人之时追想古时作为，求神清晨显慈爱指教当行之路并救脱仇敌。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 143:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "144": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "教导手争战并祈求和平丰盛",
+        "event": "大卫颂赞磐石教导他的手争战，惊叹人算什么如一口气竟蒙神顾念，求神伸手救拔脱离外邦谎言，愿儿女、仓廪、羊牛与街市皆享太平。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 144:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "145": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "字母赞美诗述说国度荣耀与恩惠",
+        "event": "大卫按希伯来字母序尊崇他的神与王，称颂神国度荣耀大能存到万代、扶持跌倒者且按时赐食物给万民，愿凡有血气的永颂圣名。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 145:1",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "146": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "勿倚靠必朽君王当倚靠创造主",
+        "event": "哈利路亚赞美篇首篇劝勿倚靠无力救人的世上君王，唯倚靠造天地守诚实的雅各神为有福，因他扶起受屈与瞎眼孤寡并在锡安永作王。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 146:10",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "147": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "建造耶路撒冷并医好伤心人",
+        "event": "赞美神建造耶路撒冷聚集被赶散的民、医好伤心人又按名数点众星，赏赐雪霜风雹与丰收麦子，独将律例典章指示雅各与以色列。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 147:12",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "148": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "天地万物同声哈利路亚",
+        "event": "呼召天上使者日月众星及地上大鱼深洋火雹风雪、大山果树野兽飞鸟并君王万民老少男女，一同在高低处赞美超越天地的耶和华。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 148:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "149": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "圣民向锡安王唱新歌喜乐跳舞",
+        "event": "呼召圣民在会中向造主与锡安之王唱新歌击鼓弹琴跳舞欢呼，喜悦神救恩，手执两刃刀在床上欢呼执行所记录审判，荣耀归圣民。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 149:2",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ],
+    "150": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "一切乐器与有气息的赞美主",
+        "event": "全卷终篇呼召在神圣所与穹苍中，以角声琴瑟击鼓跳舞丝弦箫声大响钹高声钹赞美神大德，号召凡有气息的都要赞美耶和华。",
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "placeRef": "诗 150:1",
+        "cast": [],
+        "quiet": true,
+        "placeNote": "诗篇题注与经文未记载具体写作地点"
+      }
+    ]
+  }
+}

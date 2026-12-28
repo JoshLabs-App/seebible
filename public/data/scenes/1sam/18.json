@@ -1,0 +1,249 @@
+{
+ "book": "1sam",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "大卫对扫罗说完话，约拿单与大卫结盟，脱下外袍、战衣、刀、弓、腰带赠他。凯旋归来时众妇女打鼓击磬唱「扫罗杀死千千，大卫杀死万万」，扫罗由此怒视大卫。次日扫罗在家中抡枪欲刺弹琴的大卫，后立他为千夫长领兵出入。扫罗以米甲为网罗索要一百非利士人阳皮作聘礼，大卫杀二百非利士人满数交纳，娶米甲为妻。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "基比亚 · 扫罗王宫",
+  "ref": "撒上 18:1"
+ },
+ "time": {
+  "zh": "凯旋归来与次日家中抡枪",
+  "ref": "撒上 18:10",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_rock",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -3.2
+   ],
+   "action": "基比亚扫罗王宫",
+   "ref": "撒上 18:2",
+   "verses": "1-30",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david_youth_harp_palace",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "留住王宫，弹琴躲枪，后奉派领兵并满数交聘礼",
+   "ref": "撒上 18:2",
+   "verses": "1-30",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -2.2,
+      0.9
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      -3.4,
+      1.8
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      -1.2,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonathan",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    -0.3
+   ],
+   "action": "与大卫结盟，脱下外袍战衣刀弓赠与大卫",
+   "ref": "撒上 18:4",
+   "verses": "1-4",
+   "registered": true,
+   "label": "约拿单"
+  },
+  {
+   "id": "jonathan_gift",
+   "asset": "prop.bow_arrows",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.5
+   ],
+   "action": "约拿单赠与大卫的刀、弓与战衣",
+   "ref": "撒上 18:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -1.0
+   ],
+   "action": "起初留住大卫，因妇女唱和怒视大卫，两次抡枪并谋借非利士手害他",
+   "ref": "撒上 18:8",
+   "verses": "2-30",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.8,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "women_dancers",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    2.2
+   ],
+   "action": "众妇女从各城出来打鼓击磬，歌唱跳舞迎接扫罗王",
+   "ref": "撒上 18:6",
+   "verses": "6-7",
+   "registered": true,
+   "label": "歌唱妇女"
+  },
+  {
+   "id": "harp",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.6
+   ],
+   "action": "大卫照常在扫罗面前弹的琴",
+   "ref": "撒上 18:10",
+   "verses": "10-11",
+   "registered": true
+  },
+  {
+   "id": "saul_spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.0
+   ],
+   "action": "扫罗手里拿枪，欲将大卫刺透钉在墙上",
+   "ref": "撒上 18:10",
+   "verses": "10-11",
+   "registered": true
+  },
+  {
+   "id": "saul_servants",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.5
+   ],
+   "action": "奉扫罗吩咐暗中劝大卫作王的女婿",
+   "ref": "撒上 18:22",
+   "verses": "22-26",
+   "registered": true,
+   "label": "扫罗臣仆"
+  },
+  {
+   "id": "michal",
+   "asset": "person.michal.princess",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.9
+   ],
+   "action": "扫罗次女米甲爱大卫，大卫交满聘礼后嫁给大卫",
+   "ref": "撒上 18:20",
+   "verses": "20-28",
+   "registered": true,
+   "label": "米甲",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      -0.3,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -4.3,
+    2.0
+   ],
+   "action": "跟随大卫起身击杀非利士人的兵丁",
+   "ref": "撒上 18:27",
+   "verses": "27",
+   "registered": true,
+   "label": "跟随的人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "结盟赠器 · 凯旋唱和生妒",
+   "focus": [
+    "palace",
+    "david",
+    "jonathan",
+    "jonathan_gift",
+    "saul",
+    "women_dancers"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-16",
+   "title": "家中弹琴抡枪 · 外派千夫长",
+   "focus": [
+    "palace",
+    "saul",
+    "david",
+    "harp",
+    "saul_spear"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-30",
+   "title": "杀敌交聘礼 · 娶米甲为妻",
+   "focus": [
+    "palace",
+    "saul",
+    "saul_servants",
+    "david",
+    "michal",
+    "david_men"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "book": "gen",
+ "chapter": 33,
+ "status": "reviewed",
+ "description": "雅各举目观看，见以扫来了，后头跟着四百人；他把孩子们分开交给利亚、拉结和两个使女，自己在他们前头过去，一连七次俯伏在地。以扫跑来迎接他，抱住他，又搂着他的颈项与他亲嘴，两个人就哭了。以扫问那些妇人孩子是谁，两个使女和孩子、利亚和孩子、约瑟和拉结先后前来下拜；雅各再三地求，以扫才收下礼物。以扫当日起行回往西珥去了；雅各往疏割去，在那里盖造房屋，为牲畜搭棚。后来雅各平平安安地到了迦南地的示剑城，在城东支搭帐棚，用一百块银子向哈抹的子孙买了那块地，在那里筑了一座坛，起名叫伊利伊罗伊以色列。",
+ "place": {
+  "id": "penuel_jabbok",
+  "zh": "毗努伊勒 · 疏割 · 示剑城",
+  "ref": "创 33:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 33:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-20",
+   "id": "jacob",
+   "asset": "person.jacob.adult",
+   "at": [
+    1.0,
+    0.7
+   ],
+   "action": "在家人前头过去，七次俯伏在地迎接以扫，后往疏割、示剑",
+   "ref": "创 33:3",
+   "label": "雅各",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "esau",
+   "asset": "person.esau.adult",
+   "at": [
+    3.2,
+    0.5
+   ],
+   "action": "带着四百人来迎，跑来抱住雅各、亲嘴，哭了；当日回往西珥",
+   "ref": "创 33:4",
+   "label": "以扫",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      2.0,
+      0.7
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "esau_men",
+   "asset": "person.warrior.placeholder",
+   "at": [
+    3.0,
+    1.5
+   ],
+   "action": "跟着以扫的四百人（取数人代表）",
+   "ref": "创 33:1",
+   "count": 3,
+   "spread": 0.6,
+   "label": "四百人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "bilhah",
+   "asset": "person.bilhah.maidservant",
+   "at": [
+    -0.4,
+    0.4
+   ],
+   "action": "带着孩子走在前头的使女",
+   "ref": "创 33:2",
+   "label": "辟拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "zilpah",
+   "asset": "person.zilpah.maidservant",
+   "at": [
+    -0.4,
+    1.5
+   ],
+   "action": "带着孩子走在前头的使女",
+   "ref": "创 33:2",
+   "label": "悉帕",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "leah",
+   "asset": "person.leah.young",
+   "at": [
+    -1.6,
+    0.9
+   ],
+   "action": "带着孩子走在后头",
+   "ref": "创 33:2",
+   "label": "利亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "rachel",
+   "asset": "person.rachel.young",
+   "at": [
+    -2.7,
+    1.3
+   ],
+   "action": "与约瑟走在尽后头",
+   "ref": "创 33:2",
+   "label": "拉结",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "joseph",
+   "asset": "person.joseph.young",
+   "at": [
+    -3.3,
+    0.5
+   ],
+   "action": "与拉结走在尽后头",
+   "ref": "创 33:2",
+   "label": "约瑟",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "sons",
+   "asset": "person.child.placeholder",
+   "at": [
+    -1.1,
+    -0.5
+   ],
+   "action": "雅各分开交给妻子和使女的孩子们",
+   "ref": "创 33:1",
+   "count": 3,
+   "spread": 0.5,
+   "label": "众子",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-11",
+   "id": "sheep_gift",
+   "asset": "fauna.sheep",
+   "at": [
+    -2.0,
+    -0.7
+   ],
+   "action": "雅各送给以扫的羊群",
+   "ref": "创 33:8",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-11",
+   "id": "goat_gift",
+   "asset": "fauna.goat",
+   "at": [
+    -3.1,
+    -0.3
+   ],
+   "action": "雅各送给以扫的山羊群",
+   "ref": "创 33:8",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17",
+   "id": "house",
+   "asset": "building.house_nomad",
+   "at": [
+    1.9,
+    -0.6
+   ],
+   "action": "雅各在疏割为自己盖造的房屋",
+   "ref": "创 33:17",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17",
+   "id": "booth",
+   "asset": "building.booth.field",
+   "at": [
+    3.1,
+    -0.4
+   ],
+   "action": "为牲畜搭的棚",
+   "ref": "创 33:17",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17",
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "at": [
+    -2.4,
+    0.1
+   ],
+   "action": "搭棚安置的牲畜",
+   "ref": "创 33:17",
+   "count": 2,
+   "spread": 0.7,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-20",
+   "id": "tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -1.8,
+    -0.6
+   ],
+   "action": "雅各在示剑城东支搭帐棚的那块地",
+   "ref": "创 33:19",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20",
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "at": [
+    2.0,
+    -0.4
+   ],
+   "action": "雅各在那里筑的坛，起名伊利伊罗伊以色列",
+   "ref": "创 33:20",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "分队与七拜",
+   "focus": [
+    "jacob",
+    "esau",
+    "leah",
+    "rachel",
+    "joseph"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-11",
+   "title": "相拥与礼物",
+   "focus": [
+    "jacob",
+    "esau",
+    "sheep_gift"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "12-16",
+   "title": "分路",
+   "focus": [
+    "jacob",
+    "esau",
+    "esau_men"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "17",
+   "title": "疏割盖房搭棚",
+   "focus": [
+    "jacob",
+    "house",
+    "booth",
+    "cattle"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "18-20",
+   "title": "示剑买地筑坛",
+   "focus": [
+    "jacob",
+    "tent",
+    "altar"
+   ]
+  }
+ ]
+}

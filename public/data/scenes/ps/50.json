@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 50,
+  "status": "reviewed",
+  "description": "亚萨的诗。大能者神耶和华从全美锡安发光，烈火暴风前导，招呼上天下地聚拢用祭物立约的圣民施行审判；申明千山牲畜、树林百兽与山中飞鸟皆属神，不缺家中公牛圈内山羊，唯要以感谢为祭并还愿；斥责恶人嘴述律例却与盗贼奸淫同伙、毁谤兄弟，重申献感谢祭与按正路行者必得救恩。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 50:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 50:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 50:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-23",
+      "title": "神从锡安召集审判辨明真祭",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

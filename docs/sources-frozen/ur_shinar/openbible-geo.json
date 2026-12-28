@@ -1,0 +1,13 @@
+{
+  "cityId": "ur_shinar",
+  "sourceName": "OpenBible.info Bible Geocoding (CC-BY) & Woolley Ur Excavations",
+  "sourceUrl": "https://www.openbible.info/geo/",
+  "frozenDate": "2026-12-09",
+  "notes": "中青铜时代（前 2100–前 1800 年）亚伯拉罕出生地迦勒底吾珥、中转站哈兰、亚拉腊山地及美索不达米亚示拿平原实测地理基准。",
+  "locations": [
+    { "id": "ur_chaldees", "nameZh": "迦勒底的吾珥（Tell el-Muqayyar）", "nameEn": "Ur of the Chaldees", "lat": 30.962500, "lon": 46.103100, "elevationM": 8, "certainty": "考古确凿", "note": "伊拉克南部济加尔省遗址，伦纳德·伍利 1922–1934 发掘" },
+    { "id": "haran_padan_aram", "nameZh": "哈兰（巴旦亚兰）", "nameEn": "Haran / Harran", "lat": 36.866000, "lon": 39.031000, "elevationM": 370, "certainty": "考古确凿", "note": "今土耳其东南部上美索不达米亚巴利赫河谷商道重镇，他拉与亚伯兰北迁驻足处" },
+    { "id": "ararat_region", "nameZh": "亚拉腊山区（Urartu / Mount Ararat）", "nameEn": "Mountains of Ararat", "lat": 39.701900, "lon": 44.298300, "elevationM": 3900, "certainty": "两说并陈", "note": "创 8:4 希伯来原文为复数「亚拉腊群山（乌拉尔图山地）」，传统主峰标大阿勒山仅作代表性两说并陈锚点" },
+    { "id": "damascus_corridor", "nameZh": "大马士革绿洲商道", "nameEn": "Damascus", "lat": 33.511000, "lon": 36.306000, "elevationM": 690, "certainty": "考古确凿", "note": "连接上美索不达米亚与迦南山地的必经绿洲古道（创 14:15；15:2）" }
+  ]
+}

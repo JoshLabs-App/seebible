@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 33,
+  "status": "reviewed",
+  "description": "诗人呼召义人与正直人弹琴、用十弦瑟向耶和华唱新歌；颂赞神以言语造诸天万象、聚集海水如垒，使列国筹算归于无有；指出君王不因兵多得胜、靠马得救枉然，唯有以耶和华为神的国与等候他慈爱的人有福。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 33:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 33:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 33:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "会众诗班"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 33:2",
+      "verses": "2-22",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "义人弹琴唱新歌赞创造与护理",
+      "focus": [
+        "psalmist",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

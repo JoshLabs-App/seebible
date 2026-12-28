@@ -1,0 +1,109 @@
+{
+ "book": "exo",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西凡头生的都当分别为圣归神，并记念守无酵节七日。神领百姓绕道红海旷野路，摩西遵约瑟昔日遗誓把约瑟骸骨一同带去；百姓从疏割起行安营旷野边的以倘，耶和华日间在云柱、夜间在火柱中领路。",
+ "place": {
+  "id": "ex_succoth",
+  "zh": "疏割与以倘",
+  "ref": "出 13:20"
+ },
+ "time": {
+  "zh": "日间云柱与夜间火柱不离百姓面前",
+  "ref": "出 13:21",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-22",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.7,
+    0.3
+   ],
+   "action": "晓谕头生归神与无酵节，并带约瑟骸骨同行",
+   "ref": "出 13:3",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-22",
+   "id": "joseph_coffin",
+   "asset": "prop.coffin_egyptian",
+   "at": [
+    -2.3,
+    0.4
+   ],
+   "action": "摩西遵遗誓一同带出埃及的约瑟骸骨",
+   "ref": "出 13:19",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-22",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    1.8,
+    -1.2
+   ],
+   "action": "日间在百姓前头领路的云柱",
+   "ref": "出 13:21",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-22",
+   "id": "pillar_fire",
+   "asset": "prop.pillar_of_fire",
+   "at": [
+    2.8,
+    -1
+   ],
+   "action": "夜间在百姓前头光照的火柱",
+   "ref": "出 13:21",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-22",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    1.9
+   ],
+   "action": "以色列人带着兵器从疏割起行安营以倘",
+   "ref": "出 13:18",
+   "label": "以色列众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "头生归神与无酵节纪念例",
+   "focus": [
+    "moses"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-22",
+   "title": "带约瑟骸骨与云柱火柱领路",
+   "focus": [
+    "moses",
+    "joseph_coffin",
+    "pillar_cloud",
+    "pillar_fire",
+    "israelites"
+   ]
+  }
+ ]
+}

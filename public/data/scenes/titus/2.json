@@ -1,0 +1,56 @@
+{
+  "book": "titus",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "教导合乎纯正道理，分别劝勉老年人、老年妇人、少年妇人、少年人与仆人忠心顺服并在凡事上显善行榜样；阐明神救众人的恩典已显明，教训人除去世俗情欲而敬虔度日，等候救主荣耀显现。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "希腊一带（拟）",
+    "ref": "多 1:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "多 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "多 2:1",
+      "verses": "1-15",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "多 2:1",
+      "verses": "1-15",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "按纯正道理劝各等候主显",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 143,
+  "status": "reviewed",
+  "description": "大卫求神凭信实公义应允祷告，谦卑承认在神前凡活着的人没有一个是义的；自述被仇敌打倒如居幽暗死人，追想古时之日默念神手工作，举手渴想主如旱地盼雨，求使他清晨得听慈爱之言并引导走平坦之地。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 143:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 143:8",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 143:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "在神前无一人为义求指当行路",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

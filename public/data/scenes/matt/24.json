@@ -1,0 +1,121 @@
+{
+ "book": "matt",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "耶稣出了圣殿正走的时候，门徒进前来把殿宇指给他看，耶稣预言将来在这里没有一块石头留在石头上不被拆毁。随后耶稣在橄榄山上坐着，门徒暗暗来问他降临和世界末了的预兆；耶稣嘱咐他们谨慎免受迷惑，讲论打仗、饥荒、地震、大灾难、天国福音传遍天下以及人子驾着天上的云降临，又以无花果树、挪亚的日子、田里与推磨及忠心有见识的仆人比喻劝勉警醒预备。",
+ "place": {
+  "id": "gp_bethany_olives",
+  "zh": "耶路撒冷圣殿与橄榄山",
+  "ref": "太 24:3"
+ },
+ "time": {
+  "zh": "白天（出殿往橄榄山）",
+  "ref": "太 24:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "left",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "门徒进前指给耶稣看的宏伟圣殿殿宇",
+   "ref": "太 24:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "jesus_temple",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -2.8,
+    -0.1
+   ],
+   "action": "出了圣殿预言将来没有一块石头留在石头上不被拆毁",
+   "ref": "太 24:2",
+   "verses": "1-2",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples_temple",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.8,
+    0.4
+   ],
+   "count": 1,
+   "action": "进前来把圣殿的殿宇指给耶稣看",
+   "ref": "太 24:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "jesus_olives",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.4
+   ],
+   "action": "在橄榄山上坐着回答门徒所问，论末世预兆、人子降临与警醒预备",
+   "ref": "太 24:3",
+   "verses": "3-51",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_temple"
+  },
+  {
+   "id": "disciples_olives",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-right",
+   "at": [
+    2.5,
+    0.2
+   ],
+   "count": 1,
+   "action": "在橄榄山暗暗来求问降临与世界末了的预兆并静听讲论",
+   "ref": "太 24:3",
+   "verses": "3-51",
+   "registered": true,
+   "label": "门徒",
+   "enterFrom": "disciples_temple"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "出圣殿预言石头不留一块",
+   "focus": [
+    "temple",
+    "jesus_temple",
+    "disciples_temple"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-31",
+   "title": "橄榄山论灾难预兆与人子降临",
+   "focus": [
+    "jesus_olives",
+    "disciples_olives"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "32-51",
+   "title": "无花果树与忠仆比喻嘱警醒",
+   "focus": [
+    "jesus_olives",
+    "disciples_olives"
+   ]
+  }
+ ]
+}

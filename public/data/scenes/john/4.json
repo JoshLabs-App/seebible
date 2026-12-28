@@ -1,0 +1,271 @@
+{
+ "book": "john",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "耶稣离了犹太往加利利去，经过撒玛利亚叙加的雅各井，午正因走路困乏坐在井旁；门徒进城买食物时，撒玛利亚妇人来打水，耶稣向她论永不渴的活水与用心灵诚实拜父，并明言「这和你说话的就是他」。妇人留下水罐子往城里报信，众人出城往耶稣那里去，耶稣留住两天，好些撒玛利亚人亲自听见就信了。过了两天，耶稣回到加利利迦拿，有大臣求医治迦百农垂死的儿子，耶稣说「回去吧，你的儿子活了」，大臣归途遇仆人报昨日未时热退，自己和全家就都信了。",
+ "place": {
+  "id": "gp_sychar",
+  "zh": "撒玛利亚 · 叙加雅各井",
+  "ref": "约 4:5"
+ },
+ "time": {
+  "zh": "约有午正",
+  "ref": "约 4:6",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "well",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.8
+   ],
+   "action": "叙加靠近雅各给约瑟那块地的雅各井",
+   "ref": "约 4:6",
+   "verses": "5-42",
+   "registered": true
+  },
+  {
+   "id": "water_jar",
+   "asset": "prop.stone_jar",
+   "anchor": "front-right",
+   "at": [
+    0.55,
+    -0.5
+   ],
+   "action": "撒玛利亚妇人打水的水罐子，往城里报信时留在井旁",
+   "ref": "约 4:28",
+   "verses": "7-42",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "坐在雅各井旁向妇人论活水，后往加利利迦拿医大臣之子",
+   "ref": "约 4:6",
+   "verses": "6-54",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 43,
+     "at": [
+      1.8,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samaritan_woman",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    -0.2
+   ],
+   "action": "来雅各井打水，与耶稣对话后留下水罐往城里报信",
+   "ref": "约 4:7",
+   "verses": "7-42",
+   "registered": true,
+   "label": "妇人",
+   "walk": [
+    {
+     "from": 28,
+     "at": [
+      2.8,
+      0.2
+     ]
+    },
+    {
+     "from": 39,
+     "at": [
+      1.4,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "back-left",
+   "at": [
+    -2.6,
+    -1.0
+   ],
+   "action": "进城买食物后回到雅各井旁",
+   "ref": "约 4:8",
+   "verses": "8-42",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      -1.8,
+      -0.2
+     ]
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "samaritan_a",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    3.4,
+    0.5
+   ],
+   "action": "听妇人见证出城往耶稣那里去并信服的撒玛利亚人",
+   "ref": "约 4:30",
+   "verses": "30-42",
+   "registered": true,
+   "label": "城里人",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      0.3,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samaritan_b",
+   "asset": "person.apostle.placeholder",
+   "anchor": "far",
+   "at": [
+    3.9,
+    0.9
+   ],
+   "action": "求耶稣住下两天、亲自听见而信的撒玛利亚人",
+   "ref": "约 4:40",
+   "verses": "30-42",
+   "registered": true,
+   "label": "城里人",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      1.1,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cana_house",
+   "asset": "building.cana_stone_house",
+   "anchor": "back-left",
+   "at": [
+    2.2,
+    -1.8
+   ],
+   "action": "加利利的迦拿",
+   "ref": "约 4:46",
+   "verses": "46-54",
+   "registered": true
+  },
+  {
+   "id": "royal_official",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-left",
+   "at": [
+    1.0,
+    0.1
+   ],
+   "action": "求耶稣医治在迦百农垂死的儿子，信主话而归",
+   "ref": "约 4:46",
+   "verses": "46-54",
+   "registered": true,
+   "label": "大臣",
+   "walk": [
+    {
+     "from": 50,
+     "at": [
+      2.8,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "servant_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    3.8,
+    0.4
+   ],
+   "action": "迎见大臣报说儿子活了的仆人",
+   "ref": "约 4:51",
+   "verses": "51-53",
+   "registered": true,
+   "label": "仆人"
+  },
+  {
+   "id": "servant_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    4.5,
+    0.7
+   ],
+   "action": "回报昨日未时热就退了的另一仆人",
+   "ref": "约 4:52",
+   "verses": "51-53",
+   "registered": true,
+   "label": "仆人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-26",
+   "title": "叙加雅各井旁论活水",
+   "focus": [
+    "well",
+    "water_jar",
+    "jesus",
+    "samaritan_woman",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "27-42",
+   "title": "妇人报信 · 撒玛利亚人信服",
+   "focus": [
+    "well",
+    "water_jar",
+    "jesus",
+    "samaritan_woman",
+    "disciples",
+    "samaritan_a",
+    "samaritan_b"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "43-54",
+   "title": "迦拿一句话医好大臣之子",
+   "focus": [
+    "cana_house",
+    "jesus",
+    "royal_official",
+    "servant_a",
+    "servant_b"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "book": "luke",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "安息日门徒从麦地经过掐麦穗搓着吃，耶稣引大卫吃陈设饼声明人子是安息日的主；另一安息日在会堂叫右手枯干的人站当中伸手复原，文士和法利赛人满心大怒。那时耶稣上山整夜祷告神，天亮从门徒中挑选西门彼得、安得烈、雅各、约翰等十二人为使徒；随后同他们下山站在一块平地上，医治来自各地的门徒和百姓，并举目看着门徒宣讲贫穷饥饿哀哭者有福、富足饱足者有祸，教导爱仇敌、不以刺梁木论断人及听道行道。",
+ "place": {
+  "id": "gp_magdala",
+  "zh": "迦百农会堂、加利利山上与山下平地",
+  "ref": "路 6:6, 12, 17"
+ },
+ "time": {
+  "zh": "整夜祷告至天亮（含安息日）",
+  "ref": "路 6:12-13",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "synagogue",
+   "asset": "building.synagogue",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.5
+   ],
+   "action": "安息日耶稣在其中教训并医好右手枯干的人",
+   "ref": "路 6:6",
+   "verses": "6-11",
+   "registered": true
+  },
+  {
+   "id": "jesus_capernaum",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.7
+   ],
+   "action": "安息日从麦地经过辩论，又进会堂使枯干手复原",
+   "ref": "路 6:5",
+   "verses": "1-11",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -0.2,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_wheat",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -1.6,
+    -0.3
+   ],
+   "count": 1,
+   "action": "安息日从麦地经过掐麦穗用手搓着吃",
+   "ref": "路 6:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "pharisees_scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.4,
+    -0.5
+   ],
+   "count": 1,
+   "action": "盘问掐麦穗并在会堂窥探，见医治后满心大怒",
+   "ref": "路 6:7",
+   "verses": "2-11",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "withered_hand_man",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    -1.7
+   ],
+   "action": "右手枯干，奉主命起来站在当中伸手复原",
+   "ref": "路 6:8",
+   "verses": "6-11",
+   "registered": true,
+   "label": "枯手人",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.4,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.6
+   ],
+   "action": "上山整夜祷告拣选十二使徒，17节下山站平地教训众人",
+   "ref": "路 6:13",
+   "verses": "12-49",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_capernaum",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      -0.2,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_mountain",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -1.1
+   ],
+   "count": 1,
+   "action": "天亮被叫来山上，后随主同站平地听道",
+   "ref": "路 6:13",
+   "verses": "13-49",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      -1.7,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twelve_apostles",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    1.0,
+    -1.2
+   ],
+   "count": 1,
+   "action": "在山上蒙拣选称为十二使徒，同主下山站平地",
+   "ref": "路 6:13",
+   "verses": "13-49",
+   "registered": true,
+   "label": "十二使徒",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      1.0,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "从犹太全地、耶路撒冷并推罗西顿海边来求医听道",
+   "ref": "路 6:17",
+   "verses": "17-49",
+   "registered": true,
+   "label": "百姓"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "麦地掐穗与会堂医枯干手",
+   "focus": [
+    "synagogue",
+    "jesus_capernaum",
+    "disciples_wheat",
+    "pharisees_scribes",
+    "withered_hand_man"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-16",
+   "title": "上山整夜祷告立十二使徒",
+   "focus": [
+    "jesus",
+    "disciples_mountain",
+    "twelve_apostles"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-49",
+   "title": "下山站平地宣讲福祸爱仇",
+   "focus": [
+    "jesus",
+    "twelve_apostles",
+    "disciples_mountain",
+    "crowd"
+   ]
+  }
+ ]
+}

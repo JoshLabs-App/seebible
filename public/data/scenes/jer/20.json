@@ -1,0 +1,93 @@
+{
+ "book": "jer",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "圣殿总管祭司巴施户珥听见耶利米预言，就打他并将他枷在便雅悯高门里过夜；次日释放时耶利米宣告他必名「玛哥珥米撒毕」且全家被掳巴比伦，随后向神倾诉内心苦痛与火烧骨中不能自禁之感。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "圣殿便雅悯高门",
+  "ref": "耶 20:2"
+ },
+ "time": {
+  "zh": "过夜至次日",
+  "ref": "耶 20:3",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "耶和华殿里的便雅悯高门",
+   "ref": "耶 20:2",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "先知耶利米被枷高门，次日宣告预言后向神倾诉",
+   "ref": "耶 20:2",
+   "verses": "1-18",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "pashhur",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.1
+   ],
+   "action": "圣殿总管巴施户珥打耶利米并将其上枷",
+   "ref": "耶 20:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "巴施户珥"
+  },
+  {
+   "id": "stocks",
+   "asset": "prop.prison_chains",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.6
+   ],
+   "action": "套在耶利米身上的枷锁",
+   "ref": "耶 20:2",
+   "verses": "2-3",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "巴施户珥枷耶利米反闻被掳",
+   "focus": [
+    "gate",
+    "jeremiah",
+    "pashhur",
+    "stocks"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-18",
+   "title": "心中如火烧骨与咒己生哀歌",
+   "focus": [
+    "jeremiah"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 62,
+  "status": "reviewed",
+  "description": "大卫述说心默默无声专等候神，因独一的磐石高台必不动摇；斥责众敌商议要推倒一人如同毁坏歪斜将倒之壁，劝勉众民时时倚靠神倾心吐意，不要倚仗欺压抢夺或如放在天平上比空气还轻的虚空财宝。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 62:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 62:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 62:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "默默等候神唯他是磐石高台",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

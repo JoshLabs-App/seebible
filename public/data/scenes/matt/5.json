@@ -1,0 +1,109 @@
+{
+ "book": "matt",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "耶稣看见许多的人，就上了山坐下，门徒到他跟前来，他就开口教训他们。他宣讲虚心、哀恸、温柔、饥渴慕义、怜恤人、清心、使人和睦及为义受逼迫的人有福，勉励门徒作世上的盐和世上的光；并阐明来为成全律法和先知，深入教导不可向弟兄动怒、不可动淫念、不可休妻、什么誓都不可起、不要与恶人作对，并要爱仇敌，完全像天父完全一样。",
+ "place": {
+  "id": "gp_magdala",
+  "zh": "加利利 · 山上",
+  "ref": "太 5:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "mount",
+   "asset": "building.mount_of_beatitudes",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "scale": 1.5,
+   "action": "加利利山坡，耶稣坐下宣讲登山宝训之处",
+   "ref": "太 5:1",
+   "verses": "1-48",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.5
+   ],
+   "action": "在山上坐下教训门徒与众人",
+   "ref": "太 5:1",
+   "verses": "1-48",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "count": 1,
+   "action": "到耶稣跟前领受八福与律法成全的教训",
+   "ref": "太 5:1",
+   "verses": "1-48",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    0.5
+   ],
+   "action": "聚集在山上听耶稣教训的众人",
+   "ref": "太 5:1",
+   "verses": "1-48",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "登山宣讲八福 · 世上盐光",
+   "focus": [
+    "mount",
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-32",
+   "title": "成全律法 · 论动怒淫念休妻",
+   "focus": [
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "33-48",
+   "title": "不可起誓 · 当爱仇敌",
+   "focus": [
+    "mount",
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  }
+ ]
+}

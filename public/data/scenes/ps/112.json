@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 112,
+  "status": "reviewed",
+  "description": "诗人颂赞敬畏耶和华、甚喜爱他命令之人的有福光景：后裔在世强盛，家中有货物钱财，正直人在黑暗中有光向他发现，施舍钱财周济贫穷并心坚定永不动摇，恶人看见必咬牙消化。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 112:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 112:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 112:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "敬畏神喜爱他命令者蒙福不动摇",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

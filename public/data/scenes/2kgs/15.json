@@ -1,0 +1,477 @@
+{
+  "book": "2kgs",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "犹大王亚撒利雅（乌西雅）作王五十二年，行正事，邱坛未废；耶和华降灾与王，使他长大麻疯，住在别的宫里，儿子约坦管理家事，治理国民。以色列王撒迦利雅作王六个月，被雅比的儿子沙龙在百姓面前击杀；沙龙作王一个月，被米拿现杀了；米拿现从得撒起攻打提斐萨，亚述王普勒来攻，他向大富户各索五十舍客勒给亚述王。比加辖作王二年，被将军比加在王宫卫所杀死；比加年间亚述王提革拉毗尼色夺了以云、基低斯、加利利等地，掳其居民；何细亚击杀比加篡位。犹大王约坦作王十六年，建立耶和华殿的上门，那些日子耶和华使亚兰王利汛和比加去攻击犹大。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷与撒玛利亚",
+    "ref": "王下 15:1"
+  },
+  "time": {
+    "zh": "亚撒利雅至约坦年间，各段相隔数年",
+    "ref": "王下 15:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "azariah",
+      "asset": "person.azariah.king",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.4
+      ],
+      "action": "耶和华降灾与王，使他长大麻疯，住在别的宫里",
+      "ref": "王下 15:5",
+      "verses": "1-7",
+      "registered": true,
+      "label": "亚撒利雅"
+    },
+    {
+      "id": "separate_house",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.7
+      ],
+      "action": "亚撒利雅长麻疯后所住的别的宫",
+      "ref": "王下 15:5",
+      "verses": "5",
+      "registered": true
+    },
+    {
+      "id": "jotham",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.4
+      ],
+      "action": "管理家事、治理国民的王子",
+      "ref": "王下 15:5",
+      "verses": "5",
+      "registered": true,
+      "label": "约坦"
+    },
+    {
+      "id": "azariah_tomb",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -1.4
+      ],
+      "action": "大卫城他列祖的坟地",
+      "ref": "王下 15:7",
+      "verses": "7",
+      "registered": true
+    },
+    {
+      "id": "zechariah",
+      "asset": "person.zechariah_israel.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "在撒玛利亚作王六个月，被沙龙在百姓面前击杀",
+      "ref": "王下 15:8",
+      "verses": "8-12",
+      "registered": true,
+      "label": "撒迦利雅"
+    },
+    {
+      "id": "shallum",
+      "asset": "person.shallum.king",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "背叛撒迦利雅，击杀他，篡了他的位",
+      "ref": "王下 15:10",
+      "verses": "10-12",
+      "registered": true,
+      "label": "沙龙"
+    },
+    {
+      "id": "crowd_zech",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.9
+      ],
+      "action": "沙龙击杀撒迦利雅时在场的百姓（小群示意）",
+      "ref": "王下 15:10",
+      "verses": "10",
+      "registered": true,
+      "label": "百姓",
+      "count": 6,
+      "spread": 0.9
+    },
+    {
+      "id": "shallum_b",
+      "asset": "person.shallum.king",
+      "anchor": "center",
+      "at": [
+        -2.3,
+        0.3
+      ],
+      "action": "在撒玛利亚登基作王一个月，被米拿现杀了",
+      "ref": "王下 15:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "沙龙"
+    },
+    {
+      "id": "menahem",
+      "asset": "person.menahem.king",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        0.3
+      ],
+      "action": "从得撒上撒玛利亚杀了沙龙，篡位作王十年",
+      "ref": "王下 15:14",
+      "verses": "14-22",
+      "registered": true,
+      "label": "米拿现"
+    },
+    {
+      "id": "pul",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.3
+      ],
+      "action": "来攻击以色列国的亚述王普勒",
+      "ref": "王下 15:19",
+      "verses": "19-20",
+      "registered": true,
+      "label": "亚述王"
+    },
+    {
+      "id": "silver",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.9
+      ],
+      "action": "米拿现给亚述王的银子",
+      "ref": "王下 15:19",
+      "verses": "19-20",
+      "registered": true
+    },
+    {
+      "id": "rich_men",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.9
+      ],
+      "action": "各出五十舍客勒的以色列大富户（小群示意）",
+      "ref": "王下 15:20",
+      "verses": "20",
+      "registered": true,
+      "label": "大富户",
+      "count": 4,
+      "spread": 0.6
+    },
+    {
+      "id": "pekahiah",
+      "asset": "person.pekahiah.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "在撒玛利亚作王二年，在王宫的卫所被杀",
+      "ref": "王下 15:23",
+      "verses": "23-26",
+      "registered": true,
+      "label": "比加辖"
+    },
+    {
+      "id": "pekah",
+      "asset": "person.pekah.king",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "比加辖的将军，背叛他，击杀他，篡了他的位",
+      "ref": "王下 15:25",
+      "verses": "25-28",
+      "registered": true,
+      "label": "比加"
+    },
+    {
+      "id": "gileadites",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        2.5,
+        0.8
+      ],
+      "action": "帮助比加的基列人（小群示意）",
+      "ref": "王下 15:25",
+      "verses": "25",
+      "registered": true,
+      "label": "基列人",
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.8
+      ],
+      "action": "撒玛利亚王宫，卫所在其中",
+      "ref": "王下 15:25",
+      "verses": "25",
+      "registered": true
+    },
+    {
+      "id": "north_towns",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -1.8
+      ],
+      "action": "被亚述王夺取的以云、基低斯等北境城邑",
+      "ref": "王下 15:29",
+      "verses": "29",
+      "registered": true
+    },
+    {
+      "id": "assyrians",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.4
+      ],
+      "action": "亚述王提革拉毗尼色的军队（小群示意）",
+      "ref": "王下 15:29",
+      "verses": "29",
+      "registered": true,
+      "label": "亚述军",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "exiles_north",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.5
+      ],
+      "action": "被掳到亚述去的居民（小群示意）",
+      "ref": "王下 15:29",
+      "verses": "29",
+      "registered": true,
+      "label": "被掳民",
+      "count": 10,
+      "spread": 0.9
+    },
+    {
+      "id": "hoshea",
+      "asset": "person.hoshea.king",
+      "anchor": "center",
+      "at": [
+        0.9,
+        0.3
+      ],
+      "action": "背叛比加，击杀他，篡了他的位",
+      "ref": "王下 15:30",
+      "verses": "30-31",
+      "registered": true,
+      "label": "何细亚"
+    },
+    {
+      "id": "pekah_b",
+      "asset": "person.pekah.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "被何细亚击杀的以色列王",
+      "ref": "王下 15:30",
+      "verses": "30-31",
+      "registered": true,
+      "label": "比加"
+    },
+    {
+      "id": "jotham_king",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "登基作犹大王十六年，建立耶和华殿的上门",
+      "ref": "王下 15:32",
+      "verses": "32-38",
+      "registered": true,
+      "label": "约坦"
+    },
+    {
+      "id": "temple_gate",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -1.7
+      ],
+      "action": "约坦建立了耶和华殿的上门",
+      "ref": "王下 15:35",
+      "verses": "35",
+      "registered": true
+    },
+    {
+      "id": "rezin",
+      "asset": "person.rezin.king",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.6
+      ],
+      "action": "耶和华使他去攻击犹大的亚兰王",
+      "ref": "王下 15:37",
+      "verses": "37",
+      "registered": true,
+      "label": "利汛"
+    },
+    {
+      "id": "pekah_judah",
+      "asset": "person.pekah.king",
+      "anchor": "center",
+      "at": [
+        2.7,
+        0.6
+      ],
+      "action": "耶和华使他去攻击犹大的以色列王",
+      "ref": "王下 15:37",
+      "verses": "37",
+      "registered": true,
+      "label": "比加"
+    },
+    {
+      "id": "jotham_tomb",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.5
+      ],
+      "action": "大卫城他列祖的坟地，约坦葬在那里",
+      "ref": "王下 15:38",
+      "verses": "38",
+      "registered": true
+    },
+    {
+      "id": "ahaz_succ",
+      "asset": "person.ahaz.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.9
+      ],
+      "action": "接续约坦作王的儿子",
+      "ref": "王下 15:38",
+      "verses": "38",
+      "registered": true,
+      "label": "亚哈斯"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "亚撒利雅长麻疯约坦理政",
+      "focus": [
+        "azariah",
+        "separate_house",
+        "jotham",
+        "azariah_tomb"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-12",
+      "title": "撒迦利雅被沙龙击杀",
+      "focus": [
+        "zechariah",
+        "shallum",
+        "crowd_zech"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "13-22",
+      "title": "米拿现篡位送银给亚述",
+      "focus": [
+        "shallum_b",
+        "menahem",
+        "pul",
+        "silver",
+        "rich_men"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "23-28",
+      "title": "比加杀比加辖篡位",
+      "focus": [
+        "pekahiah",
+        "pekah",
+        "gileadites",
+        "palace"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "29",
+      "title": "提革拉毗尼色夺北方地",
+      "focus": [
+        "north_towns",
+        "assyrians",
+        "exiles_north"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "30-31",
+      "title": "何细亚击杀比加篡位",
+      "focus": [
+        "hoshea",
+        "pekah_b"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "32-38",
+      "title": "约坦作王亚兰以色列来攻",
+      "focus": [
+        "jotham_king",
+        "temple_gate",
+        "rezin",
+        "pekah_judah",
+        "jotham_tomb",
+        "ahaz_succ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "book": "jude",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "雅各弟兄犹大劝圣徒为一次交付的真道竭力争辩，指偷着进来放纵者；举出埃及不信者灭亡、堕落天使及所多玛受永火为例，连米迦勒亦不敢毁谤。叹妄人走该隐、巴兰、可拉败亡之路，在爱席中如暗礁、无雨云、无果树、流荡星；引亚当七世孙以诺预言主带千万圣者降临审判。嘱记念使徒预言末世好讥诮者，在至圣真道上造就自己、在圣灵里祷告，分别怜悯搭救存疑受陷之人，以宏伟颂赞归荣耀独一救主。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "犹 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "犹 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "犹 1:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "jude",
+      "asset": "person.apostle.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "犹大安静书写书信劝勉众圣徒",
+      "ref": "犹 1:1",
+      "verses": "1-25",
+      "registered": true,
+      "label": "犹大"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "为真道竭力争辩并列古时鉴戒",
+      "focus": [
+        "epistle_scroll",
+        "jude"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-16",
+      "title": "斥走该隐巴兰可拉路援引以诺",
+      "focus": [
+        "epistle_scroll",
+        "jude"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "17-25",
+      "title": "记念使徒话语造就自己颂赞神",
+      "focus": [
+        "epistle_scroll",
+        "jude"
+      ]
+    }
+  ]
+}

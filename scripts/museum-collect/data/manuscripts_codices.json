@@ -1,0 +1,1561 @@
+{
+ "hall": {
+  "srcPrefix": "mc",
+  "nameZh": "古卷与抄本",
+  "nameEn": "Scrolls, Papyri and Codices",
+  "decisionRef": "D-558",
+  "anchor": {
+   "lat": 31.7767,
+   "lon": 35.2345,
+   "elevationM": 0,
+   "climateZone": "出土或收藏于以色列、约旦、埃及、爱尔兰、英国、意大利、俄罗斯、美国、瑞士等地"
+  },
+  "heroCard": "papyrus_1",
+  "heroCaption": "牛津大学出土的马太福音第 1 章纸草，美国费城宾大博物馆藏",
+  "summaryZh": "{n} 件真实存世的圣经古抄本：昆兰的死海古卷，二到三世纪的新约纸草，四到十一世纪的大抄本和古译本。每件写明怎么发现、现藏哪里、对应哪段经文，也写明学者还在争论什么。",
+  "historicalArcSummary": "圣经原稿没有存世，我们读到的是一代代抄本。这里的抄本让人看到经文怎样被抄写和传递：年代越早越能对照，抄本之间也有字句差异，学者据此研究，不能把任何一件当成原稿。",
+  "eras": {
+   "m_scrolls": {
+    "titleZh": "昆兰与死海古卷",
+    "periodLabel": "约前 3 世纪–公元 1 世纪",
+    "summaryZh": "死海西北岸山洞里的希伯来文与亚兰文古卷，有圣经经卷，也有社团自己的著作。",
+    "keyScriptures": [
+     "申 12:5",
+     "哈 2:4",
+     "书 7:24"
+    ],
+    "certainty": "考古确凿"
+   },
+   "m_papyri": {
+    "titleZh": "新约纸草",
+    "periodLabel": "约公元 2–3 世纪",
+    "summaryZh": "埃及干燥沙土里保存下来的新约抄本，是现存较早的一批。",
+    "keyScriptures": [
+     "太 1:1",
+     "约 1:1",
+     "来 11:1"
+    ],
+    "certainty": "主流拟定"
+   },
+   "m_codices": {
+    "titleZh": "大抄本与古译本",
+    "periodLabel": "约公元 4–11 世纪",
+    "summaryZh": "整部圣经或整部福音书的羊皮抄本，以及希伯来文抄本、叙利亚文与拉丁文译本。",
+    "keyScriptures": [
+     "申 6:4",
+     "拉 7:6",
+     "太 2:1",
+     "太 15:22"
+    ],
+    "certainty": "考古确凿"
+   },
+   "m_print": {
+    "titleZh": "中世纪晚期至 17 世纪",
+    "periodLabel": "约 13–17 世纪",
+    "summaryZh": "开罗藏经库的托拉残片，以及印刷术出现后的头几部重要印本圣经。",
+    "keyScriptures": [
+     "创 1:1",
+     "申 6:4",
+     "约 1:1"
+    ],
+    "certainty": "考古确凿"
+   }
+  }
+ },
+ "cards": [
+  {
+   "id": "temple_scroll",
+   "nameZh": "圣殿卷（死海古卷 11Q19）",
+   "nameEn": "Temple Scroll (11Q19)",
+   "original": {
+    "lang": "hebrew",
+    "script": "מגילת המקדש",
+    "transliteration": "Megillat ha-Miqdash",
+    "meaningZh": "圣殿卷"
+   },
+   "category": "manuscript",
+   "era": "m_scrolls",
+   "dims": "全长约 8 米，比其他死海古卷都长",
+   "refs": [
+    "申 12:5",
+    "出 25:8",
+    "王上 6:1"
+   ],
+   "ancient": [
+    "死海古卷 11Q19"
+   ],
+   "keyVerse": "申 12:5",
+   "summary": "昆兰第十一洞的希伯来文长卷，一般认为成书于前 2 世纪前后，现存这卷抄本稍晚。内容改写并扩充申命记、出埃及记、民数记里关于圣殿、祭祀和洁净的律例，用神亲口说话的口气写成。",
+   "discovery": "1956 年在昆兰第十一洞发现。以色列考古学家雅丁（Yigael Yadin）1967 年六日战争后向伯利恒的古物商取得，随后研究出版。",
+   "nowAt": "以色列博物馆圣书之龛（耶路撒冷）",
+   "link": "圣经说神要在所选的地方立名、设立圣所（申 12:5；出 25:8）。这卷书顺着这个思路，写出一座理想圣殿的院落、祭礼和洁净规定，比申命记、出埃及记写得更详细，可见当时有人这样想象神的居所。",
+   "debate": "写的是一座没有真正建成的理想圣殿，不等于所罗门殿或希律殿。学者不确定昆兰的人是否把它当作与摩西五经同等的经卷，也不确定它是否出自昆兰社团本身。",
+   "certainty": "考古确凿",
+   "coords": [
+    31.7417,
+    35.459
+   ],
+   "spotZh": "昆兰第十一洞一带",
+   "map": [
+    "gospels",
+    "deut",
+    12
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Temple_Scroll"
+   ],
+   "photos": [
+    {
+     "file": "File:Temple Scroll.png",
+     "cap": "圣殿卷的一段（以色列博物馆死海古卷数字计划提供）"
+    }
+   ]
+  },
+  {
+   "id": "habakkuk_pesher",
+   "nameZh": "哈巴谷书注释卷（死海古卷 1QpHab）",
+   "nameEn": "Habakkuk Pesher (1QpHab)",
+   "original": {
+    "lang": "hebrew",
+    "script": "פשר חבקוק",
+    "transliteration": "Pesher Havaquq",
+    "meaningZh": "哈巴谷书的解释"
+   },
+   "category": "manuscript",
+   "era": "m_scrolls",
+   "dims": "皮卷，现存约 1.4 米，共 13 栏",
+   "refs": [
+    "哈 1:6",
+    "哈 2:4",
+    "罗 1:17"
+   ],
+   "ancient": [
+    "死海古卷 1QpHab"
+   ],
+   "keyVerse": "哈 2:4",
+   "summary": "昆兰第一洞的希伯来文皮卷，约前 1 世纪抄写。先抄一段哈巴谷书（只到第 2 章），再逐句写“它的解释是”，把经文说的话对应到作者自己时代的人和事。",
+   "discovery": "1947 年，与大以赛亚书卷同批，在昆兰第一洞被贝都因牧人发现，1951 年出版。",
+   "nowAt": "以色列博物馆圣书之龛（耶路撒冷）",
+   "link": "卷中抄录的哈巴谷书经文可以与今天的版本对读，包括“义人因信得生”一句（哈 2:4）。保罗也引用这句话（罗 1:17）。",
+   "debate": "注释里的“公义的教师”“恶祭司”“基提人”究竟指谁，学者长期争论，没有定论。注释者把先知的话读成对他们自己时代的预言，这是他们的读法，不是哈巴谷书原来的意思。",
+   "certainty": "考古确凿",
+   "coords": [
+    31.7417,
+    35.459
+   ],
+   "spotZh": "昆兰第一洞一带",
+   "map": [
+    "gospels",
+    "hab",
+    2
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Habakkuk_Commentary"
+   ],
+   "photos": [
+    {
+     "file": "File:Habakkuk Pesher.png",
+     "cap": "哈巴谷书注释卷开头一段（以色列博物馆死海古卷数字计划提供）"
+    }
+   ]
+  },
+  {
+   "id": "copper_scroll",
+   "nameZh": "铜卷（死海古卷 3Q15）",
+   "nameEn": "Copper Scroll (3Q15)",
+   "original": {
+    "lang": "hebrew",
+    "script": "מגילת הנחושת",
+    "transliteration": "Megillat ha-Nechoshet",
+    "meaningZh": "铜卷"
+   },
+   "category": "manuscript",
+   "era": "m_scrolls",
+   "dims": "原为铜片卷，全长约 2.3–2.4 米，由三张铜片连成，分两卷",
+   "refs": [
+    "书 7:24",
+    "王下 25:13",
+    "代上 29:2"
+   ],
+   "ancient": [
+    "死海古卷 3Q15"
+   ],
+   "keyVerse": "书 7:24",
+   "summary": "昆兰第三洞出土的铜片卷，不是文学作品，而是一份列出 64 处埋藏金银器物地点的清单，约在公元 1 世纪写成。",
+   "discovery": "1952 年 3 月 14 日，考古队在昆兰第三洞深处发现，是该洞所出的末一件（编号 3Q15）。铜片锈蚀太硬，无法展开；1955–1956 年在英国曼彻斯特被切成条，才读出文字。",
+   "nowAt": "约旦博物馆（安曼）",
+   "link": "清单里有圣经里的地名，例如第一处写的是“亚割谷”的废墟（书 7:24，亚割谷即亚干受罚之处），其他处所涉及耶路撒冷一带，与圣经的地理背景相同。它不引用经文。",
+   "debate": "清单上的金银是真实的圣殿财物，还是传说或社团的象征，学者看法不一；至今没有按它找到任何一处宝藏。它与昆兰其他古卷是不是同一批人所藏，也有争论。",
+   "certainty": "两说并陈",
+   "coords": [
+    31.7417,
+    35.459
+   ],
+   "spotZh": "昆兰第三洞一带",
+   "map": [
+    "gospels",
+    "josh",
+    7
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Copper_Scroll"
+   ],
+   "photos": [
+    {
+     "file": "~The so-called Copper Dead Sea Scrolls at the Jordan Museum",
+     "cap": "约旦博物馆展出的铜卷铜片"
+    }
+   ]
+  },
+  {
+   "id": "nash_papyrus",
+   "nameZh": "纳什纸草（十诫与“以色列啊，你要听”）",
+   "nameEn": "Nash Papyrus",
+   "original": {
+    "lang": "hebrew",
+    "script": "שְׁמַע יִשְׂרָאֵל",
+    "transliteration": "Shema Yisrael",
+    "meaningZh": "以色列啊，你要听（申 6:4 开头；纳什纸草抄有这一句）"
+   },
+   "category": "manuscript",
+   "era": "m_scrolls",
+   "dims": "四片残纸草拼成，高约 14、宽约 6 厘米，24 行，抄有十诫与申命记 6:4–5",
+   "refs": [
+    "出 20:2",
+    "申 5:6",
+    "申 6:4"
+   ],
+   "ancient": [
+    "纳什纸草"
+   ],
+   "keyVerse": "申 6:4",
+   "summary": "据说出自埃及法尤姆的四片希伯来文纸草，写着十诫和“以色列啊，你要听”的开头，年代一般定在前 2 世纪中叶至前 1 世纪。",
+   "discovery": "英国人纳什（W. L. Nash）从埃及的古物商手里买到，据说出自法尤姆，1903 年捐给剑桥大学图书馆，同年剑桥学者库克（Stanley A. Cook）首次发表。在死海古卷发现之前，还没有找到比它更早的希伯来文圣经文字。",
+   "nowAt": "英国剑桥大学图书馆",
+   "link": "纸草上的十诫与出埃及记 20 章、申命记 5 章对应，写法有出入；还接着写了申命记 6:4 起的“你要听”。它显示十诫和这几句话在当时已经一起诵读。",
+   "debate": "年代有争议：起初的估计晚得多，库克定在公元 2 世纪，剑桥图书馆 1903 年的年报写作公元 1 世纪；后来奥尔布赖特（1937）改定为前 2 世纪，馆方现在采用这一说法。经文字句更接近七十士译本而不是后来的马索拉本，说明当时的希伯来文经文并非只有一种。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Nash_Papyrus"
+   ],
+   "photos": [
+    {
+     "file": "CUDL:MS-OR-00233:1",
+     "cap": "纳什纸草实物：十诫与“以色列啊，你要听”（剑桥大学图书馆 MS Or.233）",
+     "crop": [
+      0.19,
+      0.17,
+      0.78,
+      0.78
+     ]
+    },
+    {
+     "file": "File:2nd century Hebrew decalogue.jpg",
+     "cap": "纳什纸草（1903 年发表时的图版）"
+    }
+   ]
+  },
+  {
+   "id": "papyrus_1",
+   "nameZh": "奥克西林库斯出土的马太福音纸草（P1）",
+   "nameEn": "Papyrus 1 (P.Oxy. 2)",
+   "category": "manuscript",
+   "era": "m_papyri",
+   "dims": "单叶纸草，正反两面写着马太福音第 1 章",
+   "refs": [
+    "太 1:1",
+    "太 1:18",
+    "太 1:20"
+   ],
+   "ancient": [
+    "牛津纸草 P.Oxy. 2"
+   ],
+   "keyVerse": "太 1:1",
+   "summary": "埃及奥克西林库斯出土的一叶希腊文纸草，写着马太福音 1:1–9、12、14–20，约公元 3 世纪。",
+   "discovery": "英国学者格伦费尔与亨特（Grenfell 与 Hunt）1896–1897 年在埃及奥克西林库斯的垃圾堆里发掘，1898 年发表。",
+   "nowAt": "美国费城宾夕法尼亚大学博物馆（编号 E 2746）",
+   "link": "这一叶写的正是新约开头：耶稣基督的家谱和降生（太 1:1、18–20）。字句与后来的大抄本基本相合，可见这段经文在三世纪的埃及已经这样流传。",
+   "debate": "只是单叶残片，年代靠字体判断，不同学者给的范围有几十年的差异；它能说明经文的流传，不能说明抄写者的信仰背景。",
+   "certainty": "主流拟定",
+   "coords": [
+    28.534,
+    30.654
+   ],
+   "spotZh": "埃及奥克西林库斯（今巴赫纳萨）",
+   "map": [
+    "gospels",
+    "matt",
+    1
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Papyrus_1",
+    "https://www.penn.museum/"
+   ],
+   "photos": [
+    {
+     "file": "~Penn Museum Ms Papyrus 1 (E2746) recto",
+     "cap": "马太福音 1:1–9、12 一面（正面）"
+    },
+    {
+     "file": "~Penn Museum Ms Papyrus 1 (E2746) verso Matthew, 1-14",
+     "cap": "马太福音 1:14–20 一面（背面）"
+    }
+   ],
+   "original": {
+    "lang": "greek",
+    "script": "Βίβλος γενέσεως Ἰησοῦ Χριστοῦ",
+    "transliteration": "Biblos geneseōs Iēsou Christou",
+    "meaningZh": "耶稣基督的家谱（太 1:1）"
+   }
+  },
+  {
+   "id": "papyrus_45",
+   "nameZh": "切斯特·比替纸草 I（P45，福音书与使徒行传）",
+   "nameEn": "Papyrus 45 (Chester Beatty I)",
+   "category": "manuscript",
+   "era": "m_papyri",
+   "dims": "现存约 30 叶，原为单叠纸草抄本",
+   "refs": [
+    "路 12:7",
+    "太 26:1",
+    "徒 17:1"
+   ],
+   "ancient": [
+    "切斯特·比替纸草 I"
+   ],
+   "keyVerse": "路 12:7",
+   "summary": "公元 3 世纪初的希腊文纸草抄本，原本把四福音书和使徒行传抄在一起，现存约 30 叶。",
+   "discovery": "1930 年代初，爱尔兰收藏家切斯特·比替（Alfred Chester Beatty）从埃及的古物商手中购得，出土地没有发掘记录。",
+   "nowAt": "绝大部分在爱尔兰都柏林切斯特·比替图书馆；另有一叶在维也纳奥地利国家图书馆",
+   "link": "它把四福音书与使徒行传合在一册里，说明三世纪时已有人把这几卷放在一起读。展示的两叶，一叶写路加福音 11–13 章，一叶写马太福音 25:41–26:10。",
+   "debate": "出土地和同批纸草的来源只有古物商的说法，没有可核对的发掘记录。年代由字体判断，约在三世纪上半叶。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Papyrus_45",
+    "https://chesterbeatty.ie/"
+   ],
+   "photos": [
+    {
+     "file": "~Papyrus 45 BP I ff.13-14",
+     "cap": "都柏林藏的两叶，路加福音 11:50 起"
+    },
+    {
+     "file": "~Papyrus 45) recto Matt 25",
+     "cap": "维也纳藏的一叶，马太福音 25:41–26:10"
+    }
+   ],
+   "original": {
+    "lang": "greek",
+    "script": "Εὐαγγέλια καὶ Πράξεις",
+    "transliteration": "Euangelia kai Praxeis",
+    "meaningZh": "福音书与使徒行传"
+   }
+  },
+  {
+   "id": "papyrus_46",
+   "nameZh": "切斯特·比替纸草 II（P46，保罗书信）",
+   "nameEn": "Papyrus 46 (Chester Beatty II)",
+   "category": "manuscript",
+   "era": "m_papyri",
+   "dims": "现存约 86 叶，每叶约 28 × 16 厘米，原为单叠纸草抄本",
+   "refs": [
+    "林后 12:9",
+    "来 11:1",
+    "罗 5:17"
+   ],
+   "ancient": [
+    "切斯特·比替纸草 II / P.Mich. inv. 6238"
+   ],
+   "keyVerse": "林后 12:9",
+   "summary": "约公元 200 年前后（一般定在 175–225 年）的希腊文纸草抄本，收有罗马书、希伯来书、哥林多前后书、以弗所书、加拉太书、腓立比书、歌罗西书和帖撒罗尼迦前书，没有提摩太前后书和提多书。",
+   "discovery": "1930 年代初在埃及出现，一部分由切斯特·比替购得，一部分由美国密歇根大学购得，出土地没有发掘记录。",
+   "nowAt": "都柏林切斯特·比替图书馆；美国密歇根大学图书馆",
+   "link": "这是现存较早的保罗书信合集，可以看到当时把希伯来书排在罗马书之后，也可以对照哥林多后书 12:9“我的恩典够你用的”等熟悉的经文。展示的一叶就是哥林多后书 11:33–12:9。",
+   "debate": "年代主流看法是约 200 年；也有学者提出早到公元 1 世纪，多数学者不接受。抄本为什么没有收书信的后半（包括提摩太前后书与提多书），有不同推测，不能确定。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Papyrus_46",
+    "https://chesterbeatty.ie/"
+   ],
+   "photos": [
+    {
+     "file": "~Papyrus 46) fol. 142r",
+     "cap": "密歇根大学藏的一叶，哥林多后书 11:33–12:9"
+    },
+    {
+     "file": "~Chester Beatty Ms BP II fol. 15&90",
+     "cap": "都柏林藏的一张对开页，抄有罗马书和腓立比书的一部分"
+    }
+   ],
+   "original": {
+    "lang": "greek",
+    "script": "Ἐπιστολαὶ Παύλου",
+    "transliteration": "Epistolai Paulou",
+    "meaningZh": "保罗书信"
+   }
+  },
+  {
+   "id": "papyrus_66",
+   "nameZh": "博德默纸草 II（P66，约翰福音）",
+   "nameEn": "Papyrus 66 (Bodmer II)",
+   "category": "manuscript",
+   "era": "m_papyri",
+   "dims": "纸草抄本，约翰福音前 14 章基本完整",
+   "refs": [
+    "约 1:1",
+    "约 1:14",
+    "约 8:12"
+   ],
+   "ancient": [
+    "博德默纸草 II"
+   ],
+   "keyVerse": "约 1:1",
+   "summary": "约公元 200 年前后的希腊文纸草抄本，约翰福音前 14 章基本完整，其后只剩残片，是现存较早的约翰福音抄本之一。",
+   "discovery": "1950 年代初在埃及出现，瑞士藏书家博德默（Martin Bodmer）购得，出土地只有古物商的说法。",
+   "nowAt": "瑞士日内瓦（科洛尼）博德默图书馆",
+   "link": "抄本开头就是约翰福音 1:1“太初有道”。页面是第一叶的正面。",
+   "debate": "抄写者留下许多自己改正的痕迹，有学者借此研究当时怎样抄书。7:52 之后直接接 8:12，没有 7:53–8:11 这一段，与西奈、梵蒂冈两抄本一样。年代有“二世纪末”和“三世纪初”两种说法。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Papyrus_66",
+    "https://www.fondationbodmer.org/"
+   ],
+   "photos": [
+    {
+     "file": "~Papyrus 66 (P.Bodmer II - PB 2) fol. 1r",
+     "cap": "约翰福音第一叶（正面），压在其余叶之上"
+    }
+   ],
+   "original": {
+    "lang": "greek",
+    "script": "Κατὰ Ἰωάννην",
+    "transliteration": "Kata Iōannēn",
+    "meaningZh": "约翰福音"
+   }
+  },
+  {
+   "id": "papyrus_75",
+   "nameZh": "博德默纸草 XIV–XV（P75，路加福音与约翰福音）",
+   "nameEn": "Papyrus 75 (Bodmer XIV–XV)",
+   "category": "manuscript",
+   "era": "m_papyri",
+   "dims": "纸草抄本，保存路加福音 3 章到约翰福音 15 章的大部分",
+   "refs": [
+    "路 14:11",
+    "约 1:1",
+    "路 24:46"
+   ],
+   "ancient": [
+    "博德默纸草 XIV–XV"
+   ],
+   "keyVerse": "路 14:11",
+   "summary": "约公元 175–225 年的希腊文纸草抄本，把路加福音和约翰福音抄在同一册里，字迹工整，是现存较早的路加福音抄本。",
+   "discovery": "1950 年代在埃及出现，瑞士藏书家博德默购得，出土地只有古物商的说法。后来转入梵蒂冈使徒图书馆。",
+   "nowAt": "梵蒂冈使徒图书馆",
+   "link": "页面是路加福音 14:3–14，其中有“凡自高的，必降为卑”（路 14:11）。它的字句与梵蒂冈抄本很接近，说明四世纪的大抄本所依的经文，早在二三世纪就有这样的传抄。",
+   "debate": "年代由字体判断，范围有几十年的差异。它与梵蒂冈抄本接近，学者怎样解释这种关系，看法不一。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Papyrus_75",
+    "https://www.fondationbodmer.org/"
+   ],
+   "photos": [
+    {
+     "file": "~Hanna Papyrus 1 - Papyrus Bodmer XIV–XV (Papyrus 75) fol 1B9r",
+     "cap": "路加福音 14:3–14 一叶"
+    }
+   ],
+   "original": {
+    "lang": "greek",
+    "script": "Κατὰ Λουκᾶν · Κατὰ Ἰωάννην",
+    "transliteration": "Kata Loukan · Kata Iōannēn",
+    "meaningZh": "路加福音与约翰福音"
+   }
+  },
+  {
+   "id": "codex_sinaiticus",
+   "nameZh": "西奈抄本",
+   "nameEn": "Codex Sinaiticus",
+   "original": {
+    "lang": "greek",
+    "script": "Κώδικας Σιναϊτικός",
+    "transliteration": "Codex Sinaiticus",
+    "meaningZh": "出自西奈的抄本"
+   },
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮大页，新约部分每页四栏；现存约 400 叶",
+   "refs": [
+    "太 6:9",
+    "可 16:8",
+    "约 7:52"
+   ],
+   "ancient": [
+    "西奈抄本（大英图书馆 Add MS 43725）"
+   ],
+   "keyVerse": "太 6:9",
+   "summary": "公元 4 世纪的希腊文圣经羊皮抄本，现存旧约大部分和完整的新约，新约之后还附有《巴拿巴书信》与《黑马牧人书》。",
+   "discovery": "德国学者蒂申多夫（Constantin von Tischendorf）1844 年在西奈山圣加大肋纳修道院看到这部抄本，带走其中一部分（今在莱比锡）；1859 年再去，把其余大部分带到俄国献给沙皇。",
+   "nowAt": "大部分在大英图书馆（Add MS 43725，1933 年由英国从苏联购入）；另有残页在莱比锡、圣彼得堡与圣加大肋纳修道院",
+   "link": "它是现存较早、新约保存完整的大抄本，常拿来与后世通行的希腊文经文对照。页面是马太福音 6 章，主祷文就在这一页（太 6:9–13）。",
+   "debate": "蒂申多夫当年怎样取得，修道院与后人看法不同。抄本里没有马可福音 16:9–20，也没有约翰福音 7:53–8:11 这两段，学者据此讨论这两段的来源。",
+   "certainty": "考古确凿",
+   "coords": [
+    28.5562,
+    33.9757
+   ],
+   "spotZh": "西奈圣加大肋纳修道院",
+   "map": [
+    "exodus_conquest",
+    "exod",
+    19
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Codex_Sinaiticus"
+   ],
+   "photos": [
+    {
+     "file": "File:Codex Sinaiticus Matthew 6,4-32.JPG",
+     "cap": "西奈抄本马太福音 6 章的一页（影印本）"
+    }
+   ]
+  },
+  {
+   "id": "codex_vaticanus",
+   "nameZh": "梵蒂冈抄本",
+   "nameEn": "Codex Vaticanus",
+   "original": {
+    "lang": "greek",
+    "script": "Κώδικας Βατικανός",
+    "transliteration": "Codex Vaticanus",
+    "meaningZh": "梵蒂冈的抄本"
+   },
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮，每页三栏；现存约 759 叶",
+   "refs": [
+    "太 2:1",
+    "可 16:8",
+    "来 9:14"
+   ],
+   "ancient": [
+    "梵蒂冈抄本（梵蒂冈图书馆 Vat. gr. 1209）"
+   ],
+   "keyVerse": "太 2:1",
+   "summary": "公元 4 世纪的希腊文圣经羊皮抄本，含旧约大部分与新约到希伯来书 9:14 为止。",
+   "discovery": "至迟 1475 年已记在梵蒂冈图书馆的目录里，更早在哪里抄写、保存，没有可靠记录。",
+   "nowAt": "梵蒂冈图书馆（Vat. gr. 1209）",
+   "link": "它与西奈抄本同属现存较早的两部希腊文大抄本，常用来对照新约经文。页面是马太福音 1:22–2:18，从天使对约瑟说话到希律杀婴一带的经文。",
+   "debate": "抄写地点有埃及亚历山大、该撒利亚和罗马几种推测，没有定论。新约部分从希伯来书 9:14 以后缺失，提摩太前后书、提多书、腓利门书和启示录都没有；马可福音在 16:8 处结束，后面留了一栏空白。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Codex_Vaticanus",
+    "https://digi.vatlib.it/"
+   ],
+   "photos": [
+    {
+     "file": "File:Codex Vaticanus Matthew 1,22-2,18.jpg",
+     "cap": "梵蒂冈抄本马太福音 1:22–2:18 一页（影印本）"
+    }
+   ]
+  },
+  {
+   "id": "codex_alexandrinus",
+   "nameZh": "亚历山大抄本",
+   "nameEn": "Codex Alexandrinus",
+   "original": {
+    "lang": "greek",
+    "script": "Κώδικας Ἀλεξανδρεύς",
+    "transliteration": "Codex Alexandrinus",
+    "meaningZh": "亚历山大的抄本"
+   },
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮，现存约 773 叶",
+   "refs": [
+    "路 24:53",
+    "太 1:1",
+    "启 1:1"
+   ],
+   "ancient": [
+    "亚历山大抄本（大英图书馆 Royal MS 1 D V–VIII）"
+   ],
+   "keyVerse": "路 24:53",
+   "summary": "公元 5 世纪的希腊文圣经羊皮抄本，旧约几乎完整，新约缺马太福音开头一大段，是几部早期大抄本之一。",
+   "discovery": "君士坦丁堡牧首西里尔·卢卡里斯（Cyril Lucaris）1627 年把它献给英王查理一世。他此前担任过亚历山大牧首，抄本因此得名。",
+   "nowAt": "大英图书馆（Royal MS 1 D V–VIII）",
+   "link": "它的路加福音、使徒行传、书信和启示录保存完整，可与西奈、梵蒂冈两抄本对读。图中是路加福音的结尾一页（第 41 叶背面）。",
+   "debate": "它是否真的抄写于亚历山大，没有确证。新约缺漏：马太福音从开头到 25:6、约翰福音 6:50–8:52、哥林多后书 4:13–12:6 已经失去。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Codex_Alexandrinus",
+    "https://www.bl.uk/collection-items/codex-alexandrinus"
+   ],
+   "photos": [
+    {
+     "file": "~Codex Alexandrinus f41v - Luke",
+     "cap": "亚历山大抄本路加福音结尾一页（大英图书馆 Royal MS 1 D VIII，第 41 叶背面）"
+    }
+   ]
+  },
+  {
+   "id": "codex_bezae",
+   "nameZh": "贝撒抄本（希腊文与拉丁文对照，剑桥）",
+   "nameEn": "Codex Bezae Cantabrigiensis (Cambridge, MS Nn.2.41)",
+   "original": {
+    "lang": "greek",
+    "script": "Ἐπειδήπερ πολλοὶ ἐπεχείρησαν",
+    "transliteration": "Epeidēper polloi epecheirēsan",
+    "meaningZh": "既然有好些人提笔作书（路 1:1 开头）"
+   },
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮（馆方说“极薄而质量极高”），两册，页高约 26 厘米；约公元 4 世纪末或 5 世纪初；馆藏号 MS Nn.2.41",
+   "refs": [
+    "路 1:1",
+    "徒 1:1"
+   ],
+   "ancient": [
+    "贝撒抄本",
+    "西方型经文"
+   ],
+   "keyVerse": "路 1:1",
+   "summary": "一部希腊文与拉丁文对照的抄本，内容是四福音书和使徒行传：每一个展开页，左页是希腊文，右页是拉丁文。福音书的次序和今天不同，是马太、约翰、路加、马可，再接约翰三书的一小段和使徒行传。它是“西方型经文”的主要见证，和西奈、梵蒂冈、亚历山大等抄本在许多地方读法不同。",
+   "discovery": "抄写地点没有定论，学者提过法国南部、埃及、北非、巴勒斯坦和贝鲁特。馆方记载：可能 9 世纪起在法国里昂的圣爱任纽修道院，后来被带到特伦托大公会议；据贝撒（Théodore de Bèze）自己的记录，1562 年胡格诺派军队攻占里昂时，抄本在圣爱任纽修道院被发现，后来归这位日内瓦改教家所有；1581 年 12 月他把它献给剑桥大学。",
+   "nowAt": "英国剑桥大学图书馆（Cambridge University Library）（MS Nn.2.41）",
+   "link": "照片里的两处开头：路加福音的序言“提阿非罗大人哪，有好些人提笔作书，述说在我们中间所成就的事……”（路 1:1–3）；使徒行传的序言“提阿非罗啊，我已经作了前书，论到耶稣开头一切所行所教训的”（徒 1:1）。这两卷书在这部抄本里都是希腊文在左、拉丁文在右。",
+   "debate": "抄本的产地、年代（4 世纪末到 5 世纪初）都是估计。它在使徒行传里有不少比其他古抄本更长的读法，学界对这些“西方型读法”是后来加添还是更早的形式，一直有讨论。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://cudl.lib.cam.ac.uk/view/MS-NN-00002-00041",
+    "https://en.wikipedia.org/wiki/Codex_Bezae"
+   ],
+   "refAuthority": "剑桥数字图书馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "CUDL:MS-NN-00002-00041:345",
+     "cap": "贝撒抄本：路加福音开头，左页希腊文（剑桥大学图书馆 MS Nn.2.41，182 叶背面）"
+    },
+    {
+     "file": "CUDL:MS-NN-00002-00041:346",
+     "cap": "贝撒抄本：路加福音开头，右页拉丁文（183 叶正面）"
+    },
+    {
+     "file": "CUDL:MS-NN-00002-00041:679",
+     "cap": "贝撒抄本：使徒行传开头，左页希腊文（415 叶背面）"
+    },
+    {
+     "file": "CUDL:MS-NN-00002-00041:680",
+     "cap": "贝撒抄本：使徒行传开头，右页拉丁文（416 叶正面）"
+    }
+   ]
+  },
+  {
+   "id": "codex_washingtonianus",
+   "nameZh": "华盛顿抄本（弗利尔福音书）",
+   "nameEn": "Codex Washingtonianus (Freer Gospels)",
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮，现存约 187 叶，四福音书",
+   "refs": [
+    "可 16:14",
+    "可 16:15",
+    "约 7:52"
+   ],
+   "ancient": [
+    "华盛顿抄本 W（032）"
+   ],
+   "keyVerse": "可 16:15",
+   "summary": "公元 4–5 世纪的希腊文福音书抄本，四福音的次序是马太、约翰、路加、马可，马可福音 16:14 后有一段别的抄本没有的话，称“弗利尔增文”。",
+   "discovery": "1906 年美国收藏家弗利尔（Charles Lang Freer）在埃及开罗附近向古物商购得，出土地没有发掘记录。",
+   "nowAt": "美国华盛顿史密森尼学会弗利尔美术馆",
+   "link": "页面是马可福音 16:12–17，16:14 之后有一段耶稣门徒的话，接着才是“你们往普天下去”（可 16:15）。它说明马可福音结尾在不同抄本里写法不一。",
+   "debate": "马可福音 16:9–20 是不是原来就有，学者长期争论；西奈、梵蒂冈抄本没有这一段，这部抄本有，并多出“弗利尔增文”，学者据此研究结尾怎样被补写。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Codex_Washingtonianus"
+   ],
+   "photos": [
+    {
+     "file": "~Codex Washingtonianus W (032) Mk 16,12-17",
+     "cap": "马可福音 16:12–17，含 16:14 后的“弗利尔增文”（1912 年黑白影印本）"
+    }
+   ],
+   "original": {
+    "lang": "greek",
+    "script": "Τὰ τέσσαρα εὐαγγέλια",
+    "transliteration": "Ta tessara euangelia",
+    "meaningZh": "四福音书"
+   }
+  },
+  {
+   "id": "syriac_sinaiticus",
+   "nameZh": "西奈叙利亚文抄本（古叙利亚文福音书）",
+   "nameEn": "Syriac Sinaiticus",
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮复写本，现存约 142 叶",
+   "refs": [
+    "太 15:22",
+    "太 1:1",
+    "约 6:11"
+   ],
+   "ancient": [
+    "西奈叙利亚文抄本（圣加大肋纳修道院 Syr. 30）"
+   ],
+   "keyVerse": "太 15:22",
+   "summary": "公元 4 世纪末或 5 世纪的古叙利亚文四福音书，抄在羊皮上；8 世纪时被刮去重抄了圣女传，所以是“复写本”，底下的福音书要用技术才能读出。",
+   "discovery": "1892 年英国学者阿格尼丝·史密斯·刘易斯（Agnes Smith Lewis）与姊妹玛格丽特·吉布森在西奈山圣加大肋纳修道院发现，辨认出底下的福音书文字。",
+   "nowAt": "埃及西奈山圣加大肋纳修道院",
+   "link": "古叙利亚文是与耶稣所说亚兰语同属一个语族的语言，这是现存较早的古叙利亚文福音书译本之一。页面是马太福音 15:12–27，包括迦南妇人求医女儿的一段（太 15:22）。",
+   "debate": "与后来通行的叙利亚文译本（别西大译本）是什么关系，学者有不同看法。底下的文字有多处残缺，要靠多次拍照辨认。",
+   "certainty": "考古确凿",
+   "coords": [
+    28.5562,
+    33.9757
+   ],
+   "spotZh": "西奈圣加大肋纳修道院",
+   "map": [
+    "gospels",
+    "matt",
+    15
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Syriac_Sinaiticus",
+    "https://www.sinaimonastery.com/"
+   ],
+   "photos": [
+    {
+     "file": "~Syriac Sinaiticus - fol. 21v",
+     "cap": "马太福音 15:12–27 一叶"
+    }
+   ],
+   "original": {
+    "lang": "syriac",
+    "script": "ܐܘܢܓܠܝܘܢ ܕܡܦܪܫܐ",
+    "transliteration": "Ewangeliyon da-Mepharreshe",
+    "meaningZh": "分别的福音书（古叙利亚文福音书的称呼）"
+   }
+  },
+  {
+   "id": "leningrad_codex",
+   "nameZh": "列宁格勒抄本（希伯来圣经）",
+   "nameEn": "Leningrad Codex",
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮，约 491 叶，整部希伯来圣经",
+   "refs": [
+    "创 1:1",
+    "申 6:4",
+    "申 26:15"
+   ],
+   "ancient": [
+    "列宁格勒抄本 B19A"
+   ],
+   "keyVerse": "创 1:1",
+   "summary": "公元 1008 或 1009 年抄成的整部希伯来圣经（马索拉本），是现存年代明确的完整希伯来文圣经抄本里较早的一部，现代通行的《希伯来文圣经》印刷本多以它为底本。",
+   "discovery": "卷末写明由塞缪尔·便·雅各（Samuel ben Jacob）在开罗抄写，依据亚伦·便·亚设校订的抄本；19 世纪由收藏家菲尔科维奇（Firkovich）收入藏品，后归圣彼得堡图书馆。",
+   "nowAt": "俄罗斯国家图书馆（圣彼得堡，Firkovich I B 19A）",
+   "link": "它保存了完整的旧约希伯来文，页面是抄本里的装饰页。今天读到的创世记 1:1 起的希伯来文，大多是依它排印的。",
+   "debate": "它与阿勒颇抄本都属亚设一系；两者个别字有不同，学者怎样取舍，看法不一。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Leningrad_Codex"
+   ],
+   "photos": [
+    {
+     "file": "File:Leningrad Codex Carpet Page closeup.jpg",
+     "cap": "列宁格勒抄本的装饰页"
+    },
+    {
+     "file": "File:Leningrad Codex Folio 040b.jpg",
+     "cap": "列宁格勒抄本第 40 叶背面"
+    }
+   ],
+   "original": {
+    "lang": "hebrew",
+    "script": "תנ״ך",
+    "transliteration": "Tanakh",
+    "meaningZh": "希伯来圣经（律法书、先知书、圣文集）"
+   }
+  },
+  {
+   "id": "rossano_gospels",
+   "nameZh": "罗萨诺福音书（紫色抄本）",
+   "nameEn": "Rossano Gospels (Codex Purpureus Rossanensis)",
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "紫色羊皮，银墨书写；现存约 188 叶",
+   "refs": [
+    "太 27:11",
+    "太 21:12",
+    "太 26:36"
+   ],
+   "ancient": [
+    "罗萨诺福音书"
+   ],
+   "keyVerse": "太 27:11",
+   "summary": "公元 6 世纪的希腊文福音书抄本，只存马太福音和马可福音（马可福音不全），用银墨写在染紫的羊皮上，配有成幅的福音场景彩画。",
+   "discovery": "1879 年有人在意大利南部卡拉布里亚的罗萨诺主教座堂的圣器室里重新发现，更早怎样传到那里，没有可靠记录。",
+   "nowAt": "意大利罗萨诺教区博物馆（Museo Diocesano e del Codex）；2015 年列入联合国教科文组织《世界记忆名录》",
+   "link": "页面是“耶稣在彼拉多面前”一幅（太 27:11 起）。这是现存较早的、成套为福音故事配图的抄本之一，可看到六世纪的人怎样画这些场景。",
+   "debate": "产地一般认为在叙利亚一带（安提阿的作坊）或君士坦丁堡，各说都没有确证。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Rossano_Gospels",
+    "https://whc.unesco.org/"
+   ],
+   "photos": [
+    {
+     "file": "File:RossanoGospelsFolio8vChristBeforePilate.jpg",
+     "cap": "“耶稣在彼拉多面前”一幅"
+    }
+   ],
+   "original": {
+    "lang": "greek",
+    "script": "Εὐαγγέλιον κατὰ Ματθαῖον",
+    "transliteration": "Euangelion kata Matthaion",
+    "meaningZh": "马太福音（另有马可福音）"
+   }
+  },
+  {
+   "id": "codex_amiatinus",
+   "nameZh": "亚米亚提乌斯抄本（拉丁文武加大圣经）",
+   "nameEn": "Codex Amiatinus",
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮大开本整部圣经",
+   "refs": [
+    "拉 7:6",
+    "拉 7:10",
+    "尼 8:1"
+   ],
+   "ancient": [
+    "亚米亚提乌斯抄本（佛罗伦萨 MS Amiatino 1）"
+   ],
+   "keyVerse": "拉 7:6",
+   "summary": "公元 8 世纪初在英国北部韦尔茅斯—贾罗修道院抄成的整部拉丁文圣经（武加大译本），是同类里保存较好的早期抄本之一。",
+   "discovery": "修道院长塞奥弗里德（Ceolfrith）约在 716 年带着它前往罗马，打算献给教皇，他死在途中，抄本后来传到意大利的亚米亚塔山修道院，因而得名。",
+   "nowAt": "意大利佛罗伦萨劳伦齐亚纳图书馆（MS Amiatino 1）",
+   "link": "页面是抄本里的“文士以斯拉”彩画（拉 7:6）：以斯拉是“通达摩西律法的文士”。它让人看到武加大译本早期的样子，以及中世纪怎样想象以斯拉抄写律法书。",
+   "debate": "以斯拉的画像一般认为是仿自意大利带来的更早的样本，是否出自卡西奥多鲁斯的大抄本，是推测。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Codex_Amiatinus"
+   ],
+   "photos": [
+    {
+     "file": "File:CodxAmiatinusFolio5rEzra.jpg",
+     "cap": "亚米亚提乌斯抄本第 5 叶：文士以斯拉"
+    }
+   ],
+   "original": {
+    "lang": "latin",
+    "script": "Biblia Vulgata",
+    "transliteration": "Biblia Vulgata",
+    "meaningZh": "武加大译本圣经"
+   }
+  },
+  {
+   "id": "gutenberg_bible",
+   "nameZh": "古腾堡圣经（四十二行圣经）",
+   "nameEn": "Gutenberg Bible",
+   "original": {
+    "lang": "latin",
+    "script": "Biblia Latina",
+    "transliteration": "Biblia Latina",
+    "meaningZh": "拉丁文圣经（武加大译本）"
+   },
+   "category": "manuscript",
+   "era": "m_print",
+   "dims": "纸本与羊皮本两种，每页 42 行，两栏",
+   "refs": [
+    "创 1:1",
+    "约 1:1"
+   ],
+   "ancient": [
+    "四十二行圣经",
+    "马萨林圣经"
+   ],
+   "keyVerse": "创 1:1",
+   "summary": "约 1455 年在德国美因茨印成的拉丁文圣经，用的是哲罗姆的武加大译本，每页两栏、每栏 42 行，是欧洲第一部大部头的活字印刷书。",
+   "discovery": "不是出土物，是印刷品。古腾堡与合伙人印了约 180 部，一部分印在纸上，一部分印在羊皮上；留存至今的完整和残缺的本子共四十多部。",
+   "nowAt": "分藏于世界各地图书馆；图中一页来自美国得克萨斯大学哈利·兰瑟姆中心的藏本，另一张是美国国会图书馆的展陈",
+   "link": "页面是哲罗姆写给保利努斯的序信，不属于圣经正文；全书依次是创世记到启示录，经文本身就是和合本所据希伯来文、希腊文的拉丁文译本。印刷让整部圣经第一次能成批、成本较低地复制。",
+   "debate": "具体印了多少部，各家估计不一，约 180 部是常见的说法。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+   ],
+   "photos": [
+    {
+     "file": "File:Gutenberg bible Old Testament Epistle of St Jerome.jpg",
+     "cap": "古腾堡圣经第一卷开头：哲罗姆写给保利努斯的序信（哈利·兰瑟姆中心藏本）"
+    },
+    {
+     "file": "File:Gutenberg Bible on display at the U.S. Library of Congress.jpg",
+     "cap": "美国国会图书馆杰斐逊大楼展出的古腾堡圣经"
+    }
+   ]
+  },
+  {
+   "id": "lindisfarne_gospels",
+   "nameZh": "林迪斯法恩福音书",
+   "nameEn": "Lindisfarne Gospels",
+   "original": {
+    "lang": "latin",
+    "script": "Liber Evangeliorum",
+    "transliteration": "Evangelia Lindisfarnensia",
+    "meaningZh": "福音书"
+   },
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮抄本，拉丁文四福音书",
+   "refs": [
+    "太 1:1",
+    "太 1:18"
+   ],
+   "ancient": [
+    "林迪斯法恩福音书（大英图书馆 Cotton MS Nero D IV）"
+   ],
+   "keyVerse": "太 1:18",
+   "summary": "约公元 700–721 年在英格兰北部林迪斯法恩修道院抄成的拉丁文四福音书，满页装饰图案，是英伦早期基督教艺术的代表作。",
+   "discovery": "一般认为由修士伊德弗里斯（后来做了主教）抄写和装饰。约 10 世纪，修士奥尔德雷德在行间加了古英语的逐字译文，是现存较早的古英语福音书译本之一。",
+   "nowAt": "大英图书馆（伦敦，Cotton MS Nero D IV）",
+   "link": "展示的是马太福音开头：一页是书卷的起首页，一页是太 1:18“耶稣基督降生的事记在下面”一句的 Chi-Rho 大字页。",
+   "debate": "抄写与装饰是否出于同一人之手，学者看法不一；成书年代落在 700 年前后的二十年内，是常见的拟定。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Lindisfarne_Gospels"
+   ],
+   "photos": [
+    {
+     "file": "File:LindisfarneFol27rIncipitMatt.jpg",
+     "cap": "林迪斯法恩福音书第 27 页正面：马太福音起首"
+    },
+    {
+     "file": "File:LindisfarneChiRiho.jpg",
+     "cap": "林迪斯法恩福音书第 29 页正面：马太福音 1:18 的 Chi-Rho 大字页"
+    }
+   ]
+  },
+  {
+   "id": "book_of_kells",
+   "nameZh": "凯尔经",
+   "nameEn": "Book of Kells",
+   "original": {
+    "lang": "latin",
+    "script": "Codex Cenannensis",
+    "transliteration": "Leabhar Cheanannais",
+    "meaningZh": "凯南纳斯抄本（凯尔经）"
+   },
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮抄本，现存 340 叶",
+   "refs": [
+    "太 1:18",
+    "太 1:1"
+   ],
+   "ancient": [
+    "凯尔经（都柏林圣三一学院 MS 58）"
+   ],
+   "keyVerse": "太 1:18",
+   "summary": "约公元 800 年前后由凯尔特修士抄成的拉丁文四福音书，以满页的缠枝、动物纹和人像装饰闻名。",
+   "discovery": "抄写地点在爱奥那岛还是凯尔斯修道院，学界没有定论。1007 年它在凯尔斯被盗，后来找回，封面的金属装饰被拆走。",
+   "nowAt": "都柏林圣三一学院图书馆（MS 58）",
+   "link": "展示的 Chi-Rho 页是太 1:18“耶稣基督降生的事记在下面”的起首字，被画成整页的图案；另一页是“基督坐像”。",
+   "debate": "“基督坐像”一页画的是否就是基督，个别学者有不同的辨认。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Book_of_Kells"
+   ],
+   "photos": [
+    {
+     "file": "File:KellsFol034rChiRhoMonogram.jpg",
+     "cap": "凯尔经第 34 页正面：马太福音 1:18 的 Chi-Rho 页"
+    },
+    {
+     "file": "File:KellsFol032vChristEnthroned.jpg",
+     "cap": "凯尔经第 32 页背面：基督坐像"
+    }
+   ]
+  },
+  {
+   "id": "codex_argenteus",
+   "nameZh": "银色抄本（哥特语福音书）",
+   "nameEn": "Codex Argenteus",
+   "original": {
+    "lang": "latin",
+    "script": "Codex Argenteus",
+    "transliteration": "Codex Argenteus",
+    "meaningZh": "银色抄本"
+   },
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "紫色羊皮，银、金墨书写，现存 188 叶",
+   "refs": [
+    "太 5:1",
+    "路 1:1"
+   ],
+   "ancient": [
+    "银色抄本（乌普萨拉大学图书馆）"
+   ],
+   "keyVerse": "太 5:1",
+   "summary": "公元 6 世纪抄成的哥特语福音书，用银墨和金墨写在染成紫色的羊皮上。译文出自主教乌尔菲拉（4 世纪）的哥特语圣经。",
+   "discovery": "16 世纪在德国韦尔登修道院被人发现，后辗转到布拉格；1648 年瑞典军队攻下布拉格，把它带到瑞典。",
+   "nowAt": "瑞典乌普萨拉大学图书馆",
+   "link": "它是现存篇幅较长的哥特语文献，保存了四福音书中的大部分内容；哥特语圣经是了解当时日耳曼人如何读圣经的主要依据。",
+   "debate": "抄成的具体地点没有定论，一般认为在意大利的东哥特人地区。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Codex_Argenteus"
+   ],
+   "photos": [
+    {
+     "file": "File:Codex argenteus - Open 2 (cropped).png",
+     "cap": "翻开的银色抄本（乌普萨拉大学图书馆）"
+    }
+   ]
+  },
+  {
+   "id": "garima_gospels",
+   "nameZh": "加里马福音书",
+   "nameEn": "Garima Gospels",
+   "original": {
+    "lang": "ethiopic",
+    "script": "ወንጌል",
+    "transliteration": "Wengel",
+    "meaningZh": "福音"
+   },
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮抄本，共三卷",
+   "refs": [
+    "可 1:1",
+    "太 28:19"
+   ],
+   "ancient": [
+    "加里马福音书（埃塞俄比亚阿杜瓦附近的加里马修道院）"
+   ],
+   "keyVerse": "可 1:1",
+   "summary": "埃塞俄比亚古吉兹文（Ge’ez）福音书，传统上说是 5 世纪的修士阿巴·加里马所抄；后来的碳十四测定把其中一卷放在公元 330–650 年之间。",
+   "discovery": "它们一直保存在埃塞俄比亚北部提格雷地区的加里马修道院，修士世代守护，近年才有机会测年和修复。",
+   "nowAt": "埃塞俄比亚阿杜瓦附近的阿巴·加里马修道院",
+   "link": "图中是书中的马可像。马可福音是四福音书中的第二卷，也是这部抄本里被画像的四位福音书作者之一。",
+   "debate": "是否属于现存较早的带插图的基督教抄本，要看测年结果的采信；碳十四测定的年份范围较宽。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Garima_Gospels"
+   ],
+   "photos": [
+    {
+     "file": "File:Illumination-from-Abba-Garima-gospel.jpg",
+     "cap": "加里马福音书中的福音书作者马可像"
+    }
+   ]
+  },
+  {
+   "id": "complutensian_polyglot",
+   "nameZh": "康普鲁顿多语对照圣经",
+   "nameEn": "Complutensian Polyglot Bible",
+   "original": {
+    "lang": "latin",
+    "script": "Biblia Polyglotta Complutensis",
+    "transliteration": "Biblia Polyglotta Complutensis",
+    "meaningZh": "康普鲁顿多语圣经"
+   },
+   "category": "manuscript",
+   "era": "m_print",
+   "dims": "共 6 卷，旧约三种语言并排，新约希腊文与拉丁文对照",
+   "refs": [
+    "创 1:1",
+    "太 1:1"
+   ],
+   "ancient": [
+    "康普鲁顿多语圣经（1514–1517 年印）"
+   ],
+   "keyVerse": "创 1:1",
+   "summary": "西班牙阿尔卡拉（拉丁名 Complutum）印的第一部整本多语对照圣经，枢机主教西斯内罗斯主持。旧约把希伯来文、希腊文七十士译本和拉丁文武加大译本并排，律法书另加亚兰文译本；新约是希腊文与拉丁文对照。",
+   "discovery": "1514–1517 年印成，约 1520–1522 年才获教皇批准发行。新约希腊文先印出，但因发行晚，比伊拉斯谟的希腊文新约（1516）晚面世。",
+   "nowAt": "分藏于西班牙国家图书馆等多处；图为西班牙国家图书馆藏本的扉页",
+   "link": "它让读者在同一页上并读希伯来文、希腊文和拉丁文，对后来的圣经翻译和校勘影响很大。",
+   "debate": "它的希腊文新约依据哪些抄本，学界仍有讨论。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Complutensian_Polyglot_Bible"
+   ],
+   "photos": [
+    {
+     "file": "File:Cisneros' original complutensian polyglot Bible -1.jpg",
+     "cap": "康普鲁顿多语圣经的主页（带枢机主教西斯内罗斯的纹章）"
+    }
+   ]
+  },
+  {
+   "id": "kjv_1611",
+   "nameZh": "钦定版英语圣经（1611 年首版）",
+   "nameEn": "King James Bible, 1611",
+   "original": {
+    "lang": "latin",
+    "script": "The Holy Bible",
+    "transliteration": "The Holy Bible",
+    "meaningZh": "圣经"
+   },
+   "category": "manuscript",
+   "era": "m_print",
+   "dims": "对开本，扉页铜版雕刻",
+   "refs": [
+    "创 1:1",
+    "诗 23:1"
+   ],
+   "ancient": [
+    "钦定版圣经（Authorized Version）"
+   ],
+   "keyVerse": "诗 23:1",
+   "summary": "1611 年出版的英语圣经，英王詹姆士一世下令翻译，47 位学者分组完成，之后三百多年是英语世界通行的圣经译本。",
+   "discovery": "不是出土物，是印刷品。1604 年汉普顿宫会议提出翻译，1611 年由伦敦的罗伯特·巴克印行。",
+   "nowAt": "分藏于大英图书馆等多处图书馆",
+   "link": "扉页上摩西和亚伦分立两侧，上方是十二使徒，四个角落是四福音书作者。内文是整部圣经的英文本。",
+   "debate": "称“钦定”，是因为由国王下令翻译，并不表示国王本人参与了译文。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/King_James_Version"
+   ],
+   "photos": [
+    {
+     "file": "File:KJV-King-James-Version-Bible-first-edition-title-page-1611.jpg",
+     "cap": "1611 年钦定版圣经首版的扉页"
+    }
+   ]
+  },
+  {
+   "id": "genizah_torah_fragment",
+   "nameZh": "开罗藏经库的托拉经卷残片",
+   "nameEn": "Torah Scroll Fragment from the Cairo Genizah",
+   "original": {
+    "lang": "hebrew",
+    "script": "ספר תורה",
+    "transliteration": "Sefer Torah",
+    "meaningZh": "托拉书卷（摩西五经）"
+   },
+   "category": "manuscript",
+   "era": "m_print",
+   "dims": "羊皮经卷残片",
+   "refs": [
+    "申 6:4",
+    "出 20:2"
+   ],
+   "ancient": [
+    "牛津博德利图书馆 MS. Heb. a. 4"
+   ],
+   "keyVerse": "申 6:4",
+   "summary": "开罗老城本·以斯拉会堂的藏经库里发现的希伯来文托拉经卷残片，抄成年代约在 13 世纪，说法并不确定。藏经库保存了约 40 万件犹太文献残页。",
+   "discovery": "按犹太习俗，写有神名的旧经卷不能随手丢弃，要存放进库房。19 世纪末，所罗门·谢克特到开罗把大批残片运回剑桥大学；牛津也分得一部分。",
+   "nowAt": "牛津大学博德利图书馆（MS. Heb. a. 4）",
+   "link": "托拉就是摩西五经。申命记 6:4 以“以色列啊，你要听”开头，接着说“耶和华我们神是独一的主”，这是犹太人每天诵读的经文，也写在这类经卷里。",
+   "debate": "这一件的具体年代和书写地点只给了大致范围，“约 13 世纪”并不确定。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Cairo_Geniza"
+   ],
+   "photos": [
+    {
+     "file": "File:Torah Scroll (MS heb. a. 4).jpg",
+     "cap": "开罗藏经库出土的托拉经卷残片（牛津博德利图书馆 MS. Heb. a. 4）"
+    }
+   ]
+  },
+  {
+   "id": "papyrus_72",
+   "nameZh": "博德默纸草 VII–VIII（P72：犹大书与彼得前后书）",
+   "nameEn": "Papyrus 72 (Bodmer VII–VIII)",
+   "original": {
+    "lang": "greek",
+    "script": "Παπύρος 72",
+    "transliteration": "P72",
+    "meaningZh": "新约纸草 72"
+   },
+   "category": "manuscript",
+   "era": "m_papyri",
+   "dims": "纸草，公元 3–4 世纪，对折页册",
+   "refs": [
+    "彼后 3:18",
+    "彼前 5:14",
+    "犹 1:1"
+   ],
+   "ancient": [
+    "P72",
+    "博德默纸草 VII–VIII"
+   ],
+   "keyVerse": "彼后 3:18",
+   "summary": "公元 3–4 世纪的纸草册子，抄有犹大书和彼得前后书，是这三卷书现存较早的抄本；册子里还抄了别的基督教文章。",
+   "discovery": "1950 年代前后在埃及出土，经瑞士收藏家博德默收购，后一部分捐给梵蒂冈使徒图书馆。",
+   "nowAt": "梵蒂冈使徒图书馆（Pap. Bodmer VIII，彼得前后书）；犹大书部分藏瑞士博德默图书馆",
+   "link": "图是彼得后书的结尾：“你们却要在我们主救主耶稣基督的恩典和知识上有长进……”（彼后 3:18）。",
+   "debate": "这本册子为什么把几卷书与别的文章抄在一起，学界有不同推测。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Papyrus_72"
+   ],
+   "photos": [
+    {
+     "file": "File:Vatican, Apostolic Library Ms Papyrus Bodmer VIII 2 (Papyrus 72) Ending of 2 Peter.jpg",
+     "cap": "P72 的一页：彼得后书结尾（梵蒂冈使徒图书馆）"
+    }
+   ]
+  },
+  {
+   "id": "qumran_scroll_jar",
+   "nameZh": "死海古卷陶罐与罐盖",
+   "nameEn": "Dead Sea Scroll jar and lid",
+   "category": "manuscript",
+   "era": "m_scrolls",
+   "dims": "陶，罐高 62、径 27.9 厘米，约前 2 世纪；藏品号 64.26a, b",
+   "refs": [
+    "耶 32:14",
+    "赛 34:16",
+    "诗 119:105"
+   ],
+   "ancient": [
+    "死海古卷"
+   ],
+   "keyVerse": "耶 32:14",
+   "summary": "一只高 62 厘米的细长陶罐，配一个盖子，是昆兰一带用来存放皮卷的容器。1947 年第一批死海古卷就是装在这样的罐里，被牧羊少年在洞中发现。",
+   "discovery": "1947 年起在昆兰一带的洞穴里发现了死海古卷和成批的陶罐。这一件是约旦哈希姆王国 1964 年赠给大都会博物馆的；馆方记为昆兰第 1 洞（Cave 1Q）出土。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "耶利米奉主的话，把买地的契据“要将这封缄的和敞着的两张契放在瓦器里，可以存留多日”（耶 32:14）。昆兰的陶罐是同一做法的实物：把卷子放进封好的罐里，保存了两千多年。",
+   "debate": "昆兰陶罐的特殊形状是不是只有昆兰才有，以及罐子到底是谁、什么时候放进洞里的，学者有不同意见；这一件的出处只能说到“约旦赠送”这一层。",
+   "certainty": "考古确凿",
+   "coords": [
+    31.7416,
+    35.4592
+   ],
+   "spotZh": "昆兰（今西岸死海西北岸）",
+   "map": [
+    "kingdom_exile",
+    "jer",
+    32
+   ],
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/325659",
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:325659:0",
+     "cap": "死海古卷陶罐与罐盖（大都会博物馆）"
+    }
+   ]
+  },
+  {
+   "id": "armenian_gospels_1434",
+   "nameZh": "亚美尼亚文四福音书抄本（1434/35 年）",
+   "nameEn": "Four Gospels in Armenian (1434/35)",
+   "category": "manuscript",
+   "era": "m_print",
+   "dims": "纸本，蛋彩与金，压印皮革封面，高 28.1、宽 19.4、厚 8.5 厘米，1434/35 年；藏品号 2010.108",
+   "refs": [
+    "约 1:1",
+    "太 28:19",
+    "路 24:51"
+   ],
+   "ancient": [
+    "亚美尼亚文福音书"
+   ],
+   "keyVerse": "约 1:1",
+   "summary": "一部 15 世纪的亚美尼亚文福音书抄本，馆方标明抄成于 1434/35 年。书里有整页的彩绘与金色，皮革封面压有花纹。亚美尼亚在公元 301 年前后成为较早以基督教为国教的国家，用亚美尼亚文抄写福音书的传统一直延续。",
+   "discovery": "大都会博物馆 2010 年购入，馆方没有公开更早的收藏经过。书尾题记说明：这部书是抄写人马尔加尔（Margar）受西翁主教（Sion）之命，为莫克（Mokk’）的圣乔治修道院抄的。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "书中是四卷福音书（马太、马可、路加、约翰）的亚美尼亚文译本，彩绘页画的是福音书里的情节。它让人看到福音在东方教会被怎样抄写和装饰。",
+   "debate": "亚美尼亚文圣经是 5 世纪初由梅斯罗普等人创制文字后译出的；译本据希腊文还是叙利亚文，学者有不同看法。馆方说，15 世纪蒙古人统治下，凡湖（Lake Van）一带的希赞（Khizan）地区，画家形成了这种有戏剧感的叙事画风，这部抄本就是代表。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/478665",
+    "https://en.wikipedia.org/wiki/Gospel_Book"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:478665:0",
+     "cap": "彩绘跨页（亚美尼亚文福音书，大都会博物馆 2010.108）"
+    },
+    {
+     "file": "MET:478665:4",
+     "cap": "整页彩绘"
+    }
+   ]
+  },
+  {
+   "id": "carolingian_gospel_book",
+   "nameZh": "加洛林福音书抄本（约 825–850 年）",
+   "nameEn": "Gospel Book (Carolingian, ca. 825–50)",
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮纸，墨与不透明水彩，约公元 825–850 年；藏品号 2015.560",
+   "refs": [
+    "太 1:1",
+    "可 1:1",
+    "路 1:1",
+    "约 1:1"
+   ],
+   "ancient": [
+    "优西比乌正典对照表"
+   ],
+   "keyVerse": "太 1:1",
+   "summary": "一部在今法国一带抄写的拉丁文福音书，约成于加洛林王朝的公元 825–850 年。书里有用彩色拱门和立柱画成的“正典对照表”：按四福音书的编号对照相同或相近的段落。",
+   "discovery": "纽约中世纪艺术馆分馆（The Cloisters）2015 年购入，馆方记为加洛林时期、可能在今法国的梅斯（Metz）制作。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "四福音书各有开头（太 1:1、可 1:1、路 1:1、约 1:1）。凯撒利亚的优西比乌在 4 世纪编出段落对照表，抄本里把它画在一排拱门里，页首写着四卷书的名字缩写。",
+   "debate": "馆方说这部书也许是为一位王后做的，只有“正典对照表”有彩绘；抄本原来属于哪座修道院，馆方没有写。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/693765",
+    "https://en.wikipedia.org/wiki/Eusebian_Canons"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:693765:4",
+     "cap": "福音书抄本里的正典对照表页（大都会博物馆 2015.560）",
+     "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paris_bible_c1250",
+   "nameZh": "13 世纪中叶法国拉丁文《圣经》",
+   "nameEn": "Bible (French, ca. 1250–75)",
+   "category": "manuscript",
+   "era": "m_print",
+   "dims": "羊皮纸抄本，蛋彩与金，约公元 1250–1275 年；藏品号 1997.320",
+   "refs": [
+    "创 1:1",
+    "约 1:1",
+    "诗 1:1"
+   ],
+   "ancient": [
+    "拉丁通俗译本"
+   ],
+   "keyVerse": "创 1:1",
+   "summary": "一部法国的拉丁文整本《圣经》抄本，馆方记为约 1250–1275 年在巴黎制作，属于巴黎大学周围作坊做的“大学《圣经》”一类：字体细密、插图小而精致，有 81 个带人物画的首字母，比同类《圣经》大得多、插图也更多。创世记开头用叠在一起的八瓣花形画出创造的七天，下面有一位跪着的多明我会修士的剪影，对着十字架上的基督。",
+   "discovery": "馆方记为巴黎制作，大都会博物馆 1997 年购入。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "书里抄的是拉丁文《圣经》，把旧约、新约合在一册里。13 世纪前，圣经通常分成好几大册；这种小字单册的做法让学生和传道人能随身携带。",
+   "debate": "拉丁通俗译本（武加大）出自 4 世纪末哲罗姆的翻译，中世纪的抄本在文字上有不少差异；开头那位跪着的多明我会修士是谁，馆方没有写。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/466297",
+    "https://en.wikipedia.org/wiki/Paris_Bible"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:466297:0",
+     "cap": "拉丁文《圣经》的一个跨页，带首字母彩饰（大都会博物馆 1997.320）"
+    },
+    {
+     "file": "MET:466297:2",
+     "cap": "另一跨页"
+    }
+   ]
+  },
+  {
+   "id": "aleppo_codex",
+   "nameZh": "阿勒颇抄本（希伯来圣经）",
+   "nameEn": "Aleppo Codex",
+   "original": null,
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮，原为 487 叶；1958 年回到以色列时约缺 40%",
+   "refs": [
+    "申 33:1",
+    "申 32:51",
+    "申 33:18"
+   ],
+   "ancient": [
+    "阿勒颇抄本"
+   ],
+   "keyVerse": "申 33:1",
+   "summary": "公元 10 世纪前半抄写、加注（一般认为在太巴列）的完整希伯来文圣经（马索拉本），经文与注音由亚伦·便·亚设（Aaron ben Asher）一系校订，被后世奉为标准。",
+   "discovery": "长期保存在叙利亚阿勒颇的犹太会堂；1947 年反犹骚乱中会堂被烧，抄本失踪，1958 年被偷运到以色列。",
+   "nowAt": "以色列博物馆圣书之龛（耶路撒冷）",
+   "link": "照片这一页从申命记 32:51（米利巴水的事）起，接着是 33:1“这是神人摩西临死之先为以色列人所祝的福”，再到 33 章对各支派的祝福，如“西布伦哪，你出外可以欢喜”（申 33:18）。抄本里标注的元音和重音，是今天读希伯来文圣经的主要依据之一。",
+   "debate": "1947–1958 年间丢失的部分，包括摩西五经的大部分，是被烧毁还是被人拿走，至今没有定论，后来只零星找回过少数残叶。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Aleppo_Codex"
+   ],
+   "refAuthority": "维基百科（英文）",
+   "photos": [
+    {
+     "file": "WEB:aleppo_deut",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aleppo_Codex_(Deut).jpg?width=1280",
+     "page": "https://commons.wikimedia.org/wiki/File:Aleppo_Codex_(Deut).jpg",
+     "author": "抄写：Shlomo ben Buya'a（10 世纪）；照片：Ardon Bar Hama，来源方本-兹维研究所（aleppocodex.org）标注 © 2007",
+     "credit": "Wikimedia Commons 文件页；Commons 判为公有领域，但来源方自称版权 © 2007，故授权未明",
+     "cap": "阿勒颇抄本申命记 32–33 章的一页"
+    }
+   ]
+  },
+  {
+   "id": "constantinople_gospel_book",
+   "nameZh": "君士坦丁堡希腊文福音书抄本（约 11 世纪，附注释）",
+   "nameEn": "Gospel Book with Commentaries (Byzantium, c. 1000–1100)",
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮，墨、蛋彩与金，页面 28 × 23 厘米，共 428 叶，皮革封面，约公元 1000–1100 年；藏品号 1942.152",
+   "refs": [
+    "太 1:1",
+    "可 1:1",
+    "路 1:1",
+    "约 1:1"
+   ],
+   "ancient": [
+    "希腊文福音书"
+   ],
+   "keyVerse": "约 1:1",
+   "summary": "一部希腊文的四福音书抄本，共 428 叶。四卷福音书的开头各有一页彩绘边饰，画出福音书作者，周围有孔雀与泉水：孔雀象征灵魂不死，泉水象征生命的源头。馆方说这部书的精致程度是君士坦丁堡修道院的特点。",
+   "discovery": "1942 年克利夫兰艺术博物馆从纽约古董商凯勒基安（Dikran Kelekian）手里购入，馆方没有公开更早的收藏经过。",
+   "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+   "link": "四卷福音书各自的开头：太 1:1、可 1:1、路 1:1、约 1:1。书里的“注释”是与经文一起抄写的教父注解，说明拜占庭教会读福音书时是连着注释一起读的。",
+   "debate": "抄写的具体修道院，馆方只写到“君士坦丁堡”的风格；抄本是否经过后人拼合、补页，要看专门的研究。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://clevelandart.org/art/1942.152",
+    "https://en.wikipedia.org/wiki/Byzantine_illuminated_manuscripts"
+   ],
+   "refAuthority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "CMA:1942.152:alt6",
+     "cap": "福音书开头页：金色标题框，两只鹧鸪夹着泉水瓶，左边坐着写书的福音书作者（克利夫兰艺术博物馆 1942.152）"
+    },
+    {
+     "file": "CMA:1942.152",
+     "cap": "合上的希腊文福音书抄本，皮革封面（克利夫兰艺术博物馆 1942.152）"
+    }
+   ]
+  },
+  {
+   "id": "armenian_gospels_amida",
+   "nameZh": "阿米达亚美尼亚文福音书（17 世纪初，沃尔特斯）",
+   "nameEn": "Armenian Gospels of Amida (Walters W.541)",
+   "category": "manuscript",
+   "era": "m_print",
+   "dims": "彩绘亚美尼亚文福音书抄本，17 世纪初；沃尔特斯艺术博物馆编号 Ms. W.541",
+   "refs": [
+    "太 1:1",
+    "可 1:1",
+    "路 1:1",
+    "约 1:1"
+   ],
+   "ancient": [
+    "亚美尼亚文福音书"
+   ],
+   "keyVerse": "太 1:1",
+   "summary": "17 世纪初在亚美尼亚抄写的彩绘福音书。书里有彩绘的福音书作者像和繁复的福音书对照表（把四福音书里相同的故事列在一起），页边还有较简单的小插画，常与旁边的经文相连。",
+   "discovery": "书末有长篇题记：一位名叫纳帕特（Napat’）的妇女为自己和家人出资请人抄写，作为纪念，并把书献给阿米达（今土耳其迪亚巴克尔）的圣塞吉斯教堂。画师是霍瓦内斯（Hovannes），抄写人是梅尔孔（Melk’on），两人合作过多部抄本。",
+   "nowAt": "美国巴尔的摩沃尔特斯艺术博物馆（Walters Art Museum）",
+   "link": "四福音书的开头：“亚伯拉罕的后裔、大卫的子孙，耶稣基督的家谱。”（太 1:1）“神的儿子耶稣基督福音的起头。”（可 1:1）“太初有道，道与神同在，道就是神。”（约 1:1）亚美尼亚是较早以基督教为国教的国家之一（约公元 301 年）。",
+   "debate": "照片里的页面是哪一卷福音书的开篇，以抄本为准；页首的有翼天使一般是马太福音的象征，但这里只作辨认的参考。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://commons.wikimedia.org/wiki/File:Illuminated_Manuscript,_Amida_Gospels,_Walters_Art_Museum,_Ms_W.541,_fol._11r.jpg",
+    "https://en.wikipedia.org/wiki/Gospel_Book"
+   ],
+   "refAuthority": "沃尔特斯艺术博物馆（经维基共享资源页面）与维基百科（英文）",
+   "photos": [
+    {
+     "file": "File:Illuminated Manuscript, Amida Gospels, Walters Art Museum, Ms W.541, fol. 11r.jpg",
+     "cap": "阿米达福音书：开篇页，页首有天使像（Ms W.541，11 叶正面）"
+    },
+    {
+     "file": "File:Illuminated Manuscript, Amida Gospels, Walters Art Museum, Ms W.541, fol. 5r.jpg",
+     "cap": "阿米达福音书：福音书对照表（Ms W.541，5 叶正面）"
+    }
+   ]
+  },
+  {
+   "id": "samaritan_pentateuch_add1846",
+   "nameZh": "撒玛利亚五经抄本（剑桥，约 1100 年）",
+   "nameEn": "Samaritan Pentateuch (Cambridge, MS Add.1846, “Codex Zurbil”)",
+   "category": "manuscript",
+   "era": "m_codices",
+   "dims": "羊皮，227 叶，页高 27、宽 21 厘米，约公元 1100 年（不晚于 1149 年）；馆藏号 MS Add.1846",
+   "refs": [
+    "申 27:4",
+    "约 4:9",
+    "约 4:20"
+   ],
+   "ancient": [
+    "撒玛利亚五经",
+    "基利心山"
+   ],
+   "keyVerse": "约 4:20",
+   "summary": "用撒玛利亚文字（古希伯来文字的一个分支）抄写的摩西五经。馆方认为它是现存撒玛利亚五经抄本里年代居首的一部，约抄于 12 世纪初，很可能在示剑（今纳布卢斯）。每卷书末有用撒玛利亚希伯来文、亚兰文和阿拉伯文写的题记与批注，抄写的手有五位。",
+   "discovery": "1864 年曾在耶路撒冷被人查看，1895 年入藏剑桥大学图书馆。书里的题记保存了它的流传：创世记卷末（53 叶正面）记它在约 1275 年属于梅沙尔玛（Mešalma b. Abi Beraḵata）并经他修复，他女儿 14 世纪卖了它；出埃及记卷末（103 叶正面）记 1149–1150 年弥特帕西亚（Miṯpaṣia）以 25 舍客勒从弟弟手里买下。",
+   "nowAt": "英国剑桥大学图书馆（Cambridge University Library）（MS Add.1846）",
+   "link": "“我们的祖宗在这山上礼拜，你们倒说，应当礼拜的地方是在耶路撒冷。”（约 4:20）那位撒玛利亚妇人说的“这山”就是基利心山。撒玛利亚人只承认摩西五经，他们的五经在申命记 27:4 把立石、筑坛的山写作基利心山，而犹太人的抄本写作以巴路山。",
+   "debate": "抄本卷末一条旁注说它是巴比伦王放火时被救出来的，旁边写着所罗巴伯在场（所以有“所罗巴伯抄本”之称），馆方的说明认为这个说法难以令人信服。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://cudl.lib.cam.ac.uk/view/MS-ADD-01846",
+    "https://en.wikipedia.org/wiki/Samaritan_Pentateuch"
+   ],
+   "refAuthority": "剑桥数字图书馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "CUDL:MS-ADD-01846:113",
+     "cap": "撒玛利亚五经抄本：创世记卷末的一页，有题记（剑桥大学图书馆 MS Add.1846，53 叶正面）"
+    },
+    {
+     "file": "CUDL:MS-ADD-01846:213",
+     "cap": "撒玛利亚五经抄本：出埃及记卷末的一页，有购书题记（103 叶正面）"
+    }
+   ]
+  },
+  {
+   "id": "ethiopian_psalter_page_david",
+   "nameZh": "埃塞俄比亚羊皮书页：大卫弹琴（15 世纪）",
+   "nameEn": "Ethiopian manuscript page: King David with a stringed instrument",
+   "original": null,
+   "category": "manuscript",
+   "era": "m_print",
+   "dims": "羊皮彩绘单页，高 26 × 宽 19.5 厘米，15 世纪；藏品号 2004-7-7",
+   "refs": [
+    "撒上 16:23",
+    "诗 150:3"
+   ],
+   "ancient": [
+    "诗篇"
+   ],
+   "keyVerse": "撒上 16:23",
+   "summary": "一张埃塞俄比亚东正教的羊皮书页，正面画着一位拿着弦乐器的人物，身穿红袍，头上扎着带子。馆方图版说明写的是大卫王弹琴，这样的画原来订在含《诗篇》的圣经抄本里。纸页背面是修道院里抄写员练字留下的笔画（照片上看是埃塞俄比亚教会用的文字）。",
+   "discovery": "原属约瑟与帕特里夏·布鲁米特（Brumit）夫妇的收藏，2004 年捐给史密森尼国家非洲艺术博物馆。这一页从哪部抄本、哪座修道院拆下来，馆方没有记录。馆方说本馆一般不收单页，免得鼓励拆散书籍，这一页是个例外。",
+   "nowAt": "美国华盛顿史密森尼国家非洲艺术博物馆（Open Access）",
+   "link": "扫罗被恶魔扰乱的时候，“大卫就拿琴，用手而弹，扫罗便舒畅爽快，恶魔离了他”（撒上 16:23）。《诗篇》末篇也劝人“鼓瑟弹琴赞美他”（诗 150:3）。埃塞俄比亚的教会把《诗篇》当作大卫的诗歌来读，抄本里配大卫的像是常见做法。",
+   "debate": "图中人物是大卫，依据只有馆方的说明，页上没有留下可核对的题名。画里的乐器更像埃塞俄比亚的箱形琴，不是大卫时代以色列人用的琴，画家画的是自己时代的乐器。这是从原书拆下的单页，页面只有 15 世纪这个大致年代。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Ethiopian_Orthodox_Tewahedo_Church"
+   ],
+   "refAuthority": "史密森尼国家非洲艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "SI:nmafa_2004-7-7:0",
+     "cap": "埃塞俄比亚羊皮书页正面：大卫弹琴（史密森尼国家非洲艺术博物馆 2004-7-7，15 世纪）"
+    },
+    {
+     "file": "SI:nmafa_2004-7-7:1",
+     "cap": "同一页的背面：抄写员练字的笔画与涂画（照片上看是埃塞俄比亚教会用的文字）"
+    }
+   ]
+  }
+ ]
+}

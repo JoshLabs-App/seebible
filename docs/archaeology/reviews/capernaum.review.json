@@ -1,0 +1,21 @@
+{
+  "cityId": "capernaum",
+  "decisionRef": "D-361",
+  "reviewDate": "2026-12-09",
+  "reviewerRole": "巴比伦与迦百农独立盲审官（物理隔离只读子代理二轮复审 PASS + D-361 联合校验）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）；D-545 底稿同步与迦百农尺寸独立盲审：未参与改动的独立只读会话（task_aa38288a3290）",
+  "verdict": "PASS",
+  "bundleSha256": "986e5e0f1f6ac9df38cbbd43999e3dd9185a965de36fc6818cf26d72f5462411",
+  "perFileSha256": {
+    "src/data/archaeology/capernaum.dossier.json": "3ff76bbb4d6d72a48629577d405633b3cc4262d4d90ba5fadacf9bb422b27979",
+    "public/models/capernaum-synagogue.glb": "9f1e5b056782a0b036454682ebaeac51a2dd4b131940a86890252807f8682d9d",
+    "public/models/galilee-boat.glb": "9d1e12bfad23e1506010b1d8c9ad27e88f294b75007a4771cf4dac1a52be09c6"
+  },
+  "summary": "完成迦百农 S 级定案卡（D-361）、三份冻结史料 SHA-256、2 个权威 GLB（capernaum-synagogue.glb / galilee-boat.glb）与 9 件博物馆展品卡联合锁定；一世纪黑玄武岩会堂地层与四世纪白石灰岩大礼堂严格隔离，8.2×2.3m 渔船、彼得之家与迦百农泉经独立盲审复核全数 PASS。（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 9 处文字改动，不沿用改动者结论。改 1 句：八角教堂说明删去「（中心设八角洗礼池）」，洗礼池实在后来加建的东侧后殿，不在中心（据二手资料与通行发掘综述，Corbo / Loffreda 原报告未读到）。其余通过。详见 docs/museum-wording-D534.md 第三轮）（2026-12-19 D-543 追出处核定 D-537 留下的拿不准条目，只改文字；独立盲审逐处自查出处，本馆被指出的问题已照改，哈希已重算，逐条依据见 docs/museum-wording-D534.md 第四轮。）（2026-12-19 D-545 冻结史料与定案表同步到 D-543 核定结果，迦百农方室尺寸、围墙周长与八角堂年代按发掘者原文改正；独立盲审指出的漏改已照改，冻结清单与本单哈希已重算，见 docs/museum-wording-D534.md 第五轮。）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/capernaum/ 三份一手与考古基准 SHA-256 100% 匹配",
+    "反穿越地层隔离 PASS：严禁在 1 世纪福音书分幕显示 4 世纪白石灰岩大礼堂或 5 世纪八角堂",
+    "原典与希腊/希伯来原文 PASS：Καφαρναούμ 拼写、太 18:6 倒不如及 בֵּית הַכְּנֶסֶת בִּכְפַר נָחוּם 语法全数准确",
+    "博物馆资料库静态微包与 GLB PASS：public/data/packs/archaeology/capernaum.json 9 张展品卡及 2 个 GLB 节点全部通过校验",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 9 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

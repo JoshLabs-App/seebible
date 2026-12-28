@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "呼召犹大和耶路撒冷开垦荒地行心割礼洗去恶念，预言北方狮子出丛林、大军围困如云车旋风使地空虚混沌，先知痛心肺腑如听锡安产难哭号。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "耶 4:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 4:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 4:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 4:1",
+   "verses": "1-31",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "开垦荒地除污秽并见北方大毁灭",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

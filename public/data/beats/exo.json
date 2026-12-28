@@ -1,0 +1,2384 @@
+{
+  "version": 1,
+  "bookId": "exo",
+  "people": {
+    "pharaoh_oppression": {
+      "zh": "埃及新王"
+    },
+    "shiphrah": {
+      "zh": "施弗拉"
+    },
+    "puah": {
+      "zh": "普阿"
+    },
+    "jochebed": {
+      "zh": "摩西的母亲"
+    },
+    "miriam": {
+      "zh": "米利暗",
+      "figureId": "miriam"
+    },
+    "pharaoh_daughter": {
+      "zh": "法老的女儿"
+    },
+    "moses": {
+      "zh": "摩西",
+      "figureId": "moses"
+    },
+    "zipporah": {
+      "zh": "西坡拉"
+    },
+    "jethro": {
+      "zh": "叶忒罗"
+    },
+    "aaron": {
+      "zh": "亚伦",
+      "figureId": "aaron"
+    },
+    "pharaoh_exodus": {
+      "zh": "法老",
+      "spriteId": "pharaoh_egypt",
+      "figureId": "pharaoh-exodus"
+    },
+    "joshua": {
+      "zh": "约书亚",
+      "figureId": "joshua"
+    },
+    "hur": {
+      "zh": "户珥"
+    },
+    "nadab": {
+      "zh": "拿答"
+    },
+    "abihu": {
+      "zh": "亚比户"
+    },
+    "bezalel": {
+      "zh": "比撒列"
+    },
+    "oholiab": {
+      "zh": "亚何利亚伯"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "以色列人在埃及繁茂",
+        "event": "雅各众子共七十人来到埃及；约瑟那一代人死后，以色列人生养众多，极其强盛。",
+        "placeId": "gen_goshen",
+        "placeLabel": "埃及",
+        "placeRef": "出 1:7",
+        "cast": [],
+        "approx": true,
+        "quiet": true,
+        "placeNote": "经文记以色列人在埃及歌珊地繁茂；台口取歌珊地示意。",
+        "stage": {
+          "lat": 30.82,
+          "lon": 31.82,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 14,
+        "title": "新王苦害以色列人",
+        "event": "不认识约瑟的新王起来，派督工辖制以色列人，叫他们和泥做砖，建造比东和兰塞两座积货城。",
+        "placeId": "ex_rameses",
+        "placeLabel": "比东与兰塞",
+        "placeRef": "出 1:11",
+        "cast": [
+          "pharaoh_oppression"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 1:11"
+          },
+          {
+            "kind": "city",
+            "ref": "出 1:11"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "比东与兰塞",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 22,
+        "title": "收生婆敬畏神",
+        "event": "埃及王命希伯来收生婆施弗拉和普阿杀害男孩；她们敬畏神，存留男孩性命。法老又命众民将男孩丢在河里。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 1:15",
+        "cast": [
+          "pharaoh_oppression",
+          "shiphrah",
+          "puah"
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "蒲草箱中的摩西",
+        "event": "利未家妇人生下儿子藏了三个月，放在蒲草箱搁在河边芦荻中；法老女儿看见就收养他，起名叫摩西。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及河边",
+        "placeRef": "出 2:3",
+        "cast": [
+          "jochebed",
+          "miriam",
+          "pharaoh_daughter",
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "reed",
+            "ref": "出 2:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及河边",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 11,
+        "to": 15,
+        "title": "摩西逃往米甸",
+        "event": "摩西长大后打死欺负希伯来弟兄的埃及人；法老得知想杀他，摩西便逃往米甸地居住。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 2:11",
+        "cast": [
+          "moses",
+          "pharaoh_oppression"
+        ],
+        "toPlaceId": "ex_midian",
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 16,
+        "to": 22,
+        "title": "井旁相助与成家",
+        "event": "摩西在米甸井旁赶走欺负人的牧羊人，助祭司七女饮羊；流珥留他同住，将女儿西坡拉给他为妻，生革舜。",
+        "placeId": "ex_midian",
+        "placeLabel": "米甸井旁",
+        "placeRef": "出 2:16",
+        "cast": [
+          "moses",
+          "zipporah",
+          "jethro"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "出 2:16"
+          },
+          {
+            "kind": "sheep",
+            "ref": "出 2:16"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记摩西在米甸地井旁与叶忒罗家；台口取米甸地示意。",
+        "stage": {
+          "lat": 28.49,
+          "lon": 35.02,
+          "label": "米甸井旁",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 23,
+        "to": 25,
+        "title": "神听见以色列人的哀声",
+        "event": "过了多年，埃及王死了；以色列人因作苦工叹息哀求，神听见他们的哀声，记念与列祖所立的约。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 2:23",
+        "cast": [],
+        "approx": true,
+        "quiet": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "荆棘火焰中的呼召",
+        "event": "摩西牧羊到神的山何烈山，耶和华的使者从荆棘火焰中显现，呼召摩西去见法老，领以色列人出埃及。",
+        "placeId": "ex_sinai",
+        "placeLabel": "何烈山",
+        "placeRef": "出 3:1",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "出 3:1"
+          },
+          {
+            "kind": "thornbush",
+            "ref": "出 3:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "何烈山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 11,
+        "to": 22,
+        "title": "「我是自有永有的」",
+        "event": "神向摩西启示自己的名为「自有永有的」，嘱咐他招聚以色列长老同去见法老，求容百姓往旷野祭祀神。",
+        "placeId": "ex_sinai",
+        "placeLabel": "何烈山",
+        "placeRef": "出 3:12",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "何烈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "杖变蛇与亚伦作口",
+        "event": "神赐摩西杖变蛇、手长麻风又复原、水变血三样神迹，并差能言的哥哥亚伦作他的口，同拿杖行神迹。",
+        "placeId": "ex_sinai",
+        "placeLabel": "何烈山",
+        "placeRef": "出 4:2",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "何烈山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 18,
+        "to": 20,
+        "title": "辞别岳父回埃及",
+        "event": "摩西回到米甸向岳父叶忒罗辞行，带着妻子西坡拉和两个儿子骑驴回埃及地去，手里拿着神的杖。",
+        "placeId": "ex_midian",
+        "placeLabel": "米甸",
+        "placeRef": "出 4:19",
+        "cast": [
+          "moses",
+          "jethro",
+          "zipporah"
+        ],
+        "toPlaceId": "ex_rameses",
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "出 4:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记摩西在米甸地井旁与叶忒罗家；台口取米甸地示意。",
+        "stage": {
+          "lat": 28.49,
+          "lon": 35.02,
+          "label": "米甸",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 21,
+        "to": 26,
+        "title": "路上住宿处行割礼",
+        "event": "摩西在回埃及路上住宿的地方，西坡拉拿火石割下儿子的阳皮。",
+        "placeId": null,
+        "placeLabel": "回埃及路上",
+        "placeRef": "出 4:24",
+        "cast": [
+          "moses",
+          "zipporah"
+        ],
+        "placeNote": "经文只记路上住宿的地方，未记确切地名"
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "title": "亚伦往旷野遇见摩西",
+        "event": "亚伦往旷野去，在神的山遇见摩西，与他亲嘴；摩西将神的话语和神迹都告诉了亚伦。",
+        "placeId": "ex_sinai",
+        "placeLabel": "神的山",
+        "placeRef": "出 4:27",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "神的山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 29,
+        "to": 31,
+        "title": "回埃及招聚长老",
+        "event": "摩西、亚伦回埃及招聚以色列众长老，亚伦述说神的话并行神迹，百姓就信服低头下拜。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 4:29",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 4:29"
+          }
+        ],
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "初次见法老与加重苦工",
+        "event": "摩西、亚伦见法老求容百姓往旷野守节；法老不肯，反吩咐督工不再给草作砖，砖数却一点不可减少。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及王宫",
+        "placeRef": "出 5:1",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及王宫",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 10,
+        "to": 19,
+        "title": "官长入宫哀求",
+        "event": "督工催逼百姓捡碎秸作砖，以色列官长因交不足砖数挨打，入宫向法老哀求仍不获准。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 5:15",
+        "cast": [
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 5:15"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 20,
+        "to": 23,
+        "title": "官长责备与摩西呼求",
+        "event": "以色列官长离了法老正遇见摩西、亚伦，就责备他们；摩西回到耶和华面前倾诉。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 5:20",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 5:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "重申拯救之约",
+        "event": "神重申以大能的手救赎以色列人出埃及、领进迦南之约；摩西转告百姓，他们因苦工愁烦不肯听。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及地",
+        "placeRef": "出 6:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 14,
+        "to": 30,
+        "title": "以色列家谱与差遣",
+        "event": "记流便、西缅及利未族暗兰、亚伦、摩西的家谱；神再吩咐摩西、亚伦去对法老说容以色列人出埃及。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及地",
+        "placeRef": "出 6:28",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "亚伦的杖吞术士的杖",
+        "event": "八十岁的摩西与八十三岁的亚伦进见法老；亚伦丢杖变蛇，埃及术士也照样行，但亚伦的杖吞了他们的杖。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及王宫",
+        "placeRef": "出 7:10",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "serpent",
+            "ref": "出 7:10"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及王宫",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 14,
+        "to": 25,
+        "title": "第一灾：河水变血",
+        "event": "早晨法老来到河边，亚伦在法老眼前举杖击打河水，河水变血、鱼死河臭；满了七天，法老仍心硬不听。",
+        "placeId": "ex_rameses",
+        "placeLabel": "尼罗河边",
+        "placeRef": "出 7:15",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "尼罗河边",
+          "clearKm": 5
+        }
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "第二灾：蛙灾",
+        "event": "亚伦伸杖在埃及诸水以上，青蛙遮满埃及地；法老求摩西祈祷，蛙死成堆遍地腥臭，灾祸松缓后法老又心硬。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 8:6",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "出 8:3"
+          },
+          {
+            "kind": "house",
+            "ref": "出 8:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 16,
+        "to": 19,
+        "title": "第三灾：虱灾",
+        "event": "亚伦伸杖击打地上尘土，埃及遍地人畜身上都有了虱子；行法术的不能照行，对法老说「这是神的手段」。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 8:17",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 20,
+        "to": 32,
+        "title": "第四灾：蝇灾",
+        "event": "苍蝇成大群进入法老宫殿与埃及房屋，唯独歌珊地没有；法老曾允去旷野但不可走远，蝇去后又硬心。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及与歌珊",
+        "placeRef": "出 8:22",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "出 8:24"
+          },
+          {
+            "kind": "house",
+            "ref": "出 8:21"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及与歌珊",
+          "clearKm": 5
+        }
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "第五灾：畜疫之灾",
+        "event": "耶和华使埃及田间的马、驴、骆驼、牛群、羊群染上重重瘟疫几乎死尽，唯独以色列人的牲畜一个未死。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及田间",
+        "placeRef": "出 9:6",
+        "cast": [
+          "moses",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "出 9:3"
+          },
+          {
+            "kind": "sheep",
+            "ref": "出 9:3"
+          },
+          {
+            "kind": "camels",
+            "ref": "出 9:3"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "出 9:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及田间",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 12,
+        "title": "第六灾：起泡的疮",
+        "event": "摩西、亚伦取炉灰在法老面前向天扬起，在埃及人畜身上成了起泡的疮，行法术的也站立不住。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及王宫",
+        "placeRef": "出 9:10",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及王宫",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 13,
+        "to": 35,
+        "title": "第七灾：雷轰冰雹",
+        "event": "摩西向天伸杖，雷轰与搀杂火的冰雹击打埃及田间人畜与麻、大麦，唯独歌珊地没有冰雹；灾止后法老仍心硬。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及与歌珊",
+        "placeRef": "出 9:26",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "出 9:25"
+          },
+          {
+            "kind": "wheat",
+            "ref": "出 9:31"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及与歌珊",
+          "clearKm": 5
+        }
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "第八灾：蝗灾",
+        "event": "摩西伸杖，东风刮来蝗虫遮满埃及地面吃尽残余青物；法老急召摩西、亚伦认罪，西风吹走蝗虫后仍不容去。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及王宫",
+        "placeRef": "出 10:13",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "locust",
+            "ref": "出 10:4"
+          },
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "出 10:6"
+          },
+          {
+            "kind": "tree",
+            "ref": "出 10:5"
+          },
+          {
+            "kind": "house",
+            "ref": "出 10:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及王宫",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 21,
+        "to": 29,
+        "title": "第九灾：三日黑暗",
+        "event": "摩西向天伸杖，埃及遍地乌黑三天，唯以色列人家中有亮光；法老仍扣留牲畜，扬言再见摩西面必死。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 10:22",
+        "cast": [
+          "moses",
+          "pharaoh_exodus"
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "预告击杀长子之灾",
+        "event": "神预告再降最后一灾击杀埃及一切长子与头生牲畜，叫百姓向邻舍要金银器皿；摩西在法老面前宣告后离去。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及王宫",
+        "placeRef": "出 11:4",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及王宫",
+          "clearKm": 5
+        }
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "设立逾越节与涂血为记",
+        "event": "神定本月为正月，吩咐以色列每家取无残疾羊羔在十四日黄昏宰杀，以血涂门框门楣，火烤羊羔赶紧吃。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 12:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "出 12:7"
+          },
+          {
+            "kind": "lamb",
+            "ref": "出 12:3"
+          },
+          {
+            "kind": "men",
+            "ref": "出 12:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 29,
+        "to": 36,
+        "title": "第十灾：击杀长子",
+        "event": "半夜耶和华击杀埃及一切长子和头生牲畜；法老夜间急召摩西、亚伦，催促以色列人连同牛羊离开埃及。",
+        "placeId": "ex_rameses",
+        "placeLabel": "埃及",
+        "placeRef": "出 12:29",
+        "cast": [
+          "moses",
+          "aaron",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "出 12:32"
+          },
+          {
+            "kind": "cattle",
+            "ref": "出 12:32"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "埃及",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 37,
+        "to": 42,
+        "title": "从兰塞起行往疏割",
+        "event": "以色列人步行男丁约六十万，连同妇孺、闲杂人与牛羊群，住满埃及四百三十年后从兰塞起行往疏割去。",
+        "placeId": "ex_rameses",
+        "placeLabel": "兰塞 → 疏割",
+        "placeRef": "出 12:37",
+        "cast": [],
+        "toPlaceId": "ex_succoth",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 12:37"
+          },
+          {
+            "kind": "sheep",
+            "ref": "出 12:38"
+          },
+          {
+            "kind": "cattle",
+            "ref": "出 12:38"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在埃及兰塞、比东、河边与王宫一带；台口取兰塞干地示意。",
+        "stage": {
+          "lat": 30.8,
+          "lon": 31.83,
+          "label": "兰塞 → 疏割",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 43,
+        "to": 51,
+        "title": "逾越节的定例",
+        "event": "神晓谕摩西、亚伦逾越节吃羊羔之例：外邦人不可吃，受割礼的方能吃，骨头一根也不可折断。",
+        "placeId": "ex_succoth",
+        "placeLabel": "疏割",
+        "placeRef": "出 12:43",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "approx": true,
+        "quiet": true,
+        "placeNote": "经文记在疏割与旷野边的以倘安营；台口取疏割干地示意。",
+        "stage": {
+          "lat": 30.55,
+          "lon": 32.1,
+          "label": "疏割",
+          "clearKm": 5
+        }
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "头生归神与无酵节之例",
+        "event": "神吩咐凡头生的都要分别为圣归神，吃无酵饼七日纪念出埃及的日子，并将神大能的拯救教导子孙。",
+        "placeId": "ex_succoth",
+        "placeLabel": "疏割",
+        "placeRef": "出 13:3",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "quiet": true,
+        "placeNote": "经文记在疏割与旷野边的以倘安营；台口取疏割干地示意。",
+        "stage": {
+          "lat": 30.55,
+          "lon": 32.1,
+          "label": "疏割",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 17,
+        "to": 22,
+        "title": "以倘安营与云柱火柱",
+        "event": "神领百姓绕走红海旷野路，摩西带约瑟骸骨同行；他们从疏割起行在以倘安营，日间云柱、夜间火柱领路。",
+        "placeId": "ex_succoth",
+        "placeLabel": "疏割与以倘",
+        "placeRef": "出 13:20",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "placeNote": "经文记在疏割与旷野边的以倘安营；台口取疏割干地示意。",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 13:18"
+          }
+        ],
+        "stage": {
+          "lat": 30.55,
+          "lon": 32.1,
+          "label": "疏割与以倘",
+          "clearKm": 5
+        }
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "安营海边与法老追兵",
+        "event": "以色列人照吩咐安营在比哈希录前海边；法老带六百辆特选战车与全军追至，百姓惧怕，摩西劝他们只管站住。",
+        "placeId": "ex_red_sea",
+        "placeLabel": "比哈希录海边",
+        "placeRef": "出 14:2",
+        "cast": [
+          "moses",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 14:10"
+          },
+          {
+            "kind": "horse",
+            "ref": "出 14:9"
+          },
+          {
+            "kind": "wagon",
+            "ref": "出 14:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在比哈希录海边与芦苇海干地；台口取西岸干地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.24,
+          "lon": 32.28,
+          "label": "比哈希录海边",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "title": "红海分开，下海走干地",
+        "event": "摩西向海伸杖，神用大东风使海水退去成干地；云柱转到营后隔开两军，埃及车兵跟着下海，车轮脱落混乱。",
+        "placeId": "ex_red_sea",
+        "placeLabel": "芦苇海",
+        "placeRef": "出 14:21",
+        "cast": [
+          "moses",
+          "pharaoh_exodus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 14:22"
+          },
+          {
+            "kind": "horse",
+            "ref": "出 14:17"
+          },
+          {
+            "kind": "wagon",
+            "ref": "出 14:17"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在比哈希录海边与芦苇海干地；台口取西岸干地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.24,
+          "lon": 32.28,
+          "label": "芦苇海",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 26,
+        "to": 31,
+        "title": "海水回流淹没追兵",
+        "event": "天亮时摩西再向海伸杖，海水回流淹没法老全军；以色列人安全走过干地，看见海边死尸，便敬畏信服神。",
+        "placeId": "ex_red_sea",
+        "placeLabel": "芦苇海",
+        "placeRef": "出 14:27",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 14:31"
+          },
+          {
+            "kind": "horse",
+            "ref": "出 14:26"
+          },
+          {
+            "kind": "wagon",
+            "ref": "出 14:26"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在比哈希录海边与芦苇海干地；台口取西岸干地示意，人物一律立于陆地。",
+        "stage": {
+          "lat": 30.24,
+          "lon": 32.28,
+          "label": "芦苇海",
+          "clearKm": 5
+        }
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 19,
+        "title": "摩西与以色列人之歌",
+        "event": "摩西和以色列人向耶和华高唱凯歌，颂赞神将法老的车辆军兵抛在海中，凭慈爱领所赎的百姓前行。",
+        "placeId": "ex_red_sea",
+        "placeLabel": "芦苇海东岸",
+        "placeRef": "出 15:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记过红海后在芦苇海东岸唱诗赞美；台口取东岸干地示意。",
+        "stage": {
+          "lat": 30.24,
+          "lon": 32.48,
+          "label": "芦苇海东岸",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "title": "米利暗击鼓跳舞赞美",
+        "event": "亚伦的姐姐女先知米利暗手拿铃鼓，众妇女跟她出去击鼓跳舞，应声歌颂耶和华。",
+        "placeId": "ex_red_sea",
+        "placeLabel": "芦苇海东岸",
+        "placeRef": "出 15:20",
+        "cast": [
+          "miriam"
+        ],
+        "approx": true,
+        "placeNote": "经文记过红海后在芦苇海东岸唱诗赞美；台口取东岸干地示意。",
+        "stage": {
+          "lat": 30.24,
+          "lon": 32.48,
+          "label": "芦苇海东岸",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 22,
+        "to": 26,
+        "title": "玛拉苦水变甜",
+        "event": "百姓在书珥旷野走三天无水，到玛拉遇苦水发怨言；神指示摩西一棵树，丢进水里水就变甜。",
+        "placeId": "ex_elim",
+        "placeLabel": "玛拉",
+        "placeRef": "出 15:23",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "placeNote": "经文记在玛拉与以琳十二股水泉；台口取西奈西岸干地绿洲示意。",
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "出 15:25"
+          }
+        ],
+        "stage": {
+          "lat": 29.3,
+          "lon": 32.96,
+          "label": "玛拉",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 27,
+        "to": 27,
+        "title": "以琳十二股水泉",
+        "event": "以色列人来到以琳，那里有十二股水泉和七十棵棕树，就在水边安营。",
+        "placeId": "ex_elim",
+        "placeLabel": "以琳",
+        "placeRef": "出 15:27",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "palm",
+            "count": 70,
+            "ref": "出 15:27"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在玛拉与以琳十二股水泉；台口取西奈西岸干地绿洲示意。",
+        "stage": {
+          "lat": 29.3,
+          "lon": 32.96,
+          "label": "以琳",
+          "clearKm": 5
+        }
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "汛的旷野发怨言",
+        "event": "出埃及后第二个月十五日，会众来到以琳和西奈中间汛的旷野，因缺粮怨言；神应许黄昏赐肉、早晨降粮。",
+        "placeId": "ex_elim",
+        "placeLabel": "汛的旷野",
+        "placeRef": "出 16:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "placeNote": "经文记在以琳和西奈中间汛的旷野；台口取两地间旷野干地示意。",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 16:2"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 29.02,
+          "lon": 33.25,
+          "label": "汛的旷野",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 13,
+        "to": 36,
+        "title": "鹌鹑与吗哪及安息日",
+        "event": "晚上鹌鹑遮营，早晨地面有如白霜的吗哪；神命每日按饭量收取，第六天收双倍，第七天安息，留一罐存法柜前。",
+        "placeId": "ex_elim",
+        "placeLabel": "汛的旷野",
+        "placeRef": "出 16:13",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "placeNote": "经文记在以琳和西奈中间汛的旷野；台口取两地间旷野干地示意。",
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "出 16:16"
+          },
+          {
+            "kind": "quail",
+            "ref": "出 16:13"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 29.02,
+          "lon": 33.25,
+          "label": "汛的旷野",
+          "clearKm": 5
+        }
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "利非订击打磐石出水",
+        "event": "百姓在利非订无水可喝向摩西争闹；摩西遵命带长老用杖击打何烈的磐石，水就流出来，那地起名玛撒、米利巴。",
+        "placeId": "ex_sinai",
+        "placeLabel": "利非订 · 何烈磐石",
+        "placeRef": "出 17:6",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 17:1"
+          }
+        ],
+        "placeNote": "经文记在利非订与何烈磐石；台口取西奈西北谷地利非订示意。",
+        "stage": {
+          "lat": 28.72,
+          "lon": 33.72,
+          "label": "利非订 · 何烈磐石",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 16,
+        "title": "亚玛力人之战",
+        "event": "亚玛力人在利非订来争战；约书亚领兵迎战，摩西举手站在山顶，亚伦与户珥搬石垫坐并扶住他的手直到日落得胜。",
+        "placeId": "ex_sinai",
+        "placeLabel": "利非订",
+        "placeRef": "出 17:8",
+        "cast": [
+          "moses",
+          "aaron",
+          "hur",
+          "joshua"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "出 17:15"
+          }
+        ],
+        "placeNote": "经文记在利非订与何烈磐石；台口取西奈西北谷地利非订示意。",
+        "stage": {
+          "lat": 28.72,
+          "lon": 33.72,
+          "label": "利非订",
+          "clearKm": 5
+        }
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "岳父叶忒罗来访",
+        "event": "米甸祭司叶忒罗带着西坡拉和两个儿子革舜、以利以谢来到神的山；摩西述说神大能拯救，众人同在神前献祭吃饭。",
+        "placeId": "ex_sinai",
+        "placeLabel": "神的山营地",
+        "placeRef": "出 18:5",
+        "cast": [
+          "moses",
+          "jethro",
+          "zipporah",
+          "aaron"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "出 18:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "神的山营地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 13,
+        "to": 27,
+        "title": "采纳建言设千夫长百夫长",
+        "event": "叶忒罗见摩西从早到晚独自审判百姓，建议拣选敬畏神有才能的人作千夫长、百夫长、五十夫长、十夫长分担审判。",
+        "placeId": "ex_sinai",
+        "placeLabel": "神的山营地",
+        "placeRef": "出 18:13",
+        "cast": [
+          "moses",
+          "jethro"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 18:13"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "神的山营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "来到西奈山下与三日自洁",
+        "event": "出埃及满三个月，以色列人来到西奈旷野安营；神召摩西上山宣告立约之民的呼召，命百姓洗衣自洁、不可越界上山。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 19:2",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 19:8"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 16,
+        "to": 25,
+        "title": "神在雷轰火焰中降临",
+        "event": "第三天早晨，西奈全山冒烟震动，雷轰闪电角声大作；神降临山顶召摩西上去，又嘱咐带亚伦同上、百姓不可闯过。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 19:18",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 19:17"
+          },
+          {
+            "kind": "shofar",
+            "ref": "出 19:16"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "颁布十诫",
+        "event": "神向以色列全会众颁布十条诫命：除神以外不可有别神、不可拜偶像、守安息日、孝敬父母，不可杀人奸淫偷盗贪恋。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 20:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 18,
+        "to": 26,
+        "title": "百姓发颤与筑坛条例",
+        "event": "众百姓见雷轰闪电角声发颤，求摩西代传神言；摩西挨近神所在的幽暗，神嘱咐筑土坛或未凿之石坛。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 20:18",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 36,
+        "title": "奴仆与人命伤损条例",
+        "event": "神在西奈山向摩西颁布典章：希伯来仆婢六年服事之例，以及殴打、致死、牛触伤人等赔偿审断条例。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 21:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "财物赔偿与社会公义条例",
+        "event": "神颁布偷盗、放牧损田、寄放失窃之赔偿，以及不可欺压寡妇孤儿与寄居者的律例。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 22:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 19,
+        "title": "安息年与一年三节",
+        "event": "神颁布不可随众作恶、第七年地土安息，以及每年守除酵节、收割节、收藏节三大节期之例。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 23:14",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 20,
+        "to": 33,
+        "title": "应许使者前导进迦南",
+        "event": "神应许差遣使者在以色列人前面引路保护，渐渐撵出迦南诸族，不可与他们的神立约。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 23:20",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "山下筑坛洒血立约",
+        "event": "摩西下山将神命令典章述说与百姓听，清早筑坛立十二根柱子，宰牛献祭，将血洒在坛上与百姓身上立约。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山下",
+        "placeRef": "出 24:4",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "出 24:4"
+          },
+          {
+            "kind": "pillar",
+            "count": 12,
+            "ref": "出 24:4"
+          },
+          {
+            "kind": "cattle",
+            "ref": "出 24:5"
+          },
+          {
+            "kind": "covenant_altar",
+            "count": 1,
+            "ref": "出 24:4"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山下",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 9,
+        "to": 18,
+        "title": "尊者瞻仰神与摩西上山四十昼夜",
+        "event": "摩西、亚伦、拿答、亚比户及七十长老上山观看神又吃又喝；后摩西与帮手约书亚上山，入云中四十昼夜。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山顶",
+        "placeRef": "出 24:13",
+        "cast": [
+          "moses",
+          "aaron",
+          "nadab",
+          "abihu",
+          "joshua"
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山顶",
+          "clearKm": 5
+        }
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 40,
+        "title": "献礼建圣所与约柜灯台之制",
+        "event": "神在西奈山指示摩西收百姓甘心礼物建造圣所，并详示造皂荚木包金约柜、施恩座、陈设饼桌子与七枝金灯台的样式。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 25:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 37,
+        "title": "帐幕幔子与竖板之制",
+        "event": "神指示摩西造帐幕十幅细麻幔子、山羊毛罩棚、海狗皮顶盖、皂荚木竖板带银座，及隔开至圣所的幔子。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 26:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "铜祭坛、外院与点灯之油",
+        "event": "神指示造包铜的燔祭坛与坛上器具，围出帐幕外院的帷子与门帘，并命亚伦和儿子常点灯在神前。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 27:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "28": [
+      {
+        "from": 1,
+        "to": 43,
+        "title": "祭司圣衣与胸牌之制",
+        "event": "神指示为亚伦和儿子制作荣耀华美的圣衣：以弗得、决断胸牌（嵌十二块宝石）、外袍、冠冕与金牌。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 28:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "29": [
+      {
+        "from": 1,
+        "to": 46,
+        "title": "分别祭司成圣之礼",
+        "event": "神指示膏立亚伦和他儿子承接圣职之礼，献赎罪祭、燔祭与平安祭，并命每日早晚在会幕门口献两只羊羔。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 29:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "30": [
+      {
+        "from": 1,
+        "to": 38,
+        "title": "金香坛、铜洗濯盆与圣膏油",
+        "event": "神指示造包金烧香坛、收半舍客勒赎银、造铜洗濯盆，并按配方制圣膏油与馨香之香。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 30:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "31": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "选召巧匠与赐下两块法版",
+        "event": "神题名选召犹大支派比撒列和但支派亚何利亚伯领工造会幕，重申安息日为约之记号，并将两块法版交给摩西。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 31:18",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "32": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "百姓求作金牛犊",
+        "event": "百姓见摩西迟延不下山，聚到亚伦那里；亚伦收集金环铸成牛犊并筑坛，次日百姓献祭吃喝玩耍。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山下营地",
+        "placeRef": "出 32:1",
+        "cast": [
+          "aaron"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "出 32:5"
+          },
+          {
+            "kind": "men",
+            "ref": "出 32:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山下营地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 7,
+        "to": 14,
+        "title": "摩西在山上为百姓代求",
+        "event": "神告知摩西百姓败坏铸牛犊，欲灭绝他们；摩西恳切纪念列祖之约代求，神便转意不降祸。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山顶",
+        "placeRef": "出 32:7",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山顶",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 29,
+        "title": "摔碎法版与利未人站立",
+        "event": "摩西拿两块法版与约书亚下山，见牛犊跳舞发怒摔碎法版、焚烧磨粉；召属耶和华的利未子孙聚集除恶约三千人。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山下营地",
+        "placeRef": "出 32:19",
+        "cast": [
+          "moses",
+          "joshua",
+          "aaron"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 32:26"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山下营地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 30,
+        "to": 35,
+        "title": "摩西上山再求赦罪",
+        "event": "次日摩西再上神那里为百姓赎罪，宁愿从神册上涂抹自己名字；神吩咐领百姓前往，必追讨犯罪之罪。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 32:30",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "33": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "会幕搭在营外",
+        "event": "神命起行却不同去，百姓悲哀摘下妆饰；摩西将帐棚支搭在营外称会幕，约书亚不离开，神面对面与摩西说话。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营外会幕",
+        "placeRef": "出 33:7",
+        "cast": [
+          "moses",
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "出 33:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营外会幕",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 23,
+        "title": "求显荣耀与磐石穴中",
+        "event": "摩西求神亲自同去并显出荣耀；神允诺恩待所恩待的，将摩西放在磐石穴中，用手遮掩经过让他见背。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 33:21",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "cave",
+            "ref": "出 33:22"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "34": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "凿新石版与神宣告圣名",
+        "event": "摩西照神吩咐凿出两块石版清晨上西奈山；耶和华在云中降临宣告有怜悯有恩典之名，摩西急忙伏地求赦并立约。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 34:4",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 11,
+        "to": 28,
+        "title": "重申盟约与再写十诫",
+        "event": "神重申不可拜偶像与三节期等约言；摩西在神那里四十昼夜不吃不喝，耶和华将十条诫写在两块石版上。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "出 34:28",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 29,
+        "to": 35,
+        "title": "下山面皮发光与帕子蒙脸",
+        "event": "摩西拿两块法版下西奈山，面皮因与神说话发光；亚伦和百姓怕挨近，摩西吩咐完毕就用帕子蒙脸。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山下",
+        "placeRef": "出 34:29",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 34:32"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山下",
+          "clearKm": 5
+        }
+      }
+    ],
+    "35": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "会众甘心献上建幕礼物",
+        "event": "摩西招聚会众重申安息日并募集造会幕物料；众人心里受感，无论男女甘心献上金银宝石、蓝紫朱纱与细麻。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 35:1",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 35:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 30,
+        "to": 35,
+        "title": "题名立比撒列与亚何利亚伯",
+        "event": "摩西向以色列人宣告神以智慧灵充满比撒列与亚何利亚伯，并使他们能教导别人作各样巧工。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 35:30",
+        "cast": [
+          "moses",
+          "bezalel",
+          "oholiab"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "36": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "奉献有余止住送礼",
+        "event": "比撒列和亚何利亚伯与一切有智慧的工匠开始作工；百姓每早甘心送礼太多，摩西传命止住送礼。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 36:2",
+        "cast": [
+          "moses",
+          "bezalel",
+          "oholiab"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 36:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 8,
+        "to": 38,
+        "title": "制造帐幕幔子与竖板",
+        "event": "工匠照样制成十幅细麻幔子、十一幅山羊毛罩棚、公羊皮与海狗皮顶盖、皂荚木竖板银座及至圣所幔子。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 36:8",
+        "cast": [
+          "bezalel"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "37": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "制造约柜、桌子、灯台与香坛",
+        "event": "比撒列照样造成包金约柜与施恩座、陈设饼桌子、精金七枝灯台、包金烧香坛，以及圣膏油和馨香。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 37:1",
+        "cast": [
+          "bezalel"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "ark_covenant",
+            "ref": "出 37:1"
+          },
+          {
+            "kind": "menorah",
+            "ref": "出 37:17"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "38": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "制造燔祭坛、洗濯盆与院帷",
+        "event": "巧匠造成铜燔祭坛、铜洗濯盆与外院细麻帷子；铜洗濯盆是用会幕门前伺候的妇人镜子作的。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 38:1",
+        "cast": [
+          "bezalel",
+          "oholiab"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "bronze_altar",
+            "ref": "出 38:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 21,
+        "to": 31,
+        "title": "会幕金银铜物料总账",
+        "event": "按摩西吩咐由利未人计算，比撒列和亚何利亚伯照单造成各物；记录所用金、银、铜的总数。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 38:21",
+        "cast": [
+          "moses",
+          "bezalel",
+          "oholiab"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "39": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "制成祭司圣衣",
+        "event": "巧匠为亚伦制成圣衣：金线蓝紫朱纱织成的以弗得、嵌十二宝石的胸牌、外袍、冠冕和归耶和华为圣的金牌。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 39:1",
+        "cast": [
+          "bezalel",
+          "oholiab"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 32,
+        "to": 43,
+        "title": "呈献完工器具并摩西祝福",
+        "event": "帐幕一切工都作完了，以色列人把帐幕和一切器具送到摩西那里；摩西见都照耶和华所吩咐的作了，就给他们祝福。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈营地",
+        "placeRef": "出 39:32",
+        "cast": [
+          "moses",
+          "bezalel",
+          "oholiab"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "出 39:32"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "出 39:32"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "出 39:35"
+          },
+          {
+            "kind": "menorah",
+            "count": 1,
+            "ref": "出 39:37"
+          },
+          {
+            "kind": "bronze_altar",
+            "count": 1,
+            "ref": "出 39:39"
+          },
+          {
+            "kind": "showbread",
+            "count": 1,
+            "ref": "出 39:36"
+          },
+          {
+            "kind": "pillar",
+            "ref": "出 39:33"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "40": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "第二年正月初一日立起帐幕",
+        "event": "神命第二年正月初一日立起帐幕并膏抹圣物与亚伦父子；摩西依命立起帐幕、安设约柜桌子灯台香坛与院帷，完了工。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "出 40:17",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "出 40:17"
+          },
+          {
+            "kind": "ark_covenant",
+            "ref": "出 40:21"
+          },
+          {
+            "kind": "menorah",
+            "ref": "出 40:24"
+          },
+          {
+            "kind": "bronze_altar",
+            "ref": "出 40:29"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山会幕",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 34,
+        "to": 38,
+        "title": "耶和华荣光充满帐幕",
+        "event": "云彩遮盖会幕，耶和华的荣光充满帐幕；此后云彩收上去百姓就起程，云彩不收就不起程，日云夜火同行。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "出 40:34",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "出 40:34"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在何烈山/西奈山与山下营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山会幕",
+          "clearKm": 5
+        }
+      }
+    ]
+  }
+}

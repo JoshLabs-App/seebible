@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "神宣判虽摩西撒母耳代求也不顾惜，定死亡刀杀饥荒掳掠四样灾因玛拿西在耶路撒冷所行之恶；耶利米叹息生为举世相争之人却蒙神安慰应许使他如坚固铜墙。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "耶 15:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 15:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 15:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "虽摩西撒母耳代求亦不顾惜",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

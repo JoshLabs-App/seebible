@@ -1,0 +1,433 @@
+{
+ "book": "john",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "夜间，耶稣同门徒出去，过了汲沦溪进入园子；卖他的犹大领了一队兵和祭司长并法利赛人的差役，拿着灯笼、火把、兵器来到园里。耶稣说「我就是」，他们就退后倒在地上；西门彼得拔刀削掉大祭司仆人马勒古的右耳，耶稣命他收刀入鞘。兵丁拿住捆绑耶稣，先带到亚那面前，又解到大祭司该亚法那里；西门彼得借大祭司所认识的那门徒进院子，在炭火旁烤火被使女和仆人质问，三次不认主，立时鸡就叫了。天还早，众人把耶稣解往巡抚衙门；彼拉多审问耶稣后出外说查不出他有甚么罪，犹太人却喊着说不要这人，要巴拉巴。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 汲沦溪外园子、大祭司院与巡抚衙门",
+  "ref": "约 18:1"
+ },
+ "time": {
+  "zh": "夜间至天还早时",
+  "ref": "约 18:28",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "brook_kidron",
+   "asset": "building.brook_kidron",
+   "anchor": "back-left",
+   "at": [
+    -4.6,
+    -1.8
+   ],
+   "action": "耶稣同门徒出城所过的汲沦溪",
+   "ref": "约 18:1",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "garden",
+   "asset": "building.gethsemane_olive_grove",
+   "anchor": "left",
+   "at": [
+    -3.2,
+    -1.2
+   ],
+   "action": "汲沦溪外耶稣和门徒屡次聚集的园子",
+   "ref": "约 18:1",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "torches",
+   "asset": "prop.torch_fire",
+   "anchor": "front-left",
+   "at": [
+    -1.9,
+    0.9
+   ],
+   "action": "兵丁与差役拿在手里的灯笼与火把",
+   "ref": "约 18:3",
+   "verses": "3-11",
+   "registered": true
+  },
+  {
+   "id": "sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "front-left",
+   "at": [
+    -3.5,
+    0.9
+   ],
+   "action": "西门彼得拔出来削掉马勒古右耳的刀",
+   "ref": "约 18:10",
+   "verses": "10-11",
+   "registered": true
+  },
+  {
+   "id": "jesus_garden",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -2.8,
+    0.0
+   ],
+   "action": "出来问「你们找谁」，宣告「我就是」并嘱让门徒去",
+   "ref": "约 18:4",
+   "verses": "1-11",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "peter_garden",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -3.7,
+    0.3
+   ],
+   "action": "拔刀砍大祭司仆人马勒古，削掉他的右耳",
+   "ref": "约 18:10",
+   "verses": "1-11",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "disciples_garden",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "back-left",
+   "at": [
+    -4.5,
+    0.1
+   ],
+   "count": 1,
+   "action": "同耶稣过汲沦溪进园子，后蒙主护卫离去",
+   "ref": "约 18:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "judas",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.8,
+    0.1
+   ],
+   "action": "领兵丁和差役来到园里，同他们站在那里",
+   "ref": "约 18:5",
+   "verses": "2-11",
+   "registered": true,
+   "label": "犹大"
+  },
+  {
+   "id": "malchus",
+   "asset": "person.malchus.prime",
+   "anchor": "front-left",
+   "at": [
+    -2.7,
+    0.9
+   ],
+   "action": "大祭司的仆人，被彼得削掉右耳",
+   "ref": "约 18:10",
+   "verses": "3-11",
+   "registered": true,
+   "label": "马勒古"
+  },
+  {
+   "id": "cohort_garden",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "front-left",
+   "at": [
+    -1.2,
+    0.7
+   ],
+   "count": 1,
+   "action": "一队兵和差役持灯笼火把兵器拿住耶稣并捆绑",
+   "ref": "约 18:3",
+   "verses": "3-12",
+   "registered": true,
+   "label": "兵丁差役"
+  },
+  {
+   "id": "courtyard",
+   "asset": "building.caiaphas_courtyard_fire",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.6
+   ],
+   "action": "大祭司的院子",
+   "ref": "约 18:15",
+   "verses": "13-27",
+   "registered": true
+  },
+  {
+   "id": "charcoal_fire",
+   "asset": "prop.charcoal_fire",
+   "anchor": "center",
+   "at": [
+    0.4,
+    1.0
+   ],
+   "action": "仆人和差役因天冷生起的炭火",
+   "ref": "约 18:18",
+   "verses": "18-27",
+   "registered": true
+  },
+  {
+   "id": "rooster",
+   "asset": "fauna.rooster_peter",
+   "anchor": "right",
+   "at": [
+    1.5,
+    1.2
+   ],
+   "action": "彼得第三次不认主时立时啼叫的鸡",
+   "ref": "约 18:27",
+   "verses": "27",
+   "registered": true
+  },
+  {
+   "id": "jesus_courtyard",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.5
+   ],
+   "action": "被捆先解到亚那面前受盘问，后解到大祭司该亚法那里",
+   "ref": "约 18:13",
+   "verses": "12-27",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_garden",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      0.8,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "annas",
+   "asset": "person.annas.elder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1.3
+   ],
+   "action": "盘问耶稣的门徒和教训，后把他解到该亚法那里",
+   "ref": "约 18:13",
+   "verses": "13-24",
+   "registered": true,
+   "label": "亚那"
+  },
+  {
+   "id": "caiaphas",
+   "asset": "person.caiaphas.elder",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -1.2
+   ],
+   "action": "亚那将耶稣捆着解往大祭司该亚法那里",
+   "ref": "约 18:24",
+   "verses": "24-27",
+   "registered": true,
+   "label": "该亚法"
+  },
+  {
+   "id": "beloved_disciple",
+   "asset": "person.john.apostle",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.4
+   ],
+   "action": "大祭司所认识的门徒，同耶稣进院子并领彼得进去",
+   "ref": "约 18:15",
+   "verses": "15-18",
+   "registered": true,
+   "label": "那门徒"
+  },
+  {
+   "id": "door_maid",
+   "asset": "person.woman.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    1.1
+   ],
+   "action": "看门的使女，对彼得说「你不也是这人的门徒么」",
+   "ref": "约 18:17",
+   "verses": "16-17",
+   "registered": true,
+   "label": "看门使女"
+  },
+  {
+   "id": "peter_courtyard",
+   "asset": "person.peter.apostle",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    1.2
+   ],
+   "action": "进院子在炭火旁站着烤火，三次否认不认主",
+   "ref": "约 18:18",
+   "verses": "15-27",
+   "registered": true,
+   "label": "彼得",
+   "enterFrom": "peter_garden",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      0.9,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "servant_courtyard",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.2
+   ],
+   "action": "用手掌打耶稣的差役及炭火旁质问彼得的仆人",
+   "ref": "约 18:22",
+   "verses": "18-27",
+   "registered": true,
+   "label": "差役仆人"
+  },
+  {
+   "id": "judgment_seat",
+   "asset": "building.judgment_seat_pilate_hd",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -1.5
+   ],
+   "action": "巡抚彼拉多所在的衙门",
+   "ref": "约 18:28",
+   "verses": "28-40",
+   "registered": true
+  },
+  {
+   "id": "jesus_praetorium",
+   "asset": "person.jesus.adult",
+   "anchor": "right",
+   "at": [
+    2.8,
+    -0.3
+   ],
+   "action": "在衙门内受彼拉多审问，宣告「我的国不属这世界」",
+   "ref": "约 18:36",
+   "verses": "28-40",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_courtyard"
+  },
+  {
+   "id": "pilate",
+   "asset": "person.pilate.prime",
+   "anchor": "right",
+   "at": [
+    3.8,
+    -0.2
+   ],
+   "action": "进出衙门审问耶稣，宣称查不出他有甚么罪来",
+   "ref": "约 18:29",
+   "verses": "29-40",
+   "registered": true,
+   "label": "彼拉多",
+   "walk": [
+    {
+     "from": 33,
+     "at": [
+      3.5,
+      -0.6
+     ]
+    },
+    {
+     "from": 38,
+     "at": [
+      3.9,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sanhedrin",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-right",
+   "at": [
+    3.2,
+    1.1
+   ],
+   "count": 1,
+   "action": "留在衙门外，终喊叫「不要这人，要巴拉巴」",
+   "ref": "约 18:28",
+   "verses": "28-40",
+   "registered": true,
+   "label": "祭司众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "汲沦溪外园子被捕",
+   "focus": [
+    "brook_kidron",
+    "garden",
+    "jesus_garden",
+    "judas",
+    "peter_garden",
+    "malchus",
+    "disciples_garden",
+    "cohort_garden",
+    "torches",
+    "sword"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-27",
+   "title": "亚那院受盘问与彼得三不认",
+   "focus": [
+    "courtyard",
+    "jesus_courtyard",
+    "annas",
+    "caiaphas",
+    "peter_courtyard",
+    "beloved_disciple",
+    "door_maid",
+    "servant_courtyard",
+    "charcoal_fire",
+    "rooster"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "28-40",
+   "title": "巡抚衙门受审与要巴拉巴",
+   "focus": [
+    "judgment_seat",
+    "jesus_praetorium",
+    "pilate",
+    "sanhedrin"
+   ]
+  }
+ ]
+}

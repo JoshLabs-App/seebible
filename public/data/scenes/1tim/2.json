@@ -1,0 +1,56 @@
+{
+  "book": "1tim",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "劝勉第一要为万人、君王和在位者恳求祷告祝谢，因神愿万人得救且神人间只有一位中保基督耶稣；教导男人无忿怒举手祷告、女人以善行廉耻正派衣裳为妆饰并沉静学道。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿一带（拟）",
+    "ref": "提前 1:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提前 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "提前 2:1",
+      "verses": "1-15",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "提前 2:1",
+      "verses": "1-15",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "为万人君王祷告与男女礼",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

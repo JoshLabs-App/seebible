@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "bookId": "song",
+  "people": {
+    "shulammite": {
+      "zh": "书拉密女",
+      "figureId": "书拉密女"
+    },
+    "solomon": {
+      "zh": "所罗门",
+      "figureId": "solomon"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "雅歌开篇与新娘新郎互颂",
+        "event": "所罗门的雅歌开篇：新娘赞美良人爱情比酒更美，向耶路撒冷众女子自陈虽被日头晒黑却秀美，并与良人互赞美丽与馨香。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 1:5",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "shulammite",
+          "solomon"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "春日对吟与良人呼唤同行",
+        "event": "新娘与良人互颂沙仑玫瑰与谷中百合，嘱耶路撒冷众女子勿惊动爱情；听见良人呼唤趁冬去春来一同起身往田野去。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 2:7",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "shulammite",
+          "solomon"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "夜间寻良人并嘱众女子",
+        "event": "新娘记述夜间在床上与城中街市寻找心所爱的，遇见巡逻看守的人，寻见后领入母家，并嘱耶路撒冷众女子勿惊动爱情。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 3:5",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "shulammite",
+          "solomon"
+        ]
+      },
+      {
+        "from": 6,
+        "to": 11,
+        "title": "所罗门王婚筵华轿与冠冕",
+        "event": "诗歌咏叹所罗门王的华轿由以色列六十勇士护卫而来，呼唤锡安众女子出去观看王在婚筵之日头戴母亲所赐的冠冕。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 3:11",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "solomon"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "新郎盛赞佳偶与关锁的园",
+        "event": "新郎以一系列诗歌意象赞美佳偶全然美丽、毫无瑕疵，称她为关锁的园、禁闭的井；新娘回应愿良人进入自己园中。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 1:5",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "solomon",
+          "shulammite"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "夜叩迟开寻良人与赞良人",
+        "event": "新娘记述夜间良人叩门迟开而去，出城寻找时遭看守城墙的人所伤，遂向耶路撒冷众女子细述良人超乎万人之上的美善。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 5:8",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "shulammite",
+          "solomon"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "众女子同寻良人与互赞",
+        "event": "众女子问良人去处愿同去寻找，新娘答良人下入园中；新郎再赞佳偶为独一无二的完全人，众人呼唤书拉密女回转。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 6:4",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "shulammite",
+          "solomon"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "盛赞佳偶与相约晨往田间",
+        "event": "诗歌赞美王女步履身姿之美，新娘宣告我属我的良人、他也恋慕我，相约清晨同往田间村庄与葡萄园去。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 1:5",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "solomon",
+          "shulammite"
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "爱情如死坚强与全卷结语",
+        "event": "新娘嘱耶路撒冷众女子勿惊动爱情，咏叹爱情如死之坚强、众水不能息灭，并以互守葡萄园与盼良人快来作结。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "歌 8:4",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "雅歌为所罗门抒情诗歌，多次呼告耶路撒冷与锡安众女子，实际吟咏处经文未明载，暂以耶路撒冷示意。",
+        "cast": [
+          "shulammite",
+          "solomon"
+        ]
+      }
+    ]
+  }
+}

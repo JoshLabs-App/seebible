@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "耶和华在西奈山对摩西晓谕日后进迦南地当守的第七年安息年与第五十年禧年条例：七月初十赎罪日遍地大发角声宣告自由，地业归还原主，并立赎地、赎产与怜恤贫穷弟兄之例。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山营地",
+  "ref": "利 25:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 25:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 25:1",
+   "verses": "1-55",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 25:1",
+   "verses": "1-55",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "shofar",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.2
+   ],
+   "action": "第五十年禧年遍地吹响的号角",
+   "ref": "利 25:9",
+   "verses": "8-55",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-55",
+   "title": "安息年与五十年禧年条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "shofar"
+   ]
+  }
+ ]
+}

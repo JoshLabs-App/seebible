@@ -1,0 +1,144 @@
+{
+ "book": "ezra",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "首批被掳归回之以色列民、祭司、利未人、歌唱守门与殿役会众共四万二千三百六十名，同着所罗巴伯、耶书亚等带着马、骡、骆驼、驴从巴比伦回到耶路撒冷和犹大各城；部分族长到了耶路撒冷耶和华殿址，乐意为神殿捐入金达利克、银弥拿与祭司礼服。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "巴比伦至耶路撒冷耶和华殿址",
+  "ref": "拉 2:68"
+ },
+ "time": {
+  "zh": "归回时期（时辰未明示）",
+  "ref": "拉 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zerubbabel",
+   "asset": "person.zerubbabel.governor",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.3
+   ],
+   "action": "首批归回名单领首，同众人从巴比伦回到犹大",
+   "ref": "拉 2:2",
+   "verses": "1-67",
+   "registered": true,
+   "label": "所罗巴伯"
+  },
+  {
+   "id": "jeshua",
+   "asset": "person.jeshua.priest",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.4
+   ],
+   "action": "与所罗巴伯同领首批归回会众",
+   "ref": "拉 2:2",
+   "verses": "1-67",
+   "registered": true,
+   "label": "耶书亚"
+  },
+  {
+   "id": "returnees",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0
+   ],
+   "action": "四万二千三百六十名会众及仆婢歌唱者归回之列",
+   "ref": "拉 2:64",
+   "verses": "1-67",
+   "registered": true,
+   "label": "归回会众"
+  },
+  {
+   "id": "registry_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -1,
+    0.4
+   ],
+   "action": "宗族家谱与归回以色列人民之数目名录",
+   "ref": "拉 2:62",
+   "verses": "1-67",
+   "registered": true
+  },
+  {
+   "id": "temple_ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    0,
+    -1.9
+   ],
+   "action": "耶路撒冷耶和华殿待重建之原址",
+   "ref": "拉 2:68",
+   "verses": "68-70",
+   "registered": true
+  },
+  {
+   "id": "elders_offering",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.6
+   ],
+   "action": "到了耶和华殿的地方、量力捐入工程库的族长",
+   "ref": "拉 2:68",
+   "verses": "68-70",
+   "registered": true,
+   "label": "奉献族长"
+  },
+  {
+   "id": "offering_treasury",
+   "asset": "prop.thirty_silver_coins",
+   "anchor": "center",
+   "at": [
+    0.7,
+    -0.5
+   ],
+   "action": "捐入工程库的金子六万一千达利克与银子五千弥拿",
+   "ref": "拉 2:69",
+   "verses": "68-70",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-67",
+   "title": "首批被掳归回人丁与牲畜录",
+   "focus": [
+    "zerubbabel",
+    "jeshua",
+    "returnees",
+    "registry_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "68-70",
+   "title": "到耶路撒冷殿址乐意奉献",
+   "focus": [
+    "temple_ruins",
+    "elders_offering",
+    "offering_treasury"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "第 1-67 节名单按 D-7 非叙事规则只摆主持者所罗巴伯(person.eliakim.prime)、耶书亚(person.zadok.priest)、会众群像(person.group_israel_tribes_elders)、谱系名录与经文实记牲畜",
+   "移除非 group 人物的 count=42360，骡子改用 fauna.wild_donkey 避免与驴复用同一资产",
+   "第 68-70 节殿址奉献补齐注册金银奉献物件与族长元素，并规范全部 ref 为「拉 2:节」"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "book": "1cor",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "追述昔日在哥林多不用高言大智，定意只知道耶稣基督并他钉十字架；阐明神奥秘的智慧唯借圣灵向人显明，属血气人不领会而属灵人有基督的心。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林前 2:1",
+      "verses": "1-16",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 2:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "只传钉十架基督与圣灵",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

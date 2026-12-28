@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 66,
+  "status": "reviewed",
+  "description": "诗人呼召全地欢呼歌颂神将海变成干地、众民步行过河的奇事，述说神曾如炼银熬炼百姓经水火到达丰富之地，宣誓必携肥牛、公羊与山羊进殿献燔祭还愿，见证神侧耳听祷告。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 66:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 66:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 66:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "全地欢呼述说神熬炼与搭救",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

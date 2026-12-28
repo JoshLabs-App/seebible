@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "警诫嘴唇滴蜜的淫妇至终苦似茵陈、脚步踏住阴间，嘱咐远离她的房门；当喝自己池中水、饮自己井里活水，喜悦如可爱麀鹿般幼年所娶之妻，因人所行都在耶和华眼前。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 5:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-23",
+      "title": "戒淫妇谄媚当专爱幼年之妻",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

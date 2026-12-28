@@ -1,0 +1,388 @@
+{
+ "book": "1chr",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "以色列长老到希伯仑与大卫立约，膏他作王；大卫攻取耶布斯的锡安保障，约押先上去作了元帅，大卫住在保障里并筑城墙。随后记大卫勇士的事迹：雅朔班、以利亚撒、三勇士从伯利恒井打水奉给大卫，大卫不肯喝，将水奠在耶和华面前；末段列出勇士名录。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "希伯仑与耶路撒冷",
+  "ref": "代上 11:4"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 11:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_s1",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.3
+   ],
+   "action": "在希伯仑与以色列长老立约、被膏为王的大卫",
+   "ref": "代上 11:3",
+   "verses": "1-3",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "elders_s1",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.3
+   ],
+   "action": "聚集到希伯仑见大卫的以色列长老",
+   "ref": "代上 11:3",
+   "verses": "1-3",
+   "registered": true,
+   "label": "长老"
+  },
+  {
+   "id": "anoint_oil",
+   "asset": "prop.anointing_oil_horn",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.6
+   ],
+   "action": "膏大卫作王所用的膏油",
+   "ref": "代上 11:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "david_s2",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.3
+   ],
+   "action": "攻取锡安保障、住在其中的大卫",
+   "ref": "代上 11:5",
+   "verses": "4-9",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "jebusites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.4
+   ],
+   "action": "对大卫说「你决不能进这地方」的耶布斯人",
+   "ref": "代上 11:5",
+   "verses": "4-5",
+   "registered": true,
+   "label": "耶布斯人",
+   "count": 3,
+   "spread": 0.6
+  },
+  {
+   "id": "joab_s2",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.7
+   ],
+   "action": "先上去攻城、作了元帅的洗鲁雅之子约押",
+   "ref": "代上 11:6",
+   "verses": "6-8",
+   "registered": true,
+   "label": "约押"
+  },
+  {
+   "id": "city_david",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.9
+   ],
+   "action": "大卫攻取的锡安保障，就是大卫的城",
+   "ref": "代上 11:5",
+   "verses": "5-7",
+   "registered": true
+  },
+  {
+   "id": "city_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.2
+   ],
+   "action": "大卫从米罗起四围建筑的城墙",
+   "ref": "代上 11:8",
+   "verses": "8",
+   "registered": true
+  },
+  {
+   "id": "jashobeam",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.5
+   ],
+   "action": "一时举枪杀了三百人的军长统领雅朔班",
+   "ref": "代上 11:11",
+   "verses": "10-11",
+   "registered": true,
+   "label": "雅朔班"
+  },
+  {
+   "id": "jashobeam_spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    0.9
+   ],
+   "action": "雅朔班举起杀三百人的枪",
+   "ref": "代上 11:11",
+   "verses": "11",
+   "registered": true
+  },
+  {
+   "id": "eleazar",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.4
+   ],
+   "action": "站在大麦田间击杀非利士人、救护了那田的亚合人以利亚撒",
+   "ref": "代上 11:14",
+   "verses": "12-14",
+   "registered": true,
+   "label": "以利亚撒"
+  },
+  {
+   "id": "philistines_s3",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.3,
+    -0.1
+   ],
+   "action": "聚集在巴斯达闵要打仗的非利士人",
+   "ref": "代上 11:13",
+   "verses": "13-14",
+   "registered": true,
+   "label": "非利士人"
+  },
+  {
+   "id": "barley_field",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -1.0
+   ],
+   "action": "长满大麦的田",
+   "ref": "代上 11:13",
+   "verses": "13-14",
+   "registered": true
+  },
+  {
+   "id": "david_s4",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    -0.1
+   ],
+   "action": "在山寨渴想伯利恒井水的大卫",
+   "ref": "代上 11:17",
+   "verses": "15-19",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "adullam_cave",
+   "asset": "building.cave_adullam",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.0
+   ],
+   "action": "三个勇士下到磐石那里进入的亚杜兰洞",
+   "ref": "代上 11:15",
+   "verses": "15-16",
+   "registered": true
+  },
+  {
+   "id": "three_a",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.5
+   ],
+   "action": "闯过非利士人营盘打水奉给大卫的三勇士之一",
+   "ref": "代上 11:18",
+   "verses": "18-19",
+   "registered": true,
+   "label": "勇士甲"
+  },
+  {
+   "id": "three_b",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.6
+   ],
+   "action": "闯过非利士人营盘打水奉给大卫的三勇士之一",
+   "ref": "代上 11:18",
+   "verses": "18-19",
+   "registered": true,
+   "label": "勇士乙"
+  },
+  {
+   "id": "three_c",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.5
+   ],
+   "action": "闯过非利士人营盘打水奉给大卫的三勇士之一",
+   "ref": "代上 11:18",
+   "verses": "18-19",
+   "registered": true,
+   "label": "勇士丙"
+  },
+  {
+   "id": "philistines_s4",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.9
+   ],
+   "action": "在伯利恒设防营、在利乏音谷安营的非利士人",
+   "ref": "代上 11:15",
+   "verses": "15-18",
+   "registered": true,
+   "label": "非利士人"
+  },
+  {
+   "id": "bethlehem_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -1.1
+   ],
+   "action": "伯利恒城门",
+   "ref": "代上 11:17",
+   "verses": "17-18",
+   "registered": true
+  },
+  {
+   "id": "bethlehem_well",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.1
+   ],
+   "action": "伯利恒城门旁的井",
+   "ref": "代上 11:17",
+   "verses": "17-18",
+   "registered": true
+  },
+  {
+   "id": "water_jar",
+   "asset": "prop.stone_jar",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.3
+   ],
+   "action": "三勇士打来、大卫奠在耶和华面前的水",
+   "ref": "代上 11:18",
+   "verses": "18-19",
+   "registered": true
+  },
+  {
+   "id": "list_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "记录大卫勇士名录的册",
+   "ref": "代上 11:20",
+   "verses": "20-47",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "希伯仑立约膏王",
+   "focus": [
+    "david_s1",
+    "elders_s1",
+    "anoint_oil"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-9",
+   "title": "攻取锡安保障",
+   "focus": [
+    "david_s2",
+    "joab_s2",
+    "jebusites",
+    "city_david",
+    "city_wall"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "10-14",
+   "title": "勇士雅朔班与以利亚撒",
+   "focus": [
+    "jashobeam",
+    "eleazar",
+    "philistines_s3",
+    "barley_field"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "15-19",
+   "title": "三勇士取伯利恒井水",
+   "focus": [
+    "david_s4",
+    "three_a",
+    "three_b",
+    "three_c",
+    "bethlehem_well",
+    "water_jar"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "20-47",
+   "title": "勇士名录",
+   "focus": [
+    "list_scroll"
+   ]
+  }
+ ]
+}

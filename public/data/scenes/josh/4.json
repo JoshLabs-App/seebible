@@ -1,0 +1,227 @@
+{
+ "book": "josh",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "国民尽都过了约旦河，约书亚照神吩咐命十二支派各一人从河中祭司站立处扛出十二块石头，又另立十二块石头在河中；河东二支派半约四万准备打仗的勇士在前过去，祭司抬约柜上旱地后河水涨回原处。正月初十日百姓在耶利哥东边的吉甲安营，约书亚立起从河中取来的十二块石头教导子孙永远记念。",
+ "place": {
+  "id": "ex_gilgal",
+  "zh": "约旦河渡口与吉甲",
+  "ref": "书 4:19"
+ },
+ "time": {
+  "zh": "正月初十日（白昼）",
+  "ref": "书 4:19",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jordan_bank",
+   "asset": "building.jordan_river_bank",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.6
+   ],
+   "action": "约旦河渡口，祭司脚掌刚落旱地河水就流到原处涨过两岸",
+   "ref": "书 4:18",
+   "verses": "1-18",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.3
+   ],
+   "action": "命十二支派代表扛河石，另立十二石在河中，又立石在吉甲作记念",
+   "ref": "书 4:4",
+   "verses": "1-24",
+   "registered": true,
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      1.4,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "priests",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.4
+   ],
+   "action": "抬约柜站在约旦河中直到事办完，奉命从河里上旱地",
+   "ref": "书 4:10",
+   "verses": "3-18",
+   "registered": true,
+   "label": "抬柜祭司",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      0.2,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    -1.5,
+    -0.6
+   ],
+   "action": "耶和华的约柜，由祭司抬着在百姓面前最后上岸",
+   "ref": "书 4:11",
+   "verses": "5-18",
+   "registered": true,
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      0.5,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stone_bearers",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.7
+   ],
+   "action": "十二支派每支派一人，从河中祭司站立处各扛一块石头带过去",
+   "ref": "书 4:5",
+   "verses": "2-8",
+   "registered": true,
+   "label": "支派代表",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      2.2,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "river_stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.2
+   ],
+   "action": "约书亚另立在约旦河中抬约柜祭司脚站立处的十二块石头",
+   "ref": "书 4:9",
+   "verses": "9",
+   "registered": true
+  },
+  {
+   "id": "transjordan_warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    0.8,
+    1.3
+   ],
+   "action": "流便、迦得与玛拿西半支派约四万准备打仗的勇士在弟兄前头过去",
+   "ref": "书 4:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "河东勇士"
+  },
+  {
+   "id": "israelites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    1.5
+   ],
+   "action": "百姓急速过河，正月初十日在耶利哥东边的吉甲安营",
+   "ref": "书 4:19",
+   "verses": "1-24",
+   "registered": true,
+   "label": "以色列众",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      2.6,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gilgal_stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    2.3,
+    -0.2
+   ],
+   "action": "从约旦河中取来立在吉甲的十二块石头，作永远记念的证据",
+   "ref": "书 4:20",
+   "verses": "8-24",
+   "registered": true
+  },
+  {
+   "id": "gilgal_tents",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -1.6
+   ],
+   "action": "吉甲以色列营地，在耶利哥东边安营",
+   "ref": "书 4:19",
+   "verses": "19-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-18",
+   "title": "取河中十二石后河水复流",
+   "focus": [
+    "jordan_bank",
+    "joshua",
+    "priests",
+    "ark",
+    "stone_bearers",
+    "river_stones",
+    "transjordan_warriors",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "19-24",
+   "title": "正月初十吉甲安营立石",
+   "focus": [
+    "gilgal_tents",
+    "gilgal_stones",
+    "joshua",
+    "israelites"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "version": 1,
+ "bookId": "amos",
+ "people": {
+  "amos": {
+   "zh": "阿摩司",
+   "figureId": "amos"
+  },
+  "amaziah": {
+   "zh": "亚玛谢"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 2,
+    "title": "提哥亚牧人阿摩司得默示",
+    "event": "犹大王乌西雅、以色列王耶罗波安在位时，大地震前二年，提哥亚牧人中的阿摩司得默示论以色列，宣告耶和华必从锡安吼叫发声。",
+    "placeId": "ke_tekoa",
+    "placeLabel": "提哥亚",
+    "placeRef": "摩 1:1",
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "stage": {
+     "lat": 31.637,
+     "lon": 35.214,
+     "label": "提哥亚山地",
+     "clearKm": 4
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「提哥亚山地」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 3,
+    "to": 15,
+    "title": "宣判大马色等五国残暴之罪",
+    "event": "接连宣告大马色、迦萨、推罗、以东、亚扪三番四次犯罪行残暴、卖民或剖孕妇，神必降火烧灭其宫殿，使王和首领一同被掳。",
+    "placeId": "ke_tekoa",
+    "placeLabel": "提哥亚（论列国）",
+    "placeRef": "摩 1:3",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.637,
+     "lon": 35.214,
+     "label": "提哥亚山地",
+     "clearKm": 4
+    },
+    "placeNote": "台口落于「提哥亚山地」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "宣判摩押与厌弃训诲的犹大",
+    "event": "宣告摩押因焚烧以东王骸骨必遭火灭，犹大人因厌弃耶和华训诲、随从列祖虚假偶像，神必降火烧灭耶路撒冷的宫殿。",
+    "placeId": "ke_tekoa",
+    "placeLabel": "提哥亚（论摩押犹大）",
+    "placeRef": "摩 2:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.637,
+     "lon": 35.214,
+     "label": "提哥亚山地",
+     "clearKm": 4
+    },
+    "placeNote": "台口落于「提哥亚山地」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 6,
+    "to": 16,
+    "title": "谴责以色列卖穷人亵渎圣名",
+    "event": "斥以色列为银子和鞋卖义人穷人、父子行淫、坛旁饮受罚之酒，忘神出埃及之恩却禁先知预言；宣告神必压之，勇士必赤身逃跑。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "摩 2:6",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「撒玛利亚北国」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "主既指示奥秘先知岂能不说",
+    "event": "宣告万族中神唯独认识以色列故必追讨其罪；连用七比喻阐明因果，主耶和华若不将奥秘指示众先知就一无所行，主发命先知不能不说预言。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚",
+    "placeRef": "摩 3:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「撒玛利亚北国」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 9,
+    "to": 15,
+    "title": "指斥撒玛利亚欺压毁伯特利坛",
+    "event": "召列邦观看撒玛利亚山上的扰乱欺压，预言敌必围攻抢掠，只余如狮口残肢之民；宣告讨罪之日必砍倒伯特利祭坛并拆毁象牙与冬夏房屋。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚",
+    "placeRef": "摩 3:9",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「撒玛利亚北国」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "斥贵妇欺贫并讥伯特利吉甲祭",
+    "event": "称撒玛利亚欺负贫寒、呼喝饮酒的贵妇如巴珊母牛，预言必被钩去；反讽百姓往伯特利与吉甲加增罪过，虽勤献祭物却仍喜爱自夸。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚山",
+    "placeRef": "摩 4:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「撒玛利亚北国」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 6,
+    "to": 13,
+    "title": "五次降灾仍不归向当迎见神",
+    "event": "历数神以缺粮、停雨、旱风剪虫、瘟疫刀剑及倾覆城邑警醒以色列，他们仍五次不归向；宣告以色列当预备迎见造山造风之万军之神。",
+    "placeId": "ke_samaria",
+    "placeLabel": "以色列北国",
+    "placeRef": "摩 4:12",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「撒玛利亚北国」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "作哀歌劝寻求神莫往伯特利",
+    "event": "为以色列跌倒作哀歌，劝民寻求耶和华就必存活，莫往必归无有的伯特利、吉甲与别是巴；斥城门口屈枉穷乏人，劝恶恶好善秉公行义。",
+    "placeId": "ke_samaria",
+    "placeLabel": "伯特利一带",
+    "placeRef": "摩 5:5",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.93,
+     "lon": 35.22,
+     "label": "伯特利",
+     "clearKm": 3
+    },
+    "placeNote": "伯特利位于北国以色列境内，地标库未单列王国时期伯特利，主地标挂撒玛利亚，台口落在伯特利真实坐标。"
+   },
+   {
+    "from": 16,
+    "to": 27,
+    "title": "厌虚假节期惟愿公平如大水",
+    "event": "预告街市葡萄园将满哀号，警告耶和华之日乃是黑暗无光；宣告神厌恶虚假节期祭物琴声，惟愿公平如大水滚滚、公义如江河滔滔，否则掳至大马色外。",
+    "placeId": "ke_samaria",
+    "placeLabel": "伯特利一带",
+    "placeRef": "摩 5:24",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.93,
+     "lon": 35.22,
+     "label": "伯特利",
+     "clearKm": 3
+    },
+    "placeNote": "伯特利位于北国以色列境内，地标库未单列王国时期伯特利，主地标挂撒玛利亚，台口落在伯特利真实坐标。"
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "斥锡安撒玛利亚安逸必先被掳",
+    "event": "斥在锡安和撒玛利亚山安逸无虑、卧象牙床食羊羔饮大碗酒却不为约瑟苦难担忧的权贵，宣告他们必首先被掳，城邑宫殿尽交敌人。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚山",
+    "placeRef": "摩 6:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.276,
+     "lon": 35.195,
+     "label": "撒玛利亚北国",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「撒玛利亚北国」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "蝗虫火与准绳异象不再宽恕",
+    "event": "主示蝗虫与火两灾，因阿摩司恳求而免；再示主手拿准绳立于墙上，宣告吊起准绳不再宽恕，以撒邱坛必荒废，必用刀攻击耶罗波安家。",
+    "placeId": "ke_samaria",
+    "placeLabel": "伯特利",
+    "placeRef": "摩 7:7",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.93,
+     "lon": 35.22,
+     "label": "伯特利",
+     "clearKm": 3
+    },
+    "placeNote": "伯特利位于北国以色列境内，地标库未单列王国时期伯特利，主地标挂撒玛利亚，台口落在伯特利真实坐标。"
+   },
+   {
+    "from": 10,
+    "to": 17,
+    "title": "伯特利祭司亚玛谢驱逐阿摩司",
+    "event": "伯特利祭司亚玛谢向耶罗波安王告密，驱阿摩司回犹大勿在王圣所说预言；阿摩司自述原是牧人与修桑树者蒙神选召，严告亚玛谢全家必遭刑罚。",
+    "placeId": "ke_samaria",
+    "placeLabel": "伯特利王的圣所",
+    "placeRef": "摩 7:13",
+    "cast": [
+     "amos",
+     "amaziah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.93,
+     "lon": 35.22,
+     "label": "伯特利",
+     "clearKm": 3
+    },
+    "approx": true,
+    "placeNote": "伯特利位于北国以色列境内，地标库未单列王国时期伯特利，主地标挂撒玛利亚，台口落在伯特利真实坐标。"
+   }
+  ],
+  "8": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "夏果异象斥欺诈预言听道饥荒",
+    "event": "主示一筐夏天果子，宣告以色列结局已到；斥商贾用小升斗大戥子欺哄穷人，预言日头午间落下，必降不听耶和华话的饥荒，拜牛犊者必仆倒。",
+    "placeId": "ke_samaria",
+    "placeLabel": "伯特利一带",
+    "placeRef": "摩 8:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.93,
+     "lon": 35.22,
+     "label": "伯特利",
+     "clearKm": 3
+    },
+    "placeNote": "伯特利位于北国以色列境内，地标库未单列王国时期伯特利，主地标挂撒玛利亚，台口落在伯特利真实坐标。"
+   }
+  ],
+  "9": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "见主立祭坛旁击柱顶筛谷余民",
+    "event": "先知见主立祭坛旁命击打柱顶，无论逃往阴间、天上、迦密或海底皆必被捉；宣告灭绝有罪之国却如用筛子筛谷，不将雅各家灭绝净尽。",
+    "placeId": "ke_samaria",
+    "placeLabel": "伯特利祭坛旁",
+    "placeRef": "摩 9:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.93,
+     "lon": 35.22,
+     "label": "伯特利",
+     "clearKm": 3
+    },
+    "placeNote": "伯特利位于北国以色列境内，地标库未单列王国时期伯特利，主地标挂撒玛利亚，台口落在伯特利真实坐标。"
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "title": "应许重修大卫倒塌帐幕归回",
+    "event": "应许那日必建立大卫倒塌的帐幕、堵住破口，耕种接续收割，使被掳的以色列民归回重修荒废城邑、栽种葡萄园果木园，永不再被拔出。",
+    "placeId": "ke_samaria",
+    "placeLabel": "伯特利一带",
+    "placeRef": "摩 9:11",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "amos"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.93,
+     "lon": 35.22,
+     "label": "伯特利",
+     "clearKm": 3
+    },
+    "placeNote": "伯特利位于北国以色列境内，地标库未单列王国时期伯特利，主地标挂撒玛利亚，台口落在伯特利真实坐标。"
+   }
+  ]
+ }
+}

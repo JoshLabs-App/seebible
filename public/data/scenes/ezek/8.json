@@ -1,0 +1,57 @@
+{
+ "book": "ezek",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "第六年六月初五日，以西结坐在巴比伦家中，犹大众长老坐在他面前；神的手降在他身上，在异象中带他看见耶路撒冷圣殿四样可憎拜偶像的恶行。（异象中的圣殿与偶像不画为实物，只呈现家中长老坐前现场。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦提勒亚毕家中",
+  "ref": "结 8:1"
+ },
+ "time": {
+  "zh": "被掳年月",
+  "ref": "结 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "以西结坐在家中向长老传讲神的话",
+   "ref": "结 8:1",
+   "verses": "1-18",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "坐在以西结面前求问的被掳众长老",
+   "ref": "结 8:1",
+   "verses": "1-18",
+   "registered": true,
+   "label": "犹大长老"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-18",
+   "title": "异象见圣殿四样可憎拜像恶行",
+   "focus": [
+    "ezekiel",
+    "elders"
+   ]
+  }
+ ]
+}

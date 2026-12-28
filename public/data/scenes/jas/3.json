@@ -1,0 +1,65 @@
+{
+  "book": "jas",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "戒多人作师傅受更重判断；以嚼环制马、小舵转大船比喻舌头虽小却能点着大林污秽全身，指出泉源不能从一个眼里发出甜苦两水。对比属地嫉妒纷争与从上头来的智慧，显明真智慧先是清洁、和平、温良柔顺、满有怜悯、多结善果，使人和平是用和平栽种义果。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷（拟）",
+    "ref": "雅 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "雅 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "雅 3:1",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "james",
+      "asset": "person.james_brother.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "雅各安静书写书信劝勉众圣徒",
+      "ref": "雅 3:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "雅各"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "勒住舌头免颂赞咒诅同口",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-18",
+      "title": "从上头来的智慧清洁和平",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    }
+  ]
+}

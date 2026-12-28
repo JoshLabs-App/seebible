@@ -1,0 +1,80 @@
+{
+  "book": "rev",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "见四天使立于地四角执掌四方之风，另一天使持永生神印嘱先印神众仆人额头；约翰听见以色列十二支派各一万二千人共十四万四千人受印。后见各国各族无数穿白衣持棕树枝者站宝座与羔羊前颂赞救恩；长老明言他们从大患难出、以羔羊血洗白衣裳，羔羊必牧养并擦去一切眼泪。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰在拔摩海岛奉命记录所见异象所用的书卷与苇笔（启 1:19）",
+      "ref": "启 1:19",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛领受并忠实记录所见的异象（异象意象不画成实物）",
+      "ref": "启 7:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "四天使执风以色列众支派受印",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-17",
+      "title": "各国穿白衣持棕枝群站宝座前",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

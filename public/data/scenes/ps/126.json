@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 126,
+  "status": "reviewed",
+  "description": "上行之诗回忆耶和华将被掳的带回锡安时欣喜如作梦，满口喜笑欢呼以致外邦中也称赞主行大事；再祈求神使被掳之人归回好像南地的河水复流，笃信流泪撒种的必欢呼收割、带禾捆回来。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "锡安（推拟）",
+    "ref": "诗 126:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 126:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 126:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "被掳归回如作梦与流泪撒种盼望",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

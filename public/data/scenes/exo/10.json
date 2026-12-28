@@ -1,0 +1,141 @@
+{
+ "book": "exo",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "摩西、亚伦预告第八灾，法老臣仆劝阻无效将二人赶出；摩西伸杖，东风刮来无数蝗虫吃尽雹后所剩菜蔬果子，西风吹走蝗虫后法老仍不放人。摩西向天伸杖降第九灾三天摸得着的黑暗，惟以色列人家中都有亮光，法老怒逐摩西。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及王宫与埃及地",
+  "ref": "出 10:1"
+ },
+ "time": {
+  "zh": "次日早晨东风刮来蝗虫（后转三日黑暗）",
+  "ref": "出 10:13",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "throne",
+   "asset": "prop.throne_egyptian",
+   "at": [
+    2.4,
+    -1.2
+   ],
+   "action": "埃及王宫",
+   "ref": "出 10:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.1,
+    0.3
+   ],
+   "action": "伸杖招蝗虫并向天伸杖降三日黑暗",
+   "ref": "出 10:3",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-20",
+   "id": "aaron",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    -0.2,
+    0.4
+   ],
+   "action": "同摩西进宫见法老宣告蝗灾",
+   "ref": "出 10:3",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_exodus.prime",
+   "at": [
+    1.4,
+    -0.1
+   ],
+   "action": "讨价还价、怒逐摩西的法老",
+   "ref": "出 10:8",
+   "label": "法老",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-11",
+   "id": "courtier",
+   "asset": "person.egyptian.placeholder",
+   "at": [
+    2.3,
+    0.7
+   ],
+   "action": "劝法老放人的埃及臣仆",
+   "ref": "出 10:7",
+   "label": "埃及臣仆",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-19",
+   "id": "locusts",
+   "asset": "fauna.locust",
+   "at": [
+    -1,
+    1.4
+   ],
+   "count": 3,
+   "spread": 0.65,
+   "action": "东风刮来遮满地面的无数蝗虫",
+   "ref": "出 10:13",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-20",
+   "id": "staff",
+   "asset": "prop.moses_staff",
+   "at": [
+    -0.7,
+    -0.3
+   ],
+   "action": "摩西向埃及地伸出的杖",
+   "ref": "出 10:13",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "第八灾东风刮来蝗虫满地",
+   "focus": [
+    "throne",
+    "moses",
+    "aaron",
+    "pharaoh",
+    "courtier",
+    "locusts",
+    "staff"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-29",
+   "title": "第九灾三日黑暗与法老怒逐",
+   "focus": [
+    "throne",
+    "moses",
+    "pharaoh"
+   ]
+  }
+ ]
+}

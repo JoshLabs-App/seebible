@@ -1,0 +1,21 @@
+{
+  "cityId": "nineveh_susa",
+  "decisionRef": "D-362",
+  "reviewDate": "2026-12-09",
+  "reviewerRole": "帝国与福音早年双馆独立盲审官（只读子代理 0971c197 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）；D-545 底稿同步与迦百农尺寸独立盲审：未参与改动的独立只读会话（task_aa38288a3290）",
+  "verdict": "PASS",
+  "bundleSha256": "537e4c71ec3ebb9a10dd8c93ede9b2898bf688afe30f1c0d129b331aa2f56889",
+  "perFileSha256": {
+    "src/data/archaeology/nineveh_susa.dossier.json": "787b730a42374eb3d831ee0d6837038c0d093dffef43a74bdde1331e88e8e6d0",
+    "public/models/nineveh-gate.glb": "27690cd9d3f61d017b20eb4f84e8a38f6110911f2124817119112d39d5ba0b45",
+    "public/models/persepolis-apadana.glb": "decf2922986314545e610a56692786bd60e53f2b8d6cd65d3856bc45cf2570ca"
+  },
+  "summary": "完成尼尼微与书珊（拉玛苏门拆分西/北双门、拉吉浮雕与泰勒棱柱互证、亚述巴尼拔图书馆、书珊阿帕达纳 109×109m/36核心柱/72总柱及东朝门序列、波斯御道）S 级定案卡、冻结清单与 2 个权威 GLB 联合锁定。（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；并按核对结果改了事实表述与确定度标签，依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 13 处文字改动，不沿用改动者结论。全部通过，没有改动；拉吉「石板浮雕」「唯一保存下来的亚述攻城坡道」、棱柱未提拉吉、狄奥多罗斯 2.27 洪水之说复核无误（巴比伦编年史 ABC 3 原文本轮未能再取到）。拿不准未改：「15 座人首翼牛门」的门数与是否每门都有翼牛。详见 docs/museum-wording-D534.md 第三轮）（2026-12-19 D-543 追出处核定 D-537 留下的拿不准条目，只改文字；独立盲审逐处自查出处，本馆被指出的问题已照改，哈希已重算，逐条依据见 docs/museum-wording-D534.md 第四轮。）（2026-12-19 D-545 冻结史料与定案表同步到 D-543 核定结果，迦百农方室尺寸、围墙周长与八角堂年代按发掘者原文改正；独立盲审指出的漏改已照改，冻结清单与本单哈希已重算，见 docs/museum-wording-D534.md 第五轮。）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/nineveh_susa/ 纠偏方位后 SHA-256 100% 匹配",
+    "反穿越与防漂红线 PASS：新亚述尼尼微与波斯书珊严格分期并配各自 GLB，DECISION-SHEET 补全 forbidden/must-have",
+    "原典与原文对齐 PASS：和合本《约拿书》、拉 4:10「亚斯那巴」及 old_persian 词条标签经盲审复核 PASS",
+    "博物馆静态微包与 GLB PASS：nineveh_susa.json 8 张展品卡与 2 个 GLB 全部通过校验",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 13 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

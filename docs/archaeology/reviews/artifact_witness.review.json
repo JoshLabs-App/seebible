@@ -1,0 +1,19 @@
+{
+  "cityId": "artifact_witness",
+  "decisionRef": "D-521",
+  "reviewDate": "2026-12-16",
+  "reviewerRole": "独立史实审稿人（只读子代理，两轮）",
+  "verdict": "PASS",
+  "bundleSha256": "95b0d667c40dda5acd3805d6580d065a9d954214d20a7b9e985a95e3ae3ebf8e",
+  "perFileSha256": {
+    "src/data/archaeology/artifact_witness.dossier.json": "54d7fe4289853c390503893492e0120e27e2ad4b351b225903bcb42670b55d52",
+    "docs/sources-frozen/artifact_witness/manifest.json": "82811f7dba4f830cfe76bbfff4e0955b0d684f3bc5b869a1225e0b9819a208f4"
+  },
+  "summary": "27 件逐件核对发现经过、现藏地、年代、原文词条、经文与争议。首轮 FAIL，两馆合计 6 处必须改；改后复审 PASS。签审前按复审建议另改了象岛文书一处措辞。",
+  "checklist": [
+    "代表经文逐字对照和合本本地真源：一致",
+    "每件第一张照片与 Commons 原图说明对照：拍的是所说的文物",
+    "首轮 6 处必须改全部改对，没有改出新的事实错误",
+    "未核实：大英博物馆官方藏品页未逐件打开；部分坐标只按常识判断；梅伦普塔石碑是否已迁大埃及博物馆、狄奥多图斯铭文现展地没有官方页确认"
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "book": "acts",
+  "chapter": 18,
+  "status": "reviewed",
+  "description": "保罗离雅典抵哥林多，投奔同业制造帐棚的亚居拉百基拉，后往提多犹士都家传道，管会堂基利司布信主；主夜安慰他住一年六个月。犹太人拉保罗到亚该亚方伯迦流公堂控告，迦流拒绝审断律法名目之争并撵出众人，众人遂揪住管会堂的所提尼在堂前打他。保罗辞别弟兄在坚革哩剪发还愿，同百基拉亚居拉坐船抵以弗所留二人在彼，自己进会堂辩论后婉谢留宿开船离去。保罗在该撒利亚下船上耶路撒冷问教会安，随后下安提阿住些日子，又经加拉太和弗吕家挨次坚固众门徒。亚力山大有学问的亚波罗在以弗所讲道仅知约翰洗礼，百基拉亚居拉接他详解神的道，随后他往亚该亚引圣经极力驳倒犹太人。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多 · 织帐篷与迦流公堂",
+    "ref": "徒 18:1,12"
+  },
+  "time": {
+    "zh": "夜间主在异象中安慰至白昼公堂",
+    "ref": "徒 18:9",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "tent",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -2
+      ],
+      "action": "保罗与亚居拉百基拉同业制造的帐篷",
+      "ref": "徒 18:3",
+      "verses": "1-4",
+      "registered": true
+    },
+    {
+      "id": "synagogue",
+      "asset": "building.synagogue",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -2.2
+      ],
+      "action": "哥林多犹太人会堂",
+      "ref": "徒 18:4",
+      "verses": "4-11",
+      "registered": true
+    },
+    {
+      "id": "synagogue_eph",
+      "asset": "building.synagogue",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -2.2
+      ],
+      "action": "以弗所犹太人会堂（保罗与亚波罗先后在此辩道）",
+      "ref": "徒 18:19",
+      "verses": "19-28",
+      "registered": true
+    },
+    {
+      "id": "bema_seat",
+      "asset": "building.corinth_bema_seat",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -2
+      ],
+      "action": "亚该亚方伯迦流坐堂的哥林多公堂",
+      "ref": "徒 18:12",
+      "verses": "12-17",
+      "registered": true
+    },
+    {
+      "id": "ship",
+      "asset": "prop.roman_grain_ship",
+      "anchor": "center",
+      "at": [
+        2.5,
+        1.4
+      ],
+      "action": "自坚革哩起航往以弗所与该撒利亚（船贴岸）",
+      "ref": "徒 18:18",
+      "verses": "18-23",
+      "registered": true,
+      "scale": 1.4
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul_prime_tentmaker",
+      "anchor": "center",
+      "at": [
+        -1.3,
+        -0.2
+      ],
+      "action": "保罗在哥林多住一年半织帐篷传道，后被带到迦流公堂",
+      "ref": "徒 18:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            0.7,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aquila",
+      "asset": "person.aquila.prime",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -0.3
+      ],
+      "action": "亚居拉同保罗在哥林多织帐篷并同行至以弗所",
+      "ref": "徒 18:2",
+      "verses": "2-21",
+      "registered": true,
+      "label": "亚居拉"
+    },
+    {
+      "id": "priscilla",
+      "asset": "person.priscilla.adult",
+      "anchor": "center",
+      "at": [
+        -2.8,
+        0.2
+      ],
+      "action": "百基拉同亚居拉接待保罗并同行至以弗所",
+      "ref": "徒 18:2",
+      "verses": "2-21",
+      "registered": true,
+      "label": "百基拉"
+    },
+    {
+      "id": "aquila_eph",
+      "asset": "person.aquila.prime",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.6
+      ],
+      "action": "亚居拉在以弗所接亚波罗来讲解神的道",
+      "ref": "徒 18:26",
+      "verses": "24-28",
+      "registered": true,
+      "label": "亚居拉"
+    },
+    {
+      "id": "priscilla_eph",
+      "asset": "person.priscilla.adult",
+      "anchor": "center",
+      "at": [
+        -0.5,
+        0.7
+      ],
+      "action": "百基拉在以弗所同亚居拉接亚波罗来讲解神的道",
+      "ref": "徒 18:26",
+      "verses": "24-28",
+      "registered": true,
+      "label": "百基拉"
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        -0.5,
+        -0.5
+      ],
+      "action": "西拉从马其顿下来到哥林多会合",
+      "ref": "徒 18:5",
+      "verses": "5-11",
+      "registered": true,
+      "label": "西拉"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -0.5
+      ],
+      "action": "提摩太从马其顿下来到哥林多会合",
+      "ref": "徒 18:5",
+      "verses": "5-11",
+      "registered": true,
+      "label": "提摩太"
+    },
+    {
+      "id": "titius_justus",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        0.5
+      ],
+      "action": "敬拜神的提多犹士都房子紧靠会堂",
+      "ref": "徒 18:7",
+      "verses": "7-11",
+      "registered": true,
+      "label": "犹士都"
+    },
+    {
+      "id": "crispus",
+      "asset": "person.crispus.ruler",
+      "anchor": "center",
+      "at": [
+        -0.1,
+        0.5
+      ],
+      "action": "管会堂的基利司布全家信了主",
+      "ref": "徒 18:8",
+      "verses": "8-11",
+      "registered": true,
+      "label": "基利司布"
+    },
+    {
+      "id": "gallio",
+      "asset": "person.gallio.proconsul",
+      "anchor": "center",
+      "at": [
+        1.7,
+        -0.3
+      ],
+      "action": "方伯迦流将犹太人驱出公堂不管宗教争辩",
+      "ref": "徒 18:12",
+      "verses": "12-17",
+      "registered": true,
+      "label": "迦流"
+    },
+    {
+      "id": "sosthenes",
+      "asset": "person.sosthenes.ruler",
+      "anchor": "center",
+      "at": [
+        2.5,
+        0.2
+      ],
+      "action": "管会堂的所提尼在堂前遭众人揪打",
+      "ref": "徒 18:17",
+      "verses": "17",
+      "registered": true,
+      "label": "所提尼"
+    },
+    {
+      "id": "apollos",
+      "asset": "person.apollos.prime",
+      "anchor": "center",
+      "at": [
+        1.1,
+        0.6
+      ],
+      "action": "亚历山太人亚波罗在以弗所会堂放胆讲道并往亚该亚",
+      "ref": "徒 18:24",
+      "verses": "24-28",
+      "registered": true,
+      "label": "亚波罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "哥林多同业织帐棚传道一年半",
+      "focus": [
+        "tent",
+        "synagogue",
+        "paul",
+        "aquila",
+        "priscilla",
+        "silas",
+        "timothy",
+        "titius_justus",
+        "crispus"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-17",
+      "title": "迦流方伯拒审公堂外殴打所提尼",
+      "focus": [
+        "bema_seat",
+        "paul",
+        "aquila",
+        "priscilla",
+        "gallio",
+        "sosthenes"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "18-21",
+      "title": "坚革哩剪发还愿乘船抵以弗所",
+      "focus": [
+        "synagogue_eph",
+        "ship",
+        "paul",
+        "aquila",
+        "priscilla"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "22-23",
+      "title": "经该撒利亚耶路撒冷返安提阿",
+      "focus": [
+        "synagogue_eph",
+        "ship",
+        "paul"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "24-28",
+      "title": "亚波罗受教于以弗所往亚该亚",
+      "focus": [
+        "synagogue_eph",
+        "aquila_eph",
+        "priscilla_eph",
+        "apollos"
+      ]
+    }
+  ]
+}

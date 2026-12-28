@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "bookId": "nah",
+ "people": {
+  "nahum": {
+   "zh": "那鸿",
+   "figureId": "nahum"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "论尼尼微默示神施报救护犹大",
+    "event": "伊勒歌斯人那鸿得论尼尼微的默示；颂神大有能力发烈怒却为投靠者保障，宣告必以洪水灭绝尼尼微与偶像，为犹大折断其轭、传平安好信守节还愿。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大（论尼尼微）",
+    "placeRef": "鸿 1:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "nahum"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "经文记伊勒歌斯人那鸿得论尼尼微的默示，伊勒歌斯确址未定，台口取犹大耶路撒冷作安静宣讲背景。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "预言尼尼微受攻河闸冲没倾覆",
+    "event": "预言红盾朱衣勇士急车攻打尼尼微，河闸开放宫殿冲没，王后被掳、居民逃散如泄水之池；昔日掠食的狮子洞穴必被火烧刀灭，使者声不再听见。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大（论尼尼微）",
+    "placeRef": "鸿 2:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "nahum"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "经文记伊勒歌斯人那鸿得论尼尼微的默示，伊勒歌斯确址未定，台口取犹大耶路撒冷作安静宣讲背景。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 19,
+    "title": "斥流血之城尼尼微必彻底荒凉",
+    "event": "祸哉充满谎诈强暴的流血之城，鞭声车轮尸堆遍地；指其不比众河间的挪亚们强，虽打水修砖窑备困，终必如蝗虫飞散、伤痕无法医治，听者无不拍掌。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大（论尼尼微）",
+    "placeRef": "鸿 3:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "nahum"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "经文记伊勒歌斯人那鸿得论尼尼微的默示，伊勒歌斯确址未定，台口取犹大耶路撒冷作安静宣讲背景。"
+   }
+  ]
+ }
+}

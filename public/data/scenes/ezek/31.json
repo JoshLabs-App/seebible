@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 31,
+ "status": "reviewed",
+ "description": "第十一年三月初一日，神借亚述王昔如利巴嫩高插云霄、水足荫广的香柏树却因心高被列国强暴砍倒下阴府之例，向威势煊赫的法老及埃及众人宣告同样下阴府之结局。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 31:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 31:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 31:1",
+   "verses": "1-18",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 31:1",
+   "verses": "1-18",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-18",
+   "title": "以高大香柏树亚述警戒法老",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

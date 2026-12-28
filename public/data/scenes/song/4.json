@@ -1,0 +1,63 @@
+{
+  "book": "song",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "新郎盛赞佳偶全然美丽如关锁的园，新娘愿良人进入自己园中。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "歌 1:5"
+  },
+  "time": {
+    "zh": "未明示（抒情对吟）",
+    "ref": "歌 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "shulammite",
+      "asset": "person.shulammite.young",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中述说对良人的爱情",
+      "ref": "歌 4:16",
+      "verses": "1-16",
+      "registered": true,
+      "label": "书拉密女"
+    },
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中赞美佳偶",
+      "ref": "歌 4:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "新郎盛赞佳偶与关锁的园",
+      "focus": [
+        "shulammite",
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "按和合本精准对齐shulammite发言节号至歌 4:16"
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "book": "1kgs",
+  "chapter": 21,
+  "status": "reviewed",
+  "description": "耶斯列人拿伯的葡萄园靠近亚哈的宫，亚哈要他换或买，拿伯说不敢将先人留下的产业给王，亚哈闷闷不乐回宫。耶洗别托亚哈的名用王的印写信给拿伯同城的长老贵胄，叫他们宣告禁食，叫两个匪徒作见证告拿伯谤渎神和王，把他拉到城外用石头打死；亚哈就下去要得那葡萄园。耶和华叫以利亚在园里见亚哈，宣告灾祸临到他家；亚哈撕裂衣服、禁食、身穿麻布，因他自卑，灾祸到他儿子的时候才降。",
+  "place": {
+    "id": "ke_jezreel",
+    "zh": "耶斯列拿伯的葡萄园",
+    "ref": "王上 21:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 21:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -1.6
+      ],
+      "action": "靠近拿伯葡萄园的亚哈的宫",
+      "ref": "王上 21:1",
+      "verses": "1-16",
+      "registered": true
+    },
+    {
+      "id": "vineyard",
+      "asset": "flora.vineyard",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.8
+      ],
+      "action": "耶斯列人拿伯的葡萄园，靠近亚哈的宫",
+      "ref": "王上 21:1",
+      "verses": "1-29",
+      "registered": true
+    },
+    {
+      "id": "ahab_a",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "要拿伯把葡萄园给他作菜园，被拒后闷闷不乐回宫",
+      "ref": "王上 21:2",
+      "verses": "1-4",
+      "registered": true,
+      "label": "亚哈"
+    },
+    {
+      "id": "naboth_a",
+      "asset": "person.naboth.prime",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "说万不敢将先人留下的产业给王的耶斯列人",
+      "ref": "王上 21:3",
+      "verses": "1-4",
+      "registered": true,
+      "label": "拿伯"
+    },
+    {
+      "id": "jezebel_a",
+      "asset": "person.jezebel.queen",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "问亚哈为何忧闷，托王名写信",
+      "ref": "王上 21:5",
+      "verses": "5-10",
+      "registered": true,
+      "label": "耶洗别"
+    },
+    {
+      "id": "ahab_b",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "回宫忧闷不吃饭的亚哈",
+      "ref": "王上 21:5",
+      "verses": "5-10",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_a"
+    },
+    {
+      "id": "letter",
+      "asset": "prop.sealed_scroll",
+      "anchor": "center",
+      "at": [
+        2.0,
+        0.4
+      ],
+      "action": "托亚哈的名写、用王的印印上的信",
+      "ref": "王上 21:8",
+      "verses": "8-10",
+      "registered": true
+    },
+    {
+      "id": "elders",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.7
+      ],
+      "action": "与拿伯同城居住、照信而行的长老贵胄",
+      "ref": "王上 21:11",
+      "verses": "11-13",
+      "registered": true,
+      "label": "长老"
+    },
+    {
+      "id": "rogues",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.7
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "坐在拿伯对面作见证的两个匪徒",
+      "ref": "王上 21:13",
+      "verses": "13",
+      "registered": true,
+      "label": "匪徒"
+    },
+    {
+      "id": "naboth_b",
+      "asset": "person.naboth.prime",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "被坐在民间高位上、被告谤渎神和王，拉出城外用石头打死",
+      "ref": "王上 21:11",
+      "verses": "11-13",
+      "registered": true,
+      "label": "拿伯",
+      "enterFrom": "naboth_a",
+      "walk": [
+        {
+          "from": 13,
+          "at": [
+            3.0,
+            0.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crowd",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.7
+      ],
+      "count": 4,
+      "spread": 0.5,
+      "action": "把拿伯拉到城外用石头打死的众人",
+      "ref": "王上 21:13",
+      "verses": "13",
+      "registered": true,
+      "label": "众人"
+    },
+    {
+      "id": "stoning_stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        3.2,
+        0.4
+      ],
+      "action": "打死拿伯用的石头",
+      "ref": "王上 21:13",
+      "verses": "13",
+      "registered": true
+    },
+    {
+      "id": "messenger",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.5
+      ],
+      "action": "去见耶洗别说拿伯被石头打死了的人",
+      "ref": "王上 21:14",
+      "verses": "14",
+      "registered": true,
+      "label": "报信人"
+    },
+    {
+      "id": "ahab_c",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "听见拿伯死了就下去要得葡萄园",
+      "ref": "王上 21:16",
+      "verses": "16",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_b"
+    },
+    {
+      "id": "elijah",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "找到亚哈，宣告耶和华所说的灾祸",
+      "ref": "王上 21:18",
+      "verses": "17-29",
+      "registered": true,
+      "label": "以利亚"
+    },
+    {
+      "id": "ahab_d",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "在拿伯的园里，听见这话撕裂衣服、禁食、身穿麻布",
+      "ref": "王上 21:18",
+      "verses": "17-29",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_c"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "亚哈向拿伯求葡萄园被拒",
+      "focus": [
+        "palace",
+        "vineyard",
+        "ahab_a",
+        "naboth_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-10",
+      "title": "耶洗别托王名写信",
+      "focus": [
+        "palace",
+        "vineyard",
+        "jezebel_a",
+        "ahab_b",
+        "letter"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "11-16",
+      "title": "拿伯被石头打死亚哈得葡萄园",
+      "focus": [
+        "palace",
+        "vineyard",
+        "elders",
+        "rogues",
+        "naboth_b",
+        "crowd",
+        "stoning_stones",
+        "messenger",
+        "ahab_c"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "17-29",
+      "title": "以利亚在葡萄园见亚哈宣告审判",
+      "focus": [
+        "vineyard",
+        "elijah",
+        "ahab_d"
+      ]
+    }
+  ]
+}

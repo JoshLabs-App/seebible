@@ -1,0 +1,186 @@
+{
+ "book": "john",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "法利赛人、犹太人的官尼哥底母夜里来见耶稣，主向他论人必须从水和圣灵重生、以摩西举蛇预表人子被举起，并阐明神爱世人赐独生子叫信他的人得永生。这事以后，耶稣和门徒到了犹太地居住施洗；约翰在靠近撒冷的哀嫩也施洗，因为那里水多，众人都去受洗。约翰的门徒和一个犹太人辩论洁净的礼后，来见约翰说众人都往耶稣那里去；约翰见证自己不是基督，宣告「他必兴旺，我必衰微」。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷",
+  "ref": "约 3:1"
+ },
+ "time": {
+  "zh": "夜间",
+  "ref": "约 3:2",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "jerusalem_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "far",
+   "at": [
+    0.0,
+    -2.5
+   ],
+   "action": "夜间耶路撒冷城垣",
+   "ref": "约 3:1",
+   "verses": "1-21",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.3
+   ],
+   "action": "夜间与尼哥底母谈论重生，后与门徒在犹太地居住施洗",
+   "ref": "约 3:2",
+   "verses": "2-22",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      2.2,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nicodemus",
+   "asset": "person.nicodemus.elder",
+   "anchor": "front-right",
+   "at": [
+    0.6,
+    -0.1
+   ],
+   "action": "夜里来见耶稣的犹太人的官",
+   "ref": "约 3:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "尼哥底母"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    3.1,
+    -0.5
+   ],
+   "action": "随耶稣到了犹太地居住施洗",
+   "ref": "约 3:22",
+   "verses": "22",
+   "registered": true,
+   "label": "门徒",
+   "count": 1
+  },
+  {
+   "id": "river_bank",
+   "asset": "building.jordan_river_bank",
+   "anchor": "back-left",
+   "at": [
+    -2.4,
+    -1.6
+   ],
+   "action": "靠近撒冷的哀嫩，那里水多",
+   "ref": "约 3:23",
+   "verses": "23-36",
+   "registered": true
+  },
+  {
+   "id": "john_baptist",
+   "asset": "person.john_baptist.adult",
+   "anchor": "left",
+   "at": [
+    -1.4,
+    -0.3
+   ],
+   "action": "在哀嫩施洗，并见证他必兴旺我必衰微",
+   "ref": "约 3:23",
+   "verses": "23-36",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "john_disciple",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-left",
+   "at": [
+    -0.5,
+    0.3
+   ],
+   "action": "与犹太人辩论后前来见约翰的门徒",
+   "ref": "约 3:25",
+   "verses": "25-36",
+   "registered": true,
+   "label": "约翰门徒"
+  },
+  {
+   "id": "jew_debater",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-left",
+   "at": [
+    0.4,
+    0.5
+   ],
+   "action": "与约翰门徒辩论洁净之礼的犹太人",
+   "ref": "约 3:25",
+   "verses": "25",
+   "registered": true,
+   "label": "犹太人"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    -2.8,
+    0.3
+   ],
+   "action": "到哀嫩去受洗的众人",
+   "ref": "约 3:23",
+   "verses": "23-26",
+   "registered": true,
+   "label": "众人",
+   "count": 1
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "尼哥底母夜访论重生",
+   "focus": [
+    "jerusalem_wall",
+    "jesus",
+    "nicodemus"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "22",
+   "title": "耶稣与门徒往犹太地",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "23-36",
+   "title": "哀嫩施洗 · 见证主必兴旺",
+   "focus": [
+    "river_bank",
+    "john_baptist",
+    "john_disciple",
+    "jew_debater",
+    "crowd"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "dan",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "仍在希底结大河边，但以理听闻末时大艰难与睡在尘埃中者必复醒，受命将这话隐藏封闭直到末时，自己必安歇等候末期起立享受福分。（天使与河上起誓异象不画实物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "希底结大河边",
+  "ref": "但 10:4"
+ },
+ "time": {
+  "zh": "古列王三年正月二十四日",
+  "ref": "但 10:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "daniel",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "但以理在希底结大河边安静领受并记录末时启示",
+   "ref": "但 12:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "但以理"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录并封闭直到末时的启示书卷",
+   "ref": "但 12:4",
+   "verses": "1-13",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "希底结河边宣末时复活与封书待末期",
+   "focus": [
+    "daniel",
+    "scroll"
+   ]
+  }
+ ]
+}

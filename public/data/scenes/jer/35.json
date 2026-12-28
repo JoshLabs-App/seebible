@@ -1,0 +1,100 @@
+{
+ "book": "jer",
+ "chapter": 35,
+ "status": "reviewed",
+ "description": "约雅敬年间，神命耶利米领利甲族人雅撒尼亚和弟兄们进耶和华殿内一间屋子，摆上盛满酒的碗和杯请他们喝；他们因恪守先祖约拿达终生不喝酒、住帐棚的吩咐坚拒饮酒，神以此责备犹大百姓不听从主的话并赐福利甲族。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶和华殿内屋子",
+  "ref": "耶 35:2"
+ },
+ "time": {
+  "zh": "约雅敬年间",
+  "ref": "耶 35:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "chamber",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "耶和华殿内首领屋旁之室",
+   "ref": "耶 35:4",
+   "verses": "1-19",
+   "registered": true
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "领利甲族入殿室以酒试之，并传神赐福之言",
+   "ref": "耶 35:2",
+   "verses": "1-19",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "jaazaniah",
+   "asset": "person.jaazaniah.rechabite",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "利甲族雅撒尼亚谨守先祖吩咐拒饮酒",
+   "ref": "耶 35:3",
+   "verses": "3-19",
+   "registered": true,
+   "label": "雅撒尼亚"
+  },
+  {
+   "id": "rechabite_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.4
+   ],
+   "action": "同守约拿达祖训的利甲族弟兄",
+   "ref": "耶 35:3",
+   "verses": "3-19",
+   "registered": true,
+   "label": "利甲族人"
+  },
+  {
+   "id": "wine_jars",
+   "asset": "prop.stone_jar",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.6
+   ],
+   "action": "摆在利甲族人面前盛满酒的碗与杯",
+   "ref": "耶 35:5",
+   "verses": "5-11",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-19",
+   "title": "圣殿屋中试利甲族人守祖训",
+   "focus": [
+    "chamber",
+    "jeremiah",
+    "jaazaniah",
+    "rechabite_b",
+    "wine_jars"
+   ]
+  }
+ ]
+}

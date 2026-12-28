@@ -1,0 +1,321 @@
+{
+ "book": "1sam",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "神差撒母耳盛满膏油的角带一只牛犊往伯利恒耶西家去。长老战战兢兢出迎，耶西七个儿子从撒母耳前经过皆未蒙拣选，遂召正在放羊的小儿子大卫进来；神指明就是他，撒母耳在诸兄中用角里的膏油膏了大卫。此后神的灵离开扫罗，扫罗召大卫带饼酒和山羊羔入宫作拿兵器的人，恶魔临到时大卫弹琴使扫罗舒畅爽快。",
+ "place": {
+  "id": "ke_tekoa",
+  "zh": "伯利恒 · 基比亚王宫",
+  "ref": "撒上 16:4"
+ },
+ "time": {
+  "zh": "献祭受膏与侍立王前之白昼",
+  "ref": "撒上 16:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "samuel",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -0.4
+   ],
+   "action": "盛满膏油的角赴伯利恒献祭，在诸兄中膏立大卫后回拉玛",
+   "ref": "撒上 16:4",
+   "verses": "1-13",
+   "registered": true,
+   "label": "撒母耳",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -1.4,
+      -0.3
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      -3.2,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heifer",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    -2,
+    -0.9
+   ],
+   "action": "撒母耳遵神吩咐带往伯利恒献祭的一只牛犊",
+   "ref": "撒上 16:2",
+   "verses": "2-5",
+   "registered": true
+  },
+  {
+   "id": "bethlehem_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "战战兢兢出城迎接撒母耳的伯利恒长老",
+   "ref": "撒上 16:4",
+   "verses": "4-5",
+   "registered": true,
+   "label": "城中长老"
+  },
+  {
+   "id": "jesse",
+   "asset": "person.jesse.elder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "自洁赴席并领众子从撒母耳面前经过的伯利恒人耶西",
+   "ref": "撒上 16:5",
+   "verses": "3-13",
+   "registered": true,
+   "label": "耶西"
+  },
+  {
+   "id": "eliab",
+   "asset": "person.eliab.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.1
+   ],
+   "action": "身材高大容貌英俊却未蒙拣选的耶西长子以利押",
+   "ref": "撒上 16:6",
+   "verses": "6-13",
+   "registered": true,
+   "label": "以利押"
+  },
+  {
+   "id": "other_brothers",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.3
+   ],
+   "action": "与亚比拿达、沙玛一同从撒母耳面前经过的耶西诸子",
+   "ref": "撒上 16:10",
+   "verses": "8-13",
+   "registered": true,
+   "label": "耶西众子"
+  },
+  {
+   "id": "sheep_flock",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "count": 6,
+   "spread": 0.6,
+   "at": [
+    -2.8,
+    1.1
+   ],
+   "action": "大卫在野地牧放的羊群",
+   "ref": "撒上 16:11",
+   "verses": "11",
+   "registered": true
+  },
+  {
+   "id": "david_anointed",
+   "asset": "person.david.young",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.9
+   ],
+   "action": "放羊时被召回席中，面色光红双目清秀，在诸兄中受膏",
+   "ref": "撒上 16:12",
+   "verses": "11-13",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -1,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anointing_horn",
+   "asset": "prop.anointing_oil_horn",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.5
+   ],
+   "action": "撒母耳用来在诸兄中膏大卫的盛满膏油之角",
+   "ref": "撒上 16:13",
+   "verses": "1-13",
+   "registered": true
+  },
+  {
+   "id": "saul_palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.6
+   ],
+   "action": "扫罗在基比亚居住侍立的王宫居所",
+   "ref": "撒上 16:21",
+   "verses": "14-23",
+   "registered": true
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.3
+   ],
+   "action": "受恶魔扰乱，喜爱大卫作拿兵器的人，听琴便舒畅爽快",
+   "ref": "撒上 16:14",
+   "verses": "14-23",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "saul_servants",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.4
+   ],
+   "action": "建言并举荐大卫善于弹琴的扫罗臣仆与少年人",
+   "ref": "撒上 16:15",
+   "verses": "15-18",
+   "registered": true,
+   "label": "扫罗臣仆"
+  },
+  {
+   "id": "david_harpist",
+   "asset": "person.david_youth_harp_palace",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "action": "奉召带饼酒羊羔入宫侍立扫罗前，用手弹琴驱散恶魔",
+   "ref": "撒上 16:23",
+   "verses": "19-23",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_anointed",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kinnor_harp",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    2,
+    0.3
+   ],
+   "action": "大卫在扫罗面前用手而弹的琴",
+   "ref": "撒上 16:23",
+   "verses": "23",
+   "registered": true
+  },
+  {
+   "id": "donkey_gift",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    1.2,
+    1
+   ],
+   "action": "耶西用来驮饼酒与山羊羔送与扫罗的驴",
+   "ref": "撒上 16:20",
+   "verses": "20",
+   "registered": true
+  },
+  {
+   "id": "bread_wine_gift",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    1.6,
+    1.1
+   ],
+   "action": "耶西打发大卫送与扫罗的几个饼和一皮袋酒",
+   "ref": "撒上 16:20",
+   "verses": "20",
+   "registered": true
+  },
+  {
+   "id": "goat_kid_gift",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    0.8,
+    1.2
+   ],
+   "action": "同驮在驴上送与扫罗的一只山羊羔",
+   "ref": "撒上 16:20",
+   "verses": "20",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "伯利恒赴席 · 牧童大卫受膏",
+   "focus": [
+    "samuel",
+    "heifer",
+    "bethlehem_elders",
+    "jesse",
+    "eliab",
+    "other_brothers",
+    "sheep_flock",
+    "david_anointed",
+    "anointing_horn"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-23",
+   "title": "侍立王前 · 弹琴使扫罗舒畅",
+   "focus": [
+    "saul_palace",
+    "saul",
+    "saul_servants",
+    "david_harpist",
+    "kinnor_harp",
+    "donkey_gift",
+    "bread_wine_gift",
+    "goat_kid_gift"
+   ]
+  }
+ ]
+}

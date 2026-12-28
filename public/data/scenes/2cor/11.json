@@ -1,0 +1,65 @@
+{
+  "book": "2cor",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "表达对教会如同贞洁童女许配基督般的愤恨，恐其被诱偏离纯一；申明在使徒以下并不亏欠且在亚该亚绝不累着人，揭露行事诡诈的假使徒装作基督使徒。不得已愚妄自夸，对比自身受犹太人鞭打五次、棍打三次、石击船坏、江河盗贼饥渴及挂念众教会之苦；唯夸自己软弱，追述大马色被人用筐从城墙缒下逃脱。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）",
+    "ref": "林后 7:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林后 11:1",
+      "verses": "1-33",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林后 11:1",
+      "verses": "1-33",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "警惕假使徒如光明的天使",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "16-33",
+      "title": "细数苦难与大马色缒城逃",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

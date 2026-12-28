@@ -1,0 +1,202 @@
+{
+ "book": "gen",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "耶和华神所造的，惟有蛇比田野一切的活物更狡猾。蛇引诱女人吃了园当中那棵树上的果子，女人又给她丈夫，他也吃了；二人的眼睛明亮了，才知道自己赤身露体，便拿无花果树的叶子编作裙子。天起了凉风，二人听见耶和华神的声音，就藏在园里的树木中。耶和华神呼唤那人，宣告对蛇、女人和亚当的判语。亚当给他的妻子起名叫夏娃；耶和华神用皮子作衣服给他们穿，便把他们赶出伊甸园，又在园东边安设基路伯和发火焰的剑，把守生命树的道路。",
+ "place": {
+  "id": "gen_edens",
+  "zh": "伊甸园",
+  "ref": "创 2:8"
+ },
+ "time": {
+  "zh": "傍晚转凉风",
+  "ref": "创 3:8",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "tree_knowledge",
+   "asset": "flora.tree_of_knowledge",
+   "at": [
+    0.0,
+    -0.8
+   ],
+   "action": "园当中那棵分别善恶树，神说不可吃，也不可摸",
+   "ref": "创 3:3",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-15",
+   "id": "serpent",
+   "asset": "fauna.serpent",
+   "at": [
+    -2.0,
+    0.9
+   ],
+   "action": "比田野一切活物更狡猾的蛇",
+   "ref": "创 3:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "woman",
+   "asset": "person.eve.young",
+   "at": [
+    -0.9,
+    0.3
+   ],
+   "action": "见那棵树的果子好，就摘下来吃了，又给她丈夫",
+   "ref": "创 3:6",
+   "label": "女人",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -0.5,
+      -0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-16",
+   "id": "man",
+   "asset": "person.adam.prime",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "她丈夫也吃了；听见神的声音就藏起来",
+   "ref": "创 3:6",
+   "label": "那人",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.6,
+      -0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-24",
+   "id": "adam",
+   "asset": "person.adam.prime",
+   "at": [
+    0.6,
+    -0.3
+   ],
+   "action": "耶和华神对亚当说话；亚当给妻子起名叫夏娃，被赶出伊甸园",
+   "ref": "创 3:17",
+   "label": "亚当",
+   "enterFrom": "man",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      3.0,
+      0.9
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-24",
+   "id": "eve",
+   "asset": "person.eve.young",
+   "at": [
+    -0.5,
+    -0.3
+   ],
+   "action": "她是众生之母；神用皮子作衣服给她穿，被赶出伊甸园",
+   "ref": "创 3:20",
+   "label": "夏娃",
+   "enterFrom": "woman",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      2.1,
+      1.0
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-20",
+   "id": "fig_skirts",
+   "asset": "prop.fig_leaf_skirt",
+   "at": [
+    0.0,
+    0.9
+   ],
+   "action": "二人拿无花果树的叶子编作裙子",
+   "ref": "创 3:7",
+   "scale": 0.9,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-24",
+   "id": "tree_life",
+   "asset": "flora.tree_of_life",
+   "at": [
+    -2.6,
+    -0.9
+   ],
+   "action": "伊甸园里的生命树，园东的道路有人把守",
+   "ref": "创 3:22",
+   "scale": 1.2,
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "蛇的引诱",
+   "focus": [
+    "serpent",
+    "woman",
+    "man",
+    "tree_knowledge",
+    "fig_skirts"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-19",
+   "title": "神的呼唤与判语",
+   "focus": [
+    "man",
+    "woman",
+    "serpent",
+    "tree_knowledge"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-24",
+   "title": "离开伊甸",
+   "focus": [
+    "adam",
+    "eve",
+    "tree_life"
+   ]
+  }
+ ]
+}

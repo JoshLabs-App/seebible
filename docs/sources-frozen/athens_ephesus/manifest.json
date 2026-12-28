@@ -1,0 +1,41 @@
+{
+  "cityId": "athens_ephesus",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_athens_ephesus_openbible_geo",
+      "title": "OpenBible.info 雅典、哥林多与以弗所地理基准",
+      "authority": "OpenBible.info + ASCSA Athens/Corinth + ÖAI Ephesus",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "openbible-geo.json",
+      "sha256": "ecef8b1b93445118b53dd4a5a08e70c2a63fef215c9feabb2c9ed1c51798c9cb"
+    },
+    {
+      "id": "src_athens_ephesus_primary_texts",
+      "title": "使徒保罗宣教都会一手原典（徒 17–19 / 罗 16:23 / 古典铭文）",
+      "authority": "圣经和合本 + Pausanias 1.1.4 + Delphi Gallio Inscription",
+      "referenceUrls": [
+        "https://agora.ascsa.net/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "primary-texts.md",
+      "sha256": "38b3f3cc59df7791eb9a2fa64614b3fc416672556ac6690e577c4b024ca1e391"
+    },
+    {
+      "id": "src_athens_ephesus_arch_benchmarks",
+      "title": "亚略巴古、帕特农、哥林多 Bema 与以弗所大剧场实测基准",
+      "authority": "ASCSA Corinth / Agora + ÖAI Ephesus Excavations",
+      "referenceUrls": [
+        "https://www.oeaw.ac.at/oeai/",
+        "https://corinth.ascsa.net/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "72c3ac2c91cd2fdd1b0ce310dccd7dade482782d0cf0235ab256727feb44f842"
+    }
+  ]
+}

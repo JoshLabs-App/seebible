@@ -1,0 +1,323 @@
+{
+ "book": "1sam",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "非利士人攻击基伊拉抢夺禾场，大卫求问耶和华后前去救了基伊拉。亚比亚他拿以弗得逃来，大卫再借以弗得求问得知基伊拉人将交出他，便率六百人出城住西弗旷野树林。约拿单入林见大卫立约坚固他。西弗人上基比亚向扫罗报密，扫罗在玛云旷野四面围困大卫，忽闻非利士人犯境回兵，大卫遂上隐基底山寨。",
+ "place": {
+  "id": "sam_ziph",
+  "zh": "基伊拉与西弗旷野",
+  "ref": "撒上 23:14"
+ },
+ "time": {
+  "zh": "急躲扫罗围捕转往隐基底",
+  "ref": "撒上 23:26",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "keilah_city",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -4.6,
+    -3.2
+   ],
+   "action": "有门有闩的基伊拉城",
+   "ref": "撒上 23:7",
+   "verses": "1-13",
+   "registered": true
+  },
+  {
+   "id": "philistine_raiders",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -5.8,
+    -1.4
+   ],
+   "action": "攻击基伊拉抢夺禾场后被大卫打败的非利士人",
+   "ref": "撒上 23:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "非利士人"
+  },
+  {
+   "id": "david_keilah",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -3.8,
+    -0.6
+   ],
+   "action": "两次求问耶和华救基伊拉，得知扫罗将临遂率众离城",
+   "ref": "撒上 23:2",
+   "verses": "1-13",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -4.4,
+      -1.2
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      -1.0,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abiathar",
+   "asset": "person.abiathar.young",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    -0.4
+   ],
+   "action": "逃到基伊拉见大卫，手里拿着以弗得",
+   "ref": "撒上 23:6",
+   "verses": "6-12",
+   "registered": true,
+   "label": "亚比亚他"
+  },
+  {
+   "id": "ephod",
+   "asset": "prop.ephod_breastplate",
+   "anchor": "center",
+   "at": [
+    -3.3,
+    -0.8
+   ],
+   "action": "祭司亚比亚他拿来供大卫求问耶和华的以弗得",
+   "ref": "撒上 23:6",
+   "verses": "6-12",
+   "registered": true
+  },
+  {
+   "id": "david_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -4.8,
+    0.0
+   ],
+   "action": "跟随大卫约有六百人，转入旷野山寨又往隐基底",
+   "ref": "撒上 23:13",
+   "verses": "3-29",
+   "registered": true,
+   "label": "六百勇士",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -1.6,
+      0.8
+     ]
+    },
+    {
+     "from": 25,
+     "at": [
+      2.2,
+      0.8
+     ]
+    },
+    {
+     "from": 29,
+     "at": [
+      4.4,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ziph_forest",
+   "asset": "flora.oak.mamre",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.8
+   ],
+   "action": "西弗旷野大卫所住的树林",
+   "ref": "撒上 23:15",
+   "verses": "14-19",
+   "registered": true
+  },
+  {
+   "id": "david_ziph",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.2
+   ],
+   "action": "住西弗树林与约拿单立约，在玛云被围险脱后上隐基底",
+   "ref": "撒上 23:14",
+   "verses": "14-29",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_keilah",
+   "walk": [
+    {
+     "from": 25,
+     "at": [
+      2.6,
+      0.2
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      3.5,
+      0.5
+     ]
+    },
+    {
+     "from": 29,
+     "at": [
+      4.9,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonathan",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.0
+   ],
+   "action": "往西弗树林坚固大卫并在耶和华面前立约后回家",
+   "ref": "撒上 23:16",
+   "verses": "16-18",
+   "registered": true,
+   "label": "约拿单",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      1.8,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ziphites",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -1.8
+   ],
+   "action": "上基比亚向扫罗报告大卫藏匿之处的西弗人",
+   "ref": "撒上 23:19",
+   "verses": "19-24",
+   "registered": true,
+   "label": "西弗人"
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    2.0,
+    -1.6
+   ],
+   "action": "欲围攻基伊拉，后在玛云旷野追赶，闻报非利士犯境回兵",
+   "ref": "撒上 23:8",
+   "verses": "7-28",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 25,
+     "at": [
+      3.0,
+      -1.0
+     ]
+    },
+    {
+     "from": 28,
+     "at": [
+      0.4,
+      -2.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maon_rock",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -0.3
+   ],
+   "action": "玛云旷野大卫所下的磐石（西拉哈玛希罗结）",
+   "ref": "撒上 23:25",
+   "verses": "25-28",
+   "registered": true
+  },
+  {
+   "id": "messenger",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -2.2
+   ],
+   "action": "急报非利士人犯境抢掠请王回师的使者",
+   "ref": "撒上 23:27",
+   "verses": "27",
+   "registered": true,
+   "label": "报信使者"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "救基伊拉城 · 拿以弗得离城",
+   "focus": [
+    "keilah_city",
+    "philistine_raiders",
+    "david_keilah",
+    "abiathar",
+    "ephod",
+    "david_men"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-18",
+   "title": "西弗树林 · 约拿单坚固立约",
+   "focus": [
+    "ziph_forest",
+    "david_ziph",
+    "jonathan",
+    "david_men"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-29",
+   "title": "玛云山围追 · 闻急报转隐基底",
+   "focus": [
+    "ziphites",
+    "saul",
+    "david_ziph",
+    "maon_rock",
+    "messenger",
+    "david_men"
+   ]
+  }
+ ]
+}

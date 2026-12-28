@@ -1,0 +1,84 @@
+{
+ "book": "ezek",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "神命以西结行象征动作：取一块砖将耶路撒冷城画在其上作围困之象，铁鏊立在城与自己之间，分别向左向右恻卧担当以色列与犹大罪孽，并按分量吃杂粮饼喝水以示城中缺粮。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "提勒亚毕住处",
+  "ref": "结 4:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "结 4:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "以西结在提勒亚毕的住处",
+   "ref": "结 4:1",
+   "verses": "1-17",
+   "registered": true
+  },
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "画砖作围城之象并按分量饮食",
+   "ref": "结 4:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "grain",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "action": "按分量取小麦大麦豆子谷子作饼之粮",
+   "ref": "结 4:9",
+   "verses": "9-17",
+   "registered": true
+  },
+  {
+   "id": "water_jar",
+   "asset": "prop.stone_jar",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.2
+   ],
+   "action": "按分寸盛装饮用之水",
+   "ref": "结 4:11",
+   "verses": "11-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "画砖围城侧卧四百三十日吃饼",
+   "focus": [
+    "house",
+    "ezekiel",
+    "grain",
+    "water_jar"
+   ]
+  }
+ ]
+}

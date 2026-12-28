@@ -1,0 +1,65 @@
+{
+  "book": "2cor",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "述说十四年前认得一人被提到第三层天乐园听见隐秘言语，又恐自高而有一根刺加在肉体上三次求主不移，主应许恩典够用且能力在软弱上显完全。追述昔日在哥林多以忍耐神迹显出使徒凭据却不累着人，说明打发提多与那位兄弟同去毫无占便宜；表示将第三次前去，忧虑仍见纷争嫉妒及犯罪不悔改者。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）",
+    "ref": "林后 7:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林后 12:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林后 12:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "被提三层天与身上刺够用",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-21",
+      "title": "预备第三次往哥林多担忧",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

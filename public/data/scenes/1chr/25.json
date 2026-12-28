@@ -1,0 +1,164 @@
+{
+ "book": "1chr",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "大卫和众军长分派亚萨、希幔、耶杜顿的子孙弹琴、鼓瑟、敲钹，为耶和华的殿歌唱，列出各人名字，善于歌唱的共二百八十八人，大小为师为徒一同掣签分了班次；末段逐一列出二十四班的次序，每班十二人。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代上 25:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 25:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_25",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.4
+   ],
+   "action": "与众首领一同分派亚萨、希幔、耶杜顿子孙事奉的大卫",
+   "ref": "代上 25:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "captains_25",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.3
+   ],
+   "action": "与大卫一同分派的众军长",
+   "ref": "代上 25:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "军长"
+  },
+  {
+   "id": "asaph_25",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.5
+   ],
+   "action": "被分派弹琴鼓瑟敲钹的亚萨",
+   "ref": "代上 25:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "亚萨"
+  },
+  {
+   "id": "heman_25",
+   "asset": "person.urijah_priest.priest",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.3
+   ],
+   "action": "被分派的希幔",
+   "ref": "代上 25:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "希幔"
+  },
+  {
+   "id": "jeduthun_25",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.8
+   ],
+   "action": "被分派的耶杜顿",
+   "ref": "代上 25:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "耶杜顿"
+  },
+  {
+   "id": "harp_25",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.9
+   ],
+   "action": "分派弹琴鼓瑟的乐器",
+   "ref": "代上 25:1",
+   "verses": "1-8",
+   "registered": true
+  },
+  {
+   "id": "trumpets_25",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.7
+   ],
+   "action": "事奉所用的号",
+   "ref": "代上 25:5",
+   "verses": "1-8",
+   "registered": true
+  },
+  {
+   "id": "singers_25",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.6
+   ],
+   "action": "学习颂赞耶和华、善于歌唱的二百八十八人（摆列代表）",
+   "ref": "代上 25:7",
+   "verses": "7-8",
+   "registered": true,
+   "label": "歌唱人"
+  },
+  {
+   "id": "lot_roll_25",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "记二十四班掣签次序的册",
+   "ref": "代上 25:9",
+   "verses": "9-31",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "分派歌唱事奉",
+   "focus": [
+    "david_25",
+    "captains_25",
+    "asaph_25",
+    "heman_25",
+    "jeduthun_25",
+    "singers_25"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-31",
+   "title": "二十四班次序",
+   "focus": [
+    "lot_roll_25"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "book": "matt",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "耶稣在加利利山上继续教训门徒与众人：劝勉不要论断人，先去掉自己眼中的梁木，又教导祈求就给你们、寻找就寻见、叩门就给你们开门，并指出无论何事愿意人怎样待你们就要怎样待人。他呼召众人进窄门走小路，防备假先知，凭果子认树，指明惟独遵行天父旨意的人才能进天国，并以听道去行如同聪明人把房子盖在磐石上作结；众人都希奇他的教训正像有权柄的人。",
+ "place": {
+  "id": "gp_magdala",
+  "zh": "加利利 · 山上",
+  "ref": "太 5:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.4
+   ],
+   "action": "在山上结束登山宝训，教导门徒与众人",
+   "ref": "太 7:28",
+   "verses": "1-29",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-left",
+   "at": [
+    -1.2,
+    0.3
+   ],
+   "count": 1,
+   "action": "围坐领受登山宝训教导",
+   "ref": "太 7:1",
+   "verses": "1-29",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.1,
+    0.4
+   ],
+   "action": "听完这些话，希奇他正像有权柄的人",
+   "ref": "太 7:28",
+   "verses": "1-29",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "crowd_listener",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    0.4,
+    0.7
+   ],
+   "action": "在山上聆听权柄的教训",
+   "ref": "太 7:29",
+   "verses": "1-29",
+   "registered": true,
+   "label": "听众"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "莫论断人与祈求必得着",
+   "focus": [
+    "jesus",
+    "disciples",
+    "crowd",
+    "crowd_listener"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-29",
+   "title": "进窄门与听道去行的教训",
+   "focus": [
+    "jesus",
+    "disciples",
+    "crowd",
+    "crowd_listener"
+   ]
+  }
+ ]
+}

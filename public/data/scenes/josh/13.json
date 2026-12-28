@@ -1,0 +1,80 @@
+{
+ "book": "josh",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "约书亚年纪老迈，耶和华指示还有非利士、基述、西顿等许多未得之地，吩咐他将约旦河西之地拈阄分给九个半支派；并详述摩西在约旦河东已分给流便、迦得与玛拿西半支派的疆界城邑，唯利未支派未得地土，因耶和华与献与神的火祭就是他们的产业。",
+ "place": {
+  "id": "ex_gilgal",
+  "zh": "约旦河西（并述河东）",
+  "ref": "书 13:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.3
+   ],
+   "action": "年纪老迈，领受神谕将未得之地拈阄分给九个半支派",
+   "ref": "书 13:1",
+   "verses": "1-33",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "tribal_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.3
+   ],
+   "action": "承受分地之九个半支派与已受河东地业之二支派半",
+   "ref": "书 13:7",
+   "verses": "7-33",
+   "registered": true,
+   "label": "各支派"
+  },
+  {
+   "id": "allotment_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.4
+   ],
+   "action": "未得之地与摩西所分河东二支派半地界城邑名录",
+   "ref": "书 13:8",
+   "verses": "1-33",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "神谕老迈约书亚分未得之地",
+   "focus": [
+    "joshua",
+    "allotment_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-33",
+   "title": "追述河东二支派半地业与利未例",
+   "focus": [
+    "joshua",
+    "tribal_elders",
+    "allotment_scroll"
+   ]
+  }
+ ]
+}

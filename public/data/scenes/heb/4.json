@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "既有神歇工所立的安息应许，约书亚未曾领人享尽，故在大卫书上另定今日，勉人竭力进入那安息免学不信从跌倒。述神的道活泼如两刃利剑刺入剖开肺腑，万物在主前赤露敞开；既有一位体恤软弱、未曾犯罪的大祭司，当坦然来到宝座前。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 4:1",
+      "verses": "1-16",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "仍有安息日之安息存留",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-16",
+      "title": "坦然无惧来到施恩宝座前",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+ "book": "ezra",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "亚达薛西王年间同以斯拉从巴比伦上来的各宗族族长按谱登记；众人聚于亚哈瓦河边住三日，复自迦西斐雅招来利未人与二百二十名殿役，宣告禁食祈求平坦道路并秤交巨额金银器皿；正月十二日起程脱离埋伏安抵耶路撒冷，第四日在殿里过秤入册并献燔祭赎罪祭。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦 · 亚哈瓦河边至耶路撒冷",
+  "ref": "拉 8:15"
+ },
+ "time": {
+  "zh": "正月十二日启程至抵耶路撒冷第四日（时辰未明示）",
+  "ref": "拉 8:31",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "babylon_city",
+   "asset": "building.babel_city",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -2.1
+   ],
+   "action": "亚达薛西王年间同以斯拉从巴比伦起程之地",
+   "ref": "拉 8:1",
+   "verses": "1-14",
+   "registered": true
+  },
+  {
+   "id": "ezra_babylon",
+   "asset": "person.ezra.scribe",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.3
+   ],
+   "action": "主持登记同从巴比伦上来各宗族族长名录",
+   "ref": "拉 8:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "以斯拉"
+  },
+  {
+   "id": "clan_heads_list",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0
+   ],
+   "action": "按家谱登记同行之各宗族族长与男丁",
+   "ref": "拉 8:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "归回族长"
+  },
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.4
+   ],
+   "action": "各宗族族长与男丁数目之家谱名录",
+   "ref": "拉 8:1",
+   "verses": "1-14",
+   "registered": true
+  },
+  {
+   "id": "ezra_ahava",
+   "asset": "person.ezra.scribe",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.4
+   ],
+   "action": "在亚哈瓦河边招聚利未人、宣告禁食并秤交金银器皿",
+   "ref": "拉 8:15",
+   "verses": "15-30",
+   "registered": true,
+   "label": "以斯拉",
+   "enterFrom": "ezra_babylon",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      -0.4,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "returnees_ahava",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.2
+   ],
+   "action": "在流入亚哈瓦的河边住三日并禁食祈祷的会众",
+   "ref": "拉 8:15",
+   "verses": "15-30",
+   "registered": true,
+   "label": "河边会众",
+   "enterFrom": "clan_heads_list"
+  },
+  {
+   "id": "levites_nethinim",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.7
+   ],
+   "action": "从迦西斐雅带来的利未人与二百二十名殿役及十二祭司长",
+   "ref": "拉 8:20",
+   "verses": "18-30",
+   "registered": true,
+   "label": "利未殿役"
+  },
+  {
+   "id": "scales",
+   "asset": "prop.balance_scales",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.6
+   ],
+   "action": "秤交银子六百五十他连得与金器银器的天平",
+   "ref": "拉 8:25",
+   "verses": "25-30",
+   "registered": true
+  },
+  {
+   "id": "silver_gold",
+   "asset": "prop.thirty_silver_coins",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.8
+   ],
+   "action": "秤交的银子六百五十他连得与金子一百他连得",
+   "ref": "拉 8:26",
+   "verses": "26-30",
+   "registered": true
+  },
+  {
+   "id": "vessels",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.8
+   ],
+   "action": "银器百他连得、金碗二十个与光铜器皿两个",
+   "ref": "拉 8:27",
+   "verses": "26-30",
+   "registered": true
+  },
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "抵达耶路撒冷后第四日在殿里过秤器皿并献祭",
+   "ref": "拉 8:33",
+   "verses": "32-36",
+   "registered": true
+  },
+  {
+   "id": "ezra_jlm",
+   "asset": "person.ezra.scribe",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.3
+   ],
+   "action": "从亚哈瓦河边起行安抵耶路撒冷并将金银器皿过秤交割",
+   "ref": "拉 8:31",
+   "verses": "31-36",
+   "registered": true,
+   "label": "以斯拉",
+   "enterFrom": "ezra_ahava"
+  },
+  {
+   "id": "temple_priests",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.4
+   ],
+   "action": "在殿里接收过秤器皿的祭司米利末、以利亚撒及利未人",
+   "ref": "拉 8:33",
+   "verses": "33-36",
+   "registered": true,
+   "label": "殿中祭司"
+  },
+  {
+   "id": "scales_jlm",
+   "asset": "prop.balance_scales",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.3
+   ],
+   "action": "第四日在耶和华殿里过秤交接金银器皿",
+   "ref": "拉 8:33",
+   "verses": "33-36",
+   "registered": true
+  },
+  {
+   "id": "vessels_jlm",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "action": "点清数目按分量交入圣殿库内的金银器皿",
+   "ref": "拉 8:33",
+   "verses": "33-36",
+   "registered": true
+  },
+  {
+   "id": "register_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -1,
+    0.4
+   ],
+   "action": "当时点数并按分量写在册上的清册",
+   "ref": "拉 8:34",
+   "verses": "34-36",
+   "registered": true
+  },
+  {
+   "id": "bulls",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    1.2
+   ],
+   "count": 12,
+   "spread": 0.4,
+   "action": "归回者为以色列众人所献燔祭公牛十二只",
+   "ref": "拉 8:35",
+   "verses": "35-36",
+   "registered": true
+  },
+  {
+   "id": "rams",
+   "asset": "fauna.ram",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    1.3
+   ],
+   "count": 7,
+   "spread": 0.4,
+   "action": "归回者所献燔祭公绵羊九十六只；经文记96只，台上以7只代表",
+   "ref": "拉 8:35",
+   "verses": "35-36",
+   "registered": true
+  },
+  {
+   "id": "lambs",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    0.8,
+    1.3
+   ],
+   "count": 6,
+   "spread": 0.4,
+   "action": "归回者所献燔祭绵羊羔七十七只；经文记77只，台上以6只代表",
+   "ref": "拉 8:35",
+   "verses": "35-36",
+   "registered": true
+  },
+  {
+   "id": "goats",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "at": [
+    2.4,
+    1.1
+   ],
+   "count": 12,
+   "spread": 0.4,
+   "action": "为以色列众人作赎罪祭的公山羊十二只",
+   "ref": "拉 8:35",
+   "verses": "35-36",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "随以斯拉归回之族长家谱名录",
+   "focus": [
+    "babylon_city",
+    "ezra_babylon",
+    "clan_heads_list",
+    "genealogy_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-30",
+   "title": "亚哈瓦河边招利未人并禁食秤银",
+   "focus": [
+    "ezra_ahava",
+    "returnees_ahava",
+    "levites_nethinim",
+    "scales",
+    "silver_gold",
+    "vessels"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "31-36",
+   "title": "安抵耶路撒冷过秤器皿并献祭",
+   "focus": [
+    "temple",
+    "ezra_jlm",
+    "temple_priests",
+    "scales_jlm",
+    "vessels_jlm",
+    "register_scroll",
+    "bulls",
+    "rams",
+    "lambs",
+    "goats"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "第 1-14 节族长家谱名录按 D-7 非叙事规则只摆巴比伦城、主持者以斯拉、归回族长群像与家谱名录书卷",
+   "第 15-30 节亚哈瓦河边去掉未登记 prop.river_ahava，改用天平(prop.balance_scales)、银钱(prop.thirty_silver_coins)、器皿(prop.silver_cup)及利未殿役(person.hilkiah.priest)，并用 enterFrom/walk 表现从巴比伦至河边再到耶路撒冷的行进"
+  ]
+ }
+}

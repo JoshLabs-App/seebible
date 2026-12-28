@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "本章是家谱与名录：被掳后最先回来住在耶路撒冷的居民、祭司、利未人、守门人与殿中职事，末段重述基遍与扫罗家谱。按非叙事章处理，不摆人物小人，落在耶路撒冷示意。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷居民名录",
+  "ref": "代上 9:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 9:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "居民与职事名录",
+   "ref": "代上 9:9:3",
+   "verses": "1-44",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-44",
+   "title": "归回的居民与基遍扫罗家谱",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

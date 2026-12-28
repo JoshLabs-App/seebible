@@ -1,0 +1,84 @@
+{
+  "book": "song",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "新娘夜间在城中街市寻找良人，继而诗歌咏叹所罗门王在婚筵之日头戴冠冕乘轿而来。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "歌 3:5"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "歌 3:1",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "shulammite",
+      "asset": "person.shulammite.young",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中述说对良人的爱情",
+      "ref": "歌 3:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "书拉密女"
+    },
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "在婚筵之日头戴冠冕",
+      "ref": "歌 3:11",
+      "verses": "6-11",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "crown",
+      "asset": "prop.crown_nezer",
+      "anchor": "front-right",
+      "at": [
+        1.8,
+        0.5
+      ],
+      "action": "所罗门王在婚筵之日头戴的冠冕",
+      "ref": "歌 3:11",
+      "verses": "11-11",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "夜间寻良人并嘱众女子",
+      "focus": [
+        "shulammite"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-11",
+      "title": "所罗门王婚筵华轿与冠冕",
+      "focus": [
+        "solomon",
+        "crown"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "3:6-11伴唱咏叹所罗门华轿冠冕，移除未发言书拉密女"
+    ]
+  }
+}

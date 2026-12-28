@@ -1,0 +1,361 @@
+{
+  "book": "gen",
+  "chapter": 14,
+  "status": "reviewed",
+  "description": "暗拉非等四王攻打所多玛等五王，两军在西订谷交战，所多玛王和蛾摩拉王兵败逃跑，有人掉在石漆坑里；四王掳掠了所多玛的财物，连罗得和他的财物也掳了去。有人逃出来告诉亚伯兰，他率领家里生养的精练壮丁三百一十八人追到但，夜间分队杀败敌人，追到大马色左边的何把，夺回罗得和财物。回来时所多玛王在沙微谷迎接，撒冷王麦基洗德带着饼和酒为他祝福，亚伯兰把所得的十分之一给他，却分毫不取所多玛王的东西。",
+  "place": {
+    "id": "gen_sodom",
+    "zh": "西订谷 · 希伯仑 · 但 · 沙微谷",
+    "ref": "创 14:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 14:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "8-12",
+      "id": "chedor",
+      "asset": "person.king_lachish.prime",
+      "at": [
+        -2.0,
+        0.3
+      ],
+      "action": "以拦王基大老玛，与戈印王、示拿王、以拉撒王同盟，与所多玛等五王在西订谷交战，掳掠财物和罗得",
+      "ref": "创 14:9",
+      "label": "基大老玛",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-12",
+      "id": "enemy",
+      "asset": "person.warrior.placeholder",
+      "at": [
+        -3.4,
+        1.2
+      ],
+      "action": "四王的军兵，在西订谷与五王交战",
+      "ref": "创 14:8",
+      "label": "敌兵",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-10",
+      "id": "king_sodom_1",
+      "asset": "person.king_sodom.prime",
+      "at": [
+        1.4,
+        0.2
+      ],
+      "action": "所多玛王出来在西订谷摆阵交战，兵败逃跑",
+      "ref": "创 14:8",
+      "label": "所多玛王",
+      "walk": [
+        {
+          "from": 10,
+          "at": [
+            5.8,
+            -1.4
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-10",
+      "id": "king_gomorrah",
+      "asset": "person.king_hebron.prime",
+      "at": [
+        2.8,
+        0.7
+      ],
+      "action": "蛾摩拉王出来在西订谷摆阵交战，兵败逃跑",
+      "ref": "创 14:8",
+      "label": "蛾摩拉王",
+      "walk": [
+        {
+          "from": 10,
+          "at": [
+            6.8,
+            -0.6
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10",
+      "id": "pits",
+      "asset": "prop.pit_dry",
+      "at": [
+        0.4,
+        1.3
+      ],
+      "action": "西订谷许多石漆坑，有逃跑的人掉在坑里",
+      "ref": "创 14:10",
+      "count": 2,
+      "spread": 0.5,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12",
+      "id": "lot_1",
+      "asset": "person.lot.young",
+      "at": [
+        3.6,
+        1.2
+      ],
+      "action": "当时正住在所多玛，被四王连财物一并掳掠去了",
+      "ref": "创 14:12",
+      "label": "罗得",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            -1.0,
+            1.0
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "13",
+      "id": "oak_2",
+      "asset": "flora.oak.mamre",
+      "at": [
+        1.8,
+        -0.8
+      ],
+      "action": "亚摩利人幔利的橡树，亚伯兰住在那里",
+      "ref": "创 14:13",
+      "scale": 1.2,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "13",
+      "id": "abram_2",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "听见逃出来的人说侄儿被掳",
+      "ref": "创 14:13",
+      "label": "亚伯兰",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "13",
+      "id": "escapee",
+      "asset": "person.prophet.placeholder",
+      "at": [
+        -2.6,
+        1.0
+      ],
+      "action": "逃出来告诉希伯来人亚伯兰的人",
+      "ref": "创 14:13",
+      "label": "逃脱者",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-16",
+      "id": "abram_3",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "率领家里生养的精练壮丁追到但，夜间分队杀败敌人，又追到大马色左边的何把，夺回罗得和财物",
+      "ref": "创 14:14",
+      "label": "亚伯兰",
+      "enterFrom": "abram_2",
+      "walk": [
+        {
+          "from": 15,
+          "at": [
+            1.2,
+            0.5
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-16",
+      "id": "men_3",
+      "asset": "person.warrior.placeholder",
+      "at": [
+        -2.4,
+        1.3
+      ],
+      "action": "亚伯兰家里生养的精练壮丁三百一十八人（取少数示意）",
+      "ref": "创 14:14",
+      "label": "壮丁",
+      "count": 3,
+      "spread": 0.7,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16",
+      "id": "lot_3",
+      "asset": "person.lot.young",
+      "at": [
+        3.2,
+        0.9
+      ],
+      "action": "被亚伯兰夺回的侄儿罗得",
+      "ref": "创 14:16",
+      "label": "罗得",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16",
+      "id": "goods_3",
+      "asset": "prop.caravan_packs",
+      "at": [
+        4.6,
+        1.5
+      ],
+      "action": "被夺回的财物",
+      "ref": "创 14:16",
+      "scale": 1.1,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-24",
+      "id": "abram_4",
+      "asset": "person.abram.prime",
+      "at": [
+        -1.2,
+        0.5
+      ],
+      "action": "杀败基大老玛回来，被麦基洗德祝福，把所得的十分之一给他，不取所多玛王的东西",
+      "ref": "创 14:17",
+      "label": "亚伯兰",
+      "enterFrom": "abram_3",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-24",
+      "id": "king_sodom_4",
+      "asset": "person.king_sodom.prime",
+      "at": [
+        -3.4,
+        0.5
+      ],
+      "action": "出来在沙微谷迎接亚伯兰，请他留下人口、取走财物",
+      "ref": "创 14:17",
+      "label": "所多玛王",
+      "walk": [
+        {
+          "from": 21,
+          "at": [
+            -2.0,
+            1.0
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18-20",
+      "id": "melchizedek",
+      "asset": "person.melchizedek.prime",
+      "at": [
+        3.0,
+        0.2
+      ],
+      "action": "撒冷王，至高神的祭司，带着饼和酒迎接并为亚伯兰祝福",
+      "ref": "创 14:18",
+      "label": "麦基洗德",
+      "walk": [
+        {
+          "from": 19,
+          "at": [
+            1.2,
+            0.4
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18-20",
+      "id": "bread_wine",
+      "asset": "prop.bread_wine",
+      "at": [
+        2.2,
+        1.2
+      ],
+      "action": "麦基洗德带来的饼和酒",
+      "ref": "创 14:18",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "四王与五王之战，罗得被掳",
+      "focus": [
+        "chedor",
+        "enemy",
+        "king_sodom_1",
+        "king_gomorrah",
+        "pits",
+        "lot_1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13",
+      "title": "逃脱者报信给亚伯兰",
+      "focus": [
+        "abram_2",
+        "escapee",
+        "oak_2"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "14-16",
+      "title": "追到但，夺回罗得",
+      "focus": [
+        "abram_3",
+        "men_3",
+        "lot_3",
+        "goods_3"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "17-24",
+      "title": "麦基洗德祝福，不取所多玛王的东西",
+      "focus": [
+        "abram_4",
+        "melchizedek",
+        "bread_wine",
+        "king_sodom_4"
+      ]
+    }
+  ]
+}

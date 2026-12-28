@@ -1,0 +1,50 @@
+{
+ "book": "mic",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "预言末后耶和华殿的山必坚立超乎诸山，万民流归锡安学道；将刀打成犁头、不再学战事，人人都坐在自己葡萄树与无花果树下无人惊吓。；应许招聚瘸腿被赶出者作王治理；宣告锡安民虽当疼痛出城住田野往巴比伦去，神却必在那里救赎脱离仇敌，并使之起来踹谷献财于主。（非叙事神谕章，安静宣讲背景，不将比喻与未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "弥 4:1"
+ },
+ "time": {
+  "zh": "约坦亚哈斯希西家年间",
+  "ref": "弥 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "micah",
+   "asset": "person.micah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "摩利沙先知弥迦宣讲默示",
+   "ref": "弥 4:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "弥迦"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "预言末后殿山坚立万民流归",
+   "focus": [
+    "micah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-13",
+   "title": "锡安虽到巴比伦终必蒙救赎",
+   "focus": [
+    "micah"
+   ]
+  }
+ ]
+}

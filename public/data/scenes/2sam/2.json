@@ -1,0 +1,396 @@
+{
+ "book": "2sam",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "大卫求问耶和华后率亚希暖、亚比该与随从上到希伯仑，犹大人膏他作犹大家王。押尼珥在玛哈念立扫罗儿子伊施波设作以色列王。双方在基遍池旁相遇，各出十二名少年人交手互刺，战事大起；亚撒黑紧追押尼珥被枪刺死，日落时约押吹角收兵，众人将亚撒黑葬于伯利恒。",
+ "place": {
+  "id": "ke_tekoa",
+  "zh": "希伯仑 · 玛哈念 · 基遍池旁",
+  "ref": "撒下 2:1"
+ },
+ "time": {
+  "zh": "日落停战 · 走一夜天亮至希伯仑",
+  "ref": "撒下 2:24",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "hebron_town",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.8
+   ],
+   "action": "希伯仑的城邑，大卫带随从各人眷属同住于此",
+   "ref": "撒下 2:3",
+   "verses": "1-7",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.4
+   ],
+   "action": "求问耶和华后上希伯仑，受膏作犹大家王并派人嘉许基列雅比人",
+   "ref": "撒下 2:4",
+   "verses": "1-7",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "ahinoam",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.1
+   ],
+   "action": "耶斯列人亚希暖，随大卫上希伯仑",
+   "ref": "撒下 2:2",
+   "verses": "2-7",
+   "registered": true,
+   "label": "亚希暖"
+  },
+  {
+   "id": "abigail",
+   "asset": "person.abigail.intelligent",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.8
+   ],
+   "action": "作过迦密人拿八妻的亚比该，随大卫上希伯仑",
+   "ref": "撒下 2:2",
+   "verses": "2-7",
+   "registered": true,
+   "label": "亚比该"
+  },
+  {
+   "id": "judah_men",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "犹大人来到希伯仑膏大卫作犹大家王",
+   "ref": "撒下 2:4",
+   "verses": "4-7",
+   "registered": true,
+   "label": "犹大人"
+  },
+  {
+   "id": "oil_horn",
+   "asset": "prop.anointing_oil_horn",
+   "anchor": "center",
+   "at": [
+    0.1,
+    -0.1
+   ],
+   "action": "膏立大卫作犹大家王的角油",
+   "ref": "撒下 2:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "messengers_jabesh",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.8,
+    1.0
+   ],
+   "action": "大卫差往基列雅比慰勉致谢的使者",
+   "ref": "撒下 2:5",
+   "verses": "5-7",
+   "registered": true,
+   "label": "使者",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      3.4,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abner_mahanaim",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.4
+   ],
+   "action": "扫罗元帅押尼珥带伊施波设过河到玛哈念立他作王",
+   "ref": "撒下 2:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "押尼珥"
+  },
+  {
+   "id": "ishbosheth",
+   "asset": "person.ishbosheth.young",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -0.5
+   ],
+   "action": "扫罗儿子伊施波设被押尼珥立作以色列王",
+   "ref": "撒下 2:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "伊施波设"
+  },
+  {
+   "id": "throne_mahanaim",
+   "asset": "prop.throne_royal",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -1.2
+   ],
+   "action": "伊施波设在玛哈念作以色列王的王位",
+   "ref": "撒下 2:9",
+   "verses": "9-11",
+   "registered": true
+  },
+  {
+   "id": "pool_gibeon",
+   "asset": "building.pool_gibeon",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.6
+   ],
+   "action": "基遍池，约押与押尼珥两班人马分别坐在池的两边",
+   "ref": "撒下 2:13",
+   "verses": "12-23",
+   "registered": true
+  },
+  {
+   "id": "abner_gibeon",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.2
+   ],
+   "action": "率仆人从玛哈念往基遍，刺死追赶的亚撒黑后领便雅悯人退至山顶",
+   "ref": "撒下 2:12",
+   "verses": "12-29",
+   "registered": true,
+   "label": "押尼珥",
+   "enterFrom": "abner_mahanaim",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      3.2,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    -0.2
+   ],
+   "action": "率大卫仆人到基遍池旁交战，日落时吹角停战",
+   "ref": "撒下 2:13",
+   "verses": "12-32",
+   "registered": true,
+   "label": "约押",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      1.6,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.5
+   ],
+   "action": "洗鲁雅的儿子亚比筛，同约押追赶押尼珥至亚玛山",
+   "ref": "撒下 2:18",
+   "verses": "18-32",
+   "registered": true,
+   "label": "亚比筛",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      0.9,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asahel",
+   "asset": "person.asahel.young",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.7
+   ],
+   "action": "脚快如野鹿般直追押尼珥，被枪镦刺死在路旁",
+   "ref": "撒下 2:18",
+   "verses": "18-23",
+   "registered": true,
+   "label": "亚撒黑",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      1.2,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "benjamin_youths",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.8
+   ],
+   "action": "属伊施波设的便雅悯十二名少年人起身交手",
+   "ref": "撒下 2:15",
+   "verses": "14-17",
+   "registered": true,
+   "label": "便雅悯兵"
+  },
+  {
+   "id": "david_youths",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.9
+   ],
+   "action": "大卫的十二名仆人起身交手互刺",
+   "ref": "撒下 2:15",
+   "verses": "14-17",
+   "registered": true,
+   "label": "大卫仆人"
+  },
+  {
+   "id": "shofar",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    1.9,
+    -1.4
+   ],
+   "action": "约押吹角止住众民不再追赶以色列人",
+   "ref": "撒下 2:28",
+   "verses": "28",
+   "registered": true
+  },
+  {
+   "id": "benjamin_troops",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    3.8,
+    -0.6
+   ],
+   "action": "聚集跟随押尼珥站在山顶后整夜过河回玛哈念的便雅悯人",
+   "ref": "撒下 2:25",
+   "verses": "25-29",
+   "registered": true,
+   "label": "便雅悯众"
+  },
+  {
+   "id": "israel_followers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    1.3
+   ],
+   "action": "跟随约押的众人将亚撒黑送到伯利恒葬于父墓",
+   "ref": "撒下 2:32",
+   "verses": "29-32",
+   "registered": true,
+   "label": "随行众民"
+  },
+  {
+   "id": "tomb_asahel",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    1.0
+   ],
+   "action": "伯利恒亚撒黑父亲的坟墓",
+   "ref": "撒下 2:32",
+   "verses": "32",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "大卫上希伯仑 · 受膏作犹大王",
+   "focus": [
+    "hebron_town",
+    "david",
+    "ahinoam",
+    "abigail",
+    "judah_men",
+    "oil_horn",
+    "messengers_jabesh"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-11",
+   "title": "押尼珥在玛哈念 · 立伊施波设",
+   "focus": [
+    "abner_mahanaim",
+    "ishbosheth",
+    "throne_mahanaim"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "12-32",
+   "title": "基遍池旁交战 · 亚撒黑阵亡",
+   "focus": [
+    "pool_gibeon",
+    "abner_gibeon",
+    "joab",
+    "abishai",
+    "asahel",
+    "benjamin_youths",
+    "david_youths",
+    "shofar",
+    "benjamin_troops",
+    "israel_followers",
+    "tomb_asahel"
+   ]
+  }
+ ]
+}

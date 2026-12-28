@@ -1,0 +1,174 @@
+{
+  "book": "1kgs",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "所罗门作王第四年二月开工建造耶和华的殿，长六十肘宽二十肘高三十肘，用山中凿成的石头和香柏木，靠殿墙造三层旁屋；耶和华的话临到所罗门，若遵行诫命必住在以色列人中间。殿里用香柏木板贴墙、松木板铺地，内殿墙面贴精金，用橄榄木作两个基路伯，墙上刻基路伯、棕树和初开的花；第十一年布勒月殿造成，共七年。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷耶和华的殿",
+    "ref": "王上 6:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple_a",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.6
+      ],
+      "action": "所罗门为耶和华建的殿，长六十肘宽二十肘高三十肘",
+      "ref": "王上 6:2",
+      "verses": "1-13",
+      "registered": true
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.3
+      ],
+      "action": "作王第四年开工建造耶和华的殿",
+      "ref": "王上 6:1",
+      "verses": "1-14",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "quarry_stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.5
+      ],
+      "action": "建殿用的山中凿成的石头",
+      "ref": "王上 6:7",
+      "verses": "7",
+      "registered": true
+    },
+    {
+      "id": "cedar_beams",
+      "asset": "flora.cedar",
+      "anchor": "center",
+      "at": [
+        -2.8,
+        -0.6
+      ],
+      "count": 2,
+      "action": "建殿安置的香柏木栋梁",
+      "ref": "王上 6:9",
+      "verses": "9-10",
+      "registered": true
+    },
+    {
+      "id": "temple_b",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.6
+      ],
+      "action": "七年造成的耶和华的殿",
+      "ref": "王上 6:38",
+      "verses": "14-38",
+      "registered": true
+    },
+    {
+      "id": "cherubim",
+      "asset": "prop.cedar_cherubim_carving",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.2
+      ],
+      "action": "安在内殿、包金的两个基路伯",
+      "ref": "王上 6:23",
+      "verses": "23-28",
+      "registered": true
+    },
+    {
+      "id": "palm_carving",
+      "asset": "flora.palm_branch",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.2
+      ],
+      "action": "殿墙和门扇上刻的棕树",
+      "ref": "王上 6:29",
+      "verses": "29-35",
+      "registered": true
+    },
+    {
+      "id": "inner_court_stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.6
+      ],
+      "action": "建筑内院用的凿成的石头",
+      "ref": "王上 6:36",
+      "verses": "36",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.3
+      ],
+      "action": "第四年立殿的根基，第十一年殿造成",
+      "ref": "王上 6:37",
+      "verses": "37-38",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "所罗门第四年开工建造耶和华的殿",
+      "focus": [
+        "temple_a",
+        "solomon_a",
+        "quarry_stones",
+        "cedar_beams"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-13",
+      "title": "耶和华的话临到所罗门",
+      "focus": [
+        "temple_a",
+        "solomon_a"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "14-38",
+      "title": "殿宇内外造成",
+      "focus": [
+        "solomon_a",
+        "temple_b",
+        "cherubim",
+        "palm_carving",
+        "inner_court_stones",
+        "solomon_b"
+      ]
+    }
+  ]
+}

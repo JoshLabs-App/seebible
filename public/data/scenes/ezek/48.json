@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 48,
+ "status": "reviewed",
+ "description": "自北而南依序划分但至迦得十二支派地界与中间圣供地及城业，记圣城南北东西四面各有按以色列十二支派命名的三门共十二门，宣告从此这城名为耶和华的所在。（新圣殿与新地异象章，按规则不将异象圣殿画为实物，呈现以西结持苇领受并记录异象的安静背景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 48:1"
+ },
+ "time": {
+  "zh": "被掳第二十五年年初",
+  "ref": "结 48:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 48:1",
+   "verses": "1-35",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 48:1",
+   "verses": "1-35",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-35",
+   "title": "异象十二支派分地耶和华所在",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 123,
+  "status": "reviewed",
+  "description": "朝圣者向坐在天上的主举目，自比仆人的眼睛望主人的手、使女的眼睛望主母的手般单单仰望耶和华，在饱受安逸人的讥诮与骄傲人极度藐视之中恳求施怜悯。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷朝圣路",
+    "ref": "诗 123:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 123:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 123:1",
+      "verses": "1-4",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "如仆婢举目仰望主人的怜悯",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

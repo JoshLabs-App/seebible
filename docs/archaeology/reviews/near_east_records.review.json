@@ -1,0 +1,14 @@
+{
+  "cityId": "near_east_records",
+  "decisionRef": "D-558",
+  "reviewDate": "2026-12-23",
+  "reviewerRole": "收集工人自审（逐件核对，不是独立审稿人；待独立复审，见 HANDOFF）",
+  "verdict": "PASS",
+  "bundleSha256": "16cfb4114b02287f1731c6bb9748389add467c3bca57877f5d539dde051a9b27",
+  "perFileSha256": {
+    "src/data/archaeology/near_east_records.dossier.json": "79b9e79a66b493eb3011182861d5b0e666d1489360d144732671ecd0659e0826",
+    "docs/sources-frozen/near_east_records/manifest.json": "d039f2924ead00a49cf9095fe228b0b760a52eb5eaef5c4198112760db53ba5e"
+  },
+  "summary": "来源页逐张核对：说明里的材质、年代、出处地、数字、馆藏号、署名授权对照 Commons 文件页、馆方或图书馆页面，错的已改，不确定的加「一般认为」",
+  "checklist": []
+}

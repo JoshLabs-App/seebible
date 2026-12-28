@@ -1,0 +1,337 @@
+{
+ "book": "judg",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "基甸早晨在哈律泉旁安营，神先遣回二万二千胆怯者，又在水旁借捧水舔筛选出三百人。当夜基甸携仆人普拉潜至摩利冈旁米甸营听见大麦饼撞倒帐幕的梦与讲解；随即分三百人为三队，三更初在敌营四围吹角打破空瓶、左手高举火把呐喊，敌军惊乱自相击杀溃逃，以法莲人扼守渡口杀俄立与西伊伯。",
+ "place": {
+  "id": "ex_megiddo",
+  "zh": "哈律泉 · 米甸营 · 约旦河渡口",
+  "ref": "士 7:1"
+ },
+ "time": {
+  "zh": "早晨至三更夜半",
+  "ref": "士 7:19",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "gideon_spring",
+   "asset": "person.gideon.prime",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.3
+   ],
+   "action": "在哈律泉旁安营，遣回胆怯者并选出捧水舔的三百人",
+   "ref": "士 7:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "基甸"
+  },
+  {
+   "id": "israel_300_s1",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "用手捧着舔水留下的三百勇士，带着食物和角",
+   "ref": "士 7:6",
+   "verses": "6-8",
+   "registered": true,
+   "label": "三百勇士"
+  },
+  {
+   "id": "dismissed_soldiers",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -3,
+    0.8
+   ],
+   "action": "胆怯者与跪下喝水被遣回各归帐棚的众民",
+   "ref": "士 7:8",
+   "verses": "3-8",
+   "registered": true,
+   "label": "归回众民",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -4.2,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spring_water",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.8
+   ],
+   "action": "哈律泉水旁",
+   "ref": "士 7:1",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "midian_camp",
+   "asset": "building.midian_camp",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.6
+   ],
+   "action": "哈律泉北边摩利冈平原上的米甸营",
+   "ref": "士 7:1",
+   "verses": "1-24",
+   "registered": true
+  },
+  {
+   "id": "gideon_scout",
+   "asset": "person.gideon.prime",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    -0.1
+   ],
+   "action": "携仆人普拉夜潜米甸营旁探听敌情，听梦与讲解后敬拜回营",
+   "ref": "士 7:11",
+   "verses": "9-15",
+   "registered": true,
+   "label": "基甸",
+   "enterFrom": "gideon_spring",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      0.6,
+      -0.5
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      -1.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "purah",
+   "asset": "person.purah.prime",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    0.2
+   ],
+   "action": "随基甸夜间下到米甸营旁",
+   "ref": "士 7:10",
+   "verses": "10-15",
+   "registered": true,
+   "label": "普拉",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      0.2,
+      -0.2
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      -1.6,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "midian_guards",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.6
+   ],
+   "action": "在米甸营旁互相述梦并讲解乃基甸之刀的敌兵",
+   "ref": "士 7:13",
+   "verses": "12-14",
+   "registered": true,
+   "label": "米甸营兵"
+  },
+  {
+   "id": "midian_camels",
+   "asset": "fauna.camel",
+   "anchor": "center",
+   "at": [
+    3,
+    -0.9
+   ],
+   "count": 5,
+   "action": "米甸人与东方人无数的骆驼（摆列代表）",
+   "ref": "士 7:12",
+   "verses": "12",
+   "registered": true
+  },
+  {
+   "id": "gideon_attack",
+   "asset": "person.gideon.prime",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.2
+   ],
+   "action": "三更初分三队围营，吹角破瓶高举火把呐喊溃敌",
+   "ref": "士 7:19",
+   "verses": "16-25",
+   "registered": true,
+   "label": "基甸",
+   "enterFrom": "gideon_scout",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      0.6,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_300_s3",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.6
+   ],
+   "action": "分作三队在营四围吹角破瓶、左手举火把呐喊",
+   "ref": "士 7:20",
+   "verses": "16-23",
+   "registered": true,
+   "label": "三百人",
+   "enterFrom": "israel_300_s1",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1.4,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shofar",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    0,
+    0
+   ],
+   "count": 3,
+   "action": "三队人右手拿着所吹的角",
+   "ref": "士 7:16",
+   "verses": "16-22",
+   "registered": true
+  },
+  {
+   "id": "jar_torch",
+   "asset": "prop.gideon_jar_torch",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.2
+   ],
+   "count": 3,
+   "action": "内藏火把的空瓶，打破后左手高举火把",
+   "ref": "士 7:16",
+   "verses": "16-20",
+   "registered": true
+  },
+  {
+   "id": "midian_flee",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2,
+    -0.4
+   ],
+   "action": "全营惊乱用刀互相击杀并向约旦河溃逃的敌军",
+   "ref": "士 7:21",
+   "verses": "21-25",
+   "registered": true,
+   "label": "溃逃敌军",
+   "enterFrom": "midian_guards",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      3.5,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ephraim_ford",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    3.2,
+    1
+   ],
+   "action": "下山把守约旦河渡口直到伯巴拉，擒杀俄立与西伊伯",
+   "ref": "士 7:24",
+   "verses": "24-25",
+   "registered": true,
+   "label": "以法莲人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "哈律泉旁减兵选出捧水舔三百人",
+   "focus": [
+    "gideon_spring",
+    "israel_300_s1",
+    "dismissed_soldiers",
+    "spring_water",
+    "midian_camp"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-15",
+   "title": "基甸携普拉夜探敌营闻大麦饼梦",
+   "focus": [
+    "gideon_scout",
+    "purah",
+    "midian_guards",
+    "midian_camels",
+    "midian_camp"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-25",
+   "title": "三百人吹角破瓶举火把溃敌",
+   "focus": [
+    "gideon_attack",
+    "israel_300_s3",
+    "shofar",
+    "jar_torch",
+    "midian_flee",
+    "ephraim_ford"
+   ]
+  }
+ ]
+}

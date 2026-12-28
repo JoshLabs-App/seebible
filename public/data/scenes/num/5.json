@@ -1,0 +1,70 @@
+{
+ "book": "num",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西洁净营地将不洁者送出营外、赔还亏负邻舍之物，以及丈夫疑妻行淫在会幕前由祭司行苦水试验的条例。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野会幕",
+  "ref": "民 5:17"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 5:17",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.1
+   ],
+   "action": "西奈旷野帐幕",
+   "ref": "民 5:17",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "at": [
+    -2.4,
+    -0.5
+   ],
+   "action": "献素祭纪念的坛",
+   "ref": "民 5:26",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "领受洁净营地与试验疑妻条例",
+   "ref": "民 5:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "洁净营地与疑妻试水条例",
+   "focus": [
+    "tabernacle",
+    "altar_burnt",
+    "moses"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+  "book": "prov",
+  "chapter": 29,
+  "status": "reviewed",
+  "description": "警戒屡受责罚仍硬着颈项必顷刻败坏，论君王凭公平诚实判断穷人则国位永远坚立；宣告没有异象民就放肆、遵守律法便为有福，杖打责备加增智慧，惧怕人陷网罗而倚靠耶和华必得安稳。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 25:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 29:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "所罗门的箴言（希西家的人誊录）",
+      "ref": "箴 29:1",
+      "verses": "1-27",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.5,
+        0.6
+      ],
+      "action": "希西家的人所誊录的箴言书卷",
+      "ref": "箴 25:1",
+      "verses": "1-27",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-27",
+      "title": "没有异象民放肆与敬畏安稳",
+      "focus": [
+        "solomon",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

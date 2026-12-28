@@ -1,0 +1,50 @@
+{
+ "book": "zeph",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "西番雅责备耶路撒冷首领、审判官、先知与祭司的悖逆，并宣告神必洁净万民嘴唇、在锡安中除去刑罚欢欣拯救他的民。（非叙事神谕，不将狮子豺狼比喻画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "番 3:1"
+ },
+ "time": {
+  "zh": "约西亚王年间",
+  "ref": "番 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zephaniah",
+   "asset": "person.zephaniah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知西番雅在耶路撒冷传讲神谕",
+   "ref": "番 3:1",
+   "verses": "1-20",
+   "registered": true,
+   "label": "西番雅"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "责圣城首领祭司先知悖逆",
+   "focus": [
+    "zephaniah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-20",
+   "title": "洁净万民嘴唇神在锡安欢欣",
+   "focus": [
+    "zephaniah"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "book": "john",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "夜间临别讲论。耶稣告诉门徒，人要把他们赶出会堂，凡杀他们的就以为是事奉神；又明言自己往父那里去才差保惠师真理的圣灵来，叫世人为罪、为义、为审判自己责备自己，并引导门徒明白一切真理。门徒因「等不多时」的话起初忧愁彼此相问，耶稣安慰他们忧愁必变为喜乐，嘱咐他们奉他的名向父祈求；末了预言门徒将分散留下他独自一人（其实有父同在），但叫他们在他里面有平安，可以放心，因他已经胜了世界。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷",
+  "ref": "约 16:1"
+ },
+ "time": {
+  "zh": "夜间",
+  "ref": "约 16:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.2
+   ],
+   "action": "临别讲论，应许差遣真理的圣灵并宣告已经胜了世界",
+   "ref": "约 16:1",
+   "verses": "1-33",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "count": 1,
+   "action": "聆听讲论，起初满心忧愁彼此相问，终信耶稣是从神出来的",
+   "ref": "约 16:17",
+   "verses": "1-33",
+   "registered": true,
+   "label": "门徒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "预警逼迫与应许保惠师",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-24",
+   "title": "门徒相问忧愁变为喜乐",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "25-33",
+   "title": "明言从父来并已胜世界",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+  "book": "1kgs",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "亚比央作犹大王三年，与列祖同睡；亚撒效法大卫，除去娈童和偶像，贬了祖母玛迦太后的位，烧了她所造的亚舍拉偶像，将金银器皿奉入耶和华的殿。以色列王巴沙修筑拉玛阻断犹大出入，亚撒送金银与亚兰王便哈达立约，便哈达攻破以色列北境城邑，巴沙停工，亚撒用拉玛的石头木头修筑迦巴和米斯巴；亚撒与列祖同睡，约沙法接位。以色列王拿答围困基比顿时被巴沙杀死，巴沙灭耶罗波安全家，在得撒作王二十四年。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷 · 拉玛 · 得撒",
+    "ref": "王上 15:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 15:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "abijam",
+      "asset": "person.abijah_judah.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "登基作犹大王三年的亚比央",
+      "ref": "王上 15:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "亚比央"
+    },
+    {
+      "id": "abijam_city",
+      "asset": "building.city_of_david",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "亚比央葬在其中的大卫的城",
+      "ref": "王上 15:8",
+      "verses": "8",
+      "registered": true
+    },
+    {
+      "id": "abijam_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.4
+      ],
+      "action": "亚比央与列祖同睡所葬之处",
+      "ref": "王上 15:8",
+      "verses": "8",
+      "registered": true
+    },
+    {
+      "id": "asa_a",
+      "asset": "person.asa.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.3
+      ],
+      "action": "效法大卫行正，除去娈童和偶像，将金银器皿奉入耶和华的殿",
+      "ref": "王上 15:9",
+      "verses": "9-15",
+      "registered": true,
+      "label": "亚撒"
+    },
+    {
+      "id": "maacah",
+      "asset": "person.athaliah.queen",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.5
+      ],
+      "action": "被亚撒贬了太后位的祖母玛迦",
+      "ref": "王上 15:13",
+      "verses": "13",
+      "registered": true,
+      "label": "玛迦"
+    },
+    {
+      "id": "asherah_fire",
+      "asset": "prop.torch_fire",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        -0.2
+      ],
+      "action": "亚撒烧毁亚舍拉偶像之火",
+      "ref": "王上 15:13",
+      "verses": "13",
+      "registered": true
+    },
+    {
+      "id": "temple_a",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -1.8
+      ],
+      "action": "亚撒奉金银器皿进去的耶和华的殿",
+      "ref": "王上 15:15",
+      "verses": "15",
+      "registered": true
+    },
+    {
+      "id": "vessels",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.3
+      ],
+      "count": 2,
+      "spread": 0.6,
+      "action": "亚撒奉入殿的金银和器皿",
+      "ref": "王上 15:15",
+      "verses": "15",
+      "registered": true
+    },
+    {
+      "id": "baasha_a",
+      "asset": "person.baasha.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "上来要攻击犹大，修筑拉玛",
+      "ref": "王上 15:17",
+      "verses": "16-17",
+      "registered": true,
+      "label": "巴沙"
+    },
+    {
+      "id": "ramah_wall",
+      "asset": "building.jerusalem_wall",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.0
+      ],
+      "action": "巴沙修筑的拉玛",
+      "ref": "王上 15:17",
+      "verses": "17",
+      "registered": true
+    },
+    {
+      "id": "ramah_stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.4
+      ],
+      "action": "巴沙修筑拉玛所用的石头",
+      "ref": "王上 15:17",
+      "verses": "17",
+      "registered": true
+    },
+    {
+      "id": "damascus_palace",
+      "asset": "building.damascus_aram_palace",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.0
+      ],
+      "action": "便哈达所在的大马色",
+      "ref": "王上 15:18",
+      "verses": "18-20",
+      "registered": true
+    },
+    {
+      "id": "benhadad",
+      "asset": "person.benhadad_i.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "听从亚撒的话，派军长攻击以色列的城邑",
+      "ref": "王上 15:18",
+      "verses": "18-20",
+      "registered": true,
+      "label": "便哈达"
+    },
+    {
+      "id": "asa_envoys",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "带亚撒送的金银往大马色去的臣仆",
+      "ref": "王上 15:18",
+      "verses": "18-19",
+      "registered": true,
+      "label": "亚撒使者"
+    },
+    {
+      "id": "silver_gift",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.4
+      ],
+      "count": 2,
+      "spread": 0.6,
+      "action": "亚撒送给便哈达的金银（摆列代表）",
+      "ref": "王上 15:18",
+      "verses": "18-19",
+      "registered": true
+    },
+    {
+      "id": "aram_commanders",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.6
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "便哈达派去攻击以色列各城的军长",
+      "ref": "王上 15:20",
+      "verses": "20",
+      "registered": true,
+      "label": "亚兰军长"
+    },
+    {
+      "id": "asa_b",
+      "asset": "person.asa.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "宣告犹大众人运走拉玛的石头木头",
+      "ref": "王上 15:22",
+      "verses": "22",
+      "registered": true,
+      "label": "亚撒",
+      "enterFrom": "asa_a"
+    },
+    {
+      "id": "judah_carriers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.5
+      ],
+      "count": 5,
+      "spread": 0.5,
+      "action": "将拉玛的石头木头运去修筑迦巴和米斯巴的犹大众人",
+      "ref": "王上 15:22",
+      "verses": "22",
+      "registered": true,
+      "label": "犹大众人"
+    },
+    {
+      "id": "mizpah_stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.2
+      ],
+      "action": "从拉玛运来的石头",
+      "ref": "王上 15:22",
+      "verses": "22",
+      "registered": true
+    },
+    {
+      "id": "mizpah_timber",
+      "asset": "flora.cedar",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.6
+      ],
+      "count": 2,
+      "action": "从拉玛运来的木头",
+      "ref": "王上 15:22",
+      "verses": "22",
+      "registered": true
+    },
+    {
+      "id": "city_a",
+      "asset": "building.city_of_david",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "亚撒葬在其中的大卫城",
+      "ref": "王上 15:24",
+      "verses": "23-24",
+      "registered": true
+    },
+    {
+      "id": "asa_c",
+      "asset": "person.asa.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "年老时脚上有病，与列祖同睡",
+      "ref": "王上 15:23",
+      "verses": "23-24",
+      "registered": true,
+      "label": "亚撒",
+      "enterFrom": "asa_b"
+    },
+    {
+      "id": "asa_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.4
+      ],
+      "action": "亚撒葬在其中的列祖的坟地",
+      "ref": "王上 15:24",
+      "verses": "24",
+      "registered": true
+    },
+    {
+      "id": "jehoshaphat",
+      "asset": "person.jehoshaphat.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "接续亚撒作王的儿子约沙法",
+      "ref": "王上 15:24",
+      "verses": "24",
+      "registered": true,
+      "label": "约沙法"
+    },
+    {
+      "id": "nadab",
+      "asset": "person.nadab_israel.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "围困基比顿时被巴沙杀死的以色列王",
+      "ref": "王上 15:25",
+      "verses": "25-28",
+      "registered": true,
+      "label": "拿答"
+    },
+    {
+      "id": "baasha_b",
+      "asset": "person.baasha.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "背叛拿答，在基比顿杀了他，篡了他的位",
+      "ref": "王上 15:27",
+      "verses": "27-28",
+      "registered": true,
+      "label": "巴沙",
+      "enterFrom": "baasha_a"
+    },
+    {
+      "id": "siege_soldiers",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.6
+      ],
+      "count": 6,
+      "spread": 0.4,
+      "action": "和拿答一同围困基比顿的以色列众人（摆列代表）",
+      "ref": "王上 15:27",
+      "verses": "27",
+      "registered": true,
+      "label": "围城兵"
+    },
+    {
+      "id": "gibbethon",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.8
+      ],
+      "action": "被围困的非利士的基比顿",
+      "ref": "王上 15:27",
+      "verses": "27",
+      "registered": true
+    },
+    {
+      "id": "baasha_c",
+      "asset": "person.baasha.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "一作王就杀了耶罗波安的全家，在得撒作王二十四年",
+      "ref": "王上 15:29",
+      "verses": "29-34",
+      "registered": true,
+      "label": "巴沙",
+      "enterFrom": "baasha_b"
+    },
+    {
+      "id": "tirzah_palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "巴沙作以色列众人的王所在的得撒",
+      "ref": "王上 15:33",
+      "verses": "33",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "亚比央作犹大王三年",
+      "focus": [
+        "abijam",
+        "abijam_city",
+        "abijam_tomb"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-15",
+      "title": "亚撒除偶像奉金银器皿入殿",
+      "focus": [
+        "asa_a",
+        "maacah",
+        "asherah_fire",
+        "temple_a",
+        "vessels"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "16-17",
+      "title": "巴沙修筑拉玛阻断犹大出入",
+      "focus": [
+        "baasha_a",
+        "ramah_wall",
+        "ramah_stones"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "18-20",
+      "title": "亚撒送金银与亚兰王便哈达立约",
+      "focus": [
+        "damascus_palace",
+        "benhadad",
+        "asa_envoys",
+        "silver_gift",
+        "aram_commanders"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "21-22",
+      "title": "亚撒用拉玛的石头木头修筑迦巴和米斯巴",
+      "focus": [
+        "asa_b",
+        "judah_carriers",
+        "mizpah_stones",
+        "mizpah_timber"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "23-24",
+      "title": "亚撒与列祖同睡约沙法接位",
+      "focus": [
+        "city_a",
+        "asa_c",
+        "asa_tomb",
+        "jehoshaphat"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "25-28",
+      "title": "拿答围困基比顿被巴沙所杀",
+      "focus": [
+        "nadab",
+        "baasha_b",
+        "siege_soldiers",
+        "gibbethon"
+      ]
+    },
+    {
+      "id": "s8",
+      "verses": "29-34",
+      "title": "巴沙在得撒作王灭耶罗波安全家",
+      "focus": [
+        "baasha_c",
+        "tirzah_palace"
+      ]
+    }
+  ]
+}

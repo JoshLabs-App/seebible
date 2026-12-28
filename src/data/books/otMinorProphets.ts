@@ -179,7 +179,7 @@ export const OT_MINOR_PROPHETS_BOOKS: BibleBookSpec[] = [
     yearSortKey: -607,
     certainty: 'certain',
     worldSync: '春秋中期 · 迦基米施战役前后巴比伦席卷近东',
-    placeName: '耶路撒冷守护楼',
+    placeName: '耶路撒冷守望楼',
     focusView: [31.78, 35.23, 0.28],
     routeIds: ['route_babylon_exile'],
     landmarkIds: ['ke_jerusalem_temple', 'ke_babylon'],

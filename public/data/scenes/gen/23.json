@@ -1,0 +1,168 @@
+{
+  "book": "gen",
+  "chapter": 23,
+  "status": "reviewed",
+  "description": "撒拉享寿一百二十七岁，死在迦南地的基列亚巴，就是希伯仑；亚伯拉罕为她哀恸哭号，随后从死人面前起来，向那地的赫人下拜，求他们为他求琐辖的儿子以弗仑，把田头上的麦比拉洞卖给他作坟地。以弗仑在城门口赫人中间坐着，当众愿把田和洞送给他；亚伯拉罕坚持给价，就照买卖通用的银子平了四百舍客勒给以弗仑。于是麦比拉田连田间的洞和四围的树木，都在赫人面前定准归与亚伯拉罕为产业，他便把妻子撒拉埋葬在幔利前麦比拉田间的洞里。",
+  "place": {
+    "id": "gen_hebron",
+    "zh": "希伯仑 · 基列亚巴",
+    "ref": "创 23:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 23:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-20",
+      "id": "abraham",
+      "asset": "person.abraham.prime",
+      "at": [
+        -0.2,
+        0.5
+      ],
+      "action": "为撒拉哀恸哭号，向赫人下拜求地，平银四百舍客勒，安葬撒拉",
+      "ref": "创 23:2",
+      "label": "亚伯拉罕",
+      "walk": [
+        {
+          "from": 17,
+          "at": [
+            -1.0,
+            0.6
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "3-16",
+      "id": "hittites",
+      "asset": "person.nations.placeholder",
+      "at": [
+        -2.6,
+        0.8
+      ],
+      "action": "坐在城门口的赫人",
+      "ref": "创 23:3",
+      "label": "赫人",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-18",
+      "id": "ephron",
+      "asset": "person.efron.hittite",
+      "at": [
+        1.8,
+        0.5
+      ],
+      "action": "在赫人中间坐着，当众愿送田与洞，后收下银子",
+      "ref": "创 23:10",
+      "label": "以弗仑",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-18",
+      "id": "gate",
+      "asset": "building.gate_city",
+      "at": [
+        3.0,
+        -0.9
+      ],
+      "action": "凡赫人进城的城门",
+      "ref": "创 23:10",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-18",
+      "id": "scales",
+      "asset": "prop.balance_scales",
+      "at": [
+        0.8,
+        1.0
+      ],
+      "action": "买卖通用的银子平了四百舍客勒",
+      "ref": "创 23:16",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-20",
+      "id": "field",
+      "asset": "prop.field_machpelah",
+      "at": [
+        2.4,
+        -0.6
+      ],
+      "action": "麦比拉田，田头上有洞",
+      "ref": "创 23:17",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-20",
+      "id": "cave",
+      "asset": "building.cave_machpelah",
+      "at": [
+        -2.6,
+        -0.8
+      ],
+      "action": "田间的麦比拉洞，埋葬撒拉之处",
+      "ref": "创 23:19",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-20",
+      "id": "trees",
+      "asset": "flora.oak.mamre",
+      "at": [
+        0.6,
+        -1.1
+      ],
+      "action": "田间四围的树木",
+      "ref": "创 23:17",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-2",
+      "title": "撒拉去世，亚伯拉罕哀恸",
+      "focus": [
+        "abraham"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "3-16",
+      "title": "城门口向以弗仑买地",
+      "focus": [
+        "abraham",
+        "hittites",
+        "ephron",
+        "gate",
+        "scales"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "17-20",
+      "title": "安葬撒拉于麦比拉洞",
+      "focus": [
+        "abraham",
+        "cave",
+        "field",
+        "trees",
+        "ephron"
+      ]
+    }
+  ]
+}

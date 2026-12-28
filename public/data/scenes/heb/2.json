@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "既知借天使所传的话尚且确定，劝勉越发郑重起初主亲自讲、听见的人证实、神用神迹奇事与圣灵恩赐作见证的大救恩。神未将将来世界交天使，惟见耶稣暂小过天使、受死尝死味而得尊荣，亲自成血肉之体救拔亚伯拉罕后裔作忠信大祭司。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 2:1",
+      "verses": "1-18",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "郑重救恩免得随流失去",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-18",
+      "title": "儿子成血肉败掌死权魔鬼",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

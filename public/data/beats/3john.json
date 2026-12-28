@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "bookId": "3john",
+  "people": {
+    "john": {
+      "zh": "约翰",
+      "figureId": "约翰"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "长老致该犹赞其忠心款待客旅",
+        "event": "长老祝亲爱的该犹凡事兴盛、身体健壮如灵魂兴盛，闻其儿女按真理而行大喜；赞该犹忠心帮助为主名出外不受外邦供养的客旅。",
+        "placeId": "ap_ephesus",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "以弗所一带（拟）",
+        "placeRef": "约三 1:1",
+        "cast": [
+          "john"
+        ],
+        "placeNote": "经文未明写写作地，承接约翰晚年牧养亚西亚教会背景，暂取以弗所示意。"
+      },
+      {
+        "from": 9,
+        "to": 15,
+        "title": "责丢特腓专权赞低米丢并问安",
+        "event": "指责好为首的丢特腓妄论且禁止接待弟兄、赶出教会，劝效法善行并见证低米丢行善；言盼快相见面谈，代众位朋友问安。",
+        "placeId": "ap_ephesus",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "以弗所一带（拟）",
+        "placeRef": "约三 1:1",
+        "cast": [
+          "john"
+        ],
+        "placeNote": "经文未明写写作地，承接约翰晚年牧养亚西亚教会背景，暂取以弗所示意。"
+      }
+    ]
+  }
+}

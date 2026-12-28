@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "预言那日七女拉一男求除羞耻；耶和华发生的苗必华美，主洗去锡安污秽与流血之罪，在锡安全山白日赐烟云黑夜赐火焰遮蔽。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "锡安 / 耶路撒冷",
+  "ref": "赛 4:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 4:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 4:1",
+   "verses": "1-6",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "耶和华的苗荣华与烟云遮蔽",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

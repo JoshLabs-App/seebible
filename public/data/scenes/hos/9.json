@@ -1,0 +1,65 @@
+{
+ "book": "hos",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "警诫以色列莫效外邦欢乐，宣告谷场酒榨不足、不得住耶和华地，必归回埃及并在亚述吃不洁食物，报应时候已到而民反怨恨先知。；追述初遇以色列如旷野葡萄，惜其在巴力毗珥拜可羞偶像，又在吉甲行尽恶事；神宣告必从地上赶出不再怜爱，使之飘流在列国中。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 9:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 9:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 9:1",
+   "verses": "1-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "预言被掳节期谷场皆荒凉",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-17",
+   "title": "追述巴力毗珥与吉甲之恶",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "nineveh_susa",
+  "tier": "S",
+  "nameZh": "尼尼微与书珊",
+  "nameEn": "Nineveh & Susa",
+  "decisionRef": "D-362",
+  "anchor": {
+    "lat": 36.359000,
+    "lon": 43.153000,
+    "elevationM": 230,
+    "climateZone": "北两河亚述河畔台地与扎格罗斯山前波斯胡齐斯坦冬都平原"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/nineveh_susa/manifest.json",
+  "museumProfile": {
+    "summaryZh": "贯穿《列王纪下》《约拿书》《那鸿书》与《以斯帖记》《尼希米记》两大帝国现场：北起底格里斯河畔矗立拉玛苏翼牛门楼与藏有拉吉攻城连环浮雕的亚述名都尼尼微，南至犹大南翼坚固城拉吉攻城斜坡，东抵阿契美尼德波斯大流士与亚哈随鲁王的冬宫书珊与波斯波利斯阶梯大殿。",
+    "historicalArcSummary": "从新亚述帝国（前 8–7 世纪西拿基立、亚述巴尼拔，拉吉之役与尼尼微陨落）过渡至阿契美尼德波斯帝国（前 6–5 世纪书珊与波斯波利斯）。两个时代的建筑都是砖石与浮雕，没有后来的希腊罗马样式。",
+    "eraOverviews": {
+      "neo_assyrian_nineveh": {
+        "titleZh": "新亚述帝国与拉吉之役",
+        "periodLabel": "约前 800–前 612 年（尼尼微全盛至沦陷）",
+        "summaryZh": "尼尼微筑起周长约 12 公里的城墙，西拿基立的王铭先后记有 14、15、18 座城门，西拿基立南下攻取拉吉并围困耶路撒冷（拉吉之役见于大英博物馆所藏的王宫浮雕；棱柱记攻取犹大 46 城、围困希西家，没有点拉吉的名）；公元前 612 年巴比伦与玛代联军围城三个月后攻陷尼尼微（巴比伦编年史），古典作家另有河水冲塌城墙的说法（狄奥多罗斯 2.27）。",
+        "keyScriptures": ["拿 3:3–4", "王下 18:13–17", "王下 19:36", "鸿 2:6–8"],
+        "certainty": "考古确凿"
+      },
+      "achaemenid_susa_persia": {
+        "titleZh": "阿契美尼德波斯与书珊王宫",
+        "periodLabel": "约前 521–前 424 年（大流士一世、亚哈随鲁至亚达薛西）",
+        "summaryZh": "波斯王以书珊阿帕达纳（Apadana）百米柱厅为冬都，铺彩色大理石御宴内院并直通朝门与 2,700 公里御道驿传；以斯帖入宫与尼希米任酒政均置此宏阔建筑脉络内。",
+        "keyScriptures": ["斯 1:2–6", "斯 4:2, 11", "斯 8:10", "尼 1:1", "尼 2:1"],
+        "certainty": "考古确凿"
+      }
+    },
+    "cards": [
+      {
+        "id": "nineveh_nergal_mashki_gates",
+        "nameZh": "尼尼微人首翼牛（Lamassu）城门体系",
+        "nameEn": "Nineveh Monumental Gates & Lamassu",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Nīnua / Aladlammû",
+          "transliteration": "Ninua / Aladlammu (Lamassu)",
+          "meaningZh": "尼尼微大城与拱卫城门的半人半牛带翼石雕守门神兽"
+        },
+        "category": "wall_gate",
+        "eraPhases": ["neo_assyrian_nineveh"],
+        "dimensions": {
+          "approxMeters": "内城墙总周长约 12 km；城门数西拿基立的王铭先后记 14、15、18 座；已发掘的城门里，内尔伽勒门两侧原立有石雕人首翼牛（2015 年遭毁）",
+          "note": "含内尔伽勒门、阿达德门与马什基门，配深宽护城河，呼应拿 3:3 与鸿 2:6"
+        },
+        "scriptureRefs": ["拿 3:3–4", "鸿 2:6–8", "番 2:13"],
+        "ancientTextRefs": ["Layard 尼尼微城防发掘报告", "西拿基立建城铭文"],
+        "archaeologySummary": "约拿书形容尼尼微为「极大的城，有三日的路程」（可能包括周边大都会行政圈或逐坊巡行）；实际内城墙周长约 12 公里、宽达约 15–25 米泥砖夯墙与带翼人首牛门阙都已发掘出实物。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 36.359500, "lon": 43.153200 },
+        "sourceIds": ["src_nineveh_susa_openbible_geo", "src_nineveh_susa_primary_texts", "src_nineveh_susa_arch_benchmarks"]
+      },
+      {
+        "id": "nineveh_sennacherib_palace_lachish",
+        "nameZh": "西拿基立西南宫（自称「无双宫」）与拉吉浮雕厅",
+        "nameEn": "Sennacherib Southwest Palace & Lachish Reliefs",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "É.GAL ša šānina lā išû",
+          "transliteration": "Ekallu sha shanina la ishu",
+          "meaningZh": "「举世无双的王宫」——西拿基立亲筑并装饰拉吉攻城图壁的南宫"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["neo_assyrian_nineveh"],
+        "dimensions": {
+          "approxMeters": "拉吉专厅（Room XXXVI）石板壁画延展长逾 18 m、高约 2.5 m，宫殿总面积逾 40,000 m²",
+          "note": "浮雕记前 701 年攻取拉吉；西拿基立的六角棱柱只说把希西家围困在耶路撒冷，没有说攻破该城（参王下 19:36）"
+        },
+        "scriptureRefs": ["王下 18:13–17", "王下 19:8, 36", "赛 36–37"],
+        "ancientTextRefs": ["Taylor Prism 泰勒棱柱", "大英博物馆 Room XXXVI 拉吉壁画"],
+        "archaeologySummary": "西拿基立把攻取拉吉刻满了一整间厅，却没有留下攻占耶路撒冷的浮雕；他的棱柱也只说把希西家困在城里「像笼中的鸟」，没有说攻破该城。这与王下 19:36「西拿基立就拔营回去，住在尼尼微」的记载相符；亚述一方没有交代撤兵的原因。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 36.358500, "lon": 43.152200 },
+        "sourceIds": ["src_nineveh_susa_openbible_geo", "src_nineveh_susa_primary_texts", "src_nineveh_susa_arch_benchmarks"]
+      },
+      {
+        "id": "nineveh_ashurbanipal_library",
+        "nameZh": "亚述巴尼拔皇家楔形文字图书馆",
+        "nameEn": "Royal Library of Ashurbanipal",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Girginakku Aššur-bāni-apli",
+          "transliteration": "Girginakku Ashur-bani-apli",
+          "meaningZh": "「伟大崇高王亚述巴尼拔」亲自聚书编目的皇家泥板文库"
+        },
+        "category": "sacred_vessel",
+        "eraPhases": ["neo_assyrian_nineveh"],
+        "dimensions": {
+          "approxMeters": "库云吉克山丘皇宫中发掘出土逾 30,000 块烤透黏土泥板与残片，现藏大英博物馆",
+          "note": "涵盖天文、词典、外交文书及吉尔伽美什史诗第十一泥板（古美索不达米亚洪水文献参照）"
+        },
+        "scriptureRefs": ["拉 4:10（亚斯那巴）", "鸿 3:1–19"],
+        "ancientTextRefs": ["British Museum Kuyunjik Collection", "吉尔伽美什泥板"],
+        "archaeologySummary": "古代近东现存规模最大的王室泥板藏书之一，泥板按类编目；以斯拉记 4:10 提到的「尊大荣耀的亚斯那巴」，一般认为就是亚述巴尼拔。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 36.360200, "lon": 43.154000 },
+        "sourceIds": ["src_nineveh_susa_openbible_geo", "src_nineveh_susa_arch_benchmarks"]
+      },
+      {
+        "id": "lachish_siege_ramp_gate",
+        "nameZh": "拉吉城门与亚述攻城斜坡",
+        "nameEn": "Tel Lachish Gate & Assyrian Siege Ramp",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "לָכִישׁ",
+          "transliteration": "Lakhish",
+          "meaningZh": "扼守犹大西南谷口、前 701 年抗拒亚述全军的重镇"
+        },
+        "category": "wall_gate",
+        "eraPhases": ["neo_assyrian_nineveh"],
+        "dimensions": {
+          "approxMeters": "亚述攻城土石坡道扇形宽约 70–75 m、高约 16 m，犹大守军城内紧急筑起反斜坡壁垒",
+          "note": "以色列特拉维夫大学 Ussishkin 团队发掘出土成百亚述铁箭头、石弹丸与攻城链"
+        },
+        "scriptureRefs": ["王下 18:14, 17", "代下 32:9", "耶 34:7"],
+        "ancientTextRefs": ["Ussishkin《Tel Lachish》发掘报告", "大英博物馆拉吉浮雕实景对照"],
+        "archaeologySummary": "亚述人堆筑的攻城土石坡道至今仍在原地，是目前已知唯一保存下来的亚述攻城坡道。坡道、城门和出土的箭头、弹丸，可以同尼尼微王宫石板浮雕所刻的同一场战役互相对照，也与王下 18:13–17 所记西拿基立攻取犹大坚固城相符。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 31.565000, "lon": 34.849000 },
+        "sourceIds": ["src_nineveh_susa_openbible_geo", "src_nineveh_susa_primary_texts", "src_nineveh_susa_arch_benchmarks"]
+      },
+      {
+        "id": "susa_apadana_throne_hall",
+        "nameZh": "书珊城阿帕达纳百米柱厅（亚哈随鲁冬宫）",
+        "nameEn": "Apadana Palace at Susa",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "שׁוּשַׁן הַבִּירָה",
+          "transliteration": "Shushan haBirah",
+          "meaningZh": "书珊城堡宫廷（以斯帖记与尼希米记主要波斯王都舞台）"
+        },
+        "category": "temple",
+        "eraPhases": ["achaemenid_susa_persia"],
+        "dimensions": {
+          "approxMeters": "阿帕达纳宫殿总占地约 109 m × 109 m（连北、东、西三面柱廊共 72 根石柱），核心方厅约 58 m × 58 m 立 36 根高达约 20 m 的双公牛柱头石柱，建于 15 m 人工高台之上",
+          "note": "由大流士一世与薛西斯（圣经亚哈随鲁）修建，今伊朗舒什出土卢浮宫彩色琉璃狮与卫兵壁画"
+        },
+        "scriptureRefs": ["斯 1:2–6", "尼 1:1", "但 8:2"],
+        "ancientTextRefs": ["书珊大流士建宫铭文（DSf，卢浮宫）", "Jean Perrot 发掘平面"],
+        "archaeologySummary": "《以斯帖记》第 1 章写到白、绿、蓝的帐子，白玉石柱和红白黄黑玉石铺的地（斯 1:6），与书珊出土的彩色琉璃砖、石柱宫殿的风貌相合。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 32.189200, "lon": 48.248500 },
+        "sourceIds": ["src_nineveh_susa_openbible_geo", "src_nineveh_susa_primary_texts", "src_nineveh_susa_arch_benchmarks"]
+      },
+      {
+        "id": "susa_courtyard_ester_mordecai",
+        "nameZh": "书珊王宫「朝门」与御前内院平面序列",
+        "nameEn": "Royal Gate & Inner Courtyard at Susa",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "שַׁעַר־הַמֶּלֶךְ",
+          "transliteration": "Sha'ar haMelekh",
+          "meaningZh": "书珊宫东侧巍峨朝门——末底改值守与听政处（斯 2:19；4:2）"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["achaemenid_susa_persia"],
+        "dimensions": {
+          "approxMeters": "东向独立朝门厅约 40 m × 28 m，穿过中庭通道后方入国王宝座内院（Inner Court）",
+          "note": "末底改只能披麻坐到朝门外，以斯帖冒险由后宫内室穿过外柱廊直抵朝向王座的内院（斯 4:2, 11; 5:1）"
+        },
+        "scriptureRefs": ["斯 2:19", "斯 4:2, 11", "斯 5:1–2"],
+        "ancientTextRefs": ["Jean Perrot *Palais de Darius à Suse* 空间流线复原"],
+        "archaeologySummary": "法国团队在书珊发掘出正对王宫建筑群东侧、与内宫保持明显距离的独立四柱大厅式「朝门」，《以斯帖记》中关于朝门、后宫外院、内院宝座及禁穿麻衣进朝门等细节，都能在发掘出的宫殿平面上找到对应的位置。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 32.188600, "lon": 48.247800 },
+        "sourceIds": ["src_nineveh_susa_openbible_geo", "src_nineveh_susa_primary_texts", "src_nineveh_susa_arch_benchmarks"]
+      },
+      {
+        "id": "persepolis_apadana_staircase",
+        "nameZh": "波斯波利斯万邦朝贡石阶浮雕参照",
+        "nameEn": "Persepolis Apadana Tribute Staircase",
+        "originalTerm": {
+          "lang": "old_persian",
+          "script": "Parsa / Apadāna",
+          "transliteration": "Parsa / Apadana",
+          "meaningZh": "波斯仪式故都与列柱大殿阶梯浮雕群"
+        },
+        "category": "temple",
+        "eraPhases": ["achaemenid_susa_persia"],
+        "dimensions": {
+          "approxMeters": "台基东、北两面双翼石阶延展逾 80 m，精雕 23 邦使团衣冠贡品（米底、以拦、巴比伦、叙利亚等）",
+          "note": "书珊阿帕达纳立柱因地震砖毁，波斯波利斯完整保存同款大流士与薛西斯柱殿形制"
+        },
+        "scriptureRefs": ["斯 1:1（从印度直到古实一百二十七省）", "尼 2:1"],
+        "ancientTextRefs": ["Persepolis Apadana 石阶朝贡浮雕", "Herzfeld & Schmidt 发掘报告"],
+        "archaeologySummary": "保存了清晰的阿契美尼德宫廷卫士服饰（长袍折袖、波斯圆冠与米底圆帽）、公牛双头石柱和宫廷礼仪的形象，可供复原书珊及归回时期的人物衣冠时参考。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 29.935200, "lon": 52.891600 },
+        "sourceIds": ["src_nineveh_susa_openbible_geo", "src_nineveh_susa_arch_benchmarks"]
+      },
+      {
+        "id": "behisun_susa_royal_road",
+        "nameZh": "书珊—撒狄波斯御道（Royal Road）驿传网络",
+        "nameEn": "Persian Royal Road Network",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "רָצִים בַּסּוּסִים",
+          "transliteration": "Ratzim baSusim",
+          "meaningZh": "乘御厩快马分驿传诏至百二十七省的帝国驿使（斯 8:10）"
+        },
+        "category": "site_outside",
+        "eraPhases": ["achaemenid_susa_persia"],
+        "dimensions": {
+          "approxMeters": "自书珊起经巴比伦、米底亚、尼尼微旧道直抵小亚细亚撒狄全长约 2,700 km，设 111 处换马驿站",
+          "note": "平时商旅走 90 日，皇家快马接力仅约 7 日传遍全国"
+        },
+        "scriptureRefs": ["斯 3:13", "斯 8:10", "尼 2:7–9"],
+        "ancientTextRefs": ["希罗多德《历史》5.52–54（波斯御道驿站实录）", "波斯波利斯行文泥板（PFT）"],
+        "archaeologySummary": "《以斯帖记》8:10 详写用多语文字缮诏书、加王印、骑御厩快马传遍全地，与希罗多德及波斯波利斯泥板记录的帝国官驿通行券（*halmi*）制度相合。",
+        "certainty": "考古确凿",
+        "coordinates": { "lat": 32.189000, "lon": 48.248000 },
+        "sourceIds": ["src_nineveh_susa_primary_texts", "src_nineveh_susa_arch_benchmarks"]
+      }
+    ]
+  },
+  "engineeringLocks": {
+    "singleMeterScale": true,
+    "eras": {
+      "neo_assyrian_nineveh": {
+        "wallShape": "imperial_citadel_wall",
+        "forbidRectWall": false,
+        "requiredGates": [
+          { "id": "nineveh_mashki_gate", "nameZh": "尼尼微西墙马什基门（Mashki）", "direction": "W", "scriptureRef": "拿 3:3" },
+          { "id": "nineveh_nergal_gate", "nameZh": "尼尼微北墙内尔伽勒拉玛苏门（Nergal）", "direction": "N", "scriptureRef": "鸿 2:6" }
+        ],
+        "requiredLandmarks": [
+          { "id": "sennacherib_palace", "nameZh": "西拿基立南宫与图书馆", "relToWall": "inside", "quadrant": "W", "certainty": "考古确凿", "sourceIds": ["src_nineveh_susa_arch_benchmarks"] }
+        ],
+        "requiredCrowds": [],
+        "forbiddenTags": ["roman_colosseum", "modern_concrete", "medieval_castle"],
+        "allowedTempleModel": "/models/nineveh-gate.glb",
+        "altarForm": "ziggurat_sanctuary"
+      },
+      "achaemenid_susa_persia": {
+        "wallShape": "imperial_citadel_wall",
+        "forbidRectWall": false,
+        "requiredGates": [
+          { "id": "susa_royal_gate", "nameZh": "书珊王宫东朝门", "direction": "E", "scriptureRef": "斯 2:19; 4:2" }
+        ],
+        "requiredLandmarks": [
+          { "id": "susa_apadana", "nameZh": "书珊百米柱厅（Apadana）", "relToWall": "inside", "quadrant": "N", "certainty": "考古确凿", "sourceIds": ["src_nineveh_susa_arch_benchmarks"] }
+        ],
+        "requiredCrowds": [],
+        "forbiddenTags": ["roman_colosseum", "modern_concrete", "medieval_castle"],
+        "allowedTempleModel": "/models/persepolis-apadana.glb",
+        "altarForm": "none"
+      }
+    },
+    "valleys": [
+      { "id": "tigris_khosr_rivers", "nameZh": "底格里斯河与霍斯尔运河（尼尼微）", "flowMode": "perennial_river_canal", "note": "带护城河水系防线", "sourceIds": ["src_nineveh_susa_openbible_geo"] }
+    ],
+    "topologyConstraints": [],
+    "glbEmbeddedManifest": [
+      { "modelUrl": "/models/nineveh-gate.glb", "embeddedParts": ["nineveh_bronze_gates", "nineveh_glazed_frieze", "nineveh_lamassu_orthostats", "nineveh_mudbrick_gatehouse"], "forbidExternalIds": [], "note": "新亚述拉玛苏人首飞牛大门" },
+      { "modelUrl": "/models/persepolis-apadana.glb", "embeddedParts": ["apadana_bull_columns", "apadana_cedar_beams", "apadana_gold_frieze", "apadana_terrace_stairs"], "forbidExternalIds": [], "note": "波斯双牛柱头阿帕达纳宫殿" }
+    ],
+    "globalForbiddenTags": ["roman_colosseum", "modern_concrete", "medieval_castle"],
+    "allowedAbstractions": [
+      {
+        "id": "persepolis_for_susa_apadana_model",
+        "scope": "书珊阿帕达纳大殿 3D 示意复用保存最完整的同期姐妹建筑波斯波利斯阿帕达纳柱廊模型",
+        "reason": "书珊阿帕达纳今仅存柱础与彩色砖带，建筑格局与大流士/薛西斯时期波斯波利斯同源一致",
+        "hardBoundary": "卡片正文与图注须如实说明地面遗存位于书珊、立体柱廊结构取同期波斯波利斯复原参照"
+      }
+    ]
+  }
+}

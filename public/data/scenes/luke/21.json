@@ -1,0 +1,138 @@
+{
+ "book": "luke",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "耶稣在圣殿里观看财主把捐项投在库里，又见一个穷寡妇投了两个小钱，称赞她把自己一切养生的都投上了。有人谈论圣殿的美石和供物，耶稣预言将来没有一块石头留在石头上不被拆毁，并讲论假基督、打仗地震饥荒瘟疫、众人遭逼迫、耶路撒冷被兵围困及人子有大能力大荣耀驾云降临，借无花果树发芽劝人时时警醒祈求。耶稣每日在殿里教训人，每夜出城在橄榄山住宿，众百姓清早上圣殿到他那里听道。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 圣殿与橄榄山",
+  "ref": "路 21:1"
+ },
+ "time": {
+  "zh": "日间殿里与清早",
+  "ref": "路 21:37",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.8
+   ],
+   "scale": 1.4,
+   "action": "希律扩建的耶路撒冷圣殿，耶稣日间在殿里教训人",
+   "ref": "路 21:1",
+   "verses": "1-38",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.3
+   ],
+   "action": "观看投捐称赞穷寡妇，预言圣殿拆毁与末世警醒，每日殿里教训人",
+   "ref": "路 21:3",
+   "verses": "1-38",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "poor_widow",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    0.4
+   ],
+   "action": "穷寡妇自己不足，把一切养生的两个小钱都投在库里",
+   "ref": "路 21:2",
+   "verses": "1-4",
+   "registered": true,
+   "label": "穷寡妇"
+  },
+  {
+   "id": "rich_donor",
+   "asset": "person.royal_official.adult",
+   "anchor": "left",
+   "at": [
+    -2.0,
+    0.2
+   ],
+   "action": "财主从自己有余中拿出捐项投在库里",
+   "ref": "路 21:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "财主"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-right",
+   "at": [
+    1.2,
+    -0.2
+   ],
+   "count": 1,
+   "action": "谈论圣殿美石并问拆毁之时与预兆，聆听末世警醒教训",
+   "ref": "路 21:7",
+   "verses": "5-36",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    1.6,
+    0.6
+   ],
+   "action": "在圣殿院中并清早上圣殿来听耶稣讲道",
+   "ref": "路 21:38",
+   "verses": "1-38",
+   "registered": true,
+   "label": "众百姓"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "赞穷寡妇投两个小钱入库",
+   "focus": [
+    "temple",
+    "jesus",
+    "poor_widow",
+    "rich_donor",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-36",
+   "title": "圣殿预言被毁与末世警醒",
+   "focus": [
+    "temple",
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "37-38",
+   "title": "日间教训夜间宿橄榄山",
+   "focus": [
+    "temple",
+    "jesus",
+    "crowd"
+   ]
+  }
+ ]
+}

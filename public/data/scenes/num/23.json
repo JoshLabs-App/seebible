@@ -1,0 +1,173 @@
+{
+ "book": "num",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "巴勒按巴兰嘱咐先后在巴力高处、毗斯迦山顶和毗珥山顶各筑七座坛、献七只公牛与七只公羊；巴兰两次独往高处迎见耶和华，归来均反为以色列祝福，令巴勒大失所望。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "毗斯迦与毗珥山顶",
+  "ref": "民 23:14"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 23:14",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-30",
+   "id": "altars",
+   "asset": "building.altar_stone",
+   "at": [
+    -2.2,
+    -1
+   ],
+   "count": 3,
+   "spread": 0.75,
+   "action": "山顶所筑七座祭坛（示意三座代表）",
+   "ref": "民 23:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-30",
+   "id": "bulls",
+   "asset": "fauna.calf",
+   "at": [
+    -3.2,
+    0.5
+   ],
+   "count": 2,
+   "spread": 0.6,
+   "action": "每座坛所献公牛（经文共七只）",
+   "ref": "民 23:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-30",
+   "id": "rams",
+   "asset": "fauna.ram",
+   "at": [
+    -2.4,
+    1.1
+   ],
+   "count": 2,
+   "spread": 0.6,
+   "action": "每座坛所献公羊（经文共七只）",
+   "ref": "民 23:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-30",
+   "id": "balak",
+   "asset": "person.king_eglon.prime",
+   "at": [
+    0.3,
+    0.3
+   ],
+   "action": "摩押王巴勒站在燔祭旁听巴兰祝福（缺专属像，暂用摩押王像）",
+   "ref": "民 23:6",
+   "label": "巴勒",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-30",
+   "id": "balaam",
+   "asset": "person.balaam.seer",
+   "at": [
+    -0.8,
+    0.3
+   ],
+   "action": "巴兰往高处迎神又返回题诗为以色列祝福（缺专属像，暂用先知通用像）",
+   "ref": "民 23:3",
+   "label": "巴兰",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      2.4,
+      -1.2
+     ]
+    },
+    {
+     "from": 6,
+     "at": [
+      -0.6,
+      0.3
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      2.4,
+      -1.2
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      -0.6,
+      0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-30",
+   "id": "moab_princes",
+   "asset": "person.nations.placeholder",
+   "at": [
+    1.5,
+    1.1
+   ],
+   "action": "同巴勒站在燔祭旁的摩押使臣",
+   "ref": "民 23:6",
+   "label": "摩押使臣",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "巴力高处筑七坛首次祝福",
+   "focus": [
+    "altars",
+    "bulls",
+    "rams",
+    "balak",
+    "balaam",
+    "moab_princes"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-26",
+   "title": "毗斯迦山顶再筑坛二次祝福",
+   "focus": [
+    "altars",
+    "balak",
+    "balaam",
+    "moab_princes"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "27-30",
+   "title": "上毗珥山顶三度筑坛献祭",
+   "focus": [
+    "altars",
+    "bulls",
+    "rams",
+    "balak",
+    "balaam"
+   ]
+  }
+ ]
+}

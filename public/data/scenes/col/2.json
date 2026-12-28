@@ -1,0 +1,56 @@
+{
+  "book": "col",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "表达为歌罗西和老底嘉人尽心竭力，劝勉在基督里生根建造，谨慎勿被理学空言与人间遗传掳去；指明神本性丰盛有形有体居基督里，信徒已同死同活勿再服从不可拿尝摸之规条。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中（致歌罗西教会）",
+    "ref": "西 2:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "西 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "西 2:1",
+      "verses": "1-23",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "西 2:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-23",
+      "title": "神丰盛居基督里防备理学",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

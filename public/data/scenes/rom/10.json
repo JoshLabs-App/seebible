@@ -1,0 +1,56 @@
+{
+  "book": "rom",
+  "chapter": 10,
+  "status": "reviewed",
+  "description": "祈愿以色列人得救，指出他们有热心却不顺服神的义；申明律法总结就是基督，口里认耶稣为主心里信神叫他复活就必得救，信道乃从听基督的话而来。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 10:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "罗 10:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 10:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-21",
+      "title": "心里相信口里承认必得拯救",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

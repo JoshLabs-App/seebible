@@ -1,0 +1,120 @@
+{
+  "book": "eph",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "嘱咐儿女在主里听从父母使之得福长寿，作父亲不可惹儿女气而要照主教训养育；劝仆人从心里诚实听从主人如服事主，主人待仆人也不可威吓因同有一主在天。劝勉靠主穿戴神的全副军装抵挡魔鬼与天空属灵恶魔：真理束腰、公义护心镜、平安福音鞋、信德藤牌、救恩头盔、圣灵宝剑即神的道，并为带锁链使者放胆讲道代祷。说明打发亲爱忠心兄弟推基古前往将保罗一切景况告诉以弗所教会安慰其心；末了祝愿平安仁爱信心归与众弟兄及诚心爱主之人。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中（致以弗所教会）",
+    "ref": "弗 6:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "弗 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "rome_house_arrest",
+      "asset": "building.rome_house_arrest",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "罗马监禁寓所（非叙事书信写作现场）",
+      "ref": "弗 6:20",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "弗 6:1",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "prison_chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.55
+      ],
+      "action": "保罗为福音的奥秘作了带锁链的使者（弗 6:20）",
+      "ref": "弗 6:20",
+      "verses": "20-24",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.4
+      ],
+      "action": "保罗在罗马软禁中结束书信并托人带信",
+      "ref": "弗 6:20",
+      "verses": "1-24",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "tychicus",
+      "asset": "person.tychicus.adult",
+      "anchor": "center",
+      "at": [
+        0.7,
+        -0.5
+      ],
+      "action": "忠心的兄弟推基古奉差往以弗所报信安慰众人",
+      "ref": "弗 6:21",
+      "verses": "21-24",
+      "registered": true,
+      "label": "推基古"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "父母儿女及主仆家庭伦理",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-20",
+      "title": "穿戴神全副军装随时祷告",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "21-24",
+      "title": "差推基古报信与平安祝福",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul",
+        "tychicus"
+      ]
+    }
+  ]
+}

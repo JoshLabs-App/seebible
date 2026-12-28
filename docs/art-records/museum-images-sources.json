@@ -1,0 +1,1262 @@
+{
+  "note": "博物馆无作者图来源记录（O-70，D-579）。提示词原样取自 queue-3x4.json 与 scripts/gen-art-api.mjs，不手改。",
+  "count": 66,
+  "items": {
+    "/sprites/buildings/babylon_river_willows.webp": {
+      "url": "/sprites/buildings/babylon_river_willows.webp",
+      "usedBy": [
+        "card:bab_euphrates_canals"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「巴比伦河畔垂柳」和经文出处（诗137:1-2）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Neo-Babylonian Euphrates canal embankment built of baked brick steps shaded by weeping Euphrates poplars and willow boughs overhanging calm muddy canal water with two wooden kinnor lyres hung on a bough, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/bethel_stone_altar.webp": {
+      "url": "/sprites/buildings/bethel_stone_altar.webp",
+      "usedBy": [
+        "card:ebal_gerizim_stone_altar"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「伯特利石坛」和经文出处（创28:18; 35:7）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Middle Bronze Age Bethel rocky highland hilltop sanctuary featuring an upright anointed limestone standing pillar (matzevah) beside a rough unhewn fieldstone altar, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/bethlehem_manger_cave.webp": {
+      "url": "/sprites/buildings/bethlehem_manger_cave.webp",
+      "usedBy": [
+        "hero:bethlehem_nazareth",
+        "card:bethlehem_limestone_manger_cave"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「伯利恒马槽洞」和经文出处（路2:7,12）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Judean limestone hillside stable grotto in Bethlehem with rough rock ceiling arch, wooden post lintel, carved stone feeding manger trough with dry straw, and warm oil-lamp alcove, gentle top-three-quarter isometric cutaway view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/brook_kidron.webp": {
+      "url": "/sprites/buildings/brook_kidron.webp",
+      "usedBy": [
+        "card:kidron_wadi_and_olives"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「汲沦溪石桥」和经文出处（撒下15:23; 约18:1）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Jerusalem Kidron Valley ancient weathered single-arch rough limestone footbridge spanning a dry stony winter wadi channel flanked by rocky valley walls, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/cana_stone_house.webp": {
+      "url": "/sprites/buildings/cana_stone_house.webp",
+      "usedBy": [
+        "card:cap_basalt_insula_houses"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「迦拿石屋」和经文出处（约2:1-6）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Galilean limestone courtyard house in Cana with external stone staircase to a flat plastered roof, arched courtyard doorway, and pale limestone masonry walls, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #D2DED2 studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/city_of_david.webp": {
+      "url": "/sprites/buildings/city_of_david.webp",
+      "usedBy": [
+        "card:city_of_david_ridge"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「大卫城」和经文出处（撒下5:7,9）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Iron Age stepped stone structure and Jebusite-Israelite terraced limestone citadel perched along the narrow steep ridge of the City of David with flat-roofed mudbrick dwellings, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/corinth_bema_seat.webp": {
+      "url": "/sprites/buildings/corinth_bema_seat.webp",
+      "usedBy": [
+        "card:corinth_bema_judgement_seat"
+      ],
+      "lastChange": {
+        "commit": "a0d11ed1",
+        "date": "2026-12-21",
+        "subject": "feat(museum): 混元第3天四件3D展品挂接（伊施塔尔门/尼尼微城门/波斯波利斯台阶/哥林多审判台）"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "2026-12-21 为 3D 展品补画的一版（按考据把审判台画成长条高台）；出图工具、提示词与参考图没有留下记录，不是遗址照片。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/buildings/damascus_aram_palace.webp": {
+      "url": "/sprites/buildings/damascus_aram_palace.webp",
+      "usedBy": [
+        "card:damascus_abraham_corridor"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「大马士革亚兰王宫」和经文出处（王上20:1; 王下5:5）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Iron Age Aramean royal palace gateway in Damascus built of alternating dark basalt and ochre stone courses, carved Syrian winged-lion basalt orthostats, and cedar portico beams, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/ephesus_tyrannus_hall.webp": {
+      "url": "/sprites/buildings/ephesus_tyrannus_hall.webp",
+      "usedBy": [
+        "card:ephesus_curetes_agora_hall"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「以弗所推喇奴学房」和经文出处（徒19:9）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Greco-Roman Ephesus marble lecture hall (Hall of Tyrannus) featuring tiered semicircular stone benches, Ionic fluted columns, mosaic floor edge, and wooden scroll lectern, gentle top-three-quarter isometric cutaway view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #D2DED2 studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/hezekiah_tunnel.webp": {
+      "url": "/sprites/buildings/hezekiah_tunnel.webp",
+      "usedBy": [
+        "card:gihon_spring_and_hezekiah_tunnel"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「希西家水道」和经文出处（王下20:20; 代下32:30）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Iron Age Siloam rock-cut subterranean aqueduct tunnel (Hezekiah's Tunnel) carved cleanly through pale Jerusalem limestone with shallow flowing turquoise spring water along the chisel-marked floor, gentle isometric cutaway view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/jericho_double_walls.webp": {
+      "url": "/sprites/buildings/jericho_double_walls.webp",
+      "usedBy": [
+        "hero:jericho_shiloh",
+        "card:jericho_stone_revetment_mudbrick"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「耶利哥双重城墙」和经文出处（书6:1）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Late Bronze Age Jericho fortified tell with lower stone revetment wall, steep earthen glacis rampart, and upper mudbrick defense wall crowned with mudbrick rampart houses, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/jericho_fallen_walls.webp": {
+      "url": "/sprites/buildings/jericho_fallen_walls.webp",
+      "usedBy": [
+        "card:jericho_city_gate_rahab"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「耶利哥坍塌城墙」和经文出处（书6:20）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Late Bronze Age Jericho city walls fallen outward into fractured mudbrick rubble slopes tumbling down the stone revetment glacis while one small corner house section remains standing, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists",
+      "noteZh": "线上用的是 2026-12-06 第一版；本机原图目录里 12-13 另有一版重画（画法不同），没有上线。"
+    },
+    "/sprites/buildings/jordan_river_bank.webp": {
+      "url": "/sprites/buildings/jordan_river_bank.webp",
+      "usedBy": [
+        "card:cap_spring_gennesaret"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「约旦河渡口」和经文出处（书3:15; 太3:13）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Bethabara / Jordan River shallow stony limestone-and-clay ford crossing flanked by golden riverbank reeds, tamarisk thickets, and gentle clear-olive river current ribbon, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/judean_courtyard_villa.webp": {
+      "url": "/sprites/buildings/judean_courtyard_villa.webp",
+      "usedBy": [
+        "card:cap_house_of_peter_insula"
+      ],
+      "lastChange": {
+        "commit": "f534dbaa",
+        "date": "2026-12-07",
+        "subject": "feat(cities): 升级耶路撒冷驼队8向四足步态与卫兵百姓5x4摆臂迈步动画（根治横走与纸片滑行）"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-07。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/buildings/judean_stone_house_a.webp": {
+      "url": "/sprites/buildings/judean_stone_house_a.webp",
+      "usedBy": [
+        "card:iron_age_four_room_house"
+      ],
+      "lastChange": {
+        "commit": "f534dbaa",
+        "date": "2026-12-07",
+        "subject": "feat(cities): 升级耶路撒冷驼队8向四足步态与卫兵百姓5x4摆臂迈步动画（根治横走与纸片滑行）"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-07。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/buildings/judgment_seat_pilate.webp": {
+      "url": "/sprites/buildings/judgment_seat_pilate.webp",
+      "usedBy": [
+        "card:antonia_fortress"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「彼拉多铺华石衙门」和经文出处（约19:13）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Roman Gabbatha pavement courtyard in Jerusalem with large square pale limestone flagstones, raised stepped marble bema judgment dais, Roman bronze standards and magistrate chair, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #D2DED2 studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/nazareth_carpenter_shop.webp": {
+      "url": "/sprites/buildings/nazareth_carpenter_shop.webp",
+      "usedBy": [
+        "card:nazareth_first_century_house"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「拿撒勒木匠房」和经文出处（可6:3; 太13:55）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Galilean Nazareth stone-and-mudbrick courtyard workshop with timber pergola roof, heavy woodworker workbench, stone courtyard steps, and stacked seasoned timber planks, gentle top-three-quarter isometric cutaway view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/nineveh_great_city.webp": {
+      "url": "/sprites/buildings/nineveh_great_city.webp",
+      "usedBy": [
+        "hero:nineveh_susa",
+        "card:nineveh_nergal_mashki_gates"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「尼尼微雄城」和经文出处（拿3:3; 鸿2:6）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Neo-Assyrian Nineveh monumental mudbrick double city rampart with crenellated towers, arched winged-bull gatehouse, and stepped brick parapet overlooking a river moat, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/patmos_volcanic_cliff.webp": {
+      "url": "/sprites/buildings/patmos_volcanic_cliff.webp",
+      "usedBy": [
+        "card:patmos_skala_aegean_exile"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「拔摩火山岩崖」和经文出处（启1:9）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Aegean Island of Patmos dark volcanic basalt and gray schist sea cliff rising steeply above foamy white-edged sea spray with a small weathered rock cleft cave shelter near the crest, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/pool_bethesda.webp": {
+      "url": "/sprites/buildings/pool_bethesda.webp",
+      "usedBy": [
+        "card:pool_of_bethesda"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「毕士大五廊池」和经文出处（约5:2）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Jerusalem Pool of Bethesda twin rectangular stepped stone water basins framed by five pale limestone Doric colonnade porches, gentle top-three-quarter isometric architectural cutaway view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #D2DED2 studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/pool_siloam.webp": {
+      "url": "/sprites/buildings/pool_siloam.webp",
+      "usedBy": [
+        "card:pool_of_siloam"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「西罗亚池」和经文出处（约9:7）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Jerusalem Pool of Siloam wide stepped pale limestone ritual pool fed by a dark rock-cut water channel with slender column fragments at the rim, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #D2DED2 studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/rome_appian_way.webp": {
+      "url": "/sprites/buildings/rome_appian_way.webp",
+      "usedBy": [
+        "hero:rome_patmos",
+        "card:rome_appian_way_gates"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「罗马亚壁古道」和经文出处（徒28:15）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Roman Via Appia paved road segment built of fitted dark volcanic polygonal basalt curbstones, raised stone sidewalk edge, and a cylindrical carved limestone Roman milestone marker, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/rome_house_arrest.webp": {
+      "url": "/sprites/buildings/rome_house_arrest.webp",
+      "usedBy": [
+        "card:rome_forum_caesar_court"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「罗马软禁石屋」和经文出处（徒28:30）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of 1st-century Roman two-story brick-and-plaster insula rented house cutaway showing arched street facade, terracotta roof tiles, sunlit courtyard room, and simple wooden writing table with parchment scrolls, gentle top-three-quarter isometric cutaway view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #FFFFFF studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/shiloh_tabernacle_court.webp": {
+      "url": "/sprites/buildings/shiloh_tabernacle_court.webp",
+      "usedBy": [
+        "card:shiloh_tabernacle_platform"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「示罗会幕院」和经文出处（书18:1; 撒上1:3）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Late Bronze / Early Iron Age Shiloh sacred compound: low dry-stone outer enclosure surrounding white linen courtyard hangings and the goat-hair tent sanctuary with acacia posts, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #D2DED2 studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/susa_persian_palace.webp": {
+      "url": "/sprites/buildings/susa_persian_palace.webp",
+      "usedBy": [
+        "card:susa_apadana_throne_hall"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A5",
+      "basisZh": "按「书珊波斯王宫」和经文出处（斯1:5-6; 尼1:1）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of Achaemenid Persian winter palace apadana hall at Susa featuring tall fluted stone columns with twin bull-protome capitals, glazed brick polychrome friezes, and white-and-blue linen courtyard hangings, gentle top-three-quarter isometric view, warm sunlit sandstone and historical museum-grade painterly realism, even soft diffused natural lighting, crisp clean silhouette edge floating cleanly isolated on a uniform solid #D2DED2 studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "cast shadow, drop shadow, contact shadow, ground plane, floor line, horizon, gradient backdrop, pedestal, grass patch, text, labels, watermark, chibi, anime, cartoon, modern concrete, asphalt, electric wires, tourists"
+    },
+    "/sprites/buildings/temple_herod.webp": {
+      "url": "/sprites/buildings/temple_herod.webp",
+      "usedBy": [
+        "hero:jerusalem",
+        "card:herod_temple_platform_and_stoa"
+      ],
+      "lastChange": {
+        "commit": "caaa6d07",
+        "date": "2026-12-12",
+        "subject": "feat(temple,jerusalem): 本机对拍合并 D-385/D-386——博物馆圣殿配图换成 3D 渲染（只显示圣殿开关）、大卫城乱石色与机位对准、对拍脚本修 numpy 判空 (D-385, D-386, O-43)"
+      },
+      "kind": "render3d",
+      "generated": false,
+      "generator": "本项目 3D 圣殿模型渲染（scripts/visual-spec/render-museum-sprite.py）",
+      "generatedAt": "2026-12-12",
+      "provenance": "recorded",
+      "basis": "own-3d-model",
+      "basisZh": "用地图里同一个 3D 圣殿模型按固定机位渲染（只显示圣殿本体，透明底）；模型依据考据标准 herod_temple，不是遗址照片。",
+      "creditZh": "本馆 3D 模型渲染图",
+      "retouchZh": "换图前原是 2026-12-06 出的生成图，被这张渲染图取代。"
+    },
+    "/sprites/genesis/babel_tower.webp": {
+      "url": "/sprites/genesis/babel_tower.webp",
+      "usedBy": [
+        "card:bab_tower_of_babel_link"
+      ],
+      "lastChange": {
+        "commit": "9233f5eb",
+        "date": "2026-12-04",
+        "subject": "feat(art): 完成最后 13 张早期动画帧与建筑重绘升级，全库低清描边老贴图清零"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/genesis/covenant_stone_heap.webp": {
+      "url": "/sprites/genesis/covenant_stone_heap.webp",
+      "usedBy": [
+        "card:gilgal_twelve_stones"
+      ],
+      "lastChange": {
+        "commit": "3c41655e",
+        "date": "2026-12-04",
+        "subject": "feat(art): 生成并接入创世记第二批 30 张人物与场景物件美术（O-26 完成）"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/genesis/haran_beehive_village.webp": {
+      "url": "/sprites/genesis/haran_beehive_village.webp",
+      "usedBy": [
+        "card:haran_beehive_wells"
+      ],
+      "lastChange": {
+        "commit": "64212aa1",
+        "date": "2026-12-02",
+        "subject": "feat: upgrade 19 Genesis landmarks to Age of Empires HD-2D architecture with strict proportional scale"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/genesis/mudbrick_courtyard.webp": {
+      "url": "/sprites/genesis/mudbrick_courtyard.webp",
+      "usedBy": [
+        "card:ur_courtyard_houses"
+      ],
+      "lastChange": {
+        "commit": "debf1199",
+        "date": "2026-12-04",
+        "subject": "feat(art): 完成 11 张时代通用原型、创 33 章动作图及 12 张早期营帐建筑的高清博物馆写实风重绘升级"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/genesis/nineveh_citadel.webp": {
+      "url": "/sprites/genesis/nineveh_citadel.webp",
+      "usedBy": [
+        "card:nineveh_sennacherib_palace_lachish"
+      ],
+      "lastChange": {
+        "commit": "64212aa1",
+        "date": "2026-12-02",
+        "subject": "feat: upgrade 19 Genesis landmarks to Age of Empires HD-2D architecture with strict proportional scale"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/genesis/noah_ark.webp": {
+      "url": "/sprites/genesis/noah_ark.webp",
+      "usedBy": [
+        "card:ararat_noah_ark_tebah"
+      ],
+      "lastChange": {
+        "commit": "fda32a60",
+        "date": "2026-12-06",
+        "subject": "feat(art): 补全夏娃无花果叶、约翰福音余下3图、batch_c13-c46共328张人物立牌及O-33方舟贴图"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-06。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/genesis/salem_moriah_city.webp": {
+      "url": "/sprites/genesis/salem_moriah_city.webp",
+      "usedBy": [
+        "card:zerubbabel_return_temple"
+      ],
+      "lastChange": {
+        "commit": "64212aa1",
+        "date": "2026-12-02",
+        "subject": "feat: upgrade 19 Genesis landmarks to Age of Empires HD-2D architecture with strict proportional scale"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/genesis/stone_well.webp": {
+      "url": "/sprites/genesis/stone_well.webp",
+      "usedBy": [
+        "card:jericho_tell_el_sultan_spring"
+      ],
+      "lastChange": {
+        "commit": "debf1199",
+        "date": "2026-12-04",
+        "subject": "feat(art): 完成 11 张时代通用原型、创 33 章动作图及 12 张早期营帐建筑的高清博物馆写实风重绘升级"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/genesis/ur_ziggurat.webp": {
+      "url": "/sprites/genesis/ur_ziggurat.webp",
+      "usedBy": [
+        "hero:ur_shinar",
+        "card:ur_nanna_ziggurat"
+      ],
+      "lastChange": {
+        "commit": "64212aa1",
+        "date": "2026-12-02",
+        "subject": "feat: upgrade 19 Genesis landmarks to Age of Empires HD-2D architecture with strict proportional scale"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/props-ext/bronze_sea_oxen.webp": {
+      "url": "/sprites/props-ext/bronze_sea_oxen.webp",
+      "usedBy": [
+        "card:solomon_bronze_altar_and_sea"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "Antigravity 内置图像生成工具（Google，具体型号未记录）",
+      "generatedAt": "2026-12-06",
+      "provenance": "basis-unrecorded",
+      "basis": "name-and-ref",
+      "basisZh": "按器物名称和经文出处（王上7:23）出图；提示词没有保存，也没有记录参考图，不是实物照片。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "sourceFileName": "solomons_molten_bronze_sea_v3_1796580610528.jpg"
+    },
+    "/sprites/props-ext/golden_incense_altar.webp": {
+      "url": "/sprites/props-ext/golden_incense_altar.webp",
+      "usedBy": [
+        "card:sinai_golden_incense_altar"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "Antigravity 内置图像生成工具（Google，具体型号未记录）",
+      "generatedAt": "2026-12-06",
+      "provenance": "basis-unrecorded",
+      "basis": "name-and-ref",
+      "basisZh": "按器物名称和经文出处（出30:1）出图；提示词没有保存，也没有记录参考图，不是实物照片。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "sourceFileName": "golden_altar_of_incense_v2_1796580539994.jpg"
+    },
+    "/sprites/props-ext/prop_millstone.webp": {
+      "url": "/sprites/props-ext/prop_millstone.webp",
+      "usedBy": [
+        "card:cap_basalt_millstones_presses"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "Antigravity 内置图像生成工具（Google，具体型号未记录）",
+      "generatedAt": "2026-12-06",
+      "provenance": "basis-unrecorded",
+      "basis": "name-and-ref",
+      "basisZh": "按器物名称和经文出处（太24:41）出图；提示词没有保存，也没有记录参考图，不是实物照片。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "sourceFileName": "judean_basalt_hand_millstone_1796580955455.jpg"
+    },
+    "/sprites/props-ext/prop_winepress_vat.webp": {
+      "url": "/sprites/props-ext/prop_winepress_vat.webp",
+      "usedBy": [
+        "card:nazareth_rock_winepress_cistern"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "Antigravity 内置图像生成工具（Google，具体型号未记录）",
+      "generatedAt": "2026-12-06",
+      "provenance": "basis-unrecorded",
+      "basis": "name-and-ref",
+      "basisZh": "按器物名称和经文出处（赛5:2）出图；提示词没有保存，也没有记录参考图，不是实物照片。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "sourceFileName": "judean_winepress_vat_1796581032670.jpg"
+    },
+    "/sprites/props-ext/vehicle_caravan_packs.webp": {
+      "url": "/sprites/props-ext/vehicle_caravan_packs.webp",
+      "usedBy": [
+        "card:behisun_susa_royal_road"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "Antigravity 内置图像生成工具（Google，具体型号未记录）",
+      "generatedAt": "2026-12-06",
+      "provenance": "basis-unrecorded",
+      "basis": "name-and-ref",
+      "basisZh": "按器物名称和经文出处（创37:25）出图；提示词没有保存，也没有记录参考图，不是实物照片。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "sourceFileName": "merchant_caravan_spice_chests_packs_1796581379928.jpg"
+    },
+    "/sprites/props-ext/vehicle_siege_ram.webp": {
+      "url": "/sprites/props-ext/vehicle_siege_ram.webp",
+      "usedBy": [
+        "card:lachish_siege_ramp_gate"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "Antigravity 内置图像生成工具（Google，具体型号未记录）",
+      "generatedAt": "2026-12-06",
+      "provenance": "basis-unrecorded",
+      "basis": "name-and-ref",
+      "basisZh": "按器物名称和经文出处（王下25:1）出图；提示词没有保存，也没有记录参考图，不是实物照片。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "sourceFileName": "assyrian_battering_ram_1796581434105.jpg"
+    },
+    "/sprites/props-ext/vessel_roman_grain_ship.webp": {
+      "url": "/sprites/props-ext/vessel_roman_grain_ship.webp",
+      "usedBy": [
+        "card:malta_alexandrian_grain_ship"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "Antigravity 内置图像生成工具（Google，具体型号未记录）",
+      "generatedAt": "2026-12-06",
+      "provenance": "basis-unrecorded",
+      "basis": "name-and-ref",
+      "basisZh": "按器物名称和经文出处（徒27:6）出图；提示词没有保存，也没有记录参考图，不是实物照片。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "sourceFileName": "roman_alexandrian_grain_ship_1796581349968.jpg"
+    },
+    "/sprites/props/ark_covenant.webp": {
+      "url": "/sprites/props/ark_covenant.webp",
+      "usedBy": [
+        "card:sinai_ark_of_covenant"
+      ],
+      "lastChange": {
+        "commit": "f1a19245",
+        "date": "2026-12-04",
+        "subject": "feat(museum): 补齐 18 张圣经经典器物、动物生态与大旷野/亚述巴比伦战士并接入词表"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/props/bronze_altar.webp": {
+      "url": "/sprites/props/bronze_altar.webp",
+      "usedBy": [
+        "card:sinai_portable_bronze_altar"
+      ],
+      "lastChange": {
+        "commit": "f1a19245",
+        "date": "2026-12-04",
+        "subject": "feat(museum): 补齐 18 张圣经经典器物、动物生态与大旷野/亚述巴比伦战士并接入词表"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/props/menorah.webp": {
+      "url": "/sprites/props/menorah.webp",
+      "usedBy": [
+        "card:sinai_golden_lampstand_menorah"
+      ],
+      "lastChange": {
+        "commit": "f1a19245",
+        "date": "2026-12-04",
+        "subject": "feat(museum): 补齐 18 张圣经经典器物、动物生态与大旷野/亚述巴比伦战士并接入词表"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/props/showbread_table.webp": {
+      "url": "/sprites/props/showbread_table.webp",
+      "usedBy": [
+        "card:sinai_table_of_showbread"
+      ],
+      "lastChange": {
+        "commit": "f1a19245",
+        "date": "2026-12-04",
+        "subject": "feat(museum): 补齐 18 张圣经经典器物、动物生态与大旷野/亚述巴比伦战士并接入词表"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/props/stone_water_jar.webp": {
+      "url": "/sprites/props/stone_water_jar.webp",
+      "usedBy": [
+        "card:cana_stone_water_jars"
+      ],
+      "lastChange": {
+        "commit": "5037d5c7",
+        "date": "2026-12-06",
+        "subject": "feat(art): 约翰福音第一批 7 张上线（成年耶稣、尼哥底母、马大、伯大尼的马利亚、拉撒路、毕士大病人、石缸）并登记资产库"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "按 ART-BATCH-JOHN-1 第 7 项的文字要求（约 2:6，浅色石灰岩手凿石缸）出图；出图工具与提示词没有留下记录，不是实物照片。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/sacred/dove_light_jordan.webp": {
+      "url": "/sprites/sacred/dove_light_jordan.webp",
+      "usedBy": [
+        "card:jordan_bethabara_baptism"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "A4-rest",
+      "basisZh": "按「约旦河圣灵如鸽子降下荣光」和经文出处（太3:16; 约1:32）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Generate 1 vertical portrait (3:4 aspect ratio — taller than wide; explicitly pass aspect_ratio=\"3:4\", NOT 1:1 square) museum-grade illustration of a pure white Levantine rock dove descending vertically through parted golden clouds inside a gentle shaft of warm amber heaven-light, wings gracefully spread in museum-grade painterly realism, pure natural dove and radiant cloud-beam imagery, isolated cleanly on a uniform solid pale sage-green (#D2DED2) studio backdrop. Single-pass generation unless subject/background is broken.",
+      "negativeNotes": "human figures, father god face, halo ring, cartoon, anime, floor line, drop shadow"
+    },
+    "/sprites/sacred/red_sea_water_walls.webp": {
+      "url": "/sprites/sacred/red_sea_water_walls.webp",
+      "usedBy": [
+        "card:red_sea_crossing_yam_suph"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "rework",
+      "basisZh": "按这件展品和经文出处（出14:22）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Vertical 3:4 portrait museum-grade sacred landscape illustration of the Parted Red Sea waters: two towering translucent teal-and-emerald vertical walls of sea water held upright on left and right, framing a narrow winding dry rippled sand seabed corridor receding toward distant warm golden dawn mist, with gentle white sea-foam and soft sandy edges naturally feathering and dissolving cleanly into a uniform solid pale sage-green (#D2DED2) studio backdrop, pure natural cosmic sea miracle with empty open seabed corridor.",
+      "negativeNotes": ""
+    },
+    "/sprites/sacred/sinai_thunder_fire_cloud.webp": {
+      "url": "/sprites/sacred/sinai_thunder_fire_cloud.webp",
+      "usedBy": [
+        "card:sinai_jebel_musa_horab"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "polish41",
+      "basisZh": "按这件展品和经文出处（出19:16）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Vertical 3:4 portrait museum-grade isolated miniature sacred mountain illustration of Mount Sinai (Horeb) centered comfortably inside generous open margins (filling only the middle 65% of the frame): rugged red-granite craggy mountain peak crowned in compact dark storm clouds glowing with warm amber holy fire and golden lightning arcs, while the lower rocky slopes softly dissolve upward and inward into gentle light mist surrounded on all four sides by wide blank uniform solid pale sage-green (#D2DED2) studio backdrop.",
+      "negativeNotes": ""
+    },
+    "/sprites/sacred/star_of_bethlehem.webp": {
+      "url": "/sprites/sacred/star_of_bethlehem.webp",
+      "usedBy": [
+        "card:bethlehem_shepherds_field"
+      ],
+      "lastChange": {
+        "commit": "cd165a1a",
+        "date": "2026-12-06",
+        "subject": "feat(art,assetlib): 入库319张全书3:4竖版WebP资产与723项全书资产库分片"
+      },
+      "kind": "generated",
+      "generated": true,
+      "generator": "gemini-nano-banana-2.1",
+      "generatedAt": "2026-12-06",
+      "provenance": "recorded",
+      "basis": "prompt-text",
+      "wave": "polish41",
+      "basisZh": "按「伯利恒之星天象」和经文出处（太2:2,9）写成的英文描述生成；没有用参考图、遗址照片或考古报告。",
+      "creditZh": "生成的示意图",
+      "retouchZh": "出图后抠掉底色、压成 WebP。",
+      "prompt": "Vertical 3:4 portrait museum-grade painterly illustration of the luminous Star of Bethlehem suspended inside a soft vertical plume of deep midnight-indigo night sky mist, radiating warm golden and silver-white starlight beams downward in classical fine-art realism, the soft dark sky plume tapering gently into feathered translucent edges cleanly surrounded by wide blank uniform solid pale sage-green (#D2DED2) studio backdrop, pure celestial light phenomenon with clean unblemished surface.",
+      "negativeNotes": "cartoon star face, angel figure, nativity people, text, drop shadow, floor line"
+    },
+    "/sprites/scenes/athens_areopagus_council.webp": {
+      "url": "/sprites/scenes/athens_areopagus_council.webp",
+      "usedBy": [
+        "card:athens_areopagus_hill"
+      ],
+      "lastChange": {
+        "commit": "694c0ce9",
+        "date": "2026-12-03",
+        "subject": "feat(assets): 补全未识之神碑铭等10项高清圣经HD-2D实景资产并重现历史现场"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/scenes/athens_unknown_god_altar.webp": {
+      "url": "/sprites/scenes/athens_unknown_god_altar.webp",
+      "usedBy": [
+        "card:athens_agora_unknown_god"
+      ],
+      "lastChange": {
+        "commit": "694c0ce9",
+        "date": "2026-12-03",
+        "subject": "feat(assets): 补全未识之神碑铭等10项高清圣经HD-2D实景资产并重现历史现场"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/scenes/calvary_golgotha_cross.webp": {
+      "url": "/sprites/scenes/calvary_golgotha_cross.webp",
+      "usedBy": [
+        "card:golgotha_outside_wall"
+      ],
+      "lastChange": {
+        "commit": "694c0ce9",
+        "date": "2026-12-03",
+        "subject": "feat(assets): 补全未识之神碑铭等10项高清圣经HD-2D实景资产并重现历史现场"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/scenes/capernaum_basalt.webp": {
+      "url": "/sprites/scenes/capernaum_basalt.webp",
+      "usedBy": [
+        "hero:capernaum",
+        "card:cap_first_century_basalt_synagogue"
+      ],
+      "lastChange": {
+        "commit": "74731c7d",
+        "date": "2026-12-03",
+        "subject": "feat(art): 无阴影无底板重绘加利利4套立牌，由Three.js引擎统一实时投射轮廓柔影"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/scenes/capernaum_synagogue_clean.webp": {
+      "url": "/sprites/scenes/capernaum_synagogue_clean.webp",
+      "usedBy": [
+        "card:cap_fourth_century_limestone_synagogue"
+      ],
+      "lastChange": {
+        "commit": "74731c7d",
+        "date": "2026-12-03",
+        "subject": "feat(art): 无阴影无底板重绘加利利4套立牌，由Three.js引擎统一实时投射轮廓柔影"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/scenes/galilee_boat.webp": {
+      "url": "/sprites/scenes/galilee_boat.webp",
+      "usedBy": [
+        "card:cap_galilee_fishing_boat"
+      ],
+      "lastChange": {
+        "commit": "74731c7d",
+        "date": "2026-12-03",
+        "subject": "feat(art): 无阴影无底板重绘加利利4套立牌，由Three.js引擎统一实时投射轮廓柔影"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/scenes/patmos_grotto.webp": {
+      "url": "/sprites/scenes/patmos_grotto.webp",
+      "usedBy": [
+        "card:patmos_apocalypse_grotto"
+      ],
+      "lastChange": {
+        "commit": "dd9a3aa1",
+        "date": "2026-12-03",
+        "subject": "fix(sprites): 清除全部场景精灵不透明灰白阴影色块，改用真实半透明柔影圆晕与水面浪花航迹"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/stone_altar.webp": {
+      "url": "/sprites/stone_altar.webp",
+      "usedBy": [
+        "card:second_temple_unhewn_stone_altar"
+      ],
+      "lastChange": {
+        "commit": "debf1199",
+        "date": "2026-12-04",
+        "subject": "feat(art): 完成 11 张时代通用原型、创 33 章动作图及 12 张早期营帐建筑的高清博物馆写实风重绘升级"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/world/athens_parthenon.webp": {
+      "url": "/sprites/world/athens_parthenon.webp",
+      "usedBy": [
+        "hero:athens_ephesus",
+        "card:athens_parthenon_acropolis"
+      ],
+      "lastChange": {
+        "commit": "c96b9494",
+        "date": "2026-12-02",
+        "subject": "feat: 新增10座圣经与同时期世界文明帝国时代奇观建筑精灵并全量立体挂载上4K三维地球"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/world/babylon_ishtar_gate.webp": {
+      "url": "/sprites/world/babylon_ishtar_gate.webp",
+      "usedBy": [
+        "hero:babylon",
+        "card:bab_ishtar_gate"
+      ],
+      "lastChange": {
+        "commit": "c96b9494",
+        "date": "2026-12-02",
+        "subject": "feat: 新增10座圣经与同时期世界文明帝国时代奇观建筑精灵并全量立体挂载上4K三维地球"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/world/ephesus_artemis_theater.webp": {
+      "url": "/sprites/world/ephesus_artemis_theater.webp",
+      "usedBy": [
+        "card:ephesus_great_theater"
+      ],
+      "lastChange": {
+        "commit": "c96b9494",
+        "date": "2026-12-02",
+        "subject": "feat: 新增10座圣经与同时期世界文明帝国时代奇观建筑精灵并全量立体挂载上4K三维地球"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/world/persia_persepolis.webp": {
+      "url": "/sprites/world/persia_persepolis.webp",
+      "usedBy": [
+        "card:persepolis_apadana_staircase"
+      ],
+      "lastChange": {
+        "commit": "c96b9494",
+        "date": "2026-12-02",
+        "subject": "feat: 新增10座圣经与同时期世界文明帝国时代奇观建筑精灵并全量立体挂载上4K三维地球"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/world/rome_colosseum_forum.webp": {
+      "url": "/sprites/world/rome_colosseum_forum.webp",
+      "usedBy": [
+        "card:rome_flavian_amphitheater"
+      ],
+      "lastChange": {
+        "commit": "c96b9494",
+        "date": "2026-12-02",
+        "subject": "feat: 新增10座圣经与同时期世界文明帝国时代奇观建筑精灵并全量立体挂载上4K三维地球"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/world/sinai_tabernacle.webp": {
+      "url": "/sprites/world/sinai_tabernacle.webp",
+      "usedBy": [
+        "hero:sinai_tabernacle",
+        "card:sinai_wilderness_tabernacle"
+      ],
+      "lastChange": {
+        "commit": "c96b9494",
+        "date": "2026-12-02",
+        "subject": "feat: 新增10座圣经与同时期世界文明帝国时代奇观建筑精灵并全量立体挂载上4K三维地球"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    },
+    "/sprites/world/solomon_temple.webp": {
+      "url": "/sprites/world/solomon_temple.webp",
+      "usedBy": [
+        "card:solomon_temple_complex"
+      ],
+      "lastChange": {
+        "commit": "c96b9494",
+        "date": "2026-12-02",
+        "subject": "feat: 新增10座圣经与同时期世界文明帝国时代奇观建筑精灵并全量立体挂载上4K三维地球"
+      },
+      "kind": "unrecorded",
+      "provenance": "source-unrecorded",
+      "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。",
+      "creditZh": "示意图 · 来源未记录"
+    }
+  }
+}

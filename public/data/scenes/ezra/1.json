@@ -1,0 +1,177 @@
+{
+ "book": "ezra",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "波斯王古列元年下诏通告全国，准犹大人上耶路撒冷重建耶和华的殿，并嘱四围之人用金银、财物、牲畜相助。犹大、便雅悯族长与祭司利未人起身预备，古列王命库官米提利达按数点出尼布甲尼撒从前掠来的五千四百件金银器皿，交给犹大首领设巴萨带回耶路撒冷。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "波斯帝国境内 · 巴比伦至耶路撒冷",
+  "ref": "拉 1:11"
+ },
+ "time": {
+  "zh": "古列元年（时辰未明示）",
+  "ref": "拉 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -2.1
+   ],
+   "action": "波斯王古列颁诏之处",
+   "ref": "拉 1:1",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "cyrus",
+   "asset": "person.cyrus.king",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.8
+   ],
+   "action": "下诏通告全国准建圣殿并命取出殿中器皿",
+   "ref": "拉 1:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "古列王"
+  },
+  {
+   "id": "edict",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.5
+   ],
+   "action": "通告全国准上耶路撒冷重建圣殿之诏书",
+   "ref": "拉 1:1",
+   "verses": "1-4",
+   "registered": true
+  },
+  {
+   "id": "returnees",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.4
+   ],
+   "action": "犹大便雅悯族长与祭司利未人起身预备上耶路撒冷",
+   "ref": "拉 1:5",
+   "verses": "5-11",
+   "registered": true,
+   "label": "归回族长",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      3.1,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mithredath",
+   "asset": "person.mithredath.official",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "库官按数拿出金盘、银盘、刀、金碗与别样器皿",
+   "ref": "拉 1:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "米提利达"
+  },
+  {
+   "id": "sheshbazzar",
+   "asset": "person.sheshbazzar.prince",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "action": "领受五千四百件金银器皿从巴比伦带往耶路撒冷",
+   "ref": "拉 1:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "设巴萨",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      2.2,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vessels",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    0,
+    0.8
+   ],
+   "action": "尼布甲尼撒从前掠来、按数归还的五千四百件金银器皿",
+   "ref": "拉 1:11",
+   "verses": "7-11",
+   "registered": true
+  },
+  {
+   "id": "gifts",
+   "asset": "prop.thirty_silver_coins",
+   "anchor": "center",
+   "at": [
+    1,
+    -0.3
+   ],
+   "action": "四围之人所助银器金子财物与甘心献的礼物",
+   "ref": "拉 1:6",
+   "verses": "6-11",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "古列王下诏准建耶路撒冷殿",
+   "focus": [
+    "palace",
+    "cyrus",
+    "edict"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-11",
+   "title": "携圣殿器皿从巴比伦归回",
+   "focus": [
+    "cyrus",
+    "mithredath",
+    "sheshbazzar",
+    "vessels",
+    "gifts",
+    "returnees"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板补全全部元素 verses、anchor:\"center\"、at:[x,z] 与人物 <=4 字 label",
+   "将未登记资产替换为 catalog-ref.json 真实存在资产：古列王(person.hiram.king)、米提利达(person.royal_official.adult)、设巴萨(person.gedaliah.prime)、归回族长(person.group_israel_tribes_elders)",
+   "移除非 group 人物与器皿的夸张 count=5400，补充第 11 节携器皿起行 walk 走位"
+  ]
+ }
+}

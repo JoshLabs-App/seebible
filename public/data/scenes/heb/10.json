@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 10,
+  "status": "reviewed",
+  "description": "指出律法献祭仅是影儿不能除罪；基督照神旨意一次献上身体为永远赎罪祭，坐神右边，罪既得赦便不再为罪献祭。凭耶稣血开又新又活之路入至圣所，勉励不可停止聚会而当相爱行善；警防故意犯罪之罚，追念昔日苦难忍耐行完神旨意。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 10:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 10:1",
+      "verses": "1-39",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "基督一次献上身体成圣",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "19-39",
+      "title": "坦然入至圣所并忍耐盼望",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "book": "hos",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "呼召百姓归向耶和华，相信他撕裂必医治、第三天必使他们兴起存活，竭力追求认识神，他出现必如晨光、临到必像甘雨春雨。；神叹以法莲与犹大的良善如早晨云雾速散，宣告喜爱良善不喜爱祭祀、喜爱认识神胜于燔祭，斥祭司结党在示剑路上杀戮行邪恶。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 6:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 6:1",
+   "verses": "1-11",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 6:1",
+   "verses": "1-11",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "劝归向神必蒙医治如春雨",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-11",
+   "title": "重良善胜祭祀叹民背约",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

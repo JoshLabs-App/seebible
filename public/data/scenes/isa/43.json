@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 43,
+ "status": "reviewed",
+ "description": "安慰雅各以色列勿惧因神亲名救赎，过水不漫、行火不烧，以埃及古实作赎价从四方招回众子女；立以色列作见证证神以外再无救主与真神。；宣告已打发人往巴比伦使迦勒底人乘船逃遁；勉勿念古时沧海开道，看神必行新事在沙漠开江河供选民喝；责百姓不求告反累神却仍涂抹其罪。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 43:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 43:1",
+   "verses": "1-28",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 43:1",
+   "verses": "1-28",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "救雅各过水火作真神见证",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-28",
+   "title": "巴比伦逃窜与沙漠开新路",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

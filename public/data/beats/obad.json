@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "bookId": "obad",
+ "people": {
+  "obadiah": {
+   "zh": "俄巴底亚",
+   "figureId": "obadiah"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "论以东狂傲居高处必被拉下",
+    "event": "俄巴底亚得默示论以东，闻使者往列国召战；指责以东狂傲居山穴高处自恃，必被神拉下、隐密处被搜出、盟友欺骗陷害、提幔勇士被杀戮剪除。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大（论以东）",
+    "placeRef": "俄 1:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "obadiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "经文未记俄巴底亚领受默示的确切地点，依犹大先知传统取耶路撒冷作安静背景示意。"
+   },
+   {
+    "from": 10,
+    "to": 16,
+    "title": "斥以东趁雅各遭难旁观抢掠",
+    "event": "斥责以东在外人掳掠雅各、进入耶路撒冷城门拈阄之日袖手旁观且在岔路口拦截交付逃脱者；宣告耶和华降罚之日临近，报应必照其所行归到头上。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大（论以东）",
+    "placeRef": "俄 1:11",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "obadiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "经文未记俄巴底亚领受默示的确切地点，依犹大先知传统取耶路撒冷作安静背景示意。"
+   },
+   {
+    "from": 17,
+    "to": 21,
+    "title": "锡安必有逃脱者国度归耶和华",
+    "event": "预言锡安山必有逃脱之人且必成圣，雅各家如大火吞灭以扫家如碎秸，南地高原与被掳众人必得回全境，拯救者上锡安山审判以扫山，国度归耶和华。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大（望锡安）",
+    "placeRef": "俄 1:17",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "obadiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "经文未记俄巴底亚领受默示的确切地点，依犹大先知传统取耶路撒冷作安静背景示意。"
+   }
+  ]
+ }
+}

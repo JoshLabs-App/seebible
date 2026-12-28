@@ -1,0 +1,145 @@
+{
+ "book": "num",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "玛拿西支派西罗非哈的五个女儿玛拉、挪阿、曷拉、密迦、得撒来到会幕门口，在摩西、以利亚撒、众首领与全会众前求分父亲产业，耶和华裁定她们说得有理并立女子承业定例。神又预告摩西登亚巴琳山望地后归主，摩西遵命领约书亚站在以利亚撒和全会众前按手嘱咐。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原会幕前",
+  "ref": "民 27:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 27:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-23",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.4
+   ],
+   "action": "摩押平原会幕门口",
+   "ref": "民 27:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-23",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1,
+    0.2
+   ],
+   "action": "将五女案件呈到神前，后按手嘱咐约书亚",
+   "ref": "民 27:5",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-23",
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "at": [
+    0.3,
+    0.2
+   ],
+   "action": "祭司以利亚撒同坐会幕门口并凭乌陵为约书亚求问",
+   "ref": "民 27:2",
+   "label": "以利亚撒",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-11",
+   "id": "daughters",
+   "asset": "person.group_zelophehad_daughters",
+   "at": [
+    1.8,
+    0.7
+   ],
+   "action": "西罗非哈五个女儿前来会幕门口求分父亲产业",
+   "ref": "民 27:1",
+   "label": "五位女儿",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      1.2,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-23",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    1.6,
+    0.7
+   ],
+   "action": "被摩西领到以利亚撒与全会众前接受按手嘱咐",
+   "ref": "民 27:22",
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      -0.3,
+      0.6
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-23",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2.1
+   ],
+   "action": "众首领与全会众见证女子承业裁定与按立约书亚",
+   "ref": "民 27:2",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "西罗非哈五女会幕前求产业",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "eleazar",
+    "daughters",
+    "congregation"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-23",
+   "title": "按手在约书亚头上立为领袖",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "eleazar",
+    "joshua",
+    "congregation"
+   ]
+  }
+ ]
+}

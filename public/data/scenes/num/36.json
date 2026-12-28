@@ -1,0 +1,95 @@
+{
+ "book": "num",
+ "chapter": 36,
+ "status": "reviewed",
+ "description": "玛拿西支派基列子孙的诸族长来到摩西和以色列众首领前，忧虑西罗非哈女儿若嫁外支派将使祖业转归他族；摩西照耶和华话定规承受产业的女子须嫁本支派同族，五女遂照命嫁给叔伯的儿子。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "民 36:13"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 36:13",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    -1.6
+   ],
+   "action": "摩押平原营地",
+   "ref": "民 36:13",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "照耶和华的话颁布女子承业嫁本支派条例",
+   "ref": "民 36:5",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "gilead_chiefs",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "action": "玛拿西支派基列诸族长前来陈情",
+   "ref": "民 36:1",
+   "label": "基列族长",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-12",
+   "id": "daughters",
+   "asset": "person.group_zelophehad_daughters",
+   "at": [
+    0.4,
+    1.8
+   ],
+   "action": "西罗非哈五个女儿照耶和华所吩咐嫁给本宗族",
+   "ref": "民 36:10",
+   "label": "五位女儿",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "基列族长陈情与嫁本支派定例",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "gilead_chiefs"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-13",
+   "title": "西罗非哈五女遵命归本宗族",
+   "focus": [
+    "moses",
+    "daughters",
+    "gilead_chiefs"
+   ]
+  }
+ ]
+}

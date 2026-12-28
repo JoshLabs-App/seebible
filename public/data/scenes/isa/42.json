@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 42,
+ "status": "reviewed",
+ "description": "介绍神所喜悦的仆人，不喧嚷、不折压伤芦苇、不熄将残灯火，凭真实将公理传外邦、开瞎眼救被囚者作中保，宣告新事未发以先说明。；呼召海岛旷野基达西拉向神唱新歌，主必如勇士喊叫引瞎子行光明直道；转而叹惜仆人以色列虽看见多事却耳聋眼瞎违背训诲，致遭抢掳火烧。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 42:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 42:1",
+   "verses": "1-25",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 42:1",
+   "verses": "1-25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "耶和华仆人柔和传公理作外邦光",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-25",
+   "title": "地极唱新歌与责民耳聋眼瞎",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

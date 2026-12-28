@@ -1,0 +1,174 @@
+{
+ "book": "exo",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "以色列人安营比哈希录前海边，法老领六百特选战车与全军追赶。云柱转到营后隔开两军，摩西向海伸杖，神用大东风使海退去成干地、水在左右作墙垣，以色列人下海走干地；埃及车兵追入车轮脱落混乱，天亮时摩西再伸杖海水回流淹没埃及全军。",
+ "place": {
+  "id": "ex_red_sea",
+  "zh": "比哈希录海边 · 芦苇海",
+  "ref": "出 14:2"
+ },
+ "time": {
+  "zh": "终夜东风退海至天一亮海水复原",
+  "ref": "出 14:27",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "21-27",
+   "id": "water_walls",
+   "asset": "prop.red_sea_water_walls",
+   "at": [
+    2.4,
+    -1.2
+   ],
+   "action": "东风使海分开、水在左右作墙垣成干地",
+   "ref": "出 14:22",
+   "scale": 1.4,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "19-24",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    -0.8,
+    -1.5
+   ],
+   "action": "转到营后隔开埃及与以色列两军的云柱",
+   "ref": "出 14:19",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "moses",
+   "asset": "person.moses_elder_red_sea_staff",
+   "at": [
+    0.4,
+    -0.1
+   ],
+   "action": "劝民不要惧怕，向海伸杖分海并再伸杖使水回流",
+   "ref": "出 14:21",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      1.2,
+      -0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    -0.3,
+    1.4
+   ],
+   "action": "以色列人下海走干地平安过海",
+   "ref": "出 14:22",
+   "label": "以色列众",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      2.4,
+      0.8
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "5-28",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_exodus.prime",
+   "at": [
+    -3.2,
+    0.4
+   ],
+   "action": "率全军追赶至海边的法老",
+   "ref": "出 14:8",
+   "label": "法老",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      -1.4,
+      0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-28",
+   "id": "chariots",
+   "asset": "prop.egypt_chariot",
+   "at": [
+    -2.4,
+    1.3
+   ],
+   "count": 2,
+   "spread": 0.7,
+   "action": "法老追赶的战车（经文六百辆特选车及埃及一切车辆）",
+   "ref": "出 14:7",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      -0.6,
+      1.1
+     ]
+    }
+   ],
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "安营海边与法老战车追至",
+   "focus": [
+    "moses",
+    "israelites",
+    "pharaoh",
+    "chariots"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-25",
+   "title": "云柱隔营与举杖分海走干地",
+   "focus": [
+    "pillar_cloud",
+    "water_walls",
+    "moses",
+    "israelites",
+    "chariots"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "26-31",
+   "title": "天亮海水回流淹没追兵",
+   "focus": [
+    "water_walls",
+    "moses",
+    "israelites"
+   ]
+  }
+ ]
+}

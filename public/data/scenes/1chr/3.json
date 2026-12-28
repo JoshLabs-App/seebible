@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "本章是家谱：大卫在希伯仑与耶路撒冷所生的众子，所罗门以后犹大诸王的世系，以及被掳后大卫王室的后裔。按非叙事章处理，不摆人物小人，落在耶路撒冷（3:4 记大卫在耶路撒冷作王三十三年）示意。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "希伯仑与耶路撒冷",
+  "ref": "代上 3:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "大卫王室谱系名录",
+   "ref": "代上 3:3:4",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "大卫诸子与犹大王室后裔",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

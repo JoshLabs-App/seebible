@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 21,
+  "status": "reviewed",
+  "description": "宣告王的心在耶和华手中如陇沟水随意流转，行仁义公平比献祭更蒙悦纳；劝人远离争吵（宁居房顶角上或旷野），勤筹划而莫贪婪，指出马虽为打仗之日预备，得胜乃在乎耶和华。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 21:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 21:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-31",
+      "title": "王心在神手如水与公义胜祭",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "book": "ps",
+  "chapter": 49,
+  "status": "reviewed",
+  "description": "可拉后裔呼召世上无论上流下流、富足贫穷都来侧耳听智慧言，并用琴解谜语；指出倚仗钱财者无法用赎价赎弟兄免死，连家室住宅也不能随他下阴间，反如同羊群派定下阴间、死亡作牧者；唯独神必救赎祈祷者的灵魂脱离阴间权柄。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 49:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 49:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 49:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "可拉后裔"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及在琴上解开谜语",
+      "ref": "诗 49:4",
+      "verses": "4-20",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "劝世人勿倚仗财富当醒悟",
+      "focus": [
+        "korah_sons",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "49:14「早晨」属末世喻象改回未明示，琴动作改贴合49:4「解谜语」"
+    ]
+  }
+}

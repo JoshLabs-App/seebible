@@ -1,0 +1,50 @@
+{
+ "book": "hab",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "先知哈巴谷用流离歌祷告，祈求神在怒中以怜悯为念，颂赞神荣光威严拯救他的百姓与受膏者，并宣告虽全地绝收仍要因救他的神欢欣喜乐。（非叙事赞美诗祷告，不把果木母鹿诗歌比喻画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "哈 3:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "哈 3:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "habakkuk",
+   "asset": "person.habakkuk.prime",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.2
+   ],
+   "action": "先知哈巴谷作流离歌向神祷告颂赞",
+   "ref": "哈 3:1",
+   "verses": "1-19",
+   "registered": true,
+   "label": "哈巴谷"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "流离歌颂赞神荣光拯救百姓",
+   "focus": [
+    "habakkuk"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-19",
+   "title": "虽全地绝收仍因救主欢欣",
+   "focus": [
+    "habakkuk"
+   ]
+  }
+ ]
+}

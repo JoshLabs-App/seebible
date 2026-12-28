@@ -1,0 +1,47 @@
+name: 合并后上线
+
+# 已停用（2026-12-19，D-552，JOSHUA「这个关掉，以后都本机上传可以」）。
+# 原因：12-17 起 GitHub 因账户付款 / 消费上限问题不再启动任何 Actions 任务，每次合并都记一条失败。
+# 停用方式：GitHub 上把这个工作流设为 disabled（gh workflow disable），文件和历史记录都留着。
+# 现在怎么上线：本机快进 cloud-release，步骤见 docs/CLOUD-DEPLOY.md 开头「本机上线标准步骤」。
+# 恢复：先在 GitHub 账户里解决付款问题，再跑 `gh workflow enable release.yml -R JoshLabs-App/seebible`，
+#       然后把这段说明和文档里的 D-552 说明改回去。文件本身不用改就能用。
+
+# PR 合并进 main 后，把 cloud-release 快进到 main；Cloudflare Workers Builds 看到它更新，就自己跑检查、构建、发布。
+# （JOSHUA 2026-12-13「接着配这 4 个」：合并 PR 就自动发布）
+#
+# - 这里不构建、不发布，也不放 Cloudflare 令牌：钥匙不出 Cloudflare，GitHub 免费分钟每次只用几秒。
+# - 只认「合并 PR」，直接推 main 不触发；要发直接推的改动，在 Actions 里点 Run workflow。
+# - 只快进、不强推。检查不过时 Cloudflare 不发布，线上保持原样。
+# - 回滚：Cloudflare 后台这个 Worker 的 Deployments 里点 Rollback，再在 main 上修正。
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cloud-release
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    name: cloud-release 快进到 main
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 快进发布分支
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          sha=$(gh api "repos/$REPO/git/ref/heads/main" --jq .object.sha)
+          gh api -X PATCH "repos/$REPO/git/refs/heads/cloud-release" -f sha="$sha" -F force=false --jq .object.sha
+          echo "cloud-release → \`${sha:0:9}\`，Cloudflare 开始构建" >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,455 @@
+{
+  "book": "2kgs",
+  "chapter": 10,
+  "status": "reviewed",
+  "description": "亚哈有七十个儿子在撒玛利亚，耶户写信给撒玛利亚的首领、长老和教养众子的人，叫他们选一个儿子立为王并为主人家争战，他们甚惧怕，表示顺从；耶户再写信叫他们将王众子的首级明日带到耶斯列。他们杀了七十个王子，把首级装在筐里送去，耶户吩咐在城门口堆作两堆，次日对众民说这些人是谁杀的。耶户杀尽亚哈家在耶斯列所剩的人，往撒玛利亚去，在路上牧人剪羊毛之处遇见犹大王亚哈谢的弟兄四十二人，把他们杀在坑边；又遇见利甲的儿子约拿达，拉他上车同往撒玛利亚，杀尽亚哈家剩下的人。耶户用诡计招聚拜巴力的人进巴力庙，约拿达同在，他先安排八十人在庙外，献完燔祭后吩咐护卫兵和军长进去杀尽，又拿出巴力的柱像烧了，拆毁巴力庙作厕所；只是不离开耶罗波安的罪。耶户在撒玛利亚作王二十八年，死后葬在撒玛利亚，儿子约哈斯接续作王。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "撒玛利亚 · 耶斯列",
+    "ref": "王下 10:1"
+  },
+  "time": {
+    "zh": "耶户作王初年至二十八年（分幕相隔）",
+    "ref": "王下 10:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "sam_palace",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.5
+      ],
+      "action": "亚哈的七十个儿子住在撒玛利亚",
+      "ref": "王下 10:1",
+      "verses": "1-6",
+      "registered": true
+    },
+    {
+      "id": "sons",
+      "asset": "person.child.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.2
+      ],
+      "action": "亚哈的众子（小群示意）",
+      "ref": "王下 10:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "王众子",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "elders",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.2
+      ],
+      "action": "撒玛利亚的首领、长老，惧怕后表示归顺",
+      "ref": "王下 10:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "长老",
+      "count": 4,
+      "spread": 0.6
+    },
+    {
+      "id": "tutors",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "教养亚哈众子的人",
+      "ref": "王下 10:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "教养人",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "letter",
+      "asset": "prop.sealed_scroll",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.1
+      ],
+      "action": "耶户写给撒玛利亚的信",
+      "ref": "王下 10:1",
+      "verses": "1-6",
+      "registered": true
+    },
+    {
+      "id": "gate1",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.4
+      ],
+      "action": "耶斯列城门口，首级在这里堆作两堆",
+      "ref": "王下 10:8",
+      "verses": "8-10",
+      "registered": true
+    },
+    {
+      "id": "messenger",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "来告诉耶户首级送来了的使者",
+      "ref": "王下 10:7",
+      "verses": "7-8",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "jehu1",
+      "asset": "person.jehu.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.1
+      ],
+      "action": "吩咐在城门口堆首级，次日站着对众民说话",
+      "ref": "王下 10:8",
+      "verses": "8-11",
+      "registered": true,
+      "label": "耶户"
+    },
+    {
+      "id": "people",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.4
+      ],
+      "action": "听耶户说话的众民",
+      "ref": "王下 10:9",
+      "verses": "9-10",
+      "registered": true,
+      "label": "众民",
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "jehu_chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.3
+      ],
+      "action": "耶户的车，拉约拿达上车",
+      "ref": "王下 10:15",
+      "verses": "12-17",
+      "registered": true
+    },
+    {
+      "id": "jehu2",
+      "asset": "person.jehu.king",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.2
+      ],
+      "action": "起身往撒玛利亚去，吩咐活捉亚哈谢的弟兄",
+      "ref": "王下 10:12",
+      "verses": "12-17",
+      "registered": true,
+      "label": "耶户"
+    },
+    {
+      "id": "brothers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.3
+      ],
+      "action": "亚哈谢的弟兄，要下去问王和太后的众子安（小群示意）",
+      "ref": "王下 10:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "犹大宗室",
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "guards",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.3
+      ],
+      "action": "耶户的跟从的人，活捉他们（小群示意）",
+      "ref": "王下 10:14",
+      "verses": "14",
+      "registered": true,
+      "label": "随从",
+      "count": 6,
+      "spread": 0.6
+    },
+    {
+      "id": "pit",
+      "asset": "prop.pit_dry",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -0.9
+      ],
+      "action": "剪羊毛之处的坑边",
+      "ref": "王下 10:14",
+      "verses": "14",
+      "registered": true
+    },
+    {
+      "id": "jehonadab",
+      "asset": "person.jehonadab.prime",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.4
+      ],
+      "action": "利甲的儿子，迎接耶户，被拉上车",
+      "ref": "王下 10:15",
+      "verses": "15-16",
+      "registered": true,
+      "label": "约拿达"
+    },
+    {
+      "id": "temple_baal",
+      "asset": "building.temple_baal",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -1.5
+      ],
+      "action": "撒玛利亚的巴力庙，从前边直到后边都满了人",
+      "ref": "王下 10:21",
+      "verses": "21-27",
+      "registered": true
+    },
+    {
+      "id": "baalites",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.2
+      ],
+      "action": "拜巴力的人，进了巴力庙（小群示意）",
+      "ref": "王下 10:21",
+      "verses": "21-25",
+      "registered": true,
+      "label": "拜巴力者",
+      "count": 25,
+      "spread": 0.9
+    },
+    {
+      "id": "jehu3",
+      "asset": "person.jehu.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.2
+      ],
+      "action": "用诡计招聚拜巴力的人，献祭后命人杀尽",
+      "ref": "王下 10:18",
+      "verses": "18-28",
+      "registered": true,
+      "label": "耶户"
+    },
+    {
+      "id": "jehonadab2",
+      "asset": "person.jehonadab.prime",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "同耶户进巴力庙，察看不可有耶和华的仆人",
+      "ref": "王下 10:23",
+      "verses": "23-24",
+      "registered": true,
+      "label": "约拿达"
+    },
+    {
+      "id": "altar",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -0.7
+      ],
+      "action": "耶户献平安祭和燔祭",
+      "ref": "王下 10:24",
+      "verses": "24",
+      "registered": true
+    },
+    {
+      "id": "outside",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.1,
+        0.4
+      ],
+      "action": "耶户先安排在庙外的八十人（小群示意）",
+      "ref": "王下 10:24",
+      "verses": "24",
+      "registered": true,
+      "label": "庙外兵",
+      "count": 15,
+      "spread": 0.8
+    },
+    {
+      "id": "royal_guard",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.0
+      ],
+      "action": "奉命进去杀人的护卫兵和军长（小群示意）",
+      "ref": "王下 10:25",
+      "verses": "25",
+      "registered": true,
+      "label": "护卫兵",
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "pillars",
+      "asset": "prop.salt_pillar",
+      "anchor": "center",
+      "at": [
+        -1.9,
+        -0.4
+      ],
+      "action": "巴力庙中被拿出来烧了的柱像",
+      "ref": "王下 10:26",
+      "verses": "26-27",
+      "registered": true,
+      "count": 2,
+      "spread": 0.6
+    },
+    {
+      "id": "torch",
+      "asset": "prop.torch_fire",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -0.1
+      ],
+      "action": "把柱像烧了",
+      "ref": "王下 10:26",
+      "verses": "26",
+      "registered": true
+    },
+    {
+      "id": "tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -1.2
+      ],
+      "action": "耶户葬在撒玛利亚",
+      "ref": "王下 10:35",
+      "verses": "35",
+      "registered": true
+    },
+    {
+      "id": "jehoahaz",
+      "asset": "person.jehoahaz_israel.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.2
+      ],
+      "action": "耶户的儿子，接续他作王",
+      "ref": "王下 10:35",
+      "verses": "35-36",
+      "registered": true,
+      "label": "约哈斯"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "耶户写信给撒玛利亚首领",
+      "focus": [
+        "sam_palace",
+        "sons",
+        "elders",
+        "tutors",
+        "letter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-11",
+      "title": "王众子被杀耶户在城门口说话",
+      "focus": [
+        "gate1",
+        "messenger",
+        "jehu1",
+        "people"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "12-17",
+      "title": "耶户在剪羊毛处杀亚哈谢弟兄",
+      "focus": [
+        "jehu_chariot",
+        "jehu2",
+        "brothers",
+        "guards",
+        "pit",
+        "jehonadab"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "18-28",
+      "title": "耶户用诡计灭了巴力崇拜",
+      "focus": [
+        "temple_baal",
+        "baalites",
+        "jehu3",
+        "jehonadab2",
+        "altar",
+        "outside",
+        "royal_guard",
+        "pillars",
+        "torch"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "29-36",
+      "title": "耶户的功过与逝世",
+      "focus": [
+        "tomb",
+        "jehoahaz"
+      ]
+    }
+  ]
+}

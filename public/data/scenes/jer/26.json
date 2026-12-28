@@ -1,0 +1,171 @@
+{
+ "book": "jer",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "约雅敬登基初年，耶利米在耶和华殿院中宣告若不听从这殿必如示罗，被祭司、先知和众民拿住在新门口受审；首领与长老引先知弥迦旧例护其免死，书又追记先知乌利亚逃埃及被杀，最终沙番的儿子亚希甘护卫耶利米脱离百姓的手。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "圣殿院内与新门口",
+  "ref": "耶 26:2"
+ },
+ "time": {
+  "zh": "约雅敬登基初年",
+  "ref": "耶 26:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "new_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "耶和华殿的新门口与院落",
+   "ref": "耶 26:10",
+   "verses": "1-24",
+   "registered": true
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "在殿院传话被拿受审，坦然宣告自己奉神差遣",
+   "ref": "耶 26:2",
+   "verses": "1-19",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "jeremiah_safe",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "得亚希甘保护脱离百姓之手的耶利米",
+   "ref": "耶 26:24",
+   "verses": "24-24",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "在新门口坐审并引弥迦旧例护耶利米的首领长老",
+   "ref": "耶 26:10",
+   "verses": "10-19",
+   "registered": true,
+   "label": "首领长老"
+  },
+  {
+   "id": "priests_accuse",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.5
+   ],
+   "action": "拿住耶利米控其该死的祭司与先知",
+   "ref": "耶 26:8",
+   "verses": "7-16",
+   "registered": true,
+   "label": "祭司先知"
+  },
+  {
+   "id": "jehoiakim",
+   "asset": "person.jehoiakim.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.0
+   ],
+   "action": "追记：约雅敬王派人从埃及捉回乌利亚杀戮",
+   "ref": "耶 26:21",
+   "verses": "20-23",
+   "registered": true,
+   "label": "约雅敬"
+  },
+  {
+   "id": "uriah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "追记：基列耶琳先知乌利亚说预言逃埃及被杀",
+   "ref": "耶 26:20",
+   "verses": "20-23",
+   "registered": true,
+   "label": "乌利亚"
+  },
+  {
+   "id": "ahikam",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    0.7,
+    0.2
+   ],
+   "action": "沙番的儿子亚希甘保护耶利米不交在百姓手中",
+   "ref": "耶 26:24",
+   "verses": "24-24",
+   "registered": true,
+   "label": "亚希甘"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "殿院传言如示罗被拿受审",
+   "focus": [
+    "new_gate",
+    "jeremiah",
+    "elders",
+    "priests_accuse"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-19",
+   "title": "首领长老引弥迦旧例护免死",
+   "focus": [
+    "new_gate",
+    "jeremiah",
+    "elders"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-23",
+   "title": "追记乌利亚逃埃及被捉杀戮",
+   "focus": [
+    "jehoiakim",
+    "uriah"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "24-24",
+   "title": "亚希甘护卫耶利米脱离民手",
+   "focus": [
+    "new_gate",
+    "jeremiah_safe",
+    "ahikam"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+  "book": "gen",
+  "chapter": 26,
+  "status": "reviewed",
+  "description": "在亚伯拉罕的日子之后，那地又有饥荒，以撒就往基拉耳去，到非利士王亚比米勒那里；耶和华向他显现，叫他不要下埃及去。以撒说利百加是他的妹子，亚比米勒从窗户里往外观看，见以撒和利百加戏玩，便召了以撒来责备，又晓谕众民不可沾惹这二人。以撒在那地耕种，那一年有百倍的收成，羊群牛群和仆人也多，非利士人就嫉妒他；亚比米勒请他离开，他就在基拉耳谷支搭帐棚，重新挖父亲所挖的井，为埃色、西提拿两口井相争，到利河伯才不争竞。以撒上别是巴去，当夜耶和华向他显现，他就筑了一座坛，求告耶和华的名，并且支搭帐棚；亚比米勒同他朋友亚户撒和军长非各从基拉耳来，与他起誓立约，以撒为他们设摆筵席，次日清早打发他们走，那一天以撒的仆人挖井得了水，他就给那井起名叫示巴。以扫四十岁娶了两个赫人的女子，常使以撒和利百加心里愁烦。",
+  "place": {
+    "id": "gen_gerar",
+    "zh": "基拉耳 · 别是巴",
+    "ref": "创 26:1,23"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 26:12",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "isaac",
+      "asset": "person.isaac.adult",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "住在基拉耳，称利百加为妹子，耕种、挖井，后上别是巴筑坛、设筵立约",
+      "ref": "创 26:6",
+      "label": "以撒",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-11",
+      "id": "rebekah",
+      "asset": "person.rebekah.young",
+      "at": [
+        0.7,
+        0.6
+      ],
+      "action": "以撒的妻，被称为妹子，与以撒戏玩",
+      "ref": "创 26:8",
+      "label": "利百加",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-16",
+      "id": "abimelech",
+      "asset": "person.abimelech_gerar.king",
+      "at": [
+        2.4,
+        0.4
+      ],
+      "action": "非利士王，从窗户观看，召以撒来责备，后请他离开",
+      "ref": "创 26:1",
+      "label": "亚比米勒",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-11",
+      "id": "palace",
+      "asset": "building.palace.gerarian",
+      "at": [
+        3.4,
+        -0.9
+      ],
+      "action": "亚比米勒观看的窗户所在的王宫",
+      "ref": "创 26:8",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-13",
+      "id": "plow",
+      "asset": "prop.plow_sickle",
+      "at": [
+        -2.2,
+        -0.4
+      ],
+      "action": "以撒在那地耕种",
+      "ref": "创 26:12",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-22",
+      "id": "flock",
+      "asset": "fauna.sheep",
+      "at": [
+        -3.2,
+        0.8
+      ],
+      "action": "以撒的羊群",
+      "ref": "创 26:14",
+      "count": 4,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-22",
+      "id": "herd",
+      "asset": "fauna.plow_oxen_pair",
+      "at": [
+        -2.8,
+        0.1
+      ],
+      "action": "以撒的牛群",
+      "ref": "创 26:14",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-22",
+      "id": "tent_gerar",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        -1.9,
+        -0.9
+      ],
+      "action": "以撒在基拉耳谷支搭的帐棚",
+      "ref": "创 26:17",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "19-22",
+      "id": "well_gerar",
+      "asset": "prop.well_stone",
+      "at": [
+        1.2,
+        -0.8
+      ],
+      "action": "仆人在谷中挖的井，后称埃色、西提拿、利河伯",
+      "ref": "创 26:19",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "26-31",
+      "id": "abimelech_b",
+      "asset": "person.abimelech_gerar.king",
+      "at": [
+        2.2,
+        0.5
+      ],
+      "action": "与朋友、军长从基拉耳来见以撒，起誓立约",
+      "ref": "创 26:26",
+      "label": "亚比米勒",
+      "enterFrom": "abimelech",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "26-31",
+      "id": "ahuzzath",
+      "asset": "person.visitor.placeholder",
+      "at": [
+        1.0,
+        1.2
+      ],
+      "action": "亚比米勒的朋友",
+      "ref": "创 26:26",
+      "label": "亚户撒",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "26-31",
+      "id": "phicol",
+      "asset": "person.warrior.placeholder",
+      "at": [
+        3.3,
+        1.0
+      ],
+      "action": "亚比米勒的军长",
+      "ref": "创 26:26",
+      "label": "非各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "25-33",
+      "id": "altar",
+      "asset": "building.altar_stone",
+      "at": [
+        0.2,
+        -0.9
+      ],
+      "action": "以撒筑的坛",
+      "ref": "创 26:25",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "25-33",
+      "id": "tent_bsheba",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        -2.0,
+        -0.9
+      ],
+      "action": "以撒在别是巴支搭的帐棚",
+      "ref": "创 26:25",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "25-33",
+      "id": "well_bsheba",
+      "asset": "prop.well_stone",
+      "at": [
+        1.4,
+        -0.8
+      ],
+      "action": "以撒的仆人在别是巴挖的井，起名示巴",
+      "ref": "创 26:25",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "30-31",
+      "id": "feast",
+      "asset": "prop.dining_table",
+      "at": [
+        -0.2,
+        1.2
+      ],
+      "action": "以撒为他们设摆的筵席",
+      "ref": "创 26:30",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "34-35",
+      "id": "esau",
+      "asset": "person.esau.adult",
+      "at": [
+        0,
+        0.5
+      ],
+      "action": "四十岁娶了赫人的女子为妻",
+      "ref": "创 26:34",
+      "label": "以扫",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "以撒在基拉耳，亚比米勒从窗观看",
+      "focus": [
+        "isaac",
+        "rebekah",
+        "abimelech",
+        "palace"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-22",
+      "title": "百倍收成与争井，利河伯",
+      "focus": [
+        "isaac",
+        "flock",
+        "herd",
+        "tent_gerar",
+        "well_gerar"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "23-33",
+      "title": "别是巴筑坛立约",
+      "focus": [
+        "isaac",
+        "altar",
+        "abimelech_b",
+        "ahuzzath",
+        "phicol",
+        "well_bsheba",
+        "feast"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "34-35",
+      "title": "以扫娶赫人女子",
+      "focus": [
+        "esau"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "大卫逃避儿子押沙龙之时，面对加增围攻的敌人和议论，仍称耶和华为四围的盾牌与荣耀，从圣山听他呼求；他在躺卧醒起间蒙神保佑，不惧成万围攻的百姓，祈求耶和华救护并赐福百姓。",
+  "place": {
+    "id": "ke_mahanaim",
+    "zh": "逃避押沙龙途中（约旦河东一带）",
+    "ref": "诗 3:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 3:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "逃避押沙龙时的祈祷",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "分幕标题去掉原文未明载的「晨」字"
+    ]
+  }
+}

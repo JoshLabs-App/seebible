@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "seebible-dev", "runtimeExecutable": "npx", "runtimeArgs": ["vite", "--port", "5193", "--strictPort"], "port": 5193 }
+  ]
+}

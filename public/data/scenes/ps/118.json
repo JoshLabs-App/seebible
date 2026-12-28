@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 118,
+  "status": "reviewed",
+  "description": "诗人邀以色列、亚伦家与敬畏者同声称谢主慈爱永存，述说急难呼求蒙安置宽阔之地、义人帐棚中有欢呼拯救声音；请求敞开义门进入称谢，颂赞匠人所弃的石头成为房角头块石头，理当牵祭牲到坛角献祭。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 118:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 118:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 118:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-29",
+      "title": "进入义门称谢房角石的得胜赞歌",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

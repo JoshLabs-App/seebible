@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 48,
+  "status": "reviewed",
+  "description": "可拉后裔歌颂耶和华在圣山圣城为大，锡安山大君王的城在北面居高华美；众王会合见城竟惊奇丧胆逃跑，又如神用东风打破他施的船只；会众在殿中想念神慈爱，呼唤围绕锡安数点城楼、细看外郭、察看宫殿，传说到后代直到死时。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 48:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 48:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 48:1",
+      "verses": "1-14",
+      "registered": true,
+      "label": "可拉后裔"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "围绕锡安圣城数点城楼坚固",
+      "focus": [
+        "korah_sons"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

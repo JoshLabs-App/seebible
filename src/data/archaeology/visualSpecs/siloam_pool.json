@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0",
+  "id": "siloam_pool",
+  "nameZh": "西罗亚池",
+  "cityId": "jerusalem",
+  "cardId": "pool_of_siloam",
+  "era": "herod",
+  "decisionRef": "D-387",
+  "notes": "3D 西罗亚池的唯一标准（四步法第二批之后，D-377 顺序第四处）。形制按时代分两种：希西家时代以后水道（王下 20:20，前 701 年前后）才把基训泉水引到池口，所罗门时代没有西罗亚池；希西家 / 尼希米时代是水道出口的小凿岩池（outlet_pool），希律时代是 2004 年发掘出的第二圣殿期大石阶池（stepped_pool）。古籍没写的级高、级深、平台宽按参考照片 pool_of_siloam-1 估定，已在构件里标「估」。两个旁池（希西家的两墙之间聚水池、尼希米的王池 / 下池）不在本标准内，仍用通用水池。",
+  "cubitM": 0.525,
+  "certainty": "考古确凿（大池与三段台阶）/ 级高级深为照片估值",
+  "variants": [
+    "outlet_pool",
+    "stepped_pool"
+  ],
+  "monumentVariants": {
+    "hez-siloam": "outlet_pool",
+    "neh-shelah": "outlet_pool",
+    "her-siloam": "stepped_pool"
+  },
+  "eras": {
+    "solomon": [],
+    "hezekiah": [
+      "hez-siloam"
+    ],
+    "nehemiah": [
+      "neh-shelah"
+    ],
+    "herod": [
+      "her-siloam"
+    ]
+  },
+  "tunnelFromEra": "hezekiah",
+  "components": [
+    {
+      "id": "pool_basin",
+      "zh": "水池本体",
+      "count": 1,
+      "variants": [
+        "outlet_pool",
+        "stepped_pool"
+      ],
+      "dimsM": {
+        "outlet_pool": [
+          20,
+          25,
+          4
+        ],
+        "stepped_pool": [
+          60,
+          70,
+          5
+        ]
+      },
+      "source": "希西家 / 尼希米：王下 20:20、赛 8:6、尼 3:15（王园旁的西拉池）；希律：Reich & Shukron 2004–2005 发掘，池边长约 60 米级、深约 5 米，规划 her-siloam 取 60×70×5"
+    },
+    {
+      "id": "rim_walls",
+      "zh": "池沿围石",
+      "countByVariant": {
+        "outlet_pool": 4,
+        "stepped_pool": 3
+      },
+      "variants": [
+        "outlet_pool",
+        "stepped_pool"
+      ],
+      "source": "凿岩小池四面围沿；大石阶池北面是台阶（阶梯街入口），其余西、东、南三面围沿；参考照片 pool_of_siloam-1"
+    },
+    {
+      "id": "stair_flights",
+      "zh": "台阶段数",
+      "count": 3,
+      "stepsPerFlight": 5,
+      "side": "north",
+      "variants": [
+        "stepped_pool"
+      ],
+      "stepRiseM": 0.3,
+      "stepTreadM": 0.5,
+      "source": "Reich & Shukron：三段台阶、每段五级，段间有平台；台阶在北面接朝圣阶梯街（约 9:7 往圣殿的路）；级高 0.3 米、级深 0.5 米按参考照片 pool_of_siloam-1 估"
+    },
+    {
+      "id": "landings",
+      "zh": "段间平台",
+      "count": 2,
+      "widthM": 2,
+      "variants": [
+        "stepped_pool"
+      ],
+      "source": "Reich & Shukron：台阶分段之间的宽平台；宽 2 米按参考照片估，平台算一级高差"
+    },
+    {
+      "id": "tunnel_mouth",
+      "zh": "希西家水道出口（供水口）",
+      "count": 1,
+      "widthM": 0.6,
+      "heightM": 2,
+      "variants": [
+        "outlet_pool",
+        "stepped_pool"
+      ],
+      "source": "王下 20:20、代下 32:30；西罗亚铭文（约前 701）；水道宽 0.6 米与规划 hez-tunnel 同值，入池位置发掘未全清，3D 置于北沿（凿岩池）与西沿近北端（大池）"
+    },
+    {
+      "id": "water_surface",
+      "zh": "水面",
+      "count": 1,
+      "variants": [
+        "outlet_pool",
+        "stepped_pool"
+      ],
+      "source": "赛 8:6「西罗亚缓流的水」；约 9:7、11 差遣瞎子去洗；3D 水面不画在台阶范围内"
+    }
+  ],
+  "colors": {
+    "limestone": {
+      "zh": "池沿与台阶石色（照片取色）",
+      "photos": [
+        "/museum-refs/jerusalem/pool_of_siloam-1.webp"
+      ],
+      "toleranceAb": 6,
+      "lab": [
+        69.2,
+        -1.2,
+        11.9
+      ],
+      "method": "每张照片 8 色聚类，取石头色簇（L 45–92、|a|<8、1<b<25）按面积加权，1 张取中位数",
+      "refSpec": "herod_temple",
+      "refKey": "limestone",
+      "note": "与圣殿 / 城墙同一张凿石贴图；本照片石色与圣殿石灰岩色相差在容差内，故不另造贴图，门禁核对两者色相差",
+      "lightingShiftAb": [
+        1.3,
+        9.1
+      ],
+      "lightingNote": "与 herod_temple 同一套地图暖色阳光偏移（D-370 实测）"
+    }
+  },
+  "referencePhotos": [
+    "/museum-refs/jerusalem/pool_of_siloam-1.webp"
+  ],
+  "cameras": [
+    {
+      "id": "pool_north_steps",
+      "zh": "大池北面三段台阶（约 9:7）",
+      "lat": 31.7704,
+      "lon": 35.2355,
+      "zoom": 18.6,
+      "pitch": 58,
+      "bearing": 160,
+      "book": "john",
+      "chapter": 9,
+      "cropRadiusM": 40
+    },
+    {
+      "id": "pool_overview",
+      "zh": "西罗亚池全景俯瞰（谷底最南端）",
+      "lat": 31.7699,
+      "lon": 35.2354,
+      "zoom": 17.9,
+      "pitch": 55,
+      "bearing": -30,
+      "book": "john",
+      "chapter": 9,
+      "cropRadiusM": 40
+    }
+  ]
+}

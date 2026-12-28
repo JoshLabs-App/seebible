@@ -1,0 +1,85 @@
+{
+ "book": "lev",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西、亚伦察验人身与衣物大麻风灾病的条例，定规由祭司察看隔离、定洁净或不洁净，患灾病者独居营外。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 13:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 13:1",
+   "verses": "1-59",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 13:1",
+   "verses": "1-59",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "同摩西领受祭司察验灾病之条例",
+   "ref": "利 13:1",
+   "verses": "1-59",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -0.4
+   ],
+   "action": "西奈旷野以色列营帐",
+   "ref": "利 13:46",
+   "verses": "1-59",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-59",
+   "title": "察验大麻风灾病的条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "camp_tent"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 19,
+  "status": "reviewed",
+  "description": "论行为纯正的贫穷人胜过愚妄富足人，有见识不轻易发怒；比喻王怒如狮子吼叫而恩典如甘露，房屋钱财由祖宗遗留而贤慧之妻乃神所赐，怜悯贫穷就是借给耶和华，趁有指望当管教儿子。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 19:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 19:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-29",
+      "title": "有见识不轻易怒与怜悯贫穷",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

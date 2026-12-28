@@ -1,0 +1,138 @@
+{
+ "book": "exo",
+ "chapter": 33,
+ "status": "reviewed",
+ "description": "百姓听见神责备便悲哀摘下妆饰。摩西支搭帐棚在营外远处称会幕，每逢摩西进入会幕，云柱就降下立在门前，耶和华与摩西面对面说话，帮手少年约书亚不离开会幕。摩西恳求神亲自同去并求显荣耀，神应许在磐石穴中以手遮掩显过恩慈荣耀。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈营外会幕与西奈山",
+  "ref": "出 33:7"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 33:7",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "7-11",
+   "id": "tent_meeting",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    0,
+    -2.1
+   ],
+   "action": "摩西支搭在营外远处的会幕帐棚",
+   "ref": "出 33:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "9-11",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.2
+   ],
+   "action": "降下立在会幕门前的云柱",
+   "ref": "出 33:9",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-23",
+   "id": "rock",
+   "asset": "prop.stone_heap",
+   "at": [
+    2.6,
+    -1
+   ],
+   "action": "神所指磐石与磐石穴",
+   "ref": "出 33:21",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-23",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "进营外会幕与神面对面说话，并求显荣耀",
+   "ref": "出 33:7",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -0.3,
+      -0.7
+     ]
+    },
+    {
+     "from": 18,
+     "at": [
+      1.6,
+      -0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-11",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    1.1,
+    -0.8
+   ],
+   "action": "摩西帮手少年约书亚不离开会幕",
+   "ref": "出 33:11",
+   "label": "约书亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-10",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    -1.4,
+    2
+   ],
+   "action": "百姓各在自己帐棚门口站立望着摩西并下拜",
+   "ref": "出 33:8",
+   "label": "众百姓",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "营外会幕云柱降下与约书亚守幕",
+   "focus": [
+    "tent_meeting",
+    "pillar_cloud",
+    "moses",
+    "joshua",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-23",
+   "title": "求神同去显荣耀与磐石穴应许",
+   "focus": [
+    "moses",
+    "rock"
+   ]
+  }
+ ]
+}

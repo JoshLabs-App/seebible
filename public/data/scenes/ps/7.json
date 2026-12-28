@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "大卫指着便雅悯人古实的话向耶和华唱流离歌，求神救他脱离追赶撕裂如狮子的仇敌；他自白无辜并仰望察验人心的公义审判者，论及神磨快刀、上弦弓并预备火箭审判不回头者，而恶人终掉在自己所挖的坑阱里，大卫则歌颂至高者的名。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 7:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 7:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "因古实之言呼求公义审判",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

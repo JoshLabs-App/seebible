@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "劝勉牢记慈爱诚实、专心仰赖耶和华不可倚靠己聪明，当以财物和初熟土产尊荣神使仓房充满、酒榨盈溢；颂赞智慧胜过金银珍珠，持守她者必得生命树，神赐福与义人的居所。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 3:1",
+      "verses": "1-35",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-35",
+      "title": "专心仰赖耶和华莫靠己聪明",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

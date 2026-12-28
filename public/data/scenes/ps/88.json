@@ -1,0 +1,61 @@
+{
+  "book": "ps",
+  "chapter": 88,
+  "status": "reviewed",
+  "description": "可拉后裔以斯拉人希幔自幼受苦几乎死亡，如同被丢在死人与坟墓里、陷于极深坑的黑暗波浪之中，良朋密友皆被隔绝在远处进入黑暗；他仍昼夜向拯救的神呼吁，早晨献上祷告。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 88:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 88:13",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        -1,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 88:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "可拉后裔"
+    },
+    {
+      "id": "heman",
+      "asset": "person.heman.psalmist",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "以斯拉人希幔在困苦中昼夜呼吁耶和华",
+      "ref": "诗 88:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "希幔"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "绝境深坑中昼夜呼吁的哀歌",
+      "focus": [
+        "korah_sons",
+        "heman"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

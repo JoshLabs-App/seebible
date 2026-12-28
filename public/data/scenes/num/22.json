@@ -1,0 +1,180 @@
+{
+ "book": "num",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "以色列人安营摩押平原，摩押王巴勒惧怕，两次差遣摩押与米甸使臣携卦金召巴兰来咒诅以色列。巴兰早晨备驴带二仆同行，途中驴三次偏离挤压并开口责问巴兰；巴兰眼明俯伏认罪后奉命只说神所传的话，遂往亚嫩河旁摩押边界与巴勒相迎。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原与摩押边境",
+  "ref": "民 22:1"
+ },
+ "time": {
+  "zh": "夜间得示与早晨起行",
+  "ref": "民 22:21",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-41",
+   "id": "balak",
+   "asset": "person.king_eglon.prime",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "摩押王巴勒差使召巴兰并往边界迎接（缺专属像，暂用摩押王像）",
+   "ref": "民 22:4",
+   "label": "巴勒",
+   "walk": [
+    {
+     "from": 36,
+     "at": [
+      1.2,
+      0.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-41",
+   "id": "balaam",
+   "asset": "person.balaam.seer",
+   "at": [
+    -2.4,
+    0.4
+   ],
+   "action": "比珥之子巴兰骑驴赴召、闻驴开口后见巴勒（缺专属像，暂用先知通用像）",
+   "ref": "民 22:21",
+   "label": "巴兰",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      -0.8,
+      0.4
+     ]
+    },
+    {
+     "from": 36,
+     "at": [
+      0.3,
+      0.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-35",
+   "id": "donkey",
+   "asset": "fauna.donkey",
+   "at": [
+    -1.4,
+    0.9
+   ],
+   "action": "巴兰所骑、三次偏离并开口说话的母驴",
+   "ref": "民 22:23",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      -0.2,
+      0.9
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "5-21",
+   "id": "envoys",
+   "asset": "person.nations.placeholder",
+   "at": [
+    0.4,
+    1.3
+   ],
+   "action": "摩押与米甸的使臣长老",
+   "ref": "民 22:7",
+   "label": "摩押使臣",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-35",
+   "id": "servant_a",
+   "asset": "person.jewish_listener.adult",
+   "at": [
+    -2.2,
+    1.3
+   ],
+   "action": "跟随巴兰的两个仆人之一",
+   "ref": "民 22:22",
+   "label": "仆人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "24-27",
+   "id": "vineyard_wall",
+   "asset": "flora.vineyard",
+   "at": [
+    -0.6,
+    -1.1
+   ],
+   "action": "两边有墙的葡萄园窄路",
+   "ref": "民 22:24",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "36-41",
+   "id": "moab_city",
+   "asset": "building.gate_city",
+   "at": [
+    3.2,
+    -1.2
+   ],
+   "action": "亚嫩河旁摩押边界京城",
+   "ref": "民 22:36",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "巴勒两次重金差使召巴兰",
+   "focus": [
+    "balak",
+    "balaam",
+    "envoys"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "22-35",
+   "title": "葡萄园窄路驴三次偏离与开口",
+   "focus": [
+    "balaam",
+    "donkey",
+    "servant_a",
+    "vineyard_wall"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "36-41",
+   "title": "亚嫩河旁相迎与同上巴力高处",
+   "focus": [
+    "balak",
+    "balaam",
+    "moab_city"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "id": "herod_temple",
+  "nameZh": "希律圣殿与内院",
+  "cityId": "jerusalem",
+  "cardId": "herod_temple_platform_and_stoa",
+  "era": "herod",
+  "decisionRef": "D-370",
+  "notes": "3D 建模与自动核对的唯一标准（照片转数据，见 D-370）。构件尺寸与数量以古籍为准，古籍没写的外观以参考照片为准；改这里，3D 跟着变，门禁跟着查。",
+  "cubitM": 0.525,
+  "components": [
+    {
+      "id": "women_court",
+      "zh": "妇女院",
+      "sizeCubits": [
+        135,
+        135
+      ],
+      "source": "《密西拿·米多》2:5"
+    },
+    {
+      "id": "semicircle_steps",
+      "zh": "妇女院西端半圆台阶",
+      "count": 15,
+      "riseCubitsEach": 0.5,
+      "source": "《米多》2:5：十五级，每级高半肘"
+    },
+    {
+      "id": "upper_court_lift",
+      "zh": "以色列院 / 祭司院高出妇女院",
+      "riseCubits": 7.5,
+      "source": "《米多》2:5（15 级 × 半肘）"
+    },
+    {
+      "id": "nicanor_gate",
+      "zh": "尼迦挪门",
+      "count": 1,
+      "material": "bronze",
+      "source": "《米多》2:3：各门都改成金的，唯独尼迦挪门是铜的"
+    },
+    {
+      "id": "beautiful_gate",
+      "zh": "妇女院东门",
+      "count": 1,
+      "material": "gold",
+      "source": "《米多》2:3；徒 3:2「美门」"
+    },
+    {
+      "id": "women_court_side_gates",
+      "zh": "妇女院南北二门",
+      "count": 2,
+      "source": "约瑟夫《犹太战记》5.198"
+    },
+    {
+      "id": "women_court_corner_chambers",
+      "zh": "妇女院四角无顶小院",
+      "count": 4,
+      "sizeCubits": [
+        40,
+        40
+      ],
+      "source": "《米多》2:5"
+    },
+    {
+      "id": "women_court_colonnades",
+      "zh": "妇女院柱廊",
+      "sides": 3,
+      "source": "参考照片：以色列博物馆 1:50 模型"
+    },
+    {
+      "id": "upper_court_colonnades",
+      "zh": "以色列院 / 祭司院南北两侧柱廊",
+      "sides": 2,
+      "columnHeightM": 7,
+      "columnSpacingM": 4.2,
+      "insetM": 4,
+      "roofDepthM": 5,
+      "gateGapM": 7,
+      "source": "《米多》2:5–6、5:2：以色列院、祭司院南北两侧靠墙成排房室与廊；参考照片：以色列博物馆 1:50 模型（内院墙内侧一圈柱廊）",
+      "sourceNote": "古籍只写了房室与廊的位置，没写柱高柱距；柱高 7 米、柱距 4.2 米、廊深 5 米沿用妇女院柱廊同款取值（D-386 模型取值，待本机对拍参考照片微调）"
+    },
+    {
+      "id": "upper_court_gates",
+      "zh": "以色列院南北门",
+      "countPerSide": 3,
+      "source": "《米多》1:4：南三门、北三门、东一门"
+    },
+    {
+      "id": "upper_court_corner_towers",
+      "zh": "上层院子四角塔楼",
+      "count": 4,
+      "source": "参考照片：博物馆复原图"
+    },
+    {
+      "id": "court_crenellation",
+      "zh": "内院外墙顶缘垛口",
+      "source": "参考照片：以色列博物馆 1:50 模型"
+    },
+    {
+      "id": "porch_steps",
+      "zh": "殿前十二级台阶",
+      "count": 12,
+      "riseCubitsEach": 0.5,
+      "source": "《米多》3:6：十二级，每级高半肘、深一肘",
+      "treadCubitsEach": 1
+    },
+    {
+      "id": "sanctuary_facade",
+      "zh": "圣所正面",
+      "widthCubits": 100,
+      "heightCubits": 100,
+      "source": "《米多》4:6–7"
+    },
+    {
+      "id": "sanctuary_rear",
+      "zh": "圣所后部（前宽后窄）",
+      "widthCubits": 70,
+      "source": "《米多》4:7"
+    },
+    {
+      "id": "facade_gold",
+      "zh": "正面金门与金饰",
+      "material": "gold",
+      "source": "约瑟夫《犹太战记》5.207–208：正面全覆金"
+    },
+    {
+      "id": "raven_repeller",
+      "zh": "屋顶金色尖钉（防鸟）",
+      "material": "gold",
+      "source": "《米多》4:6"
+    },
+    {
+      "id": "altar",
+      "zh": "燔祭坛",
+      "baseCubits": 32,
+      "source": "《米多》3:1"
+    },
+    {
+      "id": "altar_ramp",
+      "zh": "燔祭坛坡道",
+      "count": 1,
+      "side": "south",
+      "lengthCubits": 32,
+      "widthCubits": 16,
+      "source": "《米多》3:3：坡道在坛的南面，长 32 肘、宽 16 肘"
+    },
+    {
+      "id": "altar_horns",
+      "zh": "坛角（石，未动铁器）",
+      "count": 4,
+      "material": "stone",
+      "source": "《米多》3:1、3:4"
+    }
+  ],
+  "colors": {
+    "limestone": {
+      "zh": "石灰岩主色（墙、平台、院子）",
+      "photos": [
+        "/museum-refs/jerusalem/herod_temple_platform_and_stoa-1.webp",
+        "/museum-refs/jerusalem/herod_temple_platform_and_stoa-2.webp",
+        "/museum-refs/jerusalem/herod_temple_platform_and_stoa-3.webp",
+        "/museum-refs/jerusalem/herod_temple_platform_and_stoa-5.webp",
+        "/museum-refs/jerusalem/antonia_fortress-1.webp"
+      ],
+      "toleranceAb": 6,
+      "lab": [
+        66.9,
+        -0.1,
+        7.2
+      ],
+      "method": "每张照片 8 色聚类，取石头色簇（L 45–92、|a|<8、1<b<25）按面积加权，5 张取中位数",
+      "lightingShiftAb": [
+        1.3,
+        9.1
+      ],
+      "lightingNote": "地图统一暖色阳光（worldSunRig，D-348）会让石色 a/b 偏移，2026-12-10 夜间对拍实测；贴图按「照片色 − 光照偏移」生成，拍出来才等于照片色"
+    }
+  },
+  "cameras": [
+    {
+      "id": "front_east",
+      "zh": "东面正面",
+      "lat": 31.77801,
+      "lon": 35.23595,
+      "zoom": 17.9,
+      "pitch": 58,
+      "bearing": -70,
+      "book": "john",
+      "chapter": 2
+    },
+    {
+      "id": "close_front",
+      "zh": "尼迦挪门近景",
+      "lat": 31.77801,
+      "lon": 35.23575,
+      "zoom": 18.6,
+      "pitch": 52,
+      "bearing": -95,
+      "book": "john",
+      "chapter": 2
+    },
+    {
+      "id": "overview_se",
+      "zh": "东南俯瞰",
+      "lat": 31.7778,
+      "lon": 35.2356,
+      "zoom": 16.9,
+      "pitch": 60,
+      "bearing": -35,
+      "book": "john",
+      "chapter": 2
+    }
+  ],
+  "spacingCubits": {
+    "note": "沿内院东西轴，《米多》5:1 自东向西：妇女院 135、以色列院 11、祭司院 11、祭坛 32、坛到殿廊 22、圣殿 100、殿后 11，共 322 肘",
+    "nicanorToAltar": 22,
+    "altarToPorch": 22,
+    "behindTemple": 11,
+    "toleranceM": 1.5
+  },
+  "museumSprite": {
+    "zh": "博物馆圣殿配图：从地图同一个 3D 模型固定机位渲染（O-39「一份数据、一个模型、两种用法」，D-386）",
+    "script": "scripts/visual-spec/render-museum-sprite.py",
+    "output": "public/sprites/buildings/temple_herod.webp",
+    "sizePx": [
+      664,
+      768
+    ],
+    "paddingRatio": 0.04,
+    "viewportPx": [
+      1400,
+      1400
+    ],
+    "camera": {
+      "lat": 31.77795,
+      "lon": 35.23585,
+      "zoom": 17.35,
+      "pitch": 52,
+      "bearing": -62,
+      "book": "john",
+      "chapter": 2
+    },
+    "background": "transparent",
+    "status": "已替换（2026-12-12 本机真实地形渲染，只显示圣殿开关 window.__jlmTempleOnly：只画圣所、内院、祭坛与金饰，见 D-386）"
+  }
+}

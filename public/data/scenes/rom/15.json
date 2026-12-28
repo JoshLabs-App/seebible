@@ -1,0 +1,65 @@
+{
+  "book": "rom",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "勉励坚固人担代不坚固人的软弱、效法基督彼此接纳使荣耀归神，引经证实外邦人同享怜悯并祝愿赐盼望的神使众人充满喜乐平安。述说已从耶路撒冷直传福音到以利哩古，立志不在基督名被称过处传道；现将往耶路撒冷送马其顿亚该亚捐项，随后盼望路过罗马并往士班雅去，求代祷。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 15:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "罗 15:15",
+      "verses": "1-33",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 15:1",
+      "verses": "1-33",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "担代软弱效法基督接纳",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-33",
+      "title": "外邦职事与往耶城后赴罗",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

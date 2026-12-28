@@ -1,0 +1,56 @@
+{
+ "book": "exo",
+ "chapter": 28,
+ "status": "reviewed",
+ "description": "耶和华在西奈山晓谕摩西分别亚伦和四个儿子作祭司，详细指示以弗得、十二宝石决断胸牌、乌陵土明、蓝外袍与精金圣冠之制。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山顶",
+  "ref": "出 28:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 28:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-43",
+   "id": "sinai_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.9
+   ],
+   "action": "西奈山顶笼罩摩西的耶和华荣光云彩",
+   "ref": "出 28:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-43",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "在西奈山顶云中领受圣所样式指示",
+   "ref": "出 28:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-43",
+   "title": "祭司圣衣与胸牌之制",
+   "focus": [
+    "sinai_cloud",
+    "moses"
+   ]
+  }
+ ]
+}

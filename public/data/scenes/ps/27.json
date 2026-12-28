@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 27,
+  "status": "reviewed",
+  "description": "大卫宣告耶和华是他亮光、拯救与性命保障，虽有军兵安营、兴起刀兵攻击也不害怕；唯独寻求一生一世住在耶和华的殿中瞻仰荣美，在帐幕隐密处欢然献祭唱诗；面对妄作见证的敌人仍坚信必在活人之地得见神恩惠，劝勉当壮胆等候耶和华。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 27:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 27:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 27:1",
+      "verses": "1-14",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "一生一世住在耶和华殿中",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

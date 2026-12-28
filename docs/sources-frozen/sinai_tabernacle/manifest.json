@@ -1,0 +1,41 @@
+{
+  "cityId": "sinai_tabernacle",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_sinai_tabernacle_openbible_geo",
+      "title": "OpenBible.info 西奈山/何烈山与芦苇海候选题",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY)",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "openbible-geo.json",
+      "sha256": "e50aa85f760e6e9e5d1651b4e196be3161a539c29b683fdf955836afb9e3d4f7"
+    },
+    {
+      "id": "src_sinai_tabernacle_primary_texts",
+      "title": "西奈与旷野会幕一手原典摘录（出埃及记 14–40 / 民数记）",
+      "authority": "圣经和合本出埃及记",
+      "referenceUrls": [
+        "https://www.sefaria.org/Exodus",
+        "https://www.biblegateway.com/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "primary-texts.md",
+      "sha256": "b1c9376a5c8c94f1c9acddaa67f7004d4a6f0fd73a257c01f85d498424e3701f"
+    },
+    {
+      "id": "src_sinai_tabernacle_arch_benchmarks",
+      "title": "旷野会幕六大圣器尺规与古近东帐幕考古基准",
+      "authority": "Exodus 25-40 Cubit Spec + Timna Copper Shrine Survey",
+      "referenceUrls": [
+        "https://www.imj.org.il/en/collections/archaeology"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0e0ee3f7ee52ecddb9f14e80ead48af9e6df7cfd470c12173a265a84e8ab1d58"
+    }
+  ]
+}

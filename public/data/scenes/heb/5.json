@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "述人间大祭司如亚伦皆蒙神召；基督亦非自取荣耀，在肉体时哀哭流泪祷告学了顺从，照麦基洗德等次成永远大祭司。指麦基洗德之理难明因听众听不进去，本该作师傅反须人重教圣言小学开端，惟长大成人、心窍习练通达者能吃干粮辨好歹。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 5:1",
+      "verses": "1-14",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "照麦基洗德等次为大祭司",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-14",
+      "title": "责备吃奶婴孩当进吃干粮",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

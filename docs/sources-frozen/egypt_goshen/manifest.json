@@ -1,0 +1,139 @@
+{
+  "cityId": "egypt_goshen",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-16",
+  "sources": [
+    {
+      "id": "src_eg_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "referenceUrls": [
+        "https://xd.askbible.me/"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "primary-texts.md",
+      "sha256": "649a47381aa9f82db89cea21f49243755e1611485e5c71b0d30753eb467d08d4"
+    },
+    {
+      "id": "src_eg_findspots",
+      "title": "出土地坐标",
+      "authority": "OpenBible.info 与各遗址公开坐标",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "findspots.json",
+      "sha256": "cc0aa74ae829bb3676f693994928fa707acdb361cd73bf0392f4b8b0ea65b4a3"
+    },
+    {
+      "id": "src_eg_avaris_goshen",
+      "title": "阿瓦利斯与歌珊地（达巴土丘）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Avaris"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_pi_rameses",
+      "title": "兰塞城（坎提尔）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Pi-Ramesses"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_pithom_store_city",
+      "title": "比东：两处候选遗址：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Pithom"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_rekhmire_brickmakers",
+      "title": "雷克密尔墓的造砖壁画：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/TT100"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_beni_hasan_asiatics",
+      "title": "贝尼哈桑壁画：来埃及的亚洲人：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Khnumhotep_II"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_amarna_jerusalem_letters",
+      "title": "耶路撒冷王的亚马拿书信：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Abdi-Heba"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_shishak_karnak_relief",
+      "title": "示撒远征浮雕（卡纳克）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Bubastite_Portal"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_elephantine_papyri",
+      "title": "象岛犹太人文书：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Elephantine_papyri_and_ostraca"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_heliopolis_obelisk",
+      "title": "安城方尖碑（赫利奥波利斯）：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    },
+    {
+      "id": "src_eg_giza_pyramids",
+      "title": "吉萨金字塔：不是以色列人造的：参考条目",
+      "authority": "维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+      ],
+      "frozenDate": "2026-12-16",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "0de1f7fac59702dce314c7d89a53401b86ab362386e30eae36dffc39f78cb15f"
+    }
+  ]
+}

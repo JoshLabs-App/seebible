@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "大卫发问谁能寄居耶和华的帐幕、住在圣山，并列明蒙悦纳之人的品行：行为正直、作事公义、心里说实话、不以舌头谗谤、尊重敬畏神之人、发誓吃亏也不更改、不放债取利也不受贿害无辜，行此者必永不动摇。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 15:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 15:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 15:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "谁能寄居耶和华的圣山",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

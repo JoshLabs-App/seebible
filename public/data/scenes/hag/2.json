@@ -1,0 +1,164 @@
+{
+ "book": "hag",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "七月二十一日，哈该奉命勉励所罗巴伯、约书亚和百姓刚强作工，应许这殿后来的荣耀必大过先前的荣耀。九月二十四日，哈该向祭司问律法，晓谕从立耶和华殿根基的日子起神必赐福；同日神二次临到哈该，应许以所罗巴伯为印。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿工地",
+  "ref": "该 2:3"
+ },
+ "time": {
+  "zh": "大利乌王第二年七月至九月",
+  "ref": "该 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple_foundation",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.0
+   ],
+   "action": "已立根基、动工兴建中的圣殿石基",
+   "ref": "该 2:18",
+   "verses": "1-23",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "haggai",
+   "asset": "person.haggai.prophet",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.3
+   ],
+   "action": "先知哈该勉励众民、问祭司律法并传神应许",
+   "ref": "该 2:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "哈该"
+  },
+  {
+   "id": "zerubbabel",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "犹大省长所罗巴伯领受刚强作工之勉励",
+   "ref": "该 2:2",
+   "verses": "1-9",
+   "registered": true,
+   "label": "所罗巴伯"
+  },
+  {
+   "id": "joshua_hp",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.4
+   ],
+   "action": "大祭司约书亚领受神同在之应许",
+   "ref": "该 2:2",
+   "verses": "1-9",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "remnant",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    1.3
+   ],
+   "action": "在殿基前聆听勉励的余民",
+   "ref": "该 2:2",
+   "verses": "1-9",
+   "registered": true,
+   "label": "犹大余民"
+  },
+  {
+   "id": "priest",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "回答哈该圣洁与污秽律法之问的祭司",
+   "ref": "该 2:11",
+   "verses": "10-19",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    2.1,
+    -0.8
+   ],
+   "action": "百姓在殿前献祭之坛",
+   "ref": "该 2:14",
+   "verses": "10-19",
+   "registered": true
+  },
+  {
+   "id": "zerubbabel_seal",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.1
+   ],
+   "action": "领受「必以你为印」应许的所罗巴伯",
+   "ref": "该 2:21",
+   "verses": "20-23",
+   "registered": true,
+   "label": "所罗巴伯"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "勉励刚强作工预言后殿荣耀",
+   "focus": [
+    "temple_foundation",
+    "haggai",
+    "zerubbabel",
+    "joshua_hp",
+    "remnant"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-19",
+   "title": "向祭司问律法宣从今日赐福",
+   "focus": [
+    "temple_foundation",
+    "haggai",
+    "priest",
+    "altar"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-23",
+   "title": "二次晓谕以所罗巴伯为印",
+   "focus": [
+    "temple_foundation",
+    "haggai",
+    "zerubbabel_seal"
+   ]
+  }
+ ]
+}

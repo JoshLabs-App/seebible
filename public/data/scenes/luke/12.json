@@ -1,0 +1,114 @@
+{
+ "book": "luke",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "有几万人聚集甚至彼此践踏时，耶稣先教导门徒防备法利赛人的酵即假冒为善，不要怕杀身体不能再作什么的；回答众人中求吩咐兄长分家业之人，设无知财主之喻并劝门徒莫为吃穿忧虑、只求神的国。随后教导束腰点灯警醒候主，答彼得问详述忠心管家与恶仆的赏罚，言明自己有当受的洗且来叫地上纷争，末劝众人分辨这时候并趁在路上与对头和解。",
+ "place": {
+  "id": "gp_bethany_jordan",
+  "zh": "往耶路撒冷途中 · 万人聚集处",
+  "ref": "路 12:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 12:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.6
+   ],
+   "action": "面对几万众人与门徒长篇教训防酵、戒贪、莫忧虑与警醒候主",
+   "ref": "路 12:1",
+   "verses": "1-59",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.25,
+    -0.2
+   ],
+   "count": 1,
+   "action": "聆听防备假冒为善、圣灵指教与不要忧虑的教训",
+   "ref": "路 12:1",
+   "verses": "1-59",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "man_inheritance",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    1.05,
+    -0.05
+   ],
+   "action": "众人中求耶稣吩咐兄长和自己分开家业",
+   "ref": "路 12:13",
+   "verses": "13-21",
+   "registered": true,
+   "label": "分家业者"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "left",
+   "at": [
+    -0.75,
+    0.25
+   ],
+   "action": "问主这比喻是为我们说的还是为众人说的",
+   "ref": "路 12:41",
+   "verses": "41-59",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    2.25,
+    0.35
+   ],
+   "count": 1,
+   "action": "几万人聚集甚至彼此践踏，听耶稣教训并被劝分辨时候",
+   "ref": "路 12:1",
+   "verses": "1-59",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-34",
+   "title": "防法利赛人酵与无知财主喻",
+   "focus": [
+    "jesus",
+    "disciples",
+    "man_inheritance",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "35-59",
+   "title": "警醒管家之喻与分辨时候",
+   "focus": [
+    "jesus",
+    "peter",
+    "disciples",
+    "crowd"
+   ]
+  }
+ ]
+}

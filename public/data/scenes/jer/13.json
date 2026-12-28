@@ -1,0 +1,94 @@
+{
+ "book": "jer",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "耶和华命耶利米买麻布带子束腰，往伯拉藏在磐石穴中，多日后再去掘出见已变坏毫无用处，借此象征犹大与耶路撒冷的骄傲必照样败坏。",
+ "place": {
+  "id": "ke_anathoth",
+  "zh": "伯拉磐石穴（示意）",
+  "ref": "耶 13:4"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "耶 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "rock_cleft",
+   "asset": "building.cave_adullam",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -2.0
+   ],
+   "action": "伯拉河边藏放麻布带的磐石穴",
+   "ref": "耶 13:4",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "先知耶利米将麻布带藏于磐石穴后再掘出宣讲",
+   "ref": "耶 13:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "耶利米",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      0.3,
+      -0.4
+     ]
+    },
+    {
+     "from": 12,
+     "at": [
+      -0.8,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linen_belt",
+   "asset": "prop.linen_wrapping",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.2
+   ],
+   "action": "束腰后藏于磐石穴变坏的麻布带子",
+   "ref": "耶 13:1",
+   "verses": "1-11",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "往伯拉河磐石穴藏坏麻布带",
+   "focus": [
+    "rock_cleft",
+    "jeremiah",
+    "linen_belt"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-27",
+   "title": "酒坛满醉喻与君王太后自卑",
+   "focus": [
+    "jeremiah"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 57,
+ "status": "reviewed",
+ "description": "述义人被收去反免祸患得平安，痛斥巫婆后裔在橡树下杀子献祭并向远方求援；宣告风必吹散其偶像，唯投靠主者必承受圣山为业。；命修筑预备道路除掉绊脚石；至高永存圣者宣告与心灵痛悔谦卑人同居使之苏醒，不永远相争反要医治安慰；唯恶人如翻腾海涌出淤泥必不得平安。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 57:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 57:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 57:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "斥林谷拜像与投靠者必承受圣山",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-21",
+   "title": "至高圣者与痛悔谦卑人心灵同居",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

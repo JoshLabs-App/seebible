@@ -1,0 +1,90 @@
+{
+  "book": "rev",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "命写信给撒狄教会使者，责按名是活其实是死、行为没有一样完全，嘱警醒坚固将衰者并悔改；赞有几名未污衣者必穿白衣同行，名留生命册。命写信给非拉铁非教会使者，赞略有一点力量仍守道不弃主名，赐面前敞开无人能关的门并保守免大试炼，应许得胜者在神殿中作柱子。命写信给老底嘉教会使者，斥不冷不热如温水自夸富足实则贫穷瞎眼赤身，劝买火炼金子、白衣与眼药，呼召开门者必与主坐席并赐同坐宝座。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛（致亚西亚七教会）",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-22",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰奉命将所看见听见的写在书上所用的书卷与苇笔",
+      "ref": "启 3:1",
+      "verses": "1-22",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛奉命将主的话写信致亚西亚教会",
+      "ref": "启 3:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "致撒狄 · 按名是活实则将衰",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-13",
+      "title": "致非拉铁非·得敞开无人关门",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "14-22",
+      "title": "致老底嘉·不冷不热当发热心",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

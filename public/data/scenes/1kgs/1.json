@@ -1,0 +1,610 @@
+{
+  "book": "1kgs",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "大卫年老，书念童女亚比煞伺候；亚多尼雅自尊，预备车马，约押与亚比亚他顺从，在隐罗结旁宰牛羊请客，独不请拿单、比拿雅、勇士和所罗门。拿单教拔示巴进见，随后证实；大卫起誓立所罗门，撒督、拿单、比拿雅使所罗门骑王的骡子到基训受膏，众民欢呼。亚多尼雅的客听到响声，约拿单来报，众客惊散，亚多尼雅抓住祭坛的角，所罗门许他若忠义不至死。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷大卫王宫 · 基训 · 隐罗结",
+    "ref": "王上 1:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 1:5",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "大卫王的宫，拔示巴进入内室见王",
+      "ref": "王上 1:15",
+      "verses": "1-37",
+      "registered": true
+    },
+    {
+      "id": "david",
+      "asset": "person.david.elder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0
+      ],
+      "action": "年纪老迈，虽用被遮盖仍不觉暖；听拔示巴与拿单所言后起誓立所罗门，并吩咐立所罗门的事",
+      "ref": "王上 1:1",
+      "verses": "1-37",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "abishag_a",
+      "asset": "person.abishag.young",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.5
+      ],
+      "action": "书念的童女，奉养伺候王",
+      "ref": "王上 1:3",
+      "verses": "3-4",
+      "registered": true,
+      "label": "亚比煞"
+    },
+    {
+      "id": "abishag_b",
+      "asset": "person.abishag.young",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        0.6
+      ],
+      "action": "拔示巴进见时正伺候王的书念童女",
+      "ref": "王上 1:15",
+      "verses": "15-22",
+      "registered": true,
+      "label": "亚比煞",
+      "enterFrom": "abishag_a"
+    },
+    {
+      "id": "adonijah_a",
+      "asset": "person.adonijah.prime",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.1
+      ],
+      "action": "自尊说我必作王，预备车辆马兵并宰牛羊请客",
+      "ref": "王上 1:5",
+      "verses": "5-10",
+      "registered": true,
+      "label": "亚多尼雅"
+    },
+    {
+      "id": "chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        -3.2,
+        -0.7
+      ],
+      "action": "亚多尼雅为自己预备的车辆和马兵",
+      "ref": "王上 1:5",
+      "verses": "5-6",
+      "registered": true
+    },
+    {
+      "id": "runners",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -3.0,
+        0.5
+      ],
+      "count": 5,
+      "spread": 0.4,
+      "action": "在亚多尼雅前头奔走的人",
+      "ref": "王上 1:5",
+      "verses": "5-6",
+      "registered": true,
+      "label": "奔走者"
+    },
+    {
+      "id": "joab_a",
+      "asset": "person.joab.commander",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "与亚多尼雅商议并顺从他的约押",
+      "ref": "王上 1:7",
+      "verses": "7-10",
+      "registered": true,
+      "label": "约押"
+    },
+    {
+      "id": "abiathar_a",
+      "asset": "person.abiathar.young",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.5
+      ],
+      "action": "与亚多尼雅商议并顺从他的祭司亚比亚他",
+      "ref": "王上 1:7",
+      "verses": "7-10",
+      "registered": true,
+      "label": "亚比他"
+    },
+    {
+      "id": "feast_cattle",
+      "asset": "fauna.calf",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.8
+      ],
+      "count": 2,
+      "action": "亚多尼雅宰了请客的牛和肥犊",
+      "ref": "王上 1:9",
+      "verses": "9-10",
+      "registered": true
+    },
+    {
+      "id": "feast_sheep",
+      "asset": "fauna.sheep",
+      "anchor": "center",
+      "at": [
+        3.0,
+        -0.5
+      ],
+      "count": 3,
+      "action": "亚多尼雅宰了请客的羊",
+      "ref": "王上 1:9",
+      "verses": "9-10",
+      "registered": true
+    },
+    {
+      "id": "guests_a",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        1.3,
+        0.6
+      ],
+      "action": "受请的王的众子和作王臣仆的犹大人",
+      "ref": "王上 1:9",
+      "verses": "9-10",
+      "registered": true,
+      "label": "众客"
+    },
+    {
+      "id": "nathan_a",
+      "asset": "person.nathan.prophet",
+      "anchor": "center",
+      "at": [
+        0.5,
+        0.7
+      ],
+      "action": "教拔示巴进见大卫，随后进来证实她的话，又奉王命召来",
+      "ref": "王上 1:11",
+      "verses": "11-37",
+      "registered": true,
+      "label": "拿单"
+    },
+    {
+      "id": "bathsheba",
+      "asset": "person.bathsheba.young",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.8
+      ],
+      "action": "进内室向王下拜，提醒王曾起誓立所罗门",
+      "ref": "王上 1:11",
+      "verses": "11-31",
+      "registered": true,
+      "label": "拔示巴"
+    },
+    {
+      "id": "nathan_b",
+      "asset": "person.nathan.prophet",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.6
+      ],
+      "action": "奉王命在基训膏所罗门",
+      "ref": "王上 1:38",
+      "verses": "38-45",
+      "registered": true,
+      "label": "拿单",
+      "enterFrom": "nathan_a"
+    },
+    {
+      "id": "zadok_a",
+      "asset": "person.zadok.priest",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.8
+      ],
+      "action": "奉召来到王面前的祭司",
+      "ref": "王上 1:32",
+      "verses": "32-37",
+      "registered": true,
+      "label": "撒督"
+    },
+    {
+      "id": "zadok_b",
+      "asset": "person.zadok.priest",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.6
+      ],
+      "action": "从帐幕取膏油的角膏所罗门的祭司",
+      "ref": "王上 1:39",
+      "verses": "38-45",
+      "registered": true,
+      "label": "撒督",
+      "enterFrom": "zadok_a"
+    },
+    {
+      "id": "benaiah_a",
+      "asset": "person.benaiah.warrior",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.8
+      ],
+      "action": "奉召来到王面前，说阿们的耶何耶大之子",
+      "ref": "王上 1:36",
+      "verses": "32-37",
+      "registered": true,
+      "label": "比拿雅"
+    },
+    {
+      "id": "benaiah_b",
+      "asset": "person.benaiah.warrior",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.7
+      ],
+      "action": "奉王命同下基训的耶何耶大之子",
+      "ref": "王上 1:38",
+      "verses": "38-44",
+      "registered": true,
+      "label": "比拿雅",
+      "enterFrom": "benaiah_a"
+    },
+    {
+      "id": "guard",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.5
+      ],
+      "count": 4,
+      "spread": 0.4,
+      "action": "同送所罗门到基训的基利提人、比利提人",
+      "ref": "王上 1:38",
+      "verses": "38-40",
+      "registered": true,
+      "label": "卫队"
+    },
+    {
+      "id": "mule",
+      "asset": "fauna.royal_white_mule",
+      "anchor": "center",
+      "at": [
+        2.0,
+        0.3
+      ],
+      "action": "所罗门所骑大卫王的骡子",
+      "ref": "王上 1:38",
+      "verses": "38-40",
+      "registered": true
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.youth",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.1
+      ],
+      "action": "骑王的骡子到基训受膏",
+      "ref": "王上 1:38",
+      "verses": "38-45",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "tent",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -1.5
+      ],
+      "action": "撒督从中取出膏油角的帐幕",
+      "ref": "王上 1:39",
+      "verses": "39",
+      "registered": true
+    },
+    {
+      "id": "horn",
+      "asset": "prop.anointing_oil_horn",
+      "anchor": "center",
+      "at": [
+        0.3,
+        0.1
+      ],
+      "action": "盛膏油的角",
+      "ref": "王上 1:39",
+      "verses": "39",
+      "registered": true
+    },
+    {
+      "id": "shofar",
+      "asset": "prop.shofar",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "人吹的角",
+      "ref": "王上 1:39",
+      "verses": "39",
+      "registered": true
+    },
+    {
+      "id": "people",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.6
+      ],
+      "action": "跟随所罗门上来、吹笛大大欢呼的众民",
+      "ref": "王上 1:39",
+      "verses": "39-40",
+      "registered": true,
+      "label": "众民"
+    },
+    {
+      "id": "feast_table",
+      "asset": "prop.dining_table",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -0.4
+      ],
+      "action": "亚多尼雅与众客宴毕的筵席",
+      "ref": "王上 1:41",
+      "verses": "41-49",
+      "registered": true
+    },
+    {
+      "id": "adonijah_b",
+      "asset": "person.adonijah.prime",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.2
+      ],
+      "action": "听见角声惊惧，起来抓住祭坛的角，后向所罗门下拜",
+      "ref": "王上 1:41",
+      "verses": "41-53",
+      "registered": true,
+      "label": "亚多尼雅",
+      "enterFrom": "adonijah_a",
+      "walk": [
+        {
+          "from": 50,
+          "at": [
+            1.6,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joab_b",
+      "asset": "person.joab.commander",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.6
+      ],
+      "action": "听见角声问城中为何有响声",
+      "ref": "王上 1:41",
+      "verses": "41-49",
+      "registered": true,
+      "label": "约押",
+      "enterFrom": "joab_a"
+    },
+    {
+      "id": "abiathar_b",
+      "asset": "person.abiathar.young",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.6
+      ],
+      "action": "在亚多尼雅筵席上的祭司",
+      "ref": "王上 1:41",
+      "verses": "41-49",
+      "registered": true,
+      "label": "亚比他",
+      "enterFrom": "abiathar_a"
+    },
+    {
+      "id": "jonathan",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.2
+      ],
+      "action": "来报所罗门已登位的亚比亚他之子",
+      "ref": "王上 1:42",
+      "verses": "42-49",
+      "registered": true,
+      "label": "约拿单"
+    },
+    {
+      "id": "guests_b",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.7
+      ],
+      "action": "听见这话惊惧、起来四散的众客",
+      "ref": "王上 1:41",
+      "verses": "41-49",
+      "registered": true,
+      "label": "众客",
+      "enterFrom": "guests_a",
+      "walk": [
+        {
+          "from": 49,
+          "at": [
+            3.4,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "throne",
+      "asset": "prop.throne_royal",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.6
+      ],
+      "action": "所罗门所登的国位",
+      "ref": "王上 1:46",
+      "verses": "46-53",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.0
+      ],
+      "action": "登了国位，答应亚多尼雅并差人叫他下坛",
+      "ref": "王上 1:46",
+      "verses": "46-53",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.5
+      ],
+      "action": "亚多尼雅抓住其角的祭坛",
+      "ref": "王上 1:50",
+      "verses": "50-53",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "大卫年老书念童女亚比煞伺候",
+      "focus": [
+        "palace",
+        "david",
+        "abishag_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-10",
+      "title": "亚多尼雅自尊预备车马请客",
+      "focus": [
+        "palace",
+        "david",
+        "adonijah_a",
+        "chariot",
+        "runners",
+        "joab_a",
+        "abiathar_a",
+        "feast_cattle",
+        "feast_sheep",
+        "guests_a"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "11-37",
+      "title": "拿单与拔示巴先后进见大卫",
+      "focus": [
+        "palace",
+        "david",
+        "abishag_b",
+        "nathan_a",
+        "bathsheba",
+        "zadok_a",
+        "benaiah_a"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "38-40",
+      "title": "基训膏所罗门为王",
+      "focus": [
+        "nathan_b",
+        "zadok_b",
+        "benaiah_b",
+        "guard",
+        "mule",
+        "solomon_a",
+        "tent",
+        "horn",
+        "shofar",
+        "people"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "41-53",
+      "title": "亚多尼雅客散抓住祭坛的角",
+      "focus": [
+        "nathan_b",
+        "zadok_b",
+        "benaiah_b",
+        "solomon_a",
+        "feast_table",
+        "adonijah_b",
+        "joab_b",
+        "abiathar_b",
+        "jonathan",
+        "guests_b",
+        "throne",
+        "solomon_b",
+        "altar"
+      ]
+    }
+  ]
+}

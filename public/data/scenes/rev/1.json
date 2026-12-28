@@ -1,0 +1,80 @@
+{
+  "book": "rev",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "述神赐耶稣基督借使者晓谕约翰的启示，约翰问候亚西亚七教会，颂赞用血洗罪使信徒成祭司的基督必驾云降临，主神自称阿拉法俄梅戛。约翰为神的道在拔摩海岛，主日被圣灵感动听见号声命写信达七教会；转身见七金灯台间有荣耀人子右手拿七星，仆倒蒙按手受命书写。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "当主日，未明示时刻",
+    "ref": "启 1:10",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-20",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰奉命将所看见听见的写在书上所用的书卷与苇笔",
+      "ref": "启 1:11",
+      "verses": "1-20",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰为神的道和耶稣的见证在拔摩海岛上，当主日受灵感动记录启示",
+      "ref": "启 1:9",
+      "verses": "1-20",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "耶稣基督启示书卷序言与问安",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-20",
+      "title": "拔摩海岛主日见人子与七灯台",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

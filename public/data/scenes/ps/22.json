@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 22,
+  "status": "reviewed",
+  "description": "大卫调用朝鹿作诗，在昼夜呼求不获应允的极深苦痛中，遭众人嗤笑撇嘴摇头，如受巴珊公牛、吼叫狮子与恶党犬类围困，手脚被扎、外衣被分、里衣被拈阄；最终得蒙应允，要在大会中向弟兄传扬神的名，直到地的四极与列国万族都来敬拜耶和华。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 22:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 22:2",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 22:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-31",
+      "title": "极深苦痛呼号至万国归服",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

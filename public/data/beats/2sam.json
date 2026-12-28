@@ -1,0 +1,1806 @@
+{
+  "version": 1,
+  "bookId": "2sam",
+  "people": {
+    "david": {
+      "zh": "大卫",
+      "figureId": "david"
+    },
+    "abner": {
+      "zh": "押尼珥"
+    },
+    "ishbosheth": {
+      "zh": "伊施波设"
+    },
+    "joab": {
+      "zh": "约押"
+    },
+    "abishai": {
+      "zh": "亚比筛"
+    },
+    "asahel": {
+      "zh": "亚撒黑"
+    },
+    "michal": {
+      "zh": "米甲"
+    },
+    "rechab": {
+      "zh": "利甲"
+    },
+    "baanah": {
+      "zh": "巴拿"
+    },
+    "uzzah": {
+      "zh": "乌撒"
+    },
+    "ahio": {
+      "zh": "亚希约"
+    },
+    "nathan": {
+      "zh": "拿单",
+      "figureId": "nathan"
+    },
+    "zadok": {
+      "zh": "撒督"
+    },
+    "abiathar": {
+      "zh": "亚比亚他"
+    },
+    "ziba": {
+      "zh": "洗巴"
+    },
+    "mephibosheth": {
+      "zh": "米非波设"
+    },
+    "hanun": {
+      "zh": "哈嫩"
+    },
+    "bathsheba": {
+      "zh": "拔示巴"
+    },
+    "uriah": {
+      "zh": "乌利亚"
+    },
+    "amnon": {
+      "zh": "暗嫩"
+    },
+    "jonadab": {
+      "zh": "约拿达"
+    },
+    "tamar": {
+      "zh": "他玛"
+    },
+    "absalom": {
+      "zh": "押沙龙",
+      "figureId": "absalom"
+    },
+    "tekoa_woman": {
+      "zh": "提哥亚妇人"
+    },
+    "ahithophel": {
+      "zh": "亚希多弗"
+    },
+    "ittai": {
+      "zh": "以太"
+    },
+    "hushai": {
+      "zh": "户筛"
+    },
+    "shimei": {
+      "zh": "示每"
+    },
+    "amasa": {
+      "zh": "亚玛撒"
+    },
+    "barzillai": {
+      "zh": "巴西莱"
+    },
+    "ahimaaz": {
+      "zh": "亚希玛斯"
+    },
+    "sheba": {
+      "zh": "示巴"
+    },
+    "abel_woman": {
+      "zh": "亚比拉聪明妇人"
+    },
+    "rizpah": {
+      "zh": "利斯巴"
+    },
+    "benaiah": {
+      "zh": "比拿雅"
+    },
+    "gad": {
+      "zh": "迦得"
+    },
+    "araunah": {
+      "zh": "亚劳拿"
+    },
+    "ahimelech": {
+      "zh": "亚希米勒"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "洗革拉闻讣处决报信亚玛力人",
+        "event": "大卫回到洗革拉第三天，一亚玛力少年人带冠冕镯子来报扫罗与约拿单死讯并自称亲手杀死扫罗；大卫撕衣禁食哭号，并命少年人杀他讨罪。",
+        "placeId": "ke_ziklag",
+        "placeLabel": "洗革拉",
+        "placeRef": "撒下 1:1",
+        "cast": [
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 1:11"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 27,
+        "title": "大卫作弓歌哀悼扫罗与约拿单",
+        "event": "大卫作弓歌吊扫罗和他儿子约拿单，吩咐教导犹大人，哀叹英雄仆倒在基利波山、约拿单的爱情奇妙非常。",
+        "placeId": "ke_ziklag",
+        "placeLabel": "洗革拉",
+        "placeRef": "撒下 1:1",
+        "cast": [
+          "david"
+        ],
+        "approx": true,
+        "quiet": true
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "大卫上希伯仑受膏作犹大王",
+        "event": "大卫求问耶和华后，带二妻与随从上住希伯仑；犹大人膏大卫作犹大家王，大卫派人嘉许基列雅比人葬埋扫罗之义举。",
+        "placeId": "ke_tekoa",
+        "placeLabel": "希伯仑",
+        "placeRef": "撒下 2:1",
+        "cast": [
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 2:4"
+          },
+          {
+            "kind": "city",
+            "ref": "撒下 2:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文在希伯仑；地标库的希伯仑（gen_hebron）属创世记时代，同时代地标以提哥亚（ke_tekoa）就近挂靠，台口设于希伯仑城外干地示意。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 8,
+        "to": 11,
+        "title": "押尼珥在玛哈念立伊施波设",
+        "event": "扫罗元帅押尼珥将扫罗儿子伊施波设带过河到玛哈念，立他作以色列王二年；唯独犹大家归从大卫，大卫在希伯仑作王七年半。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念",
+        "placeRef": "撒下 2:8",
+        "cast": [
+          "abner",
+          "ishbosheth"
+        ]
+      },
+      {
+        "from": 12,
+        "to": 32,
+        "title": "基遍池旁交战与亚撒黑阵亡",
+        "event": "押尼珥与约押在基遍池旁相遇，两方各出十二名少年人交手互刺，战事大起；亚撒黑紧追押尼珥被枪刺死，约押吹角停战不再追赶。",
+        "placeId": "ex_gibeon",
+        "placeLabel": "基遍池旁",
+        "placeRef": "撒下 2:13",
+        "placeNote": "经文在基遍池旁及通基遍旷野路旁的亚玛山交战（撒下 2:13、24），台口设于基遍（ex_gibeon）南侧池旁露天干地示意。",
+        "cast": [
+          "abner",
+          "joab",
+          "abishai",
+          "asahel"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 2:17"
+          },
+          {
+            "kind": "shofar",
+            "ref": "撒下 2:28"
+          },
+          {
+            "kind": "tomb",
+            "ref": "撒下 2:32"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.848,
+          "lon": 35.182,
+          "label": "基遍池旁",
+          "clearKm": 4
+        }
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "两家争战与大卫在希伯仑众子",
+        "event": "扫罗家和大卫家争战许久，大卫家日见强盛；记大卫在希伯仑所生的暗嫩、基利押、押沙龙等六个儿子。",
+        "placeId": "ke_tekoa",
+        "placeLabel": "希伯仑",
+        "placeRef": "撒下 3:2",
+        "cast": [
+          "david"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文在希伯仑；地标库的希伯仑（gen_hebron）属创世记时代，同时代地标以提哥亚（ke_tekoa）就近挂靠，台口设于希伯仑城外干地示意。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 6,
+        "to": 16,
+        "title": "押尼珥与伊施波设决裂接回米甲",
+        "event": "伊施波设因妃嫔利斯巴责备押尼珥，押尼珥怒而转谋助大卫；大卫要求先归还妻子米甲，伊施波设遂从帕铁处接回米甲。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念一带",
+        "placeRef": "撒下 3:8",
+        "cast": [
+          "abner",
+          "ishbosheth",
+          "michal"
+        ],
+        "approx": true
+      },
+      {
+        "from": 17,
+        "to": 21,
+        "title": "押尼珥到希伯仑与大卫立约",
+        "event": "押尼珥劝说以色列长老与便雅悯人后，带二十人赴希伯仑见大卫；大卫设筵款待，押尼珥起行去招聚众人，平平安安而去。",
+        "placeId": "ke_tekoa",
+        "placeLabel": "希伯仑",
+        "placeRef": "撒下 3:20",
+        "cast": [
+          "abner",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 3:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文在希伯仑；地标库的希伯仑（gen_hebron）属创世记时代，同时代地标以提哥亚（ke_tekoa）就近挂靠，台口设于希伯仑城外干地示意。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 22,
+        "to": 39,
+        "title": "约押刺死押尼珥大卫为其举哀",
+        "event": "约押归来不顾大卫意，从西拉井追回押尼珥，在希伯仑城门瓮洞刺杀之报弟仇；大卫自证无罪，令众人穿麻哭丧，跟在棺后葬于希伯仑。",
+        "placeId": "ke_tekoa",
+        "placeLabel": "希伯仑城门",
+        "placeRef": "撒下 3:27",
+        "cast": [
+          "joab",
+          "abner",
+          "david",
+          "abishai"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "撒下 3:26"
+          },
+          {
+            "kind": "gate",
+            "ref": "撒下 3:27"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 3:31"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文在希伯仑；地标库的希伯仑（gen_hebron）属创世记时代，同时代地标以提哥亚（ke_tekoa）就近挂靠，台口设于希伯仑城外干地示意。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑",
+          "clearKm": 4
+        }
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "利甲与巴拿刺杀伊施波设",
+        "event": "伊施波设闻押尼珥死而手软；军长利甲与巴拿趁午热潜入卧房假作取麦子，刺杀睡午觉的伊施波设，割其首级连夜赶往希伯仑。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "伊施波设之家",
+        "placeRef": "撒下 4:5",
+        "cast": [
+          "ishbosheth",
+          "rechab",
+          "baanah"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒下 4:6"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 12,
+        "title": "大卫在希伯仑处死凶手葬首级",
+        "event": "利甲、巴拿献首级邀功，大卫斥责恶人杀义人于床上，命少年人将他们杀死断手脚挂在希伯仑池旁，将伊施波设首级葬在押尼珥墓里。",
+        "placeId": "ke_tekoa",
+        "placeLabel": "希伯仑",
+        "placeRef": "撒下 4:8",
+        "cast": [
+          "david",
+          "rechab",
+          "baanah"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "ref": "撒下 4:12"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文在希伯仑；地标库的希伯仑（gen_hebron）属创世记时代，同时代地标以提哥亚（ke_tekoa）就近挂靠，台口设于希伯仑城外干地示意。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑",
+          "clearKm": 4
+        }
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "以色列众支派在希伯仑膏大卫",
+        "event": "以色列众支派与长老到希伯仑与大卫立约，膏大卫作以色列王；大卫登基年三十岁，在希伯仑作王七年半，在耶路撒冷三十三年。",
+        "placeId": "ke_tekoa",
+        "placeLabel": "希伯仑",
+        "placeRef": "撒下 5:3",
+        "cast": [
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 5:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文在希伯仑；地标库的希伯仑（gen_hebron）属创世记时代，同时代地标以提哥亚（ke_tekoa）就近挂靠，台口设于希伯仑城外干地示意。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 6,
+        "to": 16,
+        "title": "攻取锡安保障建大卫城与宫殿",
+        "event": "大卫率众攻取耶布斯人的锡安保障，命名大卫城并周围筑墙；推罗王希兰运香柏木并派匠人为大卫建宫殿，大卫又生拿单、所罗门等儿女。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷大卫城",
+        "placeRef": "撒下 5:6",
+        "cast": [
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒下 5:11"
+          },
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "撒下 5:11"
+          },
+          {
+            "kind": "cedar",
+            "ref": "撒下 5:11"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 25,
+        "title": "利乏音谷两败非利士人",
+        "event": "非利士人两次布散在利乏音谷；大卫两次求问耶和华，先在巴力毗拉心击破敌军，再绕行桑林对面听树梢脚步声大败之至基色。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "保障与利乏音谷",
+        "placeRef": "撒下 5:18",
+        "cast": [
+          "david"
+        ],
+        "approx": true,
+        "placeNote": "利乏音谷紧邻耶路撒冷西南（撒下 5:18、22），经巴力毗拉心至桑林战地，于耶路撒冷西南谷地设露天台口示意。",
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "撒下 5:23"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 5:24"
+          }
+        ],
+        "stage": {
+          "lat": 31.762,
+          "lon": 35.215,
+          "label": "利乏音谷",
+          "clearKm": 4
+        }
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "从巴拉犹大运约柜乌撒被击杀",
+        "event": "大卫率三万人从巴拉犹大将神约柜放新车运来，乌撒、亚希约赶车，众人作乐；到拿艮禾场牛失前蹄，乌撒扶柜遭击杀，遂暂存俄别以东家三月。",
+        "placeId": "ex_kiriath_jearim",
+        "placeLabel": "巴拉犹大",
+        "placeRef": "撒下 6:2",
+        "cast": [
+          "david",
+          "uzzah",
+          "ahio"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒下 6:3"
+          },
+          {
+            "kind": "cattle",
+            "ref": "撒下 6:6"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 6:5"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒下 6:2"
+          },
+          {
+            "kind": "wagon",
+            "ref": "撒下 6:3"
+          },
+          {
+            "kind": "wheat",
+            "ref": "撒下 6:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "大卫从巴拉犹大（基列耶琳）起程运约柜，行至中途拿艮的禾场（撒下 6:2、6），于巴拉犹大东侧运约柜古道禾场设露天台口示意。",
+        "stage": {
+          "lat": 31.805,
+          "lon": 35.135,
+          "label": "拿艮禾场",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 12,
+        "to": 23,
+        "title": "欢呼抬约柜进大卫城米甲轻视",
+        "event": "大卫见俄别以东蒙福，便每走六步献牛羊，穿以弗得踊跃欢呼抬约柜进大卫城安放在帐幕；米甲从窗观看轻视之，回家讽刺遭大卫驳斥，终生无子。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "大卫城",
+        "placeRef": "撒下 6:12",
+        "cast": [
+          "david",
+          "michal"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "撒下 6:13"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒下 6:13"
+          },
+          {
+            "kind": "tent",
+            "ref": "撒下 6:17"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 6:19"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒下 6:12"
+          },
+          {
+            "kind": "shofar",
+            "ref": "撒下 6:15"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "拿单传神谕应许坚定大卫家室",
+        "event": "大卫住香柏木宫中，意为神建殿；神借先知拿单夜间传谕，言明神反要为大卫建立家室，其后裔必建殿宇、国位永远坚立。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 7:1",
+        "cast": [
+          "david",
+          "nathan"
+        ],
+        "scene": [
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒下 7:2"
+          },
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "撒下 7:1"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 29,
+        "title": "大卫坐神前感恩祈祷",
+        "event": "大卫王进去坐在耶和华面前谦卑赞美，述说唯耶和华是神、救赎以色列作子民，求神照所应许的坚定并赐福仆人的家直到永远。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷约柜前",
+        "placeRef": "撒下 7:18",
+        "cast": [
+          "david"
+        ],
+        "quiet": true
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "大卫征战四境设防营于大马色",
+        "event": "大卫治服非利士和摩押，又击败琐巴王哈大底谢与助战的大马色亚兰人二万二千，在大马色和以东设防营，将哈马王等所献金银铜器献给神。",
+        "placeId": "ke_dan",
+        "placeLabel": "大马色亚兰等地",
+        "placeRef": "撒下 8:5",
+        "cast": [
+          "david"
+        ],
+        "approx": true,
+        "placeNote": "本段记述多线战事，大马色的亚兰为明确防营地之一（撒下 8:6）；大马色（gen_damascus）属创世记时代地标，同时代以北境但城（ke_dan）就近挂靠，台口设于大马色亚兰地示意。",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 8:5"
+          },
+          {
+            "kind": "city",
+            "ref": "撒下 8:1"
+          },
+          {
+            "kind": "horse",
+            "ref": "撒下 8:4"
+          },
+          {
+            "kind": "wagon",
+            "count": 6,
+            "ref": "撒下 8:4"
+          },
+          {
+            "kind": "fortress",
+            "ref": "撒下 8:6"
+          }
+        ],
+        "stage": {
+          "lat": 33.51,
+          "lon": 36.29,
+          "label": "大马色亚兰地",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 15,
+        "to": 18,
+        "title": "大卫秉公行义与朝廷百官名单",
+        "event": "大卫作以色列众人的王秉公行义；约押作元帅，约沙法作史官，撒督和亚希米勒作祭司长，比拿雅统辖基利提人和比利提人。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 8:15",
+        "cast": [
+          "david",
+          "joab",
+          "zadok",
+          "ahimelech",
+          "benaiah"
+        ],
+        "approx": true,
+        "quiet": true
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "大卫寻访米非波设赐常同席",
+        "event": "大卫念及约拿单之约，经扫罗家仆人洗巴寻得罗底巴瘸腿的米非波设，归还扫罗一切田地由洗巴子仆耕种，使米非波设住耶路撒冷常与王同席。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 9:13",
+        "cast": [
+          "david",
+          "ziba",
+          "mephibosheth"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "亚扪王哈嫩羞辱大卫使臣",
+        "event": "亚扪王拿辖死后，大卫差臣仆慰问新王哈嫩；哈嫩误信首领谗言，剃去使臣一半胡须并割断下半截衣服，大卫命他们暂住耶利哥。",
+        "placeId": "sam_rabbah",
+        "placeLabel": "亚扪境内",
+        "placeRef": "撒下 10:2",
+        "placeNote": "大卫差臣仆赴亚扪王城慰问哈嫩（撒下 10:2–4），以亚扪王城拉巴（sam_rabbah）示意。",
+        "cast": [
+          "david",
+          "hanun"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "撒下 10:3"
+          }
+        ],
+        "approx": true
+      },
+      {
+        "from": 6,
+        "to": 14,
+        "title": "约押与亚比筛合破亚兰亚扪联军",
+        "event": "亚扪人招募亚兰人等三万三千联军前后摆阵；约押率精兵迎战亚兰人、亚比筛迎战亚扪人，合击破敌后约押回耶路撒冷。",
+        "placeId": "sam_rabbah",
+        "placeLabel": "亚扪城门与郊野",
+        "placeRef": "撒下 10:8",
+        "placeNote": "亚扪人在城门前、亚兰联军另在郊野摆阵（撒下 10:8；代上 19:7 记于米底巴前），于拉巴（sam_rabbah）南侧米底巴郊野设露天台口示意。",
+        "cast": [
+          "joab",
+          "abishai"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "撒下 10:8"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 10:9"
+          },
+          {
+            "kind": "city",
+            "ref": "撒下 10:12"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.745,
+          "lon": 35.815,
+          "label": "米底巴郊野",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 15,
+        "to": 19,
+        "title": "大卫渡河至希兰大败亚兰全军",
+        "event": "亚兰人再聚并从大河那边调兵至希兰；大卫亲率以色列众人渡约旦河迎战，杀七百辆战车的人、四万马兵及将军朔法，诸王遂和好归服。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "希兰",
+        "placeRef": "撒下 10:17",
+        "placeNote": "希兰位于约旦河东基列以北通亚兰大道（撒下 10:16–17），地标库未单列，以玛哈念（ke_mahanaim）东北侧希兰战地设露天台口示意。",
+        "cast": [
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 10:17"
+          },
+          {
+            "kind": "horse",
+            "ref": "撒下 10:18"
+          },
+          {
+            "kind": "wagon",
+            "count": 6,
+            "ref": "撒下 10:18"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 32.58,
+          "lon": 36.05,
+          "label": "希兰战地",
+          "clearKm": 4
+        }
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "约押围拉巴大卫见拔示巴犯奸",
+        "event": "春战之时大卫留在耶路撒冷，约押围攻拉巴；傍晚大卫在王宫平顶游行看见乌利亚之妻拔示巴沐浴，接来同房使她怀孕。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 11:1",
+        "cast": [
+          "joab",
+          "david",
+          "bathsheba"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "撒下 11:2"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 15,
+        "title": "召回乌利亚与暗写害命密信",
+        "event": "大卫从前线召回乌利亚并灌醉他，乌利亚仍睡宫门外不肯回家与妻同寝；大卫遂写密信交乌利亚带回给约押，吩咐退后使他战死。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 11:12",
+        "cast": [
+          "david",
+          "uriah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "撒下 11:8"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 27,
+        "title": "乌利亚战死拉巴城下大卫迎娶",
+        "event": "约押派乌利亚攻拉巴城墙最险处，乌利亚战死，使者报知大卫；哀哭日期过后大卫娶拔示巴生子，但耶和华甚不喜悦。",
+        "placeId": "sam_rabbah",
+        "placeLabel": "拉巴城下与耶路撒冷",
+        "placeRef": "撒下 11:16",
+        "placeNote": "乌利亚战死于亚扪拉巴城下，而后使者回禀耶路撒冷",
+        "cast": [
+          "joab",
+          "uriah",
+          "david",
+          "bathsheba"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "撒下 11:27"
+          },
+          {
+            "kind": "gate",
+            "ref": "撒下 11:23"
+          }
+        ],
+        "approx": true
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "拿单借富户夺羊比喻责备大卫",
+        "event": "耶和华差拿单来，借富户夺穷人唯一母羊羔的比喻引大卫定罪，遂直指「你就是那人」，预言刀剑不离其家；大卫认罪得免死，所生之子必死。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 12:1",
+        "cast": [
+          "nathan",
+          "david"
+        ]
+      },
+      {
+        "from": 15,
+        "to": 25,
+        "title": "长子病逝后生所罗门名耶底底亚",
+        "event": "孩子重病七日，大卫禁食躺地恳求，闻孩子死后反起来沐浴入殿敬拜吃饭；后大卫安慰拔示巴，她生所罗门，神借拿单赐名耶底底亚。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫与殿",
+        "placeRef": "撒下 12:20",
+        "cast": [
+          "david",
+          "bathsheba",
+          "nathan"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒下 12:16"
+          },
+          {
+            "kind": "tent",
+            "ref": "撒下 12:20"
+          }
+        ]
+      },
+      {
+        "from": 26,
+        "to": 31,
+        "title": "大卫亲征攻取亚扪京城拉巴",
+        "event": "约押攻下亚扪京城拉巴的水城后请大卫亲至取城；大卫攻取拉巴，戴上重一他连得嵌宝石金冠冕，夺财物待各城居民后回耶路撒冷。",
+        "placeId": "sam_rabbah",
+        "placeLabel": "亚扪京城拉巴",
+        "placeRef": "撒下 12:29",
+        "placeNote": "经文在亚扪京城拉巴，该地标未单列",
+        "cast": [
+          "joab",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 12:29"
+          },
+          {
+            "kind": "city",
+            "ref": "撒下 12:26"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "暗嫩装病玷辱他玛押沙龙怀恨",
+        "event": "大卫长子暗嫩听从狡猾朋友约拿达计谋装病，请王叫妹子他玛来作饼并强行玷辱她，随即赶出；他玛撕裂彩衣哭喊，胞兄押沙龙恨恶暗嫩。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 13:7",
+        "cast": [
+          "amnon",
+          "jonadab",
+          "tamar",
+          "david",
+          "absalom"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒下 13:7"
+          }
+        ]
+      },
+      {
+        "from": 23,
+        "to": 29,
+        "title": "巴力夏琐剪羊毛筵上杀暗嫩",
+        "event": "过了二年，押沙龙在靠近以法莲的巴力夏琐剪羊毛，邀暗嫩及王众子赴席；趁暗嫩饮酒畅快时命仆人将他杀死，王众子骑骡逃走。",
+        "placeId": null,
+        "placeLabel": "巴力夏琐",
+        "placeRef": "撒下 13:23",
+        "placeNote": "经文在靠近以法莲的巴力夏琐（撒下 13:23），该地标未单列，台口设于以法莲山地南缘露天地示意。",
+        "cast": [
+          "absalom",
+          "david",
+          "amnon"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "撒下 13:23"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.96,
+          "lon": 35.3,
+          "label": "巴力夏琐",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 30,
+        "to": 39,
+        "title": "王闻耗哀恸押沙龙逃往基述",
+        "event": "起初误传众子皆死令大卫撕衣躺地，约拿达说明唯暗嫩一人被杀，众子随后哭着回城；押沙龙逃往基述外祖达买处住了三年，王切切想念他。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 13:31",
+        "cast": [
+          "david",
+          "jonadab",
+          "absalom"
+        ],
+        "approx": true
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "约押往提哥亚延请聪明妇人",
+        "event": "约押知道王想念押沙龙，就打发人往提哥亚去请来一位聪明妇人，教导她假装居丧穿孝衣入宫向王陈情。",
+        "placeId": "ke_tekoa",
+        "toPlaceId": "ke_jerusalem_temple",
+        "placeLabel": "提哥亚至耶路撒冷",
+        "placeRef": "撒下 14:2",
+        "cast": [
+          "joab",
+          "tekoa_woman"
+        ]
+      },
+      {
+        "from": 4,
+        "to": 24,
+        "title": "提哥亚妇人进谏王准押沙龙回城",
+        "event": "提哥亚妇人编述二子争斗致死一事求王免杀余子，随即婉劝王不应放逐逃亡之子；王察出是约押主意，遂允约押去基述接回押沙龙，却不许见王面。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 14:4",
+        "cast": [
+          "tekoa_woman",
+          "david",
+          "joab",
+          "absalom"
+        ]
+      },
+      {
+        "from": 25,
+        "to": 33,
+        "title": "押沙龙烧麦田迫约押引见王",
+        "event": "押沙龙俊美无瑕，在耶路撒冷住满二年不得见王；他两次召约押不来，便命仆人放火烧约押大麦田，约押终为其说项，王叫来亲嘴复和。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 14:28",
+        "cast": [
+          "absalom",
+          "joab",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "wheat",
+            "ref": "撒下 14:30"
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "押沙龙在城门暗中笼络民心",
+        "event": "押沙龙预备车马并派五十人前导，每日早起站城门道旁拦截诉讼百姓，温柔慰问拉手亲嘴，暗中得了以色列人的心。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷城门道旁",
+        "placeRef": "撒下 15:2",
+        "cast": [
+          "absalom"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "撒下 15:2"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 15:6"
+          },
+          {
+            "kind": "horse",
+            "ref": "撒下 15:1"
+          }
+        ]
+      },
+      {
+        "from": 7,
+        "to": 12,
+        "title": "押沙龙往希伯仑吹角谋反作王",
+        "event": "押沙龙托言还愿获准带二百人往希伯仑，暗遣探子走遍各支派约闻角声称王，并请大卫谋士亚希多弗从基罗前来，叛势日盛。",
+        "placeId": "ke_tekoa",
+        "placeLabel": "希伯仑",
+        "placeRef": "撒下 15:10",
+        "cast": [
+          "absalom",
+          "ahithophel"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 15:11"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文在希伯仑；地标库的希伯仑（gen_hebron）属创世记时代，同时代地标以提哥亚（ke_tekoa）就近挂靠，台口设于希伯仑城外干地示意。",
+        "stage": {
+          "lat": 31.53,
+          "lon": 35.1,
+          "label": "希伯仑",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 13,
+        "to": 29,
+        "title": "大卫携众出逃命将约柜抬回城",
+        "event": "大卫闻报急带全家出逃，仅留十妃嫔守宫；迦特人以太誓死跟随同过汲沦溪，大卫嘱撒督与亚比亚他将约柜抬回耶路撒冷，留二子待命传信。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷外汲沦溪",
+        "placeRef": "撒下 15:23",
+        "cast": [
+          "david",
+          "ittai",
+          "zadok",
+          "abiathar"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 15:18"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒下 15:24"
+          },
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "撒下 15:16"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记大卫与百姓过汲沦溪上橄榄山（撒下 15:23、30），取耶路撒冷东侧山坡作示意。",
+        "stage": {
+          "lat": 31.778,
+          "lon": 35.246,
+          "label": "汲沦溪与橄榄山",
+          "clearKm": 2
+        }
+      },
+      {
+        "from": 30,
+        "to": 37,
+        "title": "大卫赤脚上橄榄山派户筛入城",
+        "event": "大卫蒙头赤脚哭上橄榄山，闻亚希多弗从叛便祈求神使其计变愚拙；在山顶遇朋友户筛，遂派他回城假意归顺押沙龙以破坏亚希多弗之谋。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "橄榄山与耶路撒冷",
+        "placeRef": "撒下 15:30",
+        "cast": [
+          "david",
+          "hushai",
+          "absalom"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 15:30"
+          }
+        ]
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "洗巴牵驴献粮谗毁米非波设",
+        "event": "大卫刚过橄榄山顶，洗巴拉两匹驴驮面饼、果饼和酒前来，诬称米非波设留耶路撒冷妄想复位；大卫轻信其言，将米非波设家产全归洗巴。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "橄榄山顶前方",
+        "placeRef": "撒下 16:1",
+        "cast": [
+          "david",
+          "ziba"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "donkeys",
+            "count": 2,
+            "ref": "撒下 16:1"
+          }
+        ],
+        "placeNote": "经文记大卫刚过橄榄山顶遇洗巴（撒下 16:1），取橄榄山脊作示意。",
+        "stage": {
+          "lat": 31.778,
+          "lon": 35.246,
+          "label": "橄榄山顶",
+          "clearKm": 2
+        }
+      },
+      {
+        "from": 5,
+        "to": 14,
+        "title": "示每在巴户琳投石咒骂大卫",
+        "event": "大卫到巴户琳时，扫罗族示每随行在山坡扔石头扬土咒骂大卫流扫罗家血；大卫拦阻亚比筛杀他，言或因受骂得神怜悯。",
+        "placeId": null,
+        "placeLabel": "巴户琳",
+        "placeRef": "撒下 16:5",
+        "placeNote": "经文在巴户琳，该地标未单列",
+        "cast": [
+          "david",
+          "shimei",
+          "abishai"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 16:6"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.792,
+          "lon": 35.282,
+          "label": "巴户琳山坡",
+          "clearKm": 3
+        }
+      },
+      {
+        "from": 15,
+        "to": 23,
+        "title": "押沙龙入耶路撒冷听亚希多弗谋",
+        "event": "押沙龙进耶路撒冷接纳户筛；亚希多弗献计于众人眼前公开决裂，让人在宫殿平顶支搭帐棚，押沙龙竟亲近大卫留下的妃嫔。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 16:15",
+        "cast": [
+          "absalom",
+          "ahithophel",
+          "hushai"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "撒下 16:22"
+          },
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "撒下 16:21"
+          }
+        ]
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "户筛巧破亚希多弗急袭之计",
+        "event": "亚希多弗献策今夜率一万二千人单杀疲乏的大卫；押沙龙又问户筛，户筛力陈大卫如失崽母熊宜集全国大军缓攻，神使众人采纳户筛之计。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 17:1",
+        "cast": [
+          "ahithophel",
+          "absalom",
+          "hushai"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 17:4"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 23,
+        "title": "二使藏井报信大卫渡约旦河",
+        "event": "户筛托祭司报信催大卫连夜过河；亚希玛斯与约拿单在巴户琳躲入井中瞒过追兵，报信使大卫天亮前全军渡过约旦河；亚希多弗见计败自缢。",
+        "placeId": null,
+        "placeLabel": "巴户琳至约旦河",
+        "placeRef": "撒下 17:18",
+        "placeNote": "经文经隐罗结、巴户琳至约旦河渡口",
+        "cast": [
+          "hushai",
+          "zadok",
+          "abiathar",
+          "david",
+          "ahithophel"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "撒下 17:18"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "撒下 17:23"
+          },
+          {
+            "kind": "tomb",
+            "ref": "撒下 17:23"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.837,
+          "lon": 35.547,
+          "label": "巴户琳至约旦河渡口",
+          "clearKm": 3
+        }
+      },
+      {
+        "from": 24,
+        "to": 29,
+        "title": "大卫抵玛哈念巴西莱等供粮",
+        "event": "大卫抵达玛哈念，押沙龙立亚玛撒为元帅亦过河营于基列；拉巴人朔比、玛吉和基列的罗基琳人巴西莱备齐被褥、器皿、谷豆、蜂蜜和绵羊供给大卫军民。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念",
+        "placeRef": "撒下 17:24",
+        "cast": [
+          "david",
+          "absalom",
+          "amasa",
+          "barzillai"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "撒下 17:29"
+          },
+          {
+            "kind": "wheat",
+            "ref": "撒下 17:28"
+          }
+        ]
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "玛哈念阅兵嘱咐宽待押沙龙",
+        "event": "大卫点兵分归约押、亚比筛、以太三队，从军士劝留在城里；大卫站在城门旁阅兵出征，当众嘱咐三将务要宽待少年人押沙龙。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念城门",
+        "placeRef": "撒下 18:4",
+        "cast": [
+          "david",
+          "joab",
+          "abishai",
+          "ittai"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "撒下 18:4"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 18:4"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 18,
+        "title": "以法莲树林交战押沙龙被杀",
+        "event": "两军在以法莲树林激战，以色列人阵亡二万；押沙龙骑骡过橡树时头发被密枝绕住悬空，约押不顾王命以三杆短枪刺透其心并由少年人杀之，乱石埋尸。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "以法莲树林",
+        "placeRef": "撒下 18:6",
+        "cast": [
+          "joab",
+          "absalom"
+        ],
+        "approx": true,
+        "placeNote": "交战在河东基列一带的以法莲树林，近玛哈念",
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "撒下 18:9"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 18:7"
+          },
+          {
+            "kind": "shofar",
+            "ref": "撒下 18:16"
+          },
+          {
+            "kind": "pit",
+            "ref": "撒下 18:17"
+          }
+        ],
+        "stage": {
+          "lat": 32.17,
+          "lon": 35.63,
+          "label": "以法莲树林",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 19,
+        "to": 33,
+        "title": "玛哈念城门闻丧大卫恸哭",
+        "event": "约押派古示人报信，亚希玛斯随后抢先跑到；大卫坐在城瓮见二人先后报捷与死讯，便伤恸上城门楼哭喊愿替押沙龙死。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念城门楼",
+        "placeRef": "撒下 18:24",
+        "cast": [
+          "joab",
+          "ahimaaz",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "撒下 18:24"
+          }
+        ]
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "约押直谏劝王坐城门安慰众军",
+        "event": "众军因王痛哭羞愧暗暗进城；约押入内直谏指责王爱恨倒置、若不出面安慰今夜必众叛亲离，大卫遂起身坐在城门口见百姓。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "玛哈念城门口",
+        "placeRef": "撒下 19:8",
+        "cast": [
+          "joab",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "撒下 19:8"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 19:8"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 23,
+        "title": "过约旦河回吉甲大卫赦免示每",
+        "event": "以色列与犹大挽回心意迎王回宫，大卫许以亚玛撒代约押作元帅；渡约旦河时洗巴与示每涉水迎接，示每俯伏认罪，大卫拦住亚比筛起誓不杀他。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "吉甲与约旦河渡口",
+        "placeRef": "撒下 19:15",
+        "cast": [
+          "david",
+          "zadok",
+          "abiathar",
+          "shimei",
+          "ziba",
+          "abishai"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 19:17"
+          },
+          {
+            "kind": "boat",
+            "ref": "撒下 19:18"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记犹大人在吉甲迎王、王过约旦河（撒下 19:15-18、40）；吉甲（ex_gilgal）属征服时代地标，同时代以耶路撒冷（ke_jerusalem_temple，大卫回程所向）挂靠，台口设于约旦河西岸吉甲一带干地示意。",
+        "stage": {
+          "lat": 31.868,
+          "lon": 35.51,
+          "label": "吉甲与约旦河渡口",
+          "clearKm": 3
+        }
+      },
+      {
+        "from": 24,
+        "to": 30,
+        "title": "米非波设迎王申辩均分田产",
+        "event": "未曾修脚剃须洗衣的米非波设迎王申诉遭仆人洗巴欺哄谗毁；大卫命他与洗巴均分地土，米非波设言只要王平平安安回宫，全归洗巴亦可。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 19:25",
+        "cast": [
+          "david",
+          "mephibosheth"
+        ]
+      },
+      {
+        "from": 31,
+        "to": 43,
+        "title": "辞别巴西莱过河抵吉甲起争论",
+        "event": "八旬的巴西莱送王过河，辞谢入京养老只荐金罕同行；王亲嘴祝福巴西莱后到吉甲，以色列人与犹大人为迎王先后起硬话争执。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "约旦河至吉甲",
+        "placeRef": "撒下 19:40",
+        "cast": [
+          "barzillai",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 19:40"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记犹大人在吉甲迎王、王过约旦河（撒下 19:15-18、40）；吉甲（ex_gilgal）属征服时代地标，同时代以耶路撒冷（ke_jerusalem_temple，大卫回程所向）挂靠，台口设于约旦河西岸吉甲一带干地示意。",
+        "stage": {
+          "lat": 31.868,
+          "lon": 35.51,
+          "label": "吉甲与约旦河渡口",
+          "clearKm": 3
+        }
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "示巴吹角叛乱大卫回耶路撒冷",
+        "event": "便雅悯匪徒示巴趁两方争执吹角号召以色列人离开大卫，唯犹大人紧随王回耶路撒冷；王将十个守宫妃嫔终身禁闭养活。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷王宫",
+        "placeRef": "撒下 20:3",
+        "cast": [
+          "sheba",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒下 20:3"
+          },
+          {
+            "kind": "shofar",
+            "ref": "撒下 20:1"
+          },
+          {
+            "kind": "palace",
+            "count": 1,
+            "ref": "撒下 20:3"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 13,
+        "title": "基遍大磐石旁约押刺杀亚玛撒",
+        "event": "亚玛撒招兵耽延，大卫改派亚比筛追示巴；在基遍大磐石旁亚玛撒前来会合，约押假作扶须亲嘴，拾起掉出的刀刺杀亚玛撒后率军追赶。",
+        "placeId": "ex_gibeon",
+        "placeLabel": "基遍大磐石",
+        "placeRef": "撒下 20:8",
+        "placeNote": "经文在基遍的大磐石旁（撒下 20:8），以基遍（ex_gibeon）示意。",
+        "cast": [
+          "david",
+          "amasa",
+          "abishai",
+          "joab"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 20:13"
+          }
+        ],
+        "approx": true
+      },
+      {
+        "from": 14,
+        "to": 26,
+        "title": "围亚比拉聪明妇人丢出示巴首级",
+        "event": "示巴躲入伯玛迦的亚比拉；约押筑垒撞城时，城上一聪明妇人陈情保城，转劝众人割下示巴首级丢出城墙外，约押吹角撤军回京复任元帅。",
+        "placeId": "ke_dan",
+        "placeLabel": "伯玛迦的亚比拉",
+        "placeRef": "撒下 20:15",
+        "placeNote": "伯玛迦的亚比拉在但城以西不远，地标库未单列，就近挂但城（ke_dan），台口设于亚比拉示意。",
+        "cast": [
+          "joab",
+          "sheba",
+          "abel_woman"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒下 20:15"
+          },
+          {
+            "kind": "shofar",
+            "ref": "撒下 20:22"
+          },
+          {
+            "kind": "city",
+            "ref": "撒下 20:19"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 33.25,
+          "lon": 35.58,
+          "label": "亚比拉",
+          "clearKm": 4
+        }
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "三年饥荒交扫罗七子并葬骸骨",
+        "event": "大卫年间连年饥荒三年，求问得知因扫罗曾杀基遍人；大卫爱惜米非波设，乃将扫罗七个子孙交基遍人悬于基比亚，利斯巴搭棚守尸，王又迁葬扫罗与约拿单骸骨。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "基比亚与洗拉",
+        "placeRef": "撒下 21:6",
+        "cast": [
+          "david",
+          "rizpah"
+        ],
+        "scene": [
+          {
+            "kind": "booth",
+            "ref": "撒下 21:10"
+          },
+          {
+            "kind": "wheat",
+            "ref": "撒下 21:9"
+          },
+          {
+            "kind": "tomb",
+            "ref": "撒下 21:14"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记利斯巴在基比亚磐石上搭麻布守尸（撒下 21:9-10），取基比亚城外山坡作示意。",
+        "stage": {
+          "lat": 31.828,
+          "lon": 35.238,
+          "label": "基比亚山坡",
+          "clearKm": 3
+        }
+      },
+      {
+        "from": 15,
+        "to": 22,
+        "title": "与非利士伟人四度交战获胜",
+        "event": "大卫再战非利士人时疲乏遇险，亚比筛击杀伟人以实比诺，众臣遂起誓不许大卫再亲征；其后众勇士在歌伯与迦特又连杀三个伟人。",
+        "placeId": "ke_gath",
+        "placeLabel": "歌伯与迦特",
+        "placeRef": "撒下 21:20",
+        "cast": [
+          "david",
+          "abishai"
+        ],
+        "approx": true,
+        "placeNote": "涵盖歌伯与迦特等地与非利士伟人交战"
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 51,
+        "title": "大卫脱险向耶和华颂赞之诗",
+        "event": "大卫被神救拔脱离一切仇敌与扫罗之手，向耶和华作长诗称颂神是他的岩石、山寨、磐石、盾牌与高台，在极难中垂听并赐极大的救恩与他的受膏者。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 22:1",
+        "cast": [
+          "david"
+        ],
+        "approx": true,
+        "quiet": true
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "大卫末了之言论公义作王与永约",
+        "event": "大卫末了之言称圣灵借他口说话，论公义敬畏神执掌权柄的君王如无云清晨晴光，并见证神与他立永远坚稳之约，恶人必如荆棘被焚。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 23:1",
+        "cast": [
+          "david"
+        ],
+        "approx": true,
+        "quiet": true
+      },
+      {
+        "from": 8,
+        "to": 17,
+        "title": "三大勇士战绩与取伯利恒井水",
+        "event": "记亚底挪、以利亚撒、沙玛三大勇士事迹；大卫在亚杜兰洞渴想伯利恒城门旁井水，三勇士闯过敌营打水奉上，大卫因如同他们的血不敢喝而奠于神前。",
+        "placeId": "ke_adullam",
+        "placeLabel": "亚杜兰洞与伯利恒井",
+        "placeRef": "撒下 23:13",
+        "cast": [
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "撒下 23:15"
+          },
+          {
+            "kind": "gate",
+            "ref": "撒下 23:15"
+          },
+          {
+            "kind": "cave",
+            "count": 1,
+            "ref": "撒下 23:13"
+          },
+          {
+            "kind": "fortress",
+            "count": 1,
+            "ref": "撒下 23:14"
+          },
+          {
+            "kind": "men",
+            "ref": "撒下 23:13"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 39,
+        "title": "亚比筛比拿雅及三十七勇士名录",
+        "event": "记亚比筛举枪杀三百人，比拿雅雪日下坑杀狮并夺枪杀壮硕埃及人作护卫长，以及亚撒黑、乌利亚等共三十七位大卫勇士名录。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 23:23",
+        "cast": [
+          "david",
+          "abishai",
+          "benaiah"
+        ],
+        "approx": true,
+        "quiet": true
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "大卫命约押走遍以色列数点人数",
+        "event": "耶和华向以色列发怒，大卫不顾约押劝阻，执意差派元帅约押与众军长从但到别是巴走遍全境数点百姓数目。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "撒下 24:4",
+        "cast": [
+          "david",
+          "joab"
+        ],
+        "approx": true
+      },
+      {
+        "from": 5,
+        "to": 9,
+        "title": "约押走遍以色列数点人数呈报",
+        "event": "约押和军长过约旦河经亚罗珥、基列、但雅安、西顿、推罗直到南方别是巴，历九个月零二十天回耶路撒冷呈报以色列八十万、犹大五十万勇士。",
+        "placeId": "ke_dan",
+        "placeLabel": "约旦河东、但至别是巴",
+        "placeRef": "撒下 24:7",
+        "cast": [
+          "joab"
+        ],
+        "approx": true
+      },
+      {
+        "from": 10,
+        "to": 17,
+        "title": "大卫选三日瘟疫亚劳拿禾场止灾",
+        "event": "大卫自责愚昧求赦，先见迦得奉神谕令在七年饥荒、三月逃难、三日瘟疫中择一；大卫愿落神手，民间死七万人后神在亚劳拿禾场止住灭民之灾。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷亚劳拿禾场",
+        "placeRef": "撒下 24:16",
+        "cast": [
+          "david",
+          "gad"
+        ],
+        "scene": [
+          {
+            "kind": "wheat",
+            "ref": "撒下 24:16"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 25,
+        "title": "按价买亚劳拿禾场与牛筑坛献祭",
+        "event": "迦得嘱大卫上亚劳拿禾场筑坛；亚劳拿愿奉上禾场、牛与农具木轭，大卫执意用五十舍客勒银子按价买下，在那里筑坛献祭，瘟疫止住。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷亚劳拿禾场",
+        "placeRef": "撒下 24:18",
+        "cast": [
+          "gad",
+          "david",
+          "araunah"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "撒下 24:22"
+          },
+          {
+            "kind": "altar",
+            "ref": "撒下 24:25"
+          },
+          {
+            "kind": "wheat",
+            "ref": "撒下 24:18"
+          }
+        ]
+      }
+    ]
+  }
+}

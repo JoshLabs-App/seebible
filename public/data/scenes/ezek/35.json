@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 35,
+ "status": "reviewed",
+ "description": "命以西结面向西珥山发预言，斥以东怀永仇在以色列遭难时将民交与刀剑并觊觎两国地业，宣告必使西珥山和以东全地成为永久荒凉无人经过。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 35:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 35:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 35:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 35:1",
+   "verses": "1-15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "向西珥山预言以东幸灾必荒凉",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

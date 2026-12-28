@@ -1,0 +1,258 @@
+{
+ "book": "esth",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "第三日，以斯帖穿朝服进王宫内院对殿站立，王在殿里宝座上向她伸出手中金杖，以斯帖向前摸杖头。王带哈曼赴以斯帖头次筵席，酒席筵前王问她所求，以斯帖请王与哈曼明日再赴第二次筵席。哈曼欢喜出宫，却见末底改在朝门不起不动而满心恼怒；回家向妻细利斯与众友夸耀荣耀并诉此事，听从其言造立一个五丈高的木架，欲明早求王将末底改挂在其上。",
+ "place": {
+  "id": "ke_susa",
+  "zh": "书珊城王宫内院与哈曼家",
+  "ref": "斯 5:1-10"
+ },
+ "time": {
+  "zh": "第三日",
+  "ref": "斯 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "susa_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -2.5
+   ],
+   "action": "王宫内院与大殿",
+   "ref": "斯 5:1",
+   "verses": "1-9",
+   "registered": true
+  },
+  {
+   "id": "throne",
+   "asset": "prop.throne_royal",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -1.4
+   ],
+   "action": "王在殿里坐的宝座，对着殿门",
+   "ref": "斯 5:1",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "scepter",
+   "asset": "prop.royal_scepter",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    -1.2
+   ],
+   "action": "王向以斯帖伸出的金杖",
+   "ref": "斯 5:2",
+   "verses": "2",
+   "registered": true
+  },
+  {
+   "id": "banquet_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.2
+   ],
+   "action": "以斯帖为王与哈曼预备的头次筵席",
+   "ref": "斯 5:4",
+   "verses": "4-8",
+   "registered": true
+  },
+  {
+   "id": "king_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2,
+    -1.4
+   ],
+   "action": "末底改所在的朝门",
+   "ref": "斯 5:9",
+   "verses": "9-13",
+   "registered": true
+  },
+  {
+   "id": "haman_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    4.6,
+    -1.5
+   ],
+   "action": "哈曼的家（听从妻友之言作五丈高木架）",
+   "ref": "斯 5:10",
+   "verses": "10-14",
+   "registered": true
+  },
+  {
+   "id": "ahasuerus",
+   "asset": "person.ahasuerus.king",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.9
+   ],
+   "action": "在宝座上施恩伸金杖，带哈曼赴以斯帖筵席",
+   "ref": "斯 5:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "亚哈随鲁",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -0.8,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esther",
+   "asset": "person.esther.queen",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.1
+   ],
+   "action": "穿朝服进内院站立，向前摸杖头并请王与哈曼赴筵",
+   "ref": "斯 5:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "以斯帖",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      -0.8,
+      -0.9
+     ]
+    },
+    {
+     "from": 4,
+     "at": [
+      0.3,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "haman_banquet",
+   "asset": "person.haman.official",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.4
+   ],
+   "action": "随王赴以斯帖预备的头次筵席",
+   "ref": "斯 5:5",
+   "verses": "5-8",
+   "registered": true,
+   "label": "哈曼"
+  },
+  {
+   "id": "haman_home",
+   "asset": "person.haman.official",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.5
+   ],
+   "action": "出宫见末底改不动而恼怒，回家与细利斯及众友商议作五丈高木架",
+   "ref": "斯 5:9",
+   "verses": "9-14",
+   "registered": true,
+   "label": "哈曼",
+   "enterFrom": "haman_banquet",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      3.8,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mordecai",
+   "asset": "person.mordecai.prime",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.3
+   ],
+   "action": "在朝门不起身，连身也不动",
+   "ref": "斯 5:9",
+   "verses": "9-13",
+   "registered": true,
+   "label": "末底改"
+  },
+  {
+   "id": "zeresh",
+   "asset": "person.zeresh.wife",
+   "anchor": "center",
+   "at": [
+    4.7,
+    -0.5
+   ],
+   "action": "与众友建议哈曼立一个五丈高的木架",
+   "ref": "斯 5:10",
+   "verses": "10-14",
+   "registered": true,
+   "label": "细利斯"
+  },
+  {
+   "id": "friends",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    5.4,
+    -0.2
+   ],
+   "action": "哈曼请到家中的众朋友，同议立木架",
+   "ref": "斯 5:10",
+   "verses": "10-14",
+   "registered": true,
+   "label": "哈曼众友"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "王伸金杖并赴头次筵席",
+   "focus": [
+    "susa_palace",
+    "throne",
+    "scepter",
+    "banquet_table",
+    "ahasuerus",
+    "esther",
+    "haman_banquet"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-14",
+   "title": "哈曼恼怒末底改立五丈木架",
+   "focus": [
+    "king_gate",
+    "haman_house",
+    "haman_home",
+    "mordecai",
+    "zeresh",
+    "friends"
+   ]
+  }
+ ]
+}

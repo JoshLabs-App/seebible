@@ -1,0 +1,101 @@
+{
+ "book": "luke",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "众税吏和罪人都挨近耶稣要听他讲道，法利赛人和文士私下议论他接待罪人又同他们吃饭。耶稣于是连设失羊、失钱与浪子回头三个比喻，显明父神与天上为罪人悔改欢喜快乐。",
+ "place": {
+  "id": "gp_bethany_jordan",
+  "zh": "往耶路撒冷路上",
+  "ref": "路 15:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.55
+   ],
+   "action": "接待税吏和罪人，对着门徒、众人与私议的法利赛人设失羊失钱浪子三喻",
+   "ref": "路 15:3",
+   "verses": "1-32",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "back-left",
+   "at": [
+    -1.45,
+    -0.65
+   ],
+   "count": 1,
+   "action": "随行在耶稣身旁听讲三喻",
+   "ref": "路 15:1",
+   "verses": "1-32",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "tax_collectors",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-left",
+   "at": [
+    -0.85,
+    0.15
+   ],
+   "count": 1,
+   "action": "众税吏和罪人都挨近耶稣，要听他讲道",
+   "ref": "路 15:1",
+   "verses": "1-32",
+   "registered": true,
+   "label": "税吏罪人"
+  },
+  {
+   "id": "pharisees_scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.35,
+    -0.1
+   ],
+   "count": 1,
+   "action": "法利赛人和文士私下议论耶稣接待罪人并同吃饭",
+   "ref": "路 15:2",
+   "verses": "2-32",
+   "registered": true,
+   "label": "法利赛人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "接纳罪人设失羊与失钱二喻",
+   "focus": [
+    "jesus",
+    "disciples",
+    "tax_collectors",
+    "pharisees_scribes"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-32",
+   "title": "浪子回头与慈父长子之喻",
+   "focus": [
+    "jesus",
+    "disciples",
+    "tax_collectors",
+    "pharisees_scribes"
+   ]
+  }
+ ]
+}

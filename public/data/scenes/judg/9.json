@@ -1,0 +1,349 @@
+{
+ "book": "judg",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "基甸之子亚比米勒借示剑母舅与巴力庙银雇匪，在俄弗拉磐石上杀尽七十弟兄，唯幼弟约坦躲藏逃生；示剑人在橡树柱旁立他为王。约坦登基利心山顶讲荆棘为王寓言咒诅乱党后逃走。三年后示剑人信靠迦勒反叛，邑宰西布勒密报亚比米勒伏兵破示剑、杀民撒盐，并砍撒们山树枝纵火烧死示剑楼内约千人；后攻提备斯楼门时被楼顶妇人抛下上磨石打破脑骨，令侍卫刺死自己。",
+ "place": {
+  "id": "ex_shechem_ebal",
+  "zh": "示剑 · 基利心山 · 提备斯",
+  "ref": "士 9:6"
+ },
+ "time": {
+  "zh": "夜间埋伏至早晨日出（第三幕）",
+  "ref": "士 9:33",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "abimelech_s1",
+   "asset": "person.abimelech.king",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.2
+   ],
+   "action": "在俄弗拉杀七十弟兄，在示剑橡树柱旁被立为王",
+   "ref": "士 9:5",
+   "verses": "1-6",
+   "registered": true,
+   "label": "亚比米勒"
+  },
+  {
+   "id": "jotham_s1",
+   "asset": "person.jotham.prime",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.5
+   ],
+   "action": "耶路巴力的小儿子约坦躲藏逃生",
+   "ref": "士 9:5",
+   "verses": "5",
+   "registered": true,
+   "label": "约坦"
+  },
+  {
+   "id": "shechem_s1",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.1
+   ],
+   "action": "示剑人与米罗人在橡树柱旁立亚比米勒为王",
+   "ref": "士 9:6",
+   "verses": "3-6",
+   "registered": true,
+   "label": "示剑众人"
+  },
+  {
+   "id": "oak",
+   "asset": "flora.oak.mamre",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.2
+   ],
+   "action": "示剑的橡树",
+   "ref": "士 9:6",
+   "verses": "6",
+   "registered": true
+  },
+  {
+   "id": "pillar_stone",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -1
+   ],
+   "action": "示剑橡树旁的柱子",
+   "ref": "士 9:6",
+   "verses": "6",
+   "registered": true
+  },
+  {
+   "id": "jotham_mount",
+   "asset": "person.jotham.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.5
+   ],
+   "action": "站在基利心山顶向示剑人高呼讲树木寓言，随后逃往比珥",
+   "ref": "士 9:7",
+   "verses": "7-21",
+   "registered": true,
+   "label": "约坦",
+   "enterFrom": "jotham_s1",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      -3,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shechem_s2",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1,
+    0.4
+   ],
+   "action": "在基利心山下听约坦高呼喊叫的示剑人",
+   "ref": "士 9:7",
+   "verses": "7-20",
+   "registered": true,
+   "label": "示剑人"
+  },
+  {
+   "id": "abimelech_s3",
+   "asset": "person.abimelech.king",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0
+   ],
+   "action": "夜间埋伏败迦勒，攻夺示剑拆毁撒盐并放火烧示剑楼",
+   "ref": "士 9:45",
+   "verses": "22-49",
+   "registered": true,
+   "label": "亚比米勒",
+   "enterFrom": "abimelech_s1",
+   "walk": [
+    {
+     "from": 35,
+     "at": [
+      -0.3,
+      -0.1
+     ]
+    },
+    {
+     "from": 48,
+     "at": [
+      1.8,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gaal",
+   "asset": "person.gaal.prime",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "煽惑示剑人反叛，站在城门口交战败逃被逐",
+   "ref": "士 9:26",
+   "verses": "26-41",
+   "registered": true,
+   "label": "迦勒",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      2.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zebul",
+   "asset": "person.zebul.prime",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.6
+   ],
+   "action": "示剑邑宰悄悄打发人密报亚比米勒并赶出迦勒",
+   "ref": "士 9:30",
+   "verses": "30-41",
+   "registered": true,
+   "label": "西布勒"
+  },
+  {
+   "id": "shechem_s3",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.5
+   ],
+   "action": "跟随迦勒出城交战，后约千人在卫所被火烧死",
+   "ref": "士 9:39",
+   "verses": "23-49",
+   "registered": true,
+   "label": "示剑人"
+  },
+  {
+   "id": "gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.7
+   ],
+   "action": "示剑城门口",
+   "ref": "士 9:35",
+   "verses": "35-44",
+   "registered": true
+  },
+  {
+   "id": "tower_shechem",
+   "asset": "building.tower_shechem",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -2
+   ],
+   "action": "巴力比利土庙的卫所（示剑楼），被亚比米勒烧毁",
+   "ref": "士 9:46",
+   "verses": "46-49",
+   "registered": true
+  },
+  {
+   "id": "abimelech_s4",
+   "asset": "person.abimelech.king",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.2
+   ],
+   "action": "攻提备斯挨近楼门，被上磨石打破脑骨命侍卫刺死",
+   "ref": "士 9:52",
+   "verses": "50-56",
+   "registered": true,
+   "label": "亚比米勒",
+   "enterFrom": "abimelech_s3"
+  },
+  {
+   "id": "armor_bearer",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.1
+   ],
+   "action": "拿亚比米勒兵器的少年人，拔刀将他刺透",
+   "ref": "士 9:54",
+   "verses": "54",
+   "registered": true,
+   "label": "兵器少年"
+  },
+  {
+   "id": "thebez_woman",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.6
+   ],
+   "action": "在提备斯坚固楼顶把上磨石抛在亚比米勒头上",
+   "ref": "士 9:53",
+   "verses": "53",
+   "registered": true,
+   "label": "提备斯妇"
+  },
+  {
+   "id": "millstone",
+   "asset": "prop.millstone",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.4
+   ],
+   "action": "妇人从楼顶抛下的上磨石",
+   "ref": "士 9:53",
+   "verses": "53",
+   "registered": true
+  },
+  {
+   "id": "thebez_tower",
+   "asset": "building.tower_penuel",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -1.9
+   ],
+   "action": "提备斯城中的坚固楼",
+   "ref": "士 9:51",
+   "verses": "51-53",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "亚比米勒杀七十弟兄在示剑称王",
+   "focus": [
+    "abimelech_s1",
+    "jotham_s1",
+    "shechem_s1",
+    "oak",
+    "pillar_stone"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-21",
+   "title": "约坦在基利心山讲荆棘为王寓言",
+   "focus": [
+    "jotham_mount",
+    "shechem_s2"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-49",
+   "title": "示剑叛乱与亚比米勒屠城烧楼",
+   "focus": [
+    "abimelech_s3",
+    "gaal",
+    "zebul",
+    "shechem_s3",
+    "gate",
+    "tower_shechem"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "50-57",
+   "title": "攻提备斯楼顶妇人抛磨石毙命",
+   "focus": [
+    "abimelech_s4",
+    "armor_bearer",
+    "thebez_woman",
+    "millstone",
+    "thebez_tower"
+   ]
+  }
+ ]
+}

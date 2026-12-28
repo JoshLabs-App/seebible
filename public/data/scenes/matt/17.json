@@ -1,0 +1,311 @@
+{
+ "book": "matt",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "过了六天，耶稣带彼得、雅各和约翰暗暗上高山，在他们面前变了形像，摩西和以利亚显现同他说话；光明云彩遮盖他们，天父声音宣告「这是我的爱子，我所喜悦的，你们要听他」。下山到了众人那里，一人跪求怜悯门徒不能医治的癫痫儿子，耶稣斥鬼出来孩子便痊愈。在加利利他二度预言被交人手杀害与第三日复活。到了迦百农，有人向彼得问纳丁税，主命彼得往海边钓鱼取先钓上来鱼口中的一块钱作二人的税银。",
+ "place": {
+  "id": "gp_caesarea_philippi",
+  "zh": "高山之上与迦百农",
+  "ref": "太 17:1,24"
+ },
+ "time": {
+  "zh": "过了六天",
+  "ref": "太 17:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "transfiguration_light",
+   "asset": "prop.transfiguration_radiance",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -1.2
+   ],
+   "action": "高山变像时脸面明亮如日头、衣裳洁白如光及光明云彩",
+   "ref": "太 17:2",
+   "verses": "2-8",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.9
+   ],
+   "action": "高山变像、下山赶鬼医癫痫孩子、加利利预言受难、迦百农命彼得钓鱼纳税",
+   "ref": "太 17:2",
+   "verses": "1-27",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      0.2,
+      -0.7
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      1.8,
+      -0.9
+     ]
+    },
+    {
+     "from": 25,
+     "at": [
+      2.2,
+      -1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "back-left",
+   "at": [
+    -2.5,
+    -1.1
+   ],
+   "action": "在高山上显现同耶稣说话",
+   "ref": "太 17:3",
+   "verses": "3-7",
+   "registered": true,
+   "label": "摩西"
+  },
+  {
+   "id": "elijah",
+   "asset": "person.elijah.prophet",
+   "anchor": "right",
+   "at": [
+    -1.1,
+    -1.1
+   ],
+   "action": "在高山上显现同耶稣说话",
+   "ref": "太 17:3",
+   "verses": "3-7",
+   "registered": true,
+   "label": "以利亚"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -2.4,
+    -0.2
+   ],
+   "action": "高山提议搭棚，后在迦百农答收丁税人并往海边陆地岸边钓鱼",
+   "ref": "太 17:4",
+   "verses": "1-27",
+   "registered": true,
+   "label": "彼得",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      2.9,
+      -0.4
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      3.2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "james_zebedee",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "left",
+   "at": [
+    -1.8,
+    -0.1
+   ],
+   "action": "随主上高山见变像、听见云彩声音俯伏害怕",
+   "ref": "太 17:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "john",
+   "asset": "person.john.apostle",
+   "anchor": "left",
+   "at": [
+    -1.2,
+    -0.2
+   ],
+   "action": "随主上高山见变像、听见云彩声音俯伏害怕",
+   "ref": "太 17:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "father",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    -0.4
+   ],
+   "action": "跪下求主怜悯患癫痫病的儿子",
+   "ref": "太 17:14",
+   "verses": "14-18",
+   "registered": true,
+   "label": "父亲"
+  },
+  {
+   "id": "epileptic_boy",
+   "asset": "person.child.placeholder",
+   "anchor": "front-right",
+   "at": [
+    0.4,
+    -0.1
+   ],
+   "action": "被主斥鬼出来后从此痊愈的孩子",
+   "ref": "太 17:18",
+   "verses": "15-18",
+   "registered": true,
+   "label": "孩子"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -0.4,
+    -0.3
+   ],
+   "count": 1,
+   "action": "此前不能医治孩子并暗暗问主，后在加利利听主二度预言受杀而忧愁",
+   "ref": "太 17:16",
+   "verses": "14-23",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      1.1,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    1.5,
+    0.1
+   ],
+   "count": 1,
+   "action": "山下聚集的众人",
+   "ref": "太 17:14",
+   "verses": "14-18",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "back-left",
+   "at": [
+    2.2,
+    -1.7
+   ],
+   "action": "迦百农屋子，彼得进去后耶稣先向他论儿子免税",
+   "ref": "太 17:25",
+   "verses": "24-26",
+   "registered": true
+  },
+  {
+   "id": "tax_collector",
+   "asset": "person.royal_official.adult",
+   "anchor": "right",
+   "at": [
+    3.5,
+    -0.5
+   ],
+   "action": "来见彼得询问是否纳丁税的收税人",
+   "ref": "太 17:24",
+   "verses": "24",
+   "registered": true,
+   "label": "收税人"
+  },
+  {
+   "id": "fish",
+   "asset": "fauna.fish",
+   "anchor": "front-right",
+   "at": [
+    3.4,
+    0.9
+   ],
+   "count": 1,
+   "action": "彼得海边先钓上来、口含一块钱税银的鱼",
+   "ref": "太 17:27",
+   "verses": "27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "高山变像与摩西以利亚显现",
+   "focus": [
+    "transfiguration_light",
+    "jesus",
+    "moses",
+    "elijah",
+    "peter",
+    "james_zebedee",
+    "john"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-21",
+   "title": "下山治好害癫痫的少年",
+   "focus": [
+    "jesus",
+    "father",
+    "epileptic_boy",
+    "disciples",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-23",
+   "title": "加利利二度预言受杀复活",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "24-27",
+   "title": "迦百农鱼口得税银纳丁税",
+   "focus": [
+    "house",
+    "jesus",
+    "peter",
+    "tax_collector",
+    "fish"
+   ]
+  }
+ ]
+}

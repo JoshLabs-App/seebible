@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 99,
+  "status": "reviewed",
+  "description": "诗人宣告耶和华作王坐在二基路伯上、在锡安为大施行公平公义，劝众民在他的脚凳前与圣山下拜；追述昔日祭司摩西、亚伦与求告他名的撒母耳在云柱中听神说话蒙应允，同赞耶和华本为圣。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 99:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 99:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 99:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "坐二基路伯上的圣洁大君王",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

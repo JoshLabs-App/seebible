@@ -1,0 +1,236 @@
+{
+  "book": "2kgs",
+  "chapter": 21,
+  "status": "reviewed",
+  "description": "玛拿西十二岁登基，在耶路撒冷作王五十五年，行耶和华眼中看为恶的事，重新建筑他父希西家所毁坏的邱坛，为巴力筑坛，作亚舍拉像，敬拜天上的万象，又在耶和华殿宇和殿的两院中筑坛，使儿子经火，立交鬼的和行巫术的，在殿内立雕刻的亚舍拉像。耶和华借众先知说，因玛拿西行这些可憎的恶事，必降祸与耶路撒冷和犹大；玛拿西又流许多无辜人的血，死后葬在自己宫院乌撒的园内，他儿子亚们接续他作王。亚们二十二岁登基，作王二年，行恶，被臣仆在宫里杀了；国民杀了那些背叛的人，立他儿子约西亚作王，亚们葬在乌撒的园内。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "王下 21:1"
+  },
+  "time": {
+    "zh": "玛拿西与亚们年间",
+    "ref": "王下 21:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "manasseh",
+      "asset": "person.manasseh_judah.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "十二岁登基，作王五十五年，重建邱坛，为巴力筑坛，在殿宇中筑坛",
+      "ref": "王下 21:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "玛拿西"
+    },
+    {
+      "id": "temple_jer",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -1.6
+      ],
+      "action": "耶和华的殿，玛拿西在殿宇和两院中筑坛",
+      "ref": "王下 21:4",
+      "verses": "4-7",
+      "registered": true
+    },
+    {
+      "id": "baal_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.9
+      ],
+      "action": "玛拿西为巴力筑的坛",
+      "ref": "王下 21:3",
+      "verses": "3",
+      "registered": true
+    },
+    {
+      "id": "court_altars",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        2.5,
+        -0.2
+      ],
+      "action": "玛拿西在耶和华殿的两院中为天上的万象筑的坛",
+      "ref": "王下 21:5",
+      "verses": "4-5",
+      "registered": true,
+      "count": 2,
+      "spread": 0.8
+    },
+    {
+      "id": "prophet",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.4
+      ],
+      "action": "耶和华借他传话的先知",
+      "ref": "王下 21:10",
+      "verses": "10-15",
+      "registered": true,
+      "label": "先知"
+    },
+    {
+      "id": "manasseh_b",
+      "asset": "person.manasseh_judah.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "行恶，使犹大人陷在罪里，又流许多无辜人的血",
+      "ref": "王下 21:16",
+      "verses": "16-18",
+      "registered": true,
+      "label": "玛拿西"
+    },
+    {
+      "id": "uzza_tomb",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -1.4
+      ],
+      "action": "玛拿西葬在自己宫院乌撒的园内",
+      "ref": "王下 21:18",
+      "verses": "18",
+      "registered": true
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.8
+      ],
+      "action": "亚们被臣仆杀死的王宫",
+      "ref": "王下 21:23",
+      "verses": "23",
+      "registered": true
+    },
+    {
+      "id": "amon",
+      "asset": "person.amon.king",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.3
+      ],
+      "action": "二十二岁登基，作王二年，被臣仆在宫里杀了",
+      "ref": "王下 21:19",
+      "verses": "19-23",
+      "registered": true,
+      "label": "亚们"
+    },
+    {
+      "id": "conspirators",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.8
+      ],
+      "action": "背叛亚们王的臣仆（小群示意）",
+      "ref": "王下 21:23",
+      "verses": "23",
+      "registered": true,
+      "label": "叛臣",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "people_land",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.8
+      ],
+      "action": "杀了背叛者、立约西亚作王的国民（小群示意）",
+      "ref": "王下 21:24",
+      "verses": "24",
+      "registered": true,
+      "label": "国民",
+      "count": 8,
+      "spread": 0.9
+    },
+    {
+      "id": "josiah",
+      "asset": "person.josiah.prime",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "国民所立、接续亚们作王的儿子",
+      "ref": "王下 21:24",
+      "verses": "24-26",
+      "registered": true,
+      "label": "约西亚"
+    },
+    {
+      "id": "amon_tomb",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        -1.4
+      ],
+      "action": "亚们葬在乌撒的园内自己的坟墓里",
+      "ref": "王下 21:26",
+      "verses": "26",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "玛拿西重建邱坛筑坛",
+      "focus": [
+        "manasseh",
+        "temple_jer",
+        "baal_altar",
+        "court_altars"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-18",
+      "title": "先知宣告降祸玛拿西葬园",
+      "focus": [
+        "prophet",
+        "manasseh_b",
+        "uzza_tomb"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "19-26",
+      "title": "亚们被杀约西亚继位",
+      "focus": [
+        "palace",
+        "amon",
+        "conspirators",
+        "people_land",
+        "josiah",
+        "amon_tomb"
+      ]
+    }
+  ]
+}

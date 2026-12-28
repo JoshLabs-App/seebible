@@ -1,0 +1,635 @@
+{
+ "book": "mark",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "逾越节前两天祭司长和文士商议诡计捉拿耶稣；在伯大尼长大麻疯的西门家里，一女人打破玉瓶把至贵真哪哒香膏浇在耶稣头上，主说这是为安葬预先浇膏。犹大见祭司长议定银子出卖主。除酵节头天两门徒进城预备大楼客房，晚上主与十二门徒坐席立约圣餐。往橄榄山去预言鸡叫两遍以先彼得三次不认主，在客西马尼三次呼求阿爸父，犹大亲嘴引持刀棒众人捉拿，门徒逃散，披麻布少年丢布逃走。大祭司审问时主直认是基督被定死罪，彼得在院烤火三次不认主，鸡叫第二遍时哭了。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷与伯大尼 · 西门家、大楼、客西马尼与大祭司院",
+  "ref": "可 14:1"
+ },
+ "time": {
+  "zh": "夜间至鸡叫第二遍",
+  "ref": "可 14:17",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "chief_priests_plot",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "left",
+   "at": [
+    -4.2,
+    -0.5
+   ],
+   "count": 1,
+   "action": "祭司长和文士想法子用诡计捉拿耶稣杀他",
+   "ref": "可 14:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "祭司文士"
+  },
+  {
+   "id": "simon_house",
+   "asset": "building.hut_ancient",
+   "anchor": "left",
+   "at": [
+    -3.0,
+    -2.0
+   ],
+   "scale": 1.3,
+   "action": "伯大尼长大麻疯的西门家里",
+   "ref": "可 14:3",
+   "verses": "3-9",
+   "registered": true
+  },
+  {
+   "id": "dining_table_bethany",
+   "asset": "prop.dining_table",
+   "anchor": "left",
+   "at": [
+    -3.0,
+    -0.4
+   ],
+   "action": "在伯大尼西门家里坐席的餐桌",
+   "ref": "可 14:3",
+   "verses": "3-9",
+   "registered": true
+  },
+  {
+   "id": "alabaster_jar",
+   "asset": "prop.alabaster_jar",
+   "anchor": "left",
+   "at": [
+    -2.45,
+    0.15
+   ],
+   "action": "盛装至贵真哪哒香膏并被打破的玉瓶",
+   "ref": "可 14:3",
+   "verses": "3-9",
+   "registered": true
+  },
+  {
+   "id": "jesus_bethany",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -3.0,
+    -1.0
+   ],
+   "action": "在西门家坐席，赞女人预先为安葬浇香膏",
+   "ref": "可 14:6",
+   "verses": "3-9",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "simon_leper",
+   "asset": "person.simon_leper.adult",
+   "anchor": "left",
+   "at": [
+    -3.8,
+    -0.5
+   ],
+   "action": "伯大尼长大麻疯的西门，在家接待坐席",
+   "ref": "可 14:3",
+   "verses": "3-9",
+   "registered": true,
+   "label": "西门"
+  },
+  {
+   "id": "anointing_woman",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -2.2,
+    -0.55
+   ],
+   "action": "打破玉瓶把至贵真哪哒香膏浇在耶稣头上",
+   "ref": "可 14:3",
+   "verses": "3-9",
+   "registered": true,
+   "label": "女人"
+  },
+  {
+   "id": "guests_indignant",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-left",
+   "at": [
+    -3.7,
+    0.4
+   ],
+   "action": "有几个人心中不喜悦，向那女人生气",
+   "ref": "可 14:4",
+   "verses": "4-9",
+   "registered": true,
+   "label": "同席几人"
+  },
+  {
+   "id": "judas_priests",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "去见祭司长要把耶稣交给他们",
+   "ref": "可 14:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "犹大"
+  },
+  {
+   "id": "chief_priests_bribe",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.2
+   ],
+   "count": 1,
+   "action": "欢喜应许给犹大银子",
+   "ref": "可 14:11",
+   "verses": "10-11",
+   "registered": true,
+   "label": "祭司长"
+  },
+  {
+   "id": "upper_room",
+   "asset": "building.upper_room_jerusalem",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "scale": 1.4,
+   "action": "摆设整齐预备逾越节筵席的大楼",
+   "ref": "可 14:15",
+   "verses": "12-25",
+   "registered": true
+  },
+  {
+   "id": "two_disciples_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.6
+   ],
+   "action": "奉差进城预备逾越节筵席的两个门徒之一",
+   "ref": "可 14:13",
+   "verses": "12-16",
+   "registered": true,
+   "label": "门徒甲"
+  },
+  {
+   "id": "two_disciples_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.7
+   ],
+   "action": "奉差进城预备逾越节筵席的两个门徒之二",
+   "ref": "可 14:13",
+   "verses": "12-16",
+   "registered": true,
+   "label": "门徒乙"
+  },
+  {
+   "id": "dining_table_upper",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.5
+   ],
+   "action": "晚上耶稣和十二个门徒坐席的餐桌",
+   "ref": "可 14:18",
+   "verses": "17-25",
+   "registered": true
+  },
+  {
+   "id": "passover_bread_cup",
+   "asset": "prop.prop_passover_bread_cup_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.05
+   ],
+   "action": "耶稣祝福擘开的饼与立约之血的杯",
+   "ref": "可 14:22",
+   "verses": "22-25",
+   "registered": true
+  },
+  {
+   "id": "jesus_upper",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.05
+   ],
+   "action": "打发门徒预备大楼，晚上与十二门徒坐席立约圣餐",
+   "ref": "可 14:22",
+   "verses": "12-25",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_bethany"
+  },
+  {
+   "id": "judas_upper",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "center",
+   "at": [
+    -0.95,
+    -0.55
+   ],
+   "action": "十二门徒中同蘸手在盘子里卖主的那个人",
+   "ref": "可 14:20",
+   "verses": "17-25",
+   "registered": true,
+   "label": "犹大",
+   "enterFrom": "judas_priests"
+  },
+  {
+   "id": "eleven_apostles_upper",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "center",
+   "at": [
+    1.05,
+    -0.4
+   ],
+   "count": 1,
+   "action": "其余门徒同席忧愁发问，受饼与杯",
+   "ref": "可 14:17",
+   "verses": "17-25",
+   "registered": true,
+   "label": "众门徒"
+  },
+  {
+   "id": "garden",
+   "asset": "building.gethsemane_olive_grove",
+   "anchor": "left",
+   "at": [
+    -2.2,
+    -1.9
+   ],
+   "scale": 1.35,
+   "action": "橄榄山与客西马尼园",
+   "ref": "可 14:32",
+   "verses": "26-52",
+   "registered": true
+  },
+  {
+   "id": "sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "left",
+   "at": [
+    -2.7,
+    0.55
+   ],
+   "action": "旁人拔出削掉大祭司仆人耳朵的刀",
+   "ref": "可 14:47",
+   "verses": "47-50",
+   "registered": true
+  },
+  {
+   "id": "jesus_garden",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -2.1,
+    -0.45
+   ],
+   "action": "往橄榄山预言不认主，在客西马尼三次俯伏祷告后被拿",
+   "ref": "可 14:36",
+   "verses": "26-52",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_upper",
+   "walk": [
+    {
+     "from": 35,
+     "at": [
+      -2.4,
+      -0.95
+     ]
+    },
+    {
+     "from": 42,
+     "at": [
+      -1.9,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter_garden",
+   "asset": "person.peter.apostle",
+   "anchor": "left",
+   "at": [
+    -3.1,
+    0.05
+   ],
+   "action": "同往客西马尼却睡着，主被拿后逃走",
+   "ref": "可 14:37",
+   "verses": "26-50",
+   "registered": true,
+   "label": "彼得",
+   "walk": [
+    {
+     "from": 50,
+     "at": [
+      -3.9,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "james_garden",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "left",
+   "at": [
+    -3.7,
+    -0.35
+   ],
+   "action": "同去警醒却眼睛困倦睡着，主被拿后逃走",
+   "ref": "可 14:33",
+   "verses": "33-50",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "john_garden",
+   "asset": "person.john.apostle",
+   "anchor": "left",
+   "at": [
+    -3.3,
+    -0.95
+   ],
+   "action": "同去警醒却眼睛困倦睡着，主被拿后逃走",
+   "ref": "可 14:33",
+   "verses": "33-50",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "judas_garden",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "left",
+   "at": [
+    -1.15,
+    -0.15
+   ],
+   "action": "引众人来到客西马尼，叫拉比并与耶稣亲嘴为暗号",
+   "ref": "可 14:45",
+   "verses": "43-52",
+   "registered": true,
+   "label": "犹大",
+   "enterFrom": "judas_upper"
+  },
+  {
+   "id": "arresting_crowd",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "left",
+   "at": [
+    -0.4,
+    0.1
+   ],
+   "count": 1,
+   "action": "从祭司长文士长老那里带刀棒同来拿住耶稣",
+   "ref": "可 14:43",
+   "verses": "43-52",
+   "registered": true,
+   "label": "捉拿众人"
+  },
+  {
+   "id": "high_priest_servant",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "left",
+   "at": [
+    -1.85,
+    0.65
+   ],
+   "action": "大祭司的仆人，被旁边站着的人砍削掉一个耳朵",
+   "ref": "可 14:47",
+   "verses": "47-52",
+   "registered": true,
+   "label": "大祭司仆"
+  },
+  {
+   "id": "courtyard",
+   "asset": "building.caiaphas_courtyard_fire",
+   "anchor": "right",
+   "at": [
+    2.5,
+    -1.8
+   ],
+   "scale": 1.35,
+   "action": "大祭司的院里与下边前院",
+   "ref": "可 14:54",
+   "verses": "53-72",
+   "registered": true
+  },
+  {
+   "id": "charcoal_fire",
+   "asset": "prop.charcoal_fire",
+   "anchor": "right",
+   "at": [
+    2.4,
+    0.7
+   ],
+   "action": "大祭司院里彼得与差役同坐烤火的火光",
+   "ref": "可 14:54",
+   "verses": "54-72",
+   "registered": true
+  },
+  {
+   "id": "rooster",
+   "asset": "fauna.rooster_peter",
+   "anchor": "right",
+   "at": [
+    3.7,
+    1.2
+   ],
+   "action": "彼得不认主后啼叫两遍的鸡",
+   "ref": "可 14:68",
+   "verses": "68-72",
+   "registered": true
+  },
+  {
+   "id": "jesus_courtyard",
+   "asset": "person.jesus.adult",
+   "anchor": "right",
+   "at": [
+    1.9,
+    -0.5
+   ],
+   "action": "大祭司前沉默受审，直认是当称颂者的儿子基督",
+   "ref": "可 14:62",
+   "verses": "53-65",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_garden"
+  },
+  {
+   "id": "caiaphas",
+   "asset": "person.caiaphas.elder",
+   "anchor": "right",
+   "at": [
+    2.8,
+    -0.8
+   ],
+   "action": "审问耶稣后撕开衣服，同公会定他该死的罪",
+   "ref": "可 14:63",
+   "verses": "53-65",
+   "registered": true,
+   "label": "大祭司"
+  },
+  {
+   "id": "sanhedrin_trial",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    3.6,
+    -0.3
+   ],
+   "count": 1,
+   "action": "众祭司长长老文士寻找见证控告，定死罪并打他",
+   "ref": "可 14:55",
+   "verses": "53-65",
+   "registered": true,
+   "label": "全公会"
+  },
+  {
+   "id": "peter_courtyard",
+   "asset": "person.peter.apostle",
+   "anchor": "front-right",
+   "at": [
+    1.7,
+    0.7
+   ],
+   "action": "远远跟着进院烤火，三次不认主后鸡叫两遍就哭了",
+   "ref": "可 14:72",
+   "verses": "54-72",
+   "registered": true,
+   "label": "彼得",
+   "enterFrom": "peter_garden",
+   "walk": [
+    {
+     "from": 68,
+     "at": [
+      2.9,
+      1.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maid_courtyard",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-right",
+   "at": [
+    1.6,
+    1.4
+   ],
+   "action": "大祭司的一个使女，见彼得烤火两次指认他是耶稣一党的",
+   "ref": "可 14:66",
+   "verses": "66-71",
+   "registered": true,
+   "label": "使女"
+  },
+  {
+   "id": "bystanders_courtyard",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    3.1,
+    0.45
+   ],
+   "action": "差役与旁边站着的人，指认彼得是加利利人",
+   "ref": "可 14:70",
+   "verses": "54-72",
+   "registered": true,
+   "label": "差役旁人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "西门家香膏膏主与犹大卖主",
+   "focus": [
+    "chief_priests_plot",
+    "simon_house",
+    "dining_table_bethany",
+    "alabaster_jar",
+    "jesus_bethany",
+    "simon_leper",
+    "anointing_woman",
+    "guests_indignant",
+    "judas_priests",
+    "chief_priests_bribe"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-25",
+   "title": "大楼预备逾越席与立约圣餐",
+   "focus": [
+    "upper_room",
+    "two_disciples_a",
+    "two_disciples_b",
+    "dining_table_upper",
+    "passover_bread_cup",
+    "jesus_upper",
+    "judas_upper",
+    "eleven_apostles_upper"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "26-42",
+   "title": "往橄榄山预言与客西马尼祷告",
+   "focus": [
+    "garden",
+    "jesus_garden",
+    "peter_garden",
+    "james_garden",
+    "john_garden"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "43-52",
+   "title": "犹大亲嘴捉拿与门徒逃散",
+   "focus": [
+    "garden",
+    "sword",
+    "jesus_garden",
+    "judas_garden",
+    "arresting_crowd",
+    "high_priest_servant"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "53-72",
+   "title": "大祭司院受审与鸡叫三不认",
+   "focus": [
+    "courtyard",
+    "charcoal_fire",
+    "rooster",
+    "jesus_courtyard",
+    "caiaphas",
+    "sanhedrin_trial",
+    "peter_courtyard",
+    "maid_courtyard",
+    "bystanders_courtyard"
+   ]
+  }
+ ]
+}

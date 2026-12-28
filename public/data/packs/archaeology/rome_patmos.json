@@ -1,0 +1,608 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "rome_patmos",
+  "cityNameZh": "罗马与拔摩岛",
+  "cityNameEn": "Rome & Patmos",
+  "tier": "S",
+  "decisionRef": "D-362",
+  "centerLatLon": [
+    41.8925,
+    12.4853
+  ],
+  "elevationM": 24,
+  "climateZone": "台伯河畔帝国首府罗马与爱琴海多德卡尼斯群岛火山岩海崖（拔摩岛）",
+  "heroImageUrl": "/sprites/buildings/rome_appian_way.webp",
+  "heroImageCaption": "罗马亚壁古道玄武岩军道与使徒终章示意",
+  "heroImageSource": {
+    "creditZh": "生成的示意图",
+    "basisZh": "按「罗马亚壁古道」和经文出处（徒28:15）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+  },
+  "summaryZh": "为全本圣经博物馆画下句点：涵盖使徒保罗在暴风中乘亚历山大大型运粮船抵马耳他、沿亚壁古道步入罗马广场软禁与传道终章（公元 80 年才落成的大斗兽场不属于保罗的时代），直至晚年使徒约翰被放逐爱琴海拔摩火山岩小岛、领受启示并写信给亚细亚七教会。",
+  "historicalArcSummary": "时间跨公元 60–95 年：保罗在罗马时（公元 60–67 年）大斗兽场还没有建；到公元 95 年前后约翰在拔摩岛时，它已立在罗马城中。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-09",
+    "reviewerRole": "使徒与拔摩双馆独立盲审官（只读子代理 1d4be50d 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）；D-545 底稿同步与迦百农尺寸独立盲审：未参与改动的独立只读会话（task_aa38288a3290）",
+    "bundleSha256Short": "bad63b230c99"
+  },
+  "sources": [
+    {
+      "id": "src_rome_patmos_openbible_geo",
+      "title": "OpenBible.info 罗马、亚壁古道、马耳他与拔摩岛地理基准",
+      "authority": "OpenBible.info + Parco Archeologico del Colosseo",
+      "url": "https://www.openbible.info/geo/",
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "7500da86c8db"
+    },
+    {
+      "id": "src_rome_patmos_primary_texts",
+      "title": "使徒末后行程与启示录一手原典（徒 27–28 / 提后 4 / 启 1–3）",
+      "authority": "圣经和合本 + Casson Ancient Ships",
+      "url": "https://www.biblegateway.com/",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "2dd4d3e5615b"
+    },
+    {
+      "id": "src_rome_patmos_arch_benchmarks",
+      "title": "罗马斗兽场断代、运粮船四锚制与老底嘉引水管基准",
+      "authority": "Coarelli Rome + Casson + Laodicea Excavations",
+      "url": "https://colosseo.it/en/",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "2effe064e906"
+    }
+  ],
+  "eras": [
+    {
+      "id": "paul_voyage_and_rome",
+      "titleZh": "海航遇险与罗马传道终章",
+      "periodLabel": "约公元 59–67 年（尼禄统治期）",
+      "summaryZh": "乘坐载 276 人的亚历山大运粮大船、经马耳他岸边历险，沿亚壁古道从三馆进入罗马；居住自租寓所「足足两年」放胆讲道。公元 80 年才落成的大斗兽场，保罗的时代还没有。",
+      "keyScriptures": [
+        "徒 27:6–44",
+        "徒 28:15–31",
+        "提后 4:13"
+      ],
+      "certainty": "考古确凿"
+    },
+    {
+      "id": "patmos_seven_churches",
+      "titleZh": "拔摩岛放逐与亚细亚七教会书信",
+      "periodLabel": "公元 90–96 年前后（多米田统治末期主流定年）",
+      "summaryZh": "使徒约翰因神的道被放逐到爱琴海拔摩小火山岩岛；主日得见异象，并写信给以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非与老底嘉七教会；七城的次序沿亚细亚的大道顺时针绕成一圈。",
+      "keyScriptures": [
+        "启 1:9–11",
+        "启 2–3 章"
+      ],
+      "certainty": "考古确凿"
+    }
+  ],
+  "cards": [
+    {
+      "id": "rome_appian_way_gates",
+      "nameZh": "亚壁古道（Via Appia）与三馆迎候路",
+      "nameEn": "Via Appia Antica & Forum Appii",
+      "originalTerm": {
+        "lang": "latin",
+        "script": "Via Appia",
+        "transliteration": "Via Appia",
+        "meaningZh": "罗马众路之母——连结意大利南部布林迪西/部丢利港与罗马南门的火山石砖大道"
+      },
+      "category": "wall_gate",
+      "eraPhases": [
+        "paul_voyage_and_rome"
+      ],
+      "dimensions": {
+        "approxMeters": "路宽约 4.1–4.3 m，铺设紧实大块多边形暗灰火山玄武岩面，两侧配高起人行石道与里程碑",
+        "note": "徒 28:15 罗马弟兄特地南下至距城约 65 km 之亚壁市及约 50 km 之三馆迎接佩戴锁链的保罗"
+      },
+      "scriptureRefs": [
+        "徒 28:13–16"
+      ],
+      "ancientTextRefs": [
+        "贺拉斯《讽刺诗》1.5（亚壁市运河至三馆记行）",
+        "Coarelli *Rome and Environs*"
+      ],
+      "archaeologySummary": "从部丢利登岸赴罗马的帝国正道。今日罗马南郊仍保存绵延数公里的原装玄武岩多边形石板路，保罗当年就是沿这条路、经卡佩纳门（Porta Capena）进入罗马的（徒 28:14–16）。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 41.884,
+        "lon": 12.502
+      },
+      "sourceIds": [
+        "src_rome_patmos_openbible_geo",
+        "src_rome_patmos_primary_texts",
+        "src_rome_patmos_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/rome_appian_way.webp",
+      "imageCaption": "罗马亚壁古道（Via Appia）玄武岩砖路与迎候段",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「罗马亚壁古道」和经文出处（徒28:15）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/rome_patmos/rome_appian_way_gates-1.webp",
+          "captionZh": "亚壁古道",
+          "author": "Kleuske at Dutch Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_appia.jpg"
+        },
+        {
+          "url": "/museum-refs/rome_patmos/rome_appian_way_gates-2.webp",
+          "captionZh": "古道石板路面",
+          "author": "Fernando de Gorocica",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Appia_antica_-_empedrado.jpg"
+        }
+      ]
+    },
+    {
+      "id": "rome_forum_caesar_court",
+      "nameZh": "罗马广场（Forum Romanum）与近卫军租居背景",
+      "nameEn": "Forum Romanum & Palatine Court",
+      "originalTerm": {
+        "lang": "latin",
+        "script": "Forum Romanum / Praetorium",
+        "transliteration": "Forum Romanum / Praetorium",
+        "meaningZh": "罗马政治司法中心广场及帝国御营近卫军（腓 1:13）驻防区"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "paul_voyage_and_rome"
+      ],
+      "dimensions": {
+        "approxMeters": "罗马广场矩形铺石中庭长约 130 m × 50 m，北连巴西利卡艾米利亚、南贴尤利乌斯巴西利卡与帕拉蒂尼皇宫坡地",
+        "note": "公元 60–62 年保罗获准「在自己所租的房子里」有一御营兵看守（徒 28:16, 30）"
+      },
+      "scriptureRefs": [
+        "徒 28:16, 30–31",
+        "腓 1:13",
+        "腓 4:22（凯撒家里的人）"
+      ],
+      "ancientTextRefs": [
+        "塔西陀 / 苏埃托尼乌斯罗马广场行政史料",
+        "Coarelli 发掘研究"
+      ],
+      "archaeologySummary": "徒 28 章保罗的软禁生活与《腓立比书》中「御营全军和其余的人都知道我是为基督的缘故受捆锁」直接发生在罗马广场、帕拉蒂尼皇宫山及卡斯特拉普莱托利亚军营（Castra Praetoria）交汇圈内。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 41.8925,
+        "lon": 12.4853
+      },
+      "sourceIds": [
+        "src_rome_patmos_openbible_geo",
+        "src_rome_patmos_primary_texts",
+        "src_rome_patmos_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/rome_house_arrest.webp",
+      "imageCaption": "罗马保罗两年自租寓所与近卫军软禁现场",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「罗马软禁石屋」和经文出处（徒28:30）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/rome_patmos/rome_forum_caesar_court-1.webp",
+          "captionZh": "罗马广场",
+          "author": "Krzysztof Golik",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Romanum_(14).jpg"
+        },
+        {
+          "url": "/museum-refs/rome_patmos/rome_forum_caesar_court-2.webp",
+          "captionZh": "广场全景",
+          "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but ple",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foro_Romano_visto_dal_Vittoriano_Roma.jpg"
+        }
+      ]
+    },
+    {
+      "id": "rome_mamertine_tradition",
+      "nameZh": "玛麦尔丁地下石牢（Carcer Tullianum）传统考",
+      "nameEn": "Mamertine Prison (Tullianum)",
+      "originalTerm": {
+        "lang": "latin",
+        "script": "Carcer Tullianum",
+        "transliteration": "Carcer Tullianum",
+        "meaningZh": "罗马广场西北角两层火山凝灰岩古牢，后期教会传统联系保罗第二次下监"
+      },
+      "category": "site_outside",
+      "eraPhases": [
+        "paul_voyage_and_rome"
+      ],
+      "dimensions": {
+        "approxMeters": "下层圆形地窖（Tullianum）直径约 7 m、高约 2 m，早年仅凭顶部圆形石洞垂下犯人",
+        "note": "建筑本身确系公元前 7–1 世纪遗迹；至于保罗曾囚此处之说晚出 4–6 世纪，诚实标「两说并陈」"
+      },
+      "scriptureRefs": [
+        "提后 1:16–17",
+        "提后 4:6–13"
+      ],
+      "ancientTextRefs": [
+        "撒路斯特《喀提林阴谋》55（记 Tullianum 阴暗地牢）",
+        "早期罗马朝圣传统"
+      ],
+      "archaeologySummary": "提摩太后书显示保罗在罗马第二次被捕严囚、门徒阿尼色弗难寻其踪且迫切索取旧外衣抗寒（提后 4:13）；古石牢遗迹本身年代可靠，但其与保罗/彼得的具体关押关联无一世纪实证，如实列「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 41.8936,
+        "lon": 12.4843
+      },
+      "sourceIds": [
+        "src_rome_patmos_primary_texts",
+        "src_rome_patmos_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/rome_patmos/rome_mamertine_tradition-1.webp",
+      "imageCaption": "玛麦尔丁监狱",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/rome_patmos/rome_mamertine_tradition-1.webp",
+          "captionZh": "玛麦尔丁监狱",
+          "author": "Chris 73",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mamertine_Prison.jpg"
+        },
+        {
+          "url": "/museum-refs/rome_patmos/rome_mamertine_tradition-2.webp",
+          "captionZh": "玛麦尔丁监狱里的祭坛",
+          "author": "Dennis G. Jarvis",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italy-0567_-_Mamertine_Prison_(5173509800).jpg"
+        }
+      ]
+    },
+    {
+      "id": "rome_flavian_amphitheater",
+      "nameZh": "弗拉维大斗兽场（建于保罗之后）",
+      "nameEn": "Flavian Amphitheater / Colosseum (Chronological Guardrail)",
+      "originalTerm": {
+        "lang": "latin",
+        "script": "Amphitheatrum Flavium",
+        "transliteration": "Amphitheatrum Flavium",
+        "meaningZh": "公元 72–80 年修建之罗马大斗兽场"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "patmos_seven_churches"
+      ],
+      "dimensions": {
+        "approxMeters": "椭圆外径 189 m × 156 m，外立面四层石灰华拱券高 48.5 m，可容 50,000–65,000 人",
+        "note": "公元 80 年由提图斯落成，晚于保罗殉道十余年；按学者复原的献殿铭文，建造费用出自战利品，一般认为就是公元 70 年攻取耶路撒冷所得"
+      },
+      "scriptureRefs": [
+        "徒 28:30（时域分界说明：保罗在世时尚未动工）"
+      ],
+      "ancientTextRefs": [
+        "大斗兽场提图斯献殿青铜铭文重构（CIL VI 40454a）",
+        "苏埃托尼乌斯《提图斯传》7"
+      ],
+      "archaeologySummary": "不少通俗插画把大斗兽场画成保罗公元 60 年代进罗马时的背景，其实它到公元 80 年才落成。学者复原的献殿铭文说它是「用战利品」建的，一般认为指公元 70 年攻取耶路撒冷所得。在本馆，它只出现在约翰写启示录的时代。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 41.8902,
+        "lon": 12.4922
+      },
+      "sourceIds": [
+        "src_rome_patmos_primary_texts",
+        "src_rome_patmos_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/world/rome_colosseum_forum.webp",
+      "imageCaption": "公元 80 年才落成的弗拉维大斗兽场（保罗的时代还没有）",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/rome_patmos/rome_flavian_amphitheater-1.webp",
+          "captionZh": "罗马斗兽场",
+          "author": "Wilfredo Rodríguez (Wilfredor)",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg"
+        }
+      ]
+    },
+    {
+      "id": "malta_alexandrian_grain_ship",
+      "nameZh": "亚历山大远洋运粮帆船与四尾锚泊制",
+      "nameEn": "Alexandrian Grain Ship & Four-Anchor Rig (Malta)",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "πλοῖον Ἀλεξανδρινόν",
+        "transliteration": "ploion Alexandrinon",
+        "meaningZh": "载 276 人的帝国埃及运麦大帆船（徒 27:6, 29, 37）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "paul_voyage_and_rome"
+      ],
+      "dimensions": {
+        "approxMeters": "罗马帝国运粮级重型方帆船多长约 35–55 m、宽 10–14 m，配单主桅大方帆加斜头帆与双舵桨",
+        "note": "徒 27:29 遇夜风暴怕触礁而自船尾连续抛下 4 个重锚减速稳舵，细节符合古代地中海的航海做法"
+      },
+      "scriptureRefs": [
+        "徒 27:6, 17, 29, 37–44",
+        "徒 28:1"
+      ],
+      "ancientTextRefs": [
+        "路基阿诺斯《航船》记亚历山大粮船 Isis 号",
+        "Lionel Casson *Ships and Seamanship*"
+      ],
+      "archaeologySummary": "《使徒行传》27 章用了不少航海术语，写到船底绕缆箍船（hypozomata）、放慢下帆避飘砂、以及船尾抛四锚等待拂晓搁浅的全过程；船型航海史实确凿，马耳他登岸点主流拟定今圣保罗湾。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 35.948,
+        "lon": 14.391
+      },
+      "sourceIds": [
+        "src_rome_patmos_openbible_geo",
+        "src_rome_patmos_primary_texts",
+        "src_rome_patmos_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/props-ext/vessel_roman_grain_ship.webp",
+      "imageCaption": "亚历山大远洋运粮大船与四尾锚制（徒 27 章）",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按器物名称和经文出处（徒27:6）出图；提示词没有保存，也没有记录参考图，不是实物照片。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/rome_patmos/malta_alexandrian_grain_ship-1.webp",
+          "captionZh": "罗马商船复原模型（海法海事博物馆）",
+          "author": "Bukvoed",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Roman-merchant-ship-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "patmos_apocalypse_grotto",
+      "nameZh": "拔摩岛火山岩崖洞与启示录羊皮卷",
+      "nameEn": "Cave of the Apocalypse, Patmos",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Πάτμος / ἀποκάλυψις",
+        "transliteration": "Patmos / apokalypsis",
+        "meaningZh": "多德卡尼斯群岛小火山岩岛与约翰在圣灵感动中所见启示（启 1:9）"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "patmos_seven_churches"
+      ],
+      "dimensions": {
+        "approxMeters": "洞窟距今海平面海拔约 135 m，处于港口 Skala 与山巅古城 Chora 半山腰斜坡上",
+        "note": "岛屿狭长约 12 km，东向遥望几十海里之外的小亚细亚米利都与以弗所海岸"
+      },
+      "scriptureRefs": [
+        "启 1:9–19"
+      ],
+      "ancientTextRefs": [
+        "优西比乌斯《教会史》3.18（记约翰在多米田年间被流放拔摩）"
+      ],
+      "archaeologySummary": "岛上地貌全是暗灰玄武质火山岩断崖，半山天然岩洞历代作为东正教圣约翰启示处朝圣核心。罗马确有把人流放到爱琴海小岛的做法（塔西陀《编年史》4.30 提到居阿洛斯、多努萨、阿摩尔戈斯）；约翰在拔摩的依据是启 1:9 和早期教会传统，圣经以外没有一世纪文献说拔摩是流放地。具体山腰一洞的定位标「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 37.3167,
+        "lon": 26.545
+      },
+      "sourceIds": [
+        "src_rome_patmos_openbible_geo",
+        "src_rome_patmos_primary_texts",
+        "src_rome_patmos_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/scenes/patmos_grotto.webp",
+      "imageCaption": "爱琴海拔摩火山岩崖洞与羊皮启示书卷",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/rome_patmos/patmos_apocalypse_grotto-1.webp",
+          "captionZh": "启示录洞",
+          "author": "Vladimir Boskovic at English Wikipedia",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_of_the_Apocalypse.jpg"
+        },
+        {
+          "url": "/museum-refs/rome_patmos/patmos_apocalypse_grotto-2.webp",
+          "captionZh": "启示录洞",
+          "author": "PLBechly",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_of_the_apocalypse.jpg"
+        }
+      ]
+    },
+    {
+      "id": "patmos_skala_aegean_exile",
+      "nameZh": "拔摩岛 Skala 古海港与爱琴海流放制度",
+      "nameEn": "Patmos Skala Harbor & Relegatio in Insulam",
+      "originalTerm": {
+        "lang": "latin",
+        "script": "Relegatio in Insulam",
+        "transliteration": "Relegatio in Insulam",
+        "meaningZh": "罗马帝国将不受欢迎教士或政治人士流放海岛的刑事处分（启 1:9）"
+      },
+      "category": "water",
+      "eraPhases": [
+        "patmos_seven_churches"
+      ],
+      "dimensions": {
+        "approxMeters": "全岛面积约 34 km²，深水港湾 Skala 三面环山，扼守爱琴海岛屿海运通道",
+        "note": "希腊化城防残壁（Kastelli）立于 Skala 港西侧高岬，一般据此认为公元 1 世纪岛上有人定居"
+      },
+      "scriptureRefs": [
+        "启 1:9"
+      ],
+      "ancientTextRefs": [
+        "老普林尼《自然史》4.23（列举爱琴海拔摩岛名）",
+        "塔西陀海岛放逐记述"
+      ],
+      "archaeologySummary": "拔摩岛并非文艺作品里想象的孤立荒礁：港口上方的卡斯特利山有希腊化时期的城防；岛上前 2 世纪的铭文提到体育馆主管和火炬赛，古代晚期的铭文提到亚底米的女祭司。一般据此认为约翰的时代岛上有人定居；写给七教会的书信可以由海路送到以弗所。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 37.322,
+        "lon": 26.547
+      },
+      "sourceIds": [
+        "src_rome_patmos_openbible_geo",
+        "src_rome_patmos_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/patmos_volcanic_cliff.webp",
+      "imageCaption": "拔摩岛黑色火山玄武岩峭壁与 Skala 海放古港",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「拔摩火山岩崖」和经文出处（启1:9）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/rome_patmos/patmos_skala_aegean_exile-1.webp",
+          "captionZh": "斯卡拉港全景",
+          "author": "Francesco Bini",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patmos,_veduta_di_skala_dai_mulini_della_chora,_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "laodicea_smyrna_epistles",
+      "nameZh": "老底嘉水垢管道与亚细亚七教会驿道",
+      "nameEn": "Laodicea Aqueducts & Seven Churches Circuit",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Λαοδίκεια",
+        "transliteration": "Laodikeia",
+        "meaningZh": "亚细亚七教会环形驿道末站——引水至城已成「不冷不热」的富裕银行商都（启 3:14–17）"
+      },
+      "category": "water",
+      "eraPhases": [
+        "patmos_seven_churches"
+      ],
+      "dimensions": {
+        "approxMeters": "老底嘉南侧引水道长逾 8 km，石管直径约 0.35 m 内壁厚积白色钙华（碳酸钙）水垢",
+        "note": "北面希拉波利斯温泉极热，东面歌罗西山泉冰冷，唯有靠远距石管引水进城的老底嘉变成温吞矿水"
+      },
+      "scriptureRefs": [
+        "启 1:11",
+        "启 3:14–18"
+      ],
+      "ancientTextRefs": [
+        "Celal Şimşek 老底嘉水工及双剧场发掘报告（2003–2023）"
+      ],
+      "archaeologySummary": "老底嘉出土石砌输水管内壁结满厚重白色碳酸钙，这座城靠黑羊毛与眼药致富（参启 3:17「我是富足」），饮水却要经几公里石管引来，到城里已是温水；不少解经者用这一点来解释启 3:16 的「不冷不热」。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 37.8358,
+        "lon": 29.1086
+      },
+      "sourceIds": [
+        "src_rome_patmos_openbible_geo",
+        "src_rome_patmos_primary_texts",
+        "src_rome_patmos_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/rome_patmos/laodicea_smyrna_epistles-1.webp",
+      "imageCaption": "老底嘉水塔/水道遗存",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/rome_patmos/laodicea_smyrna_epistles-1.webp",
+          "captionZh": "老底嘉水塔/水道遗存",
+          "author": "Rjdeadly",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laodicea_Aqueduct_tower.jpg"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/rome_patmos/laodicea_smyrna_epistles-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/rome_patmos/malta_alexandrian_grain_ship-1.webp": [
+      720,
+      485
+    ],
+    "/museum-refs/rome_patmos/patmos_apocalypse_grotto-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/rome_patmos/patmos_apocalypse_grotto-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/rome_patmos/patmos_skala_aegean_exile-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/rome_patmos/rome_appian_way_gates-1.webp": [
+      720,
+      960
+    ],
+    "/museum-refs/rome_patmos/rome_appian_way_gates-2.webp": [
+      720,
+      553
+    ],
+    "/museum-refs/rome_patmos/rome_flavian_amphitheater-1.webp": [
+      720,
+      453
+    ],
+    "/museum-refs/rome_patmos/rome_forum_caesar_court-1.webp": [
+      720,
+      139
+    ],
+    "/museum-refs/rome_patmos/rome_forum_caesar_court-2.webp": [
+      720,
+      396
+    ],
+    "/museum-refs/rome_patmos/rome_mamertine_tradition-1.webp": [
+      720,
+      311
+    ],
+    "/museum-refs/rome_patmos/rome_mamertine_tradition-2.webp": [
+      720,
+      1061
+    ],
+    "/sprites/buildings/patmos_volcanic_cliff.webp": [
+      612,
+      768
+    ],
+    "/sprites/buildings/rome_appian_way.webp": [
+      748,
+      768
+    ],
+    "/sprites/buildings/rome_house_arrest.webp": [
+      556,
+      768
+    ],
+    "/sprites/props-ext/vessel_roman_grain_ship.webp": [
+      768,
+      692
+    ],
+    "/sprites/scenes/patmos_grotto.webp": [
+      512,
+      512
+    ],
+    "/sprites/world/rome_colosseum_forum.webp": [
+      512,
+      512
+    ]
+  }
+}

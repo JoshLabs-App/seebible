@@ -1,0 +1,56 @@
+{
+  "book": "1cor",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "严责哥林多教会中有人收继母却仍自高不哀痛，吩咐聚会时奉主名将行此恶者赶出去好败坏肉体救灵魂，以除旧酵作无酵新团喻圣洁守逾越节。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "林前 5:9",
+      "verses": "1-13",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 5:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "责教会容忍淫乱吩咐除掉恶人",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

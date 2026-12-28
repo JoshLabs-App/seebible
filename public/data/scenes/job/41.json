@@ -1,0 +1,46 @@
+{
+  "book": "job",
+  "chapter": 41,
+  "status": "reviewed",
+  "description": "耶和华续从旋风中论及鳄鱼（利维亚坦）之威严凶猛：鱼钩不能钓、刀枪不能伤，口喷火焰、在水中翻腾如锅沸，世上无物可比，在骄傲水族上作王，无人能制。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 41:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "静听耶和华从旋风中发问",
+      "ref": "伯 38:1",
+      "verses": "1-34",
+      "registered": true,
+      "label": "约伯"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-34",
+      "title": "耶和华论鳄鱼威严无人能制",
+      "focus": [
+        "job"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

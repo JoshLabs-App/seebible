@@ -1,0 +1,56 @@
+{
+  "book": "2cor",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "表明哥林多人就是写在心里的基督荐信，新约执事不凭字句乃凭圣灵叫人活；对比摩西脸上渐退的荣光与帕子遮心，唯归向主除帕子得以敞脸返照主荣。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）",
+    "ref": "林后 7:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林后 3:1",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林后 3:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "作基督荐信与新约之荣光",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

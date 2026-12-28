@@ -1,0 +1,233 @@
+{
+ "book": "exo",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "利未妇人生子藏三个月后，将婴孩放入蒲草箱搁在河边芦荻中，姊姊米利暗远远站着看。法老女儿下河洗澡发现箱子生怜悯，米利暗叫母亲来奶养，取名摩西。摩西长大打死欺凌弟兄的埃及人，逃往米甸，在井旁赶走牧羊人帮助叶忒罗七女饮羊，娶西坡拉为妻。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及河边与米甸井旁",
+  "ref": "出 2:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 2:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "3-6",
+   "id": "basket",
+   "asset": "prop.papyrus_basket",
+   "at": [
+    -0.8,
+    0.6
+   ],
+   "action": "抹石漆石油搁在河边芦荻中的蒲草箱",
+   "ref": "出 2:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-10",
+   "id": "moses_infant",
+   "asset": "person.moses.infant",
+   "at": [
+    -0.3,
+    0.4
+   ],
+   "action": "放在蒲草箱里的婴孩摩西",
+   "ref": "出 2:3",
+   "label": "婴孩摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-10",
+   "id": "jochebed",
+   "asset": "person.jochebed.prime",
+   "at": [
+    -1.8,
+    0.2
+   ],
+   "action": "藏子放箱并受召奶养摩西的母亲",
+   "ref": "出 2:2",
+   "label": "摩西母亲",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -0.4,
+      0.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-8",
+   "id": "miriam",
+   "asset": "person.miriam_child_nile_watch",
+   "at": [
+    -2.7,
+    -0.4
+   ],
+   "action": "远远站着看护并跑去叫母亲的姊姊",
+   "ref": "出 2:4",
+   "label": "米利暗",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      0.3,
+      -0.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "5-10",
+   "id": "pharaoh_daughter",
+   "asset": "person.pharaoh_daughter.prime",
+   "at": [
+    1.1,
+    0.2
+   ],
+   "action": "到河边见蒲草箱起怜悯收养并起名摩西",
+   "ref": "出 2:5",
+   "label": "法老女儿",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-22",
+   "id": "moses_prime",
+   "asset": "person.moses.prime",
+   "at": [
+    -1,
+    0.3
+   ],
+   "action": "长大逃往米甸，在井旁助牧女饮羊并成家",
+   "ref": "出 2:11",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      1.6,
+      -0.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-12",
+   "id": "egyptian",
+   "asset": "person.egyptian.placeholder",
+   "at": [
+    -2.2,
+    0.6
+   ],
+   "action": "打希伯来弟兄的埃及人",
+   "ref": "出 2:11",
+   "label": "埃及人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-20",
+   "id": "well",
+   "asset": "prop.well_stone",
+   "at": [
+    2.4,
+    -0.8
+   ],
+   "action": "米甸地摩西坐下助牧女打水的井",
+   "ref": "出 2:15",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "16-22",
+   "id": "zipporah",
+   "asset": "person.zipporah.prime",
+   "at": [
+    3.1,
+    -0.2
+   ],
+   "action": "米甸祭司之女西坡拉嫁与摩西为妻",
+   "ref": "出 2:21",
+   "label": "西坡拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-22",
+   "id": "jethro",
+   "asset": "person.jethro.elder",
+   "at": [
+    3.6,
+    -1
+   ],
+   "action": "米甸祭司请摩西同住并嫁女给他",
+   "ref": "出 2:18",
+   "label": "叶忒罗",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "16-19",
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "at": [
+    2.8,
+    0.9
+   ],
+   "count": 2,
+   "spread": 0.6,
+   "action": "米甸牧女所牧的羊群",
+   "ref": "出 2:16",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "蒲草箱中的摩西与法老女儿",
+   "focus": [
+    "basket",
+    "moses_infant",
+    "jochebed",
+    "miriam",
+    "pharaoh_daughter"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-15",
+   "title": "摩西长大避祸逃往米甸",
+   "focus": [
+    "moses_prime",
+    "egyptian"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-25",
+   "title": "米甸井旁助牧女与娶西坡拉",
+   "focus": [
+    "moses_prime",
+    "well",
+    "zipporah",
+    "jethro",
+    "sheep"
+   ]
+  }
+ ]
+}

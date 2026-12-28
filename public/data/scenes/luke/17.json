@@ -1,0 +1,164 @@
+{
+ "book": "luke",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "耶稣警诫门徒不可绊倒小子、弟兄一天七次悔改也要饶恕，答使徒求加增信心说若有像芥菜种的信心连桑树也必听从，并教导作完一切所吩咐只当说无用的仆人。往耶路撒冷去经过撒玛利亚和加利利，进入一个村子时有十个长大麻疯的远远站着求怜悯；往见祭司途中全得洁净，唯独一个撒玛利亚人回来大声归荣耀与神并俯伏耶稣脚前感谢。随后法利赛人问神的国几时来到，主言神的国就在你们心里，并告门徒人子显现必如闪电，像挪亚和罗得的日子忽然临到。",
+ "place": {
+  "id": "gp_sychar",
+  "zh": "撒玛利亚与加利利交界村子及往耶路撒冷途中（示意）",
+  "ref": "路 17:11"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 17:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "village_house",
+   "asset": "building.house_nomad",
+   "anchor": "back-left",
+   "at": [
+    -2.6,
+    -2.1
+   ],
+   "action": "经过撒玛利亚和加利利所进的村子房舍",
+   "ref": "路 17:12",
+   "verses": "11-19",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.4
+   ],
+   "action": "教导饶恕与信心、进村洁净十个大麻疯、答神国何时来到并论人子显现",
+   "ref": "路 17:1",
+   "verses": "1-37",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      0.0,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apostles",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.5,
+    0.1
+   ],
+   "count": 1,
+   "action": "听饶恕与仆人本分之训，求主加增信心并听论人子显现的日子",
+   "ref": "路 17:5",
+   "verses": "1-37",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "ten_lepers",
+   "asset": "person.group_ten_lepers",
+   "anchor": "front-right",
+   "at": [
+    2.5,
+    0.3
+   ],
+   "count": 1,
+   "action": "在村口远远站着高声求怜悯，奉命去把身体给祭司察看时就洁净了",
+   "ref": "路 17:12",
+   "verses": "12-14",
+   "registered": true,
+   "label": "十麻风人",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      4.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samaritan_leper",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    4.0,
+    0.5
+   ],
+   "action": "见自己已经好了便独自回来大声归荣耀与神，俯伏在耶稣脚前感谢",
+   "ref": "路 17:15",
+   "verses": "15-19",
+   "registered": true,
+   "label": "撒玛利亚",
+   "enterFrom": "ten_lepers",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      0.85,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "count": 1,
+   "action": "问神的国几时来到",
+   "ref": "路 17:20",
+   "verses": "20-21",
+   "registered": true,
+   "label": "法利赛人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "勿绊倒人 · 饶恕与忠心仆人",
+   "focus": [
+    "jesus",
+    "apostles"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-19",
+   "title": "洁净十个大麻疯 · 撒玛利亚人感恩",
+   "focus": [
+    "village_house",
+    "jesus",
+    "ten_lepers",
+    "samaritan_leper"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-37",
+   "title": "论神的国与人子显现的日子",
+   "focus": [
+    "jesus",
+    "pharisees",
+    "apostles"
+   ]
+  }
+ ]
+}

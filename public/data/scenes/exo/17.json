@@ -1,0 +1,176 @@
+{
+ "book": "exo",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "百姓在利非订缺水争闹，摩西领长老到何烈磐石前，用杖击打磐石流出水给百姓喝。随后亚玛力人来争战，约书亚照摩西命领兵出战，摩西与亚伦、户珥上山顶：摩西举手以色列得胜，亚伦与户珥搬石头给他坐并左右扶起他的手直到日落，约书亚大败亚玛力人，摩西筑坛起名耶和华尼西。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "利非订 · 何烈磐石",
+  "ref": "出 17:1"
+ },
+ "time": {
+  "zh": "争战至日落之时",
+  "ref": "出 17:12",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "rock",
+   "asset": "prop.stone_heap",
+   "at": [
+    -2.6,
+    -1
+   ],
+   "action": "何烈磐石，摩西击打流出水给百姓喝",
+   "ref": "出 17:6",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "5-7",
+   "id": "staff",
+   "asset": "prop.moses_staff",
+   "at": [
+    -1.6,
+    -0.5
+   ],
+   "action": "摩西手中所拿神的杖",
+   "ref": "出 17:5",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "moses_water",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "在长老眼前用杖击打何烈磐石出水",
+   "ref": "出 17:6",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-16",
+   "id": "moses_hands",
+   "asset": "person.moses_elder_intercession_hands",
+   "at": [
+    0,
+    -0.8
+   ],
+   "action": "在山顶高举手代祷直到日落，后筑坛名耶和华尼西",
+   "ref": "出 17:11",
+   "label": "摩西",
+   "enterFrom": "moses_water",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-12",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    -0.9,
+    -0.7
+   ],
+   "action": "在山顶一侧扶起摩西的手直到日落",
+   "ref": "出 17:12",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-12",
+   "id": "hur",
+   "asset": "person.hur.elder",
+   "at": [
+    0.9,
+    -0.7
+   ],
+   "action": "在山顶另一侧扶起摩西的手直到日落",
+   "ref": "出 17:12",
+   "label": "户珥",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "9-14",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    -0.8,
+    1.3
+   ],
+   "action": "领以色列军兵在谷中用刀杀败亚玛力人",
+   "ref": "出 17:10",
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.8,
+      1.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-13",
+   "id": "amalek",
+   "asset": "person.warrior.placeholder",
+   "at": [
+    2.4,
+    1.3
+   ],
+   "action": "来与以色列人争战败退的亚玛力人",
+   "ref": "出 17:8",
+   "label": "亚玛力人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-16",
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "at": [
+    2.4,
+    -1
+   ],
+   "action": "摩西所筑起名耶和华尼西的坛",
+   "ref": "出 17:15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "利非订击打何烈磐石出水",
+   "focus": [
+    "rock",
+    "staff",
+    "moses_water"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-16",
+   "title": "山顶扶手代祷败亚玛力与筑坛",
+   "focus": [
+    "moses_hands",
+    "aaron",
+    "hur",
+    "joshua",
+    "amalek",
+    "altar"
+   ]
+  }
+ ]
+}

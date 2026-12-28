@@ -1,0 +1,91 @@
+{
+  "book": "job",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "约伯回答以利法，自叹烦恼重过海沙、灵饮全能者毒箭，责备三位朋友如干涸无水的溪流令人失望。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.4
+      ],
+      "action": "约伯回答以利法倾诉苦情",
+      "ref": "伯 6:1",
+      "verses": "1-30",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "eliphaz",
+      "asset": "person.eliphaz.elder",
+      "anchor": "right",
+      "at": [
+        1,
+        0.2
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-30",
+      "registered": true,
+      "label": "以利法"
+    },
+    {
+      "id": "bildad",
+      "asset": "person.bildad.elder",
+      "anchor": "right",
+      "at": [
+        2,
+        -0.3
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-30",
+      "registered": true,
+      "label": "比勒达"
+    },
+    {
+      "id": "zophar",
+      "asset": "person.zophar.elder",
+      "anchor": "right",
+      "at": [
+        1.4,
+        -1
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-30",
+      "registered": true,
+      "label": "琐法"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-30",
+      "title": "约伯答以利法并责友如干涸溪流",
+      "focus": [
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

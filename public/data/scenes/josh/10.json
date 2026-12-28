@@ -1,0 +1,359 @@
+{
+ "book": "josh",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "耶路撒冷王亚多尼洗德联合希伯仑、耶末、拉吉、伊矶伦五王攻打基遍，约书亚接获求救后终夜从吉甲急行救援；神降大冰雹击杀敌军，并听约书亚祷告使日头停在基遍、月亮止在亚雅仑谷约一日之久。五王逃藏玛基大洞被大石封口看守，追敌后被带出由军长脚踏颈项，杀死挂在五棵树上至日落再抛入洞封石，随后约书亚连克玛基大、立拿、拉吉、伊矶伦、希伯仑与底璧回营吉甲。",
+ "place": {
+  "id": "ex_gilgal",
+  "zh": "基遍 · 亚雅仑谷 · 玛基大",
+  "ref": "书 10:12"
+ },
+ "time": {
+  "zh": "终夜急行、日头停留至日落",
+  "ref": "书 10:27",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "gibeon_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -2
+   ],
+   "action": "大城基遍（如都城一般），五王联合安营攻打",
+   "ref": "书 10:2",
+   "verses": "1-14",
+   "registered": true
+  },
+  {
+   "id": "gibeon_messenger",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -3.1,
+    -0.6
+   ],
+   "action": "基遍人打发往吉甲营中急向约书亚求救的使者",
+   "ref": "书 10:6",
+   "verses": "6",
+   "registered": true,
+   "label": "基遍使者"
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua_prime_jericho_spear",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.2
+   ],
+   "action": "终夜从吉甲急援基遍，祷告使日月停留，擒杀五王并连克南方诸城",
+   "ref": "书 10:7",
+   "verses": "6-43",
+   "registered": true,
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      -0.4,
+      0.2
+     ]
+    },
+    {
+     "from": 16,
+     "at": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "from": 28,
+     "at": [
+      2.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.8
+   ],
+   "action": "以色列兵丁与大能的勇士连夜行军、追击敌军并随军长踏五王颈项",
+   "ref": "书 10:7",
+   "verses": "7-43",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      -0.9,
+      1.1
+     ]
+    },
+    {
+     "from": 24,
+     "at": [
+      0.1,
+      1.2
+     ]
+    },
+    {
+     "from": 28,
+     "at": [
+      2.9,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adonizedek",
+   "asset": "person.adonizedek.prime",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.5
+   ],
+   "action": "耶路撒冷王，纠合五王攻基遍，败逃藏玛基大洞被擒杀",
+   "ref": "书 10:3",
+   "verses": "1-27",
+   "registered": true,
+   "label": "亚多尼王",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      1.5,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "king_hebron",
+   "asset": "person.king_hebron.prime",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.2
+   ],
+   "action": "希伯仑王何咸，随五王攻基遍败逃被擒杀",
+   "ref": "书 10:3",
+   "verses": "3-27",
+   "registered": true,
+   "label": "希伯仑王",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      2.2,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "king_jarmuth",
+   "asset": "person.king_jarmuth.prime",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.4
+   ],
+   "action": "耶末王毗兰，随五王攻基遍败逃被擒杀",
+   "ref": "书 10:3",
+   "verses": "3-27",
+   "registered": true,
+   "label": "耶末王",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      2.9,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "king_lachish",
+   "asset": "person.king_lachish.prime",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.4
+   ],
+   "action": "拉吉王雅非亚，随五王攻基遍败逃被擒杀",
+   "ref": "书 10:3",
+   "verses": "3-27",
+   "registered": true,
+   "label": "拉吉王",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      1.8,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "king_eglon",
+   "asset": "person.king_eglon.prime",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.5
+   ],
+   "action": "伊矶伦王底璧，随五王攻基遍败逃被擒杀",
+   "ref": "书 10:3",
+   "verses": "3-27",
+   "registered": true,
+   "label": "伊矶伦王",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      2.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amorite_army",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.2
+   ],
+   "action": "五王率领的亚摩利联军，在基遍与伯和仑下坡遭大冰雹与刀击溃",
+   "ref": "书 10:5",
+   "verses": "5-20",
+   "registered": true,
+   "label": "五王联军"
+  },
+  {
+   "id": "cave_stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.6
+   ],
+   "action": "滚到玛基大洞口封锁五王并在日落时再次封洞的大石头",
+   "ref": "书 10:18",
+   "verses": "18-27",
+   "registered": true
+  },
+  {
+   "id": "five_trees",
+   "asset": "flora.oak.mamre",
+   "anchor": "center",
+   "count": 5,
+   "at": [
+    0.9,
+    -1.8
+   ],
+   "action": "杀死五王后将尸首挂在其上直到晚上的五棵树",
+   "ref": "书 10:26",
+   "verses": "26",
+   "registered": true
+  },
+  {
+   "id": "southern_cities",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -1.5
+   ],
+   "action": "被约书亚连克攻取的玛基大、立拿、拉吉、伊矶伦、希伯仑与底璧诸城",
+   "ref": "书 10:32",
+   "verses": "28-42",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "五王围基遍约书亚夜行驰援",
+   "focus": [
+    "gibeon_city",
+    "gibeon_messenger",
+    "joshua",
+    "israel_army",
+    "adonizedek",
+    "king_hebron",
+    "king_jarmuth",
+    "king_lachish",
+    "king_eglon",
+    "amorite_army"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-15",
+   "title": "伯和仑亚雅仑谷破敌日月止",
+   "focus": [
+    "gibeon_city",
+    "joshua",
+    "israel_army",
+    "adonizedek",
+    "king_hebron",
+    "king_jarmuth",
+    "king_lachish",
+    "king_eglon",
+    "amorite_army"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-27",
+   "title": "玛基大洞擒杀亚摩利五王",
+   "focus": [
+    "joshua",
+    "israel_army",
+    "adonizedek",
+    "king_hebron",
+    "king_jarmuth",
+    "king_lachish",
+    "king_eglon",
+    "cave_stones",
+    "five_trees"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "28-35",
+   "title": "连克玛基大立拿拉吉伊矶伦",
+   "focus": [
+    "joshua",
+    "israel_army",
+    "southern_cities"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "36-43",
+   "title": "攻取希伯仑与底璧回营吉甲",
+   "focus": [
+    "joshua",
+    "israel_army",
+    "southern_cities"
+   ]
+  }
+ ]
+}

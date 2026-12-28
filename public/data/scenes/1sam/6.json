@@ -1,0 +1,239 @@
+{
+ "book": "1sam",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "约柜在非利士七个月后，祭司与占卜的教导用五个金痔疮和五个金老鼠赔罪，套两只未曾负轭有乳的母牛拉新车送约柜，关牛犊在家里。母牛直行大道往伯示麦去，停在约书亚田间大磐石旁，利未人取下约柜，伯示麦人劈车宰牛献祭；后因擅观约柜遭击杀七十人，遂请基列耶琳人下来接走。",
+ "place": {
+  "id": "sam_bethshemesh",
+  "zh": "非利士大道至伯示麦田间",
+  "ref": "撒上 6:13"
+ },
+ "time": {
+  "zh": "平原收割麦子之白昼",
+  "ref": "撒上 6:13",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "philistine_priests",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -0.3
+   ],
+   "action": "指示造新车、献五个金痔疮与金老鼠的非利士祭司和占卜的",
+   "ref": "撒上 6:2",
+   "verses": "2-6",
+   "registered": true,
+   "label": "外邦祭司"
+  },
+  {
+   "id": "ox_cart_ark",
+   "asset": "prop.ox_cart_ark",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    0
+   ],
+   "action": "载着耶和华约柜与金物匣子的新车，直行大道前往伯示麦",
+   "ref": "撒上 6:7",
+   "verses": "7-14",
+   "registered": true,
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      0.4,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nursing_cows",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "count": 2,
+   "spread": 0.5,
+   "at": [
+    -1.7,
+    0.3
+   ],
+   "action": "两只未曾负轭有乳的母牛，一面走一面叫直往伯示麦",
+   "ref": "撒上 6:7",
+   "verses": "7-14",
+   "registered": true,
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      1,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calves_home",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "count": 2,
+   "spread": 0.4,
+   "at": [
+    -3.8,
+    0.9
+   ],
+   "action": "被关在家里离开母牛的两只牛犊",
+   "ref": "撒上 6:10",
+   "verses": "7-10",
+   "registered": true
+  },
+  {
+   "id": "philistine_lords",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.8
+   ],
+   "action": "跟在牛车后面直到伯示麦境界，当日回以革伦的非利士首领",
+   "ref": "撒上 6:12",
+   "verses": "12-16",
+   "registered": true,
+   "label": "众首领",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -0.4,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wheat_field",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -1.6
+   ],
+   "action": "伯示麦人收割麦子的平原与约书亚的田间",
+   "ref": "撒上 6:13",
+   "verses": "13-18",
+   "registered": true
+  },
+  {
+   "id": "great_stone",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.2
+   ],
+   "action": "约书亚田间停住牛车、安放约柜的大磐石",
+   "ref": "撒上 6:14",
+   "verses": "14-18",
+   "registered": true
+  },
+  {
+   "id": "ark_on_stone",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.5
+   ],
+   "action": "由利未人取下安放在大磐石上的耶和华约柜",
+   "ref": "撒上 6:15",
+   "verses": "15-21",
+   "registered": true,
+   "enterFrom": "ox_cart_ark"
+  },
+  {
+   "id": "bethshemesh_reapers",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.4
+   ],
+   "action": "平原收割见约柜欢喜、后因擅观遭击杀而哀哭的伯示麦人",
+   "ref": "撒上 6:13",
+   "verses": "13-21",
+   "registered": true,
+   "label": "伯示麦人"
+  },
+  {
+   "id": "levites",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.3
+   ],
+   "action": "将约柜和装金物的匣子拿下来放在大磐石上的利未人",
+   "ref": "撒上 6:15",
+   "verses": "15",
+   "registered": true,
+   "label": "利未人"
+  },
+  {
+   "id": "altar_field",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    2.1,
+    -0.6
+   ],
+   "action": "劈车宰牛向耶和华献燔祭与平安祭之处",
+   "ref": "撒上 6:15",
+   "verses": "14-15",
+   "registered": true
+  },
+  {
+   "id": "kiriath_messengers",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    3.2,
+    0.2
+   ],
+   "action": "奉派往基列耶琳请居民下来接走约柜的报信人",
+   "ref": "撒上 6:21",
+   "verses": "21",
+   "registered": true,
+   "label": "报信人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "套牛造新车 · 直行大道往伯示麦",
+   "focus": [
+    "philistine_priests",
+    "ox_cart_ark",
+    "nursing_cows",
+    "calves_home",
+    "philistine_lords"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-21",
+   "title": "停田间大磐石 · 献祭后请往基列耶琳",
+   "focus": [
+    "wheat_field",
+    "great_stone",
+    "ark_on_stone",
+    "bethshemesh_reapers",
+    "levites",
+    "altar_field",
+    "kiriath_messengers"
+   ]
+  }
+ ]
+}

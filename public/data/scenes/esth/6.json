@@ -1,0 +1,296 @@
+{
+ "book": "esth",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "那夜王睡不着觉，命人念历史书，读到末底改揭发辟探和提列害王却未得赏赐。清晨哈曼进王宫外院原欲求挂末底改，王问如何尊荣所喜悦之人，哈曼误以为指自己便献上穿王朝服、骑戴冠御马游街宣告之策；王即命哈曼照所说服事末底改走遍城里街市。事毕末底改仍回朝门，哈曼忧闷蒙头急归，向妻细利斯与众智慧人述说，他们直言既在犹大人末底改面前始而败落终必不能胜他；正说话时太监来催赴席。",
+ "place": {
+  "id": "ke_susa",
+  "zh": "书珊城王宫、街市与哈曼家",
+  "ref": "斯 6:1-12"
+ },
+ "time": {
+  "zh": "那夜（王失眠读历史）",
+  "ref": "斯 6:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "susa_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    -2,
+    -2.5
+   ],
+   "action": "书珊城王宫与外院",
+   "ref": "斯 6:4",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "throne",
+   "asset": "prop.throne_royal",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.5
+   ],
+   "action": "亚哈随鲁王宝座",
+   "ref": "斯 6:1",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "king_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -1.4
+   ],
+   "action": "末底改所在的朝门与城里街市",
+   "ref": "斯 6:10",
+   "verses": "10-12",
+   "registered": true
+  },
+  {
+   "id": "haman_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    4.5,
+    -1.5
+   ],
+   "action": "哈曼的家",
+   "ref": "斯 6:12",
+   "verses": "12-14",
+   "registered": true
+  },
+  {
+   "id": "chronicles_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -1
+   ],
+   "action": "王睡不着觉命人取来诵读的历史书",
+   "ref": "斯 6:1",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "royal_crown",
+   "asset": "prop.crown_nezer",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.7
+   ],
+   "action": "御马所戴的王冠",
+   "ref": "斯 6:8",
+   "verses": "8-11",
+   "registered": true
+  },
+  {
+   "id": "royal_horse",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.3
+   ],
+   "action": "戴冠的御马，末底改骑上走遍城里街市",
+   "ref": "斯 6:8",
+   "verses": "8-11",
+   "registered": true,
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahasuerus",
+   "asset": "person.ahasuerus.king",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1
+   ],
+   "action": "夜读历史得知末底改救命之功，命哈曼照所说尊荣末底改",
+   "ref": "斯 6:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "亚哈随鲁"
+  },
+  {
+   "id": "attendant",
+   "asset": "person.adoram.official",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    -1.1
+   ],
+   "action": "取历史念给王听，并通报哈曼站在院内",
+   "ref": "斯 6:3",
+   "verses": "1-5",
+   "registered": true,
+   "label": "臣仆"
+  },
+  {
+   "id": "haman_court",
+   "asset": "person.haman.official",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -1.2
+   ],
+   "action": "进外院误献尊荣之策，反被王命服事末底改骑御马游街",
+   "ref": "斯 6:4",
+   "verses": "4-11",
+   "registered": true,
+   "label": "哈曼",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -1.2,
+      -0.5
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      1.3,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mordecai",
+   "asset": "person.mordecai.prime",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.3
+   ],
+   "action": "穿上朝服骑御马走遍城里街市，事毕仍回到朝门",
+   "ref": "斯 6:10",
+   "verses": "10-12",
+   "registered": true,
+   "label": "末底改",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      2.2,
+      0
+     ]
+    },
+    {
+     "from": 12,
+     "at": [
+      1.3,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "haman_home",
+   "asset": "person.haman.official",
+   "anchor": "center",
+   "at": [
+    4.1,
+    -0.5
+   ],
+   "action": "忧忧闷闷蒙着头急忙回家，向妻友述说所遇之事",
+   "ref": "斯 6:12",
+   "verses": "12-14",
+   "registered": true,
+   "label": "哈曼",
+   "enterFrom": "haman_court"
+  },
+  {
+   "id": "zeresh",
+   "asset": "person.zeresh.wife",
+   "anchor": "center",
+   "at": [
+    4.9,
+    -0.6
+   ],
+   "action": "直言哈曼既在末底改面前始而败落，终必不能胜他",
+   "ref": "斯 6:13",
+   "verses": "13-14",
+   "registered": true,
+   "label": "细利斯"
+  },
+  {
+   "id": "wise_men",
+   "asset": "person.adoram.official",
+   "anchor": "center",
+   "at": [
+    5.6,
+    -0.3
+   ],
+   "action": "哈曼的智慧人与众朋友，同言哈曼终必败落",
+   "ref": "斯 6:13",
+   "verses": "13-14",
+   "registered": true,
+   "label": "智慧人"
+  },
+  {
+   "id": "eunuch_summoner",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    3.4,
+    -0.1
+   ],
+   "action": "王的太监来催哈曼快去赴以斯帖所预备的筵席",
+   "ref": "斯 6:14",
+   "verses": "14",
+   "registered": true,
+   "label": "太监"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "王夜读历史命哈曼尊荣末底改",
+   "focus": [
+    "susa_palace",
+    "throne",
+    "chronicles_scroll",
+    "ahasuerus",
+    "attendant",
+    "haman_court",
+    "royal_crown",
+    "royal_horse",
+    "mordecai",
+    "king_gate"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-14",
+   "title": "哈曼蒙头回家被妻友预警",
+   "focus": [
+    "king_gate",
+    "mordecai",
+    "haman_house",
+    "haman_home",
+    "zeresh",
+    "wise_men",
+    "eunuch_summoner"
+   ]
+  }
+ ]
+}

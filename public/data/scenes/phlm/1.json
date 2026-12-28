@@ -1,0 +1,211 @@
+{
+  "book": "phlm",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "为基督耶稣被囚的保罗同兄弟提摩太写信给同工腓利门、妹子亚腓亚、同当兵的亚基布及其家中的教会，为腓利门向主耶稣的信与向众圣徒的爱心感恩并大得安慰。宁可凭爱心求腓利门接纳从前无益如今有益的阿尼西母，亲自打发他回去，恳求不再当作奴仆乃高过奴仆作亲爱弟兄；保罗亲笔立约若有亏负欠债都归在自己账上必偿还。盼望借众人祷告获释前往，请预备住处；代同坐监的以巴弗及同工马可、亚里达古、底马、路加问腓利门安，祝愿主耶稣基督的恩常在他心里。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马（致歌罗西（临近老底嘉））",
+    "ref": "门 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "门 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "rome_house_arrest",
+      "asset": "building.rome_house_arrest",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "罗马监禁寓所（非叙事书信写作现场）",
+      "ref": "门 1:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "门 1:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "prison_chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        1.75,
+        0.55
+      ],
+      "action": "保罗为基督耶稣被囚在捆锁之中（门 1:1,9-10,13）",
+      "ref": "门 1:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.35,
+        -0.25
+      ],
+      "action": "被囚的保罗亲笔写信为阿尼西母代求",
+      "ref": "门 1:1",
+      "verses": "1-25",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        -0.45,
+        -0.25
+      ],
+      "action": "兄弟提摩太同保罗具名写信",
+      "ref": "门 1:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "提摩太"
+    },
+    {
+      "id": "onesimus",
+      "asset": "person.onesimus.companion",
+      "anchor": "center",
+      "at": [
+        0.45,
+        -0.25
+      ],
+      "action": "保罗在捆锁中所生的阿尼西母预备奉差返回",
+      "ref": "门 1:10",
+      "verses": "10-21",
+      "registered": true,
+      "label": "阿尼西母"
+    },
+    {
+      "id": "epaphras",
+      "asset": "person.epaphras.companion",
+      "anchor": "center",
+      "at": [
+        1.35,
+        -0.25
+      ],
+      "action": "同坐监的以巴弗问安",
+      "ref": "门 1:23",
+      "verses": "23-25",
+      "registered": true,
+      "label": "以巴弗"
+    },
+    {
+      "id": "mark",
+      "asset": "person.john_mark.young",
+      "anchor": "center",
+      "at": [
+        -1.42,
+        -1.15
+      ],
+      "action": "同工马可问安",
+      "ref": "门 1:24",
+      "verses": "24-25",
+      "registered": true,
+      "label": "马可"
+    },
+    {
+      "id": "aristarchus",
+      "asset": "person.aristarchus.adult",
+      "anchor": "center",
+      "at": [
+        -0.47,
+        -1.15
+      ],
+      "action": "同工亚里达古问安",
+      "ref": "门 1:24",
+      "verses": "24-25",
+      "registered": true,
+      "label": "亚里达古"
+    },
+    {
+      "id": "demas",
+      "asset": "person.demas.prime",
+      "anchor": "center",
+      "at": [
+        0.48,
+        -1.15
+      ],
+      "action": "同工底马问安",
+      "ref": "门 1:24",
+      "verses": "24-25",
+      "registered": true,
+      "label": "底马"
+    },
+    {
+      "id": "luke",
+      "asset": "person.luke.adult",
+      "anchor": "center",
+      "at": [
+        1.42,
+        -1.15
+      ],
+      "action": "同工路加问安",
+      "ref": "门 1:24",
+      "verses": "24-25",
+      "registered": true,
+      "label": "路加"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "保罗提摩太问安腓利门",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul",
+        "timothy"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-21",
+      "title": "为捆锁所生阿尼西母恳求",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul",
+        "onesimus"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "22-25",
+      "title": "请备住处与同坐监者问安",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul",
+        "epaphras",
+        "mark",
+        "aristarchus",
+        "demas",
+        "luke"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "book": "1pet",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "劝妻子以长久温柔安静之心顺服感化丈夫、效法撒拉，丈夫按情理敬重同承生命之恩的妻子；勉众人和睦，不以恶报恶而要祝福。勉人为义受苦常作准备以温柔敬畏回答盼望缘由；述基督一次为罪受苦复活，借挪亚方舟八人经水得救预表洗礼求神面前无亏良心。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "巴比伦（多指罗马）",
+    "ref": "彼前 5:13"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "彼前 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "彼前 3:1",
+      "verses": "1-22",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "彼得安静书写书信劝勉众圣徒",
+      "ref": "彼前 3:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "彼得"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "夫妻彼此敬重同心离恶行善",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-22",
+      "title": "为义受苦有福并洗礼救恩",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+ "book": "gen",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "当人在世上多起来、又生女儿的时候，神的儿子们娶人的女子为妻。耶和华见人在地上罪恶很大，终日所思想的尽都是恶，就后悔造人在地上，心中忧伤。惟有挪亚在耶和华眼前蒙恩。挪亚生了闪、含、雅弗三个儿子。神吩咐挪亚用歌斐木造一只方舟，长三百肘，宽五十肘，高三十肘，又要将各样活物每样两个带进方舟。挪亚就这样行，凡神所吩咐的，他都照样行了。",
+ "place": {
+  "id": "gen_pre_flood",
+  "zh": "洪水以前 · 地点经文未记",
+  "ref": "创 6:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 6:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "8-22",
+   "id": "noah",
+   "asset": "person.noah.prime",
+   "at": [
+    -1.2,
+    0.6
+   ],
+   "action": "挪亚在耶和华眼前蒙恩，照神所吩咐的造方舟",
+   "ref": "创 6:8",
+   "label": "挪亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-22",
+   "id": "shem",
+   "asset": "person.shem.prime",
+   "at": [
+    0.0,
+    0.9
+   ],
+   "action": "挪亚生的儿子闪",
+   "ref": "创 6:10",
+   "label": "闪",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-22",
+   "id": "ham",
+   "asset": "person.ham.prime",
+   "at": [
+    1.0,
+    0.9
+   ],
+   "action": "挪亚生的儿子含",
+   "ref": "创 6:10",
+   "label": "含",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-22",
+   "id": "japheth",
+   "asset": "person.japheth.prime",
+   "at": [
+    2.0,
+    0.9
+   ],
+   "action": "挪亚生的儿子雅弗",
+   "ref": "创 6:10",
+   "label": "雅弗",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "14-22",
+   "id": "ark",
+   "asset": "building.ark_frame",
+   "at": [
+    0.6,
+    -0.9
+   ],
+   "action": "挪亚用歌斐木造的方舟，长三百肘，宽五十肘，高三十肘",
+   "ref": "创 6:14",
+   "scale": 1.3,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "19-22",
+   "id": "birds",
+   "asset": "fauna.bird",
+   "at": [
+    -3.0,
+    0.2
+   ],
+   "action": "飞鸟各从其类，每样两个",
+   "ref": "创 6:20",
+   "count": 2,
+   "spread": 0.7,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "19-22",
+   "id": "livestock",
+   "asset": "fauna.sheep",
+   "at": [
+    -2.6,
+    1.0
+   ],
+   "action": "牲畜各从其类，每样两个",
+   "ref": "创 6:20",
+   "count": 2,
+   "spread": 0.6,
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "地上的罪恶与蒙恩的挪亚",
+   "focus": [
+    "noah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-22",
+   "title": "吩咐造方舟",
+   "focus": [
+    "noah",
+    "shem",
+    "ham",
+    "japheth",
+    "ark",
+    "birds",
+    "livestock"
+   ]
+  }
+ ]
+}

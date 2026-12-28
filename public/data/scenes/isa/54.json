@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 54,
+ "status": "reviewed",
+ "description": "唤不孕的锡安欢呼扩张帐幕放长绳索，造主即为丈夫如收回幼年被弃之妻；起誓如挪亚之水永不再怒，山岳可迁慈爱平安之约永不移，以宝石筑其城。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 54:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 54:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 54:1",
+   "verses": "1-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "扩张帐幕与永不移平安约",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

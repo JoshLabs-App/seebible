@@ -1,0 +1,195 @@
+{
+ "book": "exo",
+ "chapter": 32,
+ "status": "reviewed",
+ "description": "百姓见摩西迟延不下山，催逼亚伦铸造金牛犊并在坛前吃喝玩耍。摩西在山上恳切代求求神转意；后手拿两块法版同约书亚下山，见牛犊与跳舞便发烈怒摔碎法版、烧磨牛犊撒水令民喝，呼召属耶和华者，利未子孙聚来执行严罚；次日摩西再上山为民赎罪代求。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山下营地与山顶",
+  "ref": "出 32:1"
+ },
+ "time": {
+  "zh": "次日清早献祭玩耍（摩西下山）",
+  "ref": "出 32:6",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    -1.4
+   ],
+   "action": "西奈山下以色列营地",
+   "ref": "出 32:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-20",
+   "id": "idol_altar",
+   "asset": "building.altar_stone",
+   "at": [
+    2.2,
+    -0.8
+   ],
+   "action": "亚伦在牛犊面前所筑之坛",
+   "ref": "出 32:5",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-19",
+   "id": "tablets",
+   "asset": "prop.ten_commandments_tablets",
+   "at": [
+    -0.8,
+    -0.5
+   ],
+   "action": "摩西手拿两块法版下山，在山下摔碎",
+   "ref": "出 32:15",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    1.2,
+    0.3
+   ],
+   "action": "听百姓催逼铸牛犊筑坛，后受摩西质问",
+   "ref": "出 32:2",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-35",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.4,
+    -1.1
+   ],
+   "action": "山上代求、携法版下山摔碎责民，次日再上山代求",
+   "ref": "出 32:11",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      -0.4,
+      0.3
+     ]
+    },
+    {
+     "from": 30,
+     "at": [
+      -0.2,
+      -1.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-19",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    -1.4,
+    -0.9
+   ],
+   "action": "随摩西下山听见营中呼喊声",
+   "ref": "出 32:17",
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      -1.4,
+      0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "26-29",
+   "id": "levites",
+   "asset": "person.levite_ephraim.prime",
+   "at": [
+    -1.9,
+    1.1
+   ],
+   "action": "应摩西呼召聚集站立的利未子孙",
+   "ref": "出 32:26",
+   "label": "利未子孙",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-28",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.6,
+    2
+   ],
+   "action": "围绕牛犊吃喝跳舞放肆的百姓",
+   "ref": "出 32:1",
+   "label": "百姓",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "亚伦铸金牛犊筑坛百姓玩耍",
+   "focus": [
+    "camp_tent",
+    "idol_altar",
+    "aaron",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-14",
+   "title": "摩西在西奈山顶恳切代求",
+   "focus": [
+    "moses"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-29",
+   "title": "下山摔碎法版与利未人站立",
+   "focus": [
+    "moses",
+    "joshua",
+    "aaron",
+    "tablets",
+    "idol_altar",
+    "levites",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "30-35",
+   "title": "次日摩西再上山求神赦罪",
+   "focus": [
+    "moses"
+   ]
+  }
+ ]
+}

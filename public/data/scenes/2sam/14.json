@@ -1,0 +1,218 @@
+{
+ "book": "2sam",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "约押知道大卫心里想念押沙龙，打发人往提哥亚请来一位聪明妇人，教她假装居丧穿孝衣入宫陈情。妇人以二子田间相争致死求王免杀余子，又婉劝王不应放逐逃亡的押沙龙；大卫察出是约押主意，遂允约押往基述接回押沙龙却不许见王面。押沙龙回耶路撒冷住满二年不得见王，两次召约押不来，便命仆人放火烧约押的大麦田；约押终为说项，王叫押沙龙来俯伏亲嘴复和。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "提哥亚 · 耶路撒冷 · 王宫",
+  "ref": "撒下 14:4"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 14:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2,
+    -2
+   ],
+   "action": "耶路撒冷王宫与殿廷",
+   "ref": "撒下 14:24",
+   "verses": "1-33",
+   "registered": true
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "从提哥亚延请聪明妇人，后往基述接回押沙龙并进宫说项",
+   "ref": "撒下 14:2",
+   "verses": "1-33",
+   "registered": true,
+   "label": "约押",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      -0.3,
+      0.8
+     ]
+    },
+    {
+     "from": 31,
+     "at": [
+      1.8,
+      0.3
+     ]
+    },
+    {
+     "from": 33,
+     "at": [
+      -1.2,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tekoa_woman",
+   "asset": "person.tekoa_woman.elder",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    0.6
+   ],
+   "action": "受约押教导穿孝衣从提哥亚入宫，向王俯伏叩拜进谏",
+   "ref": "撒下 14:2",
+   "verses": "2-20",
+   "registered": true,
+   "label": "提哥亚妇",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -0.5,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.9
+   ],
+   "action": "听提哥亚妇人进谏准押沙龙回城，二年后叫押沙龙来亲嘴复和",
+   "ref": "撒下 14:3",
+   "verses": "3-33",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "absalom",
+   "asset": "person.absalom.prince",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.5
+   ],
+   "action": "回耶路撒冷住自己家里二年不得见王，烧约押麦田后俯伏见王",
+   "ref": "撒下 14:24",
+   "verses": "23-33",
+   "registered": true,
+   "label": "押沙龙",
+   "walk": [
+    {
+     "from": 33,
+     "at": [
+      -0.1,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "absalom_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -1.8
+   ],
+   "action": "押沙龙在耶路撒冷居住的房屋",
+   "ref": "撒下 14:24",
+   "verses": "24-32",
+   "registered": true
+  },
+  {
+   "id": "barley_field",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    2.5,
+    1.1
+   ],
+   "action": "与押沙龙的田相近的约押大麦田",
+   "ref": "撒下 14:30",
+   "verses": "30-31",
+   "registered": true
+  },
+  {
+   "id": "fire_torch",
+   "asset": "prop.torch_fire",
+   "anchor": "center",
+   "at": [
+    2.9,
+    1.3
+   ],
+   "action": "押沙龙仆人放火烧大麦田之火",
+   "ref": "撒下 14:30",
+   "verses": "30",
+   "registered": true
+  },
+  {
+   "id": "absalom_servants",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    1.2
+   ],
+   "action": "奉押沙龙吩咐放火烧约押的大麦田",
+   "ref": "撒下 14:30",
+   "verses": "30",
+   "registered": true,
+   "label": "押沙龙仆"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "约押往提哥亚延请聪明妇人",
+   "focus": [
+    "joab",
+    "tekoa_woman"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-24",
+   "title": "提哥亚妇人进谏王准押沙龙回城",
+   "focus": [
+    "palace",
+    "david",
+    "tekoa_woman",
+    "joab",
+    "absalom"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "25-33",
+   "title": "押沙龙烧麦田迫约押引见王",
+   "focus": [
+    "absalom_house",
+    "absalom",
+    "barley_field",
+    "fire_torch",
+    "absalom_servants",
+    "joab",
+    "david"
+   ]
+  }
+ ]
+}

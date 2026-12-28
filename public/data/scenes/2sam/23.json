@@ -1,0 +1,216 @@
+{
+ "book": "2sam",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "记述大卫末了之言，称耶和华的灵借他口说话，论公义敬畏神作王并见证神与他立永远坚稳之约。随后续记三大勇士战绩，以及收割时节大卫在亚杜兰洞渴想伯利恒城门旁井水，三勇士闯过非利士营盘打水奉上、大卫不肯喝而奠于神前之事；末段记亚比筛、比拿雅与三十七勇士名录。",
+ "place": {
+  "id": "ke_adullam",
+  "zh": "耶路撒冷 · 亚杜兰洞 · 伯利恒井",
+  "ref": "撒下 23:13"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 23:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_last_words",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.3
+   ],
+   "action": "作以色列的美歌者，述说末了之言与神所立永远坚稳之约",
+   "ref": "撒下 23:1",
+   "verses": "1-7",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "adullam_cave",
+   "asset": "building.cave_adullam",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -1.6
+   ],
+   "action": "收割时节大卫所藏身的亚杜兰洞山寨",
+   "ref": "撒下 23:13",
+   "verses": "13-17",
+   "registered": true
+  },
+  {
+   "id": "david_adullam",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -2,
+    -0.3
+   ],
+   "action": "在亚杜兰洞渴想伯利恒城门旁井水，接水后不敢喝而奠在神前",
+   "ref": "撒下 23:15",
+   "verses": "13-17",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_last_words"
+  },
+  {
+   "id": "bethlehem_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -1.7
+   ],
+   "action": "非利士人防营驻守的伯利恒城门",
+   "ref": "撒下 23:15",
+   "verses": "14-16",
+   "registered": true
+  },
+  {
+   "id": "bethlehem_well",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    2,
+    -0.7
+   ],
+   "action": "伯利恒城门旁的井，三勇士闯营打水之处",
+   "ref": "撒下 23:15",
+   "verses": "15-16",
+   "registered": true
+  },
+  {
+   "id": "warrior_one",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.1
+   ],
+   "action": "三十勇士中闯过非利士营盘打水奉上的勇士之一",
+   "ref": "撒下 23:16",
+   "verses": "8-17",
+   "registered": true,
+   "label": "勇士甲",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      -0.9,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warrior_two",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.6
+   ],
+   "action": "三十勇士中同闯敌营打水奉上的勇士之二",
+   "ref": "撒下 23:16",
+   "verses": "8-17",
+   "registered": true,
+   "label": "勇士乙",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      -0.6,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "warrior_three",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.3,
+    0.2
+   ],
+   "action": "三十勇士中同闯敌营打水奉上的勇士之三",
+   "ref": "撒下 23:16",
+   "verses": "8-17",
+   "registered": true,
+   "label": "勇士丙",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      -0.3,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.1
+   ],
+   "action": "三个勇士的首领，举枪杀敌三百人得名",
+   "ref": "撒下 23:18",
+   "verses": "18-19",
+   "registered": true,
+   "label": "亚比筛"
+  },
+  {
+   "id": "benaiah",
+   "asset": "person.benaiah.warrior",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.1
+   ],
+   "action": "甲薛勇士，大卫立他作护卫长",
+   "ref": "撒下 23:20",
+   "verses": "20-23",
+   "registered": true,
+   "label": "比拿雅"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "大卫末了之言论公义作王与永约",
+   "focus": [
+    "david_last_words"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-17",
+   "title": "三大勇士战绩与取伯利恒井水",
+   "focus": [
+    "adullam_cave",
+    "david_adullam",
+    "bethlehem_gate",
+    "bethlehem_well",
+    "warrior_one",
+    "warrior_two",
+    "warrior_three"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-39",
+   "title": "亚比筛比拿雅及三十七勇士名录",
+   "focus": [
+    "abishai",
+    "benaiah"
+   ]
+  }
+ ]
+}

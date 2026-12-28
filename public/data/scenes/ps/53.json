@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 53,
+  "status": "reviewed",
+  "description": "大卫作训诲诗叹息愚顽人心里说没有神、世人皆偏离行善、恶人吞吃神的百姓却不求告神；宣告神必惊散安营攻击百姓之人使其蒙羞，深愿以色列的救恩从锡安而出。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 53:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 53:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 53:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "愚顽人心说无神与盼锡安救恩",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

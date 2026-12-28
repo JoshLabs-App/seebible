@@ -1,0 +1,14 @@
+{
+  "cityId": "ritual_traditions",
+  "decisionRef": "D-558",
+  "reviewDate": "2026-12-23",
+  "reviewerRole": "收集工人自审（逐件核对，不是独立审稿人；待独立复审，见 HANDOFF）",
+  "verdict": "PASS",
+  "bundleSha256": "c5f04a3c1fe7e9119e00dd74951953ff2c5963fc969988a67910d853fa856c24",
+  "perFileSha256": {
+    "src/data/archaeology/ritual_traditions.dossier.json": "10bdadd32cb7b2e4ad7885bfb9cb50896f5c279d22e4136049c93edf844220ab",
+    "docs/sources-frozen/ritual_traditions/manifest.json": "1139d7547399fb3ec1570799430c046f692691f6be638ff78c57328095d13432"
+  },
+  "summary": "独立复审三：说明与馆方记录全量比对后修正（藏品号、年代、尺寸、材质、产地、用途、出处）",
+  "checklist": []
+}

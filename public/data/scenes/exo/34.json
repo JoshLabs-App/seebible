@@ -1,0 +1,129 @@
+{
+ "book": "exo",
+ "chapter": 34,
+ "status": "reviewed",
+ "description": "摩西照命凿出两块新石版清早登西奈山，耶和华在云中降临宣告慈爱公义之圣名，重申盟约与节期律例，摩西在山上四十昼夜将十诫写在版上。下山时摩西因与神说话面皮发光，亚伦与众百姓惧怕挨近，摩西说完话就用帕子蒙脸。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山与山下",
+  "ref": "出 34:4"
+ },
+ "time": {
+  "zh": "清早凿石版登西奈山",
+  "ref": "出 34:4",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "5-28",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.9
+   ],
+   "action": "耶和华在云中降临与摩西一同站立",
+   "ref": "出 34:5",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "tablets",
+   "asset": "prop.ten_commandments_tablets",
+   "at": [
+    1.3,
+    -0.2
+   ],
+   "action": "新凿出写上十条诫命的两块法版",
+   "ref": "出 34:4",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.2,
+    -0.7
+   ],
+   "action": "清早带两块石版上山，后手拿法版下山面皮发光",
+   "ref": "出 34:4",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      -0.5,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "30-32",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    1.1,
+    0.9
+   ],
+   "action": "见摩西面皮发光初惧怕后挨近听训",
+   "ref": "出 34:30",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "29-35",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2.1
+   ],
+   "action": "以色列众首领与百姓挨近听摩西传神命",
+   "ref": "出 34:31",
+   "label": "众百姓",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "清早带新石版上山闻神宣告圣名",
+   "focus": [
+    "pillar_cloud",
+    "moses",
+    "tablets"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-28",
+   "title": "重申盟约与再写十诫于石版",
+   "focus": [
+    "pillar_cloud",
+    "moses",
+    "tablets"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "29-35",
+   "title": "携法版下山面皮发光与帕子蒙脸",
+   "focus": [
+    "moses",
+    "tablets",
+    "aaron",
+    "israelites"
+   ]
+  }
+ ]
+}

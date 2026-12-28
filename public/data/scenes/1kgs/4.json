@@ -1,0 +1,299 @@
+{
+  "book": "1kgs",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "所罗门作以色列众人的王，记下他的臣子撒督、亚比亚他、比拿雅、亚多尼兰等，又在以色列全地立十二个官吏供给王家食物。国中人民如海沙那样多，吃喝快乐，所罗门统管诸国，每日所用食物丰盛，在葡萄树下安然居住，有套车的马四万、马兵一万二千。神赐他极大的智慧，作箴言三千句、诗歌一千零五首，天下列王都差人来听他的智慧话。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷所罗门王宫",
+    "ref": "王上 4:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace_a",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门作王的宫",
+      "ref": "王上 4:1",
+      "verses": "1-19",
+      "registered": true
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.1
+      ],
+      "action": "作以色列众人的王，立臣子与十二官吏",
+      "ref": "王上 4:1",
+      "verses": "1-19",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "zadok",
+      "asset": "person.zadok.priest",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.5
+      ],
+      "action": "与亚比亚他同作祭司长的撒督",
+      "ref": "王上 4:4",
+      "verses": "2-4",
+      "registered": true,
+      "label": "撒督"
+    },
+    {
+      "id": "abiathar",
+      "asset": "person.abiathar.young",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.7
+      ],
+      "action": "与撒督同作祭司长的亚比亚他",
+      "ref": "王上 4:4",
+      "verses": "4",
+      "registered": true,
+      "label": "亚比他"
+    },
+    {
+      "id": "benaiah",
+      "asset": "person.benaiah.warrior",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.6
+      ],
+      "action": "作元帅的耶何耶大之子",
+      "ref": "王上 4:4",
+      "verses": "4",
+      "registered": true,
+      "label": "比拿雅"
+    },
+    {
+      "id": "adoram",
+      "asset": "person.adoram.official",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.5
+      ],
+      "action": "掌管服苦的人的亚多尼兰",
+      "ref": "王上 4:6",
+      "verses": "6",
+      "registered": true,
+      "label": "亚多尼兰"
+    },
+    {
+      "id": "officials",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.5
+      ],
+      "count": 12,
+      "spread": 0.5,
+      "action": "所罗门在以色列全地所立、各供给王家一月食物的十二个官吏",
+      "ref": "王上 4:7",
+      "verses": "7-19",
+      "registered": true,
+      "label": "十二官吏"
+    },
+    {
+      "id": "subjects",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.7
+      ],
+      "action": "如同海边的沙那样多、吃喝快乐的犹大人和以色列人",
+      "ref": "王上 4:20",
+      "verses": "20",
+      "registered": true,
+      "label": "百姓"
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.1
+      ],
+      "action": "统管诸国，每日所用食物丰盛",
+      "ref": "王上 4:21",
+      "verses": "20-28",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "daily_cattle",
+      "asset": "fauna.calf",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.4
+      ],
+      "count": 4,
+      "action": "所罗门每日所用的肥牛和草场的牛（摆列代表）",
+      "ref": "王上 4:23",
+      "verses": "22-23",
+      "registered": true
+    },
+    {
+      "id": "daily_sheep",
+      "asset": "fauna.sheep",
+      "anchor": "center",
+      "at": [
+        3.0,
+        -0.2
+      ],
+      "count": 6,
+      "action": "所罗门每日所用的羊（摆列代表）",
+      "ref": "王上 4:23",
+      "verses": "22-23",
+      "registered": true
+    },
+    {
+      "id": "daily_gazelle",
+      "asset": "fauna.gazelle",
+      "anchor": "center",
+      "at": [
+        3.2,
+        0.6
+      ],
+      "count": 2,
+      "action": "每日所用的羚羊、鹿",
+      "ref": "王上 4:23",
+      "verses": "23",
+      "registered": true
+    },
+    {
+      "id": "vines",
+      "asset": "flora.vineyard",
+      "anchor": "center",
+      "at": [
+        -2.8,
+        -1.0
+      ],
+      "action": "各人在自己的葡萄树下安然居住",
+      "ref": "王上 4:25",
+      "verses": "25",
+      "registered": true
+    },
+    {
+      "id": "chariot_horses",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.8
+      ],
+      "count": 4,
+      "action": "所罗门套车的马与马兵（摆列代表）",
+      "ref": "王上 4:26",
+      "verses": "26",
+      "registered": true
+    },
+    {
+      "id": "solomon_c",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.1
+      ],
+      "action": "神赐极大的智慧聪明，作箴言诗歌",
+      "ref": "王上 4:29",
+      "verses": "29-34",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_b"
+    },
+    {
+      "id": "palace_c",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门接见各国来人的宫",
+      "ref": "王上 4:34",
+      "verses": "29-34",
+      "registered": true
+    },
+    {
+      "id": "visitors",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.5
+      ],
+      "count": 3,
+      "spread": 0.6,
+      "action": "天下列王差来听所罗门智慧话的人",
+      "ref": "王上 4:34",
+      "verses": "34",
+      "registered": true,
+      "label": "列国来人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-19",
+      "title": "所罗门的臣子与十二官吏",
+      "focus": [
+        "palace_a",
+        "solomon_a",
+        "zadok",
+        "abiathar",
+        "benaiah",
+        "adoram",
+        "officials"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "20-28",
+      "title": "国中平安每日所用的食物",
+      "focus": [
+        "subjects",
+        "solomon_b",
+        "daily_cattle",
+        "daily_sheep",
+        "daily_gazelle",
+        "vines",
+        "chariot_horses"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "29-34",
+      "title": "所罗门的智慧传扬列国",
+      "focus": [
+        "solomon_c",
+        "palace_c",
+        "visitors"
+      ]
+    }
+  ]
+}

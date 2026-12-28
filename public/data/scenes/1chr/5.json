@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "本章是家谱：流便、迦得与约旦河东玛拿西半支派的族长与居地，其中穿插与夏甲人的战事和被掳的记载。按非叙事章处理，不摆人物小人，落在约旦河东的玛哈念示意。",
+ "place": {
+  "id": "ke_mahanaim",
+  "zh": "约旦河东三支派",
+  "ref": "代上 5:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "约旦河东三支派谱系名录",
+   "ref": "代上 5:5:11",
+   "verses": "1-26",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-26",
+   "title": "流便、迦得与玛拿西半支派的谱系",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

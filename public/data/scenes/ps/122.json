@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 122,
+  "status": "reviewed",
+  "description": "大卫上行之诗，听见人邀往耶和华殿去就心生欢喜，双脚站在联络整齐的耶路撒冷门内；众支派上行称赞主名并瞻仰大卫家审判宝座，大卫恳求愿圣城中平安、宫内兴旺，为弟兄同伴与神殿求福。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷城门与圣殿",
+    "ref": "诗 122:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 122:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 122:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "踏进耶路撒冷门内为圣城求平安",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

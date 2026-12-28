@@ -1,0 +1,91 @@
+{
+  "book": "job",
+  "chapter": 28,
+  "status": "reviewed",
+  "description": "约伯深论银矿、炼金与人寻宝石之智，却寻不着智慧所在；惟神明白其道，宣告敬畏主便是智慧。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 28:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.4
+      ],
+      "action": "约伯颂智慧之源在于敬畏主",
+      "ref": "伯 28:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "eliphaz",
+      "asset": "person.eliphaz.elder",
+      "anchor": "right",
+      "at": [
+        1,
+        0.2
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-28",
+      "registered": true,
+      "label": "以利法"
+    },
+    {
+      "id": "bildad",
+      "asset": "person.bildad.elder",
+      "anchor": "right",
+      "at": [
+        2,
+        -0.3
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-28",
+      "registered": true,
+      "label": "比勒达"
+    },
+    {
+      "id": "zophar",
+      "asset": "person.zophar.elder",
+      "anchor": "right",
+      "at": [
+        1.4,
+        -1
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-28",
+      "registered": true,
+      "label": "琐法"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-28",
+      "title": "论真智慧：敬畏主便是聪明",
+      "focus": [
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

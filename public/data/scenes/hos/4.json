@@ -1,0 +1,65 @@
+{
+ "book": "hos",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "宣告神与这地居民争辩，因地上无诚实良善、充满杀盗奸淫；祭司弃掉知识致民灭亡，神必弃掉祭司不再使其供职，民与祭司必同受罚。；责民求问木偶、在各山顶树下献祭行淫，戒犹大不可往吉甲伯亚文犯罪，指出以法莲亲近偶像且官长爱羞耻之事，必因所献之祭蒙羞。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 4:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 4:1",
+   "verses": "1-19",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 4:1",
+   "verses": "1-19",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "与居民争辩无知识必灭亡",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-19",
+   "title": "斥山顶行淫戒犹大勿效尤",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

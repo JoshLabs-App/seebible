@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 24,
+  "status": "reviewed",
+  "description": "大卫宣告地与其中所充满的都属耶和华，唯有手洁心清、不向虚妄、起誓不怀诡诈的人能登耶和华的山、站在圣所；呼唤众城门抬起头来、永久的门户被举起，迎接万军之耶和华那荣耀的王进来。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 24:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 24:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 24:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "荣耀的王进入圣城",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

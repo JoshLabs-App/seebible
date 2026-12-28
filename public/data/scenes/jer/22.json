@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "命耶利米下到犹大王宫劝王施行公平公义，否则王宫必成荒场；依次评判被掳不回的沙龙（约哈斯）、剥削民工遭埋如驴的约雅敬，以及如印戒被摘掳巴比伦算无子的哥尼雅。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷犹大王宫",
+  "ref": "耶 22:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 22:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 22:1",
+   "verses": "1-30",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 22:1",
+   "verses": "1-30",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-30",
+   "title": "下犹大王宫评判诸王结局",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "book": "judg",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "非利士人辖制以色列四十年间，耶和华的使者两次在琐拉向不生育的但族人玛挪亚之妻显现，预告必生一子从出胎归神作拿细耳人、不可剃头；玛挪亚祈求后再见显现，夫妇将一只山羊羔和素祭献在磐石上，使者在坛上火焰中升去，二人俯伏于地。后来妇人生下参孙，长大后在琐拉与以实陶间的玛哈尼但受耶和华的灵感动。",
+ "place": {
+  "id": "ex_kiriath_jearim",
+  "zh": "琐拉与玛哈尼但",
+  "ref": "士 13:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "manoah_wife",
+   "asset": "person.manoah_wife.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "两次见使者显现并从田间跑去唤丈夫，后生参孙",
+   "ref": "士 13:3",
+   "verses": "2-24",
+   "registered": true,
+   "label": "玛挪亚妻",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.4,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manoah",
+   "asset": "person.manoah.prime",
+   "anchor": "center",
+   "at": [
+    -2,
+    -0.3
+   ],
+   "action": "祈求神指教并跟随妻子来到使者前，在磐石献祭俯伏",
+   "ref": "士 13:11",
+   "verses": "8-23",
+   "registered": true,
+   "label": "玛挪亚",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "from": 19,
+     "at": [
+      -1.2,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samson",
+   "asset": "person.samson.prime",
+   "anchor": "center",
+   "at": [
+    0,
+    0
+   ],
+   "action": "长大后在玛哈尼但受耶和华的灵感动",
+   "ref": "士 13:25",
+   "verses": "25",
+   "registered": true,
+   "label": "参孙"
+  },
+  {
+   "id": "field",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -1.5
+   ],
+   "action": "玛挪亚之妻正坐着的田间",
+   "ref": "士 13:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "rock",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -1.2
+   ],
+   "action": "献山羊羔和素祭的磐石",
+   "ref": "士 13:19",
+   "verses": "19-20",
+   "registered": true
+  },
+  {
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -1.8
+   ],
+   "action": "火焰往上升的磐石祭坛",
+   "ref": "士 13:20",
+   "verses": "19-20",
+   "registered": true
+  },
+  {
+   "id": "flame",
+   "asset": "prop.torch_fire",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -1.5
+   ],
+   "action": "从坛上往上升的火焰（以火光示意，使者不立人物像）",
+   "ref": "士 13:20",
+   "verses": "20",
+   "registered": true
+  },
+  {
+   "id": "goat",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -1.6
+   ],
+   "count": 1,
+   "action": "预备献与耶和华的一只山羊羔",
+   "ref": "士 13:15",
+   "verses": "15-19",
+   "registered": true
+  },
+  {
+   "id": "offering",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -1.4
+   ],
+   "action": "与山羊羔同献的素祭",
+   "ref": "士 13:19",
+   "verses": "19",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "琐拉显现 · 预告生拿细耳人",
+   "focus": [
+    "manoah_wife"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-14",
+   "title": "玛挪亚祈求 · 田间再显现",
+   "focus": [
+    "manoah",
+    "manoah_wife",
+    "field"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-23",
+   "title": "磐石献祭 · 火焰升腾夫妇俯伏",
+   "focus": [
+    "manoah",
+    "manoah_wife",
+    "rock",
+    "altar",
+    "flame",
+    "goat",
+    "offering"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "24-25",
+   "title": "生下参孙 · 玛哈尼但受灵感动",
+   "focus": [
+    "manoah_wife",
+    "samson"
+   ]
+  }
+ ]
+}

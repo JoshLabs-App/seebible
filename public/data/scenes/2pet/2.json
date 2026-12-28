@@ -1,0 +1,65 @@
+{
+  "book": "2pet",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "预言假师傅必引进异端因贪心捏造取利，举犯罪天使交黑暗坑、洪水灭世独护挪亚八口、焚烧所多玛蛾摩拉救罗得为例证神审判。斥胆大任性者毁谤尊位、爱白昼宴乐、随巴兰贪爱不义工价遭驴拦阻，指他们是无水之井与狂风雾气，晓得义路反背弃倒不如不晓得。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马（拟）",
+    "ref": "彼后 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "彼后 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "彼后 2:1",
+      "verses": "1-22",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "彼得安静书写书信劝勉众圣徒",
+      "ref": "彼后 2:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "彼得"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "警戒假师傅必受审判如古例",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-22",
+      "title": "斥贪财随巴兰路如无水之井",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    }
+  ]
+}

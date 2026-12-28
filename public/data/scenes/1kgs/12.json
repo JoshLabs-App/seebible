@@ -1,0 +1,325 @@
+{
+  "book": "1kgs",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "罗波安往示剑去，以色列人到示剑要立他作王；耶罗波安从埃及回来，与会众求减轻重轭，罗波安不听老年人的主意，用严厉的话回答；以色列人回自己家里去，打死掌管服苦的亚多兰，罗波安上车逃回耶路撒冷，以色列众人立耶罗波安作王。罗波安招聚十八万战士要争战，神人示玛雅传神的话，众人回去。耶罗波安建示剑，铸两个金牛犊安在伯特利和但，立邱坛的殿与祭司，定节期，自己上坛烧香。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "示剑 · 耶路撒冷 · 伯特利",
+    "ref": "王上 12:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "rehoboam_a",
+      "asset": "person.rehoboam.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "往示剑去要被立为王，用严厉的话回答百姓，急忙上车逃回耶路撒冷",
+      "ref": "王上 12:1",
+      "verses": "1-19",
+      "registered": true,
+      "label": "罗波安",
+      "walk": [
+        {
+          "from": 18,
+          "at": [
+            3.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeroboam_a",
+      "asset": "person.jeroboam.prime",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.4
+      ],
+      "action": "从埃及回来，与以色列会众求罗波安减轻重轭，后被立为王",
+      "ref": "王上 12:2",
+      "verses": "2-20",
+      "registered": true,
+      "label": "耶罗波安"
+    },
+    {
+      "id": "assembly",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.6
+      ],
+      "count": 6,
+      "spread": 0.5,
+      "action": "到示剑要立罗波安作王的以色列会众",
+      "ref": "王上 12:3",
+      "verses": "3-20",
+      "registered": true,
+      "label": "会众"
+    },
+    {
+      "id": "old_men",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.8
+      ],
+      "action": "所罗门在世时侍立在他面前、劝罗波安服事这民的老年人",
+      "ref": "王上 12:6",
+      "verses": "6-7",
+      "registered": true,
+      "label": "老年人"
+    },
+    {
+      "id": "young_men",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.7
+      ],
+      "action": "同罗波安长大、劝他说更重话的少年人",
+      "ref": "王上 12:8",
+      "verses": "8-11",
+      "registered": true,
+      "label": "少年人"
+    },
+    {
+      "id": "adoram",
+      "asset": "person.adoram.official",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.7
+      ],
+      "action": "被以色列人用石头打死的掌管服苦之人的亚多兰",
+      "ref": "王上 12:18",
+      "verses": "18",
+      "registered": true,
+      "label": "亚多兰"
+    },
+    {
+      "id": "stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.9
+      ],
+      "action": "以色列人打死亚多兰用的石头",
+      "ref": "王上 12:18",
+      "verses": "18",
+      "registered": true
+    },
+    {
+      "id": "chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        2.6,
+        -0.6
+      ],
+      "action": "罗波安急忙上去逃回耶路撒冷的车",
+      "ref": "王上 12:18",
+      "verses": "18",
+      "registered": true,
+      "walk": [
+        {
+          "from": 18,
+          "at": [
+            3.4,
+            -0.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "罗波安所在耶路撒冷的宫",
+      "ref": "王上 12:21",
+      "verses": "21-24",
+      "registered": true
+    },
+    {
+      "id": "rehoboam_b",
+      "asset": "person.rehoboam.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "招聚犹大和便雅悯十八万战士要争战，后听从耶和华的命回去",
+      "ref": "王上 12:21",
+      "verses": "21-24",
+      "registered": true,
+      "label": "罗波安",
+      "enterFrom": "rehoboam_a"
+    },
+    {
+      "id": "judah_army",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.5
+      ],
+      "count": 8,
+      "spread": 0.4,
+      "action": "犹大全家与便雅悯支派挑选的战士（摆列代表）",
+      "ref": "王上 12:21",
+      "verses": "21-24",
+      "registered": true,
+      "label": "犹大战士",
+      "walk": [
+        {
+          "from": 24,
+          "at": [
+            -3.2,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shemaiah",
+      "asset": "person.shemaiah.prophet",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "神的话临到的神人，告诉众人不可上去争战",
+      "ref": "王上 12:22",
+      "verses": "22-24",
+      "registered": true,
+      "label": "示玛雅"
+    },
+    {
+      "id": "jeroboam_c",
+      "asset": "person.jeroboam.prime",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.4
+      ],
+      "action": "建筑示剑，铸金牛犊，自己上坛献祭烧香",
+      "ref": "王上 12:25",
+      "verses": "25-33",
+      "registered": true,
+      "label": "耶罗波安",
+      "enterFrom": "jeroboam_a"
+    },
+    {
+      "id": "golden_calf",
+      "asset": "fauna.calf",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -0.2
+      ],
+      "action": "耶罗波安铸造、安在伯特利的金牛犊",
+      "ref": "王上 12:29",
+      "verses": "28-33",
+      "registered": true
+    },
+    {
+      "id": "shrine",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -1.2
+      ],
+      "action": "耶罗波安在邱坛那里所建的殿",
+      "ref": "王上 12:31",
+      "verses": "31",
+      "registered": true
+    },
+    {
+      "id": "bethel_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.5
+      ],
+      "action": "耶罗波安上去献祭烧香的坛",
+      "ref": "王上 12:32",
+      "verses": "32-33",
+      "registered": true
+    },
+    {
+      "id": "priests",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.7
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "耶罗波安从不属利未人的凡民中所立的祭司",
+      "ref": "王上 12:31",
+      "verses": "31-32",
+      "registered": true,
+      "label": "祭司"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "示剑会众求减轻轭罗波安不允",
+      "focus": [
+        "rehoboam_a",
+        "jeroboam_a",
+        "assembly",
+        "old_men",
+        "young_men",
+        "adoram",
+        "stones",
+        "chariot"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "21-24",
+      "title": "罗波安招聚兵众因示玛雅的话回去",
+      "focus": [
+        "palace",
+        "rehoboam_b",
+        "judah_army",
+        "shemaiah"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "25-33",
+      "title": "耶罗波安铸金牛犊安在伯特利与但",
+      "focus": [
+        "jeroboam_c",
+        "golden_calf",
+        "shrine",
+        "bethel_altar",
+        "priests"
+      ]
+    }
+  ]
+}

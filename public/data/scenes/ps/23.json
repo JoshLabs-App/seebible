@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 23,
+  "status": "reviewed",
+  "description": "大卫称颂耶和华是他的牧者，使他躺卧在青草地上、领在可安歇的水边；虽行过死荫的幽谷也不怕遭害，因神的杖与竿安慰他；神在敌人面前为他摆设筵席，用油膏头使福杯满溢，一生一世住在耶和华的殿中。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 23:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 23:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 23:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "耶和华是我的牧者",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

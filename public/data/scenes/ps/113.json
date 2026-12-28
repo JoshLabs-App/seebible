@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 113,
+  "status": "reviewed",
+  "description": "诗人呼召耶和华的仆人从日出之地到日落之处赞美主名，颂赞超乎万民、坐在至高之处的神却自己谦卑观看天地，从灰尘与粪堆抬举贫寒穷乏人与本国王子同坐，并使不育妇人安居家中作多子的乐母。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 113:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 113:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 113:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "坐高处谦卑眷顾灰尘中贫寒人",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

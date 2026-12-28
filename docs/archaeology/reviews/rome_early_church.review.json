@@ -1,0 +1,14 @@
+{
+  "cityId": "rome_early_church",
+  "decisionRef": "D-558",
+  "reviewDate": "2026-12-23",
+  "reviewerRole": "收集工人自审（逐件核对，不是独立审稿人；待独立复审，见 HANDOFF）",
+  "verdict": "PASS",
+  "bundleSha256": "5edb29c843ec2fb8ebf5b1d3feda2f18fcd92ffce2f14193df8576799bc4fb0a",
+  "perFileSha256": {
+    "src/data/archaeology/rome_early_church.dossier.json": "b988021001d7cbcb06d8aea524fc22c0b291eaab83f5658720c27a6e75fb52b6",
+    "docs/sources-frozen/rome_early_church/manifest.json": "f0f894585222eee501b3ecc95a2589d9d8729c5f96174fe3a931941285fc4488"
+  },
+  "summary": "来源页逐张核对：说明里的材质、年代、出处地、数字、馆藏号、署名授权对照 Commons 文件页、馆方或图书馆页面，错的已改，不确定的加「一般认为」",
+  "checklist": []
+}

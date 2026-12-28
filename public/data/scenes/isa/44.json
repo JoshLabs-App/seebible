@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 44,
+ "status": "reviewed",
+ "description": "应许将水浇灌干地、将圣灵赐雅各后裔如柳树生长；严厉讽刺铁匠木匠砍树一半分烤火烤饼烤肉吃，剩下竟雕作神像跪拜求救，心中昏迷。；唤雅各归向因主已如云消散涂抹其过犯，天地众山树木皆歌；创造万物者使占卜癫狂、成就仆人预言，并提名论古列必下令重建耶路撒冷圣殿。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 44:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 44:1",
+   "verses": "1-28",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 44:1",
+   "verses": "1-28",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "灵水浇灌后裔与讽刺木匠造偶像",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-28",
+   "title": "涂抹过犯如云消散与提名召古列",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 46,
+ "status": "reviewed",
+ "description": "开启论列国预言：宣告约雅敬四年法老尼哥大军在伯拉河迦基米施被尼布甲尼撒击溃，继预言尼布甲尼撒日后攻破挪弗与埃及偶像；末后安慰雅各勿惧因必蒙神挽回。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（论埃及预言）",
+  "ref": "耶 46:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 46:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 46:1",
+   "verses": "1-28",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 46:1",
+   "verses": "1-28",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-28",
+   "title": "论埃及：法老尼哥败于迦基米施",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

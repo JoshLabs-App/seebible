@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 135,
+  "status": "reviewed",
+  "description": "诗人呼召站在耶和华殿与神殿院中的仆人赞美神拣选以色列为产业，述说他云雾闪电风雨、击杀埃及头生与亚摩利王西宏和巴珊王噩夺得迦南地；嘲讽列国金银哑巴偶像，呼召以色列家、亚伦家、利未家与敬畏者从锡安称颂住在耶路撒冷的耶和华。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 135:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 135:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 135:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-21",
+      "title": "在殿院赞美拣选以色列的主",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

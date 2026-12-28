@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 142,
+  "status": "reviewed",
+  "description": "大卫在洞里发声哀告耶和华、陈说患难，述说灵在里面发昏、敌人暗设网罗，向右观看无人认识、无处避难也无人眷顾；宣告神是避难所与活人之地他的福分，求主领他出离被囚之地，义人必环绕他。",
+  "place": {
+    "id": "ke_adullam",
+    "zh": "亚杜兰洞或隐基底洞",
+    "ref": "诗 142:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 142:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 142:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "cave",
+      "asset": "building.cave_adullam",
+      "anchor": "back-left",
+      "at": [
+        -2.2,
+        -1.5
+      ],
+      "action": "大卫逃避扫罗所藏身的山洞",
+      "ref": "诗 142:1",
+      "verses": "1-7",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "洞中孤立无援时向神吐露苦情",
+      "focus": [
+        "david",
+        "cave"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

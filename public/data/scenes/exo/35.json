@@ -1,0 +1,124 @@
+{
+ "book": "exo",
+ "chapter": 35,
+ "status": "reviewed",
+ "description": "摩西招聚以色列全会众重申守安息日，并呼吁凡乐意献礼者为造会幕献上金银铜、蓝紫朱红线、细麻、皂荚木、宝石与香料；凡心里受感甘心乐意的男女、纺线巧妇与官长纷纷献礼。摩西宣告神已题名召比撒列与亚何利亚伯满有智慧督造圣工。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈营地",
+  "ref": "出 35:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 35:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    -1.6
+   ],
+   "action": "西奈营地",
+   "ref": "出 35:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.6,
+    0.1
+   ],
+   "action": "招聚全会众收纳建幕甘心礼并宣告巧匠受召",
+   "ref": "出 35:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "30-35",
+   "id": "bezalel",
+   "asset": "person.bezalel.prime",
+   "at": [
+    1.2,
+    0.2
+   ],
+   "action": "犹大支派比撒列蒙神题名充满智慧作各样巧工",
+   "ref": "出 35:30",
+   "label": "比撒列",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "34-35",
+   "id": "oholiab",
+   "asset": "person.oholiab.prime",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "但支派亚何利亚伯蒙神呼召协助教导作工",
+   "ref": "出 35:34",
+   "label": "亚何利亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-29",
+   "id": "woman",
+   "asset": "person.abram_wife",
+   "at": [
+    -1.8,
+    1.3
+   ],
+   "action": "心里有智慧的妇女亲手纺细麻与山羊毛线",
+   "ref": "出 35:25",
+   "label": "巧妇",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.4,
+    2
+   ],
+   "action": "以色列全会众甘心乐意奉上建造圣所礼物",
+   "ref": "出 35:21",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-29",
+   "title": "全会众甘心乐意献建幕礼物",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "woman",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "30-35",
+   "title": "宣告神题名召比撒列亚何利亚伯",
+   "focus": [
+    "moses",
+    "bezalel",
+    "oholiab"
+   ]
+  }
+ ]
+}

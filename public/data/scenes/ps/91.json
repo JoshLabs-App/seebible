@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 91,
+  "status": "reviewed",
+  "description": "诗人见证住在至高者隐密处与全能者荫下的人，必脱离捕鸟人网罗与黑夜、午间瘟疫飞箭，灾害不挨近其帐棚；因神已吩咐护卫不叫脚碰石头，且要踹在狮子与虺蛇大蛇身上，赐其足享长寿与救恩。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 91:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 91:5",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 91:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "住在至高者隐密处的平安应许",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

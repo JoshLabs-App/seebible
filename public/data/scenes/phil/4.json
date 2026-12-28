@@ -1,0 +1,90 @@
+{
+  "book": "phil",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "劝勉靠主站立得稳，特劝友阿爹与循都基在主里同心并请同伴相助；嘱咐靠主常常喜乐、一无挂虑凡事借祷告祈求感谢告诉神，赐平安的神必保守心怀意念。因腓立比人再次记念供给而靠主喜乐，见证无论饱足缺乏在主里凡事都能作；称赞唯有腓立比在初出马其顿及在帖撒罗尼迦时屡次供给，所送借以巴弗提收受如馨香祭物。向在基督里的各位圣徒问安，在保罗身旁的众弟兄与圣徒及在该撒家里的人特特向腓立比教会问安，祝愿主耶稣基督的恩常在众人心里。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中（致腓立比教会）",
+    "ref": "腓 4:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "腓 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "腓 4:1",
+      "verses": "1-23",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.4
+      ],
+      "action": "保罗劝勉喜乐感恩并向腓立比圣徒问安",
+      "ref": "腓 4:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "epaphroditus",
+      "asset": "person.epaphroditus.companion",
+      "anchor": "center",
+      "at": [
+        0.7,
+        -0.5
+      ],
+      "action": "以巴弗提将腓立比教会的馈送交与保罗",
+      "ref": "腓 4:18",
+      "verses": "18-23",
+      "registered": true,
+      "label": "以巴弗提"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "劝友阿爹循都基同心祷告",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-20",
+      "title": "处卑贱丰富与谢收受馈送",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "epaphroditus"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "21-23",
+      "title": "该撒家众圣徒问安与祝福",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "epaphroditus"
+      ]
+    }
+  ]
+}

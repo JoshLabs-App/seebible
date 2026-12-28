@@ -1,0 +1,263 @@
+{
+ "book": "1sam",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "以色列人安营以便以谢，非利士人安营亚弗。初战败亡四千人后，长老派人从示罗抬来约柜，以利二子何弗尼、非尼哈同来；再战以色列人败逃、步兵仆倒三万，约柜被掳、二子被杀。便雅悯人当日逃回示罗报信，九十八岁的以利听闻约柜被掳往后跌倒在门旁折颈而死，非尼哈妻临产起名以迦博后离世。",
+ "place": {
+  "id": "sam_aphek",
+  "zh": "以便以谢 · 亚弗 · 示罗",
+  "ref": "撒上 4:1"
+ },
+ "time": {
+  "zh": "战场交战至当日报信回示罗",
+  "ref": "撒上 4:12",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "israel_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.5
+   ],
+   "action": "以便以谢的以色列营盘",
+   "ref": "撒上 4:1",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "israel_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    -0.4
+   ],
+   "action": "议定从示罗抬来约柜的以色列长老",
+   "ref": "撒上 4:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "众长老"
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.4
+   ],
+   "action": "出阵与非利士人交战的以色列军兵",
+   "ref": "撒上 4:2",
+   "verses": "1-10",
+   "registered": true,
+   "label": "以色列军"
+  },
+  {
+   "id": "philistine_army",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.2
+   ],
+   "action": "安营亚弗并攻破以色列军的众非利士人",
+   "ref": "撒上 4:2",
+   "verses": "1-11",
+   "registered": true,
+   "label": "非利士军",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.4,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hophni",
+   "asset": "person.hophni.prime",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.2
+   ],
+   "action": "与神约柜同来营中，后战死阵上",
+   "ref": "撒上 4:4",
+   "verses": "4-11",
+   "registered": true,
+   "label": "何弗尼",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -0.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phinehas_eli",
+   "asset": "person.phinehas_eli.prime",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.2
+   ],
+   "action": "与神约柜同来营中，后战死阵上",
+   "ref": "撒上 4:4",
+   "verses": "4-11",
+   "registered": true,
+   "label": "非尼哈",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      0.2,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    0
+   ],
+   "action": "从示罗抬到以便以谢营中，终被非利士人掳去",
+   "ref": "撒上 4:4",
+   "verses": "3-11",
+   "registered": true,
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      0,
+      0.1
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      2.4,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "runner",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "衣服撕裂头蒙灰尘，从阵上逃跑回示罗报信的便雅悯人",
+   "ref": "撒上 4:12",
+   "verses": "12-17",
+   "registered": true,
+   "label": "报信人",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      -0.4,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shiloh_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -1.6
+   ],
+   "action": "示罗城门旁以利坐着观望之处",
+   "ref": "撒上 4:18",
+   "verses": "12-18",
+   "registered": true
+  },
+  {
+   "id": "eli",
+   "asset": "person.eli",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.7
+   ],
+   "action": "坐在道旁位上担忧约柜，听闻被掳往后跌倒折颈而死",
+   "ref": "撒上 4:13",
+   "verses": "13-18",
+   "registered": true,
+   "label": "以利"
+  },
+  {
+   "id": "phinehas_wife",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -1.1
+   ],
+   "action": "闻凶信临产，给孩子起名以迦博言荣耀离开以色列",
+   "ref": "撒上 4:19",
+   "verses": "19-22",
+   "registered": true,
+   "label": "非尼哈妻"
+  },
+  {
+   "id": "attendant_women",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.2
+   ],
+   "action": "旁站安慰非尼哈妻的妇人",
+   "ref": "撒上 4:20",
+   "verses": "20",
+   "registered": true,
+   "label": "旁站妇人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "亚弗交战 · 约柜被掳二子阵亡",
+   "focus": [
+    "israel_camp",
+    "israel_elders",
+    "israel_army",
+    "philistine_army",
+    "hophni",
+    "phinehas_eli",
+    "ark"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-22",
+   "title": "报信示罗 · 以利跌死生以迦博",
+   "focus": [
+    "runner",
+    "shiloh_gate",
+    "eli",
+    "phinehas_wife",
+    "attendant_women"
+   ]
+  }
+ ]
+}

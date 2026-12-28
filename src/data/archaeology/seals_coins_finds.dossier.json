@@ -1,0 +1,988 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "seals_coins_finds",
+  "tier": "A",
+  "kind": "theme",
+  "exhibitsOnly": true,
+  "nameZh": "钱币、印章与出土小物",
+  "nameEn": "Coins, Seals and Small Finds",
+  "decisionRef": "D-558",
+  "anchor": {
+    "lat": 31.7767,
+    "lon": 35.2345,
+    "elevationM": 0,
+    "climateZone": "出土地主要在以色列地，现藏于以色列、法国、德国、美国与英国"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/seals_coins_finds/manifest.json",
+  "museumProfile": {
+    "summaryZh": "22 件钱币、陶罐印记、石刻与陶塑小物。它们是当时人手里用的东西：纳税的银币、总督和王的铜钱、希西家时期盖印的陶罐、圣殿外墙上的石刻。每件写明怎么发现、现藏哪里、与经文的关系，也写明学者还在争论什么。",
+    "historicalArcSummary": "钱币和日用器物不是为了写历史而留下的，反而更能说明当时的人怎样生活、交易和敬拜。这些东西与圣经的关系有直接的（人名、官名、地名），也有只是同一背景的；本馆分开写明，不把背景当成证据。",
+    "eraOverviews": {
+      "sc_kings": {
+        "titleZh": "列王时代",
+        "periodLabel": "约前 9–前 6 世纪",
+        "summaryZh": "希西家时期盖了“属王”印记的陶罐，和犹大各地出土的陶塑像。",
+        "keyScriptures": [
+          "代下 32:28",
+          "王下 23:4"
+        ],
+        "certainty": "考古确凿"
+      },
+      "sc_hasmonean": {
+        "titleZh": "第二圣殿期的钱币",
+        "periodLabel": "约前 2–前 1 世纪",
+        "summaryZh": "哈斯蒙尼王朝铸的小铜钱，福音书里寡妇投进的“两个小钱”一类。",
+        "keyScriptures": [
+          "可 12:42",
+          "路 21:2"
+        ],
+        "certainty": "主流拟定"
+      },
+      "sc_roman": {
+        "titleZh": "希律家族与罗马总督",
+        "periodLabel": "约前 37–公元 70 年",
+        "summaryZh": "希律大帝、安提帕、亚基帕一世和彼拉多的铜钱，纳殿税用的提尔银币，以及圣殿山外墙上掉下来的“吹号处”石刻。",
+        "keyScriptures": [
+          "太 2:1",
+          "路 3:1",
+          "太 17:27",
+          "徒 12:1"
+        ],
+        "certainty": "考古确凿"
+      },
+      "sc_persian": {
+        "titleZh": "波斯时期与希腊化时期",
+        "periodLabel": "约前 6–前 2 世纪",
+        "summaryZh": "波斯王的金币“达利克”，犹大省自己铸的小银币，以及安条克四世的银币。",
+        "keyScriptures": [
+          "拉 2:69",
+          "尼 5:14",
+          "但 11:21"
+        ],
+        "certainty": "考古确凿"
+      }
+    },
+    "cards": [
+      {
+        "id": "tyrian_shekel",
+        "nameZh": "提尔银舍客勒",
+        "nameEn": "Tyrian Shekel",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "ΤΥΡΟΥ ΙΕΡΑΣ ΚΑΙ ΑΣΥΛΟΥ",
+          "transliteration": "Tyrou hieras kai asylou",
+          "meaningZh": "提尔，神圣并受庇护的城"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "银币，每枚约 14 克，直径约 2.5 厘米"
+        },
+        "scriptureRefs": [
+          "太 17:27",
+          "太 26:15",
+          "出 30:13"
+        ],
+        "ancientTextRefs": [
+          "提尔舍客勒"
+        ],
+        "keyVerse": {
+          "ref": "太 17:27",
+          "textZh": "但恐怕触犯〔触犯：原文作绊倒〕他们，你且往海边去钓鱼，把先钓上来的鱼拿起来，开了他的口，必得一块钱，可以拿去给他们，作你我的税银。」"
+        },
+        "archaeologySummary": "提尔城约前 126 年至公元 65 年铸造的银币，成色高、重量稳定，正面是提尔的神美刻尔，背面是鹰。在耶路撒冷，纳圣殿税（半舍客勒）一般要用这种银币。",
+        "discovery": "1960 年在以色列迦密山区的伊斯菲亚村（Isfiya，古哈西法）出土一批窖藏，共 4,560 枚银币：约 3,400 枚提尔舍客勒、约 1,000 枚半舍客勒，另有 16 枚罗马第纳里。",
+        "nowAt": "以色列海法大学赫克特博物馆（藏 57 枚舍客勒、24 枚半舍客勒与 3 枚第纳里）",
+        "scriptureLink": "耶稣叫彼得到海里钓鱼，鱼口里的一块钱够纳他和彼得两人的殿税（太 17:27），那一“司提塔”（stater）约等于一枚提尔舍客勒。犹大出卖耶稣所得的“三十块钱”（太 26:15）一般被认为是这类银币，但经文没有写明。",
+        "debate": "“三十块钱”是哪一种银币，福音书没有说；说是提尔舍客勒只是常见的推测。银币上有外邦神像，却被圣殿指定使用，是因为成色可靠，这一点有不同的解释。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.7167,
+          "lon": 35.0667
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "matt",
+          "chapter": 17,
+          "eraLabel": "迦密山区伊斯菲亚村"
+        },
+        "sourceIds": [
+          "src_sc_tyrian_shekel",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "pilate_prutah",
+        "nameZh": "彼拉多任内的铜钱（普鲁塔）",
+        "nameEn": "Prutah of Pontius Pilate",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "ΤΙΒΕΡΙΟΥ ΚΑΙΣΑΡΟΣ",
+          "transliteration": "Tiberiou Kaisaros",
+          "meaningZh": "提庇留凯撒的"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "小铜钱，直径约 1.5–2 厘米"
+        },
+        "scriptureRefs": [
+          "路 3:1",
+          "太 27:2",
+          "约 18:29"
+        ],
+        "ancientTextRefs": [
+          "彼拉多铜钱"
+        ],
+        "keyVerse": {
+          "ref": "路 3:1",
+          "textZh": "该撒提庇留在位第十五年，本丢彼拉多作犹太巡抚，希律作加利利分封的王，他兄弟腓力作以土利亚和特拉可尼地方分封的王，吕撒聂作亚比利尼分封的王，"
+        },
+        "archaeologySummary": "彼拉多任犹太总督期间（约公元 26–36 年）在耶路撒冷铸（一般认为）的小铜钱。这一类钱币上用希腊文写着“提庇留凯撒的”和年份，图案是祭礼用的器具，没有人像。",
+        "discovery": "在犹大地的遗址和市场里大量出土，是常见的钱币。这里展示的是法国国家图书馆钱币馆的一枚。",
+        "nowAt": "法国国家图书馆钱币馆（Cabinet des médailles）",
+        "scriptureLink": "福音书写彼拉多是“本丢·彼拉多作犹太巡抚”（路 3:1），把耶稣交给他审问（太 27:2；约 18:29）。这枚铜钱是他当政时通行的小钱，凯撒的名字就刻在上面。",
+        "debate": "钱上的祭礼器具（长柄勺与占卜杖）来自罗马宗教，是不是有意冒犯犹太人，学者看法不一。它证明彼拉多任内的钱币，但它不是审判耶稣的直接证据。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_pilate_prutah",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "antipas_coin",
+        "nameZh": "希律安提帕的铜钱（提比哩亚）",
+        "nameEn": "Bronze Coin of Herod Antipas",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "ΗΡΩΔΟΥ ΤΕΤΡΑΑΡΧΟΥ",
+          "transliteration": "Hērōdou tetraarchou",
+          "meaningZh": "分封王希律的"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "小铜钱"
+        },
+        "scriptureRefs": [
+          "路 3:1",
+          "太 14:1",
+          "路 23:7"
+        ],
+        "ancientTextRefs": [
+          "希律安提帕铜钱（美国钱币学会 1944.100.62830）"
+        ],
+        "keyVerse": {
+          "ref": "路 3:1",
+          "textZh": "该撒提庇留在位第十五年，本丢彼拉多作犹太巡抚，希律作加利利分封的王，他兄弟腓力作以土利亚和特拉可尼地方分封的王，吕撒聂作亚比利尼分封的王，"
+        },
+        "archaeologySummary": "加利利与比利亚的分封王希律·安提帕（前 4 年至公元 39 年在位）铸的铜钱，馆方目录记作提比哩亚所铸。这一枚正面是棕枝，周围写着他的名字和“分封王”的头衔；背面花冠里是献给皇帝该犹（日耳曼尼库斯）的币文，年份标为他在位第 43 年。",
+        "discovery": "美国钱币学会（American Numismatic Society）的馆藏，编号 1944.100.62830。出土地没有登记。",
+        "nowAt": "美国钱币学会（纽约，1944.100.62830）",
+        "scriptureLink": "福音书里的“分封的王希律”就是他：杀施洗约翰（太 14:1–12），耶稣称他“那个狐狸”（路 13:32），受审时被彼拉多送到他面前（路 23:7–12）。铜钱上的头衔与路加福音 3:1 的“分封的王”相同。",
+        "debate": "钱币本身只证实这位王和他的头衔，不涉及福音书里的事件。这一枚的图案是棕枝与花冠，没有人像，他的钱币一般都不用人像，一般认为是照顾犹太人的习俗。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_antipas_coin",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "agrippa_prutah",
+        "nameZh": "希律亚基帕一世的铜钱",
+        "nameEn": "Bronze Prutah of Herod Agrippa I",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "ΒΑΣΙΛΕΩΣ ΑΓΡΙΠΠΑ",
+          "transliteration": "Basileōs Agrippa",
+          "meaningZh": "亚基帕王的"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "小铜钱"
+        },
+        "scriptureRefs": [
+          "徒 12:1",
+          "徒 12:21",
+          "徒 12:23"
+        ],
+        "ancientTextRefs": [
+          "希律亚基帕一世铜钱（美国钱币学会 2016.15.268）"
+        ],
+        "keyVerse": {
+          "ref": "徒 12:23",
+          "textZh": "希律不归荣耀给神，所以主的使者立刻罚他，他被虫所咬，气就绝了。"
+        },
+        "archaeologySummary": "希律亚基帕一世（统治犹太约公元 41–44 年）在耶路撒冷铸的小铜钱，钱上用希腊文写着“亚基帕王”。",
+        "discovery": "美国钱币学会的馆藏，编号 2016.15.268，目录标注年代为公元 36–44 年。出土地没有登记。",
+        "nowAt": "美国钱币学会（纽约，2016.15.268）",
+        "scriptureLink": "使徒行传里的希律王就是他：杀了雅各，又把彼得下在监里（徒 12:1–4）；后来在凯撒利亚受人奉承，“主的使者打了他”，他就死了（徒 12:21–23）。铜钱让人看到他在耶路撒冷当王时通行的钱。",
+        "debate": "美国钱币学会目录把年代标成 36–44 年，历史记载他做犹太王是约 41–44 年（37 年起先统治北方领地），年代以历史记载为准。钱上没有人像，与他尊重犹太习俗的做法一致。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_agrippa_prutah",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "herod_great_coin",
+        "nameZh": "希律大帝的铜钱",
+        "nameEn": "Bronze Coin of Herod the Great",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "ΗΡΩΔΟΥ ΒΑΣΙΛΕΩΣ",
+          "transliteration": "Hērōdou basileōs",
+          "meaningZh": "希律王的"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "铜钱"
+        },
+        "scriptureRefs": [
+          "太 2:1",
+          "太 2:16",
+          "路 1:5"
+        ],
+        "ancientTextRefs": [
+          "希律大帝铜钱（柏林钱币馆）"
+        ],
+        "keyVerse": {
+          "ref": "太 2:1",
+          "textZh": "当希律王的时候，耶稣生在犹太的伯利恒。有几个博士从东方来到耶路撒冷，说："
+        },
+        "archaeologySummary": "希律大帝（前 37–前 4 年在位）铸的铜钱，希腊文写着“希律王的”。这一枚正面是头盔和棕枝，背面是三足器座上的圆盘，没有人像。",
+        "discovery": "柏林国家博物馆钱币馆的馆藏，出土地没有登记。",
+        "nowAt": "德国柏林国家博物馆钱币馆（Münzkabinett）",
+        "scriptureLink": "福音书说耶稣生在“希律王的时候”（太 2:1），希律听说有“犹太人的王”降生便杀了伯利恒的婴孩（太 2:16）。铜钱是他的名与王号的实物。",
+        "debate": "希律死于前 4 年，耶稣降生的年份因此一般认为在前 6 至前 4 年之间，各家算法不同。钱币只证实这位王，不能确定耶稣出生之年。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_herod_great_coin",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "jannaeus_prutah",
+        "nameZh": "亚历山大·雅尼亚斯的小铜钱（普鲁塔）",
+        "nameEn": "Prutah of Alexander Jannaeus",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "יהונתן המלך",
+          "transliteration": "Yehonatan ha-melekh",
+          "meaningZh": "约拿单王"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_hasmonean"
+        ],
+        "dimensions": {
+          "approxMeters": "小铜钱"
+        },
+        "scriptureRefs": [
+          "可 12:42",
+          "路 21:2",
+          "路 21:3"
+        ],
+        "ancientTextRefs": [
+          "哈斯蒙尼铜钱"
+        ],
+        "keyVerse": {
+          "ref": "可 12:42",
+          "textZh": "有一个穷寡妇来，往里投了两个小钱，就是一个大钱。"
+        },
+        "archaeologySummary": "哈斯蒙尼王朝的亚历山大·雅尼亚斯（前 103–前 76 年在位）铸的小铜钱，一面写希伯来文“约拿单王”，一面写希腊文“亚历山大王”，图案有锚和星。",
+        "discovery": "这类铜钱在犹大地的遗址里大量出土，是日常流通的小钱。展示的是法国国家图书馆钱币馆的一枚。",
+        "nowAt": "法国国家图书馆钱币馆（Cabinet des médailles）",
+        "scriptureLink": "福音书里穷寡妇投进捐项箱的“两个小钱”（可 12:42），原文是 lepton，是当时面值很小的铜钱。雅尼亚斯的小铜钱是那个年代流通很广的小钱，让人看到“两个小钱”大致是什么东西。",
+        "debate": "福音书没有说寡妇投的是哪一种钱。说是雅尼亚斯的铜钱，只是因为它流通很广，不能肯定；lepton 与普鲁塔怎样对应，学者另有讨论。",
+        "certainty": "两说并陈",
+        "sourceIds": [
+          "src_sc_jannaeus_prutah",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "lmlk_jar_handle",
+        "nameZh": "“属王”印记陶罐把手（希西家时期）",
+        "nameEn": "LMLK Jar Handle",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "למלך חברן",
+          "transliteration": "lamelekh Hevron",
+          "meaningZh": "属王的，希伯伦"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "陶罐把手上的印记"
+        },
+        "scriptureRefs": [
+          "代下 32:28",
+          "王下 18:13",
+          "书 15:54"
+        ],
+        "ancientTextRefs": [
+          "LMLK 印记陶罐把手"
+        ],
+        "keyVerse": {
+          "ref": "代下 32:28",
+          "textZh": "又建造仓房，收藏五谷、新酒，和油，又为各类牲畜盖棚立圈；"
+        },
+        "archaeologySummary": "犹大王国晚期（约前 700 年，希西家在位时）的大陶罐把手，印着“属王的”和一个地名（这一枚是“希伯伦”），上面有长着翅膀的圆盘或甲虫图案。",
+        "discovery": "这类印记在拉吉、耶路撒冷、希伯伦一带的遗址里出土了数千枚。图中一枚出自拉吉。",
+        "nowAt": "以色列博物馆（耶路撒冷）；另有同类藏在海法大学赫克特博物馆",
+        "scriptureLink": "历代志下说希西家“又建造仓房，收藏五谷、新酒，和油”（代下 32:28）。这些盖了王印的陶罐，一般认为是他为防备亚述入侵而储备粮油的实物；印上的希伯伦、西弗、梭哥等地名都在犹大的圣经地名里（书 15:35、54–55）。",
+        "debate": "印记上四个地名是王室的仓储中心，还是王室田庄、征税站，学者看法不一；是否都出自希西家一朝，也有不同意见。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.5645,
+          "lon": 34.8478
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 18,
+          "eraLabel": "拉吉遗址"
+        },
+        "sourceIds": [
+          "src_sc_lmlk_jar_handle",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "trumpeting_place_inscription",
+        "nameZh": "“吹号处”石刻",
+        "nameEn": "Trumpeting Place Inscription",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "לבית התקיעה",
+          "transliteration": "le-beit ha-teqiʿah",
+          "meaningZh": "到吹号之处"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "石块上刻着希伯来文两个完整的词"
+        },
+        "scriptureRefs": [
+          "民 10:2",
+          "民 10:8",
+          "代下 5:12"
+        ],
+        "ancientTextRefs": [
+          "约瑟夫《犹太战记》第 4 卷 9:12"
+        ],
+        "keyVerse": {
+          "ref": "民 10:8",
+          "textZh": "亚伦子孙作祭司的要吹这号；这要作你们世世代代永远的定例。"
+        },
+        "archaeologySummary": "公元 1 世纪的石块，刻着方块体希伯来文，大意是“吹号之处”。它是圣殿山西南角外墙上掉下来的一块。",
+        "discovery": "1968 年，以色列考古学家马扎尔（Benjamin Mazar）在圣殿山南墙的发掘中，在公元 70 年罗马人毁殿后堆在街上的石堆里找到。",
+        "nowAt": "以色列博物馆（耶路撒冷）",
+        "scriptureLink": "摩西律法说亚伦的子孙祭司要吹号（民 10:8）。约瑟夫写圣殿西南角有祭司站在高处吹号，宣告安息日的开始。这块石头的位置和刻字，与这样的记载相合。",
+        "debate": "石上的字缺损，“吹号”之前的字怎样读，学者有不同的补法；它是不是正好立在约瑟夫所说的吹号台上，只能说相合，不能肯定。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.7762,
+          "lon": 35.2339
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "john",
+          "chapter": 2,
+          "eraLabel": "耶路撒冷圣殿山西南角"
+        },
+        "sourceIds": [
+          "src_sc_trumpeting_place_inscription",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "judean_pillar_figurine",
+        "nameZh": "犹大柱形女像（伯示麦）",
+        "nameEn": "Judean Pillar Figurine from Beth Shemesh",
+        "category": "small_find",
+        "eraPhases": [
+          "sc_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "陶塑，下身是圆柱"
+        },
+        "scriptureRefs": [
+          "王下 23:4",
+          "王上 15:13",
+          "耶 7:18"
+        ],
+        "ancientTextRefs": [
+          "犹大柱形女像"
+        ],
+        "keyVerse": {
+          "ref": "王下 23:4",
+          "textZh": "王吩咐大祭司希勒家和副祭司，并把门的，将那为巴力和亚舍拉，并天上万象所造的器皿，都从耶和华殿里搬出来，在耶路撒冷外汲沦溪旁的田间烧了，把灰拿到伯特利去。"
+        },
+        "archaeologySummary": "铁器时代后期（约前 800–前 586 年）犹大地民居里常见的陶塑女像，下身是一根圆柱，双手托在胸前。耶路撒冷和伯示麦等地出土了上千件。",
+        "discovery": "第一张照片的这件出自伯示麦遗址，今藏美国宾夕法尼亚大学博物馆；同类在犹大地几乎每处遗址都有。第二张照片的是大都会的一件（34.126.53），馆方记为出自拉吉（Lachish，今泰勒·杜韦尔）。",
+        "nowAt": "美国费城宾夕法尼亚大学博物馆",
+        "scriptureLink": "圣经记录犹大王民间拜亚舍拉和“天后”（王上 15:13；王下 23:4；耶 7:18），约西亚王毁去这类敬拜。这种塑像是当时民居里的实物，让人看到圣经所责备的民间信仰是什么样子。",
+        "debate": "像代表亚舍拉女神，还是孕妇与母亲的保护象征，或者只是护身的小像，学者看法不一；它与经文里的敬拜是不是同一回事，没有定论。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 31.7525,
+          "lon": 34.9769
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 23,
+          "eraLabel": "伯示麦遗址"
+        },
+        "sourceIds": [
+          "src_sc_judean_pillar_figurine",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "daric",
+        "nameZh": "波斯金币“达利克”",
+        "nameEn": "Persian Gold Daric",
+        "originalTerm": {
+          "lang": "aramaic",
+          "script": "דרכמונים",
+          "transliteration": "darkemonim",
+          "meaningZh": "达利克（金币）"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_persian"
+        ],
+        "dimensions": {
+          "approxMeters": "金币，直径 14 毫米，重 8.32 克"
+        },
+        "scriptureRefs": [
+          "拉 2:69",
+          "尼 7:70",
+          "代上 29:7"
+        ],
+        "ancientTextRefs": [
+          "达利克"
+        ],
+        "keyVerse": {
+          "ref": "拉 2:69",
+          "textZh": "他们量力捐入工程库的金子六万一千达利克，银子五千弥拿，并祭司的礼服一百件。"
+        },
+        "archaeologySummary": "波斯帝国发行的金币，正面是持弓跪射的大王像。和合本译作“达利克”。",
+        "discovery": "窖藏和零星出土遍及波斯帝国各地，图中是拍卖行拍品的照片（Classical Numismatic Group）。",
+        "nowAt": "私人收藏，图为拍卖前的照片（Classical Numismatic Group）",
+        "scriptureLink": "归回的百姓为重建圣殿捐入“金子六万一千达利克”（拉 2:69）。历代志上 29:7 也提到“达利克”，那是写作时用的币名。",
+        "debate": "拉 2:69 的“达利克”与历代志上的“达利克”所指是否同一种币，译名是否对应，学界有讨论。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_sc_daric",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "yehud_half_gerah",
+        "nameZh": "犹大省的小银币（半革拉）",
+        "nameEn": "Yehud Half-Gerah Coin",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "יהד",
+          "transliteration": "Yehud",
+          "meaningZh": "犹大（波斯时期的省名）"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_persian"
+        ],
+        "dimensions": {
+          "approxMeters": "银币，直径约 7 毫米，重约 0.33 克"
+        },
+        "scriptureRefs": [
+          "尼 5:14",
+          "拉 1:1",
+          "尼 5:15"
+        ],
+        "ancientTextRefs": [
+          "Yehud 币"
+        ],
+        "keyVerse": {
+          "ref": "尼 5:14",
+          "textZh": "自从我奉派作犹大地的省长，就是从亚达薛西王二十年直到三十二年，共十二年之久，我与我弟兄都没有吃省长的俸禄。"
+        },
+        "archaeologySummary": "波斯时期（约前 375–前 332 年）犹大省自己铸造的小银币，正面是戴冠的有须头像，背面是一只展翅的猎鹰，有的币上带古希伯来文“犹大”（YHD）。",
+        "discovery": "出土于犹大地各处，也见于窖藏。图中是 Classical Numismatic Group 经销过的一枚。",
+        "nowAt": "私人收藏（图来自 Classical Numismatic Group 拍品）",
+        "scriptureLink": "尼希米记提到他做过“犹大地的省长”（尼 5:14）。犹大在波斯时期是帝国下的一个省，自己的钱币是这一地位的见证。",
+        "debate": "币上有须头像画的是谁（波斯王还是神），学者有不同的辨认。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_sc_yehud_half_gerah",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "antiochus_iv_tetradrachm",
+        "nameZh": "安条克四世的四德拉克马银币",
+        "nameEn": "Tetradrachm of Antiochus IV Epiphanes",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "ΒΑΣΙΛΕΩΣ ΑΝΤΙΟΧΟΥ ΘΕΟΥ ΕΠΙΦΑΝΟΥΣ",
+          "transliteration": "Basileōs Antiochou theou Epiphanous",
+          "meaningZh": "国王安条克，神的显现"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_persian"
+        ],
+        "dimensions": {
+          "approxMeters": "银币"
+        },
+        "scriptureRefs": [
+          "但 11:21",
+          "但 8:9"
+        ],
+        "ancientTextRefs": [
+          "安条克四世（伊皮法尼斯）"
+        ],
+        "keyVerse": {
+          "ref": "但 11:21",
+          "textZh": "「必有一个卑鄙的人兴起接续为王，人未曾将国的尊荣给他，他却趁人坦然无备的时候，用谄媚的话得国。"
+        },
+        "archaeologySummary": "叙利亚塞琉古王安条克四世（前 175–前 164 年在位）铸的银币，正面是王的头像，币文称他“神的显现”（Epiphanes）。",
+        "discovery": "钱币遍布塞琉古帝国故地，图中是 Classical Numismatic Group 经销过的一枚。",
+        "nowAt": "私人收藏（图来自 Classical Numismatic Group 拍品）",
+        "scriptureLink": "但以理书 8、11 章里那位“卑鄙的人”，一般认为指他（但 11:21）。他在前 167 年亵渎耶路撒冷圣殿，引发马加比起义。",
+        "debate": "但以理书里这些预言的断代和具体所指，学者有不同的看法；把他认作但 11:21 的“卑鄙的人”是常见的解法。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_sc_antiochus_iv_tetradrachm",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "bar_kokhba_tetradrachm",
+        "nameZh": "巴·科赫巴起义的四德拉克马银币",
+        "nameEn": "Bar Kokhba Revolt Tetradrachm",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "שמעון",
+          "transliteration": "Shim‘on",
+          "meaningZh": "西门（巴·科赫巴的名字）"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "银币，直径 28 毫米，重 14.07 克"
+        },
+        "scriptureRefs": [
+          "利 23:40",
+          "民 24:17"
+        ],
+        "ancientTextRefs": [
+          "巴·科赫巴起义币"
+        ],
+        "keyVerse": {
+          "ref": "利 23:40",
+          "textZh": "第一日要拿美好树上的果子和棕树上的枝子，与茂密树的枝条并河旁的柳枝，在耶和华你们的神面前欢乐七日。"
+        },
+        "archaeologySummary": "公元 132–135 年犹太人反罗马的起义中铸造的银币，是把罗马币重新压印后发行的。这枚第三年（134/5 年）发行：正面是圣殿门面，门内有约柜；背面是棕树枝（lulav）和香橼（etrog）。",
+        "discovery": "出土于犹大地的窖藏和山洞，多是起义败走时藏下的。图中是 Classical Numismatic Group 经销过的一枚。",
+        "nowAt": "私人收藏（图来自 Classical Numismatic Group 拍品）",
+        "scriptureLink": "背面的棕树枝与香橼是住棚节用的物品，出自利未记 23:40。正面的圣殿门面是公元 70 年被毁的圣殿的形象，说明起义者要的是恢复圣殿。",
+        "debate": "领袖西蒙·巴·科赫巴（“星之子”）与民数记 24:17“有星要出于雅各”的关系，当时有人这样用，后世看法不一。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_bar_kokhba_tetradrachm",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "hezekiah_servant_bullae",
+        "nameZh": "希西家时期官员的泥印（约哈拉之子耶何撒拉等）",
+        "nameEn": "Bullae of Hezekiah-era Officials",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "לחזקיהו",
+          "transliteration": "Yehozarah ben Hilkiahu ‘eved Hizkiyahu",
+          "meaningZh": "希勒家之子耶何撒拉，希西家的臣仆"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "泥印，约前 8 世纪"
+        },
+        "scriptureRefs": [
+          "王下 18:18",
+          "赛 36:3",
+          "王下 18:1"
+        ],
+        "ancientTextRefs": [
+          "希西家时期官印"
+        ],
+        "keyVerse": {
+          "ref": "王下 18:18",
+          "textZh": "他们呼叫王的时候，就有希勒家的儿子家宰以利亚敬，并书记舍伯那和亚萨的儿子史官约亚，出来见他们。"
+        },
+        "archaeologySummary": "两枚前 8 世纪的犹大官员泥印。一枚印文是“希勒家之子耶何撒拉，希西家的臣仆”；另一枚是“耶何撒拉之子以利亚金”的印，出自拉吉。",
+        "discovery": "泥印是封文书、封罐用的。文书烧毁时泥封被烧硬，反而保存下来。第二枚出自拉吉，另一枚的出土细节没有写明。",
+        "nowAt": "现藏馆未能核实",
+        "scriptureLink": "希西家时代的宫廷官员里有“希勒家的儿子家宰以利亚敬”（王下 18:18；赛 36:3）。印文里同样出现希勒家、以利亚金（和合本作以利亚敬）、“王的臣仆”这类称呼，是当时官府的用语。",
+        "debate": "印文里的“希勒家之子耶何撒拉”与王下 18:18 的“希勒家的儿子家宰以利亚敬”是不同的人，只是名字相近，不能当成同一个人。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.5656,
+          "lon": 34.8478
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 18,
+          "eraLabel": "拉吉（泰尔拉希什）"
+        },
+        "sourceIds": [
+          "src_sc_hezekiah_servant_bullae",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "judaea_capta_sestertius",
+        "nameZh": "韦斯巴芗的“犹大已被征服”铜钱",
+        "nameEn": "Judaea Capta Sestertius of Vespasian",
+        "originalTerm": {
+          "lang": "latin",
+          "script": "IVDAEA CAPTA",
+          "transliteration": "Iudaea capta",
+          "meaningZh": "犹大已被征服"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "铜合金大铜币（sestertius），公元 71 年，罗马铸"
+        },
+        "scriptureRefs": [
+          "路 21:20",
+          "太 24:2",
+          "太 22:21"
+        ],
+        "ancientTextRefs": [
+          "犹大已被征服币"
+        ],
+        "keyVerse": {
+          "ref": "路 21:20",
+          "textZh": "「你们看见耶路撒冷被兵围困，就可知道它成荒场的日子近了。"
+        },
+        "archaeologySummary": "罗马皇帝韦斯巴芗在公元 71 年于罗马铸造的铜币，币文称他的名号与第三任执政官，币的另一面纪念平定犹大（Iudaea capta）。",
+        "discovery": "这类钱币大量发行、流传广，不是出土的单件。大英博物馆藏的这一枚，币文里提到“犹大（巴勒斯坦）”。",
+        "nowAt": "大英博物馆（R.10657，未展出）",
+        "scriptureLink": "公元 70 年罗马军队攻陷耶路撒冷、焚毁圣殿，正应了耶稣的预言（太 24:2；路 21:20）。罗马用钱币宣传这场胜利。",
+        "debate": "钱币的图像与币文是罗马官方的宣传，不是中立的记事。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_judaea_capta_sestertius",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "herodian_oil_lamps",
+        "nameZh": "希律式陶油灯",
+        "nameEn": "Herodian Oil Lamps",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "λαμπάς",
+          "transliteration": "lampas",
+          "meaningZh": "灯，或火把（太 25:1 所用的字）"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "手掌大小的陶灯，圆形灯身、带一个舌形的灯嘴，灯芯放在灯嘴里"
+        },
+        "scriptureRefs": [
+          "太 25:1",
+          "太 25:3",
+          "太 5:15"
+        ],
+        "ancientTextRefs": [
+          "陶油灯"
+        ],
+        "keyVerse": {
+          "ref": "太 25:3",
+          "textZh": "愚拙的拿着灯，却不预备油；"
+        },
+        "archaeologySummary": "公元前 1 世纪到公元 1 世纪犹大地家家使用的陶油灯。“希律式”灯用轮子做灯身、再接上灯嘴，圆形，带有舌形的灯嘴；用橄榄油做燃料，油放在灯身里，灯芯搭在灯嘴上。这样的灯在耶路撒冷和犹大各处遗址里出土极多。",
+        "discovery": "这类灯在以色列各遗址的一世纪地层里反复出土，是考古学家用来给地层断代的常用陶器。下图是美国亚特兰大卡洛斯博物馆的陈列：图中 9、10 号是较早的希腊化时期灯，11、12 号是希律式灯。",
+        "nowAt": "这类灯分藏于以色列各博物馆和世界各地的博物馆；图中陈列在美国亚特兰大卡洛斯博物馆",
+        "scriptureLink": "耶稣讲十个童女拿灯出去迎接新郎，愚拙的不预备油（太 25:1–4）；他也说人点灯不放在斗底下，要放在灯台上（太 5:15）。当时人家里点的，大多就是这种小陶灯。",
+        "debate": "“希律式”是考古学家按形状起的名称，通行年代大致是公元前 1 世纪到公元 1 世纪；太 25 章里的“灯”一字，希腊文也可指火把，所以童女们拿的究竟是陶灯还是火把，学者有不同看法。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_herodian_oil_lamps",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "nero_coins",
+        "nameZh": "尼禄的金币与铜币（公元 64–67 年）",
+        "nameEn": "Gold aureus and bronze as of Nero",
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "金币径约 1.9 厘米（公元 66–67 年，99.35.142）；铜币径约 3.1 厘米（公元 64–66 年，99.35.447）"
+        },
+        "scriptureRefs": [
+          "徒 25:11",
+          "徒 25:12",
+          "腓 4:22"
+        ],
+        "ancientTextRefs": [
+          "该撒（凯撒）"
+        ],
+        "keyVerse": {
+          "ref": "徒 25:11",
+          "textZh": "我若行了不义的事，犯了甚么该死的罪，就是死，我也不辞。他们所告我的事若都不实，就没有人可以把我交给他们。我要上告于该撒。」"
+        },
+        "archaeologySummary": "罗马皇帝尼禄（公元 54–68 年在位）时期的两枚钱币：一枚金币（aureus，公元 66–67 年），正面是尼禄的头像与名号，背面是坐着的朱庇特，手持雷电和权杖；一枚青铜币（as，公元 64–66 年），背面是手持盾牌的胜利女神，盾上写着“元老院与罗马人民”（SPQR）。",
+        "discovery": "两枚都是 1899 年由杜尔金（Joseph H. Durkee）捐给大都会博物馆的，馆方没有写出土地。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "保罗在该撒利亚被审时说：“我要上告于该撒。”（徒 25:11）当时的该撒就是尼禄，后来保罗被押到罗马。腓立比书 4:22 说“在该撒家里的人”问安，指皇帝家中的人。这两枚钱币是保罗上诉的那位皇帝亲政时期的实物。",
+        "debate": "保罗后来的结局，圣经没有写，传统说他在尼禄时期殉道（约公元 64–67 年），经文本身没有记载。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 41.8902,
+          "lon": 12.4922
+        },
+        "mapFocus": {
+          "eraId": "acts_paul",
+          "bookId": "acts",
+          "chapter": 25,
+          "eraLabel": "罗马（皇帝所在，钱币出土地不详）"
+        },
+        "sourceIds": [
+          "src_sc_nero_coins",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "aic_felix_coins",
+        "nameZh": "总督腓力斯时期的铜钱（芝加哥）",
+        "nameEn": "Bronze Coins of Procurator Antonius Felix",
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "铜钱，直径分别 1.8、1.7 厘米，公元 54 年与 58–59 年；藏品号 1923.1407、1923.1399"
+        },
+        "scriptureRefs": [
+          "徒 23:24",
+          "徒 24:24",
+          "徒 24:27"
+        ],
+        "ancientTextRefs": [
+          "腓力斯"
+        ],
+        "keyVerse": {
+          "ref": "徒 24:27",
+          "textZh": "过了两年，波求非斯都接了腓力斯的任；腓力斯要讨犹太人的喜欢，就留保罗在监里。"
+        },
+        "archaeologySummary": "罗马派驻犹太的总督腓力斯任内铸的两枚小铜钱。一枚正面是盾牌和长矛，背面是棕榈树；另一枚正面是棕榈枝，背面是橄榄冠，钱上有希腊文“尼禄的”与“凯撒第五年”。",
+        "discovery": "两枚都是芝加哥收藏家佩洛兹夫人 1923 年捐赠的，出土地没有登记，馆方只写“以色列”。",
+        "nowAt": "美国芝加哥艺术博物馆（Open Access）",
+        "scriptureLink": "保罗在耶路撒冷被捕后，千夫长把他连夜解到该撒利亚的总督腓力斯那里（徒 23:23–24）；腓力斯与妻子杜西拉听保罗讲道，却盼望保罗送他银钱，把他留了两年（徒 24:24–27）。这两枚钱就是他当总督那几年在犹太通行的钱。",
+        "debate": "腓力斯任总督的起讫年份，学者算法不一（大约在公元 52–60 年间），钱上的“凯撒第五年”是尼禄在位的纪年，可对应 58–59 年。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_aic_felix_coins",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "aic_agrippa_parasol_coins",
+        "nameZh": "希律亚基帕一世的“华盖”铜钱（芝加哥）",
+        "nameEn": "Bronze Coins of Agrippa I with a Parasol",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "ΒΑΣΙΛΕΩΣ ΑΓΡΙΠΑ",
+          "transliteration": "Basileōs Agripa",
+          "meaningZh": "亚基帕王的"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "铜钱，直径 1.7–1.8 厘米，约公元 40–44 年；藏品号 1923.1400、1920.2754"
+        },
+        "scriptureRefs": [
+          "徒 12:1",
+          "徒 12:21",
+          "徒 12:23"
+        ],
+        "ancientTextRefs": [
+          "希律亚基帕一世"
+        ],
+        "keyVerse": {
+          "ref": "徒 12:23",
+          "textZh": "希律不归荣耀给神，所以主的使者立刻罚他，他被虫所咬，气就绝了。"
+        },
+        "archaeologySummary": "亚基帕一世的两枚铜钱：正面是一把华盖（遮阳的伞盖），背面是三穗麦。馆方登记 1920.2754 钱上写着希腊文“亚基帕王的”。钱上没有他的人像。",
+        "discovery": "1923.1400 由佩洛兹夫人 1923 年捐赠，1920.2754 由邓纳姆 1920 年捐赠，出土地都没有登记。",
+        "nowAt": "美国芝加哥艺术博物馆（Open Access）",
+        "scriptureLink": "希律亚基帕一世杀了约翰的哥哥雅各，又把彼得下在监里（徒 12:1–4）；后来在该撒利亚穿着朝服受人奉承“这是神的声音，不是人的声音”，“希律不归荣耀给神，所以主的使者立刻罚他，他被虫所咬，气就绝了”（徒 12:21–23）。这两枚钱是他在位那几年（约 41–44 年）通行的钱。",
+        "debate": "“华盖”的图案到底是遮阳伞还是王座上的帐篷，学者看法不一；馆方的描述写作“parasol”。1923.1400 标 42–43 年，1920.2754 标 40–44 年，具体铸造年份只是约数。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_aic_agrippa_parasol_coins",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "aic_tiberius_denarius",
+        "nameZh": "提比略银币（芝加哥）：纳税用的“凯撒的像”",
+        "nameEn": "Silver Denarius of Tiberius",
+        "originalTerm": {
+          "lang": "latin",
+          "script": "TI CAESAR DIVI AVG F AVGVSTVS",
+          "transliteration": "Ti(berius) Caesar Divi Aug(usti) f(ilius) Augustus",
+          "meaningZh": "提比略·凯撒·奥古斯都，神圣奥古斯都之子"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "银币，直径 1.8 厘米，公元 14–37 年；藏品号 1923.1268"
+        },
+        "scriptureRefs": [
+          "太 22:19",
+          "太 22:21",
+          "路 3:1",
+          "路 20:24"
+        ],
+        "ancientTextRefs": [
+          "提比略",
+          "凯撒"
+        ],
+        "keyVerse": {
+          "ref": "太 22:21",
+          "textZh": "他们说：「是该撒的。」耶稣说：「这样，该撒的物当归给该撒；神的物当归给神。」"
+        },
+        "archaeologySummary": "罗马皇帝提比略在位时铸的银第纳里。正面是戴桂冠的提比略侧像，背面是坐着、手持权杖的皇后利维娅，写着“大祭司长”。这种银币在福音书时代的巴勒斯坦很通行。",
+        "discovery": "1923 年由佩洛兹夫人捐赠给芝加哥艺术博物馆，出土地没有登记。",
+        "nowAt": "美国芝加哥艺术博物馆（Open Access）",
+        "scriptureLink": "法利赛人和希律党人拿纳税的事试探耶稣，耶稣问：“这像和这号是谁的？”他们说：“是该撒的。”耶稣说：“这样，该撒的物当归给该撒；神的物当归给神。”（太 22:19–21）路加记施洗约翰出来传道，是在“该撒提庇留在位第十五年”（路 3:1；提庇留就是提比略）。",
+        "debate": "福音书里的“一个银钱”是哪一枚、哪一位皇帝，经文没有写明；人们习惯把这种提比略银币叫做“纳税钱”，只是一种常见的说法，不能确定耶稣手里拿的就是这一种。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_sc_aic_tiberius_denarius",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "aic_augustus_denarius",
+        "nameZh": "奥古斯都银币（芝加哥）",
+        "nameEn": "Silver Denarius of Augustus (Lugdunum)",
+        "originalTerm": {
+          "lang": "latin",
+          "script": "CAESAR AVGVSTVS DIVI F PATER PATRIAE",
+          "transliteration": "Caesar Augustus Divi f(ilius) Pater Patriae",
+          "meaningZh": "凯撒·奥古斯都，神之子，国父"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "银币，直径 2 厘米，前 2 年–公元 4 年；藏品号 1923.1253"
+        },
+        "scriptureRefs": [
+          "路 2:1",
+          "路 2:2"
+        ],
+        "ancientTextRefs": [
+          "凯撒亚古士督"
+        ],
+        "keyVerse": {
+          "ref": "路 2:1",
+          "textZh": "当那些日子，该撒亚古士督有旨意下来，叫天下人民都报名上册。"
+        },
+        "archaeologySummary": "罗马第一位皇帝奥古斯都在位时铸的银第纳里。正面是奥古斯都侧像，背面是他的两个外孙盖约和路奇乌斯·凯撒，各自一手扶着盾牌，中间有两支矛、一根占卜杖和一把长柄勺；这是纪念他们被指定为执政官的钱，两人都没能活到接班。",
+        "discovery": "1923 年由佩洛兹夫人捐赠给芝加哥艺术博物馆，没有登记出土地；馆方记产地为意大利（这类币一般认为铸于高卢的卢格杜努姆，今法国里昂，馆方记录没有这样写）。",
+        "nowAt": "美国芝加哥艺术博物馆（Open Access）",
+        "scriptureLink": "“当那些日子，该撒亚古士督有旨意下来，叫天下人民都报名上册。”（路 2:1）耶稣降生时在位的罗马皇帝就是奥古斯都，路加还提到他下令的这次人口登记。",
+        "debate": "路加写的人口登记（路 2:2 提到居里扭作叙利亚总督）与已知史料如何对上，学者有多种解释，钱币本身与此无关，只说明奥古斯都时期通行的银币是什么样。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_sc_aic_augustus_denarius",
+          "src_sc_primary_texts"
+        ]
+      },
+      {
+        "id": "aic_claudius_aureus",
+        "nameZh": "克劳狄金币（芝加哥）",
+        "nameEn": "Gold Aureus of Claudius",
+        "originalTerm": {
+          "lang": "latin",
+          "script": "TI CLAVD CAESAR AVG GERM P M TRIB POT P P",
+          "transliteration": "Ti(berius) Claud(ius) Caesar Aug(ustus) Germ(anicus) P(ontifex) M(aximus) Trib(unicia) Pot(estate) P(ater) P(atriae)",
+          "meaningZh": "提比略·克劳狄·凯撒·奥古斯都·日耳曼尼库斯，大祭司长，享有保民官权，国父"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "sc_roman"
+        ],
+        "dimensions": {
+          "approxMeters": "金币，直径 1.9 厘米，公元 50–54 年，罗马铸；藏品号 1922.4861"
+        },
+        "scriptureRefs": [
+          "徒 11:28",
+          "徒 18:2"
+        ],
+        "ancientTextRefs": [
+          "革老丢"
+        ],
+        "keyVerse": {
+          "ref": "徒 18:2",
+          "textZh": "遇见一个犹太人，名叫亚居拉，他生在本都；因为革老丢命犹太人都离开罗马，新近带着妻百基拉，从义大利来。保罗就投奔了他们。"
+        },
+        "archaeologySummary": "罗马皇帝克劳狄在位晚期铸的金币（奥雷乌斯）。正面是克劳狄的头像，背面是他的妻子小阿格里皮娜，写着“奥古斯塔阿格里皮娜”。",
+        "discovery": "1922 年由芝加哥收藏家赖尔森（Martin A. Ryerson）捐赠给芝加哥艺术博物馆，没有登记出土地。",
+        "nowAt": "美国芝加哥艺术博物馆（Open Access）",
+        "scriptureLink": "先知亚迦布站起来，凭着圣灵指明天下将有大饥荒，“这事到革老丢年间果然有了”（徒 11:28）。保罗在哥林多遇见从意大利来的亚居拉和百基拉，“因为革老丢命犹太人都离开罗马”（徒 18:2）。",
+        "debate": "革老丢驱逐犹太人的具体年份（约在 49 年前后）学界仍有不同算法；这枚金币只说明当时罗马帝国通行的钱是什么样，与那次驱逐没有直接关系。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_sc_aic_claudius_aureus",
+          "src_sc_primary_texts"
+        ]
+      }
+    ]
+  }
+}

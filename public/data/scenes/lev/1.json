@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "耶和华从西奈山会幕中呼叫摩西，晓谕以色列人献燔祭的条例：在会幕门口献无残疾的牛、羊或斑鸠雏鸽，由祭司洒血并在坛上焚烧为馨香火祭。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 1:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 1:1",
+   "verses": "1-17",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 1:1",
+   "verses": "1-17",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "会幕门口的燔祭坛",
+   "ref": "利 1:5",
+   "verses": "1-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "燔祭的条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "altar_burnt"
+   ]
+  }
+ ]
+}

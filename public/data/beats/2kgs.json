@@ -1,0 +1,2762 @@
+{
+  "version": 1,
+  "bookId": "2kgs",
+  "people": {
+    "ahaziah_israel": {
+      "zh": "亚哈谢"
+    },
+    "elijah": {
+      "zh": "以利亚",
+      "figureId": "elijah"
+    },
+    "elisha": {
+      "zh": "以利沙",
+      "figureId": "elisha"
+    },
+    "joram_israel": {
+      "zh": "约兰"
+    },
+    "jehoshaphat": {
+      "zh": "约沙法",
+      "figureId": "jehoshaphat"
+    },
+    "mesha": {
+      "zh": "米沙"
+    },
+    "gehazi": {
+      "zh": "基哈西"
+    },
+    "shunammite_woman": {
+      "zh": "书念妇人"
+    },
+    "naaman": {
+      "zh": "乃缦"
+    },
+    "benhadad_aram": {
+      "zh": "便哈达"
+    },
+    "hazael": {
+      "zh": "哈薛"
+    },
+    "jehoram_judah": {
+      "zh": "犹大王约兰"
+    },
+    "ahaziah_judah": {
+      "zh": "犹大王亚哈谢"
+    },
+    "jehu": {
+      "zh": "耶户"
+    },
+    "jezebel": {
+      "zh": "耶洗别",
+      "figureId": "jezebel"
+    },
+    "jehonadab": {
+      "zh": "约拿达"
+    },
+    "athaliah": {
+      "zh": "亚他利雅"
+    },
+    "jehosheba": {
+      "zh": "约示巴"
+    },
+    "jehoiada": {
+      "zh": "耶何耶大"
+    },
+    "joash_judah": {
+      "zh": "约阿施"
+    },
+    "jehoahaz_israel": {
+      "zh": "约哈斯"
+    },
+    "jehoash_israel": {
+      "zh": "以色列王约阿施"
+    },
+    "amaziah": {
+      "zh": "亚玛谢"
+    },
+    "jeroboam_ii": {
+      "zh": "耶罗波安"
+    },
+    "azariah_uzziah": {
+      "zh": "亚撒利雅"
+    },
+    "zechariah_israel": {
+      "zh": "撒迦利雅"
+    },
+    "shallum": {
+      "zh": "沙龙"
+    },
+    "menahem": {
+      "zh": "米拿现"
+    },
+    "pekahiah": {
+      "zh": "比加辖"
+    },
+    "pekah": {
+      "zh": "比加"
+    },
+    "jotham": {
+      "zh": "约坦"
+    },
+    "ahaz": {
+      "zh": "亚哈斯"
+    },
+    "urijah_priest": {
+      "zh": "乌利亚"
+    },
+    "hoshea": {
+      "zh": "何细亚"
+    },
+    "hezekiah": {
+      "zh": "希西家",
+      "figureId": "hezekiah"
+    },
+    "sennacherib": {
+      "zh": "西拿基立"
+    },
+    "rabshakeh": {
+      "zh": "拉伯沙基"
+    },
+    "eliakim": {
+      "zh": "以利亚敬"
+    },
+    "isaiah": {
+      "zh": "以赛亚",
+      "figureId": "isaiah"
+    },
+    "manasseh_judah": {
+      "zh": "玛拿西"
+    },
+    "amon": {
+      "zh": "亚们"
+    },
+    "josiah": {
+      "zh": "约西亚",
+      "figureId": "josiah"
+    },
+    "hilkiah": {
+      "zh": "希勒家"
+    },
+    "shaphan": {
+      "zh": "沙番"
+    },
+    "huldah": {
+      "zh": "户勒大"
+    },
+    "pharaoh_neco": {
+      "zh": "法老尼哥"
+    },
+    "jehoahaz_judah": {
+      "zh": "犹大王约哈斯"
+    },
+    "jehoiakim": {
+      "zh": "约雅敬"
+    },
+    "nebuchadnezzar": {
+      "zh": "尼布甲尼撒",
+      "figureId": "nebuchadnezzar"
+    },
+    "jehoiachin": {
+      "zh": "约雅斤"
+    },
+    "zedekiah": {
+      "zh": "西底家",
+      "figureId": "zedekiah"
+    },
+    "nebuzaradan": {
+      "zh": "尼布撒拉旦"
+    },
+    "gedaliah": {
+      "zh": "基大利"
+    },
+    "ishmael_nethaniah": {
+      "zh": "以实玛利"
+    },
+    "evil_merodach": {
+      "zh": "以未米罗达"
+    },
+    "seraiah_priest": {
+      "zh": "西莱雅"
+    },
+    "zephaniah_priest": {
+      "zh": "西番亚"
+    },
+    "rezin": {
+      "zh": "利汛"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "亚哈谢跌伤差人问巴力西卜",
+        "event": "亚哈谢在撒玛利亚从楼上栏杆掉下病了，差使者去问以革伦神巴力西卜；以利亚迎着使者说他必不下所上的床，使者回报，王知是身穿毛衣腰束皮带的以利亚。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 1:2",
+        "cast": [
+          "ahaziah_israel",
+          "elijah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 1:2"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 14,
+        "title": "两队五十人被天火烧灭",
+        "event": "王先后差两队五十夫长带五十人上山，以利亚坐在山顶，两次说愿火从天降下烧灭，天火便烧灭他们；第三位五十夫长双膝跪求饶命。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚境内山顶",
+        "placeRef": "王下 1:9",
+        "approx": true,
+        "placeNote": "经文只说「山顶」，具体山名不详，在撒玛利亚西面设露天台口示意。",
+        "stage": {
+          "lat": 32.3,
+          "lon": 35.14,
+          "label": "以利亚所坐山顶",
+          "clearKm": 4
+        },
+        "cast": [
+          "elijah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 1:9"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 18,
+        "title": "以利亚下见王宣告必死",
+        "event": "耶和华的使者吩咐以利亚同第三位五十夫长下去，以利亚见王重述必死之言，亚哈谢果然死了，兄弟约兰接续作王。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 1:16",
+        "cast": [
+          "elijah",
+          "ahaziah_israel"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 1:15"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "二人从吉甲下到伯特利",
+        "event": "以利亚与以利沙从吉甲前往，以利亚叫以利沙留在原地，以利沙起誓不离开；二人下到伯特利，当地的先知门徒出来告诉以利沙主今日要接走他的师傅。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "伯特利",
+        "placeRef": "王下 2:2",
+        "approx": true,
+        "placeNote": "经文只写伯特利，附近无同时代地标，在耶路撒冷（ke_jerusalem_temple）北面伯特利一带设台口示意。",
+        "stage": {
+          "lat": 31.94,
+          "lon": 35.225,
+          "label": "伯特利",
+          "clearKm": 4
+        },
+        "cast": [
+          "elijah",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 2:3"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "title": "二人到耶利哥",
+        "event": "以利亚再叫以利沙留下，以利沙仍起誓不离开；二人到了耶利哥，当地先知门徒也对以利沙说同样的话。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶利哥",
+        "placeRef": "王下 2:4",
+        "approx": true,
+        "placeNote": "耶利哥无同时代地标，在耶路撒冷东面耶利哥一带设台口示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.44,
+          "label": "耶利哥",
+          "clearKm": 4
+        },
+        "cast": [
+          "elijah",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 2:5"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 17,
+        "title": "约旦河水分开以利亚升天",
+        "event": "二人往约旦河去，五十个先知门徒远远站着；以利亚用外衣打水，水左右分开，二人走干地而过。他们正走着说话，有火车火马将二人隔开，以利亚乘旋风升天；以利沙拾起外衣打水，水分开回来，耶利哥的先知门徒迎接他，并打发五十人去寻找，三天没有找着。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "约旦河边",
+        "placeRef": "王下 2:7",
+        "approx": true,
+        "placeNote": "约旦河渡口确址经文未载，在耶利哥东面约旦河东岸一带设台口示意。",
+        "stage": {
+          "lat": 31.845,
+          "lon": 35.54,
+          "label": "约旦河边",
+          "clearKm": 4
+        },
+        "cast": [
+          "elijah",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 2:7"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 22,
+        "title": "以利沙治好耶利哥的水",
+        "event": "耶利哥的人说城地势美好，只是水恶劣，土产不熟而落；以利沙吩咐拿新瓶装盐，到水源将盐倒在水中，水就治好了。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶利哥",
+        "placeRef": "王下 2:19",
+        "approx": true,
+        "placeNote": "耶利哥无同时代地标，在耶路撒冷东面耶利哥一带设台口示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.44,
+          "label": "耶利哥",
+          "clearKm": 4
+        },
+        "cast": [
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 2:19"
+          }
+        ]
+      },
+      {
+        "from": 23,
+        "to": 25,
+        "title": "童子戏笑以利沙遭母熊撕裂",
+        "event": "以利沙上伯特利，有童子从城里出来戏笑他，他奉耶和华的名咒诅，就有两只母熊从林中出来撕裂四十二个童子；他又上迦密山，回到撒玛利亚。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "伯特利",
+        "placeRef": "王下 2:23",
+        "approx": true,
+        "placeNote": "伯特利无同时代地标，在耶路撒冷北面伯特利一带设台口示意。",
+        "stage": {
+          "lat": 31.94,
+          "lon": 35.225,
+          "label": "伯特利",
+          "clearKm": 4
+        },
+        "cast": [
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "bear",
+            "count": 2,
+            "ref": "王下 2:24"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "约兰在撒玛利亚登基",
+        "event": "犹大王约沙法十八年，亚哈的儿子约兰在撒玛利亚作以色列王十二年，行耶和华眼中看为恶的事，但除掉父所造巴力的柱像，仍贴近耶罗波安的罪。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 3:1",
+        "cast": [
+          "joram_israel"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 3:1"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "title": "摩押王米沙进贡后背叛",
+        "event": "摩押王米沙牧养许多羊，每年将十万羊羔的毛和十万公绵羊的毛给以色列王进贡；亚哈死后，摩押王背叛。",
+        "placeId": "ke_engedi",
+        "placeLabel": "摩押",
+        "placeRef": "王下 3:4",
+        "approx": true,
+        "placeNote": "摩押高原无同时代地标，在死海东面摩押地设台口示意，挂最近的隐基底（ke_engedi）。",
+        "stage": {
+          "lat": 31.5,
+          "lon": 35.8,
+          "label": "摩押高原",
+          "clearKm": 4
+        },
+        "cast": [
+          "mesha"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "王下 3:4"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 12,
+        "title": "三王绕行七日无水求问以利沙",
+        "event": "约兰出撒玛利亚，差人约犹大王约沙法同攻摩押，与以东王一同从以东旷野绕行七日，军队与牲畜没有水喝；约沙法提议求问耶和华的先知，三王下去见以利沙。",
+        "placeId": "ke_engedi",
+        "placeLabel": "以东旷野",
+        "placeRef": "王下 3:8",
+        "approx": true,
+        "placeNote": "经文只说以东旷野的路，无确址，在死海南面以东旷野设台口示意，挂最近的隐基底（ke_engedi）。",
+        "stage": {
+          "lat": 30.85,
+          "lon": 35.4,
+          "label": "以东旷野",
+          "clearKm": 4
+        },
+        "cast": [
+          "joram_israel",
+          "jehoshaphat",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "王下 3:9"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 19,
+        "title": "以利沙弹琴时传耶和华的话",
+        "event": "以利沙对以色列王说去问你父母的先知，因看犹大王约沙法的情面才应允；弹琴的时候耶和华的灵降在他身上，吩咐在谷中挖沟，应许有水，并将摩押交在他们手中。",
+        "placeId": "ke_engedi",
+        "placeLabel": "以东旷野",
+        "placeRef": "王下 3:15",
+        "approx": true,
+        "placeNote": "同前，以东旷野设台口示意。",
+        "stage": {
+          "lat": 30.85,
+          "lon": 35.4,
+          "label": "以东旷野",
+          "clearKm": 4
+        },
+        "cast": [
+          "joram_israel",
+          "jehoshaphat",
+          "elisha"
+        ]
+      },
+      {
+        "from": 20,
+        "to": 27,
+        "title": "摩押被击败吉珥哈列设被围",
+        "event": "次日早晨水从以东而来遍地满了水，摩押人见日光照在水上红如血，以为三王自相击杀，去抢夺以色列营反被击败；以色列人追杀入摩押境内，只剩吉珥哈列设的石墙，摩押王率七百拿刀的兵冲不过去，三王离开回国。",
+        "placeId": "ke_engedi",
+        "placeLabel": "摩押",
+        "placeRef": "王下 3:25",
+        "approx": true,
+        "placeNote": "吉珥哈列设即今克拉克一带，在死海东南摩押地设台口示意，挂最近的隐基底（ke_engedi）。",
+        "stage": {
+          "lat": 31.18,
+          "lon": 35.7,
+          "label": "吉珥哈列设",
+          "clearKm": 4
+        },
+        "cast": [
+          "mesha"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "王下 3:25"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "寡妇的油倒满器皿",
+        "event": "先知门徒的妻哀求以利沙，债主要取她两个儿子作奴仆；她家中只有一瓶油，以利沙吩咐向邻舍借空器皿，回家关门倒油，倒满所有器皿，油才止住，让她卖油还债。",
+        "placeId": "ke_samaria",
+        "placeLabel": "以色列地",
+        "placeRef": "王下 4:1",
+        "approx": true,
+        "placeNote": "经文未记此事发生地点，不挂具体地标。",
+        "cast": [
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 4:4"
+          },
+          {
+            "kind": "stone_jar",
+            "ref": "王下 4:4"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 17,
+        "title": "书念妇人款待以利沙得子",
+        "event": "以利沙经过书念，大户妇人强留他吃饭，并在墙上盖小楼安放床榻、桌子、灯台；以利沙差基哈西叫她来，应许明年抱一个儿子，妇人果然生了儿子。",
+        "placeId": "ke_jezreel",
+        "placeLabel": "书念",
+        "placeRef": "王下 4:8",
+        "approx": true,
+        "placeNote": "书念确址在耶斯列平原北侧，挂最近的耶斯列（ke_jezreel）示意。",
+        "cast": [
+          "elisha",
+          "gehazi",
+          "shunammite_woman"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 4:10"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 24,
+        "title": "孩子在母亲膝上死去",
+        "event": "孩子长大后一日到父亲和收割的人那里喊头痛，被抱到母亲那里，坐在母亲膝上晌午就死了；母亲抱他上楼放在神人的床上，备驴要去见神人。",
+        "placeId": "ke_jezreel",
+        "placeLabel": "书念",
+        "placeRef": "王下 4:20",
+        "approx": true,
+        "placeNote": "同前，挂耶斯列（ke_jezreel）示意。",
+        "cast": [
+          "shunammite_woman"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 4:21"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "王下 4:24"
+          }
+        ]
+      },
+      {
+        "from": 25,
+        "to": 31,
+        "title": "妇人往迦密山见以利沙",
+        "event": "妇人往迦密山去见神人，神人远远看见她，差基哈西去问；妇人上山抱住神人的脚，以利沙吩咐基哈西拿杖去，妇人起誓不离开，以利沙就随她去了。",
+        "placeId": "ke_carmel",
+        "placeLabel": "迦密山",
+        "placeRef": "王下 4:25",
+        "cast": [
+          "elisha",
+          "gehazi",
+          "shunammite_woman"
+        ]
+      },
+      {
+        "from": 32,
+        "to": 37,
+        "title": "以利沙使孩子复活",
+        "event": "以利沙进屋看见孩子死了，放在自己的床上，关上门祷告耶和华，伏在孩子身上，孩子身体渐渐温和，打了七个喷嚏睁开眼睛；他叫妇人抱起儿子，妇人俯伏后抱儿子出去。",
+        "placeId": "ke_jezreel",
+        "placeLabel": "书念",
+        "placeRef": "王下 4:32",
+        "approx": true,
+        "placeNote": "同前，挂耶斯列（ke_jezreel）示意。",
+        "cast": [
+          "elisha",
+          "gehazi",
+          "shunammite_woman"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 4:32"
+          }
+        ]
+      },
+      {
+        "from": 38,
+        "to": 41,
+        "title": "以利沙治好锅中的汤",
+        "event": "以利沙来到吉甲，那地有饥荒，吩咐仆人将大锅放在火上给先知门徒熬汤；有人加了野瓜，众人喊锅中有致死的毒物，以利沙撒面在锅中，锅中就没有毒了。",
+        "placeId": "ke_samaria",
+        "placeLabel": "吉甲",
+        "placeRef": "王下 4:38",
+        "approx": true,
+        "placeNote": "此吉甲经文未明确位置，不挂具体地标。",
+        "cast": [
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 4:38"
+          }
+        ]
+      },
+      {
+        "from": 42,
+        "to": 44,
+        "title": "二十个大麦饼给一百人吃",
+        "event": "有人从巴力沙利沙带来初熟大麦饼二十个并新穗子送给神人，以利沙吩咐给众人吃，仆人说不够一百人吃，以利沙说耶和华说众人必吃了还剩下，果然如此。",
+        "placeId": "ke_samaria",
+        "placeLabel": "巴力沙利沙",
+        "placeRef": "王下 4:42",
+        "approx": true,
+        "placeNote": "巴力沙利沙与吉甲位置经文未载，不挂具体地标。",
+        "cast": [
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 4:43"
+          },
+          {
+            "kind": "wheat",
+            "ref": "王下 4:42"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "乃缦长大麻风带礼物往以色列",
+        "event": "亚兰王的元帅乃缦长了大麻风；掳来的以色列小女子服事乃缦的妻，说撒玛利亚的先知必能治好他；亚兰王写信，乃缦带银子、金子、衣裳去见以色列王。",
+        "placeId": "ke_samaria",
+        "placeLabel": "亚兰",
+        "placeRef": "王下 5:1",
+        "approx": true,
+        "placeNote": "事发在亚兰境内，该地标时代不符，不挂具体地标。",
+        "cast": [
+          "naaman"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 5:5"
+          }
+        ]
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "title": "以色列王撕裂衣服",
+        "event": "以色列王看了信就撕裂衣服，以为这人寻隙攻击他；以利沙听见，打发人去见王，说让那人到我这里来。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 5:7",
+        "cast": [
+          "joram_israel",
+          "elisha"
+        ]
+      },
+      {
+        "from": 9,
+        "to": 13,
+        "title": "乃缦站在以利沙门前发怒",
+        "event": "乃缦带着车马站在以利沙的门前，以利沙打发使者吩咐他在约旦河沐浴七回；乃缦发怒转身去了，仆人劝他照神人的话作。",
+        "placeId": "ke_samaria",
+        "placeLabel": "以利沙的家",
+        "placeRef": "王下 5:9",
+        "approx": true,
+        "placeNote": "以利沙之家的位置经文未载，挂撒玛利亚（ke_samaria）示意。",
+        "cast": [
+          "naaman",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 5:9"
+          },
+          {
+            "kind": "horse",
+            "ref": "王下 5:9"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 14,
+        "title": "乃缦在约旦河沐浴七回",
+        "event": "乃缦照着神人的话下到约旦河，沐浴七回，肉复原，他就洁净了。",
+        "placeId": "ke_samaria",
+        "placeLabel": "约旦河",
+        "placeRef": "王下 5:14",
+        "approx": true,
+        "placeNote": "经文只说约旦河，未记确切河段，在约旦河谷设露天台口示意，挂撒玛利亚（ke_samaria）。",
+        "stage": {
+          "lat": 32.2,
+          "lon": 35.56,
+          "label": "约旦河边",
+          "clearKm": 4
+        },
+        "cast": [
+          "naaman"
+        ]
+      },
+      {
+        "from": 15,
+        "to": 19,
+        "title": "乃缦认耶和华并求土",
+        "event": "乃缦带一切随从回到神人那里，承认除了以色列没有神，坚辞不受礼物的以利沙，乃缦求两骡子驮的土，以利沙说你可以平平安安的回去。",
+        "placeId": "ke_samaria",
+        "placeLabel": "以利沙的家",
+        "placeRef": "王下 5:15",
+        "approx": true,
+        "placeNote": "同前，挂撒玛利亚（ke_samaria）示意。",
+        "cast": [
+          "naaman",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 5:15"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 27,
+        "title": "基哈西贪财长大麻风",
+        "event": "基哈西追上乃缦，谎称有两个少年先知来，要一他连得银子、两套衣裳，乃缦给了两他连得，基哈西到山岗收进屋里；以利沙问他，宣告乃缦的大麻风必沾染他，他就长了大麻风。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 5:21",
+        "approx": true,
+        "placeNote": "山岗位置经文未载，挂撒玛利亚（ke_samaria）示意。",
+        "cast": [
+          "gehazi",
+          "naaman",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 5:24"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "以利沙使斧头漂上来",
+        "event": "先知门徒要往约旦河取木料建房，以利沙同去；一人砍树时斧头掉在水里，以利沙砍一根木头抛在水里，斧头就漂上来了。",
+        "placeId": "ke_samaria",
+        "placeLabel": "约旦河",
+        "placeRef": "王下 6:2",
+        "approx": true,
+        "placeNote": "经文只说约旦河，未记确切河段，在约旦河谷设露天台口示意，挂撒玛利亚（ke_samaria）。",
+        "stage": {
+          "lat": 32.15,
+          "lon": 35.55,
+          "label": "约旦河边",
+          "clearKm": 4
+        },
+        "cast": [
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "王下 6:4"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 13,
+        "title": "亚兰王屡次设计被先知识破",
+        "event": "亚兰王与以色列争战，商议在某处安营，神人打发人告诫以色列王避开，以色列王防备得免受害；亚兰王惊疑，臣仆说是以利沙将王卧房所说的告诉了以色列王，王要捉拿他，有人说他在多坍。",
+        "placeId": "ke_samaria",
+        "placeLabel": "亚兰王营中",
+        "placeRef": "王下 6:8",
+        "approx": true,
+        "placeNote": "亚兰王商议地点经文未载，不挂具体地标，借撒玛利亚（ke_samaria）示意。",
+        "cast": [
+          "benhadad_aram",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "王下 6:8"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 18,
+        "title": "亚兰大军围困多坍",
+        "event": "亚兰王打发车马和大军夜间到多坍围城；仆人清早起来看见，以利沙说不要惧怕并祷告，敌人下到以利沙那里时，以利沙祷告使他们的眼目昏迷。",
+        "placeId": "ke_samaria",
+        "placeLabel": "多坍",
+        "placeRef": "王下 6:13",
+        "approx": true,
+        "placeNote": "多坍在撒玛利亚北面平原，在多坍设露天台口示意，挂撒玛利亚（ke_samaria）。",
+        "stage": {
+          "lat": 32.41,
+          "lon": 35.24,
+          "label": "多坍",
+          "clearKm": 4
+        },
+        "cast": [
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "horse",
+            "ref": "王下 6:14"
+          },
+          {
+            "kind": "men",
+            "ref": "王下 6:14"
+          }
+        ]
+      },
+      {
+        "from": 19,
+        "to": 23,
+        "title": "以利沙领亚兰军到撒玛利亚",
+        "event": "以利沙对敌人说这不是那道，也不是那城，领他们到了撒玛利亚；进城后以利沙祷告开他们的眼目，他们看见自己在撒玛利亚城中。以色列王问可否击杀，以利沙吩咐设摆饮食打发他们回去。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 6:19",
+        "cast": [
+          "elisha",
+          "joram_israel"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 6:20"
+          }
+        ]
+      },
+      {
+        "from": 24,
+        "to": 33,
+        "title": "撒玛利亚被围饥荒",
+        "event": "此后亚兰王便哈达聚集全军围困撒玛利亚，有饥荒；以色列王在城上经过，一妇人向他呼救，王撕裂衣服，要斩以利沙的头；那时以利沙正坐在家中，长老与他同坐，使者来到，王也到了。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 6:24",
+        "cast": [
+          "benhadad_aram",
+          "joram_israel",
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "王下 6:24"
+          },
+          {
+            "kind": "house",
+            "ref": "王下 6:32"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "以利沙预言明日粮价",
+        "event": "以利沙说明日约到这时候，在撒玛利亚城门口细面、大麦必贱卖；搀扶王的军长说即便耶和华使天开了窗户也不能有这事，以利沙说他必亲眼看见，却不得吃。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 7:1",
+        "cast": [
+          "elisha"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "王下 7:1"
+          }
+        ]
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "title": "四个麻风人商议投降亚兰军",
+        "event": "城门口有四个长大麻风的人彼此商议，进城必死在饥荒里，坐着不动也是死，不如去投降亚兰人的军队。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚城门口",
+        "placeRef": "王下 7:3",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "王下 7:3"
+          }
+        ]
+      },
+      {
+        "from": 5,
+        "to": 8,
+        "title": "亚兰营盘空无一人",
+        "event": "黄昏时麻风人到了亚兰营边，不见一人，因主使亚兰军听见车马大军的声音，撇下帐棚、马、驴逃命；麻风人进帐棚吃喝，拿出金银衣服去收藏。",
+        "placeId": "ke_samaria",
+        "placeLabel": "亚兰营盘",
+        "placeRef": "王下 7:5",
+        "approx": true,
+        "placeNote": "亚兰营盘在撒玛利亚城外，经文未记确切位置，挂撒玛利亚（ke_samaria）示意。",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "王下 7:7"
+          },
+          {
+            "kind": "horse",
+            "ref": "王下 7:7"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "王下 7:7"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 11,
+        "title": "麻风人到城门报信",
+        "event": "麻风人彼此说今日是有好信息的日子，不该不作声，就去叫守城门的告诉他们亚兰营空无一人，守城门的又进去向王家报信。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚城门口",
+        "placeRef": "王下 7:10",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "王下 7:10"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 15,
+        "title": "王夜间疑心并遣人窥探",
+        "event": "王夜间起来对臣仆说亚兰人必是假装离营埋伏在田野；一个臣仆建议取城里剩下之马中的五匹马去窥探，王差人带两辆车和马追寻亚兰军，直到约旦河，满道上都是亚兰人丢弃的衣服器具，使者回来报告王。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 7:12",
+        "cast": [
+          "joram_israel"
+        ],
+        "scene": [
+          {
+            "kind": "horse",
+            "ref": "王下 7:14"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 20,
+        "title": "粮价如言应验军长被践踏",
+        "event": "众人出去掳掠亚兰人的营盘，细面、大麦照耶和华的话卖银一舍客勒；王派搀扶他的军长在城门口弹压，众人将他践踏，他就死了。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚城门口",
+        "placeRef": "王下 7:16",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "王下 7:17"
+          },
+          {
+            "kind": "tent",
+            "ref": "王下 7:16"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "妇人避饥荒往非利士地",
+        "event": "以利沙吩咐所救活儿子的妇人带全家往可住的地方去，因耶和华命饥荒降在这地七年；妇人照话带全家往非利士地住了七年。",
+        "placeId": "ke_samaria",
+        "placeLabel": "非利士地",
+        "placeRef": "王下 8:2",
+        "approx": true,
+        "placeNote": "妇人避居的非利士地经文未记具体地点，挂撒玛利亚（ke_samaria）为示意。",
+        "cast": [
+          "shunammite_woman"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 8:1"
+          }
+        ]
+      },
+      {
+        "from": 3,
+        "to": 6,
+        "title": "妇人哀告王归还房屋田地",
+        "event": "七年后妇人从非利士地回来哀告王；那时王正与基哈西谈以利沙行的大事，基哈西指着妇人和她的儿子作证，王派一个太监，吩咐凡属她的都还给她。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 8:3",
+        "approx": true,
+        "placeNote": "王宫所在经文未明写，依前后文挂撒玛利亚（ke_samaria）示意。",
+        "cast": [
+          "gehazi",
+          "shunammite_woman",
+          "joram_israel"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 8:3"
+          },
+          {
+            "kind": "men",
+            "ref": "王下 8:6"
+          }
+        ]
+      },
+      {
+        "from": 7,
+        "to": 15,
+        "title": "以利沙在大马士革预言哈薛作王",
+        "event": "以利沙来到大马士革，亚兰王便哈达患病，差哈薛带四十个骆驼驮的礼物去问；以利沙说病必能好但必要死，定睛看着哈薛哭，说他必苦害以色列人并作亚兰王；次日哈薛用被窝蒙住王的脸，王就死了，哈薛篡位。",
+        "placeId": "ke_samaria",
+        "placeLabel": "大马士革",
+        "placeRef": "王下 8:7",
+        "approx": true,
+        "placeNote": "大马士革地标时代不符，不挂该地标，借撒玛利亚（ke_samaria）示意。",
+        "cast": [
+          "elisha",
+          "benhadad_aram",
+          "hazael"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 8:7"
+          },
+          {
+            "kind": "camels",
+            "ref": "王下 8:9"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 24,
+        "title": "犹大王约兰行恶以东背叛",
+        "event": "约沙法的儿子约兰登基作犹大王，娶亚哈的女儿，行恶；耶和华因大卫的缘故不肯灭绝犹大。约兰年间以东背叛，约兰率战车往撒益，夜里攻打围困他的以东人，犹大兵逃跑；约兰与列祖同睡，葬在大卫城。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 8:16",
+        "cast": [
+          "jehoram_judah"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "ref": "王下 8:24"
+          }
+        ]
+      },
+      {
+        "from": 25,
+        "to": 27,
+        "title": "亚哈谢登基效法亚哈家",
+        "event": "约兰的儿子亚哈谢登基，二十二岁，在耶路撒冷作王一年，母亲是亚他利雅，是暗利的孙女；他效法亚哈家行恶，因他是亚哈家的女婿。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 8:25",
+        "cast": [
+          "ahaziah_judah",
+          "athaliah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 8:26"
+          }
+        ]
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "title": "约兰在拉末受伤回耶斯列",
+        "event": "亚哈谢与亚哈的儿子约兰同往基列的拉末与哈薛争战，亚兰人打伤约兰；约兰回到耶斯列医治，亚哈谢下去看望他。",
+        "placeId": "ke_jezreel",
+        "placeLabel": "耶斯列",
+        "placeRef": "王下 8:29",
+        "cast": [
+          "joram_israel",
+          "ahaziah_judah"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 8:29"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "少年先知在拉末膏耶户",
+        "event": "以利沙差一个先知门徒带膏油往基列的拉末，在众军长中叫出耶户进严密的屋子，将膏油倒在他头上，宣告他作以色列王并要击杀亚哈全家，说完开门逃跑；众军长把衣服铺在台阶上，吹角说耶户作王了。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "基列的拉末",
+        "placeRef": "王下 9:4",
+        "approx": true,
+        "placeNote": "基列的拉末确址未定，在约旦河东，挂最近的玛哈念（ke_mahanaim）示意。",
+        "cast": [
+          "jehu"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 9:6"
+          },
+          {
+            "kind": "shofar",
+            "ref": "王下 9:13"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 29,
+        "title": "耶户在耶斯列射杀约兰",
+        "event": "耶户背叛约兰，坐车往耶斯列；守望的人看见一群人来，约兰差两个骑马的去问平安，都被耶户叫在后头；约兰与亚哈谢各坐车出去，在拿伯的田那里遇见耶户，耶户开弓射中约兰脊背，把他抛在拿伯田间；亚哈谢逃跑，被击伤，逃到米吉多死了。",
+        "placeId": "ke_jezreel",
+        "placeLabel": "耶斯列",
+        "placeRef": "王下 9:17",
+        "cast": [
+          "jehu",
+          "joram_israel",
+          "ahaziah_judah"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "王下 9:17"
+          },
+          {
+            "kind": "horse",
+            "ref": "王下 9:16"
+          }
+        ]
+      },
+      {
+        "from": 30,
+        "to": 37,
+        "title": "耶洗别被扔下窗户",
+        "event": "耶户到耶斯列，耶洗别擦粉梳头从窗户观看，耶户叫两三个太监把她扔下来，她的血溅在墙上和马上，被践踏；耶户进去吃喝，吩咐埋葬她，只寻得头骨和脚并手掌。",
+        "placeId": "ke_jezreel",
+        "placeLabel": "耶斯列",
+        "placeRef": "王下 9:30",
+        "cast": [
+          "jehu",
+          "jezebel"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 9:30"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "耶户写信给撒玛利亚首领",
+        "event": "亚哈有七十个儿子在撒玛利亚，耶户写信给撒玛利亚的首领、长老和教养众子的人，叫他们立王争战；他们惧怕表示顺从，耶户又写信叫他们将王众子的首级带到耶斯列。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 10:1",
+        "cast": [
+          "jehu"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 10:1"
+          },
+          {
+            "kind": "men",
+            "ref": "王下 10:5"
+          }
+        ]
+      },
+      {
+        "from": 7,
+        "to": 11,
+        "title": "王众子被杀耶户在城门口说话",
+        "event": "信一到，他们把王的七十个儿子杀了送到耶斯列；耶户吩咐在城门口堆作两堆，次日对众民说我背叛主人杀了他，这些人却是谁杀的，又杀尽亚哈家在耶斯列所剩的人。",
+        "placeId": "ke_jezreel",
+        "placeLabel": "耶斯列",
+        "placeRef": "王下 10:8",
+        "cast": [
+          "jehu"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "王下 10:8"
+          },
+          {
+            "kind": "men",
+            "ref": "王下 10:9"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 17,
+        "title": "耶户在剪羊毛处杀亚哈谢弟兄",
+        "event": "耶户往撒玛利亚去，在牧人剪羊毛之处遇见犹大王亚哈谢的弟兄，活捉他们，杀在剪羊毛之处的坑边，共四十二人；又遇见利甲的儿子约拿达，拉他上车，同往撒玛利亚，杀尽亚哈家剩下的人。",
+        "placeId": "ke_samaria",
+        "placeLabel": "剪羊毛之处",
+        "placeRef": "王下 10:12",
+        "approx": true,
+        "placeNote": "剪羊毛之处在耶斯列到撒玛利亚的路上，确址未定，在两地之间设露天台口示意。",
+        "stage": {
+          "lat": 32.4,
+          "lon": 35.27,
+          "label": "剪羊毛之处",
+          "clearKm": 4
+        },
+        "cast": [
+          "jehu",
+          "jehonadab"
+        ],
+        "scene": [
+          {
+            "kind": "pit",
+            "ref": "王下 10:14"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 28,
+        "title": "耶户用诡计灭了巴力崇拜",
+        "event": "耶户招聚拜巴力的人说要给巴力献大祭，众人都来齐，进了巴力庙；耶户和约拿达进去献平安祭和燔祭，先安排八十人在庙外，献完后吩咐护卫兵和军长进去杀尽，又把柱像拿出来烧了，拆毁巴力庙作厕所。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚的巴力庙",
+        "placeRef": "王下 10:21",
+        "cast": [
+          "jehu",
+          "jehonadab"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 10:21"
+          },
+          {
+            "kind": "men",
+            "ref": "王下 10:21"
+          },
+          {
+            "kind": "pillar",
+            "ref": "王下 10:26"
+          },
+          {
+            "kind": "altar",
+            "ref": "王下 10:24"
+          }
+        ]
+      },
+      {
+        "from": 29,
+        "to": 36,
+        "title": "耶户的功过与逝世",
+        "event": "耶户不离开耶罗波安使以色列人陷在罪里的罪；耶和华使哈薛攻击以色列的境界；耶户死后葬在撒玛利亚，儿子约哈斯接续作王。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 10:35",
+        "cast": [
+          "jehu",
+          "jehoahaz_israel"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "ref": "王下 10:35"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "亚他利雅剿灭王室约阿施被藏",
+        "event": "亚他利雅见儿子亚哈谢死了，就起来剿灭王室；约示巴把约阿施和他的乳母藏在卧房里躲避，后来藏在耶和华的殿里六年，亚他利雅篡了国位。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 11:2",
+        "cast": [
+          "athaliah",
+          "jehosheba",
+          "joash_judah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 11:3"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 12,
+        "title": "耶何耶大立约并膏约阿施作王",
+        "event": "第七年，耶何耶大召百夫长进殿立约，将王子指给他们看，吩咐轮班守卫王宫、苏珥门、后门和殿里；祭司把殿里所藏大卫王的枪和盾牌交给百夫长，护卫兵站在坛和殿旁；祭司领王子出来，戴上冠冕，交给他律法书，膏他作王，众人拍掌说愿王万岁。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶和华的殿",
+        "placeRef": "王下 11:4",
+        "cast": [
+          "jehoiada",
+          "joash_judah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 11:4"
+          },
+          {
+            "kind": "altar",
+            "ref": "王下 11:11"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 16,
+        "title": "亚他利雅被赶出殿外杀死",
+        "event": "亚他利雅听见声音进入耶和华的殿，看见王站在柱旁，百夫长和吹号的人侍立，众民欢乐吹号，就撕裂衣服喊反了；耶何耶大吩咐将她赶出班外，她从马路到王宫，在那里被杀。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶和华的殿",
+        "placeRef": "王下 11:13",
+        "cast": [
+          "athaliah",
+          "jehoiada",
+          "joash_judah"
+        ],
+        "scene": [
+          {
+            "kind": "pillar",
+            "count": 2,
+            "ref": "王下 11:14"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 21,
+        "title": "立约拆巴力庙王坐王位",
+        "event": "耶何耶大使王和民与耶和华立约，国民拆毁巴力庙，打碎坛和像，又在坛前杀了巴力的祭司玛坦；耶何耶大率领百夫长、护卫兵和众民请王从殿下来，由护卫兵的门进入王宫，他就坐了王位，那时约阿施年方七岁。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "王宫",
+        "placeRef": "王下 11:19",
+        "cast": [
+          "jehoiada",
+          "joash_judah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 11:19"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "约阿施登基行正",
+        "event": "耶户第七年约阿施登基，在耶路撒冷作王四十年，在祭司耶何耶大教训他的时候行耶和华眼中看为正的事；邱坛还没有废去。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 12:1",
+        "cast": [
+          "joash_judah",
+          "jehoiada"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 12:2"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 16,
+        "title": "约阿施吩咐修殿并设柜收银",
+        "event": "约阿施吩咐祭司收银修理殿，二十三年仍未修；王召耶何耶大与众祭司，吩咐不要再收银子；耶何耶大取一个柜子，钻窟窿，放在坛旁，守门的祭司把银子投在里面，银子多了就数算包起，交给督工的转给木匠、工人、瓦匠、石匠，买木料和石头修殿。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶和华的殿",
+        "placeRef": "王下 12:9",
+        "cast": [
+          "joash_judah",
+          "jehoiada"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 12:4"
+          },
+          {
+            "kind": "altar",
+            "ref": "王下 12:9"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "title": "哈薛攻迦特约阿施送圣物",
+        "event": "亚兰王哈薛攻取迦特，定意上来攻耶路撒冷；约阿施将列祖和自己分别为圣的物，并耶和华殿与王宫府库里所有的金子都送给哈薛，哈薛就不上耶路撒冷来了。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 12:18",
+        "cast": [
+          "joash_judah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 12:18"
+          }
+        ]
+      },
+      {
+        "from": 19,
+        "to": 21,
+        "title": "约阿施被臣仆杀害",
+        "event": "约阿施的臣仆起来背叛，在下悉拉的米罗宫那里将他杀了，杀他的是示米押的儿子约撒甲和朔默的儿子约萨拔；众人将他葬在大卫城列祖的坟地里，儿子亚玛谢接续作王。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "米罗宫",
+        "placeRef": "王下 12:20",
+        "cast": [
+          "joash_judah",
+          "amaziah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 12:20"
+          },
+          {
+            "kind": "tomb",
+            "ref": "王下 12:21"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "约哈斯受亚兰欺压求救",
+        "event": "约哈斯在撒玛利亚作以色列王十七年，行恶不离耶罗波安的罪；耶和华将以色列人屡次交在亚兰王哈薛的手里，约哈斯恳求耶和华，耶和华赐给以色列人一位拯救者；亚兰王只给约哈斯留下五十马兵、十辆战车、一万步兵。约哈斯死后葬在撒玛利亚。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 13:1",
+        "cast": [
+          "jehoahaz_israel",
+          "hazael"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "王下 13:1"
+          },
+          {
+            "kind": "wagon",
+            "count": 10,
+            "ref": "王下 13:7"
+          },
+          {
+            "kind": "horse",
+            "ref": "王下 13:7"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 13,
+        "title": "约阿施继位耶罗波安接位",
+        "event": "约阿施在撒玛利亚作以色列王十六年，行恶不离耶罗波安的罪；约阿施与列祖同睡，耶罗波安坐了他的位，约阿施葬在撒玛利亚。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 13:10",
+        "cast": [
+          "jehoash_israel",
+          "jeroboam_ii"
+        ]
+      },
+      {
+        "from": 14,
+        "to": 19,
+        "title": "以利沙病中教约阿施射箭",
+        "event": "以利沙得了必死的病，以色列王约阿施下来看他，伏在他脸上哭泣；以利沙命王取弓箭，按手在王的手上，开朝东的窗户射箭，说这是耶和华的得胜箭；又命王取箭打地，王打了三次便止住，神人向他发怒。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 13:14",
+        "cast": [
+          "elisha",
+          "jehoash_israel"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "王下 13:17"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文未记以利沙病榻所在（王下 13:14），就近挂靠撒玛利亚示意。"
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "title": "死人触以利沙骸骨复活",
+        "event": "以利沙死了，人将他葬埋。到了新年，有一群摩押人犯境；有人正葬死人，忽然看见一群人，就把死人抛在以利沙的坟墓里，一碰着以利沙的骸骨，死人就复活，站起来了。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 13:20",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "tomb",
+            "ref": "王下 13:21"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文未记以利沙坟墓所在（王下 13:20-21），就近挂靠撒玛利亚示意。"
+      },
+      {
+        "from": 22,
+        "to": 25,
+        "title": "约阿施三败便哈达",
+        "event": "约哈斯年间亚兰王哈薛屡次欺压以色列人；耶和华因与亚伯拉罕、以撒、雅各所立的约仍施恩给以色列人。哈薛死了，他儿子便哈达接续作王；约阿施三次打败便哈达，收回了以色列的城邑。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 13:22",
+        "cast": [
+          "hazael",
+          "benhadad_aram",
+          "jehoash_israel"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "王下 13:25"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文未记约阿施三次打败便哈达的战场（王下 13:25），就近挂靠撒玛利亚示意。"
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "亚玛谢作王杀弑君臣仆",
+        "event": "亚玛谢二十五岁登基，在耶路撒冷作王二十九年，行耶和华眼中看为正的事，只是邱坛还没有废去；国一坚定，就把杀他父王的臣仆杀了，却没有治死杀王之人的儿子，是照摩西律法书上所吩咐的。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 14:2",
+        "cast": [
+          "amaziah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 14:2"
+          }
+        ]
+      },
+      {
+        "from": 7,
+        "to": 7,
+        "title": "亚玛谢盐谷败以东",
+        "event": "亚玛谢在盐谷杀了以东人一万，又攻取了西拉，改名叫约帖。",
+        "placeId": null,
+        "placeLabel": "盐谷",
+        "placeRef": "王下 14:7",
+        "cast": [
+          "amaziah"
+        ],
+        "approx": true,
+        "placeNote": "经文记亚玛谢在盐谷击杀以东人（王下 14:7），盐谷在死海以南一带，于犹大南境干地设露天台口示意。",
+        "stage": {
+          "lat": 31.12,
+          "lon": 35.2,
+          "label": "盐谷",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 8,
+        "to": 12,
+        "title": "亚玛谢约阿施战于伯示麦",
+        "event": "亚玛谢差遣使者去见以色列王约阿施，说：「你来，我们二人相见于战场。」约阿施差遣使者回话，劝亚玛谢在家里安居；亚玛谢不肯听，约阿施上来，在犹大的伯示麦与亚玛谢相见于战场，犹大人败在以色列人面前，各自逃回家里去了。",
+        "placeId": "sam_bethshemesh",
+        "placeLabel": "犹大的伯示麦",
+        "placeRef": "王下 14:11",
+        "cast": [
+          "amaziah",
+          "jehoash_israel"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 14:11"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "title": "约阿施拆耶路撒冷城墙",
+        "event": "以色列王约阿施在伯示麦擒住犹大王亚玛谢，来到耶路撒冷，拆毁耶路撒冷的城墙，从以法莲门直到角门共四百肘；又将耶和华殿里与王宫府库里所有的金银和器皿都拿了去，并带人去为质，就回撒玛利亚去了。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 14:13",
+        "cast": [
+          "amaziah",
+          "jehoash_israel"
+        ],
+        "scene": [
+          {
+            "kind": "ruins",
+            "ref": "王下 14:13"
+          },
+          {
+            "kind": "temple",
+            "ref": "王下 14:14"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 19,
+        "title": "亚玛谢逃拉吉被杀",
+        "event": "约阿施与列祖同睡，葬在撒玛利亚以色列诸王的坟地里，他儿子耶罗波安接续作王。约阿施死后亚玛谢又活了十五年；耶路撒冷有人背叛亚玛谢，他就逃到拉吉，叛党却打发人到拉吉将他杀了。",
+        "placeId": "ke_lachish",
+        "placeLabel": "拉吉",
+        "placeRef": "王下 14:19",
+        "cast": [
+          "amaziah"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "王下 14:19"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 22,
+        "title": "亚撒利雅接位修以拉他",
+        "event": "人就用马将亚玛谢的尸首驮到耶路撒冷，葬在大卫城他列祖的坟地里；犹大众民立亚玛谢的儿子亚撒利雅接续他父作王，那时他年十六岁；亚玛谢与列祖同睡之后，亚撒利雅收回以拉他，仍归犹大，又重新修理。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 14:20",
+        "cast": [
+          "azariah_uzziah"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "ref": "王下 14:20"
+          },
+          {
+            "kind": "horse",
+            "ref": "王下 14:20"
+          }
+        ]
+      },
+      {
+        "from": 23,
+        "to": 29,
+        "title": "耶罗波安二世收回疆界",
+        "event": "犹大王亚玛谢十五年，约阿施的儿子耶罗波安在撒玛利亚登基，作王四十一年，行恶不离耶罗波安的罪；他收回以色列边界之地，是耶和华借先知约拿所说的；耶和华借他拯救以色列人，不涂抹以色列的名。耶罗波安与列祖同睡，他儿子撒迦利雅接续作王。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 14:23",
+        "cast": [
+          "jeroboam_ii"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 14:23"
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "亚撒利雅长麻疯约坦理政",
+        "event": "亚撒利雅十六岁登基，在耶路撒冷作王五十二年，行耶和华眼中看为正的事，只是邱坛还没有废去；耶和华降灾与王，使他长大麻疯直到死日，他就住在别的宫里，他的儿子约坦管理家事，治理国民。亚撒利雅葬在大卫城他列祖的坟地里。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 15:1",
+        "cast": [
+          "azariah_uzziah",
+          "jotham"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 15:5"
+          },
+          {
+            "kind": "tomb",
+            "ref": "王下 15:7"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 12,
+        "title": "撒迦利雅被沙龙击杀",
+        "event": "耶罗波安的儿子撒迦利雅在撒玛利亚作以色列王六个月，行恶不离耶罗波安的罪；雅比的儿子沙龙背叛他，在百姓面前击杀他，篡了他的位。这应验了耶和华对耶户所说，他的子孙必坐以色列的国位直到四代。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 15:8",
+        "cast": [
+          "zechariah_israel",
+          "shallum"
+        ]
+      },
+      {
+        "from": 13,
+        "to": 22,
+        "title": "米拿现篡位送银给亚述",
+        "event": "沙龙在撒玛利亚作王一个月，迦底的儿子米拿现从得撒上撒玛利亚，杀了沙龙，篡了他的位；米拿现作以色列王十年，行恶；亚述王普勒来攻击以色列国，米拿现给他一千他连得银子；他向以色列一切大富户索要银子，各出五十舍客勒，就给了亚述王，于是亚述王回去。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 15:14",
+        "cast": [
+          "shallum",
+          "menahem"
+        ]
+      },
+      {
+        "from": 23,
+        "to": 28,
+        "title": "比加杀比加辖篡位",
+        "event": "米拿现的儿子比加辖在撒玛利亚作以色列王二年，行恶；他的将军、利玛利的儿子比加背叛他，在撒玛利亚王宫里的卫所杀了他，有亚珥歌伯、亚利耶并基列的五十人帮助比加；比加篡了他的位，作王二十年。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 15:25",
+        "cast": [
+          "pekahiah",
+          "pekah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 15:25"
+          }
+        ]
+      },
+      {
+        "from": 29,
+        "to": 29,
+        "title": "提革拉毗尼色夺北方地",
+        "event": "以色列王比加年间，亚述王提革拉毗尼色来夺了以云、亚伯伯玛迦、亚挪、基低斯、夏琐、基列、加利利和拿弗他利全地，将这些地方的居民都掳到亚述去了。",
+        "placeId": "ke_dan",
+        "placeLabel": "以云、基低斯与加利利一带",
+        "placeRef": "王下 15:29",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "王下 15:29"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文所记以云、亚伯伯玛迦、基低斯、加利利等在以色列北境（王下 15:29），地标库未逐一单列，就近挂靠北境但城（ke_dan）示意。",
+        "stage": {
+          "lat": 33.2,
+          "lon": 35.58,
+          "label": "以色列北境",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "title": "何细亚击杀比加篡位",
+        "event": "乌西雅的儿子约坦二十年，以拉的儿子何细亚背叛利玛利的儿子比加，击杀他，篡了他的位。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 15:30",
+        "cast": [
+          "hoshea",
+          "pekah"
+        ]
+      },
+      {
+        "from": 32,
+        "to": 38,
+        "title": "约坦作王亚兰以色列来攻",
+        "event": "利玛利的儿子比加第二年，约坦登基，年二十五岁，在耶路撒冷作王十六年，行耶和华眼中看为正的事，邱坛还没有废去；约坦建立耶和华殿的上门。在那些日子，耶和华才使亚兰王利汛和比加去攻击犹大。约坦与列祖同睡，葬在大卫城，他儿子亚哈斯接续作王。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 15:32",
+        "cast": [
+          "jotham",
+          "rezin",
+          "pekah",
+          "ahaz"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 15:35"
+          },
+          {
+            "kind": "tomb",
+            "ref": "王下 15:38"
+          }
+        ]
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "亚哈斯作王行恶",
+        "event": "犹大王亚哈斯二十岁登基，在耶路撒冷作王十六年，不像他祖大卫行耶和华眼中看为正的事，却效法以色列诸王所行的，并在邱坛上、山岗上、各青翠树下献祭烧香。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 16:2",
+        "cast": [
+          "ahaz"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "王下 16:4"
+          }
+        ]
+      },
+      {
+        "from": 5,
+        "to": 8,
+        "title": "亚兰以色列围城亚哈斯求亚述",
+        "event": "亚兰王利汛和以色列王比加上来攻打耶路撒冷，围困亚哈斯，却不能胜他；亚哈斯差遣使者去见亚述王提革拉毗尼色，求他来救，并将耶和华殿里和王宫府库里所有的金银都送给亚述王为礼物。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 16:5",
+        "cast": [
+          "ahaz",
+          "rezin",
+          "pekah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 16:8"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "title": "亚哈斯在大马色见坛",
+        "event": "亚述王应允了亚哈斯，就上去攻打大马色，将城攻取，杀了利汛，把居民掳到吉珥。亚哈斯王上大马色迎接亚述王提革拉毗尼色，在大马色看见一座坛，就照坛的规模样式画了图样，送到祭司乌利亚那里。",
+        "placeId": "ke_dan",
+        "placeLabel": "大马色",
+        "placeRef": "王下 16:10",
+        "cast": [
+          "ahaz"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "王下 16:10"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文在大马色（王下 16:9-10）；大马色（gen_damascus）属创世记时代地标，同时代以北境但城（ke_dan）就近挂靠，台口设于大马色一带干地示意。",
+        "stage": {
+          "lat": 33.51,
+          "lon": 36.29,
+          "label": "大马色",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 11,
+        "to": 18,
+        "title": "乌利亚建新坛亚哈斯献祭",
+        "event": "祭司乌利亚照着亚哈斯王从大马色送来的图样，在王回来之先建筑了一座坛；王回来看见坛，就近前来在坛上献祭，烧燔祭、素祭、浇奠祭，又将耶和华面前的铜坛搬到新坛的北边；王吩咐乌利亚把早晚的燔祭等都烧在大坛上，只是铜坛他要用以求问耶和华。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 16:11",
+        "cast": [
+          "ahaz",
+          "urijah_priest"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 16:11"
+          },
+          {
+            "kind": "altar",
+            "ref": "王下 16:11"
+          }
+        ]
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "title": "亚哈斯葬大卫城希西家接位",
+        "event": "亚哈斯与列祖同睡，葬在大卫城他列祖的坟地里，他儿子希西家接续他作王。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 16:20",
+        "cast": [
+          "hezekiah"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "ref": "王下 16:20"
+          }
+        ]
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "何细亚被囚撒玛利亚陷落",
+        "event": "何细亚在撒玛利亚作以色列王九年，行耶和华眼中看为恶的事；亚述王撒缦以色上来攻击，何细亚就服事他，给他进贡；后来何细亚背叛，差人去见埃及王梭，不照往年与亚述王进贡，亚述王就把他锁禁，囚在监里。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 17:1",
+        "cast": [
+          "hoshea"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "王下 17:5"
+          }
+        ]
+      },
+      {
+        "from": 7,
+        "to": 23,
+        "title": "以色列亡国缘由",
+        "event": "这是因以色列人得罪领他们出埃及的耶和华他们的神，随从外邦人的风俗；他们在他们所有的城邑建筑邱坛，在各高冈上、各青翠树下立柱像和木偶；耶和华借众先知、先见劝戒他们，他们却不听从，为自己铸了两个牛犊的像；所以耶和华从自己面前赶出他们，以色列人从本地被掳到亚述。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 17:9",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "王下 17:9"
+          }
+        ]
+      },
+      {
+        "from": 24,
+        "to": 41,
+        "title": "外邦人迁入撒玛利亚狮子咬人",
+        "event": "亚述王从巴比伦、古他、亚瓦、哈马和西法瓦音迁移人来，安置在撒玛利亚的城邑，代替以色列人；他们才住那里的时候不敬畏耶和华，耶和华叫狮子进入他们中间咬死些人；亚述王吩咐叫所掳来的祭司回去一个，使他住在伯特利，指教他们怎样敬畏耶和华。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 17:24",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "lion",
+            "ref": "王下 17:25"
+          },
+          {
+            "kind": "altar",
+            "ref": "王下 17:29"
+          }
+        ]
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "希西家废邱坛打碎铜蛇",
+        "event": "希西家二十五岁登基，在耶路撒冷作王二十九年，行耶和华眼中看为正的事，废去邱坛，毁坏柱像，砍下木偶，打碎摩西所造的铜蛇，因为到那时以色列人仍向铜蛇烧香；他倚靠耶和华，背叛不肯事奉亚述王。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 18:1",
+        "cast": [
+          "hezekiah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 18:1"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 12,
+        "title": "撒玛利亚被亚述攻取",
+        "event": "希西家王第四年，亚述王撒缦以色上来围困撒玛利亚，过了三年就攻取了城；亚述王将以色列人掳到亚述，安置在哈腊与歌散的哈博河边，并玛代人的城邑，都因他们不听从耶和华他们神的话，违背他的约。",
+        "placeId": "ke_samaria",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "王下 18:9",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "王下 18:10"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "title": "西拿基立攻城希西家认罪",
+        "event": "希西家王十四年，亚述王西拿基立上来攻击犹大的一切坚固城，将城攻取；犹大王希西家差人往拉吉去见亚述王，说：「我有罪了，求你离开我；凡你罚我的，我必承当。」于是亚述王罚犹大王希西家银子三百他连得、金子三十他连得。",
+        "placeId": "ke_lachish",
+        "placeLabel": "拉吉",
+        "placeRef": "王下 18:14",
+        "cast": [
+          "sennacherib"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "王下 18:13"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "title": "希西家交出殿中银金",
+        "event": "希西家就把耶和华殿里和王宫府库里所有的银子都给了亚述王；那时希西家将耶和华殿门上的金子和他自己包在柱上的金子都刮下来，给了亚述王。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 18:15",
+        "cast": [
+          "hezekiah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 18:15"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 37,
+        "title": "拉伯沙基在上池喊话",
+        "event": "亚述王从拉吉差遣他珥探、拉伯撒利和拉伯沙基率领大军往耶路撒冷，站在上池的水沟旁；家宰以利亚敬、书记舍伯那和史官约亚出来见他们；拉伯沙基先对他们说话，又站着用犹大言语对城上百姓大声喊着说话，百姓静默不言。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 18:17",
+        "cast": [
+          "rabshakeh",
+          "eliakim",
+          "hezekiah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 18:17"
+          }
+        ]
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "希西家披麻布求问以赛亚",
+        "event": "希西家王听见就撕裂衣服，披上麻布，进了耶和华的殿；使家宰以利亚敬、书记舍伯那和祭司中的长老都披上麻布，去见亚摩斯的儿子先知以赛亚；以赛亚对他们说，不要惧怕亚述王仆人亵渎的话。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 19:1",
+        "cast": [
+          "hezekiah",
+          "eliakim",
+          "isaiah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 19:1"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 13,
+        "title": "亚述王在立拿再差使者",
+        "event": "拉伯沙基回去，正遇见亚述王攻打立拿，原来他早听见亚述王拔营离开拉吉；亚述王听见人论古实王特哈加说他出来要与他争战，就又打发使者去见希西家，说：不要听你所倚靠的神欺哄你，说耶路撒冷必不交在亚述王的手中。",
+        "placeId": "ke_lachish",
+        "placeLabel": "立拿",
+        "placeRef": "王下 19:8",
+        "cast": [
+          "rabshakeh",
+          "sennacherib"
+        ],
+        "approx": true,
+        "placeNote": "经文记亚述王在立拿（王下 19:8），立拿在拉吉附近，地标库未单列，就近挂靠拉吉（ke_lachish）示意。"
+      },
+      {
+        "from": 14,
+        "to": 19,
+        "title": "希西家在殿中展开书信祷告",
+        "event": "希西家从使者手里接过书信来，看完了，就上耶和华的殿，将书信在耶和华面前展开，向耶和华祷告。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 19:14",
+        "cast": [
+          "hezekiah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 19:14"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 34,
+        "title": "以赛亚传耶和华论亚述王的话",
+        "event": "亚摩斯的儿子以赛亚打发人去见希西家，转述耶和华听见他的祷告，论亚述王西拿基立说的话，又说他必不得来到这城，耶和华必保护拯救这城。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 19:20",
+        "quiet": true,
+        "cast": [
+          "isaiah",
+          "hezekiah"
+        ]
+      },
+      {
+        "from": 35,
+        "to": 35,
+        "title": "亚述营中十八万五千人倒毙",
+        "event": "当夜，耶和华的使者出去，在亚述营中杀了十八万五千人。清早有人起来，一看，都是死尸了。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 19:35",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "王下 19:35"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记亚述营在耶路撒冷城外（王下 19:35），于城北干地设露天台口示意；十八万五千人用小群示意。",
+        "stage": {
+          "lat": 31.82,
+          "lon": 35.25,
+          "label": "亚述营",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "title": "西拿基立回尼尼微被杀",
+        "event": "亚述王西拿基立就拔营回去，住在尼尼微；一日在他的神尼斯洛庙里叩拜，他儿子亚得米勒和沙利色用刀杀了他，就逃到亚拉腊地，他儿子以撒哈顿接续他作王。",
+        "placeId": "ke_nineveh",
+        "placeLabel": "尼尼微",
+        "placeRef": "王下 19:36",
+        "cast": [
+          "sennacherib"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 19:37"
+          }
+        ]
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "希西家病重蒙医治",
+        "event": "那时希西家病得要死，先知以赛亚去见他，说他必死不能活；希西家转脸朝墙，祷告耶和华，痛哭。以赛亚出来，还没有到中院，耶和华的话就临到他；他回去告诉希西家，耶和华必医治他，加增他十五年的寿数。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 20:1",
+        "cast": [
+          "hezekiah",
+          "isaiah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 20:4"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 19,
+        "title": "巴比伦使者来访",
+        "event": "巴比伦王巴拉但的儿子比罗达巴拉但听见希西家病而痊愈，就送书信和礼物给他；希西家听从使者的话，把宝库的金子、银子、香料、贵重的膏油，和武库的一切军器，并所有的财宝都给他们看。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 20:12",
+        "cast": [
+          "hezekiah",
+          "isaiah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 20:13"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "title": "希西家引水入城玛拿西接位",
+        "event": "希西家其余的事和他的勇力，他怎样挖池、挖沟、引水入城，都写在犹大列王记上；希西家与列祖同睡，他儿子玛拿西接续他作王。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 20:20",
+        "cast": [
+          "hezekiah",
+          "manasseh_judah"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "王下 20:20"
+          }
+        ]
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "玛拿西重建邱坛筑坛",
+        "event": "玛拿西十二岁登基，在耶路撒冷作王五十五年，行耶和华眼中看为恶的事；重新建筑他父希西家所毁坏的邱坛，又为巴力筑坛，在耶和华殿宇中筑坛，又在殿的两院中为天上的万象筑坛，并在殿内立雕刻的亚舍拉像；玛拿西引诱他们行恶，比耶和华在以色列人面前所灭的列国更甚。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 21:1",
+        "cast": [
+          "manasseh_judah"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "王下 21:3"
+          },
+          {
+            "kind": "temple",
+            "ref": "王下 21:4"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 18,
+        "title": "先知宣告降祸玛拿西葬园",
+        "event": "耶和华借他仆人众先知说，因犹大王玛拿西行这些可憎的恶事，必降祸与耶路撒冷和犹大；玛拿西行恶，使犹大人陷在罪里，又流许多无辜人的血，充满了耶路撒冷；玛拿西与列祖同睡，葬在自己宫院乌撒的园内，他儿子亚们接续他作王。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 21:10",
+        "cast": [
+          "manasseh_judah"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "ref": "王下 21:18"
+          }
+        ]
+      },
+      {
+        "from": 19,
+        "to": 26,
+        "title": "亚们被杀约西亚继位",
+        "event": "亚们二十二岁登基，在耶路撒冷作王二年，行耶和华眼中看为恶的事；亚们王的臣仆背叛他，在宫里杀了他；国民杀了那些背叛亚们王的人，立他儿子约西亚接续他作王；亚们葬在乌撒的园内自己的坟墓里。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 21:19",
+        "cast": [
+          "amon",
+          "josiah"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 21:23"
+          },
+          {
+            "kind": "tomb",
+            "ref": "王下 21:26"
+          }
+        ]
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "耶和华殿修理中得律法书",
+        "event": "约西亚八岁登基，在耶路撒冷作王三十一年，行耶和华眼中看为正的事；王十八年差遣书记沙番上耶和华殿去，吩咐大祭司希勒家将奉到耶和华殿的银子数算，交给殿里办事的人，转交木匠、工人、瓦匠，又买木料和凿成的石头修理殿宇。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 22:3",
+        "cast": [
+          "josiah",
+          "shaphan",
+          "hilkiah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 22:3"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 20,
+        "title": "约西亚差人问户勒大",
+        "event": "王听见律法书上的话，便撕裂衣服，吩咐祭司希勒家、亚希甘、亚革波、书记沙番和王的臣仆亚撒雅，以这书上的话为他、为民、为犹大众人求问耶和华；于是希勒家和亚希甘、亚革波、沙番、亚撒雅都去见女先知户勒大，户勒大住在耶路撒冷第二区。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 22:14",
+        "cast": [
+          "josiah",
+          "hilkiah",
+          "shaphan",
+          "huldah"
+        ]
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "约西亚在殿中立约",
+        "event": "王差遣人招聚犹大和耶路撒冷的众长老来；王和犹大众人与耶路撒冷的居民，并祭司、先知和所有的百姓，无论大小，都一同上到耶和华的殿；王把耶和华殿里所得的约书念给他们听，站在柱旁，在耶和华面前立约，众民都服从这约。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 23:2",
+        "cast": [
+          "josiah"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 23:2"
+          },
+          {
+            "kind": "pillar",
+            "ref": "王下 23:3"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 14,
+        "title": "约西亚洁净耶路撒冷与犹大",
+        "event": "王吩咐大祭司希勒家和副祭司并把门的，将为巴力、亚舍拉并天上万象所造的器皿，都从耶和华殿里搬出来，在耶路撒冷外汲沦溪旁的田间烧了。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 23:4",
+        "cast": [
+          "josiah",
+          "hilkiah"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "王下 23:12"
+          },
+          {
+            "kind": "horse",
+            "ref": "王下 23:11"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 20,
+        "title": "约西亚拆毁伯特利坛",
+        "event": "约西亚将伯特利的坛，就是尼八的儿子耶罗波安所筑的那坛，拆毁焚烧，打碎成灰；他回头看见山上的坟墓，就打发人将坟墓里的骸骨取出来烧在坛上，污秽了坛；又问所看见的是什么碑，那城里的人回答说是神人的墓碑，约西亚说：「由他吧！不要挪移他的骸骨。」",
+        "placeId": "ke_gibeah",
+        "placeLabel": "伯特利",
+        "placeRef": "王下 23:15",
+        "cast": [
+          "josiah"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "王下 23:15"
+          },
+          {
+            "kind": "tomb",
+            "ref": "王下 23:16"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文在伯特利（王下 23:15-18）；伯特利（gen_bethel）属创世记时代地标，同时代以基比亚（ke_gibeah）就近挂靠，台口设于伯特利一带干地示意。",
+        "stage": {
+          "lat": 31.935,
+          "lon": 35.225,
+          "label": "伯特利",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 21,
+        "to": 28,
+        "title": "约西亚命守逾越节",
+        "event": "王吩咐众民说：「你们当照这约书上所写的，向耶和华你们的神守逾越节。」自从士师治理以色列人和以色列王、犹大王的时候直到如今，实在没有守过这样的逾越节。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 23:21",
+        "cast": [
+          "josiah"
+        ]
+      },
+      {
+        "from": 29,
+        "to": 29,
+        "title": "约西亚抵挡尼哥战死",
+        "event": "约西亚年间，埃及王法老尼哥上到伯拉河攻击亚述王；约西亚王去抵挡他，埃及王遇见约西亚在米吉多，就杀了他。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "米吉多",
+        "placeRef": "王下 23:29",
+        "cast": [
+          "josiah",
+          "pharaoh_neco"
+        ]
+      },
+      {
+        "from": 30,
+        "to": 32,
+        "title": "约哈斯被国民膏为王",
+        "event": "约西亚的臣仆用车将他的尸首从米吉多送到耶路撒冷，葬在他自己的坟墓里；国民膏约西亚的儿子约哈斯接续他父亲作王，约哈斯二十三岁登基，作王三个月，行耶和华眼中看为恶的事。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 23:30",
+        "cast": [
+          "jehoahaz_judah"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "ref": "王下 23:30"
+          },
+          {
+            "kind": "wagon",
+            "ref": "王下 23:30"
+          }
+        ]
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "title": "尼哥锁禁约哈斯立约雅敬",
+        "event": "法老尼哥将约哈斯锁禁在哈马地的利比拉，不许他在耶路撒冷作王，又罚犹大国银子一百他连得、金子一他连得；法老尼哥立约西亚的儿子以利亚敬接续他父亲作王，给他改名叫约雅敬，却将约哈斯带到埃及，他就死在那里。",
+        "placeId": "ke_riblah",
+        "placeLabel": "利比拉",
+        "placeRef": "王下 23:33",
+        "cast": [
+          "pharaoh_neco",
+          "jehoahaz_judah",
+          "jehoiakim"
+        ]
+      },
+      {
+        "from": 35,
+        "to": 37,
+        "title": "约雅敬征银给法老",
+        "event": "约雅敬将金银给法老，遵着法老的命向国民征取金银，按着各人的力量派定，索要金银，好给法老尼哥；约雅敬二十五岁登基，在耶路撒冷作王十一年，行耶和华眼中看为恶的事。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 23:35",
+        "cast": [
+          "jehoiakim"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 23:36"
+          }
+        ]
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "尼布甲尼撒上来约雅敬背叛",
+        "event": "约雅敬年间，巴比伦王尼布甲尼撒上到犹大，约雅敬服事他三年，然后背叛他；耶和华使迦勒底军、亚兰军、摩押军和亚扪人的军来攻击约雅敬，毁灭犹大。约雅敬与列祖同睡，他儿子约雅斤接续他作王。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 24:1",
+        "cast": [
+          "jehoiakim",
+          "nebuchadnezzar",
+          "jehoiachin"
+        ]
+      },
+      {
+        "from": 8,
+        "to": 16,
+        "title": "约雅斤出城投降被掳",
+        "event": "约雅斤十八岁登基，在耶路撒冷作王三个月；巴比伦王尼布甲尼撒的军兵上到耶路撒冷围困城，尼布甲尼撒也亲自来了；犹大王约雅斤和他母亲、臣仆、首领、太监一同出城投降，巴比伦王便拿住他。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 24:10",
+        "cast": [
+          "jehoiachin",
+          "nebuchadnezzar"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "ref": "王下 24:13"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 20,
+        "title": "巴比伦王立西底家",
+        "event": "巴比伦王立约雅斤的叔叔玛探雅代替他作王，给玛探雅改名叫西底家；西底家二十一岁登基，在耶路撒冷作王十一年，行耶和华眼中看为恶的事；耶和华的怒气在耶路撒冷和犹大发作，以致将人民从自己面前赶出。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 24:17",
+        "cast": [
+          "zedekiah",
+          "nebuchadnezzar"
+        ],
+        "scene": [
+          {
+            "kind": "palace",
+            "ref": "王下 24:18"
+          }
+        ]
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "巴比伦王围耶路撒冷至城破",
+        "event": "西底家背叛，尼布甲尼撒率全军来攻，对城安营四围筑垒；城被围困至西底家十一年四月初九日，城里大饥荒，城被攻破，兵丁夜间从王园两城中间的门逃跑，王向亚拉巴逃走。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 25:1",
+        "cast": [
+          "zedekiah",
+          "nebuchadnezzar"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 25:1"
+          }
+        ]
+      },
+      {
+        "from": 5,
+        "to": 7,
+        "title": "西底家被追上押至利比拉受审",
+        "event": "迦勒底军队在耶利哥平原追上王，他的全军离开他四散；迦勒底人拿住他，带到利比拉巴比伦王那里审判，在他眼前杀了他的众子，剜了他的眼睛，用铜链锁着带往巴比伦。",
+        "placeId": "ke_riblah",
+        "placeLabel": "利比拉",
+        "placeRef": "王下 25:6",
+        "cast": [
+          "zedekiah",
+          "nebuchadnezzar"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 25:6"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 17,
+        "title": "尼布撒拉旦焚殿拆墙掳民碎铜",
+        "event": "五月初七日护卫长尼布撒拉旦来到耶路撒冷，用火焚烧耶和华的殿、王宫和大户房屋，迦勒底全军拆毁四围城墙；他掳去城里所剩的百姓，只留最穷的修理葡萄园、耕种田地；耶和华殿的铜柱、盆座和铜海被打碎，铜器都运往巴比伦。",
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "王下 25:9",
+        "cast": [
+          "nebuzaradan"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "王下 25:9"
+          },
+          {
+            "kind": "palace",
+            "ref": "王下 25:9"
+          },
+          {
+            "kind": "men",
+            "ref": "王下 25:11"
+          },
+          {
+            "kind": "vineyard",
+            "ref": "王下 25:12"
+          },
+          {
+            "kind": "pillar",
+            "count": 2,
+            "ref": "王下 25:13"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 21,
+        "title": "祭司与官员在利比拉被击杀",
+        "event": "护卫长拿住大祭司西莱雅、副祭司西番亚和三个把门的，又拿住管理兵丁的官、常见王面的五个人、检点国民军长的书记及国民六十人，带到利比拉巴比伦王那里，被击杀在哈马地的利比拉。",
+        "placeId": "ke_riblah",
+        "placeLabel": "利比拉",
+        "placeRef": "王下 25:20",
+        "cast": [
+          "nebuzaradan",
+          "nebuchadnezzar",
+          "seraiah_priest",
+          "zephaniah_priest"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 25:19"
+          }
+        ]
+      },
+      {
+        "from": 22,
+        "to": 26,
+        "title": "基大利被杀众民往埃及",
+        "event": "巴比伦王立基大利作犹大剩民的省长；众军长到米斯巴见他，基大利起誓叫他们不必惧怕迦勒底臣仆；七月宗室以实玛利带十个人杀了基大利与同在的犹大人和迦勒底人，众民连军长因惧怕迦勒底人都往埃及去了。",
+        "placeId": "ex_mizpah",
+        "placeLabel": "米斯巴",
+        "placeRef": "王下 25:23",
+        "cast": [
+          "gedaliah",
+          "ishmael_nethaniah"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "王下 25:25"
+          }
+        ]
+      },
+      {
+        "from": 27,
+        "to": 30,
+        "title": "约雅斤被掳三十七年后出监",
+        "event": "约雅斤被掳后三十七年，巴比伦王以未米罗达元年十二月二十七日使他抬头，提他出监，对他说恩言，使他的位高过同在巴比伦的众王，给他脱了囚服；他终身常在王面前吃饭，王日日赐他所需的食物。",
+        "placeId": "ke_babylon",
+        "placeLabel": "巴比伦",
+        "placeRef": "王下 25:27",
+        "cast": [
+          "jehoiachin",
+          "evil_merodach"
+        ]
+      }
+    ]
+  }
+}

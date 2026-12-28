@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 39,
+  "status": "reviewed",
+  "description": "大卫交与伶长耶杜顿的诗，述说自己在恶人面前原欲用嚼环勒口默然无声，终因内心发热而向神祷告；求神叫他晓得寿数几何、年日窄如手掌、世人行动不过是幻影与虚幻，呼求神留心听眼泪祷告，宽待面前作客旅寄居的仆人使力量复原。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 39:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 39:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 39:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "感叹人生如烟云专心仰望神",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

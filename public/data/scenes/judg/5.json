@@ -1,0 +1,57 @@
+{
+ "book": "judg",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "底波拉与巴拉作凯歌颂赞耶和华亲临争战，歌中赞扬甘心牺牲的首领与勇敢支派，责备安居旁观者，并高咏基顺古河冲没敌军及雅亿击杀西西拉。此后国中太平四十年。",
+ "place": {
+  "id": "ex_megiddo",
+  "zh": "米吉多水旁与基顺河",
+  "ref": "士 5:19"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "deborah",
+   "asset": "person.deborah.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.2
+   ],
+   "action": "作凯歌颂赞耶和华以色列的神",
+   "ref": "士 5:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "底波拉"
+  },
+  {
+   "id": "barak",
+   "asset": "person.barak.prime",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.1
+   ],
+   "action": "与底波拉同唱凯歌",
+   "ref": "士 5:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "巴拉"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "底波拉与巴拉凯歌颂赞耶和华",
+   "focus": [
+    "deborah",
+    "barak"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "zech",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "异象中大祭司约书亚穿污衣站立，撒但作对遭责备；天使命脱去污衣换华美衣、戴洁净冠冕，预言必使大卫苗裔发出，在一日间除掉这地罪孽。（夜间异象章，按规则不将异象景物画成实物，保持先知领受默示的安静背景。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 3:1"
+ },
+ "time": {
+  "zh": "大利乌王二年夜间异象",
+  "ref": "亚 3:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 3:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 3:1",
+   "verses": "1-10",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "大祭司约书亚换衣戴冠冕异象",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

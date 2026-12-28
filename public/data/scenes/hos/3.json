@@ -1,0 +1,79 @@
+{
+ "book": "hos",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "耶和华再命何西阿去爱歌篾，他用银子十五舍客勒与大麦一贺梅珥半买她归己，嘱她多日独居，借此预表以色列人必多日独居后归回寻求耶和华和他们的王大卫。",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 3:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "何 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "何西阿用银子和大麦赎回歌篾并传预言",
+   "ref": "何 3:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "gomer",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "被何西阿赎回并受嘱多日独居的歌篾",
+   "ref": "何 3:2",
+   "verses": "1-3",
+   "registered": true,
+   "label": "歌篾"
+  },
+  {
+   "id": "barley",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.7
+   ],
+   "action": "赎回歌篾所用的一贺梅珥半大麦",
+   "ref": "何 3:2",
+   "verses": "2-3",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "买回歌篾嘱其多日独居",
+   "focus": [
+    "hosea",
+    "gomer",
+    "barley"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-5",
+   "title": "预言以色列多日独居后归回",
+   "focus": [
+    "hosea"
+   ]
+  }
+ ]
+}

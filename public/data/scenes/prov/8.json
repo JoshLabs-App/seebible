@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "智慧在道旁高处与城门口大声呼叫世人，宣告其教训胜过金银珍珠，帝王与审判官借她掌权；继而追述太初创造天地山海之时她已立在神旁为工师，寻得她的就寻得生命。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 8:1",
+      "verses": "1-36",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-36",
+      "title": "智慧呼唤并述创世之初已存",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

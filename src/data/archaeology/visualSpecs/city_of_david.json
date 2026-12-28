@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0",
+  "id": "city_of_david",
+  "nameZh": "大卫城（阶梯石结构与大石结构）",
+  "cityId": "jerusalem",
+  "cardId": "city_of_david_ridge",
+  "era": "solomon",
+  "decisionRef": "D-387",
+  "notes": "3D 大卫城东坡两件标志性石构的唯一标准（四步法，D-377 顺序第五处）。阶梯石结构（Kenyon、Shiloh 发掘）是东坡上的退台石座加上部斜坡石衣，撒下 5:9、王上 9:15、代下 32:5 的「米罗」两说；大石结构（E. Mazar 2005–2008）在它上面，是否即大卫宫（撒下 5:11）两说并陈。时序：所罗门时代两件都在；希西家时代修补米罗（代下 32:5），阶梯石结构仍在；尼希米时代只剩残迹（尼 3:15「从大卫城下来的台阶」）、希律时代已被后世房屋压住，规划里都不画。大卫城民居仍走民居标准（judean_house.json），本标准不管。照片 city_of_david_ridge-1 是 1900 年代黑白老照片，只用于地形（大卫城在圣殿山南、汲沦谷与西罗亚之间），不取色。",
+  "cubitM": 0.525,
+  "certainty": "阶梯石结构考古确凿；大石结构为大卫宫两说并陈",
+  "monumentVariants": {
+    "sol-stepped": "stepped_structure",
+    "hez-stepped": "stepped_structure",
+    "sol-large-stone": "large_stone_structure"
+  },
+  "eras": {
+    "solomon": [
+      "sol-stepped",
+      "sol-large-stone"
+    ],
+    "hezekiah": [
+      "hez-stepped"
+    ],
+    "nehemiah": [],
+    "herod": []
+  },
+  "components": [
+    {
+      "id": "terraces",
+      "zh": "下段退台石座",
+      "count": 6,
+      "shareOfWidth": 0.5,
+      "shareOfHeight": 0.4,
+      "variant": "stepped_structure",
+      "source": "Kenyon、Shiloh：东坡石填隔间叠成的退台；参考照片 city_of_david_ridge-2 下段可数 5 至 6 级退台，取 6 级；下段占坡宽一半、占总高四成按该照片"
+    },
+    {
+      "id": "glacis",
+      "zh": "上段斜坡石衣",
+      "count": 1,
+      "shareOfWidth": 0.3,
+      "angleDegRange": [
+        38,
+        65
+      ],
+      "variant": "stepped_structure",
+      "source": "Shiloh 的 mantle：退台上方覆一层斜坡乱石衣；坡角 38 至 65 度按参考照片 city_of_david_ridge-2；3D 用十层薄板近似斜面"
+    },
+    {
+      "id": "top_plateau",
+      "zh": "顶部平台（承大石结构）",
+      "count": 1,
+      "shareOfWidth": 0.2,
+      "variant": "stepped_structure",
+      "source": "E. Mazar：大石结构建在阶梯石结构顶上；平台占坡宽两成为建模取值"
+    },
+    {
+      "id": "large_walls",
+      "zh": "大石结构四面厚墙",
+      "sides": 4,
+      "thicknessM": 2,
+      "variant": "large_stone_structure",
+      "source": "E. Mazar (2005–2008) 大石结构：厚重石墙围成的大型方形建筑；墙厚 2 米为建模取值，报告未给确切数字（两说并陈项，标估）"
+    },
+    {
+      "id": "large_floor",
+      "zh": "大石结构室内地面",
+      "count": 1,
+      "variant": "large_stone_structure",
+      "source": "同上；室内格局发掘未全清，只建一整块地面，不虚构隔间"
+    }
+  ],
+  "colors": {
+    "limestone": {
+      "zh": "阶梯石结构乱石色（照片取色）",
+      "photos": [
+        "/museum-refs/jerusalem/city_of_david_ridge-2.webp"
+      ],
+      "toleranceAb": 8,
+      "lab": [
+        58.2,
+        0.7,
+        0.6
+      ],
+      "method": "每张照片 8 色聚类，取石头色簇（L 45–92、|a|<8、1<b<25）按面积加权，1 张取中位数",
+      "refSpec": "herod_temple",
+      "refKey": "limestone",
+      "note": "乱石在遮阴下偏灰，b 值比圣殿石灰岩低；仍用同一张凿石贴图（石灰岩同源），门禁核对两者色相差不超过 8",
+      "lightingShiftAb": [
+        1.3,
+        9.1
+      ],
+      "lightingNote": "与 herod_temple 同一套地图暖色阳光偏移（D-370 实测）"
+    }
+  },
+  "referencePhotos": [
+    "/museum-refs/jerusalem/city_of_david_ridge-1.webp",
+    "/museum-refs/jerusalem/city_of_david_ridge-2.webp"
+  ],
+  "cameras": [
+    {
+      "id": "stepped_east_slope",
+      "zh": "阶梯石结构东坡侧看（撒下 5:9）",
+      "lat": 31.7744,
+      "lon": 35.2359,
+      "cropRadiusM": 35,
+      "zoom": 18.4,
+      "pitch": 58,
+      "bearing": -80,
+      "book": "2sam",
+      "chapter": 5
+    },
+    {
+      "id": "ridge_overview",
+      "zh": "大卫城山脊俯瞰（阶梯石结构与大石结构）",
+      "lat": 31.7745,
+      "lon": 35.2357,
+      "cropRadiusM": 45,
+      "zoom": 17.6,
+      "pitch": 60,
+      "bearing": -60,
+      "book": "2sam",
+      "chapter": 5
+    }
+  ]
+}

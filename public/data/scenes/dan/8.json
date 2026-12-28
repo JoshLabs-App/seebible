@@ -1,0 +1,65 @@
+{
+ "book": "dan",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "伯沙撒王第三年，但以理在异象中见自己在以拦省书珊城乌莱河边，观看公绵羊与公山羊争战及圣所洁净的异象，听见加百列讲解异象关乎玛代波斯与希腊。（异象中的绵羊山羊与天使不画为实物。）",
+ "place": {
+  "id": "ke_susa",
+  "zh": "书珊城乌莱河边（异象）",
+  "ref": "但 8:2"
+ },
+ "time": {
+  "zh": "伯沙撒王第三年",
+  "ref": "但 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "daniel",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "但以理在乌莱河边异象中领受讲解并封住异象",
+   "ref": "但 8:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "但以理"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "所受吩咐封住的异象记录",
+   "ref": "但 8:26",
+   "verses": "1-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "乌莱河边见绵羊山羊异象",
+   "focus": [
+    "daniel",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-27",
+   "title": "领受玛代波斯希腊异象讲解",
+   "focus": [
+    "daniel",
+    "scroll"
+   ]
+  }
+ ]
+}

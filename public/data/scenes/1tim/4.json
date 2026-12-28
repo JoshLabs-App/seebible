@@ -1,0 +1,56 @@
+{
+  "book": "1tim",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "警告末世有人听从引诱邪灵假冒禁止嫁娶与戒食物，申明神所造凡物皆好、感谢领受皆洁；勉励操练敬虔远避世俗言语，在言语行为爱信心清洁上作榜样，专心宣读教导。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿一带（拟）",
+    "ref": "提前 1:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提前 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "提前 4:1",
+      "verses": "1-16",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "提前 4:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "驳禁嫁娶邪说与年轻榜样",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "athens_ephesus",
+  "cityNameZh": "雅典与以弗所",
+  "cityNameEn": "Athens & Ephesus",
+  "tier": "S",
+  "decisionRef": "D-362",
+  "centerLatLon": [
+    37.9715,
+    23.7267
+  ],
+  "elevationM": 156,
+  "climateZone": "爱琴海东西两岸罗马希腊化海港与高台卫城群（大理石柱廊与依山半圆剧场）",
+  "heroImageUrl": "/sprites/world/athens_parthenon.webp",
+  "heroImageCaption": "雅典卫城帕特农神庙与希腊都会柱廊示意",
+  "heroImageSource": {
+    "creditZh": "示意图 · 来源未记录",
+    "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+  },
+  "summaryZh": "还原使徒保罗第二、三次宣教深入希腊罗马文化心腹的三大名城：从站在雅典亚略巴古大理石丘上指着仰望 156 米卫城帕特农神庙的哲学辩论、哥林多方伯迦流坐堂的 Bema 大理石公堂与以拉都铺石铭文，到爱琴海东岸容纳二万四千人的以弗所大剧场与世界七大奇观亚底米神庙。",
+  "historicalArcSummary": "呈现使徒行传公元 50–56 年罗马亚该亚与亚细亚行省的市集、公堂与剧场；有出土铭文或遗址为证的标「考古确凿」，只靠文献对应的标「主流拟定」，学界意见分歧的标「两说并陈」。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-09",
+    "reviewerRole": "使徒与拔摩双馆独立盲审官（只读子代理 1d4be50d 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）；D-545 底稿同步与迦百农尺寸独立盲审：未参与改动的独立只读会话（task_aa38288a3290）",
+    "bundleSha256Short": "829dc9fb67d2"
+  },
+  "sources": [
+    {
+      "id": "src_athens_ephesus_openbible_geo",
+      "title": "OpenBible.info 雅典、哥林多与以弗所地理基准",
+      "authority": "OpenBible.info + ASCSA Athens/Corinth + ÖAI Ephesus",
+      "url": "https://www.openbible.info/geo/",
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "ecef8b1b9344"
+    },
+    {
+      "id": "src_athens_ephesus_primary_texts",
+      "title": "使徒保罗宣教都会一手原典（徒 17–19 / 罗 16:23 / 古典铭文）",
+      "authority": "圣经和合本 + Pausanias 1.1.4 + Delphi Gallio Inscription",
+      "url": "https://agora.ascsa.net/",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "38b3f3cc59df"
+    },
+    {
+      "id": "src_athens_ephesus_arch_benchmarks",
+      "title": "亚略巴古、帕特农、哥林多 Bema 与以弗所大剧场实测基准",
+      "authority": "ASCSA Corinth / Agora + ÖAI Ephesus Excavations",
+      "url": "https://www.oeaw.ac.at/oeai/",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "72c3ac2c91cd"
+    }
+  ],
+  "eras": [
+    {
+      "id": "paul_greece_corinth",
+      "titleZh": "雅典与哥林多宣教现场（前亚该亚行省）",
+      "periodLabel": "约公元 50–52 年（保罗第二次宣教行程）",
+      "summaryZh": "保罗于雅典古市集及亚略巴古向希腊哲士见证创造主，随后驻哥林多一年半，于公元 51–52 年被押上古市集中心大理石公堂 Bema 面见亚该亚方伯迦流（由德尔菲迦流铭文定出绝对纪年锚点）。",
+      "keyScriptures": [
+        "徒 17:16–34",
+        "徒 18:12–17",
+        "罗 16:23"
+      ],
+      "certainty": "考古确凿"
+    },
+    {
+      "id": "paul_ephesus_asia",
+      "titleZh": "以弗所与亚细亚宣教中心",
+      "periodLabel": "约公元 53–56 年（保罗第三次宣教行程）",
+      "summaryZh": "以弗所倚仗港口大道、二万四千席依山大剧场与城外百余立柱亚底米神庙雄踞亚细亚；保罗在推喇奴学房日常讲道两年，因银龛工匠底米丢聚众拥入大剧场引发满城轰动的骚乱（徒 19:29）。",
+      "keyScriptures": [
+        "徒 19:9–10",
+        "徒 19:23–41",
+        "林前 16:8–9"
+      ],
+      "certainty": "考古确凿"
+    }
+  ],
+  "cards": [
+    {
+      "id": "athens_areopagus_hill",
+      "nameZh": "雅典亚略巴古公议大理石岩丘",
+      "nameEn": "Areopagus Hill, Athens",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Ἄρειος Πάγος",
+        "transliteration": "Areios Pagos",
+        "meaningZh": "战神山 / 亚略巴古——雅典最高元老与宗教思想审查议会所在地"
+      },
+      "category": "site_outside",
+      "eraPhases": [
+        "paul_greece_corinth"
+      ],
+      "dimensions": {
+        "approxMeters": "位于卫城西北下方海拔约 115 m 裸露石灰岩与大理石山脊，东南凿有直登岩顶石阶",
+        "note": "徒 17:19, 22 记保罗被带到「亚略巴古」、站在当中发言；这个词既指这座岩丘，也指以它为名的议会。岩上凿出的石阶是古代遗存，旁侧希腊文青铜纪念铭牌是现代所立，非古代遗物"
+      },
+      "scriptureRefs": [
+        "徒 17:19–34"
+      ],
+      "ancientTextRefs": [
+        "西塞罗 / 保萨尼亚斯记述亚略巴古评议会地位"
+      ],
+      "archaeologySummary": "今存开凿于天然岩面上的登丘石阶与平顶议事平台，岩丘本身是确定的。保罗是在这座岩丘上讲，还是在市集里的亚略巴古议会面前讲，有两种看法：到罗马时代，这个议会多半在市集里的王者柱廊开会，传统看法则是在岩丘上（F. F. Bruce，Paul: Apostle of the Free Spirit，238 页）。站在岩巅抬头即见东南百余米外的卫城神庙群；保罗说「创造宇宙和其中万物的神……就不住人手所造的殿」（徒 17:24），所指的正是雅典城里这样的神庙。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 37.9722,
+        "lon": 23.7234
+      },
+      "sourceIds": [
+        "src_athens_ephesus_openbible_geo",
+        "src_athens_ephesus_primary_texts",
+        "src_athens_ephesus_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/scenes/athens_areopagus_council.webp",
+      "imageCaption": "雅典亚略巴古大理石议事岩丘与哲学辩论",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/athens_ephesus/athens_areopagus_hill-1.webp",
+          "captionZh": "从卫城看亚略巴古",
+          "author": "Jakub Hałun",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Areopagus_from_the_Acropolis_in_Athens,_20240531_1329_9684.jpg"
+        },
+        {
+          "url": "/museum-refs/athens_ephesus/athens_areopagus_hill-2.webp",
+          "captionZh": "亚略巴古山脚刻着徒 17 章保罗讲道的铜牌",
+          "author": "Jebulon",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_Areopagus_Hill_Preach_St_Paul_in_Athens,_Greece.jpg"
+        }
+      ]
+    },
+    {
+      "id": "athens_parthenon_acropolis",
+      "nameZh": "雅典卫城（156m 高巅）多立克帕特农神庙",
+      "nameEn": "Acropolis & Parthenon",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Ἀκρόπολις / Παρθενών",
+        "transliteration": "Akropolis / Parthenon",
+        "meaningZh": "高耸卫城岩巅之雅典娜圣殿——希腊「人手所造殿宇」典范"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "paul_greece_corinth"
+      ],
+      "dimensions": {
+        "approxMeters": "台基约 69.5 m × 30.9 m，外环 8 × 17 根高 10.4 m 多立克白大理石柱，耸立于 156 m 峭壁卫城",
+        "note": "前 447–前 432 年建，保罗公元 50 年抵雅典时金象牙像与彩色三角楣仍完好屹立"
+      },
+      "scriptureRefs": [
+        "徒 17:16, 24"
+      ],
+      "ancientTextRefs": [
+        "保萨尼亚斯《希腊志》1.24 卫城实录"
+      ],
+      "archaeologySummary": "公元 1 世纪卫城林立帕特农神庙、厄瑞克忒翁庙与高达十余米矗立户外的青铜雅典娜像，正是徒 17:16 保罗「看见满城都是偶像，就心里着急」及 24 节讲道的视觉现场参照。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 37.9715,
+        "lon": 23.7267
+      },
+      "sourceIds": [
+        "src_athens_ephesus_openbible_geo",
+        "src_athens_ephesus_primary_texts",
+        "src_athens_ephesus_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/world/athens_parthenon.webp",
+      "imageCaption": "雅典 156 m 卫城巅多立克帕特农神庙全貌",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/athens_ephesus/athens_parthenon_acropolis-1.webp",
+          "captionZh": "帕特农神庙西面",
+          "author": "User:Mountain",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parthenon_from_west.jpg"
+        },
+        {
+          "url": "/museum-refs/athens_ephesus/athens_parthenon_acropolis-2.webp",
+          "captionZh": "帕特农神庙南面",
+          "author": "Thermos",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parthenon_from_south.jpg"
+        }
+      ]
+    },
+    {
+      "id": "athens_agora_unknown_god",
+      "nameZh": "雅典古市集（Agora）与「未识之神」祭坛",
+      "nameEn": "Ancient Agora & Altar to an Unknown God",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Ἀγνώστῳ Θεῷ",
+        "transliteration": "Agnosto Theo",
+        "meaningZh": "献给「未识之神」之方形大理石祭坛（徒 17:23）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "paul_greece_corinth"
+      ],
+      "dimensions": {
+        "approxMeters": "古市集占地逾 10 公顷，阿塔罗斯双层柱廊长约 116 m；常见希腊小方坛高约 0.8–1.2 m",
+        "note": "希腊古典文献记有复数「未知众神之坛」；出土单数「未识之神」专碑迄今未见，标为主流拟定"
+      },
+      "scriptureRefs": [
+        "徒 17:17, 23"
+      ],
+      "ancientTextRefs": [
+        "保萨尼亚斯《希腊志》1.1.4",
+        "斐洛斯特拉托斯《阿波罗尼奥斯传》6.3",
+        "ASCSA Agora 报告"
+      ],
+      "archaeologySummary": "美国雅典古典研究院长期发掘古市集及其柱廊（Stoa，斯多亚学派因柱廊得名）。古典希腊作家提到雅典城郊多见敬奉「未知众神」石坛，惟刻着单数「未识之神」的原碑尚未出土，故列「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 37.9746,
+        "lon": 23.7222
+      },
+      "sourceIds": [
+        "src_athens_ephesus_openbible_geo",
+        "src_athens_ephesus_primary_texts",
+        "src_athens_ephesus_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/scenes/athens_unknown_god_altar.webp",
+      "imageCaption": "雅典古市集柱廊与「未识之神」方坛意象",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/athens_ephesus/athens_agora_unknown_god-1.webp",
+          "captionZh": "古市集遗址（含圣使徒教堂）",
+          "author": "Jebulon",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Apostles_church_ancient_agora_from_Acropolis_Athens.jpg"
+        }
+      ]
+    },
+    {
+      "id": "corinth_bema_judgement_seat",
+      "nameZh": "哥林多古市集公堂 Bema（方伯迦流审案处）",
+      "nameEn": "Bema (Judgement Seat) of Corinth",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Βῆμα",
+        "transliteration": "Bema",
+        "meaningZh": "哥林多古市集广场中心由大理石筑成的室外高位审判台（徒 18:12）"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "paul_greece_corinth"
+      ],
+      "dimensions": {
+        "approxMeters": "石砌核心台高约 2.3 m，长约 15.6 m × 宽约 7.2 m，表镶黑白纹高级大理石与坐凳基座",
+        "note": "德尔菲阿波罗神庙出土的革老丢皇帝书信铭文（不在哥林多）提到方伯迦流，据此把他任亚该亚方伯定在公元 51–52 年前后，是推算保罗生平年代的重要依据；信是写给德尔菲城，还是写给迦流的继任者，校勘者看法不一"
+      },
+      "scriptureRefs": [
+        "徒 18:12–17",
+        "林后 5:10（基督台前）"
+      ],
+      "ancientTextRefs": [
+        "ASCSA Corinth Vol. I.3 报告",
+        "Delphi Gallio Inscription (SIG³ 801D；FD III 4, 286)"
+      ],
+      "archaeologySummary": "哥林多遗址广场正中至今仍存 Bema 高台，一般认为保罗就是在这里被带到亚该亚方伯迦流面前（徒 18:12）；迦流的任期可由德尔菲铭文推定，是推算保罗生平与书信年代的重要依据。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 37.9056,
+        "lon": 22.8789
+      },
+      "sourceIds": [
+        "src_athens_ephesus_openbible_geo",
+        "src_athens_ephesus_primary_texts",
+        "src_athens_ephesus_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/corinth_bema_seat.webp",
+      "imageCaption": "哥林多古市集大理石公堂 Bema（迦流审讯处）",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "2026-12-21 为 3D 展品补画的一版（按考据把审判台画成长条高台）；出图工具、提示词与参考图没有留下记录，不是遗址照片。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/athens_ephesus/corinth_bema_judgement_seat-1.webp",
+          "captionZh": "哥林多公堂 Bema",
+          "author": "Zde",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bema_of_Corinth,_203028.jpg"
+        },
+        {
+          "url": "/museum-refs/athens_ephesus/corinth_bema_judgement_seat-2.webp",
+          "captionZh": "哥林多 Bema",
+          "author": "Zde",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bema,_Corinth,_Kori513.jpg"
+        }
+      ]
+    },
+    {
+      "id": "corinth_erastus_inscription",
+      "nameZh": "哥林多「以拉都（Erastus）」铺石拉丁铭文",
+      "nameEn": "Erastus Inscription at Corinth",
+      "originalTerm": {
+        "lang": "latin",
+        "script": "ERASTVS PRO AED S P STRAVIT",
+        "transliteration": "Erastus pro aedilitate sua pecunia stravit",
+        "meaningZh": "「以拉都因获任营造官，自费铺设此石灰岩广场路面」"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "paul_greece_corinth"
+      ],
+      "dimensions": {
+        "approxMeters": "字槽里原嵌青铜字，凹刻在哥林多剧场舞台建筑东侧广场的石灰岩铺石上，中间一块宽约 2.27 m，字高约 0.18 m",
+        "note": "发表者 Kent 说这片铺石约铺于公元 1 世纪中叶，Friesen 则主张铭文属 2 世纪中叶；罗 16:23 写于哥林多，提到「城内管银库的以拉都」"
+      },
+      "scriptureRefs": [
+        "罗 16:23",
+        "徒 19:22",
+        "提后 4:20"
+      ],
+      "ancientTextRefs": [
+        "Kent *Corinth VIII.3* No. 232 铭文报告"
+      ],
+      "archaeologySummary": "哥林多出土的市政营造官铭文，用拉丁文刻着人名「Erastus」。发表者 Kent 把它定在 1 世纪中叶，不少人据此认为他就是罗 16:23 的以拉都（如 David Gill）；Steven Friesen 则指出这个年代没有发掘证据，铭文更可能属 2 世纪中叶，而且营造官（aedilis）与管银库的（oikonomos）地位相差很远，两个以拉都不是同一人。故人物同一性标为「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 37.9062,
+        "lon": 22.8794
+      },
+      "sourceIds": [
+        "src_athens_ephesus_primary_texts",
+        "src_athens_ephesus_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/athens_ephesus/corinth_erastus_inscription-1.webp",
+      "imageCaption": "以拉都铭文铺石",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/athens_ephesus/corinth_erastus_inscription-1.webp",
+          "captionZh": "以拉都铭文铺石",
+          "author": "Ktiv",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erastus_Inschrift.jpg"
+        },
+        {
+          "url": "/museum-refs/athens_ephesus/corinth_erastus_inscription-2.webp",
+          "captionZh": "铭文石现场",
+          "author": "Rduncan2",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erastus_stone_at_Theater_of_Corinth.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ephesus_great_theater",
+      "nameZh": "以弗所二万四千座大理石大剧场（戏园）",
+      "nameEn": "Great Theater of Ephesus",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Θέατρον Ἐφέσου",
+        "transliteration": "Theatron Ephesou",
+        "meaningZh": "徒 19:29 全城两小时齐喊「大哉，以弗所人的亚底米！」之巨大公民剧场"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "paul_ephesus_asia"
+      ],
+      "dimensions": {
+        "approxMeters": "半圆形观众席直径 145 m、三层高约 30 m、容约 24,000–25,000 人；剧场前通海古港大道宽 11 m（4–5 世纪阿卡狄乌斯重修后方称阿卡狄亚大道）",
+        "note": "徒 19 章骚乱时正经公元 1 世纪初至克劳狄—尼禄期大理石扩建完成"
+      },
+      "scriptureRefs": [
+        "徒 19:24–41"
+      ],
+      "ancientTextRefs": [
+        "奥地利考古学会 ÖAI 以弗所大剧场发掘档案"
+      ],
+      "archaeologySummary": "依皮昂山坡开凿，是小亚细亚规模最大的古剧场之一，传声效果好（徒 19:35 记城里的书记在此安抚众人）；保罗的同伴该犹与亚里达古就是被众人拉进这座剧场的（徒 19:29）。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 37.9411,
+        "lon": 27.3414
+      },
+      "sourceIds": [
+        "src_athens_ephesus_openbible_geo",
+        "src_athens_ephesus_primary_texts",
+        "src_athens_ephesus_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/world/ephesus_artemis_theater.webp",
+      "imageCaption": "以弗所二万四千座大理石依山大剧场遗址",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/athens_ephesus/ephesus_great_theater-1.webp",
+          "captionZh": "以弗所大剧场",
+          "author": "Furkan Akkurt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Theatre_of_Ephesus_2024.jpg"
+        },
+        {
+          "url": "/museum-refs/athens_ephesus/ephesus_great_theater-2.webp",
+          "captionZh": "剧场座席",
+          "author": "Dosseman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephesus_Great_Theatre_seats_in_1992_066.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ephesus_artemision_temple",
+      "nameZh": "以弗所亚底米神庙（古代世界七大奇观）",
+      "nameEn": "Temple of Artemis at Ephesus",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Ἀρτεμίσιον / Ἄρτεμις Ἐφεσία",
+        "transliteration": "Artemision / Artemis Ephesia",
+        "meaningZh": "小亚细亚著名的亚底米女神百柱大理石圣殿与银龛工坊信仰核心"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "paul_ephesus_asia"
+      ],
+      "dimensions": {
+        "approxMeters": "台基占地约 115 m × 55 m，立逾 120 根高达 18 m 的爱奥尼白色大理石浮雕立柱",
+        "note": "规模几乎两倍于雅典帕特农神庙，兼具帝国银行金库职能，造就大量银匠工坊（徒 19:24）"
+      },
+      "scriptureRefs": [
+        "徒 19:24, 27–28, 35"
+      ],
+      "ancientTextRefs": [
+        "老普林尼《自然史》36.21",
+        "大英博物馆亚底米神庙浮雕柱础"
+      ],
+      "archaeologySummary": "当时各地朝圣者前来购置银质或陶制的小神龛；保罗宣讲「人手所做的不是神」，触及银匠的生计，这正是徒 19:24–27 所记底米丢聚集同行闹事的经济背景。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 37.9497,
+        "lon": 27.3639
+      },
+      "sourceIds": [
+        "src_athens_ephesus_openbible_geo",
+        "src_athens_ephesus_primary_texts",
+        "src_athens_ephesus_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/athens_ephesus/ephesus_artemision_temple-1.webp",
+      "imageCaption": "亚底米神庙遗址（仅剩一根复建柱）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/athens_ephesus/ephesus_artemision_temple-1.webp",
+          "captionZh": "亚底米神庙遗址（仅剩一根复建柱）",
+          "author": "Roy Egloff",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TR.IZ.Selcuk_Ephesus_2011-10-04_Temple-of-Artemis_07_3x2-R_5K.jpg"
+        },
+        {
+          "url": "/museum-refs/athens_ephesus/ephesus_artemision_temple-2.webp",
+          "captionZh": "亚底米神庙遗址上重新立起的石柱",
+          "author": "Satirdan kahraman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Ephesian_Artemis_(69868).jpg"
+        }
+      ]
+    },
+    {
+      "id": "ephesus_curetes_agora_hall",
+      "nameZh": "以弗所商业市集与推喇奴学房讲堂背景",
+      "nameEn": "Ephesus Agora & Hall of Tyrannus Context",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "ἡ σχολὴ Τυράννου",
+        "transliteration": "he schole Tyrannou",
+        "meaningZh": "保罗每日午间借用连续讲道两年之修辞学讲堂（徒 19:9）"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "paul_ephesus_asia"
+      ],
+      "dimensions": {
+        "approxMeters": "紧邻剧场南缘的四方商业大市集（Tetragonos Agora）约 110 m × 110 m，环绕双层柱廊教室区",
+        "note": "罗马城市习惯于上午 11 时至下午 4 时休市避暑，正值外借讲堂教导之黄金时段（西端古抄本注记）"
+      },
+      "scriptureRefs": [
+        "徒 19:9–10",
+        "林前 16:8–9"
+      ],
+      "ancientTextRefs": [
+        "ÖAI Tetragonos Agora 发掘报告"
+      ],
+      "archaeologySummary": "剧场正南邻 Tetragonos 大市集四周林立适合数十人至百人授课的多功能拱门厅室（auditoria）。由于尚未发现刻有「推喇奴（Tyrannus）」名字之单一墙牌，具体房屋定为「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 37.9396,
+        "lon": 27.3422
+      },
+      "sourceIds": [
+        "src_athens_ephesus_primary_texts",
+        "src_athens_ephesus_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/ephesus_tyrannus_hall.webp",
+      "imageCaption": "以弗所市集大街柱廊与推喇奴学房环境",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「以弗所推喇奴学房」和经文出处（徒19:9）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/athens_ephesus/ephesus_curetes_agora_hall-1.webp",
+          "captionZh": "以弗所商业市集",
+          "author": "Satirdan kahraman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commercial_Agora_10.jpg"
+        },
+        {
+          "url": "/museum-refs/athens_ephesus/ephesus_curetes_agora_hall-2.webp",
+          "captionZh": "商业市集",
+          "author": "Erik Cleves Kristensen",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Commercial_Agora_(13975446283).jpg"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/athens_ephesus/athens_agora_unknown_god-1.webp": [
+      720,
+      481
+    ],
+    "/museum-refs/athens_ephesus/athens_areopagus_hill-1.webp": [
+      720,
+      481
+    ],
+    "/museum-refs/athens_ephesus/athens_areopagus_hill-2.webp": [
+      598,
+      960
+    ],
+    "/museum-refs/athens_ephesus/athens_parthenon_acropolis-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/athens_ephesus/athens_parthenon_acropolis-2.webp": [
+      720,
+      1081
+    ],
+    "/museum-refs/athens_ephesus/corinth_bema_judgement_seat-1.webp": [
+      720,
+      479
+    ],
+    "/museum-refs/athens_ephesus/corinth_bema_judgement_seat-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/athens_ephesus/corinth_erastus_inscription-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/athens_ephesus/corinth_erastus_inscription-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/athens_ephesus/ephesus_artemision_temple-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/athens_ephesus/ephesus_artemision_temple-2.webp": [
+      495,
+      1100
+    ],
+    "/museum-refs/athens_ephesus/ephesus_curetes_agora_hall-1.webp": [
+      557,
+      743
+    ],
+    "/museum-refs/athens_ephesus/ephesus_curetes_agora_hall-2.webp": [
+      720,
+      405
+    ],
+    "/museum-refs/athens_ephesus/ephesus_great_theater-1.webp": [
+      720,
+      960
+    ],
+    "/museum-refs/athens_ephesus/ephesus_great_theater-2.webp": [
+      720,
+      467
+    ],
+    "/sprites/buildings/corinth_bema_seat.webp": [
+      819,
+      768
+    ],
+    "/sprites/buildings/ephesus_tyrannus_hall.webp": [
+      624,
+      768
+    ],
+    "/sprites/scenes/athens_areopagus_council.webp": [
+      512,
+      512
+    ],
+    "/sprites/scenes/athens_unknown_god_altar.webp": [
+      512,
+      512
+    ],
+    "/sprites/world/athens_parthenon.webp": [
+      512,
+      512
+    ],
+    "/sprites/world/ephesus_artemis_theater.webp": [
+      512,
+      512
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "教导诡诈天平为耶和华所憎恶、公平法码为他所喜悦，城因正直人祝福高举；说明有施散的却更增添、屯粮不卖民必咒诅，倚仗财物者必跌倒，义人所结的果子乃是生命树。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 11:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-31",
+      "title": "公平法码蒙悦与慷慨反增添",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

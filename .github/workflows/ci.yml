@@ -1,6 +1,4 @@
-# CI for the open-source snapshot.
-# Content data is excluded from this repo, so CI builds/checks code only
-# (empty structure / example data where a build needs input).
+# CI for the fully public main repo (2026-12-28): full product tree.
 # Security: no secrets are used or needed; fork PRs get no secrets;
 # pull_request_target is intentionally NOT used.
 name: CI
@@ -26,9 +24,8 @@ jobs:
       - name: Install
         run: npm ci --ignore-scripts
       - name: Syntax check all TypeScript sources
-        # The private data layer (src/data datasets, public/data packs, large
-        # assets) is excluded, so a full typecheck/build cannot run here;
-        # CI verifies every included source file parses/transpiles.
         run: node .github/scripts/syntax-check.mjs
+      - name: Typecheck
+        run: npm run typecheck
       - name: Python syntax check (asset/data scripts)
         run: python3 -m compileall -q scripts

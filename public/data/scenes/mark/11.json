@@ -1,0 +1,473 @@
+{
+ "book": "mark",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "将近耶路撒冷到了伯法其和伯大尼，打发两个门徒牵来从未骑过的一匹驴驹；耶稣骑上进城，众人把衣服和砍下的树枝铺在路上高呼和散那，主入圣殿周围看了各样物件，天晚与十二门徒出伯大尼。次日出伯大尼饿了，对一棵只有叶子的无花果树说永没有人吃你的果子；进殿赶出作买卖的人，推倒兑换银钱之人的桌子和卖鸽子之人的凳子，不许拿器具过殿。早晨经过见无花果树连根枯干，彼得指认，主教导信服神与祷告饶恕；又在殿里行走时，祭司长、文士和长老质问权柄，主反问约翰的洗礼从何而来使他们无言以答。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "伯法其、伯大尼与耶路撒冷圣殿",
+  "ref": "可 11:1,15,27"
+ },
+ "time": {
+  "zh": "进城至次日早晨",
+  "ref": "可 11:11-12,20",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.6
+   ],
+   "scale": 1.45,
+   "action": "耶路撒冷希律圣殿",
+   "ref": "可 11:15",
+   "verses": "1-33",
+   "registered": true
+  },
+  {
+   "id": "donkey",
+   "asset": "fauna.donkey",
+   "anchor": "front-left",
+   "at": [
+    -2.1,
+    0.45
+   ],
+   "count": 1,
+   "action": "两个门徒从对面村子牵来从未骑过的驴驹",
+   "ref": "可 11:7",
+   "verses": "2-11",
+   "registered": true,
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -0.9,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus_entry",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    -0.05
+   ],
+   "action": "骑驴驹进耶路撒冷，入圣殿周围察看，晚间与十二门徒往伯大尼",
+   "ref": "可 11:7",
+   "verses": "1-11",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -0.9,
+      0.0
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      -0.3,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two_disciples_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "left",
+   "at": [
+    -3.45,
+    0.2
+   ],
+   "action": "受差往对面村子解驴驹的门徒之一",
+   "ref": "可 11:4",
+   "verses": "1-7",
+   "registered": true,
+   "label": "门徒甲"
+  },
+  {
+   "id": "two_disciples_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "left",
+   "at": [
+    -3.95,
+    0.75
+   ],
+   "action": "受差往对面村子牵驴驹的门徒之二",
+   "ref": "可 11:4",
+   "verses": "1-7",
+   "registered": true,
+   "label": "门徒乙"
+  },
+  {
+   "id": "bystanders",
+   "asset": "person.prophet.placeholder",
+   "anchor": "far",
+   "at": [
+    -2.75,
+    0.95
+   ],
+   "action": "站在村口门外问为何解驴驹，听答后任凭牵去",
+   "ref": "可 11:5",
+   "verses": "4-6",
+   "registered": true,
+   "label": "站着的人"
+  },
+  {
+   "id": "palm_branches",
+   "asset": "flora.palm_branch",
+   "anchor": "front-right",
+   "at": [
+    0.15,
+    0.55
+   ],
+   "action": "众人从田间砍下来铺在路上的树枝",
+   "ref": "可 11:8",
+   "verses": "8-10",
+   "registered": true
+  },
+  {
+   "id": "crowd_hosanna",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "right",
+   "at": [
+    0.9,
+    0.45
+   ],
+   "action": "把衣服树枝铺在路上，前行后随高呼和散那",
+   "ref": "可 11:9",
+   "verses": "8-10",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "twelve_apostles",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.3,
+    -1.25
+   ],
+   "count": 1,
+   "action": "天色已晚同耶稣出城往伯大尼去",
+   "ref": "可 11:11",
+   "verses": "11",
+   "registered": true,
+   "label": "十二门徒"
+  },
+  {
+   "id": "fig_tree",
+   "asset": "flora.withered_fig_tree",
+   "anchor": "left",
+   "at": [
+    -3.35,
+    -0.55
+   ],
+   "action": "路旁只有叶子的无花果树，受咒诅后次晨连根枯干",
+   "ref": "可 11:13",
+   "verses": "12-26",
+   "registered": true
+  },
+  {
+   "id": "jesus_fig1",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -2.5,
+    -0.3
+   ],
+   "action": "出伯大尼饿了，对找不着果子的无花果树说话咒诅",
+   "ref": "可 11:14",
+   "verses": "12-14",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_entry"
+  },
+  {
+   "id": "disciples_fig1",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -2.3,
+    -1.05
+   ],
+   "count": 1,
+   "action": "在旁听见耶稣对无花果树所说的话",
+   "ref": "可 11:14",
+   "verses": "12-14",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "jesus_temple",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.45
+   ],
+   "action": "进圣殿赶出买卖人，推倒兑银桌与卖鸽凳，不许拿器具过殿，晚间出城去",
+   "ref": "可 11:15",
+   "verses": "15-19",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_fig1",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      -1.2,
+      -0.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "money_table",
+   "asset": "prop.dining_table",
+   "anchor": "front-left",
+   "at": [
+    -0.8,
+    -0.25
+   ],
+   "action": "殿里兑换银钱之人的桌子，被耶稣推倒",
+   "ref": "可 11:15",
+   "verses": "15-18",
+   "registered": true
+  },
+  {
+   "id": "doves",
+   "asset": "fauna.turtledove_pair",
+   "anchor": "back-left",
+   "at": [
+    0.8,
+    -0.15
+   ],
+   "action": "圣殿里卖鸽子之人的鸽子",
+   "ref": "可 11:15",
+   "verses": "15-18",
+   "registered": true
+  },
+  {
+   "id": "traders",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    -0.65
+   ],
+   "action": "在圣殿里作买卖、兑换银钱和卖鸽子的人，被主赶出",
+   "ref": "可 11:15",
+   "verses": "15-17",
+   "registered": true,
+   "label": "买卖人"
+  },
+  {
+   "id": "crowd_temple",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -1.45,
+    0.25
+   ],
+   "action": "在殿里听训并希奇耶稣的教训",
+   "ref": "可 11:18",
+   "verses": "15-18",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "chief_priests_cleansing",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    2.05,
+    -1.2
+   ],
+   "count": 1,
+   "action": "祭司长和文士听见主训就想法子要除灭他，却又怕他",
+   "ref": "可 11:18",
+   "verses": "18",
+   "registered": true,
+   "label": "祭司长等"
+  },
+  {
+   "id": "jesus_fig2",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -2.4,
+    0.15
+   ],
+   "action": "早晨经过枯干的无花果树，答彼得教导信服神与祷告饶恕",
+   "ref": "可 11:22",
+   "verses": "20-26",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_temple"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -1.65,
+    0.4
+   ],
+   "action": "想起耶稣的话指看无花果树已经连根枯干",
+   "ref": "可 11:21",
+   "verses": "20-26",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "disciples_fig2",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -3.2,
+    0.45
+   ],
+   "count": 1,
+   "action": "早晨同经过，听耶稣教导祈求必得着与彼此饶恕",
+   "ref": "可 11:20",
+   "verses": "20-26",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "jesus_authority",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.1,
+    -0.9
+   ],
+   "action": "在殿里行走，以约翰洗礼从天来或从人来反问质问者",
+   "ref": "可 11:29",
+   "verses": "27-33",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_fig2"
+  },
+  {
+   "id": "leaders_authority",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    1.1,
+    -0.85
+   ],
+   "count": 1,
+   "action": "祭司长并长老进前质问耶稣仗着什么权柄作这些事",
+   "ref": "可 11:27",
+   "verses": "27-33",
+   "registered": true,
+   "label": "祭司长等"
+  },
+  {
+   "id": "scribes_authority",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    1.85,
+    -0.45
+   ],
+   "count": 1,
+   "action": "同来质问的文士，彼此商议后答不出只说不知道",
+   "ref": "可 11:27",
+   "verses": "27-33",
+   "registered": true,
+   "label": "文士"
+  },
+  {
+   "id": "crowd_authority",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -0.9,
+    -0.6
+   ],
+   "action": "真以约翰为先知的殿中百姓",
+   "ref": "可 11:32",
+   "verses": "32",
+   "registered": true,
+   "label": "百姓"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "骑驴驹进耶路撒冷察看圣殿",
+   "focus": [
+    "jesus_entry",
+    "donkey",
+    "two_disciples_a",
+    "two_disciples_b",
+    "bystanders",
+    "palm_branches",
+    "crowd_hosanna",
+    "twelve_apostles",
+    "temple"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-14",
+   "title": "离伯大尼饿寻无花果树咒诅之",
+   "focus": [
+    "jesus_fig1",
+    "disciples_fig1",
+    "fig_tree"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-19",
+   "title": "圣殿赶买卖人禁拿器具过殿",
+   "focus": [
+    "temple",
+    "jesus_temple",
+    "money_table",
+    "doves",
+    "traders",
+    "crowd_temple",
+    "chief_priests_cleansing"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "20-26",
+   "title": "见树连根枯干论信心祷告饶恕",
+   "focus": [
+    "fig_tree",
+    "jesus_fig2",
+    "peter",
+    "disciples_fig2"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "27-33",
+   "title": "殿里反问约翰洗礼出处屈质问者",
+   "focus": [
+    "temple",
+    "jesus_authority",
+    "leaders_authority",
+    "scribes_authority",
+    "crowd_authority"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "book": "john",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "逾越节以前，耶稣知道自己离世归父的时候到了。吃晚饭的时候，魔鬼已将卖耶稣的意思放在加略人犹大心里。耶稣离席站起来，脱了衣服拿手巾束腰，把水倒在盆里洗门徒的脚并擦干；挨到西门彼得，彼得初拒后求连手和头也要洗。洗完脚穿上衣服又坐下，吩咐门徒彼此洗脚。随后耶稣心里忧愁明言有一人要卖他，西门彼得点头请耶稣所爱的那门徒发问，耶稣蘸一点饼递给加略人犹大，犹大受了饼立刻出去，那时候是夜间了。犹大既出去，耶稣赐下彼此相爱的新命令，并预言彼得鸡叫以先要三次不认他。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 楼房",
+  "ref": "约 13:2"
+ },
+ "time": {
+  "zh": "夜间（逾越节以前）",
+  "ref": "约 13:30",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "upper_room",
+   "asset": "building.upper_room_jerusalem",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.1
+   ],
+   "scale": 1.4,
+   "action": "逾越节前夜吃晚饭的楼房",
+   "ref": "约 13:2",
+   "verses": "1-38",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.4
+   ],
+   "action": "晚餐坐席的餐桌",
+   "ref": "约 13:2",
+   "verses": "1-38",
+   "registered": true
+  },
+  {
+   "id": "passover_bread_cup",
+   "asset": "prop.prop_passover_bread_cup_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.2
+   ],
+   "action": "晚饭席上的饼，耶稣蘸了一点递给犹大",
+   "ref": "约 13:26",
+   "verses": "1-38",
+   "registered": true
+  },
+  {
+   "id": "towel",
+   "asset": "prop.towel_linen",
+   "anchor": "center",
+   "at": [
+    -0.75,
+    0.35
+   ],
+   "action": "耶稣拿一条手巾束腰，洗门徒脚后用以擦干",
+   "ref": "约 13:4",
+   "verses": "4-12",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.55,
+    0.1
+   ],
+   "action": "离席束巾洗门徒脚，洗完坐下蘸饼递给犹大，又赐相爱新命令",
+   "ref": "约 13:4",
+   "verses": "1-38",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      0.0,
+      -0.85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -1.4,
+    0.25
+   ],
+   "action": "初拒后求洗手和头，又点头请那门徒发问，后言愿为主舍命",
+   "ref": "约 13:6",
+   "verses": "1-38",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "beloved_disciple",
+   "asset": "person.john.apostle",
+   "anchor": "front-right",
+   "at": [
+    0.75,
+    -0.85
+   ],
+   "action": "侧身挨近耶稣怀里，受彼得点头示意问主是指着谁说的",
+   "ref": "约 13:23",
+   "verses": "1-38",
+   "registered": true,
+   "label": "那门徒"
+  },
+  {
+   "id": "judas_iscariot",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -0.8
+   ],
+   "action": "加略人犹大受了那点饼，立刻就出去",
+   "ref": "约 13:30",
+   "verses": "1-30",
+   "registered": true,
+   "label": "犹大",
+   "walk": [
+    {
+     "from": 30,
+     "at": [
+      -3.6,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eleven_apostles",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "front-right",
+   "at": [
+    1.55,
+    -0.25
+   ],
+   "count": 1,
+   "action": "同席门徒受主洗脚，彼此对看，聆听彼此相爱新命令",
+   "ref": "约 13:5",
+   "verses": "1-38",
+   "registered": true,
+   "label": "门徒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "离席束巾 · 为门徒洗脚",
+   "focus": [
+    "upper_room",
+    "dining_table",
+    "towel",
+    "jesus",
+    "peter",
+    "beloved_disciple",
+    "judas_iscariot",
+    "eleven_apostles"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-30",
+   "title": "蘸饼指明卖主 · 犹大夜出",
+   "focus": [
+    "dining_table",
+    "passover_bread_cup",
+    "jesus",
+    "beloved_disciple",
+    "peter",
+    "judas_iscariot",
+    "eleven_apostles"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "31-38",
+   "title": "彼此相爱新命令 · 预言彼得不认",
+   "focus": [
+    "upper_room",
+    "dining_table",
+    "jesus",
+    "peter",
+    "beloved_disciple",
+    "eleven_apostles"
+   ]
+  }
+ ],
+ "qwenReview": {
+  "fixes": [
+   "替换全部非白名单资产：building.upper_room_jerusalem、prop.dining_table、prop.prop_passover_bread_cup_hd、person.jesus.adult、person.peter.apostle、person.john.apostle、person.judas_iscariot.adult、person.group_eleven_apostles（count:1）",
+   "删除未登记的 prop.basin_wash 与对单人占位写 count:11 的错误",
+   "补全全元素 verses、at、label 与 13:12 耶稣复位、13:30 犹大夜出 walk 走位，保持 time.sun='night'"
+  ]
+ }
+}

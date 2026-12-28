@@ -1,0 +1,455 @@
+{
+ "book": "mark",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "耶稣来到海那边格拉森人的地方，一住在坟茔里、被名叫「群」的污鬼所附之人跑来拜他；耶稣准鬼进入山坡约二千头猪群，猪闯下山崖投在海里淹死，那人痊愈后往低加波利传扬主恩。坐船渡回西岸，管会堂的睚鲁俯伏求救小女儿；途中患十二年血漏的妇人摸他衣裳立刻痊愈；闻女孩已死，耶稣带彼得、雅各、约翰进睚鲁家撵出哭嚷众人，拉着十二岁闺女的手使她立时起来行走。",
+ "place": {
+  "id": "gp_gerasa",
+  "zh": "格拉森岸边与迦百农",
+  "ref": "可 5:1, 21"
+ },
+ "time": {
+  "zh": "昼夜（格拉森至西岸）",
+  "ref": "可 5:5",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "boat_east",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    2.0
+   ],
+   "scale": 1.6,
+   "action": "渡到格拉森岸边停靠，18节耶稣上船回海那边",
+   "ref": "可 5:2",
+   "verses": "1-20",
+   "registered": true
+  },
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "back-left",
+   "at": [
+    -3.2,
+    -2.6
+   ],
+   "scale": 1.35,
+   "action": "格拉森被鬼附之人常住的山间坟茔",
+   "ref": "可 5:2",
+   "verses": "2-15",
+   "registered": true
+  },
+  {
+   "id": "jesus_east",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.6
+   ],
+   "action": "下船赶出名「群」的污鬼，准鬼入猪群，嘱痊愈者回家传扬主恩",
+   "ref": "可 5:8",
+   "verses": "1-20",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      -1.8,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demoniac",
+   "asset": "person.demoniac_gerasa.prime",
+   "anchor": "front-left",
+   "at": [
+    -2.6,
+    -1.5
+   ],
+   "action": "从坟茔出来跑去拜耶稣，痊愈后坐着穿上衣服、在低加波利传扬",
+   "ref": "可 5:2",
+   "verses": "2-20",
+   "registered": true,
+   "label": "被鬼附人",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -1.6,
+      -0.9
+     ]
+    },
+    {
+     "from": 18,
+     "at": [
+      -2.7,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swine",
+   "asset": "fauna.swine_gadara",
+   "anchor": "far",
+   "at": [
+    2.8,
+    -1.8
+   ],
+   "count": 3,
+   "spread": 0.4,
+   "action": "山坡上约有二千头猪吃食，污鬼进入猪里后闯下山崖投在海里",
+   "ref": "可 5:11",
+   "verses": "11-13",
+   "registered": true,
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      4.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swineherds",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    1.5,
+    -1.2
+   ],
+   "action": "见猪群投海便逃跑，去告诉城里和乡下的人",
+   "ref": "可 5:14",
+   "verses": "14-16",
+   "registered": true,
+   "label": "放猪的人",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      3.8,
+      -1.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gerasene_crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    2.0,
+    -1.4
+   ],
+   "count": 1,
+   "action": "城里乡下众人来看见被鬼附者心里明白过来就害怕，央求耶稣离开境界",
+   "ref": "可 5:14",
+   "verses": "14-17",
+   "registered": true,
+   "label": "格拉森人"
+  },
+  {
+   "id": "boat_west",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    2.0
+   ],
+   "scale": 1.6,
+   "action": "耶稣坐船又渡回加利利海西岸靠岸",
+   "ref": "可 5:21",
+   "verses": "21-24",
+   "registered": true
+  },
+  {
+   "id": "jesus_west",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.6
+   ],
+   "action": "海边应允睚鲁，途中医治血漏妇人，后带彼得雅各约翰进睚鲁家拉起闺女",
+   "ref": "可 5:34",
+   "verses": "21-43",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_east",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      0.8,
+      -0.7
+     ]
+    },
+    {
+     "from": 38,
+     "at": [
+      2.4,
+      -1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jairus",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    0.5,
+    -0.5
+   ],
+   "action": "管会堂的俯伏耶稣脚前求救小女儿，后同主回家见女儿起来行走",
+   "ref": "可 5:22",
+   "verses": "22-43",
+   "registered": true,
+   "label": "睚鲁",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      1.6,
+      -0.8
+     ]
+    },
+    {
+     "from": 38,
+     "at": [
+      3.3,
+      -1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "woman_bleeding",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.9,
+    -1.3
+   ],
+   "action": "患十二年血漏，杂在众人中从后头摸耶稣衣裳立时痊愈，俯伏陈明实情",
+   "ref": "可 5:27",
+   "verses": "25-34",
+   "registered": true,
+   "label": "血漏妇人",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      0.0,
+      -0.7
+     ]
+    },
+    {
+     "from": 33,
+     "at": [
+      0.1,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_west",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -0.8
+   ],
+   "count": 1,
+   "action": "同主随行，见众人拥挤却问「谁摸我」",
+   "ref": "可 5:31",
+   "verses": "24-34",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      -0.5,
+      -1.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_west",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    1.7,
+    -1.7
+   ],
+   "count": 1,
+   "action": "海边聚集并跟随拥挤，后在睚鲁家乱嚷哭泣被撵出",
+   "ref": "可 5:24",
+   "verses": "21-40",
+   "registered": true,
+   "label": "众人",
+   "walk": [
+    {
+     "from": 38,
+     "at": [
+      4.5,
+      -2.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jairus_house",
+   "asset": "building.house_nomad",
+   "anchor": "right",
+   "at": [
+    3.0,
+    -2.6
+   ],
+   "scale": 1.35,
+   "action": "管会堂睚鲁的家",
+   "ref": "可 5:38",
+   "verses": "35-43",
+   "registered": true
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "back-left",
+   "at": [
+    1.1,
+    -1.6
+   ],
+   "action": "随耶稣进睚鲁家见证闺女复活",
+   "ref": "可 5:37",
+   "verses": "37-43",
+   "registered": true,
+   "label": "彼得",
+   "walk": [
+    {
+     "from": 38,
+     "at": [
+      1.6,
+      -1.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "james",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "back-left",
+   "at": [
+    0.4,
+    -2.0
+   ],
+   "action": "随耶稣进睚鲁家",
+   "ref": "可 5:37",
+   "verses": "37-43",
+   "registered": true,
+   "label": "雅各",
+   "walk": [
+    {
+     "from": 38,
+     "at": [
+      2.2,
+      -2.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "john",
+   "asset": "person.john.apostle",
+   "anchor": "back-left",
+   "at": [
+    -0.3,
+    -2.2
+   ],
+   "action": "雅各的兄弟约翰，随耶稣进睚鲁家",
+   "ref": "可 5:37",
+   "verses": "37-43",
+   "registered": true,
+   "label": "约翰",
+   "walk": [
+    {
+     "from": 38,
+     "at": [
+      3.0,
+      -2.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "girl",
+   "asset": "person.child.placeholder",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -0.5
+   ],
+   "action": "睚鲁十二岁的女儿，耶稣拉她的手说「大利大古米」，立时起来行走",
+   "ref": "可 5:41",
+   "verses": "35-43",
+   "registered": true,
+   "label": "闺女"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "格拉森赶群鬼使二千猪投海",
+   "focus": [
+    "boat_east",
+    "tomb",
+    "jesus_east",
+    "demoniac",
+    "swine",
+    "swineherds",
+    "gerasene_crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-34",
+   "title": "渡回西岸医血漏妇人",
+   "focus": [
+    "boat_west",
+    "jesus_west",
+    "jairus",
+    "woman_bleeding",
+    "disciples_west",
+    "crowd_west"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "35-43",
+   "title": "进睚鲁家使十二岁闺女起来",
+   "focus": [
+    "jairus_house",
+    "jesus_west",
+    "jairus",
+    "peter",
+    "james",
+    "john",
+    "girl",
+    "crowd_west"
+   ]
+  }
+ ]
+}

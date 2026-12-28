@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "预言神因居民背约使全地空虚荒凉，宴乐止息、城门拆毁、地如醉汉崩裂震动，囚高处众军与地上列王，唯万军之耶和华在锡安作王显荣。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 24:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 24:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 24:1",
+   "verses": "1-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-23",
+   "title": "全地空虚震动与主在锡安作王",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

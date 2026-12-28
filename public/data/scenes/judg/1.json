@@ -1,0 +1,264 @@
+{
+ "book": "judg",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "约书亚死后，犹大与西缅在比色击杀一万人，擒拿亚多尼比色并砍断他手脚大拇指带至耶路撒冷焚城。随后犹大攻希伯仑，俄陀聂夺底璧娶迦勒之女押撒，押撒下驴求田得上下泉；约瑟家攻取伯特利，而便雅悯与北方诸支派却未能赶出平原与坚固城中的迦南人。",
+ "place": {
+  "id": "gen_moriah",
+  "zh": "比色 · 耶路撒冷 · 希伯仑 · 伯特利",
+  "ref": "士 1:8"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "israelites_judah",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2,
+    0.2
+   ],
+   "action": "犹大与西缅在比色击杀敌军，带亚多尼比色到耶路撒冷并攻城放火",
+   "ref": "士 1:4",
+   "verses": "1-8",
+   "registered": true,
+   "label": "犹大兵"
+  },
+  {
+   "id": "canaanites_bezek",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "action": "比色的迦南人与比利洗人被杀败",
+   "ref": "士 1:4",
+   "verses": "4-6",
+   "registered": true,
+   "label": "迦南军"
+  },
+  {
+   "id": "adonibezek",
+   "asset": "person.adonibezek.prime",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.3
+   ],
+   "action": "逃跑被拿、砍手脚大拇指，带到耶路撒冷死在那里",
+   "ref": "士 1:5",
+   "verses": "5-7",
+   "registered": true,
+   "label": "比色王",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -0.4,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jerusalem_ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.4
+   ],
+   "action": "犹大人攻取耶路撒冷，放火烧城",
+   "ref": "士 1:8",
+   "verses": "8",
+   "registered": true
+  },
+  {
+   "id": "caleb",
+   "asset": "person.caleb.elder",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "应许夺基列西弗者娶押撒，又赐上泉下泉并赶出亚衲三族长",
+   "ref": "士 1:12",
+   "verses": "12-20",
+   "registered": true,
+   "label": "迦勒"
+  },
+  {
+   "id": "othniel",
+   "asset": "person.othniel.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.1
+   ],
+   "action": "夺取底璧（基列西弗），娶迦勒之女押撒为妻",
+   "ref": "士 1:13",
+   "verses": "13-15",
+   "registered": true,
+   "label": "俄陀聂"
+  },
+  {
+   "id": "achsah",
+   "asset": "person.achsah.prime",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.1
+   ],
+   "action": "过门时下驴向父亲迦勒求田与水泉",
+   "ref": "士 1:14",
+   "verses": "12-15",
+   "registered": true,
+   "label": "押撒"
+  },
+  {
+   "id": "donkey",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.2
+   ],
+   "count": 1,
+   "action": "押撒下驴时所骑的驴",
+   "ref": "士 1:14",
+   "verses": "14",
+   "registered": true
+  },
+  {
+   "id": "iron_chariots",
+   "asset": "prop.canaan_iron_chariot",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -1.2
+   ],
+   "count": 2,
+   "action": "平原居民所有的铁车",
+   "ref": "士 1:19",
+   "verses": "19",
+   "registered": true
+  },
+  {
+   "id": "joseph_spies",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.3
+   ],
+   "action": "约瑟家派人窥探伯特利并攻取该城",
+   "ref": "士 1:23",
+   "verses": "22-25",
+   "registered": true,
+   "label": "约瑟家"
+  },
+  {
+   "id": "bethel_informant",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "指明进城之路，全家获放行往赫人之地",
+   "ref": "士 1:24",
+   "verses": "24-26",
+   "registered": true,
+   "label": "出城人"
+  },
+  {
+   "id": "bethel_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -2
+   ],
+   "action": "伯特利城（起先名叫路斯）",
+   "ref": "士 1:22",
+   "verses": "22-25",
+   "registered": true
+  },
+  {
+   "id": "tribes_north",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.4
+   ],
+   "action": "玛拿西、以法莲、西布伦、亚设、拿弗他利与但未能赶出迦南人",
+   "ref": "士 1:28",
+   "verses": "27-36",
+   "registered": true,
+   "label": "北支派"
+  },
+  {
+   "id": "canaan_cities",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -1.8
+   ],
+   "action": "伯善、他纳、米吉多、基色等平原与沿海坚固城",
+   "ref": "士 1:27",
+   "verses": "27-35",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "犹大与西缅在比色败亚多尼比色",
+   "focus": [
+    "israelites_judah",
+    "canaanites_bezek",
+    "adonibezek",
+    "jerusalem_ruins"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-20",
+   "title": "攻希伯仑与俄陀聂夺底璧娶押撒",
+   "focus": [
+    "caleb",
+    "othniel",
+    "achsah",
+    "donkey",
+    "iron_chariots"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "21-26",
+   "title": "便雅悯未逐耶布斯约瑟取伯特利",
+   "focus": [
+    "joseph_spies",
+    "bethel_informant",
+    "bethel_city"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "27-36",
+   "title": "北方诸支派未逐迦南人仅令服苦",
+   "focus": [
+    "tribes_north",
+    "canaan_cities"
+   ]
+  }
+ ]
+}

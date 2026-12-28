@@ -1,0 +1,70 @@
+{
+  "book": "rev",
+  "chapter": 18,
+  "status": "reviewed",
+  "description": "大权柄天使宣告巴比伦大城倾倒成鬼魔巢穴，天声呼民出城；地上君王、贩卖金银奴仆货物的客商及众水手远远看烟哀哭，大力天使投磨石入海喻永灭。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 18:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰在拔摩海岛奉命记录所见异象所用的书卷与苇笔（启 1:19）",
+      "ref": "启 1:19",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛领受并忠实记录所见的异象（异象意象不画成实物）",
+      "ref": "启 18:1",
+      "verses": "1-24",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "大巴比伦倾倒君王客商远远哭",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

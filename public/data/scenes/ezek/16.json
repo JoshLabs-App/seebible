@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "长篇比喻耶路撒冷本如抛弃田野的初生女婴，蒙神救活赐华服美饰成王后，反倚仗美貌向埃及亚述迦勒底行淫献儿女经火，罪过重于撒玛利亚所多玛，终仍蒙神追念立永约。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 16:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 16:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 16:1",
+   "verses": "1-63",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 16:1",
+   "verses": "1-63",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-63",
+   "title": "圣城弃婴蒙养却行淫终立永约",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

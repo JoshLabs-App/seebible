@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "bookId": "jonah",
+ "people": {
+  "jonah": {
+   "zh": "约拿",
+   "figureId": "jonah"
+  },
+  "shipmaster": {
+   "zh": "船主"
+  },
+  "nineveh_king": {
+   "zh": "尼尼微王"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 3,
+    "title": "约拿躲避神下约帕登船逃走",
+    "event": "耶和华命亚米太的儿子约拿往尼尼微大城呼喊，他却起来逃往他施躲避耶和华；下到约帕付了船价，上船与船上的人同往他施。",
+    "placeId": "ke_joppa",
+    "placeLabel": "约帕海岸",
+    "placeRef": "拿 1:3",
+    "cast": [
+     "jonah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拿 1:3"
+     },
+     {
+      "kind": "boat",
+      "count": 1,
+      "ref": "拿 1:3"
+     }
+    ],
+    "stage": {
+     "lat": 32.054,
+     "lon": 34.754,
+     "label": "约帕海岸",
+     "clearKm": 4
+    },
+    "approx": true,
+    "placeNote": "台口落于「约帕海岸」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 4,
+    "to": 10,
+    "title": "海中起大风掣签掣出约拿",
+    "event": "海中狂风大作，水手惧怕抛货，船主唤醒沉睡底舱的约拿；众人掣签掣出约拿，盘问得知他是敬畏创造沧海旱地之神的希伯来人且正躲避神，便大大惧怕。",
+    "placeId": "ke_joppa",
+    "placeLabel": "往他施海途中",
+    "placeRef": "拿 1:4",
+    "placeNote": "经文记船离约帕后在往他施海中遇风浪与大鱼，未指明具体海域；台口取约帕海岸示意，人物立于东侧陆地、船与大鱼在西侧海面。",
+    "cast": [
+     "jonah",
+     "shipmaster"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拿 1:5"
+     },
+     {
+      "kind": "boat",
+      "ref": "拿 1:5"
+     }
+    ],
+    "stage": {
+     "lat": 32.054,
+     "lon": 34.754,
+     "label": "约帕海岸",
+     "clearKm": 4
+    },
+    "approx": true
+   },
+   {
+    "from": 11,
+    "to": 16,
+    "title": "水手抛约拿入海狂浪止息",
+    "event": "水手竭力荡桨拢岸不能，只得依约拿之言求告耶和华，将他抬起抛在海中；海的狂浪立即平息，那些人大大敬畏耶和华，向神献祭并许愿。",
+    "placeId": "ke_joppa",
+    "placeLabel": "大海风浪中",
+    "placeRef": "拿 1:15",
+    "placeNote": "经文记船离约帕后在往他施海中遇风浪与大鱼，未指明具体海域；台口取约帕海岸示意，人物立于东侧陆地、船与大鱼在西侧海面。",
+    "cast": [
+     "jonah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拿 1:13"
+     }
+    ],
+    "stage": {
+     "lat": 32.054,
+     "lon": 34.754,
+     "label": "约帕海岸",
+     "clearKm": 4
+    },
+    "approx": true
+   },
+   {
+    "from": 17,
+    "to": 17,
+    "title": "大鱼吞约拿在腹中三日三夜",
+    "event": "耶和华安排一条大鱼吞了约拿，他在鱼腹中三日三夜。",
+    "placeId": "ke_joppa",
+    "placeLabel": "大鱼腹中",
+    "placeRef": "拿 1:17",
+    "placeNote": "经文记船离约帕后在往他施海中遇风浪与大鱼，未指明具体海域；台口取约帕海岸示意，人物立于东侧陆地、船与大鱼在西侧海面。",
+    "cast": [
+     "jonah"
+    ],
+    "scene": [
+     {
+      "kind": "fish",
+      "count": 1,
+      "ref": "拿 1:17"
+     }
+    ],
+    "stage": {
+     "lat": 32.054,
+     "lon": 34.754,
+     "label": "约帕海岸",
+     "clearKm": 4
+    },
+    "approx": true
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "约拿在鱼腹中祷告仰望圣殿",
+    "event": "约拿在鱼腹中从阴间深处求告耶和华，忆述大水环绕、海草缠头之境仍仰望圣殿并许愿献感谢祭，宣告救恩出于耶和华。",
+    "placeId": "ke_joppa",
+    "placeLabel": "大鱼腹中",
+    "placeRef": "拿 2:1",
+    "quiet": true,
+    "placeNote": "经文未记鱼腹所在海域及将约拿吐在何处旱地；台口取地中海东岸旱地作示意。",
+    "cast": [
+     "jonah"
+    ],
+    "scene": [
+     {
+      "kind": "fish",
+      "count": 1,
+      "ref": "拿 2:1"
+     }
+    ],
+    "stage": {
+     "lat": 32.5,
+     "lon": 34.896,
+     "label": "地中海东岸旱地",
+     "clearKm": 5
+    },
+    "approx": true
+   },
+   {
+    "from": 10,
+    "to": 10,
+    "title": "鱼把约拿吐在旱地上",
+    "event": "耶和华吩咐鱼，鱼就把约拿吐在旱地上。",
+    "placeId": "ke_joppa",
+    "placeLabel": "旱地岸边",
+    "placeRef": "拿 2:10",
+    "placeNote": "经文未记鱼腹所在海域及将约拿吐在何处旱地；台口取地中海东岸旱地作示意。",
+    "cast": [
+     "jonah"
+    ],
+    "stage": {
+     "lat": 32.5,
+     "lon": 34.896,
+     "label": "地中海东岸旱地",
+     "clearKm": 5
+    },
+    "approx": true
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 4,
+    "title": "约拿赴尼尼微宣告四十日倾覆",
+    "event": "耶和华的话二次临到约拿，他便照吩咐起来往极大有三日路程的尼尼微去；进城走了一日，宣告再等四十日尼尼微必倾覆。",
+    "placeId": "ke_nineveh",
+    "placeLabel": "尼尼微城",
+    "placeRef": "拿 3:3",
+    "cast": [
+     "jonah"
+    ],
+    "scene": [
+     {
+      "kind": "city",
+      "ref": "拿 3:2"
+     }
+    ],
+    "stage": {
+     "lat": 36.359,
+     "lon": 43.153,
+     "label": "尼尼微城",
+     "clearKm": 4
+    },
+    "approx": true,
+    "placeNote": "台口落于「尼尼微城」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 5,
+    "to": 10,
+    "title": "尼尼微王与通城禁食悔改蒙怜",
+    "event": "尼尼微人信服神披麻禁食；王下宝座脱朝服披麻坐灰，令民与牛羊皆禁食切求并离开恶道；神察看他们的行为，便后悔不降所说灾祸。",
+    "placeId": "ke_nineveh",
+    "placeLabel": "尼尼微城",
+    "placeRef": "拿 3:5",
+    "cast": [
+     "nineveh_king"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拿 3:5"
+     },
+     {
+      "kind": "cattle",
+      "ref": "拿 3:7"
+     },
+     {
+      "kind": "sheep",
+      "ref": "拿 3:7"
+     }
+    ],
+    "stage": {
+     "lat": 36.359,
+     "lon": 43.153,
+     "label": "尼尼微城",
+     "clearKm": 4
+    },
+    "approx": true,
+    "placeNote": "台口落于「尼尼微城」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 4,
+    "title": "约拿见城免灾发怒求死遭问",
+    "event": "约拿因神不降灾大大不悦发怒，祷告称早知神有恩典怜悯才急逃他施，求神取其性命；耶和华反问他这样发怒岂合乎理。",
+    "placeId": "ke_nineveh",
+    "placeLabel": "尼尼微城",
+    "placeRef": "拿 4:1",
+    "cast": [
+     "jonah"
+    ],
+    "stage": {
+     "lat": 36.359,
+     "lon": 43.153,
+     "label": "尼尼微城",
+     "clearKm": 4
+    },
+    "approx": true,
+    "placeNote": "台口落于「尼尼微城」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 5,
+    "to": 11,
+    "title": "城东搭棚看蓖麻枯受主教导",
+    "event": "约拿出城东边搭棚坐荫观望；神安排蓖麻遮头又命虫咬枯，以东风日晒使他发昏求死，借此晓谕他岂不更当爱惜尼尼微十二万多民与牲畜。",
+    "placeId": "ke_nineveh",
+    "placeLabel": "尼尼微城东",
+    "placeRef": "拿 4:5",
+    "cast": [
+     "jonah"
+    ],
+    "scene": [
+     {
+      "kind": "booth",
+      "ref": "拿 4:5"
+     },
+     {
+      "kind": "city",
+      "ref": "拿 4:11"
+     }
+    ],
+    "stage": {
+     "lat": 36.359,
+     "lon": 43.175,
+     "label": "尼尼微城东",
+     "clearKm": 5
+    },
+    "approx": true,
+    "placeNote": "经文记约拿出城坐在尼尼微城东搭棚，台口取尼尼微城东郊野示意。"
+   }
+  ]
+ }
+}

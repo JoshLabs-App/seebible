@@ -1,0 +1,144 @@
+{
+ "book": "judg",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "耶和华的使者从吉甲上到波金责备以色列人未拆外邦祭坛反与立约，百姓放声大哭并献祭。约书亚一百一十岁逝世葬在亭拿希烈，那世代归列祖后兴起的后代离弃耶和华事奉诸巴力与亚斯他录；从此陷入犯罪受压、呼求神兴士师拯救、士师死后又更甚行恶的循环。",
+ "place": {
+  "id": "gen_bethel",
+  "zh": "波金 · 亭拿希烈",
+  "ref": "士 2:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "bochim_people",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.3
+   ],
+   "action": "在波金听见使者责备放声而哭，并向耶和华献祭",
+   "ref": "士 2:4",
+   "verses": "1-5",
+   "registered": true,
+   "label": "以色列众"
+  },
+  {
+   "id": "bochim_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.8
+   ],
+   "action": "众人在波金向耶和华献祭之坛",
+   "ref": "士 2:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.3
+   ],
+   "action": "正一百一十岁离世，葬在以法莲山地亭拿希烈",
+   "ref": "士 2:8",
+   "verses": "6-9",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "elders_generation",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.2
+   ],
+   "action": "见耶和华大事的长老事奉神，其后归列祖",
+   "ref": "士 2:7",
+   "verses": "7-10",
+   "registered": true,
+   "label": "那世代人"
+  },
+  {
+   "id": "inheritance_land",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.6
+   ],
+   "action": "以法莲山地亭拿希烈地业",
+   "ref": "士 2:9",
+   "verses": "6-9",
+   "registered": true
+  },
+  {
+   "id": "cycle_israel",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.3
+   ],
+   "action": "离弃耶和华事奉诸巴力，受欺压哀求后又偏离正道",
+   "ref": "士 2:11",
+   "verses": "11-23",
+   "registered": true,
+   "label": "后世百姓"
+  },
+  {
+   "id": "enemies",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.4
+   ],
+   "action": "四围抢夺欺压以色列人的仇敌",
+   "ref": "士 2:14",
+   "verses": "14-21",
+   "registered": true,
+   "label": "四围仇敌"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "使者在波金责备百姓痛哭献祭",
+   "focus": [
+    "bochim_people",
+    "bochim_altar"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-10",
+   "title": "约书亚葬亭拿希烈后世离弃神",
+   "focus": [
+    "joshua",
+    "elders_generation",
+    "inheritance_land"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "11-23",
+   "title": "拜巴力受压呼求兴士师循环总纲",
+   "focus": [
+    "cycle_israel",
+    "enemies"
+   ]
+  }
+ ]
+}

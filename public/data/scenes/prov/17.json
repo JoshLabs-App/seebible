@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 17,
+  "status": "reviewed",
+  "description": "教导设筵满屋相争不如有块干饼相安，耶和华如炼银鼎与炼金炉熬炼人心；比喻宁遇丢崽子的母熊莫遇行愚妄的愚昧人，朋友时常亲爱、弟兄为患难而生，愚昧人静默也可算为聪明。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 17:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 17:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-28",
+      "title": "干饼相安胜满屋相争与友爱",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

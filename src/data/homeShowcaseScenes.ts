@@ -39,7 +39,7 @@ export const HOME_SHOWCASE_SCENES: readonly HomeShowcaseScene[] = [
   {
     id: 'jerusalem_temple',
     title: '耶路撒冷 · 所罗门圣殿',
-    subtitle: '摩利亚山上的圣殿、祭坛青烟与昼夜守护',
+    subtitle: '摩利亚山上的圣殿、祭坛青烟与昼夜守望',
     scriptureRef: '王上 6:1',
     eraId: 'kingdom_exile',
     eraLabel: '王国时期',

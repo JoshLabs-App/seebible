@@ -1,0 +1,261 @@
+{
+ "book": "lev",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "亚伦的儿子拿答、亚比户各拿香炉献上凡火，有火从耶和华面前出来烧灭二人，亚伦默默不言。摩西召米沙利、以利撒反将二人穿着袍子从圣所前抬到营外，吩咐亚伦和以利亚撒、以他玛不可蓬头散发也不可出会幕门，又颁祭司进会幕禁酒定例，并论所剩素祭与赎罪祭公山羊。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕前",
+  "ref": "利 10:4"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.5
+   ],
+   "action": "西奈山圣所与会幕门口",
+   "ref": "利 10:7",
+   "verses": "1-20",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.5
+   ],
+   "action": "坛旁与焚烧赎罪祭公山羊之处",
+   "ref": "利 10:12",
+   "verses": "1-20",
+   "registered": true
+  },
+  {
+   "id": "nadab",
+   "asset": "person.nadab.prime",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    -0.8
+   ],
+   "action": "拿香炉献凡火被火烧灭",
+   "ref": "利 10:1",
+   "verses": "1-2",
+   "label": "拿答",
+   "registered": true
+  },
+  {
+   "id": "abihu",
+   "asset": "person.abihu.prime",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.8
+   ],
+   "action": "拿香炉献凡火被火烧灭",
+   "ref": "利 10:1",
+   "verses": "1-2",
+   "label": "亚比户",
+   "registered": true
+  },
+  {
+   "id": "censers",
+   "asset": "prop.golden_censer",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.5
+   ],
+   "count": 2,
+   "spread": 0.6,
+   "action": "拿答、亚比户各拿的香炉",
+   "ref": "利 10:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "fire_judgment",
+   "asset": "prop.pillar_of_fire",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -1.2
+   ],
+   "action": "有火从耶和华面前出来烧灭二人",
+   "ref": "利 10:2",
+   "verses": "2-2",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.7
+   ],
+   "action": "宣讲圣洁警戒、召人抬尸并询赎罪祭",
+   "ref": "利 10:3",
+   "verses": "3-20",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -1.1,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.8
+   ],
+   "action": "默默不言，后向摩西申明遇灾未食祭肉",
+   "ref": "利 10:3",
+   "verses": "3-20",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.8
+   ],
+   "action": "亚伦剩下的儿子，遵命留守会幕",
+   "ref": "利 10:6",
+   "verses": "6-20",
+   "label": "以利亚撒",
+   "registered": true
+  },
+  {
+   "id": "ithamar",
+   "asset": "person.ithamar.priest",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.9
+   ],
+   "action": "亚伦剩下的儿子，遵命留守会幕（暂用利未人通用像）",
+   "ref": "利 10:6",
+   "verses": "6-20",
+   "label": "以他玛",
+   "registered": true
+  },
+  {
+   "id": "mishael",
+   "asset": "person.jonathan_levite.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0
+   ],
+   "action": "受召从圣所前将二人抬往营外（暂用利未人像）",
+   "ref": "利 10:4",
+   "verses": "4-5",
+   "label": "米沙利",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -4,
+      1.8
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "elzaphan",
+   "asset": "person.elzaphan.prime",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0
+   ],
+   "action": "受召同将二人抬往营外（非武装利未人，暂用通用像）",
+   "ref": "利 10:4",
+   "verses": "4-5",
+   "label": "以利撒反",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -3.2,
+      1.9
+     ]
+    }
+   ],
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "拿答亚比户献凡火遭火灭",
+   "focus": [
+    "tabernacle",
+    "nadab",
+    "abihu",
+    "censers",
+    "fire_judgment"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-5",
+   "title": "亚伦默然与二人抬尸出营",
+   "focus": [
+    "moses",
+    "aaron",
+    "mishael",
+    "elzaphan"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "6-11",
+   "title": "不可出幕门与进幕禁酒之例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "eleazar",
+    "ithamar"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "12-20",
+   "title": "论圣物之分与亚伦陈情",
+   "focus": [
+    "altar_burnt",
+    "moses",
+    "aaron",
+    "eleazar",
+    "ithamar"
+   ]
+  }
+ ]
+}

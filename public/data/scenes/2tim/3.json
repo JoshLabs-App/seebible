@@ -1,0 +1,56 @@
+{
+  "book": "2tim",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "预言末世危险日子人专顾自己贪财有敬虔外貌却背实意，如雅尼佯庇敌挡摩西终必显出愚昧；追述己在安提阿、以哥念、路司得所受逼迫均蒙主救，申明圣经都是神所默示叫属神者完全行善。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中",
+    "ref": "提后 1:17"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提后 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "提后 3:1",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "提后 3:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "末世危险与圣经神所默示",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

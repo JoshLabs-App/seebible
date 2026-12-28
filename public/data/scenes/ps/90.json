@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 90,
+  "status": "reviewed",
+  "description": "神人摩西向世世代代作人居所的亘古之神祈祷，感叹千年在神眼中如已过昨日与夜间一更，世人如早晨发芽生长、晚上割下枯干的草，不过七八十岁转眼如飞而去；恳求指教数算日子得智慧心，早早饱得慈爱并坚立手所作的工。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 90:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 90:5",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "moses",
+      "asset": "person.moses.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "神人摩西向主祈祷求指教数算日子",
+      "ref": "诗 90:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "摩西"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "摩西祈祷求数算短暂年日",
+      "focus": [
+        "moses"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

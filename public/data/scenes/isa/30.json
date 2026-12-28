@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 30,
+ "status": "reviewed",
+ "description": "斥悖逆儿女不求问神反驮宝物经险地往琐安哈内斯投靠徒劳无益的埃及；命以赛亚刻版留证，因民厌听正直言拒平静安稳反恃快马致逃奔。；转而应许主必等候施恩怜悯哭求的锡安百姓，教师不再隐藏、耳闻指路正道，雨降五谷丰登；复宣告主威严之声与硫磺火早已为亚述王备好。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 30:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 30:1",
+   "verses": "1-33",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 30:1",
+   "verses": "1-33",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "责悖逆下埃及求援并令刻版传留",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-33",
+   "title": "主等候施恩赐教师并与亚述交战",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

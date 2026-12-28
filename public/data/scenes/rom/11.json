@@ -1,0 +1,65 @@
+{
+  "book": "rom",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "申明神未弃绝百姓仍有按恩典拣选的余数；以好橄榄树被折旧枝、野橄榄得接为例，劝勉外邦信徒不可向旧枝夸口，当心存敬畏站立在神的恩慈里。启示外邦人添满后以色列全家都要得救，因神的恩赐与选召没有后悔，神圈众人在不顺服中为要怜恤众人；末了赞美神深哉的智慧知识与万有归于他。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "罗 11:1",
+      "verses": "1-36",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 11:1",
+      "verses": "1-36",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "神的余数恩典与野橄榄接枝警戒",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "25-36",
+      "title": "以色列全家得救奥秘与荣耀颂赞",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

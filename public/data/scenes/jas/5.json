@@ -1,0 +1,65 @@
+{
+  "book": "jas",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "警告富足人积攒钱财亏欠收割工钱、定罪杀害义人，苦难将临；劝弟兄效法农夫等候秋雨春雨及众先知与约伯忍耐直到主来。教导无论何誓都不可起、说话诚实；劝受苦者祷告、喜乐者歌颂，病者请长老抹油代祷，彼此认罪代求效法以利亚并挽回迷路之人。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷（拟）",
+    "ref": "雅 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "雅 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "雅 5:1",
+      "verses": "1-20",
+      "registered": true
+    },
+    {
+      "id": "james",
+      "asset": "person.james_brother.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "雅各安静书写书信劝勉众圣徒",
+      "ref": "雅 5:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "雅各"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "责富足亏欠工钱勉忍耐候主",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-20",
+      "title": "不可起誓并为病人代求回转",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    }
+  ]
+}

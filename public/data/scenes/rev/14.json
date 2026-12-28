@@ -1,0 +1,80 @@
+{
+  "book": "rev",
+  "chapter": 14,
+  "status": "reviewed",
+  "description": "见羔羊与额有父及羔羊名十四万四千人站锡安山唱新歌；三天使先后飞空传永远福音、宣巴比伦倾倒、警拜兽受永刑，圣灵证主里死人有福。见坐白云头戴金冠像人子者抛快镰刀收割熟透庄稼，另天使收取地上葡萄丢神忿怒大酒榨，城外酒榨流血高至马嚼环远六百里。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 14:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-20",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰奉命将所看见听见的写在书上所用的书卷与苇笔",
+      "ref": "启 14:13",
+      "verses": "1-20",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛领受并忠实记录所见的异象（异象意象不画成实物）",
+      "ref": "启 14:2",
+      "verses": "1-20",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "锡安山羔羊与三天使空中宣告",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-20",
+      "title": "白云上人子镰刀收割与大酒榨",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

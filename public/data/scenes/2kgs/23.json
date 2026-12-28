@@ -1,0 +1,711 @@
+{
+  "book": "2kgs",
+  "chapter": 23,
+  "status": "reviewed",
+  "description": "王差人招聚犹大和耶路撒冷的众长老，王和众民上到耶和华的殿，王把约书念给他们听，站在柱旁在耶和华面前立约，众民都服从这约。王吩咐大祭司希勒家等把为巴力和亚舍拉并天上万象所造的器皿搬出来，在汲沦溪旁的田间烧了；废去偶像祭司，污秽邱坛，拆毁欣嫩子谷的陀斐特、献给日头的马、殿两院和亚哈斯楼顶的坛。约西亚又在伯特利拆毁耶罗波安所筑的坛，从坟墓里取出骸骨烧在坛上，看见神人的墓碑，吩咐不要挪移他的骸骨。王吩咐众民守逾越节，自士师时代以来没有守过这样的逾越节。约西亚十八年之后，埃及王法老尼哥上到伯拉河攻击亚述王，约西亚去抵挡，被杀在米吉多，臣仆用车将尸首送到耶路撒冷，葬在自己的坟墓里；国民膏他儿子约哈斯作王，三个月后法老尼哥将约哈斯锁禁在利比拉，立以利亚敬为约雅敬，罚犹大国银一百他连得、金一他连得，约雅敬征取金银给法老。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷、伯特利、米吉多与利比拉",
+    "ref": "王下 23:2"
+  },
+  "time": {
+    "zh": "约西亚十八年至约雅敬年间，各段相隔数年",
+    "ref": "王下 23:23",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple_jer",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -1.8
+      ],
+      "action": "众人一同上到的耶和华的殿",
+      "ref": "王下 23:2",
+      "verses": "1-3",
+      "registered": true
+    },
+    {
+      "id": "josiah",
+      "asset": "person.josiah.prime",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "把约书念给众人听，站在柱旁立约",
+      "ref": "王下 23:2",
+      "verses": "1-3",
+      "registered": true,
+      "label": "约西亚"
+    },
+    {
+      "id": "pillars",
+      "asset": "building.jachin_boaz_bronze_pillars",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -1.2
+      ],
+      "action": "王站在其旁立约的柱",
+      "ref": "王下 23:3",
+      "verses": "3",
+      "registered": true
+    },
+    {
+      "id": "book",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.9
+      ],
+      "action": "王念给众人听的约书",
+      "ref": "王下 23:2",
+      "verses": "2-3",
+      "registered": true
+    },
+    {
+      "id": "elders",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.5
+      ],
+      "action": "被招聚来的犹大和耶路撒冷的众长老（小群示意）",
+      "ref": "王下 23:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "长老",
+      "count": 6,
+      "spread": 0.9
+    },
+    {
+      "id": "prophets",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.8
+      ],
+      "action": "一同上到殿里的先知",
+      "ref": "王下 23:2",
+      "verses": "2",
+      "registered": true,
+      "label": "先知",
+      "count": 2,
+      "spread": 0.6
+    },
+    {
+      "id": "crowd",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        1.0
+      ],
+      "action": "一同上到殿里的百姓，无论大小（小群示意）",
+      "ref": "王下 23:2",
+      "verses": "2-3",
+      "registered": true,
+      "label": "百姓",
+      "count": 10,
+      "spread": 1.0
+    },
+    {
+      "id": "josiah_clean",
+      "asset": "person.josiah.prime",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.3
+      ],
+      "action": "吩咐搬出器皿、废去偶像祭司、拆毁坛，污秽邱坛",
+      "ref": "王下 23:4",
+      "verses": "4-14",
+      "registered": true,
+      "label": "约西亚"
+    },
+    {
+      "id": "hilkiah",
+      "asset": "person.hilkiah.priest",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.4
+      ],
+      "action": "奉王命将器皿从殿里搬出来的大祭司",
+      "ref": "王下 23:4",
+      "verses": "4",
+      "registered": true,
+      "label": "希勒家"
+    },
+    {
+      "id": "vessels",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.95
+      ],
+      "action": "为巴力、亚舍拉和天上万象所造的器皿",
+      "ref": "王下 23:4",
+      "verses": "4",
+      "registered": true
+    },
+    {
+      "id": "burn_fire",
+      "asset": "prop.torch_fire",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.8
+      ],
+      "action": "在汲沦溪旁的田间烧了器皿的火",
+      "ref": "王下 23:4",
+      "verses": "4-6",
+      "registered": true
+    },
+    {
+      "id": "kidron",
+      "asset": "building.brook_kidron",
+      "anchor": "center",
+      "at": [
+        2.5,
+        -1.4
+      ],
+      "action": "耶路撒冷外的汲沦溪",
+      "ref": "王下 23:4",
+      "verses": "4-12",
+      "registered": true
+    },
+    {
+      "id": "priests",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.8
+      ],
+      "action": "从犹大的城邑带来的众祭司（小群示意）",
+      "ref": "王下 23:8",
+      "verses": "8-9",
+      "registered": true,
+      "label": "祭司",
+      "count": 4,
+      "spread": 0.7
+    },
+    {
+      "id": "sun_horses",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        -2.8,
+        -0.5
+      ],
+      "action": "犹大列王向日头所献的马",
+      "ref": "王下 23:11",
+      "verses": "11",
+      "registered": true,
+      "count": 2,
+      "spread": 0.6
+    },
+    {
+      "id": "roof_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.2
+      ],
+      "action": "亚哈斯楼顶上和殿两院中被拆毁的坛",
+      "ref": "王下 23:12",
+      "verses": "12",
+      "registered": true
+    },
+    {
+      "id": "josiah_bethel",
+      "asset": "person.josiah.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "来到伯特利，拆毁坛，污秽坛，看见坟墓和墓碑",
+      "ref": "王下 23:15",
+      "verses": "15-20",
+      "registered": true,
+      "label": "约西亚"
+    },
+    {
+      "id": "bethel_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -1.0
+      ],
+      "action": "耶罗波安所筑、被约西亚拆毁焚烧的伯特利的坛",
+      "ref": "王下 23:15",
+      "verses": "15-16",
+      "registered": true
+    },
+    {
+      "id": "altar_fire",
+      "asset": "prop.torch_fire",
+      "anchor": "center",
+      "at": [
+        1.9,
+        0.2
+      ],
+      "action": "焚烧坛并烧骸骨的火",
+      "ref": "王下 23:15",
+      "verses": "15-16",
+      "registered": true
+    },
+    {
+      "id": "mount_tombs",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -1.3
+      ],
+      "action": "约西亚看见的山上的坟墓",
+      "ref": "王下 23:16",
+      "verses": "16",
+      "registered": true
+    },
+    {
+      "id": "attendants",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.8
+      ],
+      "action": "奉王命去取坟墓里骸骨的人（小群示意）",
+      "ref": "王下 23:16",
+      "verses": "16",
+      "registered": true,
+      "label": "随从",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "godman_tomb",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        2.7,
+        -1.3
+      ],
+      "action": "从犹大来的神人的坟墓",
+      "ref": "王下 23:17",
+      "verses": "17-18",
+      "registered": true
+    },
+    {
+      "id": "bethel_men",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.9
+      ],
+      "action": "回答王的那城里的人（小群示意）",
+      "ref": "王下 23:17",
+      "verses": "17-18",
+      "registered": true,
+      "label": "城里人",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "josiah_pass",
+      "asset": "person.josiah.prime",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "吩咐众民守逾越节",
+      "ref": "王下 23:21",
+      "verses": "21-28",
+      "registered": true,
+      "label": "约西亚"
+    },
+    {
+      "id": "passover_meal",
+      "asset": "prop.passover_bread_cup",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.4
+      ],
+      "action": "约西亚十八年在耶路撒冷所守的逾越节",
+      "ref": "王下 23:23",
+      "verses": "21-23",
+      "registered": true
+    },
+    {
+      "id": "pass_people",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.6
+      ],
+      "action": "奉命守逾越节的众民（小群示意）",
+      "ref": "王下 23:21",
+      "verses": "21-23",
+      "registered": true,
+      "label": "众民",
+      "count": 12,
+      "spread": 1.0
+    },
+    {
+      "id": "neco",
+      "asset": "person.pharaoh_neco",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.3
+      ],
+      "action": "上到伯拉河攻击亚述王，在米吉多遇见约西亚",
+      "ref": "王下 23:29",
+      "verses": "29",
+      "registered": true,
+      "label": "尼哥"
+    },
+    {
+      "id": "josiah_megiddo",
+      "asset": "person.josiah.prime",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "去抵挡法老尼哥，在米吉多被杀",
+      "ref": "王下 23:29",
+      "verses": "29",
+      "registered": true,
+      "label": "约西亚"
+    },
+    {
+      "id": "judah_guard",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.8
+      ],
+      "action": "随约西亚去抵挡的人（小群示意）",
+      "ref": "王下 23:29",
+      "verses": "29",
+      "registered": true,
+      "label": "随从",
+      "count": 5,
+      "spread": 0.8
+    },
+    {
+      "id": "servants",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.7
+      ],
+      "action": "用车把约西亚的尸首从米吉多送到耶路撒冷的臣仆",
+      "ref": "王下 23:30",
+      "verses": "30",
+      "registered": true,
+      "label": "臣仆",
+      "count": 4,
+      "spread": 0.7
+    },
+    {
+      "id": "chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.7
+      ],
+      "action": "送约西亚尸首的车",
+      "ref": "王下 23:30",
+      "verses": "30",
+      "registered": true
+    },
+    {
+      "id": "josiah_tomb",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -1.5
+      ],
+      "action": "约西亚自己的坟墓",
+      "ref": "王下 23:30",
+      "verses": "30",
+      "registered": true
+    },
+    {
+      "id": "jehoahaz",
+      "asset": "person.jehoahaz_judah.king",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.3
+      ],
+      "action": "被国民膏立为王，二十三岁登基，作王三个月",
+      "ref": "王下 23:30",
+      "verses": "30-32",
+      "registered": true,
+      "label": "约哈斯"
+    },
+    {
+      "id": "people_anoint",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        2.8,
+        0.9
+      ],
+      "action": "膏约哈斯作王的国民（小群示意）",
+      "ref": "王下 23:30",
+      "verses": "30",
+      "registered": true,
+      "label": "国民",
+      "count": 6,
+      "spread": 0.8
+    },
+    {
+      "id": "neco_riblah",
+      "asset": "person.pharaoh_neco",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.2
+      ],
+      "action": "将约哈斯锁禁在利比拉，立以利亚敬为王并改名",
+      "ref": "王下 23:33",
+      "verses": "33-34",
+      "registered": true,
+      "label": "尼哥"
+    },
+    {
+      "id": "jehoahaz_chained",
+      "asset": "person.jehoahaz_judah.king",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.3
+      ],
+      "action": "被锁禁在利比拉，不许在耶路撒冷作王，后被带到埃及",
+      "ref": "王下 23:33",
+      "verses": "33-34",
+      "registered": true,
+      "label": "约哈斯"
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.9
+      ],
+      "action": "锁禁约哈斯的锁链",
+      "ref": "王下 23:33",
+      "verses": "33",
+      "registered": true
+    },
+    {
+      "id": "fine",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.9
+      ],
+      "action": "罚犹大国的银子一百他连得、金子一他连得",
+      "ref": "王下 23:33",
+      "verses": "33",
+      "registered": true
+    },
+    {
+      "id": "jehoiakim_named",
+      "asset": "person.jehoiakim.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.2
+      ],
+      "action": "被法老尼哥立为王，改名叫约雅敬",
+      "ref": "王下 23:34",
+      "verses": "34",
+      "registered": true,
+      "label": "约雅敬"
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.8
+      ],
+      "action": "约雅敬在耶路撒冷作王的王宫",
+      "ref": "王下 23:36",
+      "verses": "36-37",
+      "registered": true
+    },
+    {
+      "id": "jehoiakim",
+      "asset": "person.jehoiakim.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "向国民征取金银给法老尼哥，在耶路撒冷作王十一年",
+      "ref": "王下 23:35",
+      "verses": "35-37",
+      "registered": true,
+      "label": "约雅敬"
+    },
+    {
+      "id": "taxed_people",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.7
+      ],
+      "action": "按各人的力量被派定出金银的国民（小群示意）",
+      "ref": "王下 23:35",
+      "verses": "35",
+      "registered": true,
+      "label": "国民",
+      "count": 8,
+      "spread": 0.9
+    },
+    {
+      "id": "tribute",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.9
+      ],
+      "action": "向国民征取、要给法老尼哥的金银",
+      "ref": "王下 23:35",
+      "verses": "35",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "约西亚在殿中立约",
+      "focus": [
+        "temple_jer",
+        "josiah",
+        "pillars",
+        "book",
+        "elders",
+        "prophets",
+        "crowd"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "4-14",
+      "title": "约西亚洁净耶路撒冷与犹大",
+      "focus": [
+        "josiah_clean",
+        "hilkiah",
+        "vessels",
+        "burn_fire",
+        "kidron",
+        "priests",
+        "sun_horses",
+        "roof_altar"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "15-20",
+      "title": "约西亚拆毁伯特利坛",
+      "focus": [
+        "josiah_bethel",
+        "bethel_altar",
+        "altar_fire",
+        "mount_tombs",
+        "attendants",
+        "godman_tomb",
+        "bethel_men"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "21-28",
+      "title": "约西亚命守逾越节",
+      "focus": [
+        "josiah_pass",
+        "passover_meal",
+        "pass_people"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "29",
+      "title": "约西亚抵挡尼哥战死",
+      "focus": [
+        "neco",
+        "josiah_megiddo",
+        "judah_guard"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "30-32",
+      "title": "约哈斯被国民膏为王",
+      "focus": [
+        "servants",
+        "chariot",
+        "josiah_tomb",
+        "jehoahaz",
+        "people_anoint"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "33-34",
+      "title": "尼哥锁禁约哈斯立约雅敬",
+      "focus": [
+        "neco_riblah",
+        "jehoahaz_chained",
+        "chains",
+        "fine",
+        "jehoiakim_named"
+      ]
+    },
+    {
+      "id": "s8",
+      "verses": "35-37",
+      "title": "约雅敬征银给法老",
+      "focus": [
+        "palace",
+        "jehoiakim",
+        "taxed_people",
+        "tribute"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "book": "rev",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "约翰受芦苇杖量圣殿与礼拜者，外院留给外邦践踏四十二个月；两穿毛衣见证人传道千二百六十日后被兽杀尸横街三天半，复活乘云升天伴地震。第七号吹响，天上宣告世上国成了我主和主基督的国直到永远，二十四位长老俯伏敬拜；天上神殿开现约柜，随有闪电雷轰地震大雹。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-19",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰在拔摩海岛奉命记录所见异象所用的书卷与苇笔（启 1:19）",
+      "ref": "启 1:19",
+      "verses": "1-19",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛领受并忠实记录所见的异象（异象意象不画成实物）",
+      "ref": "启 11:1",
+      "verses": "1-19",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "量度圣殿与两见证人殉道复活",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "15-19",
+      "title": "第七号吹响世上国成主与基督国",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

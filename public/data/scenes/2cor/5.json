@@ -1,0 +1,56 @@
+{
+  "book": "2cor",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "确知地上帐棚拆毁后必得神造天上永存房屋，因基督的爱激励人不再为己活而在基督里作新造的人；宣告受托劝人与神和好的职分，替基督求人与神和好。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）",
+    "ref": "林后 7:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林后 5:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林后 5:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-21",
+      "title": "盼天上房屋与作劝和使者",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

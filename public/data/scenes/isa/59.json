@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 59,
+ "status": "reviewed",
+ "description": "申明神手非缩短耳非发沉，实乃手沾血、嘴说谎、脚奔恶之罪孽使民与神隔绝；百姓承认己过，因黑暗中摸索如盲如熊鸽哀鸣，街上诚实仆倒无公平。；主诧异无人代求拯救，乃自披公义铠甲拯救头盔施行报应，使东西方皆敬畏；必有救赎主来到锡安转离过犯者处，并立永约使神灵与话语永不离其后裔。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 59:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 59:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 59:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "罪孽使民与神隔绝致黑暗摸索",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-21",
+   "title": "神披公义铠甲拯救立永约",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

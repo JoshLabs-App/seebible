@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 30,
+ "status": "reviewed",
+ "description": "宣告密云之日临近，尼布甲尼撒必毁埃及与扶助之国，火起训城、挪弗挪城答比匿等受罚；又记十一年正月初七日神言已折法老一臂并必再打断全臂以刀交巴比伦王。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 30:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 30:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 30:1",
+   "verses": "1-26",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 30:1",
+   "verses": "1-26",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-26",
+   "title": "耶和华日临埃及打断法老膀臂",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

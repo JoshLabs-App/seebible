@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 148,
+  "status": "reviewed",
+  "description": "诗人呼召宇宙天地万物同声赞美耶和华：天上日月星宿并地上大鱼深洋、火雹风雪、大山小山、结果树木与香柏树、野兽牲畜昆虫飞鸟，以及世上君王万民首领审判官、少年处女老年孩童与圣民以色列人皆当赞美主名。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 148:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 148:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 148:1",
+      "verses": "1-14",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "天地万物同声哈利路亚",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

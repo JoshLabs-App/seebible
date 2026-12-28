@@ -1,0 +1,173 @@
+{
+ "book": "lev",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "亚伦二子死后，耶和华晓谕摩西转告亚伦一年一次七月初十赎罪日的定例：穿细麻布圣衣洗身，持盛满火炭与香料的香炉进幔内施恩座前弹血赎罪，为两只公山羊拈阄，一归耶和华献祭，一归阿撒泻勒送到旷野；亚伦照耶和华所吩咐摩西的行了。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 16:7"
+ },
+ "time": {
+  "zh": "未明示（定于七月初十）",
+  "ref": "利 16:29",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.5
+   ],
+   "action": "西奈山会幕与圣所幔子",
+   "ref": "利 16:2",
+   "verses": "1-34",
+   "registered": true
+  },
+  {
+   "id": "ark_covenant",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.2
+   ],
+   "action": "幔子内法柜上的施恩座",
+   "ref": "利 16:13",
+   "verses": "2-17",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -0.5
+   ],
+   "action": "耶和华面前取火炭并抹血洁净的坛",
+   "ref": "利 16:12",
+   "verses": "1-34",
+   "registered": true
+  },
+  {
+   "id": "censer",
+   "asset": "prop.golden_censer",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.3
+   ],
+   "action": "盛满坛上火炭与捣细香料的香炉",
+   "ref": "利 16:12",
+   "verses": "12-17",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.6
+   ],
+   "action": "领受并向亚伦转告赎罪日定例",
+   "ref": "利 16:1",
+   "verses": "1-34",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "aaron",
+   "asset": "person.aaron_elder_censer_atonement",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "action": "大祭司亚伦照吩咐行赎罪日定例",
+   "ref": "利 16:34",
+   "verses": "2-34",
+   "label": "亚伦",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      0.4,
+      -0.9
+     ]
+    },
+    {
+     "from": 18,
+     "at": [
+      -1.5,
+      -0.1
+     ]
+    },
+    {
+     "from": 20,
+     "at": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "goats",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    1.3
+   ],
+   "count": 2,
+   "spread": 0.65,
+   "action": "安置在会幕门口拈阄的两只公山羊",
+   "ref": "利 16:7",
+   "verses": "5-22",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "晓谕赎罪日与二羊拈阄",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "goats"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-19",
+   "title": "持香炉进施恩座与洁净坛",
+   "focus": [
+    "tabernacle",
+    "ark_covenant",
+    "censer",
+    "altar_burnt",
+    "aaron"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-34",
+   "title": "代罪羊归旷野与亚伦遵行",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "goats",
+    "altar_burnt"
+   ]
+  }
+ ]
+}

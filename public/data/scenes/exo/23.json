@@ -1,0 +1,56 @@
+{
+ "book": "exo",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "耶和华在西奈山向摩西颁布不可随众行恶、公道审案、第七年安息年与除酵、收割、收藏一年三节之例，并应许差遣使者在前面引路进入迦南。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山",
+  "ref": "出 23:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 23:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-33",
+   "id": "sinai_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.8
+   ],
+   "action": "西奈山上神同在之云彩",
+   "ref": "出 23:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-33",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.4
+   ],
+   "action": "在西奈山领受耶和华典章",
+   "ref": "出 23:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-33",
+   "title": "安息年与一年三节",
+   "focus": [
+    "sinai_cloud",
+    "moses"
+   ]
+  }
+ ]
+}

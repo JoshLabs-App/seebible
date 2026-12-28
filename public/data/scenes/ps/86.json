@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 86,
+  "status": "reviewed",
+  "description": "大卫自陈困苦穷乏，终日求告并祈求神指教真理之路使他专心敬畏；宣告诸神之中无可比、所造万民都要来敬拜荣耀主名，并求在骄傲强横人攻击中赐下恩待的凭据。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 86:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 86:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 86:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "大卫困苦中专一敬拜独一主",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

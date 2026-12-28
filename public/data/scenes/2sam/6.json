@@ -1,0 +1,462 @@
+{
+ "book": "2sam",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "大卫率三万精选兵从巴拉犹大将神约柜放新车运来，乌撒、亚希约赶车，众人用各样乐器作乐跳舞；到拿艮禾场牛失前蹄，乌撒扶柜遭击杀，约柜暂存俄别以东家三月。大卫见俄别以东家蒙福，每走六步献牛羊，穿以弗得踊跃欢呼抬约柜进大卫城安放在帐幕里，米甲从窗轻视，大卫驳斥后给众民分食祝福。",
+ "place": {
+  "id": "ex_kiriath_jearim",
+  "zh": "巴拉犹大 · 拿艮禾场 · 大卫城",
+  "ref": "撒下 6:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 6:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "abinadab_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -1.6
+   ],
+   "action": "冈上亚比拿达的家，将神约柜从此抬出",
+   "ref": "撒下 6:3",
+   "verses": "3-4",
+   "registered": true
+  },
+  {
+   "id": "ox_cart",
+   "asset": "prop.ox_cart_ark",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.3
+   ],
+   "action": "载着神约柜的新车",
+   "ref": "撒下 6:3",
+   "verses": "3-8",
+   "registered": true,
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.4,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oxen",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.2
+   ],
+   "action": "拉新车的牛，至拿艮禾场时失前蹄惊跳",
+   "ref": "撒下 6:6",
+   "verses": "3-6",
+   "registered": true,
+   "count": 2,
+   "spread": 0.7
+  },
+  {
+   "id": "ark_cart",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -1.1
+   ],
+   "action": "坐在二基路伯上万军之耶和华留名的约柜",
+   "ref": "撒下 6:2",
+   "verses": "2-11",
+   "registered": true,
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.4,
+      -1.1
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      2.8,
+      -1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "threshing_floor",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -1.6
+   ],
+   "action": "拿艮的禾场（后称毗列斯乌撒）",
+   "ref": "撒下 6:6",
+   "verses": "6-8",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.4
+   ],
+   "action": "率三万人用各样乐器作乐，见乌撒被击杀而愁烦惧怕，遂将约柜暂存俄别以东家",
+   "ref": "撒下 6:5",
+   "verses": "1-11",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -0.8,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harp_music",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    0.8
+   ],
+   "action": "大卫与以色列全家在神前作乐用的琴瑟乐器",
+   "ref": "撒下 6:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "uzzah",
+   "asset": "person.uzzah",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    -0.1
+   ],
+   "action": "亚比拿达之子乌撒赶新车，至拿艮禾场伸手扶柜被神击杀",
+   "ref": "撒下 6:6",
+   "verses": "3-8",
+   "registered": true,
+   "label": "乌撒",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.9,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahio",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    -0.2
+   ],
+   "action": "亚比拿达之子亚希约在约柜前行走赶车",
+   "ref": "撒下 6:4",
+   "verses": "3-4",
+   "registered": true,
+   "label": "亚希约"
+  },
+  {
+   "id": "chosen_men",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    1.1
+   ],
+   "action": "大卫聚集的以色列精选三万勇士作乐同行",
+   "ref": "撒下 6:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "精选三万"
+  },
+  {
+   "id": "obed_edom_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -1.4
+   ],
+   "action": "迦特人俄别以东的家，约柜暂存三个月全家蒙福",
+   "ref": "撒下 6:10",
+   "verses": "10-12",
+   "registered": true
+  },
+  {
+   "id": "obed_edom",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.3
+   ],
+   "action": "迦特人俄别以东在家迎候约柜三个月",
+   "ref": "撒下 6:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "俄别以东"
+  },
+  {
+   "id": "city_of_david",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -2.0
+   ],
+   "action": "大卫城，众人在欢呼吹角声中将约柜抬入城中",
+   "ref": "撒下 6:12",
+   "verses": "12-23",
+   "registered": true
+  },
+  {
+   "id": "tent_ark",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.6
+   ],
+   "action": "大卫在城中所搭安放约柜的帐幕",
+   "ref": "撒下 6:17",
+   "verses": "17-23",
+   "registered": true
+  },
+  {
+   "id": "ark_city",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.9
+   ],
+   "action": "从俄别以东家中抬进大卫城安放在帐幕里的约柜",
+   "ref": "撒下 6:17",
+   "verses": "12-23",
+   "registered": true
+  },
+  {
+   "id": "altar_david",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -1.2
+   ],
+   "action": "大卫每走六步献牛羊与安放约柜后献燔祭平安祭之处",
+   "ref": "撒下 6:13",
+   "verses": "13-18",
+   "registered": true
+  },
+  {
+   "id": "sacrifice_ox",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    -0.8
+   ],
+   "action": "所献肥牛",
+   "ref": "撒下 6:13",
+   "verses": "13",
+   "registered": true,
+   "count": 1
+  },
+  {
+   "id": "sacrifice_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "所献肥羊",
+   "ref": "撒下 6:13",
+   "verses": "13",
+   "registered": true,
+   "count": 2,
+   "spread": 0.6
+  },
+  {
+   "id": "shofar_city",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.8
+   ],
+   "action": "大卫与以色列全家迎约柜所吹之角",
+   "ref": "撒下 6:15",
+   "verses": "15",
+   "registered": true
+  },
+  {
+   "id": "david_city",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.5
+   ],
+   "action": "穿细麻布以弗得在神前踊跃跳舞，献祭祝福并归家回敬米甲",
+   "ref": "撒下 6:14",
+   "verses": "12-23",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      -0.3,
+      0.2
+     ]
+    },
+    {
+     "from": 20,
+     "at": [
+      1.0,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ark_bearers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.1
+   ],
+   "action": "抬耶和华约柜的人，走了六步献祭后抬入帐幕",
+   "ref": "撒下 6:13",
+   "verses": "12-17",
+   "registered": true,
+   "label": "抬柜人",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      0.5,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_people",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    1.0
+   ],
+   "action": "欢呼吹角并领受大卫分给饼、肉与葡萄饼的以色列男女",
+   "ref": "撒下 6:19",
+   "verses": "15-19",
+   "registered": true,
+   "label": "以色列众"
+  },
+  {
+   "id": "bread_gift",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    1.1
+   ],
+   "action": "大卫分给以色列众人每人一个饼、一块肉、一个葡萄饼",
+   "ref": "撒下 6:19",
+   "verses": "19",
+   "registered": true
+  },
+  {
+   "id": "michal",
+   "asset": "person.michal.princess",
+   "anchor": "center",
+   "at": [
+    2.9,
+    -0.9
+   ],
+   "action": "从窗户观看大卫踊跃跳舞心生轻视，后出来迎接讽刺遭驳",
+   "ref": "撒下 6:16",
+   "verses": "16-23",
+   "registered": true,
+   "label": "米甲",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      2.0,
+      0.6
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "巴拉犹大运约柜 · 拿艮禾场乌撒被击杀",
+   "focus": [
+    "abinadab_house",
+    "ox_cart",
+    "oxen",
+    "ark_cart",
+    "threshing_floor",
+    "david",
+    "harp_music",
+    "uzzah",
+    "ahio",
+    "chosen_men",
+    "obed_edom_house",
+    "obed_edom"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-23",
+   "title": "欢呼抬柜进大卫城 · 安放帐幕与米甲轻视",
+   "focus": [
+    "city_of_david",
+    "tent_ark",
+    "ark_city",
+    "altar_david",
+    "sacrifice_ox",
+    "sacrifice_sheep",
+    "shofar_city",
+    "david_city",
+    "ark_bearers",
+    "israel_people",
+    "bread_gift",
+    "michal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "book": "neh",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "七月初一日以色列人聚集水门前宽阔处，文士以斯拉站在木台上，从清早到晌午展开摩西律法书诵读，利未人清清楚楚讲明意思；众民听后哭泣，尼希米与以斯拉劝众人欢喜吃喝。次日见载七月住棚节之例，百姓遂上山取橄榄树、棕树等枝条在房顶、院内、殿院与宽阔处搭棚守节七日，大大喜乐。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷水门前宽阔处与殿院",
+  "ref": "尼 8:1"
+ },
+ "time": {
+  "zh": "从清早到晌午",
+  "ref": "尼 8:3",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "water_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -2
+   ],
+   "action": "众民如同一人聚集的水门及门前宽阔处",
+   "ref": "尼 8:1",
+   "verses": "1-18",
+   "registered": true,
+   "scale": 1.25
+  },
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -2.3
+   ],
+   "action": "百姓在殿院搭棚守住棚节的耶和华的殿",
+   "ref": "尼 8:16",
+   "verses": "16-18",
+   "registered": true,
+   "scale": 1.25
+  },
+  {
+   "id": "law_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.4
+   ],
+   "action": "文士以斯拉在众民眼前展开诵读的摩西律法书",
+   "ref": "尼 8:5",
+   "verses": "1-18",
+   "registered": true
+  },
+  {
+   "id": "ezra",
+   "asset": "person.ezra.scribe",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.1
+   ],
+   "action": "站在木台上展开并每日念神律法书的文士以斯拉",
+   "ref": "尼 8:2",
+   "verses": "1-18",
+   "registered": true,
+   "label": "以斯拉",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -0.2,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nehemiah",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.4
+   ],
+   "action": "劝勉哭泣众民不要忧愁、靠耶和华喜乐的省长尼希米",
+   "ref": "尼 8:9",
+   "verses": "9-12",
+   "registered": true,
+   "label": "尼希米"
+  },
+  {
+   "id": "attendant_elders",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0
+   ],
+   "action": "分立在以斯拉左右两旁的玛他提雅等众首领",
+   "ref": "尼 8:4",
+   "verses": "4-6",
+   "registered": true,
+   "label": "台旁众长"
+  },
+  {
+   "id": "levites",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.4
+   ],
+   "action": "清清楚楚念神律法书、讲明意思使百姓明白的利未人",
+   "ref": "尼 8:7",
+   "verses": "7-12",
+   "registered": true,
+   "label": "利未人"
+  },
+  {
+   "id": "assembly",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.3,
+    1.2
+   ],
+   "action": "在水门前宽阔处侧耳听律法、举手应声敬拜的男女会众",
+   "ref": "尼 8:2",
+   "verses": "1-12",
+   "registered": true,
+   "label": "男女会众"
+  },
+  {
+   "id": "heads_families",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.5
+   ],
+   "action": "次日聚集到文士以斯拉那里留心听律法的族长祭司与利未人",
+   "ref": "尼 8:13",
+   "verses": "13-18",
+   "registered": true,
+   "label": "族长祭司"
+  },
+  {
+   "id": "booth_crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.1,
+    1
+   ],
+   "action": "取枝搭棚同住七日并大大喜乐的全会众",
+   "ref": "尼 8:17",
+   "verses": "14-18",
+   "registered": true,
+   "label": "住棚会众",
+   "enterFrom": "assembly"
+  },
+  {
+   "id": "booths",
+   "asset": "building.booth.field",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.1
+   ],
+   "action": "百姓在房顶、院内、殿院与水门宽阔处所搭的棚",
+   "ref": "尼 8:16",
+   "verses": "16-18",
+   "registered": true
+  },
+  {
+   "id": "olive_branches",
+   "asset": "flora.olive_leaf",
+   "anchor": "center",
+   "at": [
+    3.6,
+    0.6
+   ],
+   "action": "上山取来搭棚的橄榄树与野橄榄树枝",
+   "ref": "尼 8:15",
+   "verses": "15-17",
+   "registered": true
+  },
+  {
+   "id": "palm_branches",
+   "asset": "flora.palm_branch",
+   "anchor": "center",
+   "at": [
+    3.8,
+    -0.5
+   ],
+   "action": "上山取来搭棚的棕树枝",
+   "ref": "尼 8:15",
+   "verses": "15-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "水门前宣读律法书众民哭后大乐",
+   "focus": [
+    "water_gate",
+    "law_scroll",
+    "ezra",
+    "nehemiah",
+    "attendant_elders",
+    "levites",
+    "assembly"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-18",
+   "title": "重守住棚节取树枝搭棚七日",
+   "focus": [
+    "water_gate",
+    "temple",
+    "law_scroll",
+    "ezra",
+    "heads_families",
+    "booth_crowd",
+    "booths",
+    "olive_branches",
+    "palm_branches"
+   ]
+  }
+ ]
+}

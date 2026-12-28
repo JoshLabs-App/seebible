@@ -1,0 +1,416 @@
+{
+ "book": "judg",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "以法莲山地的利未人带一个仆人和两匹驴赴犹大伯利恒劝回离开四个月的妾，岳父挽留吃喝五日至日头偏西才起身；他们不入外邦耶布斯城，日落后抵便雅悯的基比亚街上无人接待，做工回来的以法莲老人迎入家喂驴洗脚吃喝。夜里城中匪徒围屋作恶，妾遭终夜凌辱直到天快亮仆倒在门前去世；利未人清晨将尸身驮驴回以法莲家，切成十二块传送以色列四境。",
+ "place": {
+  "id": "ex_ramah",
+  "zh": "犹大伯利恒、基比亚与以法莲山地",
+  "ref": "士 19:14"
+ },
+ "time": {
+  "zh": "日落至天亮早晨（第二、三幕）",
+  "ref": "士 19:25",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "levite_1",
+   "asset": "person.levite_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.1
+   ],
+   "action": "带仆人与两匹驴赴伯利恒劝妾归回，五日后备驴起身行至耶布斯对面",
+   "ref": "士 19:3",
+   "verses": "1-10",
+   "registered": true,
+   "label": "利未人",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      1.8,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "concubine_1",
+   "asset": "person.concubine.prime",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.2
+   ],
+   "action": "离开丈夫回伯利恒父家四个月，随后随丈夫起身北返",
+   "ref": "士 19:2",
+   "verses": "1-10",
+   "registered": true,
+   "label": "利未妾",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      2.7,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "servant_1",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.4
+   ],
+   "action": "随利未人同赴伯利恒的仆人",
+   "ref": "士 19:3",
+   "verses": "3-10",
+   "registered": true,
+   "label": "仆人",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.9,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "father_in_law",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.3
+   ],
+   "action": "伯利恒女子的父亲，欢喜迎接并挽留女婿吃喝五日",
+   "ref": "士 19:4",
+   "verses": "3-9",
+   "registered": true,
+   "label": "岳父"
+  },
+  {
+   "id": "donkeys_1",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.9
+   ],
+   "count": 2,
+   "spread": 0.7,
+   "action": "利未人所带的两匹驴",
+   "ref": "士 19:3",
+   "verses": "3-10",
+   "registered": true
+  },
+  {
+   "id": "bethlehem_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -1.8
+   ],
+   "action": "犹大伯利恒女子的父家",
+   "ref": "士 19:3",
+   "verses": "3-9",
+   "registered": true
+  },
+  {
+   "id": "levite_2",
+   "asset": "person.levite_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.1
+   ],
+   "action": "不入外邦耶布斯，日落抵基比亚街上坐候，由老人迎入家",
+   "ref": "士 19:15",
+   "verses": "11-21",
+   "registered": true,
+   "label": "利未人",
+   "enterFrom": "levite_1",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      -0.2,
+      0.1
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      1.4,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "concubine_2",
+   "asset": "person.concubine.prime",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "随夫抵便雅悯基比亚，入老人家里歇息",
+   "ref": "士 19:19",
+   "verses": "11-21",
+   "registered": true,
+   "label": "利未妾",
+   "enterFrom": "concubine_1",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      0.7,
+      0.2
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      2.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "servant_2",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    -3.3,
+    0.3
+   ],
+   "action": "过耶布斯后随主人抵基比亚入老人家",
+   "ref": "士 19:11",
+   "verses": "11-21",
+   "registered": true,
+   "label": "仆人",
+   "enterFrom": "servant_1",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      -1.1,
+      0.3
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      0.6,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "old_man_1",
+   "asset": "person.gibeah_old_man.elder",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -0.3
+   ],
+   "action": "从田间做工回来的以法莲老人，迎客人入家喂驴洗脚吃喝",
+   "ref": "士 19:16",
+   "verses": "16-21",
+   "registered": true,
+   "label": "基比亚老",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      1.6,
+      0.1
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      2.8,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donkeys_2",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -1.3
+   ],
+   "count": 2,
+   "spread": 0.7,
+   "action": "备有粮草喂养的两匹驴",
+   "ref": "士 19:19",
+   "verses": "19-21",
+   "registered": true
+  },
+  {
+   "id": "gibeah_house_1",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -2
+   ],
+   "action": "基比亚老人的住宅",
+   "ref": "士 19:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "levite_3",
+   "asset": "person.levite_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.2
+   ],
+   "action": "清晨开门见妾倒在门前，驮驴回以法莲山地本处并告以色列四境（克制呈现）",
+   "ref": "士 19:28",
+   "verses": "22-30",
+   "registered": true,
+   "label": "利未人",
+   "enterFrom": "levite_2",
+   "walk": [
+    {
+     "from": 28,
+     "at": [
+      -2.2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "concubine_3",
+   "asset": "person.concubine.prime",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0
+   ],
+   "action": "遭匪徒终夜凌辱，天快亮时回到门前仆倒去世（克制无血腥）",
+   "ref": "士 19:26",
+   "verses": "22-28",
+   "registered": true,
+   "label": "利未妾",
+   "enterFrom": "concubine_2"
+  },
+  {
+   "id": "old_man_2",
+   "asset": "person.gibeah_old_man.elder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.3
+   ],
+   "action": "出来劝阻城中匪徒不可向进家的客人行丑事",
+   "ref": "士 19:23",
+   "verses": "22-24",
+   "registered": true,
+   "label": "基比亚老",
+   "enterFrom": "old_man_1"
+  },
+  {
+   "id": "mob",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.4
+   ],
+   "action": "夜间围住房子叩门作恶的基比亚匪徒（克制以一人代表）",
+   "ref": "士 19:22",
+   "verses": "22-25",
+   "registered": true,
+   "label": "匪徒"
+  },
+  {
+   "id": "gibeah_house_2",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0,
+    -1.9
+   ],
+   "action": "被匪徒围住连连叩门的老人住宅房门",
+   "ref": "士 19:22",
+   "verses": "22-27",
+   "registered": true
+  },
+  {
+   "id": "donkey_return",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.7
+   ],
+   "count": 1,
+   "action": "清晨起身回本处所骑之驴",
+   "ref": "士 19:28",
+   "verses": "28",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "赴伯利恒劝回妾 · 五日后启程",
+   "focus": [
+    "levite_1",
+    "concubine_1",
+    "servant_1",
+    "father_in_law",
+    "donkeys_1",
+    "bethlehem_house"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-21",
+   "title": "过耶布斯抵基比亚 · 老人迎入家",
+   "focus": [
+    "levite_2",
+    "concubine_2",
+    "servant_2",
+    "old_man_1",
+    "donkeys_2",
+    "gibeah_house_1"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-30",
+   "title": "匪徒围屋暴行 · 驮回并告四境",
+   "focus": [
+    "levite_3",
+    "concubine_3",
+    "old_man_2",
+    "mob",
+    "gibeah_house_2",
+    "donkey_return"
+   ]
+  }
+ ]
+}

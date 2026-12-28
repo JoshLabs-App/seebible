@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 18,
+  "status": "reviewed",
+  "description": "耶和华救大卫脱离一切仇敌和扫罗之手后，大卫念这凯歌称颂神为岩石、山寨、磐石、盾牌与拯救的角；追述急难中呼求神，神使地震动、坐基路伯借风翅降临施救，又使他脚快如母鹿之蹄、膀臂开铜弓败敌，赐恩给受膏者大卫和后裔直到永远。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷（脱众敌后，推拟）",
+    "ref": "诗 18:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 18:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 18:1",
+      "verses": "1-50",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-50",
+      "title": "脱离仇敌与扫罗之手的凯歌",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "补placeNote并移除跨时代所罗门廊（18:6指天上圣殿）"
+    ]
+  }
+}

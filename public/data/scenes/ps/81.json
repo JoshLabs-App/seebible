@@ -1,0 +1,76 @@
+{
+  "book": "ps",
+  "chapter": 81,
+  "status": "reviewed",
+  "description": "亚萨呼召百姓在月朔与月望过节之日吹角、打手鼓、弹琴与瑟向神欢呼，传述神救以色列脱离埃及重担与筐子并在米利巴水试验他们的话语，感叹百姓若肯听从必获上好麦子与磐石出的蜂蜜饱足。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 81:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 81:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 81:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "亚萨"
+    },
+    {
+      "id": "shofar",
+      "asset": "prop.shofar",
+      "anchor": "front-right",
+      "at": [
+        1.5,
+        0.5
+      ],
+      "action": "经文提及吹角赞美或节期角声",
+      "ref": "诗 81:3",
+      "verses": "3-16",
+      "registered": true
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及弹美琴与瑟向神欢呼",
+      "ref": "诗 81:2",
+      "verses": "2-16",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "月朔吹角重温出埃及训诫",
+      "focus": [
+        "asaph",
+        "shofar",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "依诗81:2「弹美琴与瑟」补入琴元素"
+    ]
+  }
+}

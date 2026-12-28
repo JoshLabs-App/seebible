@@ -1,0 +1,153 @@
+{
+ "book": "judg",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "亚比米勒之后，陀拉在沙密作士师二十三年，基列人睚珥作士师二十二年，他有三十个儿子骑三十匹驴驹管三十座城。后来以色列人拜诸神遭非利士人和亚扪人欺压十八年，百姓认罪除掉外邦神求告拯救；亚扪军安营在基列，以色列人聚集屯在米斯巴商议寻立领袖出战。",
+ "place": {
+  "id": "ke_mahanaim",
+  "zh": "沙密 · 基列 · 米斯巴",
+  "ref": "士 10:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tola",
+   "asset": "person.tola.prime",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.3
+   ],
+   "action": "住在以法莲山地沙密，作以色列士师二十三年",
+   "ref": "士 10:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "陀拉"
+  },
+  {
+   "id": "jair",
+   "asset": "person.jair.prime",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.2
+   ],
+   "action": "基列人睚珥作以色列士师二十二年，葬在加们",
+   "ref": "士 10:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "睚珥"
+  },
+  {
+   "id": "jair_sons",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "睚珥的三十个儿子，骑驴驹管三十座城",
+   "ref": "士 10:4",
+   "verses": "4",
+   "registered": true,
+   "label": "睚珥众子"
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.4
+   ],
+   "count": 4,
+   "action": "三十匹驴驹（摆列代表）",
+   "ref": "士 10:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "cities",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.8
+   ],
+   "count": 3,
+   "action": "基列地的哈倭特睚珥三十座城（摆列代表）",
+   "ref": "士 10:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "israel_repent",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "除掉外邦神认罪求告，聚集在米斯巴商议立帅",
+   "ref": "士 10:15",
+   "verses": "6-18",
+   "registered": true,
+   "label": "以色列人"
+  },
+  {
+   "id": "ammonites",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2,
+    -0.3
+   ],
+   "action": "欺压以色列十八年并安营在基列的亚扪军",
+   "ref": "士 10:17",
+   "verses": "7-17",
+   "registered": true,
+   "label": "亚扪军"
+  },
+  {
+   "id": "mizpah_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2,
+    -1.5
+   ],
+   "action": "以色列人在基列米斯巴安的营",
+   "ref": "士 10:17",
+   "verses": "17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "陀拉与睚珥前后作士师四十五年",
+   "focus": [
+    "tola",
+    "jair",
+    "jair_sons",
+    "donkeys",
+    "cities"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-18",
+   "title": "亚扪欺压十八年百姓认罪求帅",
+   "focus": [
+    "israel_repent",
+    "ammonites",
+    "mizpah_camp"
+   ]
+  }
+ ]
+}

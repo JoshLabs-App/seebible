@@ -1,0 +1,418 @@
+{
+  "book": "1kgs",
+  "chapter": 18,
+  "status": "reviewed",
+  "description": "第三年撒玛利亚有大饥荒，亚哈召家宰俄巴底分头去找青草；俄巴底在路上遇见以利亚，去告诉亚哈，以利亚叫亚哈招聚以色列众人和巴力的先知上迦密山。迦密山上以利亚对众民说若耶和华是神就当顺从耶和华，巴力的先知四百五十人从早晨求告巴力没有应允；以利亚用十二块石头重修耶和华的坛，摆好牛犊，叫人倒水三次，献晚祭时祷告，耶和华降下火来烧尽燔祭、木柴、石头和沟里的水，众民俯伏说耶和华是神，巴力的先知被拿住。以利亚上迦密山顶祷告，天降大雨，亚哈坐车往耶斯列去，以利亚奔在他前头。",
+  "place": {
+    "id": "ke_carmel",
+    "zh": "撒玛利亚 · 迦密山",
+    "ref": "王上 18:1"
+  },
+  "time": {
+    "zh": "正午至午后",
+    "ref": "王上 18:27",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.0
+      ],
+      "action": "亚哈在撒玛利亚的王宫",
+      "ref": "王上 18:2",
+      "verses": "1-6",
+      "registered": true
+    },
+    {
+      "id": "ahab_a",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "召来家宰俄巴底，吩咐分地找青草",
+      "ref": "王上 18:2",
+      "verses": "1-6",
+      "registered": true,
+      "label": "亚哈"
+    },
+    {
+      "id": "obadiah_a",
+      "asset": "person.obadiah_steward.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "甚是敬畏耶和华的家宰",
+      "ref": "王上 18:3",
+      "verses": "3-6",
+      "registered": true,
+      "label": "俄巴底"
+    },
+    {
+      "id": "elijah_a",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "在路上与俄巴底相遇，叫他去告诉亚哈",
+      "ref": "王上 18:7",
+      "verses": "7-20",
+      "registered": true,
+      "label": "以利亚"
+    },
+    {
+      "id": "obadiah_b",
+      "asset": "person.obadiah_steward.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.5
+      ],
+      "action": "在路上认出以利亚，俯伏在地，后去告诉亚哈",
+      "ref": "王上 18:7",
+      "verses": "7-16",
+      "registered": true,
+      "label": "俄巴底",
+      "enterFrom": "obadiah_a",
+      "walk": [
+        {
+          "from": 16,
+          "at": [
+            -2.4,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ahab_b",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.3
+      ],
+      "action": "去迎着以利亚，问使以色列遭灾的就是你么",
+      "ref": "王上 18:16",
+      "verses": "16-20",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_a",
+      "walk": [
+        {
+          "from": 17,
+          "at": [
+            -0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elijah_b",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.4
+      ],
+      "action": "在迦密山上对众民说若耶和华是神就当顺从耶和华",
+      "ref": "王上 18:21",
+      "verses": "21-40",
+      "registered": true,
+      "label": "以利亚",
+      "enterFrom": "elijah_a"
+    },
+    {
+      "id": "people",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.7
+      ],
+      "action": "上迦密山来的以色列众民，见火降下俯伏在地",
+      "ref": "王上 18:21",
+      "verses": "21-40",
+      "registered": true,
+      "label": "众民"
+    },
+    {
+      "id": "baal_prophets",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.5
+      ],
+      "count": 12,
+      "spread": 0.35,
+      "action": "巴力的先知四百五十人（摆列代表）",
+      "ref": "王上 18:22",
+      "verses": "22-40",
+      "registered": true,
+      "label": "巴力先知",
+      "walk": [
+        {
+          "from": 40,
+          "at": [
+            -3.4,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baal_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -0.6
+      ],
+      "action": "巴力的先知所筑、四围踊跳的坛",
+      "ref": "王上 18:26",
+      "verses": "23-29",
+      "registered": true
+    },
+    {
+      "id": "baal_calf",
+      "asset": "fauna.calf",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -0.3
+      ],
+      "action": "巴力的先知选了预备好的牛犊",
+      "ref": "王上 18:23",
+      "verses": "23-29",
+      "registered": true
+    },
+    {
+      "id": "yhwh_calf",
+      "asset": "fauna.calf",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.3
+      ],
+      "action": "以利亚预备放在柴上的牛犊",
+      "ref": "王上 18:23",
+      "verses": "23-38",
+      "registered": true
+    },
+    {
+      "id": "yhwh_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.8
+      ],
+      "action": "以利亚重修的耶和华的坛，用十二块石头筑成",
+      "ref": "王上 18:30",
+      "verses": "30-40",
+      "registered": true
+    },
+    {
+      "id": "twelve_stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.6
+      ],
+      "count": 6,
+      "spread": 0.35,
+      "action": "照雅各子孙支派的数目取的十二块石头（摆列代表）",
+      "ref": "王上 18:31",
+      "verses": "31-32",
+      "registered": true
+    },
+    {
+      "id": "water_jars",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.8
+      ],
+      "count": 4,
+      "spread": 0.4,
+      "action": "盛满水倒在燔祭和柴上的四个桶",
+      "ref": "王上 18:33",
+      "verses": "33-35",
+      "registered": true
+    },
+    {
+      "id": "fire",
+      "asset": "prop.carmel_fire_from_heaven",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.8
+      ],
+      "action": "耶和华降下烧尽燔祭、木柴、石头和尘土的火",
+      "ref": "王上 18:38",
+      "verses": "38",
+      "registered": true
+    },
+    {
+      "id": "ahab_c",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.3
+      ],
+      "action": "上去吃喝，后套车下去往耶斯列",
+      "ref": "王上 18:42",
+      "verses": "41-46",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_b",
+      "walk": [
+        {
+          "from": 45,
+          "at": [
+            3.2,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ahab_meal",
+      "asset": "prop.dining_table",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.4
+      ],
+      "action": "亚哈上去吃喝",
+      "ref": "王上 18:42",
+      "verses": "42",
+      "registered": true
+    },
+    {
+      "id": "elijah_c",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "上迦密山顶屈身在地、将脸伏在两膝之中，后奔在亚哈前头",
+      "ref": "王上 18:42",
+      "verses": "41-46",
+      "registered": true,
+      "label": "以利亚",
+      "enterFrom": "elijah_b",
+      "walk": [
+        {
+          "from": 46,
+          "at": [
+            3.4,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elijah_servant",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "action": "上去向海观看七次的仆人",
+      "ref": "王上 18:43",
+      "verses": "43-44",
+      "registered": true,
+      "label": "仆人"
+    },
+    {
+      "id": "ahab_chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        2.8,
+        -0.3
+      ],
+      "action": "亚哈坐着往耶斯列去的车",
+      "ref": "王上 18:45",
+      "verses": "45",
+      "registered": true,
+      "walk": [
+        {
+          "from": 45,
+          "at": [
+            3.4,
+            -0.3
+          ]
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "撒玛利亚大饥荒亚哈召俄巴底",
+      "focus": [
+        "palace",
+        "ahab_a",
+        "obadiah_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-20",
+      "title": "以利亚在路上遇俄巴底并见亚哈",
+      "focus": [
+        "elijah_a",
+        "obadiah_b",
+        "ahab_b"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "21-40",
+      "title": "迦密山上以利亚与巴力先知比试",
+      "focus": [
+        "elijah_b",
+        "people",
+        "baal_prophets",
+        "baal_altar",
+        "baal_calf",
+        "yhwh_calf",
+        "yhwh_altar",
+        "twelve_stones",
+        "water_jars",
+        "fire"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "41-46",
+      "title": "以利亚祷告降大雨奔在亚哈前头",
+      "focus": [
+        "ahab_c",
+        "ahab_meal",
+        "elijah_c",
+        "elijah_servant",
+        "ahab_chariot"
+      ]
+    }
+  ]
+}

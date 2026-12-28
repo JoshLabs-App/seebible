@@ -1,0 +1,113 @@
+{
+ "book": "jer",
+ "chapter": 42,
+ "status": "reviewed",
+ "description": "在伯利恒旁金罕寓，约哈难、亚撒利雅和众百姓求耶利米向神代祷指示当走的路并起誓必遵行；过了十天耶和华的话临到，严嘱他们留居犹大地必蒙建立保护，若执意下埃及必遭刀剑饥荒瘟疫。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "伯利恒旁金罕寓",
+  "ref": "耶 42:1"
+ },
+ "time": {
+  "zh": "求问后十天",
+  "ref": "耶 42:7",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "inn",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "action": "靠近伯利恒的金罕寓客居处",
+   "ref": "耶 42:1",
+   "verses": "1-22",
+   "registered": true
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "为余民代祷十日后传神严嘱留居犹大之言",
+   "ref": "耶 42:2",
+   "verses": "1-22",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "johanan",
+   "asset": "person.johanan.commander",
+   "anchor": "center",
+   "at": [
+    0.7,
+    0.2
+   ],
+   "action": "军长约哈难率众求代祷并起誓听从",
+   "ref": "耶 42:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "约哈难"
+  },
+  {
+   "id": "azariah",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.3
+   ],
+   "action": "何沙雅的儿子亚撒利雅同来求问",
+   "ref": "耶 42:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "亚撒利雅"
+  },
+  {
+   "id": "remnant",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    0.2,
+    1.0
+   ],
+   "action": "自小至大求问当走之路的犹大余民",
+   "ref": "耶 42:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "犹大余民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "军长百姓求先知代祷誓言必听",
+   "focus": [
+    "inn",
+    "jeremiah",
+    "johanan",
+    "azariah",
+    "remnant"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-22",
+   "title": "神严嘱留居犹大勿下埃及受死",
+   "focus": [
+    "inn",
+    "jeremiah",
+    "johanan",
+    "azariah",
+    "remnant"
+   ]
+  }
+ ]
+}

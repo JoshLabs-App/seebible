@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 71,
+  "status": "reviewed",
+  "description": "年迈诗人在仇敌追赶议论中倚靠作常住磐石的神，回顾自出母胎和年幼时即蒙神扶持教训，恳求年老发白时神仍不离弃，好将神的能力指示下代并鼓瑟弹琴终日歌颂神的公义。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 71:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 71:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 71:1",
+      "verses": "1-24",
+      "registered": true,
+      "label": "诗人"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 71:22",
+      "verses": "22-24",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "年老发白时求神不离弃扶持",
+      "focus": [
+        "psalmist",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

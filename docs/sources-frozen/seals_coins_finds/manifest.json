@@ -1,0 +1,294 @@
+{
+  "cityId": "seals_coins_finds",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-23",
+  "sources": [
+    {
+      "id": "src_sc_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "referenceUrls": [
+        "https://xd.askbible.me/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "primary-texts.md",
+      "sha256": "d35e37694e7ae2ba67d85af7edd2d0d81161dbe7fd485fadcdd9cc45c26f51b9"
+    },
+    {
+      "id": "src_sc_findspots",
+      "title": "出土地与现址坐标",
+      "authority": "各遗址与馆藏地公开坐标",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "findspots.json",
+      "sha256": "3698fb9dc8a853ded4e7a70f92644b39ba687bd7d3dd2516e10f7255e4cb0b91"
+    },
+    {
+      "id": "src_sc_photo_licenses",
+      "title": "照片作者与授权清单",
+      "authority": "Wikimedia Commons 文件页",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "photo-licenses.json",
+      "sha256": "6d246f763f09f688c17354e22bdc9185c9fe1d01b0dd3cc1a52918e451411d8b"
+    },
+    {
+      "id": "src_sc_tyrian_shekel",
+      "title": "提尔银舍客勒：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tyrian_shekel"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_pilate_prutah",
+      "title": "彼拉多任内的铜钱（普鲁塔）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Pontius_Pilate"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_antipas_coin",
+      "title": "希律安提帕的铜钱（提比哩亚）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Herod_Antipas",
+        "https://numismatics.org/collection/1944.100.62830"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_agrippa_prutah",
+      "title": "希律亚基帕一世的铜钱：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Agrippa_I",
+        "https://numismatics.org/collection/2016.15.268"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_herod_great_coin",
+      "title": "希律大帝的铜钱：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Herod_the_Great",
+        "https://recherche.smb.museum/detail/2368093"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_jannaeus_prutah",
+      "title": "亚历山大·雅尼亚斯的小铜钱（普鲁塔）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Alexander_Jannaeus"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_lmlk_jar_handle",
+      "title": "“属王”印记陶罐把手（希西家时期）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Lmlk_seal"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_trumpeting_place_inscription",
+      "title": "“吹号处”石刻：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Trumpeting_Place_inscription"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_judean_pillar_figurine",
+      "title": "犹大柱形女像（伯示麦）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Judean_pillar_figurines"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_daric",
+      "title": "波斯金币“达利克”：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Daric"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_yehud_half_gerah",
+      "title": "犹大省的小银币（半革拉）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Yehud_coinage"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_antiochus_iv_tetradrachm",
+      "title": "安条克四世的四德拉克马银币：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_bar_kokhba_tetradrachm",
+      "title": "巴·科赫巴起义的四德拉克马银币：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Bar_Kokhba_revolt_coinage"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_hezekiah_servant_bullae",
+      "title": "希西家时期官员的泥印（约哈拉之子耶何撒拉等）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Bulla_(seal)"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_judaea_capta_sestertius",
+      "title": "韦斯巴芗的“犹大已被征服”铜钱：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Judaea_Capta_coinage"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_herodian_oil_lamps",
+      "title": "希律式陶油灯：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Oil_lamp"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_nero_coins",
+      "title": "尼禄的金币与铜币（公元 64–67 年）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/246875",
+        "https://www.metmuseum.org/art/collection/search/246888",
+        "https://en.wikipedia.org/wiki/Nero"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_aic_felix_coins",
+      "title": "总督腓力斯时期的铜钱（芝加哥）：参考条目",
+      "authority": "芝加哥艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.artic.edu/artworks/10352",
+        "https://www.artic.edu/artworks/10328",
+        "https://en.wikipedia.org/wiki/Marcus_Antonius_Felix"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_aic_agrippa_parasol_coins",
+      "title": "希律亚基帕一世的“华盖”铜钱（芝加哥）：参考条目",
+      "authority": "芝加哥艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.artic.edu/artworks/10334",
+        "https://www.artic.edu/artworks/142682",
+        "https://en.wikipedia.org/wiki/Agrippa_I"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_aic_tiberius_denarius",
+      "title": "提比略银币（芝加哥）：纳税用的“凯撒的像”：参考条目",
+      "authority": "芝加哥艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.artic.edu/artworks/9998",
+        "https://en.wikipedia.org/wiki/Tribute_Penny"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_aic_augustus_denarius",
+      "title": "奥古斯都银币（芝加哥）：参考条目",
+      "authority": "芝加哥艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.artic.edu/artworks/9954",
+        "https://en.wikipedia.org/wiki/Augustus"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    },
+    {
+      "id": "src_sc_aic_claudius_aureus",
+      "title": "克劳狄金币（芝加哥）：参考条目",
+      "authority": "芝加哥艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.artic.edu/artworks/5611",
+        "https://en.wikipedia.org/wiki/Claudius"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2db477f0ae16edefe5d97544f1c215bdbfb654152de355079d7eaba34dc4ae29"
+    }
+  ]
+}

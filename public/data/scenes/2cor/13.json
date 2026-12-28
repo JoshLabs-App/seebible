@@ -1,0 +1,56 @@
+{
+  "book": "2cor",
+  "chapter": 13,
+  "status": "reviewed",
+  "description": "宣告第三次前去必凭两三人见证定准不宽容，劝勉众人自己省察试验信心，只求扶助真理不求敌挡；末了劝勉喜乐完全同心和睦，以三一祝福作结。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）（致哥林多）",
+    "ref": "林后 13:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 13:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "林后 13:10",
+      "verses": "1-14",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林后 13:1",
+      "verses": "1-14",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "第三次来必不宽容与祝福",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

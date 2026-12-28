@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "先知斥责设立不义律例屈枉孤寡者；宣告亚述本为神怒气之棍，却心里自高企图灭国，主在锡安成工后必以火焰焚尽亚述王的荣华树林。；安慰锡安余民勿惧亚述重轭，唯有剩下的归回全能神；描绘敌军经亚叶、密抹、迦巴直逼挪伯向锡安山抡手，却必被主如砍高树伐倒。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 10:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 10:1",
+   "verses": "1-34",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 10:1",
+   "verses": "1-34",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-19",
+   "title": "亚述作怒气之棍后必受自大之罚",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "20-34",
+   "title": "余民归回与亚述兵临锡安前被伐",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

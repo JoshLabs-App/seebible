@@ -1,0 +1,22 @@
+{
+  "cityId": "athens_ephesus",
+  "decisionRef": "D-362",
+  "reviewDate": "2026-12-09",
+  "reviewerRole": "使徒与拔摩双馆独立盲审官（只读子代理 1d4be50d 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）；D-545 底稿同步与迦百农尺寸独立盲审：未参与改动的独立只读会话（task_aa38288a3290）",
+  "verdict": "PASS",
+  "bundleSha256": "829dc9fb67d20d441c79ab81faf4e1d6e219f59b787aa036d5785e5b29ebd962",
+  "perFileSha256": {
+    "src/data/archaeology/athens_ephesus.dossier.json": "a2eb6faf28fe76a0ff3c3180b239b349fba9ab36f95897b6ce586d76fff6ec42",
+    "public/models/areopagus-parthenon.glb": "71766c76fb59affa09dc6ab0750c62a24483c2f841038b4fdaed34b381fa5f69",
+    "public/models/ephesus-theater.glb": "c2d5bf36a9f082e65b4ed2f395653d298f48416e79a9bed0df39d111716e74ea",
+    "public/models/corinth-bema.glb": "cbfdd2c6f5589a5a9143c10a101f075b34ebc660e745d9213aa5c95731284074"
+  },
+  "summary": "完成雅典、哥林多与以弗所（亚略巴古 1 世纪岩阶与 1938 现代铜牌区分、帕特农神庙、未识之神/以拉都铭文主流拟定、通海古港大道防 4–5 世纪名称穿越与库斯苏斯图书馆后建方位注释、3 个权威 GLB）S 级定案卡联合锁定。（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；并按核对结果改了事实表述与确定度标签，依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 19 处文字改动，不沿用改动者结论。改 3 句：亚略巴古「市集或王者柱廊」改为「市集里的王者柱廊」并补上传统看法，出处改为已读到原书的 F. F. Bruce《Paul: Apostle of the Free Spirit》238 页（另读狄摩西尼 25.23 原文）；以拉都说明与尺寸备注去掉「少见的拉丁名」「年代与职权都相近」，按 Friesen〈The Wrong Erastus〉原文写明 Kent 定 1 世纪中叶、Friesen 主张 2 世纪中叶且两人不是同一人。两个「两说并陈」标签复核成立。拿不准未改：迦流铭文收信人、岩阶「属公元 1 世纪」、以拉都石板在剧场哪一侧。详见 docs/museum-wording-D534.md 第三轮）（2026-12-19 D-543 追出处核定 D-537 留下的拿不准条目，只改文字；独立盲审逐处自查出处，本馆被指出的问题已照改，哈希已重算，逐条依据见 docs/museum-wording-D534.md 第四轮。）（2026-12-19 D-545 冻结史料与定案表同步到 D-543 核定结果，迦百农方室尺寸、围墙周长与八角堂年代按发掘者原文改正；独立盲审指出的漏改已照改，冻结清单与本单哈希已重算，见 docs/museum-wording-D534.md 第五轮。）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/athens_ephesus/ 含 ASCSA 哥林多/雅典与 ÖAI 以弗所引用全匹配",
+    "反穿越与诚实分级 PASS：未识之神坛、以拉都铭文与推喇奴学房均标主流拟定，区分现代铭牌与 2–5 世纪后建称谓",
+    "原典与原文对齐 PASS：徒 17–19 章、罗 16:23、保萨尼亚斯与迦流铭文经盲审复核 PASS",
+    "博物馆静态微包与 GLB PASS：athens_ephesus.json 8 张展品卡与 3 个 GLB 全部通过校验",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 19 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "book": "jas",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "指争战斗殴出于百体战斗之私欲与妄求；戒与世俗为友便是与神为敌，劝人顺服神抵挡魔鬼、洁净手心在主面前自卑亲近神。戒批评弟兄等同论断律法；责备只顾谋划明年去某城作买卖得利之人，指生命如云雾少时不见，当说主若愿意并知善必去行。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷（拟）",
+    "ref": "雅 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "雅 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "雅 4:1",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "james",
+      "asset": "person.james_brother.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "雅各安静书写书信劝勉众圣徒",
+      "ref": "雅 4:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "雅各"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "戒与世俗为友当自卑亲近神",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-17",
+      "title": "勿论断弟兄并戒明日夸口",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    }
+  ]
+}

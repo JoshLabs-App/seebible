@@ -1,0 +1,151 @@
+{
+  "book": "gen",
+  "chapter": 28,
+  "status": "reviewed",
+  "description": "以撒叫了雅各来，给他祝福，嘱咐他不要娶迦南的女子为妻，要往巴旦亚兰他外祖彼土利家，在母舅拉班的女儿中娶一女为妻，就打发他走了。以扫见以撒已经给雅各祝福，打发他往巴旦亚兰去，又见迦南的女子不合父亲的心意，就往以实玛利那里去，又娶了以实玛利的女儿玛哈拉为妻。雅各出了别是巴，向哈兰走去，太阳已落，就在一个地方拾起一块石头枕在头下，躺下睡了，梦见一个梯子立在地上，梯子的头顶着天，有神的使者在梯子上上去下来，耶和华站在梯子以上应许他。雅各睡醒了，清早起来，把所枕的石头立作柱子，浇油在上面，给那地方起名叫伯特利，原来那地方起先名叫路斯。",
+  "place": {
+    "id": "gen_beersheba",
+    "zh": "别是巴 · 伯特利（路斯）",
+    "ref": "创 28:10-19"
+  },
+  "time": {
+    "zh": "太阳已落，夜间",
+    "ref": "创 28:11",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-5",
+      "id": "isaac",
+      "asset": "person.isaac.elder",
+      "at": [
+        -0.8,
+        0.4
+      ],
+      "action": "叫雅各来，给他祝福，嘱咐他往巴旦亚兰娶妻",
+      "ref": "创 28:1",
+      "label": "以撒",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-10",
+      "id": "jacob",
+      "asset": "person.jacob.young",
+      "at": [
+        0.6,
+        0.6
+      ],
+      "action": "受以撒祝福，被打发往巴旦亚兰，出了别是巴向哈兰走去",
+      "ref": "创 28:1",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-9",
+      "id": "esau",
+      "asset": "person.esau.adult",
+      "at": [
+        0,
+        0.5
+      ],
+      "action": "见以撒打发雅各走，就往以实玛利那里去，娶了玛哈拉",
+      "ref": "创 28:6",
+      "label": "以扫",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "11-22",
+      "id": "jacob_stone",
+      "asset": "person.jacob_prime_bethel_stone",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "因太阳已落，在那地方枕石睡下，清早起来立石为柱，浇油",
+      "ref": "创 28:11",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "11-17",
+      "id": "stone",
+      "asset": "prop.stone_heap",
+      "at": [
+        1.0,
+        0.9
+      ],
+      "action": "雅各拾起枕在头下的石头",
+      "ref": "创 28:11",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18-22",
+      "id": "pillar",
+      "asset": "building.bethel_stone_altar",
+      "at": [
+        1.6,
+        0.2
+      ],
+      "action": "雅各立作柱子、浇油在上面的石头",
+      "ref": "创 28:18",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18-19",
+      "id": "oil",
+      "asset": "prop.stone_jar",
+      "at": [
+        0.7,
+        1.1
+      ],
+      "action": "浇在石柱上的油",
+      "ref": "创 28:18",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "以撒祝福雅各，打发他往巴旦亚兰",
+      "focus": [
+        "isaac",
+        "jacob"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-9",
+      "title": "以扫往以实玛利处娶妻",
+      "focus": [
+        "esau"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "10",
+      "title": "雅各出别是巴向哈兰去",
+      "focus": [
+        "jacob"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "11-22",
+      "title": "伯特利枕石睡下，清早立柱",
+      "focus": [
+        "jacob_stone",
+        "stone",
+        "pillar",
+        "oil"
+      ]
+    }
+  ]
+}

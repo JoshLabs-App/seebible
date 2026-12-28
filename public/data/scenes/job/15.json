@@ -1,0 +1,91 @@
+{
+  "book": "job",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "以利法第二次回答，指约伯废除敬畏之理、以自己口定自己罪，坚称恶人一生终必劬劳战兢。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 15:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.4
+      ],
+      "action": "坐在炉灰中倾听友人辩论",
+      "ref": "伯 2:8",
+      "verses": "1-35",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "eliphaz",
+      "asset": "person.eliphaz.elder",
+      "anchor": "right",
+      "at": [
+        1,
+        0.2
+      ],
+      "action": "以利法第二次回答责约伯虚言",
+      "ref": "伯 15:1",
+      "verses": "1-35",
+      "registered": true,
+      "label": "以利法"
+    },
+    {
+      "id": "bildad",
+      "asset": "person.bildad.elder",
+      "anchor": "right",
+      "at": [
+        2,
+        -0.3
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-35",
+      "registered": true,
+      "label": "比勒达"
+    },
+    {
+      "id": "zophar",
+      "asset": "person.zophar.elder",
+      "anchor": "right",
+      "at": [
+        1.4,
+        -1
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-35",
+      "registered": true,
+      "label": "琐法"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-35",
+      "title": "以利法再答：指约伯废敬畏",
+      "focus": [
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

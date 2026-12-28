@@ -1,0 +1,50 @@
+{
+ "book": "mic",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "约坦、亚哈斯、希西家作犹大王时，摩利沙人弥迦得默示论撒玛利亚和耶路撒冷；宣告耶和华降临，必使撒玛利亚变为田野乱堆并打碎一切偶像。；先知赤脚露体大声哀号，因撒玛利亚伤痕无法医治且延及耶路撒冷城门；连呼迦特、拉吉、摩利设迦特等犹大诸城，叹息儿女必被掳离开。（非叙事神谕章，安静宣讲背景，不将比喻与未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大（论二京）",
+  "ref": "弥 1:1"
+ },
+ "time": {
+  "zh": "约坦亚哈斯希西家年间",
+  "ref": "弥 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "micah",
+   "asset": "person.micah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "摩利沙先知弥迦宣讲默示",
+   "ref": "弥 1:1",
+   "verses": "1-16",
+   "registered": true,
+   "label": "弥迦"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "得默示论撒玛利亚耶路撒冷罪",
+   "focus": [
+    "micah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-16",
+   "title": "哀哭撒玛利亚伤痕延及犹大城",
+   "focus": [
+    "micah"
+   ]
+  }
+ ]
+}

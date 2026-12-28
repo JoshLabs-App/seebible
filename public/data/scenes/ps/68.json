@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 68,
+  "status": "reviewed",
+  "description": "大卫高唱迎神得胜赞歌：神兴起驱散仇敌、作孤儿的父与寡妇的伸冤者，追述昔日西奈山震动与累万盈千车辇同行，描绘歌唱作乐与击鼓童女引领便雅悯、犹大、西布伦与拿弗他利众支派进入耶路撒冷圣所。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 68:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 68:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 68:1",
+      "verses": "1-35",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-35",
+      "title": "迎神上圣山得胜的宏伟赞歌",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

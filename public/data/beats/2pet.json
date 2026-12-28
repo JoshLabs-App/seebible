@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "bookId": "2pet",
+  "people": {
+    "peter": {
+      "zh": "彼得",
+      "figureId": "peter"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "有了信心又要加上七样美德",
+        "event": "西门彼得问候同得宝贵信心之人，述神能赐下宝贵应许叫人脱离败坏与神性情有分，勉在信心上逐层加上德行、知识、节制至爱众人。",
+        "placeId": "ap_rome",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "罗马（拟）",
+        "placeRef": "彼后 1:1",
+        "cast": [
+          "peter"
+        ],
+        "placeNote": "经文未明写写作地，承接彼前书信背景（彼后 3:1），主流拟定写于罗马一带。"
+      },
+      {
+        "from": 12,
+        "to": 21,
+        "title": "趁在世提醒并证圣山见威荣",
+        "event": "彼得因知脱离帐棚将近而常提醒激发，见证在圣山亲耳听天上荣光发声称耶稣为爱子，重申圣经预言乃人被圣灵感动说出神的话。",
+        "placeId": "ap_rome",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "罗马（拟）",
+        "placeRef": "彼后 1:1",
+        "cast": [
+          "peter"
+        ],
+        "placeNote": "经文未明写写作地，承接彼前书信背景（彼后 3:1），主流拟定写于罗马一带。"
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "警戒假师傅必受审判如古例",
+        "event": "预言假师傅必引进异端因贪心捏造取利，举犯罪天使交黑暗坑、洪水灭世独护挪亚八口、焚烧所多玛蛾摩拉救罗得为例证神审判。",
+        "placeId": "ap_rome",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "罗马（拟）",
+        "placeRef": "彼后 1:1",
+        "cast": [
+          "peter"
+        ],
+        "placeNote": "经文未明写写作地，承接彼前书信背景（彼后 3:1），主流拟定写于罗马一带。"
+      },
+      {
+        "from": 11,
+        "to": 22,
+        "title": "斥贪财随巴兰路如无水之井",
+        "event": "斥胆大任性者毁谤尊位、爱白昼宴乐、随巴兰贪爱不义工价遭驴拦阻，指他们是无水之井与狂风雾气，晓得义路反背弃倒不如不晓得。",
+        "placeId": "ap_rome",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "罗马（拟）",
+        "placeRef": "彼后 1:1",
+        "cast": [
+          "peter"
+        ],
+        "placeNote": "经文未明写写作地，承接彼前书信背景（彼后 3:1），主流拟定写于罗马一带。"
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "驳斥讥诮指主宽容愿人悔改",
+        "event": "戒末世好讥诮者质疑主降临，指太古世界曾被水淹、现今天地留待烈火焚烧；释明主看一日如千年乃宽容愿人悔改，主日必如贼来到。",
+        "placeId": "ap_rome",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "罗马（拟）",
+        "placeRef": "彼后 1:1",
+        "cast": [
+          "peter"
+        ],
+        "placeNote": "经文未明写写作地，承接彼前书信背景（彼后 3:1），主流拟定写于罗马一带。"
+      },
+      {
+        "from": 11,
+        "to": 18,
+        "title": "盼望新天新地并在恩典长进",
+        "event": "勉仰望有义居其中的新天新地而圣洁无瑕；提及亲爱的兄弟保罗书信所论并警防强解经书自取沉沦，嘱在主恩典和知识上有长进。",
+        "placeId": "ap_rome",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "罗马（拟）",
+        "placeRef": "彼后 1:1",
+        "cast": [
+          "peter"
+        ],
+        "placeNote": "经文未明写写作地，承接彼前书信背景（彼后 3:1），主流拟定写于罗马一带。"
+      }
+    ]
+  }
+}

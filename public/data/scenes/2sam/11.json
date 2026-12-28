@@ -1,0 +1,432 @@
+{
+ "book": "2sam",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "春战之时，约押出征围攻亚扪京城拉巴，大卫仍留在耶路撒冷。傍晚大卫在王宫平顶游行，见乌利亚之妻拔示巴沐浴，召来同房使之怀孕。大卫召回乌利亚并灌醉他，乌利亚仍睡宫门外不肯回家；大卫遂写密信交乌利亚带回给约押，借亚扪人之刀使乌利亚战死拉巴城下，而后娶拔示巴为妻。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷王宫 · 拉巴城下",
+  "ref": "撒下 11:1"
+ },
+ "time": {
+  "zh": "太阳平西（傍晚）",
+  "ref": "撒下 11:2",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "palace_roof",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -1.6
+   ],
+   "action": "耶路撒冷大卫王宫与平顶",
+   "ref": "撒下 11:2",
+   "verses": "1-15",
+   "registered": true
+  },
+  {
+   "id": "rabbah_outpost",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -1.7
+   ],
+   "action": "约押率以色列军围攻的亚扪拉巴城",
+   "ref": "撒下 11:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "joab_v1",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.4
+   ],
+   "action": "奉派率臣仆和以色列众人出战围攻拉巴",
+   "ref": "撒下 11:1",
+   "verses": "1",
+   "registered": true,
+   "label": "约押"
+  },
+  {
+   "id": "israel_besiegers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.2
+   ],
+   "action": "随约押围攻拉巴的以色列军兵",
+   "ref": "撒下 11:1",
+   "verses": "1",
+   "registered": true,
+   "label": "以色列军"
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.3
+   ],
+   "action": "太阳平西在王宫平顶游行，差人接来拔示巴",
+   "ref": "撒下 11:2",
+   "verses": "1-5",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      -0.8,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bathsheba",
+   "asset": "person.bathsheba.young",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "action": "以连之女、乌利亚之妻拔示巴，被接入宫后怀孕回家报信",
+   "ref": "撒下 11:3",
+   "verses": "2-5",
+   "registered": true,
+   "label": "拔示巴",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -0.2,
+      0.2
+     ]
+    },
+    {
+     "from": 5,
+     "at": [
+      0.8,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_messenger",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.9
+   ],
+   "action": "奉大卫命打听并接送拔示巴的王仆使者",
+   "ref": "撒下 11:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "王使者"
+  },
+  {
+   "id": "david_summon",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.3
+   ],
+   "action": "从前线召回乌利亚问战事并灌醉他，次日写密信交他带往约押",
+   "ref": "撒下 11:8",
+   "verses": "6-15",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david"
+  },
+  {
+   "id": "uriah",
+   "asset": "person.uriah.hittite",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.6
+   ],
+   "action": "赫人乌利亚被召回京，不肯回家而与王仆同睡宫门外，带密信回营",
+   "ref": "撒下 11:9",
+   "verses": "6-15",
+   "registered": true,
+   "label": "乌利亚",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      0.4,
+      0.1
+     ]
+    },
+    {
+     "from": 9,
+     "at": [
+      -0.4,
+      1.0
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      1.6,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palace_servants",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    1.0
+   ],
+   "action": "与乌利亚一同睡在王宫门外的主人仆人",
+   "ref": "撒下 11:9",
+   "verses": "9-13",
+   "registered": true,
+   "label": "王宫仆人"
+  },
+  {
+   "id": "royal_feast",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.1
+   ],
+   "action": "大卫送乌利亚的食物与使他喝醉的酒食",
+   "ref": "撒下 11:8",
+   "verses": "8-13",
+   "registered": true
+  },
+  {
+   "id": "sealed_letter",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.0
+   ],
+   "action": "大卫写给约押交乌利亚随手带去的密信",
+   "ref": "撒下 11:14",
+   "verses": "14-15",
+   "registered": true
+  },
+  {
+   "id": "rabbah_wall",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.7
+   ],
+   "action": "亚扪拉巴城墙，城上守军从城墙射箭",
+   "ref": "撒下 11:16",
+   "verses": "16-24",
+   "registered": true
+  },
+  {
+   "id": "joab_siege",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.0
+   ],
+   "action": "将乌利亚派往城墙最险处，阵亡后打发使者禀告大卫",
+   "ref": "撒下 11:16",
+   "verses": "16-25",
+   "registered": true,
+   "label": "约押",
+   "enterFrom": "joab_v1"
+  },
+  {
+   "id": "uriah_wall",
+   "asset": "person.uriah.hittite",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "奉派攻打拉巴城墙险处，与几位仆人一同战死城下",
+   "ref": "撒下 11:17",
+   "verses": "16-17",
+   "registered": true,
+   "label": "乌利亚",
+   "enterFrom": "uriah",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      -1.4,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_siege",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.8
+   ],
+   "action": "与乌利亚同近城墙攻城的以色列军兵",
+   "ref": "撒下 11:17",
+   "verses": "16-17",
+   "registered": true,
+   "label": "攻城军兵",
+   "enterFrom": "israel_besiegers"
+  },
+  {
+   "id": "rabbah_defenders",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -1.3
+   ],
+   "action": "从拉巴城出战并在城上射箭的亚扪守军",
+   "ref": "撒下 11:24",
+   "verses": "17-24",
+   "registered": true,
+   "label": "亚扪守军"
+  },
+  {
+   "id": "battle_messenger",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.7
+   ],
+   "action": "奉约押嘱咐起身回耶路撒冷向大卫奏告战况与乌利亚死讯的使者",
+   "ref": "撒下 11:19",
+   "verses": "18-25",
+   "registered": true,
+   "label": "报信使者",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      1.6,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palace_end",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -1.5
+   ],
+   "action": "耶路撒冷王宫",
+   "ref": "撒下 11:27",
+   "verses": "22-27",
+   "registered": true
+  },
+  {
+   "id": "david_end",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.3
+   ],
+   "action": "听使者报丧后勉励约押竭力攻城，哀哭期满迎娶拔示巴",
+   "ref": "撒下 11:25",
+   "verses": "22-27",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_summon"
+  },
+  {
+   "id": "bathsheba_end",
+   "asset": "person.bathsheba.young",
+   "anchor": "center",
+   "at": [
+    3.5,
+    0.4
+   ],
+   "action": "闻丈夫乌利亚阵亡哀哭，期满后被大卫接到宫里为妻",
+   "ref": "撒下 11:26",
+   "verses": "26-27",
+   "registered": true,
+   "label": "拔示巴",
+   "enterFrom": "bathsheba",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      2.9,
+      0.2
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "约押围拉巴 · 大卫平顶见拔示巴",
+   "focus": [
+    "palace_roof",
+    "rabbah_outpost",
+    "joab_v1",
+    "israel_besiegers",
+    "david",
+    "bathsheba",
+    "david_messenger"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-15",
+   "title": "召回乌利亚 · 写密信交其带回",
+   "focus": [
+    "palace_roof",
+    "david_summon",
+    "uriah",
+    "palace_servants",
+    "royal_feast",
+    "sealed_letter"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-27",
+   "title": "乌利亚战死城下 · 大卫娶拔示巴",
+   "focus": [
+    "rabbah_wall",
+    "joab_siege",
+    "uriah_wall",
+    "israel_siege",
+    "rabbah_defenders",
+    "battle_messenger",
+    "palace_end",
+    "david_end",
+    "bathsheba_end"
+   ]
+  }
+ ]
+}

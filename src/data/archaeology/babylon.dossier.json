@@ -1,0 +1,416 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "babylon",
+  "tier": "S",
+  "nameZh": "巴比伦",
+  "nameEn": "Babylon",
+  "decisionRef": "D-361",
+  "anchor": {
+    "lat": 32.535200,
+    "lon": 44.419200,
+    "elevationM": 30,
+    "climateZone": "美索不达米亚干旱冲积平原（今伊拉克希拉 Al-Hillah 附近，海拔约 30 m，无天然石材、以泥砖窑砖沥青建筑与运河灌溉为特征）"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/babylon/manifest.json",
+  "museumProfile": {
+    "summaryZh": "巴比伦耸立于幼发拉底河下游美索不达米亚冲积平原之上，海拔约 30 米。由于当地匮乏采石场，城郭与圣塔皆以晒干泥砖为芯、窑烧砖护表并以天然沥青作粘合灰泥。旧约从创世记示拿巴别塔起，直至南国犹大被掳、约雅斤蒙恩出监、但以理朝中任职与波斯王古列元年下诏归回，皆以此城为关键帝国舞台。",
+    "historicalArcSummary": "历经三重历史分期：示拿早期泥砖城塔记忆（创 11）→ 尼布甲尼撒二世打造钴蓝琉璃门、双道城墙与 91 米埃特曼安吉塔庙的新巴比伦巅峰 → 公元前 539 年波斯古列占领并发布宗教回归政策（古列圆柱所记的政策与拉 1:1–4 相符）。",
+    "eraOverviews": {
+      "shinar_early": {
+        "titleZh": "示拿早期与巴别塔记忆",
+        "periodLabel": "远古示拿地时期（创 11 叙事背景）",
+        "summaryZh": "冲积平原造砖烧透并以石漆（沥青）当灰泥建造城市与未建成之高塔；钴蓝琉璃的伊什塔尔门要到公元前 6 世纪尼布甲尼撒时代才有。",
+        "keyScriptures": ["创 10:10", "创 11:1–9"],
+        "certainty": "两说并陈"
+      },
+      "neo_babylonian_empire": {
+        "titleZh": "新巴比伦帝国巅峰（尼布甲尼撒二世）",
+        "periodLabel": "前 626–前 539 年（含犹大被掳关键期）",
+        "summaryZh": "建起英古尔-恩利尔与尼米特-恩利尔双道城墙、约 14–15 米高的钴蓝琉璃伊什塔尔门与游行大道、52×17 米南宫宝座厅及 91 米七层埃特曼安吉塔庙；伊什塔尔门附近南宫地窖出土写明犹大王约雅斤口粮配给的 VAT 16288 楔形泥板。",
+        "keyScriptures": ["王下 24:10–16", "王下 25:27–30", "诗 137:1–4", "耶 51:58", "但 4:29–30"],
+        "certainty": "考古确凿"
+      },
+      "persian_cyrus_fall": {
+        "titleZh": "巴比伦沦陷与古列归回诏",
+        "periodLabel": "前 539 年后（阿契美尼德波斯时期）",
+        "summaryZh": "伯沙撒王夜宴当夜巴比伦易主（但 5 章）；古列二世入城后制作的泥质古列圆柱（刻楔形文字）记他修复诸神圣所并让被迁的各族返乡，与波斯元年下诏准犹大人回耶路撒冷重建圣殿的记载相符（圆柱本身没有提到犹大人）。",
+        "keyScriptures": ["但 5:1–31", "代下 36:22–23", "拉 1:1–4"],
+        "certainty": "考古确凿"
+      }
+    },
+    "cards": [
+      {
+        "id": "bab_ishtar_gate",
+        "nameZh": "伊什塔尔门与游行大道",
+        "nameEn": "Ishtar Gate & Processional Way",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Abullu Ištar",
+          "transliteration": "Abullu Ištar",
+          "meaningZh": "伊什塔尔城门（尼布甲尼撒礼仪全称亦作 Ištar-sakipat-tebiša，「伊什塔尔倾覆她的攻击者」）"
+        },
+        "category": "wall_gate",
+        "eraPhases": ["neo_babylonian_empire", "persian_cyrus_fall"],
+        "dimensions": {
+          "approxMeters": "复原前门地面高约 14–15 m，地下砖基深约 13–14 m；游行大道夹壁宽约 20–24 m",
+          "note": "尼布甲尼撒二世约前 575 年筑，内城第 8 门，德国东方学会 1899–1917 发掘，现复原于柏林佩加蒙博物馆"
+        },
+        "scriptureRefs": ["耶 51:58", "但 1:1–7"],
+        "ancientTextRefs": ["科尔德韦巴比伦发掘报告（DOG 1914）", "尼布甲尼撒献辞铭文"],
+        "archaeologySummary": "全门采用钴蓝色琉璃烧砖装饰，交替镶嵌黄白色马尔杜克圣龙（mušḫuššu）与阿达德公牛浮雕；城外游行大道两壁镶行走雄狮浮雕，构成犹大被掳群体及但以理世代亲眼目睹的巴比伦北大门标志建筑。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.543330,
+          "lon": 44.422220
+        },
+        "sourceIds": ["src_babylon_openbible_geo", "src_babylon_arch_benchmarks"]
+      },
+      {
+        "id": "bab_etemenanki_ziggurat",
+        "nameZh": "埃特曼安吉七层阶梯塔庙",
+        "nameEn": "Etemenanki Ziggurat",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "É-TEMEN-AN-KI",
+          "transliteration": "Etemenanki",
+          "meaningZh": "天地之基庙（马尔杜克主神圣塔）"
+        },
+        "category": "temple",
+        "eraPhases": ["neo_babylonian_empire", "persian_cyrus_fall"],
+        "dimensions": {
+          "approxMeters": "方形底座实测约 91 m × 91 m（15 GAR），结合埃萨吉拉泥板复原七层总高约 91 m",
+          "note": "泥砖芯 + 窑烧砖护表 + 天然沥青粘合，南侧伸出长达数十米之登塔坡道与双侧梯道"
+        },
+        "scriptureRefs": ["耶 50:2", "耶 51:44"],
+        "ancientTextRefs": ["埃萨吉拉泥板（Esagila Tablet）", "希罗多德《历史》1.181"],
+        "archaeologySummary": "1913 年科尔德韦团队发掘测得其 91 米见方砖基遗址，与晚巴比伦埃萨吉拉泥板及希罗多德对八级高塔之描述相互印证，是新巴比伦城的宗教礼仪中心。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.536390,
+          "lon": 44.420830
+        },
+        "sourceIds": ["src_babylon_openbible_geo", "src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+      },
+      {
+        "id": "bab_tower_of_babel_link",
+        "nameZh": "示拿巴别塔与埃特曼安吉历史对应考",
+        "nameEn": "Tower of Babel & Etemenanki Identification",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "מִגְדַּל בָּבֶל / חֵמָר",
+          "transliteration": "Migdal Bavel / Chemar",
+          "meaningZh": "巴别高塔；创 11:3 所用之天然沥青（石漆）灰泥"
+        },
+        "category": "site_outside",
+        "eraPhases": ["shinar_early", "neo_babylonian_empire"],
+        "dimensions": {
+          "approxMeters": "创 11 未载绝对米制，明确载明停工未建成；建材技术符合美索不达米亚 30–91 m 阶梯塔庙传统",
+          "note": "诚实区分「技术背景确凿」与「具体遗址单一等同未决」"
+        },
+        "scriptureRefs": ["创 11:1–9", "创 10:10"],
+        "ancientTextRefs": ["埃萨吉拉泥板", "希罗多德《历史》1.181"],
+        "archaeologySummary": "创 11:3 记载「把砖烧透、拿石漆（沥青）当灰泥」与美索不达米亚缺石冲积平原上的实际建筑做法相符；但究竟指早期示拿原址古塔庙，抑或后期重修之埃特曼安吉作历史记忆原型，学界尚存不同看法，如实列为「两说并陈」。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 32.536390,
+          "lon": 44.420830
+        },
+        "sourceIds": ["src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+      },
+      {
+        "id": "bab_southern_palace_throne",
+        "nameZh": "尼布甲尼撒二世南宫与宝座厅",
+        "nameEn": "Southern Palace & Throne Room",
+        "originalTerm": {
+          "lang": "aramaic",
+          "script": "הֵיכְלָא דִּי בָבֶל",
+          "transliteration": "Heikhla di Bavel",
+          "meaningZh": "但 4–5 章所载巴比伦王宫大殿"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["neo_babylonian_empire", "persian_cyrus_fall"],
+        "dimensions": {
+          "approxMeters": "核心宝座厅实测约 52 m × 17 m，依附五重递进宫廷庭院建筑群",
+          "note": "宝座厅正立面饰钴蓝琉璃棕榈柱与狮子带纹，位于伊什塔尔门西南紧邻处"
+        },
+        "scriptureRefs": ["但 4:29–30", "但 5:1–5", "王下 24:15"],
+        "ancientTextRefs": ["科尔德韦巴比伦南宫测绘报告"],
+        "archaeologySummary": "南宫是尼布甲尼撒二世行政与宫廷仪典中枢，考古揭示其约 52×17 米宏阔宝座厅正对内庭，可为但 4:29 王宫屋顶巡行及但 5:5 伯沙撒大宴墙上指头写字提供真实空间背景。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.542500,
+          "lon": 44.420300
+        },
+        "sourceIds": ["src_babylon_openbible_geo", "src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+      },
+      {
+        "id": "bab_jehoiachin_rations",
+        "nameZh": "约雅斤王口粮楔形文字泥板",
+        "nameEn": "Jehoiachin's Rations Tablets (VAT 16288)",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Ya'u-kīnu šar māt Yahudu",
+          "transliteration": "Ya'u-kīnu šar māt Yahudu",
+          "meaningZh": "犹大地王约雅斤（记录于南宫仓储芝麻油配给清单）"
+        },
+        "category": "sacred_vessel",
+        "eraPhases": ["neo_babylonian_empire"],
+        "dimensions": {
+          "approxMeters": "泥板高约 10–15 cm 级日常王室会计档案，约前 595–570 年刻录",
+          "note": "出土于伊什塔尔门旁南宫东北十四间拱顶地窖，现藏柏林佩加蒙博物馆"
+        },
+        "scriptureRefs": ["王下 25:27–30", "耶 52:31–34", "王下 24:12–15"],
+        "ancientTextRefs": ["VAT 16288 / VAT 16289 巴比伦王室口粮泥板"],
+        "archaeologySummary": "泥板明确记录尼布甲尼撒宫廷仓房每月向被掳犹大王约雅斤及其五子配给芝麻油，是圣经以外直接写到犹大王约雅斤在巴比伦受供给的实物记录（参王下 24:15；25:27–30）。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.542800,
+          "lon": 44.421500
+        },
+        "sourceIds": ["src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+      },
+      {
+        "id": "bab_double_city_walls",
+        "nameZh": "英古尔-恩利尔双道城墙体系",
+        "nameEn": "Double Walls (Imgur-Enlil & Nimit-Enlil)",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Imgur-Enlil / Nimit-Enlil",
+          "transliteration": "Imgur-Enlil & Nimit-Enlil",
+          "meaningZh": "「恩利尔示恩（内墙）」与「恩利尔壁垒（外墙）」"
+        },
+        "category": "wall_gate",
+        "eraPhases": ["neo_babylonian_empire", "persian_cyrus_fall"],
+        "dimensions": {
+          "approxMeters": "内墙 Imgur-Enlil 厚约 6.5 m、外墙 Nimit-Enlil 厚约 3.7 m，夹土防线总宽超 20 m 并外绕引水护城河",
+          "note": "内城跨河呈近似矩形防线，另有东北外扩巨墙"
+        },
+        "scriptureRefs": ["耶 51:58", "赛 45:2"],
+        "ancientTextRefs": ["希罗多德《历史》1.178–179", "科尔德韦城防测绘"],
+        "archaeologySummary": "以窑烧砖与泥砖交错夯筑的双层城防系统及外接护城河，与耶利米所说巴比伦「宽阔的城墙」（耶 51:58）相符，也可同希罗多德所记城墙厚可并驾双车对照。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.539000,
+          "lon": 44.424000
+        },
+        "sourceIds": ["src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+      },
+      {
+        "id": "bab_cyrus_cylinder",
+        "nameZh": "古列圆柱与波斯归回诏互证",
+        "nameEn": "Cyrus Cylinder (ME 90920)",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Kuraš šar māt Anšan",
+          "transliteration": "Kuraš šar māt Anšan",
+          "meaningZh": "安善王古列（居鲁士二世，圆柱中亦自称「万国之王」šar kiššati）"
+        },
+        "category": "sacred_vessel",
+        "eraPhases": ["persian_cyrus_fall"],
+        "dimensions": {
+          "approxMeters": "泥制筒形印章碑长约 22.5 cm、最大径约 10 cm，刻 45 行阿卡德楔形文字",
+          "note": "1879 年出土于巴比伦马尔杜克圣庙区，现藏伦敦大英博物馆"
+        },
+        "scriptureRefs": ["拉 1:1–4", "代下 36:22–23", "赛 45:1"],
+        "ancientTextRefs": ["Cyrus Cylinder (BM ME 90920)"],
+        "archaeologySummary": "古列占领巴比伦后下令修复各地圣所、归还前朝掠夺的圣器并准许被强迁族群回归原籍。虽然圆柱本身未直接点名犹太人，但它所记归还圣器、准许被迁族群回乡的政策，与以斯拉记 1 章的诏书相符。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.534500,
+          "lon": 44.420000
+        },
+        "sourceIds": ["src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+      },
+      {
+        "id": "bab_euphrates_canals",
+        "nameZh": "幼发拉底河古道与巴比伦运河网",
+        "nameEn": "Euphrates & Babylonian Canal Network",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "עַל נַהֲרוֹת בָּבֶל",
+          "transliteration": "Al Naharot Bavel",
+          "meaningZh": "巴比伦的众河（幼发拉底干流及其分流运河网，诗 137:1）"
+        },
+        "category": "water",
+        "eraPhases": ["shinar_early", "neo_babylonian_empire", "persian_cyrus_fall"],
+        "dimensions": {
+          "approxMeters": "幼发拉底主河道宽约 120–180 m 穿城西侧，配护城河与多条数十米宽灌溉航运运河",
+          "note": "河岸遍生幼发拉底杨/柳（Populus euphratica），即诗 137:2「柳树」"
+        },
+        "scriptureRefs": ["诗 137:1–4", "耶 51:13", "耶 51:36"],
+        "ancientTextRefs": ["希罗多德《历史》1.180, 191", "巴比伦城防平面考古"],
+        "archaeologySummary": "希伯来文用复数「巴比伦的众河（naharot）」，反映出被掳犹大人沿幼发拉底河及其人工运河屯居的实况；据希罗多德记载，古列是引流降低河道水位后入城的（参耶 51:36）。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.535000,
+          "lon": 44.416500
+        },
+        "sourceIds": ["src_babylon_openbible_geo", "src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+      },
+      {
+        "id": "bab_chebar_canal",
+        "nameZh": "以西结书迦巴鲁河（大运河 Naru Kabari）",
+        "nameEn": "Chebar Canal (Naru Kabari)",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Nāru Kabari",
+          "transliteration": "Naru Kabari / Nahar Kevar",
+          "meaningZh": "大运河——以西结在被掳群体中见神异象之处"
+        },
+        "category": "water",
+        "eraPhases": ["neo_babylonian_empire"],
+        "dimensions": {
+          "approxMeters": "位于巴比伦东南约 95 km 的尼普尔（Nippur）周边主干运河系统",
+          "note": "阿卡德文经济档案泥板（Murashu 等）证实犹太被掳侨民聚居此运河两岸"
+        },
+        "scriptureRefs": ["结 1:1–3", "结 3:15", "结 10:15"],
+        "ancientTextRefs": ["尼普尔阿卡德文商业档案泥板（Naru Kabari）"],
+        "archaeologySummary": "巴比伦帝国将部分被掳犹大祭司与匠人安置在皇室运河灌区垦荒定居；泥板记录的尼普尔「Naru Kabari（大运河）」在名称和犹大侨民姓名的分布上都与以西结书「迦巴鲁河」相合，但因多条支渠并存，确切河段仍列「主流拟定」。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.126000,
+          "lon": 45.231000
+        },
+        "sourceIds": ["src_babylon_openbible_geo", "src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+      }
+    ]
+  },
+  "engineeringLocks": {
+    "singleMeterScale": true,
+    "eras": {
+      "shinar_early": {
+        "wallShape": "open_mudbrick_settlement",
+        "forbidRectWall": true,
+        "requiredGates": [],
+        "requiredLandmarks": [
+          {
+            "id": "babel_unfinished_ziggurat",
+            "nameZh": "示拿未建成烧砖高塔",
+            "relToWall": "inside",
+            "quadrant": "CENTER",
+            "certainty": "两说并陈",
+            "sourceIds": ["src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+          }
+        ],
+        "requiredCrowds": [],
+        "forbiddenTags": ["ishtar_glazed_lapis_gate", "neo_babylonian_double_wall", "roman_colosseum", "modern_concrete"],
+        "allowedTempleModel": "/models/babel-tower.glb",
+        "altarForm": "ziggurat_sanctuary"
+      },
+      "neo_babylonian_empire": {
+        "wallShape": "mesopotamian_double_wall",
+        "forbidRectWall": false,
+        "requiredGates": [
+          {
+            "id": "ishtar_gate",
+            "nameZh": "伊什塔尔钴蓝琉璃北门",
+            "direction": "N",
+            "scriptureRef": "耶 51:58; 但 1:1–7",
+            "note": "内城北侧第 8 门，连接游行大道"
+          }
+        ],
+        "requiredLandmarks": [
+          {
+            "id": "etemenanki_precinct",
+            "nameZh": "埃特曼安吉 91 米七层塔庙",
+            "relToWall": "inside",
+            "quadrant": "CENTER",
+            "certainty": "考古确凿",
+            "sourceIds": ["src_babylon_openbible_geo", "src_babylon_arch_benchmarks"]
+          },
+          {
+            "id": "southern_palace",
+            "nameZh": "尼布甲尼撒二世南宫",
+            "relToWall": "inside",
+            "quadrant": "NW",
+            "certainty": "考古确凿",
+            "sourceIds": ["src_babylon_openbible_geo", "src_babylon_arch_benchmarks"]
+          }
+        ],
+        "requiredCrowds": [],
+        "forbiddenTags": ["medieval_castle", "roman_colosseum", "modern_concrete"],
+        "allowedTempleModel": null,
+        "altarForm": "ziggurat_sanctuary"
+      },
+      "persian_cyrus_fall": {
+        "wallShape": "mesopotamian_double_wall",
+        "forbidRectWall": false,
+        "requiredGates": [
+          {
+            "id": "ishtar_gate",
+            "nameZh": "伊什塔尔门（波斯入城后仍存）",
+            "direction": "N",
+            "scriptureRef": "但 5:30–31; 拉 1:1–4"
+          }
+        ],
+        "requiredLandmarks": [
+          {
+            "id": "marduk_esagila_precinct",
+            "nameZh": "埃萨吉拉圣区（古列圆柱出土地）",
+            "relToWall": "inside",
+            "quadrant": "CENTER",
+            "certainty": "考古确凿",
+            "sourceIds": ["src_babylon_primary_texts", "src_babylon_arch_benchmarks"]
+          }
+        ],
+        "requiredCrowds": [],
+        "forbiddenTags": ["medieval_castle", "roman_colosseum", "modern_concrete"],
+        "allowedTempleModel": null,
+        "altarForm": "ziggurat_sanctuary"
+      }
+    },
+    "valleys": [
+      {
+        "id": "euphrates_main_and_moat",
+        "nameZh": "幼发拉底河干流及护城运河系",
+        "flowMode": "perennial_river_canal",
+        "note": "冲积平原常年河道与人工运河网，严禁画成高海拔山脊无水干谷",
+        "sourceIds": ["src_babylon_openbible_geo", "src_babylon_primary_texts"]
+      }
+    ],
+    "topologyConstraints": [
+      {
+        "id": "palace_adjacent_to_ishtar_gate",
+        "description": "尼布甲尼撒南宫必须紧邻伊什塔尔门西南侧与游行大道西缘",
+        "ruleType": "inside_wall",
+        "params": {
+          "siteId": "southern_palace",
+          "adjacentGate": "ishtar_gate"
+        },
+        "sourceIds": ["src_babylon_openbible_geo", "src_babylon_arch_benchmarks"]
+      }
+    ],
+    "glbEmbeddedManifest": [
+      {
+        "modelUrl": "/models/ishtar-gate.glb",
+        "embeddedParts": [
+          "ishtar_bronze_gates",
+          "ishtar_gold_relief_bands",
+          "ishtar_lapis_towers",
+          "ishtar_processional_paving"
+        ],
+        "forbidExternalIds": ["duplicate_processional_lions"],
+        "note": "现行 ishtar-gate.glb 已包含青金蓝双塔、铜门扇、金色浮雕饰带与游行石道"
+      },
+      {
+        "modelUrl": "/models/babel-tower.glb",
+        "embeddedParts": [
+          "babel_baked_brick_ziggurat",
+          "babel_shinar_plain_base",
+          "babel_unfinished_scaffolding"
+        ],
+        "forbidExternalIds": [],
+        "note": "现行 babel-tower.glb 已包含示拿冲积台基、烧砖阶梯塔体与未建成脚手架节点，仅用于创 11 示拿早期场景，严禁混同为伊什塔尔门"
+      }
+    ],
+    "globalForbiddenTags": ["roman_colosseum", "modern_concrete", "medieval_castle"],
+    "allowedAbstractions": [
+      {
+        "id": "babylon_wall_length_compression",
+        "scope": "内城矩形双道城墙在微缩沙盘中允许沿中轴适度缩短城周长，但必须保留双层墙体与外护城河结构",
+        "reason": "巴比伦历史内城跨度达数公里，1:1 外围在低空特写下会超出视野半径",
+        "hardBoundary": "严禁删减成单一细围墙；伊什塔尔门必须位于北垣并与游行大道、南宫维持真实方位关系"
+      }
+    ]
+  }
+}

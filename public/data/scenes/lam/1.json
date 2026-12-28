@@ -1,0 +1,50 @@
+{
+ "book": "lam",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "哀叹昔日满有人民的城今如寡妇独坐、城门凄凉、百姓迁往外邦，外邦人夺取美物进入圣所，呼吁主观看其苦难。；向过路之人诉说耶和华降罚之苦，承认主是公义、自己因违背命令与祭司长老绝气而受困，求主照恶待仇敌。（城破废墟哀歌，安静背景，不具象化诗歌比喻。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷废墟",
+  "ref": "哀 1:1"
+ },
+ "time": {
+  "zh": "耶路撒冷沦陷后",
+  "ref": "哀 1:1",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米在耶路撒冷废墟前作哀歌哭泣祈求",
+   "ref": "哀 1:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "耶利米"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "锡安城破独坐哭泣",
+   "focus": [
+    "jeremiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-22",
+   "title": "认罪叹息求主伸冤",
+   "focus": [
+    "jeremiah"
+   ]
+  }
+ ]
+}

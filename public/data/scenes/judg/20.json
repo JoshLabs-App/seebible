@@ -1,0 +1,359 @@
+{
+ "book": "judg",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "以色列从但到别是巴四十万拿刀步兵聚在米斯巴听利未人陈明情由；便雅悯拒交基比亚匪徒，反聚二万六千及基比亚七百左手甩石精兵应战。以色列前两日攻基比亚阵亡四万，乃上伯特利在约柜与祭司非尼哈前禁食哭号献祭求问；第三日设伏诈败，引敌出城后伏兵入城放火以烟气为号，前后夹攻杀灭便雅悯二万五千余人并焚各城，仅六百人逃往临门磐。",
+ "place": {
+  "id": "ex_mizpah",
+  "zh": "米斯巴、伯特利、基比亚与临门磐",
+  "ref": "士 20:1"
+ },
+ "time": {
+  "zh": "早晨至晚上（第二、三幕）",
+  "ref": "士 20:19",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "levite",
+   "asset": "person.levite_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.2
+   ],
+   "action": "在米斯巴向以色列会众陈明基比亚恶事情由",
+   "ref": "士 20:4",
+   "verses": "4-7",
+   "registered": true,
+   "label": "利未人"
+  },
+  {
+   "id": "israel_leaders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.1
+   ],
+   "action": "聚在米斯巴的以色列各支派军长与四十万步兵",
+   "ref": "士 20:2",
+   "verses": "1-17",
+   "registered": true,
+   "label": "支派首领"
+  },
+  {
+   "id": "envoys",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "被打发往便雅悯各家索交基比亚匪徒的使者（以一人代表）",
+   "ref": "士 20:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "各支派使",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      1.4,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "benjaminites_1",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.1
+   ],
+   "action": "拒交匪徒，聚集二万六千人及基比亚七百甩石精兵守城（以一人代表）",
+   "ref": "士 20:15",
+   "verses": "14-17",
+   "registered": true,
+   "label": "便雅悯军"
+  },
+  {
+   "id": "mizpah_tents",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.8
+   ],
+   "action": "米斯巴聚集运粮征伐的营地",
+   "ref": "士 20:8",
+   "verses": "8-10",
+   "registered": true
+  },
+  {
+   "id": "phinehas",
+   "asset": "person.phinehas.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "亚伦的孙子以利亚撒的儿子非尼哈，在伯特利侍立约柜前求问神",
+   "ref": "士 20:28",
+   "verses": "27-28",
+   "registered": true,
+   "label": "非尼哈"
+  },
+  {
+   "id": "israel_army_2",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.3
+   ],
+   "action": "前两日对着基比亚摆阵受挫，乃上伯特利在神前哭号禁食献祭（以一人代表）",
+   "ref": "士 20:26",
+   "verses": "18-28",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      0.6,
+      0.4
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      -1.8,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "benjaminites_2",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.2
+   ],
+   "action": "头两日从基比亚出来接战击杀以色列四万人的便雅悯军（以一人代表）",
+   "ref": "士 20:21",
+   "verses": "20-25",
+   "registered": true,
+   "label": "便雅悯军",
+   "enterFrom": "benjaminites_1"
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -1.6
+   ],
+   "count": 1,
+   "action": "当时在伯特利的神的约柜",
+   "ref": "士 20:27",
+   "verses": "27-28",
+   "registered": true
+  },
+  {
+   "id": "altar",
+   "asset": "building.bethel_stone_altar",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.6
+   ],
+   "action": "伯特利献燔祭和平安祭之坛",
+   "ref": "士 20:26",
+   "verses": "26",
+   "registered": true
+  },
+  {
+   "id": "israel_vanguard",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "第三日在基比亚前诈败引敌出城，见烟上腾即转身击溃敌军（以一人代表）",
+   "ref": "士 20:32",
+   "verses": "29-48",
+   "registered": true,
+   "label": "以色列军",
+   "enterFrom": "israel_army_2",
+   "walk": [
+    {
+     "from": 32,
+     "at": [
+      -2.2,
+      0.4
+     ]
+    },
+    {
+     "from": 41,
+     "at": [
+      0.8,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_ambush",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.6
+   ],
+   "action": "从马利迦巴埋伏处冲上前闯入基比亚放火以烟为号的伏兵（以一人代表）",
+   "ref": "士 20:33",
+   "verses": "29-40",
+   "registered": true,
+   "label": "以色列伏",
+   "walk": [
+    {
+     "from": 37,
+     "at": [
+      1.6,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "benjaminites_3",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0
+   ],
+   "action": "被引诱离城后见全城烟气冲天惊惶溃败，余六百人逃往临门磐（以一人代表）",
+   "ref": "士 20:36",
+   "verses": "31-47",
+   "registered": true,
+   "label": "便雅悯军",
+   "enterFrom": "benjaminites_2",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "from": 45,
+     "at": [
+      3.4,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gibeah_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2,
+    -1.8
+   ],
+   "action": "便雅悯人的基比亚城",
+   "ref": "士 20:30",
+   "verses": "29-39",
+   "registered": true
+  },
+  {
+   "id": "gibeah_ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    2,
+    -1.8
+   ],
+   "action": "伏兵放火烟气冲天的基比亚与便雅悯诸城",
+   "ref": "士 20:40",
+   "verses": "40-48",
+   "registered": true
+  },
+  {
+   "id": "smoke_fire",
+   "asset": "prop.torch_fire",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -1.3
+   ],
+   "action": "基比亚城内放火上腾为号的烟火",
+   "ref": "士 20:38",
+   "verses": "38-40",
+   "registered": true
+  },
+  {
+   "id": "rimmon_rock",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    4.2,
+    -1.4
+   ],
+   "action": "六百便雅悯人逃往并在那里住了四个月的临门磐",
+   "ref": "士 20:47",
+   "verses": "45-47",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "众支派聚米斯巴 · 便雅悯护匪拒交",
+   "focus": [
+    "levite",
+    "israel_leaders",
+    "envoys",
+    "benjaminites_1",
+    "mizpah_tents"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-28",
+   "title": "连败两日死四万 · 上伯特利哭求神",
+   "focus": [
+    "phinehas",
+    "israel_army_2",
+    "benjaminites_2",
+    "ark",
+    "altar"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "29-48",
+   "title": "设伏火烧基比亚 · 溃逃临门磐",
+   "focus": [
+    "israel_vanguard",
+    "israel_ambush",
+    "benjaminites_3",
+    "gibeah_city",
+    "gibeah_ruins",
+    "smoke_fire",
+    "rimmon_rock"
+   ]
+  }
+ ]
+}

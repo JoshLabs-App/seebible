@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 49,
+ "status": "reviewed",
+ "description": "连续向亚扪拉巴、以东（如鹰高筑巢必如所多玛倾覆）、惊惶的大马色、东方的基达夏琐以及以拦（折断弓箭散居四方后末后归回）逐一宣告神主权审判。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（论列国预言）",
+  "ref": "耶 49:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 49:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 49:1",
+   "verses": "1-39",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 49:1",
+   "verses": "1-39",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-39",
+   "title": "论亚扪以东大马色基达与以拦",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

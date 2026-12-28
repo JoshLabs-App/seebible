@@ -1,0 +1,94 @@
+{
+ "book": "jer",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "神命耶利米买窑匠的瓦瓶，带领百姓和祭司中的长老出哈珥西门到欣嫩子谷，宣告犹大与耶路撒冷因流无辜人血拜巴力必遭大灾，并在他们眼前打碎瓦瓶作打碎这民与这城之兆，随后返圣殿院中站立宣讲。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "欣嫩子谷哈珥西门",
+  "ref": "耶 19:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "耶 19:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "耶路撒冷哈珥西门（瓦片门）",
+   "ref": "耶 19:2",
+   "verses": "1-15",
+   "registered": true
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "带领长老出哈珥西门在眼前打碎瓦瓶，复入殿院宣讲",
+   "ref": "耶 19:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "耶利米",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      -0.3,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flask",
+   "asset": "prop.stone_jar",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "购自窑匠并在长老眼前打碎的瓦瓶",
+   "ref": "耶 19:1",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.3
+   ],
+   "action": "同往欣嫩子谷见证打碎瓦瓶的百姓与祭司长老",
+   "ref": "耶 19:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "长老祭司"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "欣嫩子谷长老前打碎窑匠瓦瓶",
+   "focus": [
+    "gate",
+    "jeremiah",
+    "flask",
+    "elders"
+   ]
+  }
+ ]
+}

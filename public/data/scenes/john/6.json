@@ -1,0 +1,366 @@
+{
+ "book": "john",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "耶稣渡过加利利海（就是提比哩亚海）上了山，和门徒一同坐在那里。举目看见许多人来，就对腓力说从哪里买饼叫这些人吃；安得烈说这里有一个孩童带着五个大麦饼、两条鱼。耶稣叫众人坐下，数目约有五千，祝谢了就分给众人吃饱，收拾剩下的零碎装满了十二个篮子。耶稣知道众人要强逼他作王，就独自又退到山上去了。到了晚上门徒下海边上船往迦百农去，狂风大作时见耶稣在海面上走，门徒接他上船，船立时到了所要去的地方。次日众人在海那边找着他；耶稣在迦百农会堂里教训人，宣告我就是生命的粮。好些门徒说这话甚难而退去，西门彼得回答十二门徒说：主啊，你有永生之道，我们还归从谁呢？",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "加利利海 · 伯赛大野地与迦百农会堂",
+  "ref": "约 6:1, 17, 59"
+ },
+ "time": {
+  "zh": "逾越节近了（含晚间渡海与次日）",
+  "ref": "约 6:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus_hill",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.8
+   ],
+   "action": "在山上祝谢分饼鱼给众人，15节独自又退到山上",
+   "ref": "约 6:11",
+   "verses": "1-15",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      -0.8,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "philip_apostle",
+   "asset": "person.philip.apostle",
+   "anchor": "front-left",
+   "at": [
+    -1.4,
+    -0.5
+   ],
+   "action": "回答耶稣说二十两银子的饼也不够",
+   "ref": "约 6:7",
+   "verses": "5-13",
+   "registered": true,
+   "label": "腓力"
+  },
+  {
+   "id": "andrew",
+   "asset": "person.andrew.apostle",
+   "anchor": "front-left",
+   "at": [
+    0.5,
+    -0.6
+   ],
+   "action": "对耶稣引见带着五饼二鱼的孩童",
+   "ref": "约 6:8",
+   "verses": "8-13",
+   "registered": true,
+   "label": "安得烈"
+  },
+  {
+   "id": "boy_loaves_fish",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -0.2
+   ],
+   "action": "带着五个大麦饼、两条鱼的孩童",
+   "ref": "约 6:9",
+   "verses": "9-13",
+   "registered": true,
+   "label": "孩童"
+  },
+  {
+   "id": "twelve_apostles_hill",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "back-left",
+   "at": [
+    -2.4,
+    -0.9
+   ],
+   "count": 1,
+   "action": "同耶稣坐山、收拾剩下的零碎装满十二个篮子",
+   "ref": "约 6:3",
+   "verses": "3-13",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd_hill",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    2.5,
+    0.2
+   ],
+   "count": 1,
+   "action": "约有五千人坐在草地上吃饱",
+   "ref": "约 6:10",
+   "verses": "2-15",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "bread_fish",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.1
+   ],
+   "action": "五个大麦饼、两条鱼",
+   "ref": "约 6:9",
+   "verses": "9-13",
+   "registered": true
+  },
+  {
+   "id": "boat_night",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    1.8,
+    3.8
+   ],
+   "scale": 1.7,
+   "action": "门徒夜间渡海往迦百农的小船（紧贴岸边水面）",
+   "ref": "约 6:17",
+   "verses": "16-21",
+   "registered": true
+  },
+  {
+   "id": "twelve_apostles_boat",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "center",
+   "at": [
+    0.8,
+    1.0
+   ],
+   "count": 1,
+   "action": "夜间摇橹过海往迦百农，见主履海惊怕后喜乐接他上船",
+   "ref": "约 6:16",
+   "verses": "16-21",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "jesus_sea",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    1.0
+   ],
+   "action": "在海面上走近船旁安抚门徒，上船立时到岸",
+   "ref": "约 6:19",
+   "verses": "19-21",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.0,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synagogue",
+   "asset": "building.synagogue",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.5
+   ],
+   "action": "迦百农会堂",
+   "ref": "约 6:59",
+   "verses": "22-71",
+   "registered": true
+  },
+  {
+   "id": "boats_tiberias",
+   "asset": "prop.fishing_boat",
+   "anchor": "front-right",
+   "at": [
+    3.2,
+    3.8
+   ],
+   "action": "从提比哩亚来的小船",
+   "ref": "约 6:23",
+   "verses": "22-24",
+   "registered": true
+  },
+  {
+   "id": "jesus_synagogue",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.7
+   ],
+   "action": "在迦百农会堂教训人，宣讲生命的粮并询问十二门徒",
+   "ref": "约 6:59",
+   "verses": "25-71",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "crowd_capernaum",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-right",
+   "at": [
+    1.6,
+    0.2
+   ],
+   "count": 1,
+   "action": "往迦百农找着耶稣，听见生命之粮教训而议论争论",
+   "ref": "约 6:24",
+   "verses": "24-59",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "twelve_apostles_synagogue",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.5,
+    -0.3
+   ],
+   "count": 1,
+   "action": "在会堂里侍立听讲",
+   "ref": "约 6:67",
+   "verses": "60-71",
+   "registered": true,
+   "label": "十二门徒"
+  },
+  {
+   "id": "disciples_leaving",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    2.1,
+    -0.2
+   ],
+   "action": "嫌这话甚难，66节起多有退去不再同行",
+   "ref": "约 6:66",
+   "verses": "60-66",
+   "registered": true,
+   "label": "退去门徒",
+   "walk": [
+    {
+     "from": 66,
+     "at": [
+      4.2,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -1.0,
+    0.4
+   ],
+   "action": "回答说：主啊，你有永生之道，我们还归从谁呢",
+   "ref": "约 6:68",
+   "verses": "67-71",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "judas_iscariot",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "front-right",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "后来要卖耶稣的十二门徒之一",
+   "ref": "约 6:71",
+   "verses": "64-71",
+   "registered": true,
+   "label": "犹大"
+  },
+  {
+   "id": "jews_synagogue",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -1.6
+   ],
+   "count": 1,
+   "action": "私下议论并彼此争论耶稣所说生命的粮",
+   "ref": "约 6:41",
+   "verses": "41-59",
+   "registered": true,
+   "label": "犹太人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "伯赛大野地五饼二鱼饱五千人",
+   "focus": [
+    "jesus_hill",
+    "philip_apostle",
+    "andrew",
+    "boy_loaves_fish",
+    "bread_fish",
+    "twelve_apostles_hill",
+    "crowd_hill"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-21",
+   "title": "夜间门徒摇橹遇风主履海登船",
+   "focus": [
+    "boat_night",
+    "twelve_apostles_boat",
+    "jesus_sea"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-59",
+   "title": "迦百农会堂宣讲生命的粮",
+   "focus": [
+    "synagogue",
+    "boats_tiberias",
+    "jesus_synagogue",
+    "crowd_capernaum",
+    "twelve_apostles_synagogue",
+    "jews_synagogue"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "60-71",
+   "title": "多有门徒退去彼得认主永生道",
+   "focus": [
+    "synagogue",
+    "jesus_synagogue",
+    "disciples_leaving",
+    "peter",
+    "judas_iscariot",
+    "twelve_apostles_synagogue"
+   ]
+  }
+ ]
+}

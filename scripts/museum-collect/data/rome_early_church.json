@@ -1,0 +1,1079 @@
+{
+ "hall": {
+  "srcPrefix": "rc",
+  "nameZh": "罗马世界与早期教会",
+  "nameEn": "Roman World and the Early Church",
+  "decisionRef": "D-558",
+  "anchor": {
+   "lat": 41.8925,
+   "lon": 12.4853,
+   "elevationM": 0,
+   "climateZone": "遍及意大利、土耳其、叙利亚与西奈，现藏于梵蒂冈、柏林、纽约、纽黑文与大马士革等地"
+  },
+  "heroCard": "junius_bassus_sarcophagus",
+  "heroCaption": "尤尼乌斯·巴苏斯石棺，梵蒂冈圣彼得大殿博物馆藏",
+  "summaryZh": "{n} 件新约时代的罗马石刻、教会成形之初的壁画与石棺，以及西奈的早期基督像。每件写明怎么发现、现藏哪里、与经文的关系，也写明学者还在争论什么。",
+  "historicalArcSummary": "新约是在罗马帝国的世界里写成的：皇帝、总督、神庙和市集都是背景。早期教会留下的图像出现得很晚，也不多，因此这里只收有实物、有明确出处的件，并把推测和实证分开写。",
+  "eras": {
+   "rc_nt": {
+    "titleZh": "新约时代的罗马世界",
+    "periodLabel": "约公元 1 世纪",
+    "summaryZh": "尼禄与母亲的浮雕、以弗所的亚底米、别迦摩的大祭坛。",
+    "keyScriptures": [
+     "徒 25:11",
+     "徒 19:27",
+     "启 2:13"
+    ],
+    "certainty": "主流拟定"
+   },
+   "rc_second": {
+    "titleZh": "二三世纪的教会与会堂",
+    "periodLabel": "约公元 2–3 世纪",
+    "summaryZh": "杜拉欧罗普的家庭教会壁画，现存较早的教会壁画之一。",
+    "keyScriptures": [
+     "约 5:8",
+     "可 2:11"
+    ],
+    "certainty": "主流拟定"
+   },
+   "rc_late": {
+    "titleZh": "四至六世纪的基督教艺术",
+    "periodLabel": "约公元 4–6 世纪",
+    "summaryZh": "圣经场景的石棺，与现存较早的“全能者基督”圣像。",
+    "keyScriptures": [
+     "创 22:2",
+     "启 1:8"
+    ],
+    "certainty": "考古确凿"
+   }
+  }
+ },
+ "cards": [
+  {
+   "id": "nero_agrippina_relief",
+   "nameZh": "尼禄受母亲阿格里皮娜加冕浮雕（阿弗罗狄西亚）",
+   "nameEn": "Nero and Agrippina Relief, Aphrodisias",
+   "original": {
+    "lang": "greek",
+    "script": "Νέρων",
+    "transliteration": "Nerōn",
+    "meaningZh": "尼禄"
+   },
+   "category": "relief",
+   "era": "rc_nt",
+   "dims": "大理石浮雕，来自阿弗罗狄西亚的皇帝崇拜神殿",
+   "refs": [
+    "徒 25:11",
+    "徒 25:12",
+    "腓 4:22"
+   ],
+   "ancient": [
+    "阿弗罗狄西亚塞巴斯泰翁浮雕"
+   ],
+   "keyVerse": "徒 25:11",
+   "summary": "土耳其西南阿弗罗狄西亚城“皇帝崇拜神殿”（塞巴斯泰翁）的大理石浮雕，约公元 54–59 年，刻皇帝尼禄接受母亲阿格里皮娜加冕。",
+   "discovery": "1970 年代末起，土耳其考古学家埃里姆（Kenan Erim）主持的阿弗罗狄西亚发掘队在塞巴斯泰翁遗址陆续找到这批浮雕。",
+   "nowAt": "土耳其阿弗罗狄西亚博物馆",
+   "link": "保罗在凯撒利亚被审时说“我要上告于该撒”（徒 25:11），当时的该撒就是尼禄。这块浮雕是他在位初期，罗马帝国各地为他立的像，让人看到皇帝崇拜的样子。",
+   "debate": "浮雕刻的是尼禄初期与母亲的形象，之后他杀了母亲（公元 59 年）。浮雕说明皇帝在行省被当作神一样供奉，但与保罗上诉一事没有直接关系。",
+   "certainty": "考古确凿",
+   "coords": [
+    37.7081,
+    28.7236
+   ],
+   "spotZh": "阿弗罗狄西亚遗址",
+   "map": [
+    "acts_paul",
+    "acts",
+    25
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Aphrodisias",
+    "https://en.wikipedia.org/wiki/Nero"
+   ],
+   "photos": [
+    {
+     "file": "~Relief from the Sebasteion depicting Nero and Agrippina",
+     "cap": "尼禄与阿格里皮娜浮雕，阿弗罗狄西亚博物馆"
+    }
+   ]
+  },
+  {
+   "id": "artemis_ephesus_naples",
+   "nameZh": "以弗所的亚底米雕像（那不勒斯藏）",
+   "nameEn": "Artemis of Ephesus Statue (Naples)",
+   "original": {
+    "lang": "greek",
+    "script": "Ἄρτεμις Ἐφεσία",
+    "transliteration": "Artemis Ephesia",
+    "meaningZh": "以弗所的亚底米"
+   },
+   "category": "small_find",
+   "era": "rc_nt",
+   "dims": "雪花石膏与青铜像，罗马时代（约公元 2 世纪），身躯上有成排的圆形凸起物；头、手、脚为后世修复补配",
+   "refs": [
+    "徒 19:27",
+    "徒 19:28",
+    "徒 19:35"
+   ],
+   "ancient": [
+    "那不勒斯国家考古博物馆 Inv. 6278"
+   ],
+   "keyVerse": "徒 19:28",
+   "summary": "那不勒斯国家考古博物馆藏的一尊以弗所亚底米像，是罗马时代（约公元 2 世纪）按以弗所神庙里崇拜的神像制作的。像用雪花石膏和青铜做成，头、手、脚经后世修复补配；女神身躯裹得紧，上身布满圆形凸起，头戴塔冠。",
+   "discovery": "出土地不详，原属法尔内塞收藏，后入那不勒斯国家考古博物馆（编号 Inv. 6278）。",
+   "nowAt": "意大利那不勒斯国家考古博物馆（Inv. 6278）",
+   "link": "银匠底米丢鼓动众人喊“大哉，以弗所人的亚底米”（徒 19:28、34），保罗传道使人不再买他做的亚底米神龛（徒 19:24–27）。这尊像让人看到当时以弗所供奉的亚底米的样子。",
+   "debate": "女神身上那些圆形凸起物是什么，学者有不同看法：有人说是乳房，有人说是牛的睾丸、蜜蜂卵或琥珀串，没有定论。以弗所神庙里原来的神像没有保存下来，这是后世的复制品。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Artemis_of_Ephesus"
+   ],
+   "photos": [
+    {
+     "file": "File:Artemis of Ephesus MAN Napoli Inv6278.jpg",
+     "cap": "以弗所亚底米像，那不勒斯国家考古博物馆",
+     "author": "Marie-Lan Nguyen"
+    }
+   ]
+  },
+  {
+   "id": "pergamon_altar",
+   "nameZh": "别迦摩大祭坛",
+   "nameEn": "Pergamon Altar",
+   "original": {
+    "lang": "greek",
+    "script": "Βωμὸς τοῦ Διός",
+    "transliteration": "Bōmos tou Dios",
+    "meaningZh": "宙斯的祭坛"
+   },
+   "category": "relief",
+   "era": "rc_nt",
+   "dims": "大理石祭坛，东面带巨人之战浮雕，台阶宽约 20 米",
+   "refs": [
+    "启 2:12",
+    "启 2:13"
+   ],
+   "ancient": [
+    "别迦摩大祭坛"
+   ],
+   "keyVerse": "启 2:13",
+   "summary": "希腊化时代别迦摩王欧迈尼斯二世（约前 180–前 160 年）建的大祭坛，底座外壁上有巨人之战的浮雕。别迦摩是启示录七教会之一。",
+   "discovery": "1878 年起，德国工程师胡曼（Carl Humann）在今土耳其贝尔加马的卫城挖出，浮雕和祭坛台阶被运到柏林重新立起。",
+   "nowAt": "德国柏林佩加蒙博物馆（修缮闭馆期间展出情况以馆方公布为准）",
+   "link": "启示录给别迦摩教会的信说“我知道你的居所，就是有撒但座位之处”（启 2:13）。不少学者认为“撒但座位”指的就是这座高踞卫城的大祭坛。",
+   "debate": "“撒但座位”指什么，没有定论：有人说是这座祭坛，有人说是皇帝崇拜神庙或医神庙，也有人说是别迦摩作为罗马行省首府的权势。祭坛在约翰写启示录之前约二百五十年就建成了。",
+   "certainty": "两说并陈",
+   "coords": [
+    39.1325,
+    27.1844
+   ],
+   "spotZh": "别迦摩（贝尔加马）卫城",
+   "map": [
+    "revelation",
+    "rev",
+    2
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   ],
+   "photos": [
+    {
+     "file": "File:Altar de Pérgamo 01.JPG",
+     "cap": "别迦摩大祭坛，柏林佩加蒙博物馆"
+    }
+   ]
+  },
+  {
+   "id": "dura_house_church_fresco",
+   "nameZh": "杜拉欧罗普家庭教会壁画：医治瘫子",
+   "nameEn": "Dura-Europos House Church: Healing the Paralytic",
+   "original": {
+    "lang": "greek",
+    "script": "Δούρα Εὐρωπός",
+    "transliteration": "Doura Europos",
+    "meaningZh": "杜拉欧罗普"
+   },
+   "category": "relief",
+   "era": "rc_second",
+   "dims": "灰泥壁画，来自洗礼室墙面",
+   "refs": [
+    "可 2:11",
+    "约 5:8",
+    "太 9:6"
+   ],
+   "ancient": [
+    "杜拉欧罗普家庭教会壁画"
+   ],
+   "keyVerse": "约 5:8",
+   "summary": "叙利亚幼发拉底河畔的罗马边城杜拉欧罗普，一间住宅在公元 232 年之后改成教会，洗礼室墙上有成幅壁画，包括“耶稣医治瘫子”，是现存较早的教会壁画。",
+   "discovery": "耶鲁大学与法国铭文学院联合考古队 1928–1937 年在杜拉欧罗普发掘，这座住宅教会约在 1931–1932 年清理出来。壁画被整块取下运往美国。",
+   "nowAt": "美国耶鲁大学美术馆（纽黑文）",
+   "link": "壁画描绘一个躺着的人，旁边一个人站着：福音书里耶稣医治瘫子，叫他“起来，拿你的褥子走吧”（约 5:8；可 2:11）。它让人看到三世纪的信徒怎样画福音故事。",
+   "debate": "壁画画的是马可福音 2 章（迦百农瘫子），还是约翰福音 5 章（毕士大池边的病人），学者有不同的看法。杜拉欧罗普在公元 256 年被波斯人攻陷，这座教会在此前不久被土堆埋住才保留下来。",
+   "certainty": "主流拟定",
+   "coords": [
+    34.7486,
+    40.7294
+   ],
+   "spotZh": "杜拉欧罗普遗址",
+   "map": [
+    "gospels",
+    "john",
+    5
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Dura-Europos_church"
+   ],
+   "photos": [
+    {
+     "file": "File:Christ Healing the Paralytic - Dura-Europos circa 232.jpg",
+     "cap": "洗礼室壁画：医治瘫子（耶鲁大学美术馆）",
+     "crop": [
+      0.03,
+      0.03,
+      0.97,
+      0.97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "junius_bassus_sarcophagus",
+   "nameZh": "尤尼乌斯·巴苏斯石棺",
+   "nameEn": "Sarcophagus of Junius Bassus",
+   "original": {
+    "lang": "latin",
+    "script": "IVNIVS BASSVS",
+    "transliteration": "Iunius Bassus",
+    "meaningZh": "尤尼乌斯·巴苏斯"
+   },
+   "category": "relief",
+   "era": "rc_late",
+   "dims": "大理石石棺，约 1.4 × 2.4 米，正面分上下两层十个场景",
+   "refs": [
+    "创 22:2",
+    "创 3:6",
+    "太 21:8",
+    "但 6:22",
+    "太 27:24"
+   ],
+   "ancient": [
+    "尤尼乌斯·巴苏斯石棺"
+   ],
+   "keyVerse": "创 22:2",
+   "summary": "公元 359 年罗马城长官尤尼乌斯·巴苏斯去世时的大理石石棺，正面雕了十个圣经场景：亚伯拉罕献以撒、亚当夏娃、耶稣进耶路撒冷、耶稣在彼拉多面前、但以理在狮坑等。",
+   "discovery": "原来放在旧圣彼得大殿里或殿下，1597 年重新找到。",
+   "nowAt": "梵蒂冈圣彼得大殿博物馆（Museo Storico del Tesoro della Basilica di San Pietro）",
+   "link": "石棺上的场景能一一对到经文：亚伯拉罕献以撒（创 22:2）、亚当夏娃（创 3:6）、耶稣骑驴进城（太 21:8）、彼拉多洗手（太 27:24）、但以理在狮坑（但 6:22）。可见四世纪罗马的基督徒怎样选取、排列圣经故事。",
+   "debate": "各格场景与经文的对应，多数是学者共识，个别（如中央上层的基督坐像）怎样解释，有不同的看法。这是死者家属选的图，不能代表所有教会的做法。",
+   "certainty": "考古确凿",
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Sarcophagus_of_Junius_Bassus"
+   ],
+   "photos": [
+    {
+     "file": "File:Tesoro di san pietro, sarcofago di giunio basso.JPG",
+     "cap": "尤尼乌斯·巴苏斯石棺正面"
+    }
+   ]
+  },
+  {
+   "id": "sinai_christ_pantocrator",
+   "nameZh": "西奈“全能者基督”圣像",
+   "nameEn": "Christ Pantocrator Icon, Sinai",
+   "original": {
+    "lang": "greek",
+    "script": "Χριστὸς Παντοκράτωρ",
+    "transliteration": "Christos Pantokratōr",
+    "meaningZh": "全能者基督"
+   },
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "木板蜡画，高约 84 厘米",
+   "refs": [
+    "启 1:8",
+    "启 1:13",
+    "西 1:15"
+   ],
+   "ancient": [
+    "西奈圣加大肋纳修道院圣像"
+   ],
+   "keyVerse": "启 1:8",
+   "summary": "埃及西奈山圣加大肋纳修道院保存的蜡画圣像，约公元 6 世纪中叶，画面是手持福音书的基督，被认为是现存较早的“全能者”基督像。",
+   "discovery": "一直保存在西奈山圣加大肋纳修道院里。后世曾整块重绘，掩住了原画，1962 年清洗后才确定是 6 世纪的原作。",
+   "nowAt": "埃及西奈山圣加大肋纳修道院",
+   "link": "“全能者”（Pantokrator）一词在新约里见于启示录 1:8，“昔在、今在、以后永在的全能者”。圣像把这个称号画成了形象：一手持福音书，一手作祝福。",
+   "debate": "脸的左右两半画得不同，学者读作基督的神性与人性，也有人认为只是画法。具体是哪里的画坊所作，有君士坦丁堡和巴勒斯坦两说。",
+   "certainty": "考古确凿",
+   "coords": [
+    28.5562,
+    33.9757
+   ],
+   "spotZh": "西奈圣加大肋纳修道院",
+   "map": [
+    "revelation",
+    "rev",
+    1
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Christ_Pantocrator_(Sinai)"
+   ],
+   "photos": [
+    {
+     "file": "File:Spas vsederzhitel sinay.jpg",
+     "cap": "西奈圣加大肋纳修道院的“全能者基督”圣像"
+    }
+   ]
+  },
+  {
+   "id": "good_shepherd_priscilla",
+   "nameZh": "普里西拉地下墓穴的“好牧人”壁画",
+   "nameEn": "Good Shepherd Fresco, Catacomb of Priscilla",
+   "original": {
+    "lang": "latin",
+    "script": "Pastor Bonus",
+    "transliteration": "Pastor Bonus",
+    "meaningZh": "好牧人"
+   },
+   "category": "relief",
+   "era": "rc_second",
+   "dims": "顶面壁画，3 世纪下半叶；图为 1903 年图版的彩印临摹，不是壁画现状的照片",
+   "refs": [
+    "约 10:11",
+    "路 15:4"
+   ],
+   "ancient": [
+    "普里西拉地下墓穴“蒙面礼”小室"
+   ],
+   "keyVerse": "约 10:11",
+   "summary": "罗马普里西拉地下墓穴“蒙面礼”小室顶面中央的壁画：一位牧人，周围有羊、鸽子和衔橄榄枝的树。年代为 3 世纪下半叶。",
+   "discovery": "地下墓穴在罗马萨拉里亚古道旁，是早期基督徒的墓地，壁画是墓室里的装饰。",
+   "nowAt": "意大利罗马普里西拉地下墓穴（原地）",
+   "link": "耶稣说“我是好牧人，好牧人为羊舍命”（约 10:11）。早期基督徒把牧羊人的形象画在墓室里，是早期基督教图像中很常见的一种。",
+   "debate": "牧人是画基督本人，还是画一般的牧羊形象（古罗马墓葬里本来就有），要看上下文；早期学者多把它读为基督。",
+   "certainty": "主流拟定",
+   "coords": [
+    41.9255,
+    12.5114
+   ],
+   "spotZh": "罗马普里西拉地下墓穴",
+   "map": [
+    "acts_paul",
+    "acts",
+    28
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Catacomb_of_Priscilla"
+   ],
+   "photos": [
+    {
+     "file": "File:Good shepherd 01 small.jpg",
+     "cap": "普里西拉地下墓穴“蒙面礼”小室顶面的好牧人（据 1903 年威尔珀特图版的彩印临摹）"
+    }
+   ]
+  },
+  {
+   "id": "anastasis_sarcophagus",
+   "nameZh": "“复活”石棺残片（受难型石棺）",
+   "nameEn": "Anastasis Panel from a Passion Sarcophagus",
+   "original": {
+    "lang": "greek",
+    "script": "ἈΝΑΣΤΑΣΙΣ",
+    "transliteration": "Anastasis",
+    "meaningZh": "复活"
+   },
+   "category": "relief",
+   "era": "rc_late",
+   "dims": "石棺正面的一块浮雕，约公元 350 年",
+   "refs": [
+    "太 28:6",
+    "可 16:6"
+   ],
+   "ancient": [
+    "复活象征",
+    "受难型石棺"
+   ],
+   "keyVerse": "太 28:6",
+   "summary": "约公元 350 年罗马“受难型”石棺的正面浮雕：十字架顶上的花环里是基督的名字缩写 Chi-Rho，两个士兵坐在十字架下。整体是用象征画法表现复活。",
+   "discovery": "出自夏布莱公爵夫人在罗马托尔马兰奇亚的发掘。",
+   "nowAt": "梵蒂冈庇奥基督教博物馆（Inv. 31525）",
+   "link": "天使对妇女说：“他不在这里，照他所说的，已经复活了。”（太 28:6）早期基督徒不画受难的惨状，而用十字架和花环表现得胜。",
+   "debate": "“受难型石棺”这一名称是后人起的，画面上并没有画被钉的场面。",
+   "certainty": "主流拟定",
+   "coords": [
+    41.8403,
+    12.5002
+   ],
+   "spotZh": "罗马托尔马兰奇亚",
+   "map": [
+    "gospels",
+    "matt",
+    28
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Sarcophagus"
+   ],
+   "photos": [
+    {
+     "file": "File:Anastasis Pio Christiano Inv31525.jpg",
+     "cap": "“复活”石棺浮雕（梵蒂冈庇奥基督教博物馆 Inv. 31525）"
+    }
+   ]
+  },
+  {
+   "id": "hinton_st_mary_mosaic",
+   "nameZh": "辛顿圣玛丽的基督镶嵌画",
+   "nameEn": "Hinton St Mary Mosaic",
+   "original": {
+    "lang": "greek",
+    "script": "ΧΡ",
+    "transliteration": "Chi-Rho",
+    "meaningZh": "基督的名字缩写"
+   },
+   "category": "relief",
+   "era": "rc_late",
+   "dims": "地面镶嵌画，分两间，长约 28.4 英尺（约 8.7 米），4 世纪初",
+   "refs": [
+    "太 16:16",
+    "太 28:19"
+   ],
+   "ancient": [
+    "辛顿圣玛丽镶嵌画"
+   ],
+   "keyVerse": "太 16:16",
+   "summary": "英格兰多塞特郡一座罗马别墅的 4 世纪初镶嵌地面，较大的一间中央圆形里是一位无须男子的半身像，背后是 Chi-Rho 符号（希腊文“基督”的头两个字母）。",
+   "discovery": "1963 年在多塞特的辛顿圣玛丽村农田里发现，1965 年入藏大英博物馆。",
+   "nowAt": "大英博物馆（编号 1965,0409.1）",
+   "link": "Chi-Rho 是基督的名字缩写，彼得承认“你是基督，是永生神的儿子”（太 16:16）。罗马帝国的边远地区，也有人把它铺在家里的地面上。",
+   "debate": "圆形里的人像是否就是基督，学界多数认为是，因为背后的 Chi-Rho；也有人认为是别的人物。该别墅主人是否基督徒，也不能断定。",
+   "certainty": "主流拟定",
+   "coords": [
+    50.96,
+    -2.31
+   ],
+   "spotZh": "英格兰多塞特辛顿圣玛丽",
+   "map": [
+    "acts_paul",
+    "acts",
+    1
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Hinton_St_Mary_Mosaic"
+   ],
+   "photos": [
+    {
+     "file": "BM:H_1965-0409-1:0",
+     "cap": "辛顿圣玛丽镶嵌画（大英博物馆 1965,0409.1）"
+    }
+   ]
+  },
+  {
+   "id": "attarouthi_treasure",
+   "nameZh": "阿塔鲁提教堂银器（圣杯与香炉）",
+   "nameEn": "The Attarouthi Treasure: chalice and censer",
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "银与镀金银，约公元 500–650 年；圣杯高约 17.6 厘米；香炉高 7.6、宽 13.1 厘米（不含链）；藏品号 1986.3.6、1986.3.13",
+   "refs": [
+    "启 8:3",
+    "太 26:27",
+    "林前 11:25"
+   ],
+   "ancient": [
+    "香炉",
+    "杯"
+   ],
+   "keyVerse": "启 8:3",
+   "summary": "一批拜占庭时期叙利亚教堂用的银器，有圣杯、香炉、过滤酒的滤勺、银鸽等，约公元 500–650 年。圣杯与香炉都刻着十字或圣徒像，是教会敬拜时真正用过的器具。",
+   "discovery": "大都会博物馆 1986 年购入。馆方说，这批银器原属叙利亚阿塔鲁提一座教堂；铭文是希腊文，许多是本地居民献给城里主教堂（献给圣司提反）和一座较小的圣约翰教堂的供品。7 世纪初叙利亚先后被波斯人和阿拉伯军队占领，银器很可能是在拜占庭军队撤退时匆忙埋起来的；它们不是经过科学发掘出土的。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "启示录 8:3 写一位天使拿金香炉站在祭坛旁，把香和众圣徒的祷告一同献上。主在设立圣餐时拿起杯来（太 26:27；林前 11:25）。这批银器是早期教会圣餐与焚香礼仪的实物。",
+   "debate": "这批银器没有科学发掘记录，出土的确切地点和是否属于同一座教堂，只能依据出售时的说法，学界对它的来历有保留。",
+   "certainty": "主流拟定",
+   "spotZh": "叙利亚（馆方称阿塔鲁提教堂）",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/466140",
+    "https://www.metmuseum.org/art/collection/search/466133"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录",
+   "photos": [
+    {
+     "file": "MET:466140:0",
+     "cap": "阿塔鲁提银器：圣杯（大都会博物馆 1986.3.6）"
+    },
+    {
+     "file": "MET:466133:0",
+     "cap": "阿塔鲁提银器：香炉（大都会博物馆 1986.3.13）"
+    }
+   ]
+  },
+  {
+   "id": "jonah_table_base",
+   "nameZh": "约拿被大鱼吞吐的大理石桌座",
+   "nameEn": "Table base with Jonah swallowed and cast up by the big fish",
+   "category": "relief",
+   "era": "rc_second",
+   "dims": "白色大理石，高 49.5、宽 61、深 33.7 厘米（含底座），约公元 4 世纪初；藏品号 77.7",
+   "refs": [
+    "拿 1:17",
+    "拿 2:10",
+    "太 12:40"
+   ],
+   "ancient": [
+    "约拿的神迹"
+   ],
+   "keyVerse": "拿 1:17",
+   "summary": "一座罗马时期的大理石桌座，雕着约拿被海怪（希腊传说里的 ketos）吞下、又被救出来的场面：有一条带帆的船（馆方说这是罗马商船少见的细致画法），浪里翻腾着怪物。馆方记年代为 4 世纪初，制作地小亚细亚。",
+   "discovery": "1877 年由埃德加（John Todd Edgar）捐给大都会博物馆；馆方记为小亚细亚制作，说明里写着它是在塔尔索（保罗的出生地，早期基督教重镇）发现的，具体出土经过没有写。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "耶和华安排一条大鱼吞了约拿，约拿在鱼腹中三昼夜（拿 1:17），后来鱼把他吐在旱地上（拿 2:10）。耶稣说：“约拿三日三夜在大鱼肚腹中，人子也要这样三日三夜在地里头。”（太 12:40）早期基督徒常把约拿当作复活的预表，刻在石棺、桌座和灯上。",
+   "debate": "雕刻放在桌座上，究竟是教堂圣桌、墓前的纪念桌还是私人家宅的家具，没有定论；这类约拿的图像不一定出自基督徒之手，年代与归属以馆方记录为准。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/468759",
+    "https://en.wikipedia.org/wiki/Jonah"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:468759:0",
+     "cap": "约拿被大鱼吞吐的大理石桌座（大都会博物馆 77.7）"
+    },
+    {
+     "file": "MET:468759:1",
+     "cap": "同一桌座的另一个角度，船与海怪"
+    }
+   ]
+  },
+  {
+   "id": "women_at_tomb_pyxis",
+   "nameZh": "“女人们来到耶稣墓前”象牙圆盒",
+   "nameEn": "Circular box (pyxis) with the Women at Jesus' Tomb",
+   "category": "relief",
+   "era": "rc_late",
+   "dims": "象牙镶金属并有彩绘，连盖高 10.8、径 12.7 厘米，6 世纪；藏品号 17.190.57a, b",
+   "refs": [
+    "太 28:1",
+    "可 16:1",
+    "路 24:1",
+    "约 20:1"
+   ],
+   "ancient": [
+    "空坟墓"
+   ],
+   "keyVerse": "太 28:1",
+   "summary": "一只圆形象牙盒，侧面雕着五位女子：三位作祈祷（orant）的姿势站着，另两位提着香炉，从两侧走近一座圆顶的建筑，里面挂着挽起的帘子，露出一座祭坛；馆方说这座建筑可能指耶稣的墓。盒盖有金属铰链。馆方记作拜占庭东地中海的 6 世纪作品。",
+   "discovery": "1917 年摩根捐给大都会博物馆，馆方没有写出土地。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "四卷福音书都记有妇女在七日的头一日清早来到坟墓，发现空坟（太 28:1–8；可 16:1–8；路 24:1–10；约 20:1）。早期基督教艺术常用“空坟前的妇女”表现复活，而不直接画复活本身。",
+   "debate": "这类象牙圆盒（pyxis）原本的用途学者有不同看法：盛香、盛圣体饼或圣物都有人提；是不是为某个教堂特制，也不确定。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/464499",
+    "https://en.wikipedia.org/wiki/Pyxis_(vessel)"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:464499:0",
+     "cap": "象牙圆盒连盖（大都会博物馆 17.190.57a, b）"
+    },
+    {
+     "file": "MET:464499:1",
+     "cap": "圆盒侧面：女人们来到墓前"
+    }
+   ]
+  },
+  {
+   "id": "loaves_fishes_pyxis",
+   "nameZh": "“使饼增多”象牙圆盒（6 世纪）",
+   "nameEn": "Circular Box (Pyxis) with the Miracle of Christ’s Multiplication of the Loaves",
+   "category": "relief",
+   "era": "rc_late",
+   "dims": "象牙并有彩绘，连盖高 8.9、宽 11.1、深 14 厘米，6 世纪；藏品号 17.190.34a, b",
+   "refs": [
+    "可 8:6",
+    "太 14:19",
+    "约 6:11"
+   ],
+   "ancient": [
+    "五饼二鱼"
+   ],
+   "keyVerse": "可 8:6",
+   "summary": "一只略扁的小象牙圆盒，侧面是“基督使饼增多”的神迹（馆方引的是可 8:1–6）：基督坐在宝座上，两旁是使徒彼得和保罗，其他门徒捧着他变出来的饼。馆方说，这样的盒子可能用在圣餐礼上。6 世纪，馆方记为拜占庭作品：盒身制于北非，盖子制于西班牙。",
+   "discovery": "1917 年摩根捐给大都会博物馆，馆方没有写出土地；馆方把盒身（北非）与盒盖（西班牙）的产地分开记录，两者似乎是后来配在一起的。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "馆方指的是马可福音 8 章：耶稣“就拿着这七个饼祝谢了，擘开，递给门徒”（可 8:6）。福音书里耶稣两次叫饼增多，另一次是五饼二鱼（太 14:19；约 6:11），早期教会常把这神迹与圣餐连在一起。",
+   "debate": "盒身与盒盖来源不同，是不是原配、盒子原来做什么用，都没有定论。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/464317",
+    "https://en.wikipedia.org/wiki/Pyxis_(vessel)"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:464317:0",
+     "cap": "象牙圆盒连盖（大都会博物馆 17.190.34a, b）"
+    },
+    {
+     "file": "MET:464317:1",
+     "cap": "圆盒侧面的人物"
+    }
+   ]
+  },
+  {
+   "id": "magi_silver_flask",
+   "nameZh": "“东方三博士朝拜”银瓶",
+   "nameEn": "Flask with the Adoration of the Magi",
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "银与镀金银，高 31.5、径 9.9 厘米，6 世纪；藏品号 1984.196",
+   "refs": [
+    "太 2:1",
+    "太 2:11"
+   ],
+   "ancient": [
+    "博士"
+   ],
+   "keyVerse": "太 2:11",
+   "summary": "一只细颈银瓶，瓶身上有浮雕：天使长加百列大步走在前面，领着三位博士献礼，婴孩基督坐在母亲的腿上，伯利恒的星在他头上。馆方记为拜占庭 6 世纪的银器，约有 31 厘米高。",
+   "discovery": "大都会博物馆 1984 年购入，馆方没有公开出土地。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "有几个博士从东方来到耶路撒冷，找新生的犹太人之王；见了小孩子和他母亲马利亚，就俯伏拜他，献上黄金、乳香、没药为礼物（太 2:1–2、11）。经文没有说博士有几位，三位是后来按礼物的数目推出来的。",
+   "debate": "这只瓶的用途与来历没有确切记录，馆方只说这类瓶子可能是教堂里的容器；“三博士”的人数、名字都不是经文所说，天使长带路这一点只见于《亚美尼亚童年福音》，不是马太福音所写。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/466113",
+    "https://en.wikipedia.org/wiki/Adoration_of_the_Magi"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:466113:0",
+     "cap": "“东方博士朝拜”银瓶（大都会博物馆 1984.196）"
+    },
+    {
+     "file": "MET:466113:1",
+     "cap": "同一银瓶的另一个角度"
+    }
+   ]
+  },
+  {
+   "id": "peter_silver_plaque",
+   "nameZh": "使徒彼得银牌（拜占庭）",
+   "nameEn": "Plaque with Saint Peter",
+   "category": "relief",
+   "era": "rc_late",
+   "dims": "银、乌银（niello）镶嵌，原来局部鎏金，高 27.4、宽 21.6、厚 1.3 厘米，约公元 550–600 年；藏品号 50.5.2",
+   "refs": [
+    "太 16:18",
+    "约 21:15",
+    "徒 12:7"
+   ],
+   "ancient": [
+    "彼得"
+   ],
+   "keyVerse": "太 16:18",
+   "summary": "一块拜占庭银牌，使徒彼得站在拱门下，手拿十字架，作讲道的手势，腰间挂着“天国的钥匙”；拱门两侧各有一只孔雀，在早期基督教艺术里一般表示乐园。银面用乌银（niello）勾出线条，原来有部分镀金。",
+   "discovery": "1950 年由弗莱彻基金购入，大都会博物馆没有写出土地。",
+   "nowAt": "纽约大都会艺术博物馆（Open Access）",
+   "link": "耶稣对西门说：“你是彼得，我要把我的教会建造在这磐石上。”（太 16:18）复活后他三次问彼得“你爱我吗”，嘱咐他牧养羊群（约 21:15–17）。银牌是 6 世纪教会敬拜时彼得被怎样画出来的实物。银牌上他腰间的钥匙，指的是耶稣的话：“我要把天国的钥匙给你”（太 16:19）。",
+   "debate": "银牌属于哪座教堂、原来是不是和其他使徒银牌成套，馆方没有记录。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/468348"
+   ],
+   "refAuthority": "大都会博物馆馆藏记录",
+   "photos": [
+    {
+     "file": "MET:468348:0",
+     "cap": "使徒彼得银牌（大都会博物馆 50.5.2）"
+    }
+   ]
+  },
+  {
+   "id": "cleveland_jonah_marbles",
+   "nameZh": "约拿组雕大理石小像（克利夫兰）",
+   "nameEn": "The Cleveland Jonah marbles",
+   "category": "relief",
+   "era": "rc_second",
+   "dims": "大理石圆雕，各高约 32–50 厘米，约公元 280–290 年；藏品号 1965.237–.241（同一组共 11 件，藏品号 1965.237–.247）",
+   "refs": [
+    "拿 1:17",
+    "拿 2:10",
+    "拿 4:6",
+    "约 10:11"
+   ],
+   "ancient": [
+    "约拿",
+    "好牧人"
+   ],
+   "keyVerse": "拿 1:17",
+   "summary": "一组出自小亚细亚的大理石小雕像：约拿被海怪头朝下吞下、被吐上岸、躺在蓖麻藤下、站着祷告，以及另一尊“好牧人”像。克利夫兰艺术博物馆把它们定在公元 280–290 年前后，是早期基督教艺术中少见的整组约拿故事圆雕。",
+   "discovery": "这一组 1965 年由纽约古董商克莱曼（J. J. Klejman）卖给克利夫兰艺术博物馆。据一则没有证实的说法，整组（1965.237–.247）是一起放在一只大陶瓮里出土的。没有经过科学发掘，具体出土地只能记「小亚细亚」。",
+   "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+   "link": "耶和华安排一条大鱼吞了约拿（拿 1:17），又叫鱼把他吐在旱地上（拿 2:10）；约拿后来坐在城东，神预备一棵蓖麻，为他遮荫（拿 4:6）。耶稣说约拿的神迹预表他自己（太 12:40）。“好牧人”像对应耶稣的话：“我是好牧人，好牧人为羊舍命。”（约 10:11）",
+   "debate": "这组雕像是基督徒的作品，还是信奉传统罗马宗教的人为陵墓做的，没有定论：约拿和牧羊少年在当时都是通用的题材。因为没有发掘记录，它们是不是真的同时出土、原来如何陈设，都只是推测。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://clevelandart.org/art/1965.237",
+    "https://clevelandart.org/art/1965.241",
+    "https://en.wikipedia.org/wiki/Jonah"
+   ],
+   "refAuthority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "CMA:1965.237",
+     "cap": "约拿被海怪吞下（克利夫兰艺术博物馆 1965.237）"
+    },
+    {
+     "file": "CMA:1965.238",
+     "cap": "约拿被吐出（1965.238）"
+    },
+    {
+     "file": "CMA:1965.239",
+     "cap": "约拿躺在蓖麻藤下（1965.239）"
+    },
+    {
+     "file": "CMA:1965.240",
+     "cap": "约拿祷告（1965.240）"
+    },
+    {
+     "file": "CMA:1965.241",
+     "cap": "同组的好牧人像（1965.241）"
+    }
+   ]
+  },
+  {
+   "id": "adam_eve_catacomb",
+   "nameZh": "亚当与夏娃壁画（马策利努斯与彼得地下墓穴）",
+   "nameEn": "Adam and Eve Fresco, Catacomb of Saints Marcellinus and Peter",
+   "original": null,
+   "category": "relief",
+   "era": "rc_second",
+   "dims": "小室顶面壁画（照片为印刷品扫描，原画尺寸不详）",
+   "refs": [
+    "创 3:6",
+    "创 3:7"
+   ],
+   "ancient": [
+    "马策利努斯与彼得地下墓穴"
+   ],
+   "keyVerse": "创 3:6",
+   "summary": "罗马马策利努斯与彼得地下墓穴一间小室的顶面壁画：亚当和夏娃分站树的两边，中间的树上缠着一条蛇，两人都用树叶遮着身体。年代约在 4 世纪上半叶。",
+   "discovery": "该地下墓穴在罗马拉比卡纳古道旁，是 3–4 世纪的基督徒墓地。",
+   "nowAt": "意大利罗马马策利努斯与彼得地下墓穴（原地）",
+   "link": "创世记 3 章：女人看见那棵树的果子好作食物，就摘下来吃，又给她丈夫（创 3:6）；二人的眼睛明亮了，就编无花果树叶为自己做裙子（创 3:7）。早期基督徒把伊甸园的场面画进墓室，表达对基督救赎的盼望。",
+   "debate": "画面里两人手的姿势、蛇是否在树上，各家描述略有不同，以壁画本身为准。这张照片来自网页存档里的印刷扫描，只用来辨认画面。",
+   "certainty": "主流拟定",
+   "coords": [
+    41.8836,
+    12.5322
+   ],
+   "spotZh": "罗马马策利努斯与彼得地下墓穴",
+   "map": [
+    "acts_paul",
+    "acts",
+    28
+   ],
+   "refUrls": [
+    "https://en.wikipedia.org/wiki/Catacombs_of_Rome",
+    "https://en.wikipedia.org/wiki/Catacombs_of_Rome#Catacomb_of_Saints_Marcellinus_and_Peter"
+   ],
+   "refAuthority": "维基百科（英文）",
+   "photos": [
+    {
+     "file": "WEB:adam_eve_01b",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam_%26_Eve_01b.jpg?width=1280",
+     "page": "https://commons.wikimedia.org/wiki/File:Adam_%26_Eve_01b.jpg",
+     "author": "拍摄者不详；来源为宾夕法尼亚大学 Humm 教授课程网页（已失效，存于 Wayback Machine）",
+     "credit": "Wikimedia Commons 文件页；Commons 标公有领域，来源与作者不详，故授权未明",
+     "crop": [
+      0.058,
+      0.05,
+      0.96,
+      0.95
+     ],
+     "cap": "马策利努斯与彼得地下墓穴小室顶面的亚当与夏娃（已裁去边框）"
+    }
+   ]
+  },
+  {
+   "id": "cleveland_paul_athlete_spoon",
+   "nameZh": "刻着“保罗”的运动员银匙（克利夫兰）",
+   "nameEn": "Spoon with Saint Paul as an Athlete",
+   "original": {
+    "lang": "latin",
+    "script": "PAVLVS",
+    "transliteration": "Paulus",
+    "meaningZh": "保罗"
+   },
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "银、鎏金与乌银（niello）镶嵌，长 12.2 厘米，约公元 350–400 年；藏品号 1964.39",
+   "refs": [
+    "林前 9:24",
+    "林前 9:25",
+    "提后 4:7"
+   ],
+   "ancient": [
+    "保罗"
+   ],
+   "keyVerse": "林前 9:24",
+   "summary": "一把罗马帝国晚期的银匙，勺柄像天鹅脖子。勺心刻着一个裸体胜利运动员的形象，旁边用黑金嵌了拉丁文“PAVLVS”（保罗）。馆方说，这种长柄银匙在晚期罗马很流行，但把运动员和“保罗”这个名字放在一起，这一把是独一无二的。",
+   "discovery": "曾为纽约的保罗·马隆夫人收藏，1964 年克利夫兰艺术博物馆购入，没有出土记录；馆方判断可能出自叙利亚。",
+   "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+   "link": "“岂不知在场上赛跑的都跑，但得奖赏的只有一人？你们也当这样跑，好叫你们得着奖赏。”（林前 9:24）保罗常用赛跑比喻信徒的生活，也说“那美好的仗我已经打过了，当跑的路我已经跑尽了”（提后 4:7）。",
+   "debate": "馆方承认：把运动员和“保罗”这个名字放在一起，让人联想到保罗写的赛跑比喻，但这只是一种猜想。名字“保罗”在罗马很常见，银匙的主人是否是基督徒、是否指使徒保罗，没有证据；它多半是摆设或宴会用具，不是礼仪用品。",
+   "certainty": "两说并陈",
+   "refUrls": [
+    "https://clevelandart.org/art/1964.39",
+    "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+   ],
+   "refAuthority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "CMA:1964.39",
+     "cap": "刻着“保罗”的运动员银匙（克利夫兰艺术博物馆 1964.39）"
+    }
+   ]
+  },
+  {
+   "id": "cleveland_beth_misona_silver",
+   "nameZh": "贝特米索纳教堂的银圣杯与圣盘（克利夫兰）",
+   "nameEn": "Chalice and Paten from the Beth Misona Treasure",
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "银，圣杯（1950.380）高 17、宽 14.7 厘米，约公元 500–700 年；圣盘（1950.381）约公元 500 年",
+   "refs": [
+    "太 26:26",
+    "太 26:27",
+    "林前 11:25"
+   ],
+   "ancient": [
+    "彼得",
+    "保罗",
+    "圣餐"
+   ],
+   "keyVerse": "太 26:27",
+   "summary": "叙利亚北部贝特米索纳村教堂的礼仪银器，一套四件（一个圣盘、三个圣杯），克利夫兰藏有全套四件（1950.378–.381），本卡配的是 .380 圣杯和 .381 圣盘。圣盘是放圣餐饼的，盘心刻着十字，周围有铭文写着捐献者多姆诺斯和圣塞尔吉乌斯教堂；圣杯是盛圣餐酒的，宽杯身上刻着使徒彼得与保罗、基督和圣母的半身像。其中一只圣杯刻着捐献者基里亚科斯（多姆诺斯的儿子）和教堂司铎泽诺的名字。",
+   "discovery": "发现的地点和经过都不清楚。馆方推测，贝特米索纳的村民在 7 世纪上半叶波斯人或阿拉伯人征服叙利亚时，把教堂的银器埋了起来。1950 年克利夫兰艺术博物馆通过纽约的保罗·马隆从收藏家马托西安手里购得。",
+   "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+   "link": "“他们吃的时候，耶稣拿起饼来，祝福，就擘开，递给门徒，说：你们拿着吃，这是我的身体。又拿起杯来，祝谢了，递给他们，说：你们都喝这个。”（太 26:26–27）杯身上刻的彼得和保罗，是新约教会举足轻重的两位使徒。",
+   "debate": "这批银器的制作地，馆方只写到“君士坦丁堡或叙利亚”，年代约 6–7 世纪，不能再细分；杯上的肖像是否各是哪位圣徒，以馆方说明为准。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://clevelandart.org/art/1950.380",
+    "https://clevelandart.org/art/1950.381",
+    "https://en.wikipedia.org/wiki/Chalice"
+   ],
+   "refAuthority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "CMA:1950.380",
+     "cap": "贝特米索纳圣杯（克利夫兰艺术博物馆 1950.380）"
+    },
+    {
+     "file": "CMA:1950.381",
+     "cap": "贝特米索纳圣盘（1950.381）"
+    }
+   ]
+  },
+  {
+   "id": "met_cypriot_cross_lamps",
+   "nameZh": "塞浦路斯的早期基督徒十字陶灯（大都会）",
+   "nameEn": "Cypriot Terracotta Oil Lamps with Crosses (Cesnola Collection)",
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "陶，长约 8–9 厘米，公元 4–5 世纪；藏品号 74.51.2227（5 世纪，7.9 厘米）、74.51.2233（4–5 世纪，9.2 厘米）",
+   "refs": [
+    "徒 13:4",
+    "徒 13:12",
+    "徒 4:36"
+   ],
+   "ancient": [
+    "塞浦路斯",
+    "巴拿巴"
+   ],
+   "keyVerse": "徒 13:4",
+   "summary": "两盏罗马晚期的塞浦路斯陶油灯。灯面上一盏是十字，一盏是基督花押（希腊字母 X 和 P 叠在一起），都饰有圆圈纹；灯肩上有人字纹花环。大都会把它们归入“罗马、塞浦路斯”的制品，时间在 4–5 世纪，那时塞浦路斯已经有许多基督徒。",
+   "discovery": "属于大都会的塞斯诺拉（Cesnola）藏品；塞斯诺拉是 19 世纪后期美国驻塞浦路斯领事，大批塞浦路斯古物经他之手，1874–76 年由公众集资认购，交大都会收藏。没有科学发掘记录，具体出土地点没有写。",
+   "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+   "link": "“他们既被圣灵差遣，就下到西流基，从那里坐船往居比路去。”（徒 13:4；和合本把塞浦路斯译作居比路）保罗和巴拿巴第一次出外传道就到了塞浦路斯，在撒拉米传道，又在帕弗见到方伯士求·保罗（徒 13:5–12）；巴拿巴本人就是塞浦路斯人（徒 4:36）。灯上的十字，说明这座岛后来成为基督教的岛屿。",
+   "debate": "灯上的十字图案是基督徒使用者的标记，学界通常这么看；灯具上的图案不排除只是装饰。灯的出土地点没有记录，不能由此推断某座教堂。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/241780",
+    "https://www.metmuseum.org/art/collection/search/241786",
+    "https://en.wikipedia.org/wiki/Barnabas"
+   ],
+   "refAuthority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:241780:0",
+     "cap": "塞浦路斯十字陶灯（大都会艺术博物馆 74.51.2227，5 世纪）"
+    },
+    {
+     "file": "MET:241786:0",
+     "cap": "塞浦路斯十字陶灯（74.51.2233，4–5 世纪）"
+    }
+   ]
+  },
+  {
+   "id": "met_byzantine_cross_lamps",
+   "nameZh": "拜占庭教堂的铜灯：十字灯台与持十字之手吊灯（大都会）",
+   "nameEn": "Byzantine Bronze Lamps with Crosses",
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "铜合金；灯台 28.138a, b：4–5 世纪，通高 29.2 厘米，可能制于叙利亚；吊灯 1974.150：约 500–700 年，高 35、宽 41.3 厘米，20 世纪经修复并可能重新组装",
+   "refs": [
+    "太 5:15",
+    "太 5:16",
+    "约 8:12"
+   ],
+   "ancient": [
+    "灯台"
+   ],
+   "keyVerse": "太 5:15",
+   "summary": "两件拜占庭铜灯。一件是一盏小油灯插在立柱灯座上，顶端立着十字；另一件是一盏吊灯，枝形的灯架上有一只手，手里举着十字，十字上有希腊文“基督帮助（我）”，下面有链子吊着。馆方说，吊灯的灯臂末端是花形，原来托着盛油的玻璃杯；这只手很可能是求医治的供物，吊灯上还有医治圣人科斯马斯与达米安，以及司提反居中、保罗和彼得在两旁、圣母子坐在上方的人像。",
+   "discovery": "都没有科学发掘记录。立柱灯于 1928 年入藏大都会；吊灯于 1974 年入藏，馆方特别注明它在 20 世纪经过修复，可能重新组装过。",
+   "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+   "link": "“人点灯，不放在斗底下，是放在灯台上，就照亮一家的人。你们的光也当这样照在人前，叫他们看见你们的好行为，便将荣耀归给你们在天上的父。”（太 5:15–16）耶稣又说：“我是世界的光。”（约 8:12）",
+   "debate": "吊灯 1974.150 经过后人修复与重组，手与十字原来是不是这样配在一起，馆方保留了疑问；两件的制作地和年代都只能写个范围。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://www.metmuseum.org/art/collection/search/466702",
+    "https://www.metmuseum.org/art/collection/search/471990",
+    "https://en.wikipedia.org/wiki/Oil_lamp"
+   ],
+   "refAuthority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "MET:466702:0",
+     "cap": "带十字的立柱灯台与油灯（大都会艺术博物馆 28.138a, b）"
+    },
+    {
+     "file": "MET:471990:0",
+     "cap": "手持十字的吊灯（大都会艺术博物馆修道院分馆 1974.150）"
+    }
+   ]
+  },
+  {
+   "id": "walters_coptic_david_medallion",
+   "nameZh": "科普特织物残片：大卫的故事（沃尔特斯）",
+   "nameEn": "Coptic Textile Fragment: David and Saul",
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "织物残片，约 5 世纪（科普特，埃及）；沃尔特斯艺术博物馆编号 Walters 83727",
+   "refs": [
+    "撒上 16:23",
+    "撒上 16:14",
+    "撒上 18:10"
+   ],
+   "ancient": [
+    "大卫",
+    "扫罗"
+   ],
+   "keyVerse": "撒上 16:23",
+   "summary": "一块埃及科普特基督徒的织物残片，圆形图案里两个人并排坐着，头上有光环，一人伸手向另一人说话，两人头之间有一个“安卡”（形如十字的生命符）。馆方说，这块残片可能属于一组讲述大卫王故事的彩色衣饰，中央圆形里是弹琴的大卫。",
+   "discovery": "公开资料没有写出土经过。科普特织物多出自埃及干燥的墓地，这件的具体出土地没有记录。",
+   "nowAt": "美国巴尔的摩沃尔特斯艺术博物馆（Walters Art Museum）",
+   "link": "“从神那里来的恶魔临到扫罗身上的时候，大卫就拿琴用手而弹，扫罗便舒畅爽快，恶魔离了他。”（撒上 16:23）大卫给扫罗弹琴，是大卫故事里广为人知的一幕，早期基督徒常把它画进衣饰与器物。",
+   "debate": "馆方的说明写“可能属于一组大卫故事的衣饰”“中央是弹琴的大卫”，照片里的两个人是否就是大卫与扫罗，要看整组才能确定；图片的标题写作“大卫与扫罗”，这只是标题，馆方的说明并没有这样断定。",
+   "certainty": "两说并陈",
+   "refUrls": [
+    "https://commons.wikimedia.org/wiki/File:Coptic_-_David_and_Saul_-_Walters_83727.jpg",
+    "https://en.wikipedia.org/wiki/David"
+   ],
+   "refAuthority": "沃尔特斯艺术博物馆（经维基共享资源页面）与维基百科（英文）",
+   "photos": [
+    {
+     "file": "File:Coptic - David and Saul - Walters 83727.jpg",
+     "cap": "科普特织物残片：大卫的故事（沃尔特斯艺术博物馆 83727）"
+    }
+   ]
+  },
+  {
+   "id": "aic_byzantine_glass_lamp",
+   "nameZh": "拜占庭玻璃吊灯（芝加哥）",
+   "nameEn": "Byzantine Glass Hanging Lamp",
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "吹制玻璃，高 12.3、宽 8.9 厘米，6 世纪，东地中海；藏品号 1949.1109",
+   "refs": [
+    "出 27:20",
+    "太 5:15",
+    "约 8:12"
+   ],
+   "ancient": [
+    "灯"
+   ],
+   "keyVerse": "出 27:20",
+   "summary": "一盏吹制的玻璃灯，设计成挂在教堂天花板的多枝吊灯（polykandelon）上使用。馆方说，早期拜占庭人和罗马人一样烧橄榄油照明，玻璃灯比常见的陶灯贵，多半用来照亮教堂里要紧的地方，比如祭坛或中殿。",
+   "discovery": "1949 年由芝加哥的西奥多·罗宾逊夫妇捐给芝加哥艺术博物馆，出土地没有记载，只写“东地中海”。",
+   "nowAt": "美国芝加哥艺术博物馆（Open Access）",
+   "link": "“你要吩咐以色列人，把那为点灯捣成的清橄榄油拿来给你，使灯常常点着。”（出 27:20）会幕里的灯要常点，后来教会也一直用灯来照亮聚会的地方。耶稣说：“我是世界的光；跟从我的，就不在黑暗里走，必要得着生命的光。”（约 8:12）",
+   "debate": "灯的出土地和用于哪一座教堂都没有记录，只能说是东地中海这类教堂用灯；与会幕灯的联系是后人的象征联想，不是历史上的沿袭。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://www.artic.edu/artworks/67385",
+    "https://en.wikipedia.org/wiki/Oil_lamp"
+   ],
+   "refAuthority": "芝加哥艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "AIC:67385",
+     "cap": "拜占庭玻璃吊灯（芝加哥艺术博物馆 1949.1109）"
+    }
+   ]
+  },
+  {
+   "id": "cleveland_christ_monograms",
+   "nameZh": "早期基督徒的基督符号：金质基督花押与墓龛陶板（克利夫兰）",
+   "nameEn": "Chrismon of Gold and Garnets; Columbarium Plaque with the Monogram of Christ",
+   "original": {
+    "lang": "greek",
+    "script": "ΧΡ",
+    "transliteration": "Chi Rho",
+    "meaningZh": "“基督”一词的头两个希腊字母"
+   },
+   "category": "small_find",
+   "era": "rc_late",
+   "dims": "金花押：金片、金丝与三颗石榴石，高 14.8、宽 12.1 厘米，6 世纪，叙利亚；藏品号 1965.551。墓龛陶板：陶，高 32.4、宽 20.8 厘米，约 400–800 年，西班牙（西哥特或拜占庭）；藏品号 1938.160",
+   "refs": [
+    "太 16:16",
+    "启 1:8",
+    "启 22:13"
+   ],
+   "ancient": [
+    "基督花押",
+    "阿拉法与俄梅戛"
+   ],
+   "keyVerse": "启 1:8",
+   "summary": "两件把基督的名字缩成符号的东西。一件是金片做的“基督花押”：希腊字母 X（基）和 P（利）叠在一起，镶着三颗石榴石，馆方推测原是一个金花环的中心，用作护身与胜利的标志。另一件是封墓龛的厚陶板，中央是同样的花押，两旁是希腊字母的头尾 α 和 ω，说明墓里的人是基督徒。",
+   "discovery": "两件都没有出土记录。金花押原属巴黎的杜皮蒂松伯爵，后来归克利夫兰的莉莉安·克恩，捐给克利夫兰艺术博物馆；陶板由小约翰·洛克菲勒捐赠。",
+   "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+   "link": "彼得说：“你是基督，是永生神的儿子。”（太 16:16）“基督”在希腊文里的头两个字母就是 X 和 P。主说：“我是阿拉法，我是俄梅戛；我是首先的，我是末后的。”（启 22:13；启 1:8 也有“我是阿拉法，我是俄梅戛”的话）阿拉法与俄梅戛是希腊字母表的第一个和末一个字母。",
+   "debate": "金花押是不是花环的中心、怎么使用，馆方只说“可能”；陶板的年代跨度很大（400–800 年），产地也只写“西班牙，西哥特或拜占庭”。传说君士坦丁在 312 年作战前见到此符号，是后来的说法，这里不作为证据。",
+   "certainty": "主流拟定",
+   "refUrls": [
+    "https://clevelandart.org/art/1965.551",
+    "https://clevelandart.org/art/1938.160",
+    "https://en.wikipedia.org/wiki/Chi_Rho"
+   ],
+   "refAuthority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+   "photos": [
+    {
+     "file": "CMA:1965.551",
+     "cap": "金质基督花押（克利夫兰艺术博物馆 1965.551，6 世纪，叙利亚）"
+    },
+    {
+     "file": "CMA:1938.160",
+     "cap": "刻有基督花押与阿拉法、俄梅戛的墓龛陶板（1938.160）"
+    }
+   ]
+  }
+ ]
+}

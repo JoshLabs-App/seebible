@@ -1,0 +1,65 @@
+{
+ "book": "hos",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "劝弟兄相称阿米、姐妹相称路哈玛，责辩以色列如不贞之母将五谷新酒金银供奉巴力，神必收回赐物，毁其葡萄无花果树并止息节期喜乐。；神宣告必领她到旷野说安慰的话，赐亚割谷为指望之门；必以仁义、公平、慈爱、怜悯、诚实永远聘归为妻，使素不蒙怜悯的蒙怜悯。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 2:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 2:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 2:1",
+   "verses": "1-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "责以色列拜巴力忘却恩主",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-23",
+   "title": "领入旷野安慰重聘为妻",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

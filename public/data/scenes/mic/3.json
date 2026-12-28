@@ -1,0 +1,42 @@
+{
+ "book": "mic",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "严斥雅各首领恶善好恶如剥民皮食肉，斥假先知为吃喝呼喊平安；指斥首领贿赂审判、祭司为雇价训诲，宣告锡安必被耕如田、殿山必成丛林高处。（非叙事神谕章，安静宣讲背景，不将比喻与未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷锡安",
+  "ref": "弥 3:1"
+ },
+ "time": {
+  "zh": "约坦亚哈斯希西家年间",
+  "ref": "弥 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "micah",
+   "asset": "person.micah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "摩利沙先知弥迦宣讲默示",
+   "ref": "弥 3:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "弥迦"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "斥首领祭司假先知锡安必耕田",
+   "focus": [
+    "micah"
+   ]
+  }
+ ]
+}

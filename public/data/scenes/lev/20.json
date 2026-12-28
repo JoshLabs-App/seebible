@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "耶和华对摩西晓谕以色列人干犯圣洁之治罪条例：严禁献儿女给摩洛、交鬼行巫术、咒骂父母与诸般乱伦，叮嘱以色列人归耶和华为圣与万民有别。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山营地",
+  "ref": "利 20:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 20:1",
+   "verses": "1-27",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 20:1",
+   "verses": "1-27",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.5
+   ],
+   "action": "西奈旷野以色列营地",
+   "ref": "利 20:2",
+   "verses": "1-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-27",
+   "title": "干犯圣洁与治罪条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "camp_tent"
+   ]
+  }
+ ]
+}

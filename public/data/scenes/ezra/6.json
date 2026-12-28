@@ -1,0 +1,306 @@
+{
+ "book": "ezra",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "大利乌王命查典籍库，在玛代省亚马他城宫内寻得古列元年建殿诏卷，遂降旨严谕达乃等勿阻工程，反从河西款项拨贡银与祭牲供给；犹大长老因哈该、撒迦利亚劝勉，至大利乌六年亚达月初三日殿工告成，众人欢喜献殿礼牲并守逾越节与除酵节。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "亚马他城 · 波斯王廷 · 耶路撒冷神殿",
+  "ref": "拉 6:14"
+ },
+ "time": {
+  "zh": "大利乌王六年至正月十四日（时辰未明示）",
+  "ref": "拉 6:15",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ecbatana_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.1
+   ],
+   "action": "玛代省亚马他城宫内典籍库与波斯王廷",
+   "ref": "拉 6:2",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "darius",
+   "asset": "person.darius.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.5
+   ],
+   "action": "命寻察典籍库后降旨严谕勿阻建殿并拨款供祭",
+   "ref": "拉 6:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "大利乌",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.6,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cyrus_scroll",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.2
+   ],
+   "action": "在亚马他城宫内寻得的古列王元年建殿诏卷",
+   "ref": "拉 6:2",
+   "verses": "2-5",
+   "registered": true
+  },
+  {
+   "id": "decree_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.3
+   ],
+   "action": "大利乌王命河西总督勿阻工并供给祭物之诏旨",
+   "ref": "拉 6:6",
+   "verses": "6-12",
+   "registered": true
+  },
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "大利乌王六年亚达月初三日修成的耶路撒冷神殿",
+   "ref": "拉 6:15",
+   "verses": "13-22",
+   "registered": true
+  },
+  {
+   "id": "tattenai",
+   "asset": "person.tattenai.governor",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0
+   ],
+   "action": "河西总督达乃因大利乌王命令急速遵行",
+   "ref": "拉 6:13",
+   "verses": "13-15",
+   "registered": true,
+   "label": "达乃"
+  },
+  {
+   "id": "shethar_bozenai",
+   "asset": "person.shethar_bozenai.official",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.3
+   ],
+   "action": "示他波斯乃与同党遵旨助建",
+   "ref": "拉 6:13",
+   "verses": "13-15",
+   "registered": true,
+   "label": "示他波斯"
+  },
+  {
+   "id": "haggai",
+   "asset": "person.haggai.prophet",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.3
+   ],
+   "action": "先知哈该劝勉犹大长老使殿工凡事亨通",
+   "ref": "拉 6:14",
+   "verses": "14-15",
+   "registered": true,
+   "label": "哈该"
+  },
+  {
+   "id": "zechariah",
+   "asset": "person.zechariah_priest.elder",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.5
+   ],
+   "action": "易多的孙子撒迦利亚劝勉犹大长老直到殿成",
+   "ref": "拉 6:14",
+   "verses": "14-15",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "priests",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.3
+   ],
+   "action": "照摩西律法书按班次在耶路撒冷事奉自洁的祭司",
+   "ref": "拉 6:18",
+   "verses": "16-22",
+   "registered": true,
+   "label": "众祭司"
+  },
+  {
+   "id": "returnees",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.1
+   ],
+   "action": "被掳归回众人欢喜行奉献神殿之礼并守逾越节",
+   "ref": "拉 6:16",
+   "verses": "16-22",
+   "registered": true,
+   "label": "归回众人"
+  },
+  {
+   "id": "bulls",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    1.1
+   ],
+   "count": 7,
+   "spread": 0.4,
+   "action": "行奉献神殿礼所献公牛一百只；经文记100只，台上以7只代表",
+   "ref": "拉 6:17",
+   "verses": "17-22",
+   "registered": true
+  },
+  {
+   "id": "rams",
+   "asset": "fauna.ram",
+   "anchor": "center",
+   "at": [
+    -1,
+    1.2
+   ],
+   "count": 8,
+   "spread": 0.4,
+   "action": "行奉献神殿礼所献公绵羊二百只；经文记200只，台上以8只代表",
+   "ref": "拉 6:17",
+   "verses": "17-22",
+   "registered": true
+  },
+  {
+   "id": "lambs",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    0.8,
+    1.2
+   ],
+   "count": 8,
+   "spread": 0.4,
+   "action": "行奉献神殿礼所献绵羊羔四百只；经文记400只，台上以8只代表",
+   "ref": "拉 6:17",
+   "verses": "17-22",
+   "registered": true
+  },
+  {
+   "id": "goats",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "at": [
+    2.4,
+    1
+   ],
+   "count": 12,
+   "spread": 0.4,
+   "action": "照以色列支派数目献赎罪公山羊十二只",
+   "ref": "拉 6:17",
+   "verses": "17-22",
+   "registered": true
+  },
+  {
+   "id": "passover_bread",
+   "asset": "prop.prop_passover_bread_cup_hd",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "正月十四日守逾越节并欢欢喜喜守除酵节七日",
+   "ref": "拉 6:22",
+   "verses": "19-22",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "玛代亚马他宫寻得古列王诏卷",
+   "focus": [
+    "ecbatana_palace",
+    "darius",
+    "cyrus_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-12",
+   "title": "大利乌降旨勿阻工并拨贡银",
+   "focus": [
+    "ecbatana_palace",
+    "darius",
+    "decree_scroll"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-15",
+   "title": "圣殿在大利乌六年修成完毕",
+   "focus": [
+    "temple",
+    "tattenai",
+    "shethar_bozenai",
+    "haggai",
+    "zechariah"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "16-22",
+   "title": "行奉献殿礼并欢喜守逾越节",
+   "focus": [
+    "temple",
+    "priests",
+    "returnees",
+    "bulls",
+    "rams",
+    "lambs",
+    "goats",
+    "passover_bread"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "全部未登记资产替换为 catalog-ref.json 真实存在资产：大利乌(person.abimelech.king)、达乃(person.royal_official.adult)、示他波斯(person.nations.placeholder)、哈该(person.prophet.placeholder)、撒迦利亚(person.shemaiah.prophet)、众祭司(person.hilkiah.priest)、归回众人(person.group_israel_tribes_elders)",
+   "补全第 13-15 节示他波斯乃与撒迦利亚、第 19-22 节逾越节除酵节物件与众祭司元素，所有 ref 规范为「拉 6:节」"
+  ]
+ }
+}

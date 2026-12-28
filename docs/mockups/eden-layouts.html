@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><title>伊甸展示页 · 布局样稿</title>
+<style>
+body{margin:0;background:#f3efe6;font:15px/1.6 -apple-system,"PingFang SC",sans-serif;color:#2b2a26}
+h1{font-size:20px;margin:24px 24px 4px}p.sub{margin:0 24px 16px;color:#6b665c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:20px;padding:0 24px 32px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.card h2{font-size:16px;margin:12px 16px 2px}.card p{margin:0 16px 14px;color:#5a564d;font-size:13px}
+.tag{display:inline-block;background:#2f6b3a;color:#fff;border-radius:6px;padding:0 6px;font-size:12px;margin-left:6px}
+svg{display:block;width:100%;height:auto}
+text{font:11px -apple-system,"PingFang SC",sans-serif;fill:#3a3830}
+</style></head><body>
+<h1>伊甸展示页 · 三种布局</h1>
+<p class="sub">无地图，与创 1 同一展示页。东方一律在右侧。底部淡字「伊甸位置不可考」。</p>
+<div class="grid">
+
+<div class="card">
+<svg viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#d9cfb4"/>
+<ellipse cx="190" cy="150" rx="165" ry="125" fill="#9cc48a"/>
+<ellipse cx="190" cy="150" rx="120" ry="90" fill="#7fb06c"/>
+<g stroke="#4f8fc0" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M190 150 Q150 110 70 60"/><path d="M190 150 Q240 100 320 50"/>
+<path d="M190 150 Q140 200 60 250"/><path d="M190 150 Q250 210 330 255"/></g>
+<circle cx="190" cy="150" r="9" fill="#bfe0f2" stroke="#4f8fc0" stroke-width="2"/>
+<circle cx="172" cy="130" r="13" fill="#3f7d3a"/><circle cx="210" cy="130" r="13" fill="#6a5a2e"/>
+<text x="150" y="112">生命树</text><text x="202" y="112">善恶树</text>
+<text x="40" y="52">比逊 · 哈腓拉</text><text x="300" y="42">基训</text><text x="30" y="268">希底结</text><text x="315" y="272">伯拉</text>
+<rect x="352" y="132" width="10" height="36" fill="#c8913a"/><path d="M370 140 l10 10 l-10 10" stroke="#e05a2a" stroke-width="3" fill="none"/>
+<text x="330" y="186">东门 · 基路伯</text>
+<circle cx="110" cy="160" r="4" fill="#8a6a40"/><circle cx="120" cy="170" r="4" fill="#8a6a40"/><circle cx="104" cy="174" r="4" fill="#8a6a40"/>
+<text x="80" y="192">命名走兽</text>
+<text x="140" y="292" fill="#8a8578">伊甸位置不可考</text>
+</svg>
+<h2>A · 中心对称（俯视）</h2>
+<p>泉和两棵树在正中，四道河呈 X 形分流，东门在右边缘。一眼看清 2:9–14 的结构，最简单，但缺纵深感。</p>
+</div>
+
+<div class="card">
+<svg viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#cfd9e2"/>
+<path d="M0 120 Q200 90 400 120 L400 300 L0 300Z" fill="#9cc48a"/>
+<path d="M0 200 Q200 180 400 205 L400 300 L0 300Z" fill="#7fb06c"/>
+<path d="M260 300 L400 230 L400 300Z" fill="#cdbb92"/>
+<circle cx="170" cy="118" r="7" fill="#bfe0f2" stroke="#4f8fc0" stroke-width="2"/>
+<g stroke="#4f8fc0" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M170 118 Q120 160 20 230"/><path d="M170 118 Q150 190 110 300"/>
+<path d="M170 118 Q210 190 230 300"/><path d="M170 118 Q260 140 360 175"/></g>
+<rect x="180" y="132" width="8" height="40" fill="#5b4526"/><circle cx="184" cy="128" r="22" fill="#3f7d3a"/>
+<rect x="138" y="150" width="7" height="34" fill="#5b4526"/><circle cx="141" cy="146" r="18" fill="#6a5a2e"/>
+<text x="206" y="124">生命树</text><text x="86" y="140">善恶树</text>
+<rect x="330" y="238" width="10" height="44" fill="#c8913a"/><path d="M350 250 l12 10 l-12 10" stroke="#e05a2a" stroke-width="3" fill="none"/>
+<text x="300" y="296">东门 → 荒地</text>
+<text x="10" y="222">比逊</text><text x="80" y="292">希底结</text><text x="236" y="292">伯拉</text><text x="350" y="168">基训</text>
+<text x="150" y="20" fill="#8a8578">伊甸位置不可考</text>
+</svg>
+<h2>B · 纵深舞台（斜俯视）<span class="tag">推荐</span></h2>
+<p>泉在远处，两棵树居中偏前，河流向镜头分开；东门在右下前景，3:24 逐出时镜头顺着东门拉出到荒地，直接接上创 4–7。和现有地图式镜头角度（pitch 55–60）一致，改动最小。</p>
+</div>
+
+<div class="card">
+<svg viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#d9cfb4"/>
+<path d="M0 300 L0 60 Q90 30 170 70 Q230 110 260 300Z" fill="#7fb06c"/>
+<path d="M0 300 L0 120 Q80 100 140 140 Q190 190 200 300Z" fill="#9cc48a"/>
+<circle cx="60" cy="70" r="8" fill="#bfe0f2" stroke="#4f8fc0" stroke-width="2"/>
+<path d="M60 70 Q120 110 170 150" stroke="#4f8fc0" stroke-width="6" fill="none"/>
+<g stroke="#4f8fc0" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M170 150 Q240 130 390 90"/><path d="M170 150 Q260 170 390 160"/>
+<path d="M170 150 Q240 220 390 230"/><path d="M170 150 Q210 250 300 300"/></g>
+<circle cx="90" cy="110" r="14" fill="#3f7d3a"/><circle cx="120" cy="96" r="12" fill="#6a5a2e"/>
+<text x="62" y="138">生命树</text><text x="112" y="82">善恶树</text>
+<rect x="240" y="150" width="9" height="34" fill="#c8913a"/><text x="226" y="198">东门</text>
+<text x="340" y="84">比逊</text><text x="340" y="154">基训</text><text x="340" y="224">希底结</text><text x="300" y="292">伯拉</text>
+<text x="300" y="20" fill="#8a8578">伊甸位置不可考</text>
+</svg>
+<h2>C · 高地河谷（剖面感）</h2>
+<p>园在左侧高地，一条河流下后在园东分成四道，奔向右边荒地。最贴「有河从伊甸流出……分为四道」，但园内空间小，命名走兽、亚当夏娃的戏不好排。</p>
+</div>
+
+</div></body></html>

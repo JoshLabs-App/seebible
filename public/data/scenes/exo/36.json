@@ -1,0 +1,110 @@
+{
+ "book": "exo",
+ "chapter": 36,
+ "status": "reviewed",
+ "description": "百姓每早晨继续拿甘心礼来，富富有余，巧匠回报摩西，摩西传令全营止住男女再送礼物。比撒列、亚何利亚伯与众智慧巧匠按神指示织造帐幕十幅细麻幔子、山羊毛罩棚、皂荚木包金竖板与分隔至圣所幔子。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈营地",
+  "ref": "出 36:1"
+ },
+ "time": {
+  "zh": "百姓每早晨还拿甘心献的礼物来",
+  "ref": "出 36:3",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "8-38",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "巧匠按神指示制造的帐幕幔子与竖板",
+   "ref": "出 36:8",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.4,
+    0.4
+   ],
+   "action": "传令全营百姓礼物已足止住再送",
+   "ref": "出 36:6",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-38",
+   "id": "bezalel",
+   "asset": "person.bezalel.prime",
+   "at": [
+    -0.2,
+    0.4
+   ],
+   "action": "督造帐幕幔子、竖板与门帘",
+   "ref": "出 36:1",
+   "label": "比撒列",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-38",
+   "id": "oholiab",
+   "asset": "person.oholiab.prime",
+   "at": [
+    1,
+    0.4
+   ],
+   "action": "协同作圣所各样使用之工",
+   "ref": "出 36:1",
+   "label": "亚何利亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-7",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "每早晨送甘心礼物富富有余的百姓",
+   "ref": "出 36:3",
+   "label": "众百姓",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "礼物富富有余摩西下令止送",
+   "focus": [
+    "moses",
+    "bezalel",
+    "oholiab",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-38",
+   "title": "制造帐幕幔子竖板与门帘",
+   "focus": [
+    "tabernacle",
+    "bezalel",
+    "oholiab"
+   ]
+  }
+ ]
+}

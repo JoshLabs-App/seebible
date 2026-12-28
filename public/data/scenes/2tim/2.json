@@ -1,0 +1,95 @@
+{
+  "book": "2tim",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "勉励在恩典上刚强，将所听教训交托忠心能教导别人的人；以精兵不缠世务、比武按规矩、农夫先得粮勉励同受苦难；虽被捆绑如犯人而神的道不被捆绑，信实主永不背乎自己。嘱咐在神前竭力作无愧工人按正意分解真理的道，远避许米乃腓理徒如毒疮的虚谈；以大户人家器皿喻人若自洁必作贵重圣洁器皿，勉逃避少年私欲并用温柔劝戒抵挡者。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中",
+    "ref": "提后 1:17"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提后 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "rome_house_arrest",
+      "asset": "building.rome_house_arrest",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "罗马监禁寓所（非叙事书信写作现场）",
+      "ref": "提后 2:9",
+      "verses": "1-26",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "提后 2:1",
+      "verses": "1-26",
+      "registered": true
+    },
+    {
+      "id": "prison_chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        1.75,
+        0.55
+      ],
+      "action": "保罗为福音受苦难甚至被捆绑（提后 2:9）",
+      "ref": "提后 2:9",
+      "verses": "9-26",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "提后 2:1",
+      "verses": "1-26",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "基督精兵榜样与交托忠心",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-26",
+      "title": "按正意解道与贵重之器皿",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul"
+      ]
+    }
+  ]
+}

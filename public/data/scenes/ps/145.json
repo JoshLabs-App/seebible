@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 145,
+  "status": "reviewed",
+  "description": "大卫按希伯来字母序尊崇他的神我的王，天天称颂永永远远赞美主名；见证这代对那代传扬神大能与国度荣耀，颂赞主扶持跌倒者、按时赐食物给一切有血气的，愿凡有血气的都永永远远称颂圣名。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 145:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 145:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 145:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-21",
+      "title": "字母赞美诗述说国度荣耀与恩惠",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

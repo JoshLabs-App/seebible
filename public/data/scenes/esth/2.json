@@ -1,0 +1,280 @@
+{
+ "book": "esth",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "侍臣建言从各省招聚美貌处女到书珊城女院，交掌管女子的太监希该照料；犹大人末底改抚养的堂妹哈大沙（又名以斯帖）也被送入王宫，得希该恩待并派七个宫女服事，她遵末底改嘱咐未吐露宗族。洁净十二个月后，亚哈随鲁王第七年十月以斯帖进宫最蒙宠爱，王将冠冕戴在她头上立为王后并设大筵。末底改坐在朝门察知守门太监辟探与提列谋害王，借以斯帖奉末底改之名禀报；查实后二人被挂木头上，功劳记在历史上。",
+ "place": {
+  "id": "ke_susa",
+  "zh": "书珊城女院、王宫与朝门",
+  "ref": "斯 2:8-21"
+ },
+ "time": {
+  "zh": "未明示（第七年十月）",
+  "ref": "斯 2:16",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "susa_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.6
+   ],
+   "action": "书珊城的波斯王宫",
+   "ref": "斯 2:8",
+   "verses": "1-23",
+   "registered": true
+  },
+  {
+   "id": "women_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    3,
+    -1.6
+   ],
+   "action": "书珊城的女院与上好房屋",
+   "ref": "斯 2:8",
+   "verses": "3-16",
+   "registered": true
+  },
+  {
+   "id": "king_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -1.2
+   ],
+   "action": "书珊城的朝门",
+   "ref": "斯 2:19",
+   "verses": "19-23",
+   "registered": true
+  },
+  {
+   "id": "throne",
+   "asset": "prop.throne_royal",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1.5
+   ],
+   "action": "亚哈随鲁王的宝座",
+   "ref": "斯 2:16",
+   "verses": "1-23",
+   "registered": true
+  },
+  {
+   "id": "queen_crown",
+   "asset": "prop.crown_nezer",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -1
+   ],
+   "action": "王戴在以斯帖头上的王后冠冕",
+   "ref": "斯 2:17",
+   "verses": "17-18",
+   "registered": true
+  },
+  {
+   "id": "coronation_banquet",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.4
+   ],
+   "action": "王因以斯帖给众首领和臣仆设摆的大筵席",
+   "ref": "斯 2:18",
+   "verses": "18",
+   "registered": true
+  },
+  {
+   "id": "chronicles_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.3
+   ],
+   "action": "将末底改救王之事在王面前写于历史上",
+   "ref": "斯 2:23",
+   "verses": "23",
+   "registered": true
+  },
+  {
+   "id": "ahasuerus",
+   "asset": "person.ahasuerus.king",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1
+   ],
+   "action": "招聚处女、立以斯帖为王后戴冠设筵并究察弑王阴谋",
+   "ref": "斯 2:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "亚哈随鲁"
+  },
+  {
+   "id": "hegai",
+   "asset": "person.hegai.official",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.1
+   ],
+   "action": "掌管女子的太监，恩待以斯帖并给香品与宫女",
+   "ref": "斯 2:3",
+   "verses": "3-15",
+   "registered": true,
+   "label": "希该"
+  },
+  {
+   "id": "maid",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -0.8
+   ],
+   "action": "希该派定服事以斯帖的七个宫女",
+   "ref": "斯 2:9",
+   "verses": "9-15",
+   "registered": true,
+   "label": "宫女"
+  },
+  {
+   "id": "mordecai_court",
+   "asset": "person.mordecai.prime",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.3
+   ],
+   "action": "抚养以斯帖，天天在女院前边行走打听她平安",
+   "ref": "斯 2:11",
+   "verses": "5-11",
+   "registered": true,
+   "label": "末底改"
+  },
+  {
+   "id": "esther_court",
+   "asset": "person.esther.queen",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.3
+   ],
+   "action": "隐瞒宗族被送入女院，蒙希该喜悦照料",
+   "ref": "斯 2:8",
+   "verses": "7-15",
+   "registered": true,
+   "label": "以斯帖"
+  },
+  {
+   "id": "esther_palace",
+   "asset": "person.esther.queen",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.9
+   ],
+   "action": "第七年十月被引入宫见王立为王后，后奉末底改名禀报阴谋",
+   "ref": "斯 2:16",
+   "verses": "16-23",
+   "registered": true,
+   "label": "以斯帖",
+   "enterFrom": "esther_court"
+  },
+  {
+   "id": "mordecai_gate",
+   "asset": "person.mordecai.prime",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.4
+   ],
+   "action": "坐在朝门，察知辟探与提列谋害王并告诉以斯帖",
+   "ref": "斯 2:19",
+   "verses": "19-23",
+   "registered": true,
+   "label": "末底改"
+  },
+  {
+   "id": "bigthan",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -3.7,
+    -0.2
+   ],
+   "action": "守门太监辟探，恼恨王图谋下手害王",
+   "ref": "斯 2:21",
+   "verses": "21-23",
+   "registered": true,
+   "label": "辟探"
+  },
+  {
+   "id": "teresh",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    -4.5,
+    -0.4
+   ],
+   "action": "守门太监提列，同谋害王后被查实挂在木头上",
+   "ref": "斯 2:21",
+   "verses": "21-23",
+   "registered": true,
+   "label": "提列"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "招聚处女与以斯帖入宫",
+   "focus": [
+    "susa_palace",
+    "women_house",
+    "ahasuerus",
+    "hegai",
+    "maid",
+    "esther_court",
+    "mordecai_court"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-18",
+   "title": "以斯帖蒙宠立为王后",
+   "focus": [
+    "susa_palace",
+    "throne",
+    "ahasuerus",
+    "esther_palace",
+    "queen_crown",
+    "coronation_banquet",
+    "hegai"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-23",
+   "title": "末底改揭发弑王阴谋",
+   "focus": [
+    "king_gate",
+    "mordecai_gate",
+    "bigthan",
+    "teresh",
+    "esther_palace",
+    "ahasuerus",
+    "chronicles_scroll"
+   ]
+  }
+ ]
+}

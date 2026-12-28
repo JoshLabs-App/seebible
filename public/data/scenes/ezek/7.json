@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "神向以色列地四境宣告结局已到，强暴成杖骄傲发芽，买卖皆失意义，逃脱者如山谷鸽子哀鸣，街上抛弃金银不能饱腹救命，圣所也被交外邦亵渎。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 7:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 7:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 7:1",
+   "verses": "1-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-27",
+   "title": "宣以色列结局已到金银难救命",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

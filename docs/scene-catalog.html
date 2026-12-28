@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>圣经世界 · 场景资源目录（左点右载）</title>
+<style>
+  :root {
+    --bg: #f5f5f4;
+    --panel: #ffffff;
+    --border: #e4e4e2;
+    --text: #1c1c1a;
+    --text-2: #6f6f6a;
+    --accent: #2f6f4f;
+    --accent-soft: #e8f1ec;
+    --active-bg: #eef4f0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    background: var(--bg); color: var(--text);
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  header {
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 16px; background: var(--panel);
+    border-bottom: 1px solid var(--border); flex: 0 0 auto;
+  }
+  header h1 { font-size: 15px; font-weight: 600; }
+  header .sub { font-size: 12px; color: var(--text-2); }
+  header .spacer { flex: 1; }
+  #search {
+    width: 220px; padding: 6px 10px; font-size: 13px;
+    border: 1px solid var(--border); border-radius: 8px; outline: none;
+    background: var(--bg);
+  }
+  #search:focus { border-color: var(--accent); }
+  #openTab {
+    font-size: 12px; padding: 6px 12px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--panel);
+    color: var(--text); cursor: pointer;
+  }
+  #openTab:hover { border-color: var(--accent); color: var(--accent); }
+  #hint {
+    position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%);
+    max-width: 520px; padding: 10px 16px; border-radius: 10px;
+    background: rgba(20, 22, 20, .82); color: #e8e8e4;
+    font-size: 12.5px; line-height: 1.5; text-align: center;
+    display: none; z-index: 5;
+  }
+  #hint.on { display: block; }
+  #hint b { color: #ffd479; }
+  main { flex: 1; display: flex; min-height: 0; }
+  aside {
+    width: 320px; flex: 0 0 320px; overflow-y: auto;
+    background: var(--panel); border-right: 1px solid var(--border);
+    padding: 8px 0 24px;
+  }
+  .group-title {
+    position: sticky; top: 0; z-index: 1;
+    padding: 10px 16px 6px; font-size: 11px; font-weight: 600;
+    letter-spacing: .06em; color: var(--text-2);
+    background: linear-gradient(var(--panel) 80%, transparent);
+  }
+  .item {
+    padding: 9px 16px 9px 20px; cursor: pointer;
+    border-left: 3px solid transparent;
+    display: block;
+  }
+  .item:hover { background: var(--accent-soft); }
+  .item.active {
+    background: var(--active-bg);
+    border-left-color: var(--accent);
+  }
+  .item .t { font-size: 13.5px; font-weight: 500; line-height: 1.35; }
+  .item .d { font-size: 11.5px; color: var(--text-2); margin-top: 2px; line-height: 1.4; }
+  .tag {
+    display: inline-block; font-size: 10px; padding: 1px 6px; margin-left: 6px;
+    border-radius: 4px; background: var(--accent-soft); color: var(--accent);
+    vertical-align: 1px;
+  }
+  .stagebox { flex: 1; min-width: 0; position: relative; background: #101210; }
+  #frame { width: 100%; height: 100%; border: 0; display: block; }
+  #loading {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #9aa39c; font-size: 13px; pointer-events: none; opacity: 0;
+    transition: opacity .2s;
+  }
+  #loading.on { opacity: 1; }
+  .placeholder {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 8px; color: #8b948c;
+  }
+  .placeholder .big { font-size: 15px; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>圣经世界 · 场景资源目录</h1>
+  <span class="sub">kd.askbible.me · 左点右载</span>
+  <div class="spacer"></div>
+  <input id="search" type="search" placeholder="搜索场景 / 经文…" />
+  <button id="openTab" type="button">新窗口打开当前场景</button>
+</header>
+<main>
+  <aside id="list"></aside>
+  <div class="stagebox">
+    <div id="placeholder" class="placeholder">
+      <div class="big">左侧点击任一场景</div>
+      <div>右侧将载入正式站对应实景</div>
+    </div>
+    <iframe id="frame" class="hidden" title="场景预览" allow="autoplay; fullscreen"></iframe>
+    <div id="loading">载入中…</div>
+    <div id="hint">
+      仍见右侧<b>黑屏</b>？当前查看环境（内置预览面板）不支持跨域 3D 渲染。<br>
+      请用 <b>Chrome / Safari 等系统浏览器</b>打开本文件：<code>docs/scene-catalog.html</code><br>
+      （已实测：系统浏览器内场景渲染完全正常。）
+    </div>
+  </div>
+</main>
+<script>
+  const BASE = 'https://kd.askbible.me/';
+  const stage = (book, ch) => `${BASE}?embed=1&hud=0&book=${book}&ch=${ch}`;
+  const museum = (site) => `${BASE}?embed=1&hud=0&tab=museum&site=${site}`;
+  const sandbox = (id) => `${BASE}?sandbox=${id}`;
+
+  const GROUPS = [
+    { title: '舞台剧精品卡带（逐幕剧本 · 10 章）', items: [
+      { t: '创世记 22 · 摩利亚献以撒', d: 'gen 22', url: stage('gen', 22) },
+      { t: '创世记 27 · 雅各骗取祝福', d: 'gen 27', url: stage('gen', 27) },
+      { t: '创世记 33 · 雅博渡口 · 雅各以扫重逢', d: 'gen 33 · penuel_jabbok', url: stage('gen', 33) },
+      { t: '出埃及记 19 · 西奈山立约', d: 'exod 19', url: stage('exod', 19) },
+      { t: '列王纪上 8 · 所罗门献殿', d: '1kgs 8', url: stage('1kgs', 8) },
+      { t: '列王纪上 18 · 迦密山以利亚', d: '1kgs 18', url: stage('1kgs', 18) },
+      { t: '路加福音 24 · 各各他与复活', d: 'luke 24', url: stage('luke', 24) },
+      { t: '使徒行传 17 · 雅典亚略巴古', d: 'acts 17', url: stage('acts', 17) },
+      { t: '启示录 1 · 拔摩海岛', d: 'rev 1', url: stage('rev', 1) },
+    ]},
+    { title: '特别章特调大场面', items: [
+      { t: '创世记 6–9 · 挪亚方舟与大洪水', d: 'gen-flood · 亚拉腊山脉 · 6 幕', tag: '特别章', url: stage('gen', 7) },
+      { t: '出埃及记 14 · 过红海', d: 'exo-redsea · 芦苇海渡口 · 6 幕 · 百万过海', tag: '特别章', url: stage('exod', 14) },
+      { t: '马可福音 4 · 加利利平静风浪', d: 'mrk-storm · 加利利海 · 5 幕', tag: '特别章', url: stage('mark', 4) },
+    ]},
+    { title: '考古微缩沙盘（博物馆机位 · 10 处）', items: [
+      { t: '吾珥 / 示拿', d: 'gen 11 · 列祖与美索不达米亚', url: museum('ur_shinar') },
+      { t: '巴比伦', d: 'dan 4 · 新巴比伦帝国', url: museum('babylon') },
+      { t: '尼尼微 / 书珊', d: 'jonah 3 · 亚述与波斯', url: museum('nineveh_susa') },
+      { t: '西奈山与旷野会幕', d: 'exod 25', url: museum('sinai_tabernacle') },
+      { t: '耶利哥 / 示罗', d: 'josh 6 · 征服迦南', url: museum('jericho_shiloh') },
+      { t: '耶路撒冷圣殿山', d: 'john 2 · 希律第二圣殿', url: museum('jerusalem') },
+      { t: '伯利恒 / 拿撒勒', d: 'luke 2 · 降生与岁月', url: museum('bethlehem_nazareth') },
+      { t: '迦百农', d: 'mark 1 · 一世纪加利利渔村', url: museum('capernaum') },
+      { t: '雅典 / 以弗所', d: 'acts 17 · 保罗宣教', url: museum('athens_ephesus') },
+      { t: '罗马 / 拔摩海岛', d: 'acts 28 · 帝国首府', url: museum('rome_patmos') },
+    ]},
+    { title: '单模块沙盒（独立调试验收）', items: [
+      { t: '创世圣殿（创 1–2 互动）', d: 'sandbox=creation', url: sandbox('creation') },
+      { t: '沙盒模块总目录', d: 'sandbox=list · 全部独立模块索引', url: sandbox('list') },
+      { t: '方舟与大洪水 · 审查模式', d: 'special:gen-flood&audit=1', url: sandbox('special:gen-flood&audit=1') },
+      { t: '过红海 · 审查模式', d: 'special:exo-redsea&audit=1', url: sandbox('special:exo-redsea&audit=1') },
+      { t: '平静风浪 · 审查模式', d: 'special:mrk-storm&audit=1', url: sandbox('special:mrk-storm&audit=1') },
+    ]},
+  ];
+
+  const listEl = document.getElementById('list');
+  const frame = document.getElementById('frame');
+  const ph = document.getElementById('placeholder');
+  const loading = document.getElementById('loading');
+  let currentUrl = '';
+
+  function render(filter) {
+    const q = (filter || '').trim().toLowerCase();
+    listEl.innerHTML = '';
+    GROUPS.forEach(g => {
+      const items = g.items.filter(it =>
+        !q || (it.t + ' ' + it.d).toLowerCase().includes(q));
+      if (!items.length) return;
+      const gt = document.createElement('div');
+      gt.className = 'group-title';
+      gt.textContent = g.title;
+      listEl.appendChild(gt);
+      items.forEach(it => {
+        const a = document.createElement('a');
+        a.className = 'item'; a.href = 'javascript:void 0';
+        a.dataset.url = it.url;
+        a.innerHTML = `<div class="t">${it.t}${it.tag ? `<span class="tag">${it.tag}</span>` : ''}</div><div class="d">${it.d}</div>`;
+        a.addEventListener('click', () => load(it.url, a));
+        listEl.appendChild(a);
+      });
+    });
+    // 恢复高亮
+    listEl.querySelectorAll('.item').forEach(el => {
+      if (el.dataset.url === currentUrl) el.classList.add('active');
+    });
+  }
+
+  function load(url, el) {
+    currentUrl = url;
+    listEl.querySelectorAll('.item').forEach(e => e.classList.remove('active'));
+    if (el) el.classList.add('active');
+    ph.classList.add('hidden');
+    frame.classList.remove('hidden');
+    loading.classList.add('on');
+    frame.src = url;
+    try { localStorage.setItem('seebible-catalog-last', url); } catch {}
+  }
+
+  frame.addEventListener('load', () => loading.classList.remove('on'));
+
+  // 黑屏兜底提示：首次载入 12 秒后显示（用户可先等真实渲染）
+  let hintShown = false;
+  frame.addEventListener('load', () => {
+    if (hintShown) return;
+    hintShown = true;
+    setTimeout(() => document.getElementById('hint').classList.add('on'), 12000);
+  });
+
+  document.getElementById('openTab').addEventListener('click', () => {
+    if (currentUrl) window.open(currentUrl, '_blank');
+  });
+
+  document.getElementById('search').addEventListener('input', e => render(e.target.value));
+
+  // 方向键切换场景
+  document.addEventListener('keydown', e => {
+    if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+    const items = [...listEl.querySelectorAll('.item')];
+    const idx = items.findIndex(el => el.dataset.url === currentUrl);
+    if (e.key === 'ArrowDown' && idx < items.length - 1) items[idx + 1].click();
+    if (e.key === 'ArrowUp' && idx > 0) items[idx - 1].click();
+  });
+
+  render('');
+  // 恢复上次选中的场景
+  let last = null;
+  try { last = localStorage.getItem('seebible-catalog-last'); } catch {}
+  const first = last
+    ? listEl.querySelector(`.item[data-url="${CSS.escape(last)}"]`)
+    : listEl.querySelector('.item');
+  if (first) first.click();
+</script>
+</body>
+</html>

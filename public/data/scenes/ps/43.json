@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 43,
+  "status": "reviewed",
+  "description": "诗人求神向不虔诚的国伸冤辨屈，救他脱离诡诈不义的人；祈求神发出亮光与真实引导他到达圣山与神的居所，好走到神的祭坛前弹琴称赞他脸上的帮助与神，再度勉励己心切莫忧闷当仰望神。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 43:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 43:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 43:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "诗人"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 43:4",
+      "verses": "4-5",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "求亮光引导回圣山祭坛",
+      "focus": [
+        "psalmist",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

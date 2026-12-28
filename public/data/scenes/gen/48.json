@@ -1,0 +1,116 @@
+{
+  "book": "gen",
+  "chapter": 48,
+  "status": "reviewed",
+  "description": "有人告诉约瑟说父亲病了，他带着两个儿子玛拿西和以法莲去见雅各；雅各强打精神在床上坐起，追述神在路斯向他显现，并说这两个孙子要算作自己的儿子，如同流便、西缅。雅各年老眼花，看不清，约瑟把两个儿子领到他跟前，雅各与他们亲嘴抱着。约瑟让长子玛拿西对着父亲的右手，次子以法莲对着左手，雅各却交叉双手，右手按在次子以法莲头上，左手按在长子玛拿西头上，为他们祝福；约瑟不喜悦，雅各不从，又说我要死了，神必与你们同在。",
+  "place": {
+    "id": "gen_goshen",
+    "zh": "歌珊地（承上文）",
+    "ref": "创 47:27"
+  },
+  "time": {
+    "zh": "雅各病重临终之前",
+    "ref": "创 48:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-22",
+      "id": "jacob",
+      "asset": "person.jacob.adult",
+      "at": [
+        -1.4,
+        0.0
+      ],
+      "action": "病中坐起，认两个孙子为儿子，交叉双手按手祝福",
+      "ref": "创 48:2",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-22",
+      "id": "joseph",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.9,
+        -0.4
+      ],
+      "action": "带着两个儿子去见父亲；见父亲右手按在以法莲头上，心里不喜悦",
+      "ref": "创 48:1",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-22",
+      "id": "manasseh",
+      "asset": "person.manasseh.young",
+      "at": [
+        1.1,
+        0.8
+      ],
+      "action": "约瑟的长子，被领到雅各跟前，雅各的左手按在他头上",
+      "ref": "创 48:1",
+      "label": "玛拿西",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            0.3,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-22",
+      "id": "ephraim",
+      "asset": "person.ephraim.young",
+      "at": [
+        1.6,
+        0.9
+      ],
+      "action": "约瑟的次子，雅各的右手按在他头上",
+      "ref": "创 48:1",
+      "label": "以法莲",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            -0.5,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "认两个孙子为自己的儿子",
+      "focus": [
+        "jacob",
+        "joseph",
+        "manasseh",
+        "ephraim"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-22",
+      "title": "交叉按手",
+      "focus": [
+        "jacob",
+        "joseph",
+        "manasseh",
+        "ephraim"
+      ]
+    }
+  ]
+}

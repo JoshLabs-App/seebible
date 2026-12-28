@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "世上君王臣宰商议敌挡耶和华并他的受膏者；耶和华立他的君在锡安圣山上，赐列国与地极作受膏者基业，以铁杖打破敌挡者如窑匠瓦器，劝世上君王审判官畏惧事奉、投靠他。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 2:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人咏叹外邦喧嚷与神在锡安立君",
+      "ref": "诗 2:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "受膏君在锡安作王掌权",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "无题注诗改用通用诗人像，不误借可拉后裔群像"
+    ]
+  }
+}

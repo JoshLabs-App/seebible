@@ -1,0 +1,470 @@
+{
+  "book": "2kgs",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "先知门徒因住处窄小要往约旦河砍树建房，以利沙同去；一人的斧头掉在水里，以利沙砍一根木头抛在水里，斧头就漂上来。亚兰王与以色列争战，每次布阵都被神人告知以色列王而防备；亚兰王得知是以利沙，就差车马大军夜间围困他所在的多坍。仆人清早起来看见车马军兵围城，以利沙祷告耶和华使这些人的眼目昏迷，领他们到撒玛利亚，再求开他们的眼目；以色列王问可否击杀，以利沙吩咐设摆饮食后打发回去，亚兰军就不再犯境。此后亚兰王便哈达围困撒玛利亚，饥荒严重，妇人向王哀求，王撕裂衣服，要杀以利沙，差人去时，王自己也到了以利沙家。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "约旦河 · 多坍 · 撒玛利亚",
+    "ref": "王下 6:1"
+  },
+  "time": {
+    "zh": "以利沙事迹数则（经文未记具体日期）",
+    "ref": "王下 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "elisha1",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.0
+      ],
+      "action": "与先知门徒同往约旦河，抛木头使斧头漂上来",
+      "ref": "王下 6:4",
+      "verses": "1-7",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "sons1",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.2
+      ],
+      "action": "说住处窄小，要往约旦河砍树建房的先知门徒",
+      "ref": "王下 6:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "门徒",
+      "count": 4,
+      "spread": 0.7
+    },
+    {
+      "id": "jbank",
+      "asset": "building.jordan_river_bank",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.5
+      ],
+      "action": "约旦河边",
+      "ref": "王下 6:4",
+      "verses": "4-7",
+      "registered": true
+    },
+    {
+      "id": "trees",
+      "asset": "flora.acacia_shrub",
+      "anchor": "center",
+      "at": [
+        2.0,
+        -0.7
+      ],
+      "action": "在约旦河边砍伐的树木",
+      "ref": "王下 6:4",
+      "verses": "4",
+      "registered": true,
+      "count": 2,
+      "spread": 0.7
+    },
+    {
+      "id": "aram_king1",
+      "asset": "person.benhadad_aram",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.0
+      ],
+      "action": "与臣仆商议在某处安营，惊疑谁帮助以色列王",
+      "ref": "王下 6:8",
+      "verses": "8-13",
+      "registered": true,
+      "label": "亚兰王"
+    },
+    {
+      "id": "aram_tent",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.0
+      ],
+      "action": "商议要安营的营帐",
+      "ref": "王下 6:8",
+      "verses": "8",
+      "registered": true,
+      "count": 2,
+      "spread": 0.8
+    },
+    {
+      "id": "aram_servants",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "臣仆回答是以利沙，并告知他在多坍",
+      "ref": "王下 6:12",
+      "verses": "11-13",
+      "registered": true,
+      "label": "臣仆",
+      "count": 2,
+      "spread": 0.5
+    },
+    {
+      "id": "dothan_wall",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.4
+      ],
+      "action": "多坍城被围困",
+      "ref": "王下 6:14",
+      "verses": "14-18",
+      "registered": true
+    },
+    {
+      "id": "elisha2",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.3
+      ],
+      "action": "在多坍，说不要惧怕并祷告",
+      "ref": "王下 6:14",
+      "verses": "14-18",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "servant",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -0.3
+      ],
+      "action": "神人的仆人，清早看见车马军兵围城",
+      "ref": "王下 6:15",
+      "verses": "15-16",
+      "registered": true,
+      "label": "仆人"
+    },
+    {
+      "id": "aram_army",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.4
+      ],
+      "action": "夜间到多坍围城的亚兰军队（小群示意）",
+      "ref": "王下 6:14",
+      "verses": "14-18",
+      "registered": true,
+      "label": "亚兰兵",
+      "count": 15,
+      "spread": 0.9
+    },
+    {
+      "id": "aram_chariots",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        2.1,
+        -0.5
+      ],
+      "action": "亚兰王打发来的车马",
+      "ref": "王下 6:14",
+      "verses": "14",
+      "registered": true,
+      "count": 2,
+      "spread": 0.7
+    },
+    {
+      "id": "sam_palace",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        -1.4
+      ],
+      "action": "以利沙领亚兰军进了撒玛利亚城中",
+      "ref": "王下 6:20",
+      "verses": "19-23",
+      "registered": true
+    },
+    {
+      "id": "elisha3",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.0
+      ],
+      "action": "领亚兰军到撒玛利亚，吩咐设摆饮食",
+      "ref": "王下 6:19",
+      "verses": "19-22",
+      "registered": true,
+      "label": "以利沙",
+      "enterFrom": "elisha2"
+    },
+    {
+      "id": "aram_army2",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "被领到撒玛利亚的亚兰军（小群示意）",
+      "ref": "王下 6:19",
+      "verses": "19-23",
+      "registered": true,
+      "label": "亚兰兵",
+      "count": 15,
+      "spread": 0.9,
+      "enterFrom": "aram_army"
+    },
+    {
+      "id": "joram1",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.2
+      ],
+      "action": "问以利沙可否击杀他们",
+      "ref": "王下 6:21",
+      "verses": "21-22",
+      "registered": true,
+      "label": "约兰"
+    },
+    {
+      "id": "feast",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        0.1,
+        0.7
+      ],
+      "action": "王为他们预备的许多食物",
+      "ref": "王下 6:23",
+      "verses": "22-23",
+      "registered": true
+    },
+    {
+      "id": "siege_tents",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -0.8
+      ],
+      "action": "便哈达全军围困撒玛利亚",
+      "ref": "王下 6:24",
+      "verses": "24",
+      "registered": true,
+      "count": 4,
+      "spread": 0.9
+    },
+    {
+      "id": "benhadad",
+      "asset": "person.benhadad_aram",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.2
+      ],
+      "action": "便哈达聚集全军上来围困撒玛利亚",
+      "ref": "王下 6:24",
+      "verses": "24",
+      "registered": true,
+      "label": "便哈达"
+    },
+    {
+      "id": "wall",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.4
+      ],
+      "action": "撒玛利亚的城墙，王在城上经过",
+      "ref": "王下 6:26",
+      "verses": "26-30",
+      "registered": true
+    },
+    {
+      "id": "joram2",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.7
+      ],
+      "action": "在城上经过，听妇人呼叫，撕裂衣服",
+      "ref": "王下 6:26",
+      "verses": "26-31",
+      "registered": true,
+      "label": "约兰"
+    },
+    {
+      "id": "woman",
+      "asset": "person.abram_wife",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -0.3
+      ],
+      "action": "向王呼叫求助的妇人",
+      "ref": "王下 6:26",
+      "verses": "26-29",
+      "registered": true,
+      "label": "妇人"
+    },
+    {
+      "id": "elisha_house",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -1.2
+      ],
+      "action": "以利沙坐在家中",
+      "ref": "王下 6:32",
+      "verses": "32-33",
+      "registered": true
+    },
+    {
+      "id": "elisha4",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.4
+      ],
+      "action": "正坐在家中，对长老说关上门",
+      "ref": "王下 6:32",
+      "verses": "32-33",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "elders",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.3
+      ],
+      "action": "与以利沙同坐的长老",
+      "ref": "王下 6:32",
+      "verses": "32",
+      "registered": true,
+      "label": "长老",
+      "count": 3,
+      "spread": 0.5
+    },
+    {
+      "id": "messenger",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        0.9,
+        0.3
+      ],
+      "action": "王打发来的伺候他的人",
+      "ref": "王下 6:32",
+      "verses": "32-33",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "joram3",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.4
+      ],
+      "action": "也到了，说这灾祸是从耶和华那里来的",
+      "ref": "王下 6:33",
+      "verses": "33",
+      "registered": true,
+      "label": "约兰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "以利沙使斧头漂上来",
+      "focus": [
+        "elisha1",
+        "sons1",
+        "jbank",
+        "trees"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-13",
+      "title": "亚兰王屡次设计被先知识破",
+      "focus": [
+        "aram_king1",
+        "aram_tent",
+        "aram_servants"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "14-18",
+      "title": "亚兰大军围困多坍",
+      "focus": [
+        "dothan_wall",
+        "elisha2",
+        "servant",
+        "aram_army",
+        "aram_chariots"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "19-23",
+      "title": "以利沙领亚兰军到撒玛利亚",
+      "focus": [
+        "sam_palace",
+        "elisha3",
+        "aram_army2",
+        "joram1",
+        "feast"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "24-33",
+      "title": "撒玛利亚被围饥荒",
+      "focus": [
+        "siege_tents",
+        "benhadad",
+        "wall",
+        "joram2",
+        "woman",
+        "elisha_house",
+        "elisha4",
+        "elders",
+        "messenger",
+        "joram3"
+      ]
+    }
+  ]
+}

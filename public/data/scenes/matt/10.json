@@ -1,0 +1,189 @@
+{
+ "book": "matt",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "耶稣叫了十二个门徒来，赐给他们权柄能赶逐污鬼并医治各样的病症，经文列出西门彼得、安得烈、西庇太的儿子雅各和约翰、腓力、巴多罗买、多马、税吏马太、亚勒腓的儿子雅各、达太、奋锐党的西门及加略人犹大十二使徒的名。随后耶稣差遣这十二人往以色列家迷失的羊那里随走随传天国近了，嘱他们轻装而行、不畏逼迫，父的灵必赐当说的话，并教导背起十字架跟从他与接待门徒必得赏赐。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "加利利 · 迦百农一带",
+  "ref": "太 10:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.8
+   ],
+   "action": "赐权柄给十二使徒并差遣吩咐他们",
+   "ref": "太 10:1",
+   "verses": "1-42",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "twelve_apostles",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "center",
+   "at": [
+    0,
+    0.7
+   ],
+   "count": 1,
+   "action": "十二使徒同受权柄与差遣训词（含巴多罗买、亚勒腓的儿子雅各、达太与奋锐党的西门）",
+   "ref": "太 10:1",
+   "verses": "1-42",
+   "registered": true,
+   "label": "十二使徒"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -0.8,
+    -0.2
+   ],
+   "action": "头一个西门，又称彼得",
+   "ref": "太 10:2",
+   "verses": "1-42",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "andrew",
+   "asset": "person.andrew.apostle",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    0.0
+   ],
+   "action": "彼得的兄弟安得烈",
+   "ref": "太 10:2",
+   "verses": "1-42",
+   "registered": true,
+   "label": "安得烈"
+  },
+  {
+   "id": "james_zebedee",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "left",
+   "at": [
+    -2.2,
+    -0.3
+   ],
+   "action": "西庇太的儿子雅各",
+   "ref": "太 10:2",
+   "verses": "1-42",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "john",
+   "asset": "person.john.apostle",
+   "anchor": "back-left",
+   "at": [
+    -2.8,
+    -0.7
+   ],
+   "action": "雅各的兄弟约翰",
+   "ref": "太 10:2",
+   "verses": "1-42",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "philip",
+   "asset": "person.philip.apostle",
+   "anchor": "front-right",
+   "at": [
+    0.8,
+    -0.2
+   ],
+   "action": "使徒腓力",
+   "ref": "太 10:3",
+   "verses": "1-42",
+   "registered": true,
+   "label": "腓力"
+  },
+  {
+   "id": "thomas",
+   "asset": "person.thomas.apostle",
+   "anchor": "right",
+   "at": [
+    1.5,
+    0.0
+   ],
+   "action": "使徒多马",
+   "ref": "太 10:3",
+   "verses": "1-42",
+   "registered": true,
+   "label": "多马"
+  },
+  {
+   "id": "matthew",
+   "asset": "person.matthew.apostle",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -0.3
+   ],
+   "action": "税吏马太",
+   "ref": "太 10:3",
+   "verses": "1-42",
+   "registered": true,
+   "label": "马太"
+  },
+  {
+   "id": "judas_iscariot",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "far",
+   "at": [
+    2.8,
+    -0.7
+   ],
+   "action": "加略人犹大",
+   "ref": "太 10:4",
+   "verses": "1-42",
+   "registered": true,
+   "label": "犹大"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "设立并赐权柄给十二使徒",
+   "focus": [
+    "jesus",
+    "twelve_apostles",
+    "peter",
+    "andrew",
+    "james_zebedee",
+    "john",
+    "philip",
+    "thomas",
+    "matthew",
+    "judas_iscariot"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-42",
+   "title": "差遣十二使徒传道的训词",
+   "focus": [
+    "jesus",
+    "twelve_apostles",
+    "peter",
+    "matthew"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "cityId": "capernaum",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_capernaum_openbible_geo",
+      "title": "OpenBible.info 迦百农圣经地理与加利利海裂谷玄武岩锚点",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY) + Franciscan Custody",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256": "9f0fbd8dc3c4cb43a266cbc10069a53375288a15b2c90575ac76695ddbf28f70"
+    },
+    {
+      "id": "src_capernaum_primary_texts",
+      "title": "迦百农一手原典史料摘要（四福音书 / 约瑟夫斯《犹太战史》 / 圣地朝圣记）",
+      "authority": "圣经和合本 + Flavius Josephus BJ 3.10.8 + Itinerarium Egeriae",
+      "referenceUrls": [
+        "https://www.custodia.org/en/sanctuaries/capernaum"
+      ],
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256": "795155f889a92f1c51c3eac43920c9ac31aa764dfbfce1084b9ec0d57c3ba42c"
+    },
+    {
+      "id": "src_capernaum_arch_benchmarks",
+      "title": "迦百农考古地层与复原基准（Corbo & Loffreda / 1986 基诺萨尔古渔船）",
+      "authority": "Franciscan Archaeological Institute + Yigal Allon Museum",
+      "referenceUrls": [
+        "https://www.custodia.org/en/sanctuaries/capernaum"
+      ],
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256": "3c3437449be9482c3b15623a2667e59dc26e102a73e3c30a3e16f32a0f153f38"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "呼召同蒙天召者思想使者大祭司耶稣；摩西为仆人在神全家尽忠，基督为儿子治理神的家，人将盼望坚持到底便是他的家。引圣灵之言警示勿像出埃及祖宗在旷野试探神四十年、因不信倒毙不得进安息，劝众天天彼此相劝免被罪迷惑心里刚硬。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 3:1",
+      "verses": "1-19",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "思想耶稣比摩西更配荣耀",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-19",
+      "title": "鉴戒旷野硬心不信失安息",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

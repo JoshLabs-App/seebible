@@ -1,0 +1,133 @@
+{
+ "book": "1sam",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "夜间神的灯在耶和华殿内约柜那里还未熄灭，童子撒母耳睡卧时，耶和华三次呼唤他，他都跑到以利那里。以利明白是神呼唤，便教他回应；神向撒母耳宣告必应验降罚以利家的话。天亮后撒母耳开了殿门据实转告以利；撒母耳长大，从但到别是巴都知道神立他为先知。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "示罗 · 耶和华殿内",
+  "ref": "撒上 3:3"
+ },
+ "time": {
+  "zh": "夜间神的灯未熄至次日天亮",
+  "ref": "撒上 3:3",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "shiloh_tabernacle",
+   "asset": "building.shiloh_tabernacle_court",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "示罗耶和华的殿与早晨所开的殿门",
+   "ref": "撒上 3:15",
+   "verses": "1-21",
+   "registered": true
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    0,
+    -1
+   ],
+   "action": "神耶和华殿内的约柜",
+   "ref": "撒上 3:3",
+   "verses": "1-21",
+   "registered": true
+  },
+  {
+   "id": "lampstand",
+   "asset": "prop.lampstand_gold",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.9
+   ],
+   "action": "殿内约柜那里尚未熄灭的神的灯",
+   "ref": "撒上 3:3",
+   "verses": "1-14",
+   "registered": true
+  },
+  {
+   "id": "samuel",
+   "asset": "person.samuel.child",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "听见呼唤三次跑向以利，后回应敬听并天亮开殿门转告默示",
+   "ref": "撒上 3:4",
+   "verses": "1-21",
+   "registered": true,
+   "label": "撒母耳",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      0.5,
+      0.2
+     ]
+    },
+    {
+     "from": 9,
+     "at": [
+      -0.9,
+      0.2
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      -0.2,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eli",
+   "asset": "person.eli",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.2
+   ],
+   "action": "眼目昏花睡卧在自己的地方，教导撒母耳回应并追问默示",
+   "ref": "撒上 3:2",
+   "verses": "2-18",
+   "registered": true,
+   "label": "以利"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "夜间未熄灯 · 神三呼撒母耳",
+   "focus": [
+    "shiloh_tabernacle",
+    "ark",
+    "lampstand",
+    "samuel",
+    "eli"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-21",
+   "title": "天亮开殿门 · 据实转告立为先知",
+   "focus": [
+    "shiloh_tabernacle",
+    "ark",
+    "samuel",
+    "eli"
+   ]
+  }
+ ]
+}

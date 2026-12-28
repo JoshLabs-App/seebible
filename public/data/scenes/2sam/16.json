@@ -1,0 +1,256 @@
+{
+ "book": "2sam",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "大卫刚过橄榄山顶，洗巴拉着两匹驴驮面饼、葡萄饼、果饼和酒前来迎接，并谗毁米非波设。至巴户琳，扫罗族示每在山坡随行咒骂、扔石头扬土，大卫拦阻亚比筛杀他。押沙龙与亚希多弗进入耶路撒冷，户筛假意归顺，亚希多弗献计在宫殿平顶支搭帐棚。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "橄榄山 · 巴户琳 · 耶路撒冷",
+  "ref": "撒下 16:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 16:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.2
+   ],
+   "action": "刚过橄榄山顶见洗巴，至巴户琳遭示每咒骂仍拦阻亚比筛杀他",
+   "ref": "撒下 16:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      0.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ziba",
+   "asset": "person.ziba.servant",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.4
+   ],
+   "action": "牵驴驮粮酒迎接大卫并谗毁主人米非波设",
+   "ref": "撒下 16:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "洗巴"
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "count": 2,
+   "at": [
+    0.6,
+    0.7
+   ],
+   "action": "洗巴拉来备好的两匹驴，供王家眷骑行",
+   "ref": "撒下 16:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "bread_provisions",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.9
+   ],
+   "action": "洗巴献上的二百面饼、一百葡萄饼与果饼",
+   "ref": "撒下 16:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "wine_skin",
+   "asset": "prop.skin_bottle",
+   "anchor": "center",
+   "at": [
+    0,
+    1.1
+   ],
+   "action": "给在旷野疲乏人喝的一皮袋酒",
+   "ref": "撒下 16:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.6
+   ],
+   "action": "随侍大卫左右，请杀示每却被大卫拦阻",
+   "ref": "撒下 16:9",
+   "verses": "9-14",
+   "registered": true,
+   "label": "亚比筛"
+  },
+  {
+   "id": "shimei",
+   "asset": "person.shimei.benjamin",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.7
+   ],
+   "action": "在巴户琳对面山坡一面行走一面咒骂，扔石头扬土",
+   "ref": "撒下 16:5",
+   "verses": "5-13",
+   "registered": true,
+   "label": "示每"
+  },
+  {
+   "id": "shimei_stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.7,
+    -0.2
+   ],
+   "action": "示每从山坡向大卫王和臣仆投掷的石头",
+   "ref": "撒下 16:6",
+   "verses": "6-13",
+   "registered": true
+  },
+  {
+   "id": "david_followers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    1.1
+   ],
+   "action": "在王左右随行、疲乏至歇息处的众民和勇士",
+   "ref": "撒下 16:6",
+   "verses": "6-14",
+   "registered": true,
+   "label": "随行勇士"
+  },
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -1.9
+   ],
+   "action": "耶路撒冷王宫平顶",
+   "ref": "撒下 16:22",
+   "verses": "15-23",
+   "registered": true
+  },
+  {
+   "id": "roof_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -1.8
+   ],
+   "action": "人在宫殿平顶上为押沙龙支搭的帐棚",
+   "ref": "撒下 16:22",
+   "verses": "22",
+   "registered": true
+  },
+  {
+   "id": "absalom",
+   "asset": "person.absalom.prince",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.4
+   ],
+   "action": "进入耶路撒冷接纳户筛并听从亚希多弗献计",
+   "ref": "撒下 16:15",
+   "verses": "15-23",
+   "registered": true,
+   "label": "押沙龙"
+  },
+  {
+   "id": "ahithophel",
+   "asset": "person.ahithophel.elder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.5
+   ],
+   "action": "随押沙龙入京并为其出主意",
+   "ref": "撒下 16:21",
+   "verses": "15-23",
+   "registered": true,
+   "label": "亚希多弗"
+  },
+  {
+   "id": "hushai",
+   "asset": "person.hushai.adviser",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.3
+   ],
+   "action": "来见押沙龙高呼愿王万岁，留在京中伺机破计",
+   "ref": "撒下 16:16",
+   "verses": "16-19",
+   "registered": true,
+   "label": "户筛"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "洗巴牵驴献粮谗毁米非波设",
+   "focus": [
+    "david",
+    "ziba",
+    "donkeys",
+    "bread_provisions",
+    "wine_skin"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-14",
+   "title": "示每在巴户琳投石咒骂大卫",
+   "focus": [
+    "david",
+    "abishai",
+    "shimei",
+    "shimei_stones",
+    "david_followers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-23",
+   "title": "押沙龙入耶路撒冷听亚希多弗谋",
+   "focus": [
+    "palace",
+    "roof_tent",
+    "absalom",
+    "ahithophel",
+    "hushai"
+   ]
+  }
+ ]
+}

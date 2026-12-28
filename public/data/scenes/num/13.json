@@ -1,0 +1,209 @@
+{
+ "book": "num",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "摩西遵命从巴兰旷野每支派打发一位族长共十二人窥探迦南，其中包括约书亚与迦勒。四十日后众人从以实各谷砍下大挂葡萄、石榴与无花果抬回加低斯，向摩西、亚伦和全会众回报；十探子报恶信，惟迦勒安抚百姓坚信足能得胜。",
+ "place": {
+  "id": "ex_kadesh",
+  "zh": "巴兰旷野 · 加低斯",
+  "ref": "民 13:26"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 13:26",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-33",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    -1.5
+   ],
+   "action": "巴兰与加低斯营地",
+   "ref": "民 13:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-33",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1,
+    -0.2
+   ],
+   "action": "打发十二探子并听取回报",
+   "ref": "民 13:3",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "26-33",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.2,
+    -0.2
+   ],
+   "action": "同摩西与全会众听探子回报",
+   "ref": "民 13:26",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-33",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    1.4,
+    0.6
+   ],
+   "action": "摩西改名约书亚，受派窥探迦南归来",
+   "ref": "民 13:16",
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      3.2,
+      -1.4
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      1.1,
+      0.7
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-33",
+   "id": "caleb",
+   "asset": "person.caleb.elder",
+   "at": [
+    2.2,
+    0.7
+   ],
+   "action": "犹大支派迦勒安抚百姓坚信足能得胜",
+   "ref": "民 13:6",
+   "label": "迦勒",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      3.8,
+      -1.2
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      1.8,
+      0.7
+     ]
+    },
+    {
+     "from": 30,
+     "at": [
+      0.3,
+      0.9
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-33",
+   "id": "other_spies",
+   "asset": "person.soldier.israelite",
+   "at": [
+    3,
+    0.9
+   ],
+   "action": "其余探子抬回美地果子并报恶信",
+   "ref": "民 13:32",
+   "label": "探子",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "23-33",
+   "id": "grape_cluster",
+   "asset": "flora.grape_cluster",
+   "at": [
+    2.2,
+    1.4
+   ],
+   "action": "以实各谷砍下两人扛抬的大挂葡萄",
+   "ref": "民 13:23",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "23-33",
+   "id": "pomegranate",
+   "asset": "flora.pomegranate",
+   "at": [
+    1.4,
+    1.5
+   ],
+   "action": "迦南地摘回的石榴与无花果",
+   "ref": "民 13:23",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "26-33",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    -0.8,
+    2
+   ],
+   "action": "以色列全会众听探子回报",
+   "ref": "民 13:26",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-25",
+   "title": "打发十二探子窥探迦南",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "joshua",
+    "caleb",
+    "grape_cluster",
+    "pomegranate"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "26-33",
+   "title": "回加低斯呈果子与迦勒安民",
+   "focus": [
+    "moses",
+    "aaron",
+    "caleb",
+    "joshua",
+    "other_spies",
+    "grape_cluster",
+    "congregation"
+   ]
+  }
+ ]
+}

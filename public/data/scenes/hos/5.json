@@ -1,0 +1,65 @@
+{
+ "book": "hos",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "呼召众祭司、以色列家与王家听审判，指斥他们在米斯巴与他泊山如网罗；以法莲与以色列因骄傲淫心跌倒，牵牛羊寻神却寻不见。；呼召基比亚拉玛伯亚文吹角告警，责以法莲与犹大求救亚述耶雷布王却不得医治；神必如狮子撕裂而去，等他们急难时切切寻求神面。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 5:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 5:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 5:1",
+   "verses": "1-15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "责祭司王家骄傲寻神不见",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-15",
+   "title": "吹角告警求亚述反被撕裂",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

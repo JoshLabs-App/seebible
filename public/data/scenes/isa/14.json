@@ -1,0 +1,74 @@
+{
+ "book": "isa",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "宣告主必怜恤雅各使其归回安息，并题诗歌嘲讽强暴的巴比伦王：曾想升天高过众星，终坠入阴间最深处、尸被抛弃，巴比伦必被扫净。；万军之耶和华起誓，必在自己地上打折亚述人、在自己山上践踏他，使重担离开以色列人肩头；既向全地定意，无人能废弃或转回。；亚哈斯王崩年传默示戒非利士勿因杖折而喜，因毒蛇根必生飞龙、饥荒刀兵从北而来；当回答使者说耶和华建立了锡安供困苦人投奔。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（论巴比伦王）",
+  "ref": "赛 14:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 14:1",
+   "verses": "1-32",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 14:1",
+   "verses": "1-32",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-23",
+   "title": "雅各归回与嘲讽巴比伦王坠阴间",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "24-27",
+   "title": "起誓必在神地上打折亚述人",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "28-32",
+   "title": "亚哈斯崩年论非利士与建锡安",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "book": "ps",
+  "chapter": 98,
+  "status": "reviewed",
+  "description": "诗人呼召全地向耶和华唱新歌，赞美他用右手和圣臂在列邦前发明救恩显出公义；呼吁用琴、诗歌、号和角声在大君王耶和华面前欢呼，愿沧海澎湃、大水拍手、诸山一同欢呼迎他按公义审判遍地。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 98:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 98:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 98:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "会众诗班"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 98:5",
+      "verses": "5-9",
+      "registered": true
+    },
+    {
+      "id": "shofar",
+      "asset": "prop.shofar",
+      "anchor": "front-right",
+      "at": [
+        1.5,
+        0.5
+      ],
+      "action": "经文提及吹角赞美或节期角声",
+      "ref": "诗 98:6",
+      "verses": "6-9",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "列邦前显公义大水山岭同欢呼",
+      "focus": [
+        "psalmist",
+        "harp",
+        "shofar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "耶和华对摩西晓谕以色列全会众：你们要圣洁，因为耶和华你们的神是圣洁的；重申孝敬父母、守安息日、周济穷人、公道待人、不可报仇并要爱人如己。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山营地",
+  "ref": "利 19:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 19:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 19:21",
+   "verses": "1-37",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 19:1",
+   "verses": "1-37",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.5
+   ],
+   "action": "西奈旷野以色列会众营地",
+   "ref": "利 19:2",
+   "verses": "1-37",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-37",
+   "title": "你们要圣洁与爱人如己",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "camp_tent"
+   ]
+  }
+ ]
+}

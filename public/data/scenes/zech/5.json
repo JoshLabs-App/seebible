@@ -1,0 +1,65 @@
+{
+ "book": "zech",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "撒迦利亚见长二十肘宽十肘的飞行书卷，知其为发出行遍全地的咒诅，必进入偷窃与起假誓者之家，连房屋带木石都毁灭。；撒迦利亚见量器中坐着代表罪恶的妇人被圆铅封口，又见两个翅膀如鹳鸟的妇人将量器抬起，要飞往示拿地盖屋安置。（夜间异象章，按规则不将异象景物画成实物，保持先知领受默示的安静背景。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 5:1"
+ },
+ "time": {
+  "zh": "大利乌王二年夜间异象",
+  "ref": "亚 5:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 5:1",
+   "verses": "1-11",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 5:1",
+   "verses": "1-11",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "飞行书卷异象咒诅偷窃起假誓",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-11",
+   "title": "量器妇人被抬往示拿地安置",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "book": "hos",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "责以色列果实繁多却越发增添祭坛柱像，撒玛利亚民必因伯亚文牛犊被掳献亚述而悲哀；祭坛必生荆棘蒺藜，撒玛利亚王必灭没如水面沫子。；责以色列从基比亚以来犯罪，劝民栽种公义、开垦荒地寻求耶和华；因他们耕种奸恶倚赖勇士，保障必被拆毁，到了黎明以色列王必灭绝。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "撒玛利亚",
+  "ref": "何 10:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 10:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 10:1",
+   "verses": "1-15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "增祭坛必毁伯亚文牛犊悲",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-15",
+   "title": "劝开垦荒地免遭拆毁灭绝",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

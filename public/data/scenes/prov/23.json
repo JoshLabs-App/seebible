@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 23,
+  "status": "reviewed",
+  "description": "劝戒与官长坐席不可贪恋美食、莫定睛于如鹰长翅飞去的虚无钱财；嘱咐不可侵入孤儿田地、要用杖管教孩童且买真理不可卖，并细述贪恋杯中红酒终致被咬如毒蛇、昏醉不醒之祸。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 23:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 23:1",
+      "verses": "1-35",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-35",
+      "title": "戒贪财贪酒并听从父亲劝戒",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

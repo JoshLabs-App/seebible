@@ -1,0 +1,65 @@
+{
+  "book": "1cor",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "赞许坚守所传教训，阐明基督是各人的头、男人是女人的头，教导男女聚会祷告讲道蒙头之礼与权柄记号，并指明在主里女不离男、男不离女。责备聚会吃主晚餐分门结党、各自先吃致有人饥饿有人醉酒；重述主被卖一夜祝谢擘饼立新约杯之教训，嘱咐先省察分辨主身体并聚会彼此等待。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林前 11:1",
+      "verses": "1-34",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 11:1",
+      "verses": "1-34",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "聚会蒙头权柄与男女秩序",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "17-34",
+      "title": "责圣餐自私并重述主晚餐",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+ "book": "judg",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "割麦子时参孙带着山羊羔探妻被岳父阻拦，得知妻被另嫁后捉三百只狐狸成对绑火把烧尽非利士禾稼与橄榄园；非利士人烧死妇人与岳父，参孙大杀敌军后住以坦磐穴内。三千犹大人下以坦磐用新绳捆绑参孙交到利希，他臂上绑绳如火烧麻脱落，顺手拾未干驴腮骨击杀千人；口渴求告神使利希洼处裂开涌泉，参孙作士师二十年。",
+ "place": {
+  "id": "ke_gath",
+  "zh": "亭拿 · 以坦磐 · 利希",
+  "ref": "士 15:14"
+ },
+ "time": {
+  "zh": "割麦子的时候（未明示时刻）",
+  "ref": "士 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "samson_1",
+   "asset": "person.samson.prime",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "携山羊羔探妻被阻，放三百火把狐狸烧禾稼橄榄园后居以坦磐穴",
+   "ref": "士 15:4",
+   "verses": "1-8",
+   "registered": true,
+   "label": "参孙",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "from": 8,
+     "at": [
+      -2.8,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "father_in_law",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.4
+   ],
+   "action": "不容参孙进内室见妻，称已将她给了陪伴",
+   "ref": "士 15:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "亭拿岳父"
+  },
+  {
+   "id": "goat",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.8
+   ],
+   "count": 1,
+   "action": "割麦子时参孙带着看妻的一只山羊羔",
+   "ref": "士 15:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.4
+   ],
+   "action": "亭拿岳父家的房屋内室",
+   "ref": "士 15:1",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "foxes",
+   "asset": "fauna.fox",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "count": 6,
+   "spread": 0.7,
+   "action": "尾绑火把烧毁非利士禾稼橄榄园的狐狸（注：经文作三百只，以六只示意）",
+   "ref": "士 15:4",
+   "verses": "4-5",
+   "registered": true
+  },
+  {
+   "id": "torches",
+   "asset": "prop.torch_fire",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0
+   ],
+   "count": 3,
+   "spread": 0.7,
+   "action": "捆在两条狐狸尾巴中间点着的火把",
+   "ref": "士 15:4",
+   "verses": "4-5",
+   "registered": true
+  },
+  {
+   "id": "wheat",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.6
+   ],
+   "action": "堆集的禾捆与未割的禾稼",
+   "ref": "士 15:5",
+   "verses": "1-5",
+   "registered": true
+  },
+  {
+   "id": "olive",
+   "asset": "flora.olive_leaf",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -1.4
+   ],
+   "action": "非利士人的橄榄园",
+   "ref": "士 15:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "etam_rock",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -3,
+    -1.8
+   ],
+   "action": "参孙大杀非利士人后居住的以坦磐穴",
+   "ref": "士 15:8",
+   "verses": "8-13",
+   "registered": true
+  },
+  {
+   "id": "samson_2",
+   "asset": "person.samson.prime",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "被三千犹大人捆绑带到利希，挣断新绳拾未干驴腮骨杀千人并饮涌泉",
+   "ref": "士 15:15",
+   "verses": "9-20",
+   "registered": true,
+   "label": "参孙",
+   "enterFrom": "samson_1",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      0,
+      0.1
+     ]
+    },
+    {
+     "from": 19,
+     "at": [
+      1.4,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "judah_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.5
+   ],
+   "action": "下到以坦磐穴用两条新绳捆绑参孙的三千犹大人（以一人代表）",
+   "ref": "士 15:11",
+   "verses": "10-13",
+   "registered": true,
+   "label": "犹大人"
+  },
+  {
+   "id": "philistines",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.1
+   ],
+   "action": "安营在犹大、布散在利希的非利士人",
+   "ref": "士 15:9",
+   "verses": "9-16",
+   "registered": true,
+   "label": "非利士军"
+  },
+  {
+   "id": "jawbone",
+   "asset": "prop.donkey_jawbone",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.6
+   ],
+   "action": "参孙伸手拾起击杀一千人的未干驴腮骨",
+   "ref": "士 15:15",
+   "verses": "15-17",
+   "registered": true
+  },
+  {
+   "id": "lehi_spring",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.2
+   ],
+   "action": "神使利希洼处裂开涌水的隐哈歌利泉（暂以磐石示意，待补专用岩裂涌泉）",
+   "ref": "士 15:19",
+   "verses": "19",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "放三百狐狸烧非利士禾稼橄榄园",
+   "focus": [
+    "samson_1",
+    "father_in_law",
+    "goat",
+    "house",
+    "foxes",
+    "torches",
+    "wheat",
+    "olive",
+    "etam_rock"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-20",
+   "title": "利希挣脱绑绳 · 驴腮骨杀敌与涌泉",
+   "focus": [
+    "samson_2",
+    "judah_men",
+    "philistines",
+    "jawbone",
+    "lehi_spring"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "大卫调用第八祈祷，哀叹虔诚人断绝、世人嘴唇油滑心口不一且以舌头夸胜；耶和华宣告因困苦人的冤屈与贫穷人的叹息必起来把他们安置在稳妥之地，耶和华的言语纯净，如同银子在泥炉中炼过七次，必永远保护脱离这世代。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 12:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 12:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "言语纯净如银炼七次",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

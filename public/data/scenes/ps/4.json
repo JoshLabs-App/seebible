@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "大卫以丝弦乐器作诗，求显他为义的神在困苦中垂听祷告；劝诫上流人莫再喜爱虚妄，在床上心里思想肃静，当献公义之祭并倚靠耶和华；愿神仰脸光照，使他心里快乐胜过丰收五谷新酒之人，得以安然躺下睡觉。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 4:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 4:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 4:1",
+      "verses": "1-8",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "困苦中求应允与安然躺卧",
+      "focus": [
+        "david",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

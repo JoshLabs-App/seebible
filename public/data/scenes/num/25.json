@@ -1,0 +1,190 @@
+{
+ "book": "num",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "以色列人在什亭与摩押女子行淫拜巴力毗珥致瘟疫发作。摩西和全会众在会幕门前哭泣时，西缅族首领心利当众带米甸女子哥斯比进帐棚；亚伦孙子非尼哈拿枪跟随进去刺透二人，瘟疫立即止息，神赐非尼哈平安之约与永远祭司职任。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "什亭 · 摩押平原",
+  "ref": "民 25:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 25:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-18",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    -2,
+    -2.2
+   ],
+   "action": "摩西与全会众在门前哭泣的会幕",
+   "ref": "民 25:6",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-15",
+   "id": "tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    2.8,
+    -0.8
+   ],
+   "action": "心利带哥斯比进入的亭子帐棚",
+   "ref": "民 25:8",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-18",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "在会幕门前哭泣并领受耶和华晓谕",
+   "ref": "民 25:5",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-15",
+   "id": "phinehas",
+   "asset": "person.phinehas.prime",
+   "at": [
+    -0.2,
+    0.3
+   ],
+   "action": "从会中起来拿枪跟随进入帐棚止息瘟疫",
+   "ref": "民 25:7",
+   "label": "非尼哈",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      2,
+      -0.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-8",
+   "id": "spear",
+   "asset": "prop.spear",
+   "at": [
+    1.3,
+    0
+   ],
+   "action": "非尼哈手中所拿的枪",
+   "ref": "民 25:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-8",
+   "id": "zimri",
+   "asset": "person.nations.placeholder",
+   "at": [
+    1.2,
+    0.7
+   ],
+   "action": "西缅族心利带米甸女子进帐棚（缺专属像，暂用通用像）",
+   "ref": "民 25:6",
+   "label": "心利",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      2.5,
+      -0.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-8",
+   "id": "cozbi",
+   "asset": "person.abram_wife",
+   "at": [
+    1.9,
+    0.8
+   ],
+   "action": "米甸首领之女哥斯比（缺专属像，暂用古近东女像）",
+   "ref": "民 25:6",
+   "label": "哥斯比",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      3,
+      -0.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-18",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    -1.6,
+    1.9
+   ],
+   "action": "全会众在会幕门前哭泣",
+   "ref": "民 25:6",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "什亭拜巴力毗珥引发神怒",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "congregation"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-9",
+   "title": "非尼哈拿枪刺人止息瘟疫",
+   "focus": [
+    "tabernacle",
+    "tent",
+    "phinehas",
+    "spear",
+    "zimri",
+    "cozbi",
+    "moses"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "10-18",
+   "title": "神赐非尼哈平安之约",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "phinehas"
+   ]
+  }
+ ]
+}

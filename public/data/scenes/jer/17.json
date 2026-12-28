@@ -1,0 +1,65 @@
+{
+ "book": "jer",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "指犹大罪已用铁笔金刚钻刻在心版坛角，宣称倚靠人血肉膀臂者如沙漠杜松、倚靠耶和华者如水旁青翠树结果不止；叹人心比万物诡诈，耶利米求神医治拯救。；神命耶利米站在平民门口与耶路撒冷各门口向君王百姓宣告：若谨守圣安息日不担担入城则大卫宝座永存，否则必在各门点火烧毁耶路撒冷宫殿不能熄灭。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（承上）",
+  "ref": "耶 17:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 17:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 17:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 17:1",
+   "verses": "1-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-18",
+   "title": "铁笔铭罪与倚靠神如树栽于水旁",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "19-27",
+   "title": "站各城门口警守安息日勿担担",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

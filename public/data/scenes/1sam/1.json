@@ -1,0 +1,295 @@
+{
+ "book": "1sam",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "以法莲山地拉玛琐非人以利加拿有两个妻哈拿和毗尼拿，每年全家上示罗敬拜献祭。哈拿因不生育备受毗尼拿激动，在示罗耶和华殿门框旁痛哭默祷许愿，祭司以利由误会转为祝福。回拉玛后哈拿怀孕生子起名撒母耳，断奶后带三只公牛、细面与皮袋酒上示罗献祭，将幼小的撒母耳终身归与耶和华。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "示罗 · 耶和华殿",
+  "ref": "撒上 1:3"
+ },
+ "time": {
+  "zh": "每年献祭之日与次日清早",
+  "ref": "撒上 1:19",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "shiloh_tabernacle",
+   "asset": "building.shiloh_tabernacle_court",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "示罗耶和华的殿与门框（会幕院）",
+   "ref": "撒上 1:9",
+   "verses": "3-28",
+   "registered": true
+  },
+  {
+   "id": "elkanah",
+   "asset": "person.elkanah",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.2
+   ],
+   "action": "从拉玛上示罗献祭，分双分祭肉安慰哈拿，后回拉玛",
+   "ref": "撒上 1:3",
+   "verses": "1-23",
+   "registered": true,
+   "label": "以利加拿",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -1.4,
+      0
+     ]
+    },
+    {
+     "from": 19,
+     "at": [
+      -2.6,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hannah_pray",
+   "asset": "person.hannah",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.5
+   ],
+   "action": "在示罗殿门框旁痛哭默祷，许愿得子必终身归与神",
+   "ref": "撒上 1:10",
+   "verses": "2-18",
+   "registered": true,
+   "label": "哈拿",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -0.8,
+      0.3
+     ]
+    },
+    {
+     "from": 9,
+     "at": [
+      -0.2,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peninnah",
+   "asset": "person.peninnah",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    0.6
+   ],
+   "action": "有儿女却屡次激动哈拿",
+   "ref": "撒上 1:6",
+   "verses": "2-8",
+   "registered": true,
+   "label": "毗尼拿",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -2,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peninnah_child",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    -3.8,
+    0.9
+   ],
+   "action": "毗尼拿所生的儿女同上示罗领受祭肉",
+   "ref": "撒上 1:4",
+   "verses": "2-4",
+   "registered": true,
+   "label": "毗尼拿子",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -2.4,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eli_sit",
+   "asset": "person.eli",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -0.9
+   ],
+   "action": "坐在殿门框旁自己的位上定睛看哈拿默祷，后为她祝福",
+   "ref": "撒上 1:9",
+   "verses": "9-18",
+   "registered": true,
+   "label": "以利"
+  },
+  {
+   "id": "hannah_dedicate",
+   "asset": "person.hannah",
+   "anchor": "center",
+   "at": [
+    -2,
+    0.6
+   ],
+   "action": "在拉玛生子乳养至断奶，带孩子上示罗归与耶和华",
+   "ref": "撒上 1:24",
+   "verses": "19-28",
+   "registered": true,
+   "label": "哈拿",
+   "enterFrom": "hannah_pray",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      -0.6,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samuel_infant",
+   "asset": "person.samuel.child",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.4
+   ],
+   "action": "刚断奶还小的撒母耳，被母亲领到以利面前终身归神",
+   "ref": "撒上 1:24",
+   "verses": "24-28",
+   "registered": true,
+   "label": "撒母耳",
+   "scale": 0.72
+  },
+  {
+   "id": "eli_receive",
+   "asset": "person.eli",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.8
+   ],
+   "action": "在示罗殿中接待哈拿并领受所归与神的撒母耳",
+   "ref": "撒上 1:25",
+   "verses": "24-28",
+   "registered": true,
+   "label": "以利",
+   "enterFrom": "eli_sit"
+  },
+  {
+   "id": "bulls",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "count": 3,
+   "spread": 0.6,
+   "at": [
+    1.9,
+    0.4
+   ],
+   "action": "哈拿带上示罗献祭的三只公牛",
+   "ref": "撒上 1:24",
+   "verses": "24-25",
+   "registered": true
+  },
+  {
+   "id": "flour_sack",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.8
+   ],
+   "action": "带来献祭的一伊法细面",
+   "ref": "撒上 1:24",
+   "verses": "24-25",
+   "registered": true
+  },
+  {
+   "id": "wine_skin",
+   "asset": "prop.skin_bottle",
+   "anchor": "center",
+   "at": [
+    1.6,
+    1
+   ],
+   "action": "带来献祭的一皮袋酒",
+   "ref": "撒上 1:24",
+   "verses": "24-25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "拉玛出发 · 每年上示罗",
+   "focus": [
+    "shiloh_tabernacle",
+    "elkanah",
+    "hannah_pray",
+    "peninnah",
+    "peninnah_child"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-18",
+   "title": "殿门框旁 · 哈拿痛哭默祷",
+   "focus": [
+    "shiloh_tabernacle",
+    "hannah_pray",
+    "eli_sit",
+    "elkanah",
+    "peninnah"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-23",
+   "title": "回拉玛家 · 生子乳养撒母耳",
+   "focus": [
+    "elkanah",
+    "hannah_dedicate"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "24-28",
+   "title": "断奶归神 · 带牛面酒上示罗",
+   "focus": [
+    "shiloh_tabernacle",
+    "hannah_dedicate",
+    "samuel_infant",
+    "eli_receive",
+    "bulls",
+    "flour_sack",
+    "wine_skin"
+   ]
+  }
+ ]
+}

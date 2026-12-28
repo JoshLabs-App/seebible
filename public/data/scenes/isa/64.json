@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 64,
+ "status": "reviewed",
+ "description": "祷求主裂天而降使山震动水沸，承认己如不洁之人、义如污衣、罪如风吹枯叶；仰望耶和华仍是父与窑匠、民为泥土，痛陈圣邑圣殿被火焚烧求勿静默。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 64:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 64:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 64:1",
+   "verses": "1-12",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "愿主裂天降临认主为窑匠",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

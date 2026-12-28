@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 116,
+  "status": "reviewed",
+  "description": "诗人感恩耶和华垂听恳求，救他脱离死亡绳索、阴间痛苦与眼泪跌倒，使他行活人之路；自问拿何报答厚恩，立志举起救恩的杯称扬主名，以感谢为祭在耶路撒冷耶和华殿的院内众民面前还愿。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 116:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 116:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 116:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "死亡绳索脱险后在殿院还愿",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

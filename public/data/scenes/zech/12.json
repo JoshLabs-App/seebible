@@ -1,0 +1,65 @@
+{
+ "book": "zech",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "论以色列默示：神必使被围耶路撒冷向万民成为昏醉之杯与重石头，犹大族长如火盆火把烧灭四围列国，神保护居民并定意灭绝来攻各国。；神必将施恩叫人恳求的灵浇灌大卫家和耶路撒冷居民，他们必仰望所扎的并大大悲哀如丧独生子，大卫、拿单、利未、示每等各家男女各处悲哀。（非叙事复兴与末世神谕章，安静宣讲背景，不将比喻与预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 12:1"
+ },
+ "time": {
+  "zh": "大利乌王年间",
+  "ref": "亚 12:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 12:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 12:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "圣城如昏醉杯与重石头灭来犯敌",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-14",
+   "title": "浇灌恳求之灵合城各族各自悲哀",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

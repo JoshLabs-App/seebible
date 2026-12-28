@@ -1,0 +1,171 @@
+{
+  "book": "gen",
+  "chapter": 16,
+  "status": "reviewed",
+  "description": "亚伯兰的妻子撒莱不生育，将使女埃及人夏甲给丈夫为妾；夏甲怀孕后小看主母，撒莱苦待她，她就逃走了。耶和华的使者在旷野书珥路上的水泉旁遇见她，对她说话，她回应并称那井为庇耳拉海莱。后来夏甲生了儿子，亚伯兰给他起名叫以实玛利，那时亚伯兰年八十六岁。",
+  "place": {
+    "id": "gen_hebron",
+    "zh": "希伯仑（承上文） · 书珥路上的水泉",
+    "ref": "创 16:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 16:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-6",
+      "id": "abram_1",
+      "asset": "person.abram.prime",
+      "at": [
+        0.2,
+        0.5
+      ],
+      "action": "听从撒莱的话，与使女夏甲同房；夏甲怀孕后说使女在撒莱手下，可以随意待她",
+      "ref": "创 16:2",
+      "label": "亚伯兰",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-6",
+      "id": "sarai_1",
+      "asset": "person.sarah_prime_haran",
+      "at": [
+        -1.6,
+        0.6
+      ],
+      "action": "不生育，将使女埃及人夏甲给丈夫为妾；见夏甲小看她，就苦待她",
+      "ref": "创 16:1",
+      "label": "撒莱",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-6",
+      "id": "hagar_1",
+      "asset": "person.hagar.young",
+      "at": [
+        1.8,
+        0.8
+      ],
+      "action": "撒莱的使女，埃及人；怀了孕就小看主母，被苦待后逃走",
+      "ref": "创 16:1",
+      "label": "夏甲",
+      "walk": [
+        {
+          "from": 6,
+          "at": [
+            6.4,
+            1.6
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-14",
+      "id": "hagar_2",
+      "asset": "person.hagar.young",
+      "at": [
+        -0.6,
+        0.8
+      ],
+      "action": "在旷野书珥路上的水泉旁，听使者的话，称那对她说话的为看顾人的神",
+      "ref": "创 16:7",
+      "label": "夏甲",
+      "enterFrom": "hagar_1",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-14",
+      "id": "well_2",
+      "asset": "prop.well_stone",
+      "at": [
+        1.6,
+        -0.3
+      ],
+      "action": "书珥路上的水泉，那井名叫庇耳拉海莱，在加低斯和巴列中间",
+      "ref": "创 16:7",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-16",
+      "id": "abram_3",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "给夏甲所生的儿子起名叫以实玛利，那时年八十六岁",
+      "ref": "创 16:15",
+      "label": "亚伯兰",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-16",
+      "id": "hagar_3",
+      "asset": "person.hagar.young",
+      "at": [
+        0.6,
+        0.7
+      ],
+      "action": "给亚伯兰生了一个儿子",
+      "ref": "创 16:15",
+      "label": "夏甲",
+      "enterFrom": "hagar_2",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-16",
+      "id": "ishmael_3",
+      "asset": "person.child.placeholder",
+      "at": [
+        1.6,
+        1.0
+      ],
+      "action": "夏甲所生的儿子，起名叫以实玛利（新生婴孩）",
+      "ref": "创 16:15",
+      "label": "以实玛利",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "夏甲怀孕，撒莱苦待",
+      "focus": [
+        "abram_1",
+        "sarai_1",
+        "hagar_1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-14",
+      "title": "书珥路上的水泉",
+      "focus": [
+        "hagar_2",
+        "well_2"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "15-16",
+      "title": "以实玛利出生",
+      "focus": [
+        "abram_3",
+        "hagar_3",
+        "ishmael_3"
+      ]
+    }
+  ]
+}

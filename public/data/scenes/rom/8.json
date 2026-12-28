@@ -1,0 +1,65 @@
+{
+  "book": "rom",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "宣告在基督耶稣里就不定罪，赐生命圣灵的律释放人脱离罪和死的律；随从圣灵体贴圣灵乃生命平安，圣灵与心同证信徒是神儿女并与基督同作后嗣。论现今苦楚不足比将来荣耀，受造之物叹息等候神众子显出，圣灵照神旨意替软弱者祈求；赞颂万事效力叫爱神者得益，任何受造物不能隔绝基督的爱。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "罗 8:1",
+      "verses": "1-39",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 8:1",
+      "verses": "1-39",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "赐生命圣灵的律释放神的儿女",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "18-39",
+      "title": "受造之物叹息盼望与神爱不隔绝",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

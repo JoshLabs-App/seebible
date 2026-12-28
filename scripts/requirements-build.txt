@@ -1,0 +1,4 @@
+# Cloudflare 构建机上跑门禁要用的 Python 库（check:visual-spec / check:realism / check:asset-style 读贴图像素）。
+# 只由 scripts/ensure-build-python.mjs 在 Cloudflare 构建机（WORKERS_CI / CI）上缺库时安装；本机不会自动装。
+numpy>=2.3.3,<3
+Pillow>=11.3,<14

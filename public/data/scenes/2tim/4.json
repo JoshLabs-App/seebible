@@ -1,0 +1,80 @@
+{
+  "book": "2tim",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "在神与将审判活人死人的基督前嘱咐务要传道、无论得时不得时总要专心忍耐教训；自述现今被浇奠离世时候已到，美好的仗已打过、当跑的路已跑尽、所信的道已守住，公义冠冕存留。催促提摩太赶紧冬天前来罗马，述说底马贪爱世界去帖撒罗尼迦、革勒士往加拉太、提多往挞马太、推基古往以弗所，独有路加在旁；嘱带马可及特罗亚外衣皮卷，防备铜匠亚力山大并述初次申诉唯主站旁。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中",
+    "ref": "提后 1:17"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提后 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "提后 4:1",
+      "verses": "1-22",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.4
+      ],
+      "action": "保罗在罗马监中写下最后的嘱咐与问安",
+      "ref": "提后 4:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "luke",
+      "asset": "person.luke.adult",
+      "anchor": "center",
+      "at": [
+        0.7,
+        -0.5
+      ],
+      "action": "独有路加陪伴在保罗身旁",
+      "ref": "提后 4:11",
+      "verses": "11-22",
+      "registered": true,
+      "label": "路加"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "务要传道与美好的仗打过",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-22",
+      "title": "独有路加在旁嘱赶冬前来",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "luke"
+      ]
+    }
+  ]
+}

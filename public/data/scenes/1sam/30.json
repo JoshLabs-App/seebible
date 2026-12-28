@@ -1,0 +1,364 @@
+{
+ "book": "1sam",
+ "chapter": 30,
+ "status": "reviewed",
+ "description": "第三日大卫众人回到洗革拉，见城已被亚玛力人放火焚烧，妻儿全被掳去，众人痛哭甚至欲拿石头打死大卫。大卫倚靠神心里坚固，叫亚比亚他拿以弗得求问得允追赶。六百人行至比梭溪，二百人疲乏留守，四百人过溪遇被撇弃的埃及少年人，给饼水使他复原引路。大卫从黎明打到次日晚上大破亚玛力人，夺回全部妻儿财物牲畜，定例与留守者平分掠物并分赠犹大各城长老。",
+ "place": {
+  "id": "ke_ziklag",
+  "zh": "洗革拉 · 比梭溪",
+  "ref": "撒上 30:1"
+ },
+ "time": {
+  "zh": "从黎明击杀敌军至次日晚上",
+  "ref": "撒上 30:17",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "ziklag_ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    -3.0
+   ],
+   "action": "被亚玛力人用火焚烧破毁的洗革拉城",
+   "ref": "撒上 30:1",
+   "verses": "1-31",
+   "registered": true
+  },
+  {
+   "id": "david_ziklag",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.4
+   ],
+   "action": "见城被焚痛哭后倚靠神坚固，请亚比亚他拿以弗得求问",
+   "ref": "撒上 30:4",
+   "verses": "1-8",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -2.0,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abiathar",
+   "asset": "person.abiathar.young",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.6
+   ],
+   "action": "祭司亚比亚他将以弗得拿到大卫面前",
+   "ref": "撒上 30:7",
+   "verses": "7-8",
+   "registered": true,
+   "label": "亚比亚他"
+  },
+  {
+   "id": "ephod",
+   "asset": "prop.ephod_breastplate",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    -0.1
+   ],
+   "action": "大卫借以求问耶和华可否追赶的以弗得",
+   "ref": "撒上 30:7",
+   "verses": "7-8",
+   "registered": true
+  },
+  {
+   "id": "david_six_hundred",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -3.8,
+    0.5
+   ],
+   "action": "因妻儿被掳痛哭，后随大卫出发至比梭溪的六百人",
+   "ref": "撒上 30:9",
+   "verses": "1-9",
+   "registered": true,
+   "label": "六百人",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      -0.5,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weary_two_hundred",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    1.3
+   ],
+   "action": "疲乏不能过比梭溪而留在溪边看守器具的二百人",
+   "ref": "撒上 30:10",
+   "verses": "9-25",
+   "registered": true,
+   "label": "二百留守"
+  },
+  {
+   "id": "david_pursuit",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.2
+   ],
+   "action": "过比梭溪救埃及少年引路，破亚玛力全数夺回，返回平分掠物赠礼长老",
+   "ref": "撒上 30:9",
+   "verses": "9-31",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_ziklag",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      1.5,
+      0.2
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      3.5,
+      -0.2
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      -0.9,
+      0.7
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      -2.8,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "four_hundred_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.6
+   ],
+   "action": "随大卫过比梭溪追击亚玛力人并满载凯旋的四百人",
+   "ref": "撒上 30:10",
+   "verses": "10-24",
+   "registered": true,
+   "label": "四百勇士",
+   "enterFrom": "david_six_hundred",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      4.2,
+      0.4
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      -1.4,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "egyptian",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.8
+   ],
+   "action": "被主人撇在田野三日夜未食，得饼水复原后起誓引路的埃及少年",
+   "ref": "撒上 30:11",
+   "verses": "11-16",
+   "registered": true,
+   "label": "埃及少年",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      3.0,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bread_water",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    1.4,
+    1.1
+   ],
+   "action": "给埃及少年吃的饼、无花果饼、葡萄饼与喝的水",
+   "ref": "撒上 30:11",
+   "verses": "11-12",
+   "registered": true
+  },
+  {
+   "id": "amalekites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    4.6,
+    -0.8
+   ],
+   "action": "散在地上吃喝跳舞、终被大卫击杀败逃的亚玛力人",
+   "ref": "撒上 30:16",
+   "verses": "16-17",
+   "registered": true,
+   "label": "亚玛力人"
+  },
+  {
+   "id": "camels",
+   "asset": "fauna.camel",
+   "anchor": "center",
+   "at": [
+    5.4,
+    -1.2
+   ],
+   "action": "仅四百亚玛力少年人骑着逃脱的骆驼",
+   "ref": "撒上 30:17",
+   "verses": "17",
+   "registered": true,
+   "count": 4,
+   "spread": 0.6
+  },
+  {
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    3.2,
+    1.4
+   ],
+   "action": "大卫从亚玛力人手中夺回并赶在前面的牛群",
+   "ref": "撒上 30:20",
+   "verses": "18-24",
+   "registered": true,
+   "count": 4,
+   "spread": 0.6,
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      -1.8,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    4.0,
+    1.6
+   ],
+   "action": "大卫夺回赶在前面的羊群掠物",
+   "ref": "撒上 30:20",
+   "verses": "18-24",
+   "registered": true,
+   "count": 5,
+   "spread": 0.6,
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      -2.6,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "judah_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -4.3,
+    -0.6
+   ],
+   "action": "获大卫从掠物中分赠礼物的犹大各城长老",
+   "ref": "撒上 30:26",
+   "verses": "26-31",
+   "registered": true,
+   "label": "犹大长老"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "洗革拉焚毁 · 持以弗得求问神",
+   "focus": [
+    "ziklag_ruins",
+    "david_ziklag",
+    "abiathar",
+    "ephod",
+    "david_six_hundred"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-20",
+   "title": "越比梭溪 · 遇埃及少年大破敌军",
+   "focus": [
+    "weary_two_hundred",
+    "david_pursuit",
+    "four_hundred_men",
+    "egyptian",
+    "bread_water",
+    "amalekites",
+    "camels",
+    "cattle",
+    "sheep"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "21-31",
+   "title": "回溪平分掠物 · 分赠犹大长老",
+   "focus": [
+    "david_pursuit",
+    "weary_two_hundred",
+    "four_hundred_men",
+    "cattle",
+    "sheep",
+    "judah_elders"
+   ]
+  }
+ ]
+}

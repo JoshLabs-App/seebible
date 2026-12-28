@@ -1,0 +1,95 @@
+{
+ "book": "zech",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "大利乌王第四年九月初四日，伯特利人打发沙利色和利坚米勒并随从到耶路撒冷圣殿求问五月禁食之礼；神借撒迦利亚反问他们七十年禁食岂是向神，重申当按至理判断、以慈爱怜悯待弟兄与孤寡。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "亚 7:3"
+ },
+ "time": {
+  "zh": "大利乌王第四年九月",
+  "ref": "亚 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.2
+   ],
+   "action": "先知撒迦利亚奉神的话回应禁食之问",
+   "ref": "亚 7:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "priest",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.4
+   ],
+   "action": "耶和华殿中接受求问的祭司",
+   "ref": "亚 7:3",
+   "verses": "1-7",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "sharezer",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "伯特利差来求问的沙利色",
+   "ref": "亚 7:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "沙利色"
+  },
+  {
+   "id": "regemmelech",
+   "asset": "person.regemmelech.envoy",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.4
+   ],
+   "action": "伯特利差来求问的利坚米勒",
+   "ref": "亚 7:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "利坚米勒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "伯特利差人问禁食之礼",
+   "focus": [
+    "zechariah",
+    "priest",
+    "sharezer",
+    "regemmelech"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-14",
+   "title": "重申行公义怜悯戒心硬",
+   "focus": [
+    "zechariah"
+   ]
+  }
+ ]
+}

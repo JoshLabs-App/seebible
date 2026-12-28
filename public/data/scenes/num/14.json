@@ -1,0 +1,182 @@
+{
+ "book": "num",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "全会众那夜哭号怨恨要回埃及，摩西、亚伦俯伏在地，约书亚与迦勒撕裂衣服力劝百姓信靠神，众民竟欲拿石头打他们；耶和华荣光在会幕显现，摩西代求，神判二十岁以上叛逆世代必漂流旷野四十年，惟迦勒与约书亚得进美地。次日百姓擅自上山，约柜与摩西未出营，终被亚玛力与迦南人杀退。",
+ "place": {
+  "id": "ex_kadesh",
+  "zh": "加低斯与北山",
+  "ref": "民 14:1"
+ },
+ "time": {
+  "zh": "夜间哭号至次日清早",
+  "ref": "民 14:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-45",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.4
+   ],
+   "action": "耶和华荣光向众人显现的会幕",
+   "ref": "民 14:10",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "39-45",
+   "id": "ark_covenant",
+   "asset": "prop.ark_covenant",
+   "at": [
+    -1.8,
+    -1.2
+   ],
+   "action": "留守营中未随百姓上山的耶和华约柜",
+   "ref": "民 14:44",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-45",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.3
+   ],
+   "action": "俯伏代求，后劝阻百姓不可擅自上山",
+   "ref": "民 14:5",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-38",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.1,
+    0.3
+   ],
+   "action": "同摩西俯伏在全会众面前",
+   "ref": "民 14:5",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-38",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    1,
+    0.4
+   ],
+   "action": "撕裂衣服力劝百姓不要背叛耶和华",
+   "ref": "民 14:6",
+   "label": "约书亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-38",
+   "id": "caleb",
+   "asset": "person.caleb.elder",
+   "at": [
+    1.9,
+    0.5
+   ],
+   "action": "同约书亚撕裂衣服劝勉众民",
+   "ref": "民 14:6",
+   "label": "迦勒",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-45",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.2,
+    2
+   ],
+   "action": "百姓喧嚷哭号，次日擅自上山遭击打败退",
+   "ref": "民 14:1",
+   "label": "全会众",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      2.8,
+      -0.6
+     ]
+    },
+    {
+     "from": 45,
+     "at": [
+      0.4,
+      2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "45-45",
+   "id": "enemies",
+   "asset": "person.warrior.placeholder",
+   "at": [
+    3.6,
+    -1.2
+   ],
+   "action": "山上下来击打以色列人的亚玛力与迦南人",
+   "ref": "民 14:45",
+   "label": "山上敌军",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "全会众哭号与约书亚迦勒力劝",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "joshua",
+    "caleb",
+    "congregation"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-38",
+   "title": "摩西代求与判漂流四十年",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "joshua",
+    "caleb"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "39-45",
+   "title": "擅自上山迎战败退何珥玛",
+   "focus": [
+    "ark_covenant",
+    "moses",
+    "congregation",
+    "enemies"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "book": "zech",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "默示应验在大马色、哈马、推罗、西顿及非利士诸城，除去骄傲与可憎之物使余民归神，神并亲在自己家四围安营看顾使敌军不得往来。；呼召锡安耶路撒冷大大欢呼，因公义施行拯救之王谦谦和和骑着驴驹来到；除灭战车向列国讲和平，释放被囚者并保护民胜过希腊众子。（非叙事复兴与末世神谕章，安静宣讲背景，不将比喻与预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 9:1"
+ },
+ "time": {
+  "zh": "大利乌王年间",
+  "ref": "亚 9:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 9:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 9:1",
+   "verses": "1-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "默示临亚兰推罗与非利士四城",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-17",
+   "title": "预言谦和之王骑驴驹进城领民胜",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

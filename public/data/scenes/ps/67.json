@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 67,
+  "status": "reviewed",
+  "description": "诗人祈愿神怜悯赐福并以脸光照百姓，使世界得知神道路、万国得知神救恩而快乐欢呼称赞，并宣告地已经出了土产，地的四极都要敬畏神。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 67:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 67:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 67:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "会众诗班"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 67:1",
+      "verses": "1-7",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "求神光照赐福使万国敬畏",
+      "focus": [
+        "psalmist",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

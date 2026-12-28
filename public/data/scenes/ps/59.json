@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 59,
+  "status": "reviewed",
+  "description": "扫罗打发人窥探大卫的房屋要杀他。大卫仰望神作他的高台，面对晚上叫号如狗、围城绕行寻找食物的仇敌求神使之四散，宣告自己到了早晨仍要高唱神的慈爱。",
+  "place": {
+    "id": "ke_gibeah",
+    "zh": "基比亚",
+    "ref": "诗 59:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 59:16",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 59:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "house",
+      "asset": "building.house_nomad",
+      "anchor": "back-left",
+      "at": [
+        -2.2,
+        -1.5
+      ],
+      "action": "扫罗派人窥探的大卫房屋",
+      "ref": "诗 59:1",
+      "verses": "1-17",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "扫罗派人窥探房屋时求神作高台",
+      "focus": [
+        "david",
+        "house"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "book": "acts",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "申初彼得约翰上圣殿，在美门口遇生来瘸腿求周济之人，彼得奉拿撒勒人耶稣基督名拉他起来行走跳跃赞美神，百姓满心希奇。百姓跑向所罗门廊下，彼得说明那人健壮乃因信耶稣的名，引摩西与众先知预言劝以色列人悔改归正离恶得福。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷 · 圣殿美门与所罗门廊",
+    "ref": "徒 3:1-2,11"
+  },
+  "time": {
+    "zh": "申初祷告的时候（约下午三时）",
+    "ref": "徒 3:1",
+    "sun": "dusk"
+  },
+  "elements": [
+    {
+      "id": "beautiful_gate",
+      "asset": "building.temple_beautiful_gate",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -2
+      ],
+      "action": "圣殿那名叫美门的门",
+      "ref": "徒 3:2",
+      "verses": "1-10",
+      "registered": true
+    },
+    {
+      "id": "solomon_portico",
+      "asset": "building.solomon_portico_hd",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -2
+      ],
+      "action": "众百姓惊讶跑到那称为所罗门的廊下",
+      "ref": "徒 3:11",
+      "verses": "11-26",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -0.2
+      ],
+      "action": "拉起生来瘸腿的右手叫他起来行走，后在所罗门廊讲道",
+      "ref": "徒 3:1",
+      "verses": "1-26",
+      "registered": true,
+      "label": "彼得",
+      "walk": [
+        {
+          "from": 11,
+          "at": [
+            1,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john",
+      "asset": "person.john.apostle",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -0.3
+      ],
+      "action": "约翰同彼得上圣殿祷告并同在所罗门廊",
+      "ref": "徒 3:1",
+      "verses": "1-26",
+      "registered": true,
+      "label": "约翰",
+      "walk": [
+        {
+          "from": 11,
+          "at": [
+            0.2,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lame_man",
+      "asset": "person.lame_man_gate.adult",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        0.3
+      ],
+      "action": "生来瘸腿的脚和踝子骨立刻健壮，拉着彼得约翰在所罗门廊",
+      "ref": "徒 3:2",
+      "verses": "2-26",
+      "registered": true,
+      "label": "瘸腿者",
+      "walk": [
+        {
+          "from": 8,
+          "at": [
+            1.9,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crowd",
+      "asset": "person.group_early_church_believers",
+      "anchor": "center",
+      "at": [
+        1.6,
+        1.1
+      ],
+      "action": "众百姓看见他走着赞美神，希奇跑来所罗门廊",
+      "ref": "徒 3:11",
+      "verses": "9-26",
+      "registered": true,
+      "label": "众百姓"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "圣殿美门口医治生来瘸腿者",
+      "focus": [
+        "beautiful_gate",
+        "peter",
+        "john",
+        "lame_man",
+        "crowd"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-26",
+      "title": "所罗门廊下劝以色列人悔改",
+      "focus": [
+        "solomon_portico",
+        "peter",
+        "john",
+        "lame_man",
+        "crowd"
+      ]
+    }
+  ]
+}

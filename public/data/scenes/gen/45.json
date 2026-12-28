@@ -1,0 +1,239 @@
+{
+  "book": "gen",
+  "chapter": 45,
+  "status": "reviewed",
+  "description": "约瑟在左右站着的人面前情不自禁，放声大哭，对弟兄们说：我是约瑟，神差我在你们以先来，为要保全生命。他伏在便雅悯的颈项上哭，又与众弟兄亲嘴相哭。法老家听见这风声，法老吩咐约瑟打发弟兄们带车辆去接父亲和家眷；约瑟照吩咐给他们车辆、各人一套衣裳，给便雅悯三百银子和五套衣裳，又送父亲十匹公驴驮埃及美物、十匹母驴驮粮食和饼。弟兄们回到迦南，雅各听见约瑟还活着，起先不信，见了车辆心就苏醒。",
+  "place": {
+    "id": "gen_memphis_on",
+    "zh": "埃及 · 约瑟的屋里",
+    "ref": "创 45:1"
+  },
+  "time": {
+    "zh": "约瑟对弟兄们相认",
+    "ref": "创 45:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-15",
+      "id": "joseph_a",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.7,
+        -0.4
+      ],
+      "action": "叫众人退去，放声大哭，对弟兄们说：我是约瑟",
+      "ref": "创 45:3",
+      "label": "约瑟",
+      "walk": [
+        {
+          "from": 14,
+          "at": [
+            0.2,
+            0.5
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-15",
+      "id": "benjamin_a",
+      "asset": "person.benjamin.young",
+      "at": [
+        -0.7,
+        0.9
+      ],
+      "action": "约瑟伏在他的颈项上哭，他也哭",
+      "ref": "创 45:14",
+      "label": "便雅悯",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-15",
+      "id": "brothers_a",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -2.1,
+        0.9
+      ],
+      "action": "弟兄们听了惊惶不能回答；约瑟请他们近前，与他们亲嘴相哭",
+      "ref": "创 45:3",
+      "label": "众兄",
+      "walk": [
+        {
+          "from": 4,
+          "at": [
+            -1.2,
+            0.8
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-20",
+      "id": "pharaoh",
+      "asset": "person.pharaoh_joseph",
+      "at": [
+        -1.8,
+        -0.5
+      ],
+      "action": "对约瑟说：你吩咐弟兄们带车辆去接你父亲和家眷",
+      "ref": "创 45:17",
+      "label": "法老",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-24",
+      "id": "joseph_b",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.5,
+        -0.3
+      ],
+      "action": "照法老吩咐给他们车辆、衣裳和路上的食物",
+      "ref": "创 45:21",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-24",
+      "id": "brothers_b",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -0.2,
+        0.9
+      ],
+      "action": "约瑟的弟兄们，领受车辆和衣裳",
+      "ref": "创 45:21",
+      "label": "众兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-24",
+      "id": "benjamin_b",
+      "asset": "person.benjamin.young",
+      "at": [
+        -1.3,
+        1.0
+      ],
+      "action": "得了三百银子和五套衣裳",
+      "ref": "创 45:22",
+      "label": "便雅悯",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "21-24",
+      "id": "wagon_egypt",
+      "asset": "prop.wagon_egyptian",
+      "at": [
+        2.7,
+        -0.9
+      ],
+      "action": "约瑟照法老吩咐给他们的车辆",
+      "ref": "创 45:21",
+      "scale": 1.1,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "23-24",
+      "id": "donkeys_gift",
+      "asset": "fauna.donkey",
+      "at": [
+        -3.0,
+        0.1
+      ],
+      "action": "约瑟送父亲的驴：公驴驮埃及美物，母驴驮粮食和饼（共二十匹，场上示意几匹）",
+      "ref": "创 45:23",
+      "count": 4,
+      "spread": 0.7,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "25-28",
+      "id": "jacob",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.8,
+        0.1
+      ],
+      "action": "起先不信，见了车辆心就苏醒，说我要趁死以先去见他",
+      "ref": "创 45:27",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "25-28",
+      "id": "brothers_c",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        1.2,
+        0.8
+      ],
+      "action": "回到迦南，告诉父亲约瑟还活着，且作埃及全地的宰相",
+      "ref": "创 45:26",
+      "label": "众兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-28",
+      "id": "wagon_canaan",
+      "asset": "prop.wagon_egyptian",
+      "at": [
+        2.5,
+        -0.8
+      ],
+      "action": "约瑟打发来接父亲的车辆",
+      "ref": "创 45:27",
+      "scale": 1.1,
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "我是约瑟",
+      "focus": [
+        "joseph_a",
+        "benjamin_a",
+        "brothers_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "16-24",
+      "title": "法老吩咐接父亲下埃及",
+      "focus": [
+        "pharaoh",
+        "joseph_b",
+        "brothers_b",
+        "wagon_egypt",
+        "donkeys_gift"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "25-28",
+      "title": "雅各听见约瑟还活着",
+      "focus": [
+        "jacob",
+        "brothers_c",
+        "wagon_canaan"
+      ]
+    }
+  ]
+}

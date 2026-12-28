@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 108,
+  "status": "reviewed",
+  "description": "大卫心坚定极早醒起，唤起琴瑟在万民列邦中歌颂神大过诸天的慈爱与诚实；复述神分示剑、丈量疏割谷、以犹大为杖胜过摩押以东非利士的应许，祈求神与以色列军兵同去攻击仇敌。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 108:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 108:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 108:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 108:2",
+      "verses": "2-13",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "极早醒起歌颂并靠神胜邻邦",
+      "focus": [
+        "david",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

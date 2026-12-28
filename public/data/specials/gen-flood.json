@@ -1,0 +1,410 @@
+{
+  "id": "gen-flood",
+  "bookId": "gen",
+  "chapter": 7,
+  "chapterLabel": "创世记 6–9 章",
+  "title": "挪亚方舟与大洪水",
+  "subtitle": "歌斐木造舟 · 渊裂降霖四十昼夜 · 淹没群山 · 鸽衔橄榄叶 · 虹立云彩中",
+  "era": "stage1_skins",
+  "icon": "mountain",
+  "audioUrl": "https://media.fhl.net/unvdavid/1/1_007.mp3",
+  "terrainProfile": "basin_valley",
+  "scaleRules": { "waterBody": "flood" },
+  "pillarAnchor": [0, 0, -4],
+  "models": [
+    {
+      "id": "noah_ark",
+      "url": "/models/noah-ark-hull.glb",
+      "label": "挪亚方舟（300×50×30 肘封闭平顶巨构）",
+      "placement": "float",
+      "scale": 0.17,
+      "localForward": [1, 0, 0],
+      "replaceCutawayArk": true,
+      "position": [0, 0, -4.5],
+      "rotationY": 0.42,
+      "actPositions": {
+        "0": { "position": [0, 0, -4.5], "rotationY": 0.42, "visible": true },
+        "1": { "position": [0, 0, -4.5], "rotationY": 0.42, "visible": true },
+        "2": { "position": [0, 0, -4.5], "rotationY": 0.48, "visible": true },
+        "3": { "position": [0.5, 0, -4.5], "rotationY": 0.54, "visible": true },
+        "4": { "position": [0.5, 0, -5.8], "rotationY": 0.34, "visible": true },
+        "5": { "position": [0.5, 0, -5.8], "rotationY": 0.34, "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4, 5]
+    }
+  ],
+  "sprites": [
+    {
+      "id": "noah",
+      "url": "/sprites/persons/noah/elder_ark_builder_stand.webp",
+      "label": "挪亚",
+      "height": 2.1,
+      "placement": "ground",
+      "position": [-3.0, 0, 5.4],
+      "actPositions": {
+        "0": { "position": [-3.0, 0, 5.4], "visible": true },
+        "1": { "position": [-2.8, 0, 5.2], "visible": true },
+        "5": { "position": [-2.8, 0, 5.0], "visible": true }
+      },
+      "visibleInActs": [0, 1, 5]
+    },
+    {
+      "id": "shem",
+      "url": "/sprites/persons/shem/prime_ark_survivor_stand.webp",
+      "label": "闪",
+      "height": 2.0,
+      "placement": "ground",
+      "position": [-5.8, 0, 5.8],
+      "actPositions": {
+        "0": { "position": [-5.8, 0, 5.8], "visible": true },
+        "1": { "position": [-5.4, 0, 5.6], "visible": true },
+        "5": { "position": [-5.6, 0, 5.4], "visible": true }
+      },
+      "visibleInActs": [0, 1, 5]
+    },
+    {
+      "id": "lion_pair",
+      "url": "/sprites/fauna/lion.webp",
+      "label": "公狮",
+      "height": 1.65,
+      "placement": "ground",
+      "position": [3.5, 0, 4.6],
+      "visibleInActs": [1, 5]
+    },
+    {
+      "id": "lion_mate",
+      "url": "/sprites/fauna/lion.webp",
+      "label": "母狮（成双入舟）",
+      "height": 1.48,
+      "placement": "ground",
+      "position": [5.1, 0, 3.8],
+      "visibleInActs": [1]
+    },
+    {
+      "id": "lamb_pair",
+      "url": "/sprites/fauna/lamb.webp",
+      "label": "洁净公羊",
+      "height": 1.32,
+      "placement": "ground",
+      "position": [0.4, 0, 5.2],
+      "visibleInActs": [1, 5]
+    },
+    {
+      "id": "lamb_mate",
+      "url": "/sprites/fauna/lamb.webp",
+      "label": "洁净母羊（成双入舟）",
+      "height": 1.22,
+      "placement": "ground",
+      "position": [1.9, 0, 4.5],
+      "visibleInActs": [1]
+    },
+    {
+      "id": "gazelle_pair",
+      "url": "/sprites/fauna/gazelle.webp",
+      "label": "公羚羊",
+      "height": 1.52,
+      "placement": "ground",
+      "position": [6.8, 0, 5.1],
+      "visibleInActs": [1]
+    },
+    {
+      "id": "gazelle_mate",
+      "url": "/sprites/fauna/gazelle.webp",
+      "label": "母羚羊（成双入舟）",
+      "height": 1.38,
+      "placement": "ground",
+      "position": [8.3, 0, 4.3],
+      "visibleInActs": [1]
+    },
+    {
+      "id": "raven",
+      "url": "/sprites/fauna/raven.webp",
+      "label": "乌鸦",
+      "height": 1.45,
+      "placement": "air",
+      "position": [-4.8, 6.8, 3.6],
+      "visibleInActs": [4]
+    },
+    {
+      "id": "dove",
+      "url": "/sprites/fauna/dove.webp",
+      "label": "鸽子",
+      "height": 1.5,
+      "placement": "air",
+      "position": [3.6, 6.4, 3.4],
+      "visibleInActs": [4, 5]
+    }
+  ],
+  "crowds": [],
+  "acts": [
+    {
+      "index": 0,
+      "id": "build_ark",
+      "phase": "setting",
+      "phaseLabel": "定场 · 备舟",
+      "shortLabel": "一 · 造舟",
+      "title": "歌斐木造方舟",
+      "fromVerse": 14,
+      "toVerse": 22,
+      "verseLabel": "创 6:14–22",
+      "mood": "wilderness_ochre",
+      "decreeQuote": "你要用歌斐木造一只方舟，分一间一间的造，里外抹上松香。（创 6:14）",
+      "captionSummary": "旱地平原上立起三百肘巨舟，挪亚照神所吩咐的全都行了。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "环绕察看方舟",
+      "gestureHint": "单指轻划环绕方舟，看三层木构与抹松香的船身",
+      "absenceGuard": ["rainbow", "deity_portrait"],
+      "visualAssertions": ["方舟完整收进黄金安全区不切边", "挪亚与闪立足干燥地面比例自然"],
+      "focusTargets": ["noah_ark", "noah"],
+      "world": {
+        "celestialHour": 15.2,
+        "waterLevel": -8.0,
+        "stormIntensity": 0.04,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.14,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.0
+      },
+      "camera": {
+        "azimuth": 0.52,
+        "elevation": 0.34,
+        "distance": 51,
+        "target": [-0.2, 1.8, -0.5]
+      }
+    },
+    {
+      "index": 1,
+      "id": "enter_two_by_two",
+      "phase": "omen",
+      "phaseLabel": "先兆 · 入舟",
+      "shortLabel": "二 · 入舟",
+      "title": "百兽成双进方舟",
+      "fromVerse": 7,
+      "toVerse": 16,
+      "verseLabel": "创 7:7–16",
+      "mood": "wilderness_ochre",
+      "decreeQuote": "凡有血肉进入方舟的，都是有公有母……耶和华就把他关在方舟里头。（创 7:16）",
+      "captionSummary": "走兽牲畜成双入舟，尚未降雨，耶和华就把挪亚关在方舟里头。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "目送生灵入舟",
+      "gestureHint": "环绕观察走兽牲畜列队进入方舟",
+      "absenceGuard": ["rainbow", "deity_portrait"],
+      "visualAssertions": ["天色转向黄昏阴沉但尚未降雨打雷", "走兽成双列队前景右侧，与方舟无碰撞重叠"],
+      "focusTargets": ["noah_ark", "noah", "lion_pair"],
+      "world": {
+        "celestialHour": 17.2,
+        "waterLevel": -7.5,
+        "stormIntensity": 0.12,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.24,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.0
+      },
+      "camera": {
+        "azimuth": 0.18,
+        "elevation": 0.32,
+        "distance": 49,
+        "target": [0.2, 1.8, 0.8]
+      }
+    },
+    {
+      "index": 2,
+      "id": "fountains_burst",
+      "phase": "miracle",
+      "phaseLabel": "奇观 · 渊裂",
+      "shortLabel": "三 · 降霖",
+      "title": "大渊泉源裂开降大雨",
+      "fromVerse": 11,
+      "toVerse": 18,
+      "verseLabel": "创 7:11–18",
+      "mood": "deluge_slate",
+      "decreeQuote": "大渊的泉源都裂开了，天上的窗户也敞开了，四十昼夜降大雨在地上。（创 7:11–12）",
+      "captionSummary": "天窗倾盆、渊泉上涌，洪水迅速漫过盆地，将方舟从地上漂起。",
+      "gestureKind": "hold_rain",
+      "gestureLabel": "长按引动渊裂倾盆",
+      "gestureHint": "按住画面感受大雨倾盆、水位暴涨托起方舟",
+      "interactiveDelta": {
+        "waterLevel": 6.4,
+        "rainIntensity": 1.0,
+        "stormIntensity": 0.90,
+        "lightningIntensity": 0.65
+      },
+      "absenceGuard": ["rainbow", "sun", "deity_portrait"],
+      "visualAssertions": ["水位由谷底浸润跃升至高浮方舟且方舟完整落入安全区", "暴雨斜雨丝与浪涌白沫反差明显"],
+      "focusTargets": ["noah_ark"],
+      "world": {
+        "celestialHour": 12.2,
+        "waterLevel": 0.2,
+        "stormIntensity": 0.36,
+        "rainIntensity": 0.42,
+        "lightningIntensity": 0.14,
+        "seaParting": 0.0,
+        "mistDensity": 0.22,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.0
+      },
+      "camera": {
+        "azimuth": -0.42,
+        "elevation": 0.35,
+        "distance": 56,
+        "target": [0, 3.8, -4.5]
+      }
+    },
+    {
+      "index": 3,
+      "id": "mountains_submerged",
+      "phase": "passage",
+      "phaseLabel": "穿越 · 汪洋",
+      "shortLabel": "四 · 淹山",
+      "title": "水势浩大淹没高山",
+      "fromVerse": 19,
+      "toVerse": 24,
+      "verseLabel": "创 7:19–24",
+      "mood": "deluge_slate",
+      "decreeQuote": "水势在地上极其浩大，天下的高山都淹没了……水势浩大，在地上共一百五十天。（创 7:19, 24）",
+      "captionSummary": "四顾唯见无边大水翻涌，唯独方舟稳浮于浩瀚洋面之上。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "巡航浩瀚汪洋",
+      "gestureHint": "山岭皆没入水下，只剩方舟在波涛间随水漂行",
+      "absenceGuard": ["land", "rainbow", "deity_portrait"],
+      "visualAssertions": ["水位高于全部山顶实现严格零陆地", "方舟完整浮于洋面中心安全区且天光层次可读"],
+      "focusTargets": ["noah_ark"],
+      "world": {
+        "celestialHour": 13.0,
+        "waterLevel": 13.6,
+        "stormIntensity": 0.64,
+        "rainIntensity": 0.36,
+        "lightningIntensity": 0.18,
+        "seaParting": 0.0,
+        "mistDensity": 0.22,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.0
+      },
+      "camera": {
+        "azimuth": 0.68,
+        "elevation": 0.32,
+        "distance": 56,
+        "target": [0.5, 14.4, -4.5]
+      }
+    },
+    {
+      "index": 4,
+      "id": "dove_olive_leaf",
+      "phase": "passage",
+      "phaseLabel": "穿越 · 水退",
+      "shortLabel": "五 · 放鸽",
+      "title": "停泊亚拉拉与鸽衔橄榄叶",
+      "fromVerse": 4,
+      "toVerse": 12,
+      "verseLabel": "创 8:4–12",
+      "mood": "galilee_mist",
+      "decreeQuote": "到了晚上，鸽子回到他那里，嘴里叼着一个新拧下来的橄榄叶子，挪亚就知道地上的水退了。（创 8:11）",
+      "captionSummary": "方舟稳停在亚拉拉山高肩，放出的鸽子衔回新绿橄榄叶。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "远眺山巅退水",
+      "gestureHint": "暮色雾霭间群峰重现，鸽子飞回方舟报信",
+      "absenceGuard": ["rainbow", "deity_portrait"],
+      "visualAssertions": ["水位落至山肩以下，方舟实停在亚拉拉山坡", "鸽子与乌鸦飞于前景空中，零重合碰撞"],
+      "focusTargets": ["noah_ark", "dove"],
+      "world": {
+        "celestialHour": 16.5,
+        "waterLevel": 0.45,
+        "stormIntensity": 0.12,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.20,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.1
+      },
+      "camera": {
+        "azimuth": -0.52,
+        "elevation": 0.26,
+        "distance": 55,
+        "target": [0.5, 3.4, -4.5]
+      }
+    },
+    {
+      "index": 5,
+      "id": "rainbow_covenant",
+      "phase": "aftermath",
+      "phaseLabel": "回望 · 立约",
+      "shortLabel": "六 · 虹约",
+      "title": "出舟立约与云中彩虹",
+      "fromVerse": 16,
+      "toVerse": 22,
+      "verseLabel": "创 8:16–9:13",
+      "mood": "eden_morning",
+      "decreeQuote": "我把虹放在云彩中，这就可作我与地立约的记号了。（创 9:13）",
+      "captionSummary": "洪水全退、天地清明，挪亚与众活物出舟，柔和彩虹横跨云彩之上。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "仰望云中虹约",
+      "gestureHint": "拨云见日，跨越群山的彩虹印证神永不毁灭大地的应许",
+      "absenceGuard": ["deity_portrait"],
+      "visualAssertions": ["彩虹弧线柔润清晰落在上方天际 18%–44% 区域", "方舟与挪亚及走兽清晰分布不重叠不压底"],
+      "focusTargets": ["noah_ark", "noah"],
+      "world": {
+        "celestialHour": 8.8,
+        "waterLevel": -4.2,
+        "stormIntensity": 0.05,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.06,
+        "rainbowVisibility": 1.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.12,
+        "starsVisibility": 0.0
+      },
+      "camera": {
+        "azimuth": 0.18,
+        "elevation": 0.10,
+        "distance": 54,
+        "target": [0, 4.8, -4.5]
+      }
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "ark-dimensions",
+      "certainty": "经文直读",
+      "title": "三百肘×五十肘×三十肘：约 137 米长平顶巨构",
+      "body": "创世记 6:15 明确记载方舟比例为 6:1:0.6，这与现代远洋大船的稳性长宽比惊人吻合，重在平稳耐浪而非高速航行。",
+      "scriptureRef": "创 6:14–16"
+    },
+    {
+      "id": "submerged-rule",
+      "certainty": "神学结构",
+      "title": "创 7:19–24 零陆地铁律",
+      "body": "经文强调「天下的高山都淹没了」，因此本剧第 4 幕启用 absenceGuard 物理锁死水位高于最高山峰，不留任何偷露岸线。",
+      "scriptureRef": "创 7:19–24"
+    },
+    {
+      "id": "rainbow-sign",
+      "certainty": "经文直读",
+      "title": "虹为立约记号而非战弓",
+      "body": "希伯来文「虹（qeshet）」原义也是弓；将弓挂在云彩中、弓背朝天，象征神放下审判定意，与一切有血肉的立永约。",
+      "scriptureRef": "创 9:12–16"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "book": "gen",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "这事以后，耶和华在异象中有话对亚伯兰说，他说出无子、家业将归大马色人以利以谢的忧虑，耶和华领他到外边数算众星，应许他的后裔如此；亚伯兰信耶和华，耶和华就以此为他的义。又吩咐他取三年的母牛、母山羊、公绵羊，一只斑鸠、一只雏鸽，他把牲畜劈开两半摆列，鸟没有劈开，赶走落在肉上的鸷鸟；日落时他沉睡，当日耶和华与他立约，应许这地。",
+  "place": {
+    "id": "gen_hebron",
+    "zh": "希伯仑（承上文）",
+    "ref": "创 14:13"
+  },
+  "time": {
+    "zh": "日头正落至日落天黑",
+    "ref": "创 15:12",
+    "sun": "dusk"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-6",
+      "id": "abram_1",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.8,
+        0.6
+      ],
+      "action": "听耶和华的话，说出无子的忧虑，被领到外边观看天上的众星，就信耶和华",
+      "ref": "创 15:1",
+      "label": "亚伯兰",
+      "walk": [
+        {
+          "from": 5,
+          "at": [
+            1.2,
+            1.0
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-21",
+      "id": "abram_2",
+      "asset": "person.abram.prime",
+      "at": [
+        -2.0,
+        0.8
+      ],
+      "action": "照吩咐取牲畜劈开摆列，赶走落在肉上的鸷鸟，日落时沉沉睡去",
+      "ref": "创 15:7",
+      "label": "亚伯兰",
+      "enterFrom": "abram_1",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-17",
+      "id": "heifer",
+      "asset": "fauna.calf",
+      "at": [
+        -0.4,
+        0.2
+      ],
+      "action": "三年的母牛，劈开分成两半，一半对着一半摆列",
+      "ref": "创 15:10",
+      "count": 2,
+      "spread": 0.35,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-17",
+      "id": "goat",
+      "asset": "fauna.goat",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "三年的母山羊，劈开分成两半，一半对着一半摆列",
+      "ref": "创 15:10",
+      "count": 2,
+      "spread": 0.35,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-17",
+      "id": "ram",
+      "asset": "fauna.ram",
+      "at": [
+        2.0,
+        0.2
+      ],
+      "action": "三年的公绵羊，劈开分成两半，一半对着一半摆列",
+      "ref": "创 15:10",
+      "count": 2,
+      "spread": 0.35,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-17",
+      "id": "birds",
+      "asset": "fauna.bird",
+      "at": [
+        3.2,
+        0.8
+      ],
+      "action": "斑鸠和雏鸽，鸟没有劈开",
+      "ref": "创 15:10",
+      "count": 2,
+      "spread": 0.3,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "11",
+      "id": "raptor",
+      "asset": "fauna.eagle",
+      "at": [
+        0.8,
+        -0.6
+      ],
+      "action": "落在死畜肉上的鸷鸟，被亚伯兰吓飞",
+      "ref": "创 15:11",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "数算天上的众星",
+      "focus": [
+        "abram_1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-21",
+      "title": "劈开牲畜摆列，立约",
+      "focus": [
+        "abram_2",
+        "heifer",
+        "goat",
+        "ram",
+        "birds",
+        "raptor"
+      ]
+    }
+  ]
+}

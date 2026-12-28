@@ -1,0 +1,57 @@
+{
+ "book": "ezek",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "第七年五月初十日，以色列几个长老来坐在以西结面前求问耶和华；神拒不受他们求问，重述以色列从埃及、旷野直到迦南地的历代悖逆，仍应许日后招聚归回圣山。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦提勒亚毕家中",
+  "ref": "结 20:1"
+ },
+ "time": {
+  "zh": "被掳年月",
+  "ref": "结 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "以西结坐在家中向长老传讲神的话",
+   "ref": "结 20:1",
+   "verses": "1-49",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "坐在以西结面前求问的被掳众长老",
+   "ref": "结 20:1",
+   "verses": "1-49",
+   "registered": true,
+   "label": "众长老"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-49",
+   "title": "长老求问神重述悖逆与复兴史",
+   "focus": [
+    "ezekiel",
+    "elders"
+   ]
+  }
+ ]
+}

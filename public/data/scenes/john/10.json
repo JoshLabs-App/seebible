@@ -1,0 +1,192 @@
+{
+ "book": "john",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "耶稣宣讲羊圈与好牧人的比喻，指明自己就是羊的门、我是好牧人，好牧人为羊舍命，又有另外的羊要合成一群归一个牧人，犹太人为这些话又起了纷争。冬天在耶路撒冷有修殿节，耶稣在殿里所罗门的廊下行走；犹太人围着他问他若是基督就明明告诉他们，耶稣说我的羊听我的声音，我与父原为一；犹太人又拿起石头要打他，又要拿他，他却逃出他们的手走了。随后耶稣又往约但河外去，到了约翰起初施洗的地方住在那里，有许多人来到他那里，在那里信耶稣的人就多了。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 圣殿所罗门廊",
+  "ref": "约 10:23"
+ },
+ "time": {
+  "zh": "修殿节冬天",
+  "ref": "约 10:22",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus_discourse",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.5
+   ],
+   "action": "宣讲羊的门与好牧人为羊舍命之比喻",
+   "ref": "约 10:11",
+   "verses": "1-21",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "pharisees_1",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    0.0
+   ],
+   "count": 1,
+   "action": "听好牧人比喻不明白，犹太人为此又起了纷争",
+   "ref": "约 10:19",
+   "verses": "1-21",
+   "registered": true,
+   "label": "犹太人"
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "back-left",
+   "at": [
+    -2.4,
+    -3.0
+   ],
+   "action": "耶路撒冷圣殿",
+   "ref": "约 10:23",
+   "verses": "22-39",
+   "registered": true
+  },
+  {
+   "id": "solomon_portico",
+   "asset": "building.solomon_portico_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.5
+   ],
+   "action": "殿里所罗门的廊下",
+   "ref": "约 10:23",
+   "verses": "22-39",
+   "registered": true
+  },
+  {
+   "id": "jesus_portico",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.8
+   ],
+   "action": "修殿节在所罗门廊下行走并答复犹太人，39节逃出他们的手走了",
+   "ref": "约 10:23",
+   "verses": "22-39",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      0.0,
+      -0.5
+     ]
+    },
+    {
+     "from": 39,
+     "at": [
+      -3.6,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jews_portico",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-right",
+   "at": [
+    1.4,
+    -0.1
+   ],
+   "count": 1,
+   "action": "围着耶稣质问，31节拿起石头要打他，39节又要拿他",
+   "ref": "约 10:24",
+   "verses": "24-39",
+   "registered": true,
+   "label": "犹太人"
+  },
+  {
+   "id": "jordan_bank",
+   "asset": "building.jordan_river_bank",
+   "anchor": "far",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "约但河外约翰起初施洗的地方",
+   "ref": "约 10:40",
+   "verses": "40-42",
+   "registered": true
+  },
+  {
+   "id": "jesus_jordan",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.4
+   ],
+   "action": "往约但河外去，住在约翰起初施洗的地方",
+   "ref": "约 10:40",
+   "verses": "40-42",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "crowd_jordan",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-right",
+   "at": [
+    1.1,
+    0.1
+   ],
+   "count": 1,
+   "action": "许多人来到他那里，见证约翰所说都是真的而信耶稣",
+   "ref": "约 10:41",
+   "verses": "41-42",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "论羊的门与好牧人比喻",
+   "focus": [
+    "jesus_discourse",
+    "pharisees_1"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "22-39",
+   "title": "修殿节所罗门廊下纷争脱身",
+   "focus": [
+    "temple",
+    "solomon_portico",
+    "jesus_portico",
+    "jews_portico"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "40-42",
+   "title": "往约但河外约翰施洗处",
+   "focus": [
+    "jordan_bank",
+    "jesus_jordan",
+    "crowd_jordan"
+   ]
+  }
+ ]
+}

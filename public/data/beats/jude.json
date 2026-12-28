@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "bookId": "jude",
+  "people": {
+    "jude": {
+      "zh": "犹大",
+      "figureId": "jude-author"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "为真道竭力争辩并列古时鉴戒",
+        "event": "雅各弟兄犹大劝圣徒为一次交付的真道竭力争辩，指偷着进来放纵者；举出埃及不信者灭亡、堕落天使及所多玛受永火为例，连米迦勒亦不敢毁谤。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "耶路撒冷一带（拟）",
+        "placeRef": "犹 1:1",
+        "cast": [
+          "jude"
+        ],
+        "placeNote": "经文未明写写作地，犹大自称雅各的弟兄（犹 1:1），暂取耶路撒冷一带示意。"
+      },
+      {
+        "from": 11,
+        "to": 16,
+        "title": "斥走该隐巴兰可拉路援引以诺",
+        "event": "叹妄人走该隐、巴兰、可拉败亡之路，在爱席中如暗礁、无雨云、无果树、流荡星；引亚当七世孙以诺预言主带千万圣者降临审判。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "耶路撒冷一带（拟）",
+        "placeRef": "犹 1:1",
+        "cast": [
+          "jude"
+        ],
+        "placeNote": "经文未明写写作地，犹大自称雅各的弟兄（犹 1:1），暂取耶路撒冷一带示意。"
+      },
+      {
+        "from": 17,
+        "to": 25,
+        "title": "记念使徒话语造就自己颂赞神",
+        "event": "嘱记念使徒预言末世好讥诮者，在至圣真道上造就自己、在圣灵里祷告，分别怜悯搭救存疑受陷之人，以宏伟颂赞归荣耀独一救主。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "quiet": true,
+        "placeLabel": "耶路撒冷一带（拟）",
+        "placeRef": "犹 1:1",
+        "cast": [
+          "jude"
+        ],
+        "placeNote": "经文未明写写作地，犹大自称雅各的弟兄（犹 1:1），暂取耶路撒冷一带示意。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+{
+ "book": "2chr",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "约沙法平安回到耶路撒冷，先见哈拿尼的儿子耶户迎接他，责备他不该帮助恶人，也说他除掉木偶、定意寻求神是善行。此后他出巡民间，从别是巴到以法莲山地，引导百姓归向列祖的神，并在犹大各坚固城和耶路撒冷设立审判官，嘱咐他们敬畏耶和华、不偏待人、不受贿赂；大祭司亚玛利雅管耶和华的事，族长西巴第雅管王的事。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷与犹大各地",
+  "ref": "代下 19:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 19:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jehoshaphat",
+   "asset": "person.jehoshaphat.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "平安回耶路撒冷、出巡引民归神、设立审判官的犹大王约沙法",
+   "ref": "代下 19:1,4-5",
+   "verses": "1-11",
+   "registered": true,
+   "label": "约沙法"
+  },
+  {
+   "id": "jehu",
+   "asset": "person.jehu_prophet.prophet",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "出来迎接约沙法并责备他的先见哈拿尼之子耶户",
+   "ref": "代下 19:2",
+   "verses": "2-3",
+   "registered": true,
+   "label": "耶户"
+  },
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约沙法回去的王宫",
+   "ref": "代下 19:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "judges",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "在犹大坚固城里被派定的审判官",
+   "ref": "代下 19:5",
+   "verses": "5-7",
+   "registered": true,
+   "label": "审判官"
+  },
+  {
+   "id": "fort_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "设立审判官的犹大坚固城",
+   "ref": "代下 19:5",
+   "verses": "5-7",
+   "registered": true
+  },
+  {
+   "id": "levites",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被派在耶路撒冷判断争讼的利未人和祭司",
+   "ref": "代下 19:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "利未人"
+  },
+  {
+   "id": "clan_heads",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被派在耶路撒冷判断争讼的以色列族长",
+   "ref": "代下 19:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "族长"
+  },
+  {
+   "id": "amariah",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "管理一切属耶和华之事的大祭司亚玛利雅",
+   "ref": "代下 19:11",
+   "verses": "11",
+   "registered": true,
+   "label": "亚玛利雅"
+  },
+  {
+   "id": "zebadiah",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.5
+   ],
+   "action": "管理一切属王之事的犹大族长以实玛利之子西巴第雅",
+   "ref": "代下 19:11",
+   "verses": "11",
+   "registered": true,
+   "label": "西巴第雅"
+  },
+  {
+   "id": "jerusalem_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "设立审判官的耶路撒冷",
+   "ref": "代下 19:8",
+   "verses": "8-11",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "先见耶户迎见约沙法",
+   "focus": [
+    "jehoshaphat",
+    "jehu",
+    "palace"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-7",
+   "title": "约沙法出巡并设审判官",
+   "focus": [
+    "jehoshaphat",
+    "judges",
+    "fort_gate"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "8-11",
+   "title": "耶路撒冷设立审判与官长",
+   "focus": [
+    "jehoshaphat",
+    "levites",
+    "clan_heads",
+    "amariah",
+    "zebadiah",
+    "jerusalem_wall"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "book": "mark",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "过了安息日七日的第一日清早出太阳时，抹大拉的马利亚、雅各的母亲马利亚并撒罗米带香膏来到坟墓，见大石头已滚开，得知钉十字架的拿撒勒人耶稣已复活并在门徒以先往加利利去，三妇女惊逃。清早复活的耶稣先向抹大拉的马利亚显现，她报信时门徒却不信；后变了形像向往乡下走的二门徒显现；又向坐席的十一个门徒显现责备不信，嘱往普天下去传福音给万民听，后来被接到天上坐在神的右边，门徒出去到处宣传福音。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 空坟墓、往乡下途中与坐席处",
+  "ref": "可 16:2"
+ },
+ "time": {
+  "zh": "七日的第一日清早出太阳的时候",
+  "ref": "可 16:2",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "left",
+   "at": [
+    -3.0,
+    -1.5
+   ],
+   "scale": 1.25,
+   "action": "大石头已经滚开的磐石坟墓",
+   "ref": "可 16:4",
+   "verses": "1-8",
+   "registered": true
+  },
+  {
+   "id": "mary_magdalene_tomb",
+   "asset": "person.mary_magdalene",
+   "anchor": "left",
+   "at": [
+    -3.6,
+    0.1
+   ],
+   "action": "清早买香膏同来坟墓，见石滚开后发抖逃跑",
+   "ref": "可 16:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "抹大拉",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -4.4,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary_james",
+   "asset": "person.mary_james.adult",
+   "anchor": "left",
+   "at": [
+    -2.9,
+    0.35
+   ],
+   "action": "雅各的母亲马利亚，买香膏同来坟墓后惊恐逃走",
+   "ref": "可 16:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -3.7,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salome",
+   "asset": "person.salome.adult",
+   "anchor": "left",
+   "at": [
+    -2.2,
+    0.25
+   ],
+   "action": "买了香膏同来坟墓，发抖惊奇逃走",
+   "ref": "可 16:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "撒罗米",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -3.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus_mary",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.3
+   ],
+   "action": "七日第一日清早复活，先向抹大拉的马利亚显现",
+   "ref": "可 16:9",
+   "verses": "9-11",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "mary_magdalene_seen",
+   "asset": "person.mary_magdalene",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    0.25
+   ],
+   "action": "首先见复活的主，去告诉哀恸哭泣的门徒",
+   "ref": "可 16:10",
+   "verses": "9-11",
+   "registered": true,
+   "label": "抹大拉",
+   "enterFrom": "mary_magdalene_tomb",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      -0.3,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_mourning",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "center",
+   "at": [
+    0.55,
+    0.3
+   ],
+   "count": 1,
+   "action": "哀恸哭泣，听见耶稣活了被马利亚看见却是不信",
+   "ref": "可 16:11",
+   "verses": "10-11",
+   "registered": true,
+   "label": "众门徒"
+  },
+  {
+   "id": "jesus_country",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.3
+   ],
+   "action": "变了形像向往乡下走路的两个门徒显现",
+   "ref": "可 16:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_mary"
+  },
+  {
+   "id": "country_disciple_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.85
+   ],
+   "action": "往乡下走路遇见主显现的二门徒之一",
+   "ref": "可 16:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "门徒甲"
+  },
+  {
+   "id": "country_disciple_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.8
+   ],
+   "action": "往乡下走路遇见主显现的二门徒之二",
+   "ref": "可 16:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "门徒乙"
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -0.55
+   ],
+   "action": "十一个门徒坐席的餐桌",
+   "ref": "可 16:14",
+   "verses": "14-18",
+   "registered": true
+  },
+  {
+   "id": "jesus_commission",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -1.3
+   ],
+   "action": "向坐席的十一个门徒显现，嘱往普天下去传福音，后被接到天上",
+   "ref": "可 16:14",
+   "verses": "14-20",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_country",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      3.5,
+      -1.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eleven_disciples",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "right",
+   "at": [
+    2.2,
+    0.25
+   ],
+   "count": 1,
+   "action": "坐席时见主显现并奉差出去到处宣传福音",
+   "ref": "可 16:14",
+   "verses": "14-20",
+   "registered": true,
+   "label": "十一门徒",
+   "enterFrom": "disciples_mourning",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      3.5,
+      0.25
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "清早空坟墓与三妇女惊逃",
+   "focus": [
+    "tomb",
+    "mary_magdalene_tomb",
+    "mary_james",
+    "salome"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-11",
+   "title": "向抹大拉的马利亚显现报信",
+   "focus": [
+    "jesus_mary",
+    "mary_magdalene_seen",
+    "disciples_mourning"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "12-13",
+   "title": "向往乡下走的二门徒显现",
+   "focus": [
+    "jesus_country",
+    "country_disciple_a",
+    "country_disciple_b"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "14-20",
+   "title": "坐席显现颁大使命并升天",
+   "focus": [
+    "dining_table",
+    "jesus_commission",
+    "eleven_disciples"
+   ]
+  }
+ ]
+}

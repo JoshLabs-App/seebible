@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 92,
+  "status": "reviewed",
+  "description": "安息日诗歌用十弦乐器、瑟与琴早晨传扬慈爱、每夜传扬信实；对比恶人茂盛如草终必灭亡，见证神高举自己的角如野牛角并新油膏抹，义人必栽于耶和华殿中发旺如棕树和利巴嫩香柏树，年老仍结果子。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 92:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 92:2",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 92:1",
+      "verses": "1-15",
+      "registered": true,
+      "label": "诗人"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 92:2",
+      "verses": "2-15",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "安息日弹琴赞美义人如棕树发旺",
+      "focus": [
+        "psalmist",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

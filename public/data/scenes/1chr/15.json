@@ -1,0 +1,330 @@
+{
+ "book": "1chr",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "大卫在大卫城建造宫殿，为神的约柜预备地方、支搭帐幕，招聚利未人自洁，派希幔、亚萨、以探等歌唱鼓乐，派守门和吹号的人。随后大卫与长老、千夫长从俄别以东的家欢欢喜喜地将约柜抬上来，献七只公牛、七只公羊，众人欢呼吹角吹号；约柜进大卫城时，米甲从窗户看见大卫跳舞，心里就轻视他。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "大卫城",
+  "ref": "代上 15:1"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_a",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.3
+   ],
+   "action": "建造宫殿、预备约柜地方、招聚利未人的大卫",
+   "ref": "代上 15:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "tent_a",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.9
+   ],
+   "action": "大卫为神的约柜支搭的帐幕",
+   "ref": "代上 15:1",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "palace_a",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.9
+   ],
+   "action": "大卫在大卫城为自己建造的宫殿",
+   "ref": "代上 15:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "zadok",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.6
+   ],
+   "action": "被大卫召来的祭司撒督",
+   "ref": "代上 15:11",
+   "verses": "11-14",
+   "registered": true,
+   "label": "撒督"
+  },
+  {
+   "id": "abiathar",
+   "asset": "person.abiathar.young",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.6
+   ],
+   "action": "被大卫召来的祭司亚比亚他",
+   "ref": "代上 15:11",
+   "verses": "11-14",
+   "registered": true,
+   "label": "亚比亚他"
+  },
+  {
+   "id": "levite_chiefs",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.2
+   ],
+   "action": "被召来的利未人族长乌列、亚帅雅、约珥、示玛雅、以列、亚米拿达",
+   "ref": "代上 15:11",
+   "verses": "4-14",
+   "registered": true,
+   "label": "利未族长",
+   "count": 3,
+   "spread": 0.7
+  },
+  {
+   "id": "singers_a",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.1
+   ],
+   "action": "奉派用琴瑟和钹歌唱的希幔、亚萨、以探及其弟兄",
+   "ref": "代上 15:16",
+   "verses": "16-22",
+   "registered": true,
+   "label": "歌唱人"
+  },
+  {
+   "id": "harp_a",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.9
+   ],
+   "action": "利未人所奏的琴瑟",
+   "ref": "代上 15:16",
+   "verses": "16-21",
+   "registered": true
+  },
+  {
+   "id": "trumpets_a",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    0.9
+   ],
+   "action": "祭司在约柜前所吹的号",
+   "ref": "代上 15:24",
+   "verses": "24",
+   "registered": true
+  },
+  {
+   "id": "obed_gate",
+   "asset": "person.ittai.gathite",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.5
+   ],
+   "action": "与耶利一同在约柜前守门的俄别以东",
+   "ref": "代上 15:24",
+   "verses": "18-24",
+   "registered": true,
+   "label": "俄别以东"
+  },
+  {
+   "id": "obed_house_b",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    -0.8
+   ],
+   "action": "约柜原先所在的俄别以东的家",
+   "ref": "代上 15:25",
+   "verses": "25",
+   "registered": true
+  },
+  {
+   "id": "david_b",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "穿细麻布以弗得、在约柜前踊跃跳舞的大卫",
+   "ref": "代上 15:27",
+   "verses": "25-29",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "ark_b",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.1
+   ],
+   "action": "被抬上来的耶和华的约柜",
+   "ref": "代上 15:25",
+   "verses": "25-29",
+   "registered": true,
+   "walk": [
+    {
+     "from": 28,
+     "at": [
+      1.4,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "levites_b",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.1
+   ],
+   "action": "肩抬约柜的利未人",
+   "ref": "代上 15:26",
+   "verses": "25-28",
+   "registered": true,
+   "label": "利未人"
+  },
+  {
+   "id": "elders_b",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.3
+   ],
+   "action": "与大卫一同抬约柜上来的以色列长老与千夫长",
+   "ref": "代上 15:25",
+   "verses": "25-28",
+   "registered": true,
+   "label": "长老"
+  },
+  {
+   "id": "bulls_b",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.9
+   ],
+   "action": "神赐恩后所献的七只公牛",
+   "ref": "代上 15:26",
+   "verses": "26",
+   "registered": true,
+   "count": 7,
+   "spread": 0.8
+  },
+  {
+   "id": "rams_b",
+   "asset": "fauna.ram",
+   "anchor": "center",
+   "at": [
+    2.7,
+    -0.6
+   ],
+   "action": "所献的七只公羊",
+   "ref": "代上 15:26",
+   "verses": "26",
+   "registered": true,
+   "count": 7,
+   "spread": 0.8
+  },
+  {
+   "id": "shofar_b",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.9
+   ],
+   "action": "以色列众人吹的角",
+   "ref": "代上 15:28",
+   "verses": "28",
+   "registered": true
+  },
+  {
+   "id": "trumpets_b",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.9
+   ],
+   "action": "欢呼中所吹的号",
+   "ref": "代上 15:28",
+   "verses": "28",
+   "registered": true
+  },
+  {
+   "id": "michal",
+   "asset": "person.michal.princess",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.4
+   ],
+   "action": "从窗户观看、见大卫跳舞心里轻视他的扫罗的女儿米甲",
+   "ref": "代上 15:29",
+   "verses": "29",
+   "registered": true,
+   "label": "米甲"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "预备帐幕，召利未人",
+   "focus": [
+    "david_a",
+    "zadok",
+    "abiathar",
+    "levite_chiefs",
+    "singers_a",
+    "tent_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "25-29",
+   "title": "抬约柜上大卫城",
+   "focus": [
+    "david_b",
+    "ark_b",
+    "levites_b",
+    "elders_b",
+    "michal"
+   ]
+  }
+ ]
+}

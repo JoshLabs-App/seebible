@@ -1,0 +1,447 @@
+{
+ "book": "gen",
+ "chapter": 37,
+ "status": "reviewed",
+ "description": "约瑟十七岁，与哥哥们一同牧羊；父亲以色列爱约瑟，给他作了一件彩衣，哥哥们就恨他，他又述说所作的梦，哥哥们越发嫉妒。以色列打发约瑟出希伯仑谷去看哥哥们，他到了示剑，有人告诉他哥哥们往多坍去了。哥哥们剥了他的彩衣，把他丢在没有水的空坑里；流便想救他，犹大提议卖他，米甸的商人把他从坑里拉上来，卖给以实玛利人，得了二十舍客勒银子。他们把彩衣染了公山羊的血，送给父亲，雅各认出是儿子的外衣，撕裂衣服，为他悲哀了多日。米甸人把约瑟卖到埃及，卖给法老的内臣护卫长波提乏。",
+ "place": {
+  "id": "gen_dothan",
+  "zh": "希伯仑谷 · 示剑 · 多坍",
+  "ref": "创 37:17"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 37:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "3-14",
+   "id": "jacob",
+   "asset": "person.jacob.adult",
+   "at": [
+    -0.4,
+    0.7
+   ],
+   "action": "爱约瑟，给他作彩衣，听了他的梦斥责他，后打发他去看哥哥们",
+   "ref": "创 37:3",
+   "label": "雅各",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-14",
+   "id": "joseph",
+   "asset": "person.joseph.young",
+   "at": [
+    1.0,
+    0.9
+   ],
+   "action": "十七岁与哥哥们牧羊，穿着父亲所作的彩衣，述说梦，奉命去看哥哥们",
+   "ref": "创 37:2",
+   "label": "约瑟",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-11",
+   "id": "brothers_home",
+   "asset": "person.nations.placeholder",
+   "at": [
+    2.9,
+    1.0
+   ],
+   "action": "恨约瑟、嫉妒他的哥哥们",
+   "ref": "创 37:4",
+   "count": 2,
+   "spread": 0.6,
+   "label": "哥哥们",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2",
+   "id": "sheep_home",
+   "asset": "fauna.sheep",
+   "at": [
+    -2.9,
+    -0.4
+   ],
+   "action": "约瑟与哥哥们牧养的羊群",
+   "ref": "创 37:2",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-4",
+   "id": "coat_given",
+   "asset": "prop.coat_of_many_colors",
+   "at": [
+    -1.9,
+    0.1
+   ],
+   "action": "以色列给约瑟作的彩衣",
+   "ref": "创 37:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-17",
+   "id": "joseph_field",
+   "asset": "person.joseph.young",
+   "at": [
+    -0.6,
+    0.9
+   ],
+   "action": "到了示剑，在田野走迷了路，问知哥哥们往多坍去了",
+   "ref": "创 37:15",
+   "label": "约瑟",
+   "enterFrom": "joseph",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-17",
+   "id": "man_field",
+   "asset": "person.nations.placeholder",
+   "at": [
+    1.0,
+    0.9
+   ],
+   "action": "在田野遇见约瑟、告诉他哥哥们往多坍去的人",
+   "ref": "创 37:15",
+   "label": "那人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-23",
+   "id": "joseph_dothan",
+   "asset": "person.joseph.young",
+   "at": [
+    -2.4,
+    0.9
+   ],
+   "action": "来到多坍，被哥哥们剥了彩衣",
+   "ref": "创 37:18",
+   "label": "约瑟",
+   "enterFrom": "joseph_field",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-32",
+   "id": "brothers_dothan",
+   "asset": "person.nations.placeholder",
+   "at": [
+    -0.4,
+    1.0
+   ],
+   "action": "远远看见约瑟、商议害他的哥哥们",
+   "ref": "创 37:18",
+   "count": 3,
+   "spread": 0.6,
+   "label": "哥哥们",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-24",
+   "id": "reuben",
+   "asset": "person.reuben.adult",
+   "at": [
+    1.2,
+    0.8
+   ],
+   "action": "劝众人不可害他命，要把他从他们手里救出来",
+   "ref": "创 37:21",
+   "label": "流便",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "26-27",
+   "id": "judah",
+   "asset": "person.judah.prime",
+   "at": [
+    1.2,
+    0.8
+   ],
+   "action": "提议把约瑟卖给以实玛利人",
+   "ref": "创 37:26",
+   "label": "犹大",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "24-29",
+   "id": "pit",
+   "asset": "prop.pit_dry",
+   "at": [
+    0.4,
+    -0.7
+   ],
+   "action": "约瑟被丢进的空坑，里头没有水",
+   "ref": "创 37:24",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "23",
+   "id": "coat_stripped",
+   "asset": "prop.coat_of_many_colors",
+   "at": [
+    -1.3,
+    0.1
+   ],
+   "action": "被哥哥们剥下的彩衣",
+   "ref": "创 37:23",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-28",
+   "id": "camels_caravan",
+   "asset": "fauna.camel",
+   "at": [
+    3.0,
+    -0.4
+   ],
+   "action": "驮着香料、乳香、没药往埃及去的以实玛利商队",
+   "ref": "创 37:25",
+   "count": 2,
+   "spread": 0.8,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-28",
+   "id": "packs",
+   "asset": "prop.caravan_packs",
+   "at": [
+    2.0,
+    -0.8
+   ],
+   "action": "商队驮的香料、乳香、没药",
+   "ref": "创 37:25",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "28",
+   "id": "merchants",
+   "asset": "person.visitor.placeholder",
+   "at": [
+    2.6,
+    1.0
+   ],
+   "action": "经过的米甸商人，把约瑟买走",
+   "ref": "创 37:28",
+   "count": 2,
+   "spread": 0.6,
+   "label": "商人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "28",
+   "id": "joseph_sold",
+   "asset": "person.joseph.young",
+   "at": [
+    -1.8,
+    0.9
+   ],
+   "action": "被从坑里拉上来，卖了二十舍客勒银子，带往埃及",
+   "ref": "创 37:28",
+   "label": "约瑟",
+   "enterFrom": "joseph_dothan",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "29-30",
+   "id": "reuben_back",
+   "asset": "person.reuben.adult",
+   "at": [
+    1.5,
+    0.8
+   ],
+   "action": "回到坑边，不见约瑟，就撕裂衣服",
+   "ref": "创 37:29",
+   "label": "流便",
+   "enterFrom": "reuben",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "31",
+   "id": "goat_killed",
+   "asset": "fauna.goat",
+   "at": [
+    -2.5,
+    0.2
+   ],
+   "action": "哥哥们宰杀的公山羊，血染彩衣",
+   "ref": "创 37:31",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "31-33",
+   "id": "coat_blood",
+   "asset": "prop.coat_of_many_colors",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "染了羊血、送到父亲那里的彩衣",
+   "ref": "创 37:32",
+   "walk": [
+    {
+     "from": 33,
+     "at": [
+      0.9,
+      0.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "33-35",
+   "id": "jacob_mourn",
+   "asset": "person.jacob.adult",
+   "at": [
+    -0.8,
+    0.7
+   ],
+   "action": "认出是儿子的外衣，撕裂衣服，为约瑟悲哀多日",
+   "ref": "创 37:33",
+   "label": "雅各",
+   "enterFrom": "jacob",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "35",
+   "id": "children",
+   "asset": "person.nations.placeholder",
+   "at": [
+    2.2,
+    0.9
+   ],
+   "action": "起来安慰雅各的儿女",
+   "ref": "创 37:35",
+   "count": 2,
+   "spread": 0.6,
+   "label": "儿女",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "36",
+   "id": "joseph_egypt",
+   "asset": "person.joseph.young",
+   "at": [
+    -0.8,
+    0.9
+   ],
+   "action": "被米甸人在埃及卖了",
+   "ref": "创 37:36",
+   "label": "约瑟",
+   "enterFrom": "joseph_sold",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "36",
+   "id": "potiphar",
+   "asset": "person.potiphar.middle",
+   "at": [
+    1.0,
+    0.9
+   ],
+   "action": "法老的内臣护卫长，买了约瑟",
+   "ref": "创 37:36",
+   "label": "波提乏",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "约瑟与彩衣",
+   "focus": [
+    "joseph",
+    "jacob",
+    "coat_given",
+    "brothers_home"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-14",
+   "title": "奉命去看哥哥们",
+   "focus": [
+    "jacob",
+    "joseph"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-17",
+   "title": "示剑田野遇人",
+   "focus": [
+    "joseph_field",
+    "man_field"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "18-28",
+   "title": "坑里与二十舍客勒",
+   "focus": [
+    "joseph_dothan",
+    "brothers_dothan",
+    "reuben",
+    "judah",
+    "pit",
+    "camels_caravan"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "29-32",
+   "title": "染血的彩衣",
+   "focus": [
+    "reuben_back",
+    "goat_killed",
+    "coat_blood",
+    "brothers_dothan"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "33-35",
+   "title": "雅各认衣悲哀",
+   "focus": [
+    "jacob_mourn",
+    "coat_blood",
+    "children"
+   ]
+  },
+  {
+   "id": "s7",
+   "verses": "36",
+   "title": "卖到波提乏家",
+   "focus": [
+    "joseph_egypt",
+    "potiphar"
+   ]
+  }
+ ]
+}

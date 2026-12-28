@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 41,
+ "status": "reviewed",
+ "description": "量度圣殿廊门外殿与内殿至圣所墙柱尺寸，察看三层共三十间旁屋及高月台、殿后屋子与木祭坛，并墙上和门扇上所雕刻的二脸基路伯与棕树。（新圣殿与新地异象章，按规则不将异象圣殿画为实物，呈现以西结持苇领受并记录异象的安静背景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 41:1"
+ },
+ "time": {
+  "zh": "被掳第二十五年年初",
+  "ref": "结 41:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 41:1",
+   "verses": "1-26",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 41:1",
+   "verses": "1-26",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-26",
+   "title": "异象量外殿至圣所旁屋与木坛",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

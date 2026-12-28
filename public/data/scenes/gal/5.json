@@ -1,0 +1,65 @@
+{
+  "book": "gal",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "劝勉不可再被奴仆的轭挟制受割礼而与基督隔绝，唯独生发仁爱的信心才有功效；警告不可将自由当作放纵肉体的机会反要爱心服事，免得相咬相吞彼此消灭。阐明情欲与圣灵相争，列举奸淫拜偶像结党嫉妒等肉体之事绝不能承受神国；颂述圣灵所结果子乃仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制。",
+  "place": {
+    "id": "ap_antioch_syria",
+    "zh": "叙利亚安提阿（拟）",
+    "ref": "加 5:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "加 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "加 5:1",
+      "verses": "1-26",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "加 5:1",
+      "verses": "1-26",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "站稳基督自由与爱心服事",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "16-26",
+      "title": "顺圣灵而行结出圣灵果子",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

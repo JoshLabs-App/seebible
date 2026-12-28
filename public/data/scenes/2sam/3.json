@@ -1,0 +1,363 @@
+{
+ "book": "2sam",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "扫罗家与大卫家争战许久，大卫在希伯仑生六个儿子。押尼珥因妃嫔利斯巴被伊施波设责备，遂转谋助大卫并从帕铁处接回米甲；押尼珥带二十人至希伯仑与大卫立约赴宴。约押归来从西拉井追回押尼珥，在希伯仑城门瓮洞刺杀之报弟仇，大卫举哀并厚葬押尼珥。",
+ "place": {
+  "id": "ke_tekoa",
+  "zh": "希伯仑",
+  "ref": "撒下 3:1"
+ },
+ "time": {
+  "zh": "直到日落",
+  "ref": "撒下 3:35",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "大卫家日见强盛，在希伯仑生六个儿子",
+   "ref": "撒下 3:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "abner_break",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.3
+   ],
+   "action": "因利斯巴之事怒斥伊施波设，决意废扫罗位立大卫并护送米甲",
+   "ref": "撒下 3:8",
+   "verses": "6-16",
+   "registered": true,
+   "label": "押尼珥"
+  },
+  {
+   "id": "ishbosheth",
+   "asset": "person.ishbosheth.young",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.5
+   ],
+   "action": "责备押尼珥后因惧怕不敢回答，打发人接回米甲",
+   "ref": "撒下 3:7",
+   "verses": "6-15",
+   "registered": true,
+   "label": "伊施波设"
+  },
+  {
+   "id": "michal",
+   "asset": "person.michal.princess",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.7
+   ],
+   "action": "大卫之妻米甲从帕铁处被接回，行至巴户琳",
+   "ref": "撒下 3:15",
+   "verses": "13-16",
+   "registered": true,
+   "label": "米甲",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      -0.6,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paltiel",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.9
+   ],
+   "action": "拉亿的儿子帕铁一面走一面哭跟到巴户琳，听押尼珥喝止而回",
+   "ref": "撒下 3:16",
+   "verses": "15-16",
+   "registered": true,
+   "label": "帕铁",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      3.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_covenant",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    -0.4
+   ],
+   "action": "在希伯仑设摆筵席款待押尼珥并平平安安送他去",
+   "ref": "撒下 3:20",
+   "verses": "17-21",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david"
+  },
+  {
+   "id": "abner_hebron",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.2
+   ],
+   "action": "与以色列长老和便雅悯人说话后，带二十人赴希伯仑见大卫立约",
+   "ref": "撒下 3:20",
+   "verses": "17-21",
+   "registered": true,
+   "label": "押尼珥",
+   "enterFrom": "abner_break",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.4,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abner_men",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.8
+   ],
+   "action": "随同押尼珥来到希伯仑见大卫的二十个人",
+   "ref": "撒下 3:20",
+   "verses": "20-21",
+   "registered": true,
+   "label": "二十随从"
+  },
+  {
+   "id": "feast_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.1
+   ],
+   "action": "大卫为押尼珥和他带来的人设摆的筵席",
+   "ref": "撒下 3:20",
+   "verses": "20-21",
+   "registered": true
+  },
+  {
+   "id": "hebron_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.8
+   ],
+   "action": "希伯仑城门瓮洞，约押假作说机密话刺死押尼珥之处",
+   "ref": "撒下 3:27",
+   "verses": "26-31",
+   "registered": true
+  },
+  {
+   "id": "well_sirah",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -1.2
+   ],
+   "action": "西拉井，约押打发人在此追上押尼珥带回",
+   "ref": "撒下 3:26",
+   "verses": "26",
+   "registered": true
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.2
+   ],
+   "action": "归来责备大卫并派人追回押尼珥，在城门瓮洞刺杀之报弟仇",
+   "ref": "撒下 3:27",
+   "verses": "22-39",
+   "registered": true,
+   "label": "约押",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      0.2,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    0.4
+   ],
+   "action": "同约押一齐杀押尼珥报兄弟亚撒黑的仇",
+   "ref": "撒下 3:30",
+   "verses": "22-39",
+   "registered": true,
+   "label": "亚比筛"
+  },
+  {
+   "id": "joab_messengers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    2.3,
+    -0.8
+   ],
+   "action": "约押暗中差往西拉井追回押尼珥的人",
+   "ref": "撒下 3:26",
+   "verses": "26",
+   "registered": true,
+   "label": "使者"
+  },
+  {
+   "id": "abner_gate",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.2
+   ],
+   "action": "从西拉井被带回希伯仑城门瓮洞遇害",
+   "ref": "撒下 3:27",
+   "verses": "26-27",
+   "registered": true,
+   "label": "押尼珥",
+   "enterFrom": "abner_hebron",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      0.8,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_mourn",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "自证无流血之罪，吩咐撕衣束麻跟在棺后放声举哀",
+   "ref": "撒下 3:31",
+   "verses": "28-39",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_covenant"
+  },
+  {
+   "id": "mourners",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    1.3
+   ],
+   "action": "随大卫撕裂衣服腰束麻布在押尼珥棺前哀哭的众民",
+   "ref": "撒下 3:31",
+   "verses": "31-36",
+   "registered": true,
+   "label": "众民"
+  },
+  {
+   "id": "tomb_abner",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    2.4,
+    1.2
+   ],
+   "action": "希伯仑押尼珥的坟墓",
+   "ref": "撒下 3:32",
+   "verses": "32",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "大卫在希伯仑 · 家室日渐强盛",
+   "focus": [
+    "david"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-16",
+   "title": "押尼珥与伊施波设决裂 · 接回米甲",
+   "focus": [
+    "abner_break",
+    "ishbosheth",
+    "michal",
+    "paltiel"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-21",
+   "title": "押尼珥带二十人 · 希伯仑立约赴宴",
+   "focus": [
+    "david_covenant",
+    "abner_hebron",
+    "abner_men",
+    "feast_table"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "22-39",
+   "title": "约押刺死押尼珥 · 大卫穿麻举哀",
+   "focus": [
+    "hebron_gate",
+    "well_sirah",
+    "joab",
+    "abishai",
+    "joab_messengers",
+    "abner_gate",
+    "david_mourn",
+    "mourners",
+    "tomb_abner"
+   ]
+  }
+ ]
+}

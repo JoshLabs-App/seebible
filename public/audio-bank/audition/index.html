@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>圣经世界 · 全本 160 项声音资产试听台</title>
+  <style>
+    :root {
+      --bg-page: #f3ede2;
+      --bg-card: #fbf8f3;
+      --bg-subtle: #ebe3d3;
+      --text-main: #221c15;
+      --text-sub: #5c5042;
+      --text-muted: #8a7b69;
+      --accent: #9c5a25;
+      --accent-soft: rgba(156, 90, 37, 0.13);
+      --river: #2d6f73;
+      --river-soft: rgba(45, 111, 115, 0.13);
+      --border: rgba(68, 53, 36, 0.14);
+      --radius: 14px;
+      --font-serif: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #171411;
+        --bg-card: #221d18;
+        --bg-subtle: #2d261f;
+        --text-main: #f3ece1;
+        --text-sub: #c6b9a6;
+        --text-muted: #938471;
+        --accent: #d99b52;
+        --accent-soft: rgba(217, 155, 82, 0.18);
+        --river: #62b0b5;
+        --river-soft: rgba(98, 176, 181, 0.18);
+        --border: rgba(243, 236, 225, 0.12);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      padding-bottom: 108px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 20px 16px; }
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    .hero-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px; }
+    h1 { margin: 0; font-family: var(--font-serif); font-size: 22px; font-weight: 700; }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .sub { margin: 6px 0 0; font-size: 13px; color: var(--text-sub); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+      align-items: center;
+    }
+    .search {
+      flex: 1 1 240px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 14px;
+      outline: none;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn.active {
+      background: var(--accent);
+      color: #fdfaf5;
+      border-color: var(--accent);
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+    .tab {
+      white-space: nowrap;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-sub);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 10px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .card.playing {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .play-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      cursor: pointer;
+      margin-top: 2px;
+    }
+    .card.playing .play-btn {
+      background: var(--accent);
+      color: #fdfaf5;
+      border-color: var(--accent);
+    }
+    .meta { min-width: 0; flex: 1; }
+    .row1 { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .no { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; color: var(--text-muted); }
+    .title { font-weight: 700; font-size: 14.5px; }
+    .badge {
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--river-soft);
+      color: var(--river);
+      font-weight: 600;
+    }
+    .id-line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      word-break: break-all;
+    }
+    .desc { font-size: 12.5px; color: var(--text-sub); margin-top: 4px; }
+    .refs { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
+    .player-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      z-index: 50;
+    }
+    .player-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .now-info { flex: 1 1 220px; min-width: 0; }
+    .now-title { font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .now-sub { font-size: 12px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .scrub { flex: 2 1 260px; display: flex; align-items: center; gap: 8px; font-size: 12px; font-variant-numeric: tabular-nums; color: var(--text-muted); }
+    .scrub input[type='range'] { flex: 1; accent-color: var(--accent); }
+    svg { width: 16px; height: 16px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-top">
+        <h1>看到 · 圣经世界 · 全本 160 项声音资产试听台</h1>
+        <a class="back-link" href="/atlas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          返回 3D 圣经世界
+        </a>
+      </div>
+      <p class="sub">覆盖全本 66 卷 1,189 章 2,291 幕：32 首当代圣境配乐 · 10 项埃及十灾 · 20 条自然与特殊空间 · 6 条无词人群 · 24 种圣经生物 · 68 项名场面与古乐器音效（点击任一卡片即刻试听）。</p>
+    </div>
+
+    <div class="toolbar">
+      <input id="q" class="search" type="search" placeholder="搜索曲名、ID、圣经卷章或关键词（如：十灾、鸡叫、枯骨、大卫、玻璃海、山羊）..." />
+      <button id="seqBtn" class="btn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+        <span>顺序连播当前列表</span>
+      </button>
+      <button id="loopBtn" class="btn" type="button">
+        <span>单曲循环：按母带默认</span>
+      </button>
+    </div>
+
+    <div id="tabs" class="tabs"></div>
+    <div id="grid" class="grid"></div>
+  </div>
+
+  <div class="player-bar">
+    <div class="player-inner">
+      <button id="barPlay" class="play-btn" type="button" aria-label="播放或暂停">
+        <svg id="barIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg>
+      </button>
+      <div class="now-info">
+        <div id="nowTitle" class="now-title">尚未选择音轨（点击上方任意卡片开始试听）</div>
+        <div id="nowSub" class="now-sub">全库 160 项 .m4a 母带已就绪</div>
+      </div>
+      <div class="scrub">
+        <span id="curTime">0:00</span>
+        <input id="seek" type="range" min="0" max="1000" value="0" />
+        <span id="durTime">0:00</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ITEMS = [{"no":"001","group":"卷一 · 叙事配乐 (32)","id":"eden","name":"太初深海与伊甸晨光","detail":"玻璃音垫 · 毛毡钢琴泛音 · 弦乐","refs":"创 1–2；太 28 / 路 24 复活黎明；诗 8, 19, 104；启 21–22","url":"/audio/bgm/eden.m4a","kb":312,"isLoop":true},{"no":"002","group":"卷一 · 叙事配乐 (32)","id":"eden_fall","name":"伊甸失落与东门流放","detail":"极简冷调钢琴 · 单簧古笛 · 弱大提琴","refs":"创 3–5 堕落与该隐；创 11:1–9 巴别塔","url":"/audio-bank/bgm/eden_fall.m4a","kb":334,"isLoop":true},{"no":"003","group":"卷一 · 叙事配乐 (32)","id":"noah_rainbow","name":"方舟洪涛与虹约新天","detail":"低音大提琴涌浪 · 清亮竖琴水滴泛音","refs":"创 6–10 洪水方舟与挪亚彩虹之约","url":"/audio-bank/bgm/noah_rainbow.m4a","kb":334,"isLoop":true},{"no":"004","group":"卷一 · 叙事配乐 (32)","id":"covenant","name":"列祖星夜圣约与朝圣","detail":"独奏大提琴 · 钢琴 · 竖琴琶音","refs":"创 12–21, 24–36；出 8:22 歌珊地；书 13–24；诗 120–134；来 11","url":"/audio/bgm/covenant.m4a","kb":334,"isLoop":true},{"no":"005","group":"卷一 · 叙事配乐 (32)","id":"moriah_altar","name":"摩利亚山敬畏试炼","detail":"悬置高音弦泛音 · 深沉低音提琴留白","refs":"创 22 亚伯拉罕献以撒","url":"/audio-bank/bgm/moriah_altar.m4a","kb":334,"isLoop":true},{"no":"006","group":"卷一 · 叙事配乐 (32)","id":"patriarch_elegy","name":"列祖丧痛与旷野哀哭","detail":"低沉独奏中提琴 · 稀疏留白钢琴","refs":"创 23 撒拉安葬；创 37, 50 哀哭；民 14；太 2:18 拉玛哀哭","url":"/audio-bank/bgm/patriarch_elegy.m4a","kb":334,"isLoop":true},{"no":"007","group":"卷一 · 叙事配乐 (32)","id":"joseph_reunion","name":"约瑟苦尽荣升与骨肉相认","detail":"大提琴转温暖中提琴上行旋律 · 竖琴","refs":"创 39–49 约瑟在埃及荣升与弟兄相认祝福","url":"/audio-bank/bgm/joseph_reunion.m4a","kb":334,"isLoop":true},{"no":"008","group":"卷一 · 叙事配乐 (32)","id":"plagues_judgment","name":"埃及十灾审判张力","detail":"低音提琴暗流 · 大提琴顿音心跳脉冲","refs":"出 1, 5 苦工；出 7–12 十灾全程；珥 1–2；番 1–2；启 6, 9, 12–13, 16","url":"/audio-bank/bgm/plagues_judgment.m4a","kb":334,"isLoop":true},{"no":"009","group":"卷一 · 叙事配乐 (32)","id":"red_sea_jubilee","name":"红海分水与米利暗凯歌","detail":"羊皮框鼓律动 · 明亮弦乐与十弦琴齐奏","refs":"出 12:37–42 出兰塞；出 14–15 过红海赞美；书 6 得胜；士 5；启 15","url":"/audio-bank/bgm/red_sea_jubilee.m4a","kb":334,"isLoop":true},{"no":"010","group":"卷一 · 叙事配乐 (32)","id":"sinai","name":"西奈雷火与神圣敬畏","detail":"低音弦长音 · 峡谷混响 · 远山圆号","refs":"出 3–4, 19–24, 32–34；申 32；诗 18, 29, 97, 99；赛 6；结 1, 10；启 1, 8, 10, 20","url":"/audio/bgm/sinai.m4a","kb":287,"isLoop":true},{"no":"011","group":"卷一 · 叙事配乐 (32)","id":"tabernacle_liturgy","name":"会幕至圣所圣洁默观","detail":"温暖金色室内弦乐 · 长音竖琴共鸣","refs":"出 25–31, 35–40；利 1–27；民 1–9；结 40–48；来 1–10","url":"/audio-bank/bgm/tabernacle_liturgy.m4a","kb":259,"isLoop":true},{"no":"012","group":"卷一 · 叙事配乐 (32)","id":"moab_testament","name":"旷野行旅与尼波山遗训","detail":"苍凉宽广大提琴 · 木笛史诗托付感","refs":"出 13, 16–18；民 10–36；申命记 1–34 全卷","url":"/audio-bank/bgm/moab_testament.m4a","kb":334,"isLoop":true},{"no":"013","group":"卷一 · 叙事配乐 (32)","id":"conquest_march","name":"应许征战与约旦立石","detail":"低音框鼓 · 远景角声 · 大提琴断奏","refs":"书 1–12；士 1–18；撒上 17；结 38–39；鸿 1–3；启 19:11–21","url":"/audio-bank/bgm/conquest_march.m4a","kb":334,"isLoop":true},{"no":"014","group":"卷一 · 叙事配乐 (32)","id":"ruth_harvest","name":"伯利恒麦田与恩慈团契","detail":"田园木笛 · 温暖弦乐四重奏 · 拨弦","refs":"路得记 1–4 全卷；撒上 1–3 哈拿祷告与童子撒母耳","url":"/audio-bank/bgm/ruth_harvest.m4a","kb":321,"isLoop":true},{"no":"015","group":"卷一 · 叙事配乐 (32)","id":"shepherd_shadow","name":"牧野十弦琴与王室幽暗","detail":"独奏十弦琴 · 低沉中提琴持续音","refs":"撒上 4–16, 18–30；撒下 2–5, 11–17, 20–24；祈祷诗篇","url":"/audio-bank/bgm/shepherd_shadow.m4a","kb":334,"isLoop":true},{"no":"016","group":"卷一 · 叙事配乐 (32)","id":"temple_psalms","name":"所罗门圣殿辉煌荣光","detail":"毛毡钢琴 · 大提琴 · 十弦竖琴和鸣","refs":"撒下 6–10；王上 1–11；代上 1–29；代下 1–35；太 21；徒 3–5；启 4–5","url":"/audio/bgm/temple_psalms.m4a","kb":334,"isLoop":true},{"no":"017","group":"卷一 · 叙事配乐 (32)","id":"prophet_fire","name":"先知荒野烈火与神迹张力","detail":"古双簧芦笛 · 大提琴震音 · 疏落石磬","refs":"王上 12–22；王下 1–16；但 3, 6；摩 1–8；拿 1；亚 1–7；玛 1–3","url":"/audio-bank/bgm/prophet_fire.m4a","kb":334,"isLoop":true},{"no":"018","group":"卷一 · 叙事配乐 (32)","id":"siege_lament","name":"围城焚殿与锡安哀歌","detail":"独奏大提琴 · D 小调芦笛慢板残响","refs":"士 19–21；撒上 31；撒下 1, 18–19；王下 17–25；耶 39, 52；哀 1–5；启 18","url":"/audio-bank/bgm/siege_lament.m4a","kb":334,"isLoop":true},{"no":"019","group":"卷一 · 叙事配乐 (32)","id":"susa_return","name":"书珊宫廷与被掳归回立基","detail":"乌德拨弦 · 温暖木笛 · 节庆轻框鼓","refs":"代下 36:22–23；拉 1–8；尼 1–11, 13；斯 1–3, 5–10；但 1–2, 4；该 1–2","url":"/audio-bank/bgm/susa_return.m4a","kb":334,"isLoop":true},{"no":"020","group":"卷一 · 叙事配乐 (32)","id":"job_whirlwind","name":"约伯炉灰苦难与旋风解答","detail":"苍凉中提琴渐入宏阔星空管弦长音","refs":"约伯记 1–42；约拿书 2 章深渊祷告","url":"/audio-bank/bgm/job_whirlwind.m4a","kb":334,"isLoop":true},{"no":"021","group":"卷一 · 叙事配乐 (32)","id":"psalm_shepherd","name":"诗篇：青草溪水牧者安歇","detail":"十弦琴柔拨 · 暖木笛 · 柔和弦垫","refs":"诗 1, 23, 27, 37, 42, 62–63, 84, 91, 121, 131, 139；结 34；约 10 好牧人","url":"/audio-bank/bgm/psalm_shepherd.m4a","kb":325,"isLoop":true},{"no":"022","group":"卷一 · 叙事配乐 (32)","id":"hallel_cymbals","name":"诗篇：哈利路亚琴瑟大赞美","detail":"双竖琴交织 · 铜钹清泛音 · 欢欣弦乐","refs":"撒下 22；代下 20；尼 12；诗 95–100, 113–118, 145–150；启 11, 14, 19:1–10","url":"/audio-bank/bgm/hallel_cymbals.m4a","kb":334,"isLoop":true},{"no":"023","group":"卷一 · 叙事配乐 (32)","id":"wisdom_courtyard","name":"箴言：城门智慧清朗拨弦","detail":"明快原声拨弦 · 温暖木质泛音","refs":"箴言 1–7, 9–31；提前 1–6；多 1–3；雅 1–5","url":"/audio-bank/bgm/wisdom_courtyard.m4a","kb":334,"isLoop":true},{"no":"024","group":"卷一 · 叙事配乐 (32)","id":"eccl_reflection","name":"传道书：日光之下风动留白","detail":"极简循环风琴音垫 · 独奏大提琴慢呼吸","refs":"传道书 1–12 全卷","url":"/audio-bank/bgm/eccl_reflection.m4a","kb":323,"isLoop":true},{"no":"025","group":"卷一 · 叙事配乐 (32)","id":"song_springtime","name":"雅歌：春日斑鸠与香草园","detail":"羊肠拨弦 · 双木笛深情对话","refs":"雅歌 1–8 全卷","url":"/audio-bank/bgm/song_springtime.m4a","kb":334,"isLoop":true},{"no":"026","group":"卷一 · 叙事配乐 (32)","id":"exile_lament","name":"先知守望与痛悔呼求","detail":"D 小调木笛 · 中提琴 · 稀疏钢琴","refs":"拉 9–10；诗 51, 130, 137；赛 1–39；耶 1–29, 34–51；结 2–33；何 1–13；哈 1–2","url":"/audio/bgm/exile_lament.m4a","kb":270,"isLoop":true},{"no":"027","group":"卷一 · 叙事配乐 (32)","id":"isaiah_comfort","name":"安慰百姓与复兴新约盼望","detail":"破暗转暖大调毛毡钢琴 · 双大提琴","refs":"赛 35, 40–52, 54–64；耶 30–33；结 36–37, 47；亚 8–14；罗 8；帖前后；彼前","url":"/audio-bank/bgm/isaiah_comfort.m4a","kb":334,"isLoop":true},{"no":"028","group":"卷一 · 叙事配乐 (32)","id":"nativity_wonder","name":"道成肉身与伯利恒马槽圣夜","detail":"晶莹竖琴泛音 · 极轻暖弦 · 远景牧笛","refs":"弥 4–5；马太福音 1–2；路加福音 1–2 降生与牧人朝拜","url":"/audio-bank/bgm/nativity_wonder.m4a","kb":300,"isLoop":true},{"no":"029","group":"卷一 · 叙事配乐 (32)","id":"galilee_grace","name":"加利利晨风与福音恩言","detail":"晨光钢琴 · 牧笛 · 小提琴","refs":"四福音登山宝训、加利利传道、比喻与医治；林前 13；约壹贰叁","url":"/audio/bgm/galilee_grace.m4a","kb":334,"isLoop":true},{"no":"030","group":"卷一 · 叙事配乐 (32)","id":"upper_room_farewell","name":"楼房洗脚圣餐与临别祷告","detail":"内省大提琴 · 低音竖琴温厚嘱托","refs":"约 13–17；太 26 / 可 14 / 路 22 圣餐；徒 20；林前 11；弗 / 西 / 门 / 提后","url":"/audio-bank/bgm/upper_room_farewell.m4a","kb":327,"isLoop":true},{"no":"031","group":"卷一 · 叙事配乐 (32)","id":"passion_vigil","name":"客西马尼守望与十架静默","detail":"极克制慢板大提琴与中提琴长混响","refs":"诗 22, 69, 88；赛 53；太 26:36–27:66；可 14–15；路 22–23；约 11, 18–19；徒 7；腓 2","url":"/audio/bgm/passion_vigil.m4a","kb":334,"isLoop":true},{"no":"032","group":"卷一 · 叙事配乐 (32)","id":"roman_voyage","name":"使徒远航与地中海宣教","detail":"推进感中提琴分解和弦 · 海风管弦","refs":"使徒行传 2, 6, 8–19, 21–28；罗 1–7, 9–16；林前 1–10, 12, 14, 16；林后；加；启 2–3","url":"/audio/bgm/roman_voyage.m4a","kb":334,"isLoop":true},{"no":"033","group":"卷二 · 埃及十灾 (10)","id":"plague_01_blood_nile","name":"第一灾：尼罗血水暗涌","detail":"河水粘稠浊重暗流与鱼群拍水渐寂","refs":"出 7:14–25 杖击尼罗河水变血；启 16:3–4 海与江河变血","url":"/audio-bank/plagues/plague_01_blood_nile.m4a","kb":193,"isLoop":true},{"no":"034","group":"卷二 · 埃及十灾 (10)","id":"plague_02_frogs","name":"第二灾：遍地蛙群鼓噪","detail":"河泽与宫室多声部密集蛙鸣合唱","refs":"出 8:1–15 青蛙遮满埃及地","url":"/audio-bank/plagues/plague_02_frogs.m4a","kb":200,"isLoop":true},{"no":"035","group":"卷二 · 埃及十灾 (10)","id":"plague_03_lice_dust","name":"第三灾：击尘化虱微响","detail":"杖击干土脆响与高频微粒密集窸窣","refs":"出 8:16–19 尘土在埃及遍地人畜身上变虱","url":"/audio-bank/plagues/plague_03_lice_dust.m4a","kb":200,"isLoop":true},{"no":"036","group":"卷二 · 埃及十灾 (10)","id":"plague_04_flies_swarm","name":"第四灾：成群蝇灾嗡鸣","detail":"厚重成群苍蝇嗡鸣（与歌珊地静音反差）","refs":"出 8:20–32 成群苍蝇进入法老宫殿与埃及人房屋","url":"/audio-bank/plagues/plague_04_flies_swarm.m4a","kb":200,"isLoop":true},{"no":"037","group":"卷二 · 埃及十灾 (10)","id":"plague_05_pestilence","name":"第五灾：田间畜疫哀鸣","detail":"旷野低风与牛羊虚弱低喘沉闷气息","refs":"出 9:1–7 埃及田间牲畜染重疫","url":"/audio-bank/plagues/plague_05_pestilence.m4a","kb":200,"isLoop":true},{"no":"038","group":"卷二 · 埃及十灾 (10)","id":"plague_06_boils_soot","name":"第六灾：扬灰起泡疮灾","detail":"炉灰向天扬散风声与灼热灰烬细碎噼啪","refs":"出 9:8–12 向天扬起炉灰成起泡的疮","url":"/audio-bank/plagues/plague_06_boils_soot.m4a","kb":201,"isLoop":true},{"no":"039","group":"卷二 · 埃及十灾 (10)","id":"plague_07_hail_fire","name":"第七灾：冰雹与火交加","detail":"硬冰雹密集砸石、雷轰与火在雹中奔走","refs":"出 9:13–35 雷轰冰雹与火；书 10:11 基遍冰雹；启 16:21","url":"/audio-bank/plagues/plague_07_hail_fire.m4a","kb":201,"isLoop":true},{"no":"040","group":"卷二 · 埃及十灾 (10)","id":"plague_08_locust_wind","name":"第八灾：东风遮天蝗群","detail":"猛烈东风与百万蝗虫振翅啃食枝叶脆响","refs":"出 10:1–20 蝗灾遮满地面；珥 1:4–2:11；启 9:3","url":"/audio-bank/plagues/plague_08_locust_wind.m4a","kb":200,"isLoop":true},{"no":"041","group":"卷二 · 埃及十灾 (10)","id":"plague_09_darkness_void","name":"第九灾：三日幽暗压迫","detail":"超低频浓黑空气压迫感（无光死寂声场）","refs":"出 10:21–29 三日黑暗；太 27:45 午正到申初遍地黑暗","url":"/audio-bank/plagues/plague_09_darkness_void.m4a","kb":200,"isLoop":true},{"no":"042","group":"卷二 · 埃及十灾 (10)","id":"plague_10_passover_wail","name":"第十灾：逾越半夜哀号","detail":"静夜风火转远景去词化全地悲泣浪潮","refs":"出 12:29–36 半夜击杀埃及长子与大哀号","url":"/audio-bank/plagues/plague_10_passover_wail.m4a","kb":201,"isLoop":true},{"no":"043","group":"卷三 · 自然与特殊空间 (20)","id":"deep_ocean","name":"深海波涛涌动","detail":"渊面大水与地中海深沉浪涌","refs":"创 1:1–10；出 14；拿 1–2；徒 27；启 1 拔摩海岛","url":"/audio/amb/deep_ocean.m4a","kb":245,"isLoop":true},{"no":"044","group":"卷三 · 自然与特殊空间 (20)","id":"river_brook","name":"河溪活水潺潺","detail":"约旦河、雅博渡口、以琳水泉清澈溪流","refs":"创 2, 32–33；出 2, 17；王上 17；诗 23, 42；结 47；启 22","url":"/audio/amb/river_brook.m4a","kb":245,"isLoop":true},{"no":"045","group":"卷三 · 自然与特殊空间 (20)","id":"forest_birds","name":"园林清晨鸟鸣","detail":"伊甸果园、黎巴嫩香柏林与复活园墓晨鸟","refs":"创 1:20–31, 2；歌 2；太 28 / 路 24 复活清晨园墓","url":"/audio/amb/forest_birds.m4a","kb":245,"isLoop":true},{"no":"046","group":"卷三 · 自然与特殊空间 (20)","id":"desert_wind","name":"旷野山岭微风","detail":"南地、西奈与犹大旷野干净柔和风声","refs":"创 21；出 16；申 1–34；伯 3–37；结 37 平原；太 4","url":"/audio/amb/desert_wind.m4a","kb":245,"isLoop":true},{"no":"047","group":"卷三 · 自然与特殊空间 (20)","id":"hearth_fire","name":"祭坛营火噼啪","detail":"燔祭坛柴火、荆棘火焰与海边炭火","refs":"创 22；出 3, 12, 19；王上 18；徒 2 五旬节、28 马耳他","url":"/audio/amb/hearth_fire.m4a","kb":245,"isLoop":true},{"no":"048","group":"卷三 · 自然与特殊空间 (20)","id":"rain_deluge","name":"甘霖大雨滂沱","detail":"方舟四十昼夜大雨与迦密山天降沛雨","refs":"创 7 洪水降雨；王上 18:45 大雨；拉 10:9；珥 2:23","url":"/audio/amb/rain_deluge.m4a","kb":240,"isLoop":true},{"no":"049","group":"卷三 · 自然与特殊空间 (20)","id":"storm_thunder","name":"雷轰闪电狂风","detail":"西奈山雷轰、加利利海风浪与友拉革罗暴风","refs":"出 9, 19；伯 38–41；诗 29；可 4:37；徒 27；启 6, 8, 10","url":"/audio/amb/storm_thunder.m4a","kb":241,"isLoop":true},{"no":"050","group":"卷三 · 自然与特殊空间 (20)","id":"night_crickets","name":"星夜虫鸣守望","detail":"列祖数星之夜、逾越守夜与客西马尼夜色","refs":"创 15, 28, 32；出 11–12；士 7；尼 2；太 26 客西马尼","url":"/audio/amb/night_crickets.m4a","kb":240,"isLoop":true},{"no":"051","group":"卷三 · 自然与特殊空间 (20)","id":"ancient_city_gate","name":"古城石门风声","detail":"城门口长老坐堂与石板街巷远景空气","refs":"创 19, 23；得 4 伯利恒城门；箴 1–31；徒 17","url":"/audio/amb/ancient_city_gate.m4a","kb":240,"isLoop":true},{"no":"052","group":"卷三 · 自然与特殊空间 (20)","id":"caravan_footsteps","name":"古道沙砾行旅","detail":"列祖拔营迁徙、出埃及行军与以马忤斯同行","refs":"创 12, 31, 46；出 12:37；路 2:4, 24:13；来 11","url":"/audio/amb/caravan_footsteps.m4a","kb":240,"isLoop":true},{"no":"053","group":"卷三 · 自然与特殊空间 (20)","id":"ship_creak_sail","name":"古木帆船破浪","detail":"加利利木渔舟与地中海商船桅帆吱呀","refs":"结 27；拿 1；路 5；可 4, 6；徒 13, 21, 27","url":"/audio/amb/ship_creak_sail.m4a","kb":240,"isLoop":true},{"no":"054","group":"卷三 · 自然与特殊空间 (20)","id":"sanctuary_courtyard","name":"圣殿院宇回响","detail":"会幕院帷与所罗门/第二圣殿石廊庄严混响","refs":"出 40；利 1–27；王上 6, 8；代上下；诗 84, 150；路 2；来 9","url":"/audio/amb/sanctuary_courtyard.m4a","kb":241,"isLoop":true},{"no":"055","group":"卷三 · 自然与特殊空间 (20)","id":"bazaar_workshops","name":"古城百工市集","detail":"织机木梭、陶轮、铜匠轻敲与市井步履","refs":"尼 4 修墙百工；箴 31；徒 18 哥林多织帐棚、19 以弗所银匠","url":"/audio-bank/amb/bazaar_workshops.m4a","kb":201,"isLoop":true},{"no":"056","group":"卷三 · 自然与特殊空间 (20)","id":"harbor_dockside","name":"古海港泊船波涛","detail":"拍岸浪花、缆绳系桩与码头木板微响","refs":"王上 9:26 以旬迦别；结 27 推罗；拿 1:3 约帕；徒 10, 18；启 18","url":"/audio-bank/amb/harbor_dockside.m4a","kb":200,"isLoop":true},{"no":"057","group":"卷三 · 自然与特殊空间 (20)","id":"pasture_flock_loop","name":"旷野牧场羊群铜铃","detail":"羊群吃草摩挲与远景柔和铜牧铃循环","refs":"创 29–31；出 8:22 歌珊；诗 23；结 34；路 2:8 牧野；约 10","url":"/audio-bank/amb/pasture_flock_loop.m4a","kb":200,"isLoop":true},{"no":"058","group":"卷三 · 自然与特殊空间 (20)","id":"cave_tomb_echo","name":"洞穴墓室地牢混响","detail":"幽深石灰岩水滴与封闭石穴低频共鸣","refs":"创 23 麦比拉洞、40 监牢；撒上 22, 24；王上 19；但 6 狮坑；约 11；徒 12, 16","url":"/audio-bank/amb/cave_tomb_echo.m4a","kb":200,"isLoop":true},{"no":"059","group":"卷三 · 自然与特殊空间 (20)","id":"babel_brick_kiln","name":"踏泥制砖与窑火劳役","detail":"沉重踏泥节拍、木模拍砖与烧窑低鸣","refs":"创 11:3 巴别烧砖；出 1:14, 5:7 埃及督工制砖苦役","url":"/audio-bank/amb/babel_brick_kiln.m4a","kb":200,"isLoop":true},{"no":"060","group":"卷三 · 自然与特殊空间 (20)","id":"fiery_furnace_roar","name":"七倍烈火窑怒焰呼啸","detail":"高温火炉鼓风轰鸣与猛烈火焰翻腾","refs":"创 19:24 所多玛火雨；王下 25:9 焚城；但 3:19–27 烈火窑；启 19–20","url":"/audio-bank/amb/fiery_furnace_roar.m4a","kb":200,"isLoop":true},{"no":"061","group":"卷三 · 自然与特殊空间 (20)","id":"whale_belly_abyss","name":"大鱼腹中深渊水压心跳","detail":"万米深海幽闭水压共鸣与极慢巨兽脉动","refs":"约拿书 2:1–10 约拿在鱼腹中三日三夜祷告","url":"/audio-bank/amb/whale_belly_abyss.m4a","kb":200,"isLoop":true},{"no":"062","group":"卷三 · 自然与特殊空间 (20)","id":"crystal_sea_heaven","name":"宝座玻璃海空灵圣境","detail":"纯净水晶泛音长音与天上宝座空间共鸣","refs":"赛 6:1–4；结 1:22；但 7；路 2:13 天军；来 12:22；启 4–5, 7, 11, 14–15, 19, 21","url":"/audio-bank/amb/crystal_sea_heaven.m4a","kb":200,"isLoop":true},{"no":"063","group":"卷四 · 人群情绪声场 (6)","id":"crowd_pilgrim_walk","name":"朝圣众民同行步履","detail":"大群百姓草鞋沙砾同行与温和呼吸气息","refs":"出 12:37 出兰塞；书 3–6；诗 120–134 上行之诗；徒 2","url":"/audio-bank/crowd/crowd_pilgrim_walk.m4a","kb":200,"isLoop":true},{"no":"064","group":"卷四 · 人群情绪声场 (6)","id":"crowd_hushed_awe","name":"全会众敬畏屏息","detail":"衣袍微动、屏息肃立与庄严静默张力","refs":"出 11；撒上 17 两军对峙；尼 8 听律法书；哈 2:20；徒 1","url":"/audio-bank/crowd/crowd_hushed_awe.m4a","kb":200,"isLoop":true},{"no":"065","group":"卷四 · 人群情绪声场 (6)","id":"crowd_weeping_lament","name":"远景百姓集体哀哭","detail":"去词化低沉呜咽与麻衣摩挲悲悯声场","refs":"创 23, 50；出 12:30；民 14:1；王下 25；哀 1–5；拿 3；约 11；路 23:27；启 18","url":"/audio-bank/crowd/crowd_weeping_lament.m4a","kb":200,"isLoop":true},{"no":"066","group":"卷四 · 人群情绪声场 (6)","id":"crowd_joy_hosanna","name":"夹道棕枝欢呼赞美","detail":"棕树枝挥动、欢欣鼓舞与温暖共鸣浪潮","refs":"出 15；书 6；撒下 6 迎约柜；王上 1；代下 20；尼 12；斯 8–9；太 21 和散那；启 7, 19","url":"/audio-bank/crowd/crowd_joy_hosanna.m4a","kb":200,"isLoop":true},{"no":"067","group":"卷四 · 人群情绪声场 (6)","id":"crowd_uproar_tumult","name":"戏园与衙门众人喧嚷","detail":"去词化骚动声浪、杂沓脚步与紧张喧嚣","refs":"出 32:1 金牛犊喧哗；太 27:24 彼拉多院前；徒 19:29 以弗所戏园、21–23 营楼","url":"/audio-bank/crowd/crowd_uproar_tumult.m4a","kb":140,"isLoop":true},{"no":"068","group":"卷四 · 人群情绪声场 (6)","id":"crowd_ezra_weep_shout","name":"立殿根基哭声与欢呼交织","detail":"老年人痛哭与青年人欢呼浑成一片无法分辨","refs":"以斯拉记 3:12–13 所罗巴伯立圣殿根基专属声场","url":"/audio-bank/crowd/crowd_ezra_weep_shout.m4a","kb":200,"isLoop":true},{"no":"069","group":"卷五 · 圣经生物库 (24)","id":"sheep_ewes","name":"成年绵羊温顺低鸣","detail":"真实声带共振峰建模绵羊呼唤","refs":"创 1:24, 4:2, 22:13, 29–33；出 3:1, 9:3；诗 23；结 34；约 10","url":"/audio-bank/creatures/sheep_ewes.m4a","kb":15,"isLoop":false},{"no":"070","group":"卷五 · 圣经生物库 (24)","id":"lamb_bleat","name":"初生羊羔清亮颤鸣","detail":"逾越节羊羔与伯利恒牧野幼羔轻鸣","refs":"出 12:3–5 逾越节羊羔；赛 53:7；路 2:8；启 5:6","url":"/audio-bank/creatures/lamb_bleat.m4a","kb":12,"isLoop":false},{"no":"071","group":"卷五 · 圣经生物库 (24)","id":"goat_bleat","name":"山羊短促高频鸣叫","detail":"雅各斑点山羊与赎罪日阿撒泻勒山羊","refs":"创 27:9, 30:32, 32:14；利 16:8–22 赎罪日两只公山羊","url":"/audio-bank/creatures/goat_bleat.m4a","kb":11,"isLoop":false},{"no":"072","group":"卷五 · 圣经生物库 (24)","id":"cattle_ox_low","name":"公牛耕牛厚重低哞","detail":"胸腔共鸣低沉牛哞","refs":"创 1:24, 12:16, 41:2；出 9:3, 32；撒上 6:12 乳牛拉约柜；拿 3:7","url":"/audio-bank/creatures/cattle_ox_low.m4a","kb":23,"isLoop":false},{"no":"073","group":"卷五 · 圣经生物库 (24)","id":"camel_groan","name":"单峰骆驼喉音低鸣","detail":"老仆人十匹骆驼跪井旁与旷野商队","refs":"创 24:10–19 井旁十匹骆驼；创 31:17, 37:25；伯 1:3；太 3:4","url":"/audio-bank/creatures/camel_groan.m4a","kb":20,"isLoop":false},{"no":"074","group":"卷五 · 圣经生物库 (24)","id":"donkey_bray","name":"毛驴与驴驹双音短嘶","detail":"亚伯拉罕备驴、巴兰的驴与主骑驴驹进京","refs":"创 22:3；出 4:20；民 22:28 巴兰的驴；亚 9:9；太 21:2–7","url":"/audio-bank/creatures/donkey_bray.m4a","kb":21,"isLoop":false},{"no":"075","group":"卷五 · 圣经生物库 (24)","id":"horse_whinny_trot","name":"战马响鼻与石地踏蹄","detail":"骏马嘶鸣配六步清脆马蹄声","refs":"出 14:9, 23；王下 2, 6–7；伯 39:19–25；亚 1:8, 6:2；启 6, 19:11","url":"/audio-bank/creatures/horse_whinny_trot.m4a","kb":26,"isLoop":false},{"no":"076","group":"卷五 · 圣经生物库 (24)","id":"pig_herd_rush","name":"格拉森猪群奔崖落海","detail":"群猪惊叫奔突与扑入加利利海水花","refs":"马可福音 5:11–13 / 马太福音 8:30–32 格拉森猪群闯下山崖投海","url":"/audio-bank/creatures/pig_herd_rush.m4a","kb":28,"isLoop":false},{"no":"077","group":"卷五 · 圣经生物库 (24)","id":"dog_distant_bark","name":"远村看守犬吠","detail":"空旷夜野两声克制远景犬吠","refs":"出 11:7 狗不向以色列人摇舌；士 7:5；诗 22:16；太 15:27","url":"/audio-bank/creatures/dog_distant_bark.m4a","kb":18,"isLoop":false},{"no":"078","group":"卷五 · 圣经生物库 (24)","id":"deer_stag_brook","name":"溪畔牝鹿轻鸣","detail":"清晨溪水边母鹿柔和呼唤","refs":"创 49:21；诗篇 42:1 如鹿切慕溪水；歌 2:9, 8:14；哈 3:19","url":"/audio-bank/creatures/deer_stag_brook.m4a","kb":14,"isLoop":false},{"no":"079","group":"卷五 · 圣经生物库 (24)","id":"lion_roar_deep","name":"犹大雄狮威严低吼","detail":"深沉胸腔震动狮吼与石穴回响","refs":"士 14:5 参孙遇狮；撒上 17:34；但 6:16–24 狮子坑；摩 1:2, 3:8；彼前 5:8；启 5:5, 10:3","url":"/audio-bank/creatures/lion_roar_deep.m4a","kb":27,"isLoop":false},{"no":"080","group":"卷五 · 圣经生物库 (24)","id":"bear_growl_heavy","name":"林间母熊沉重低吼","detail":"低频喉音咆哮","refs":"撒上 17:34 大卫击杀狮熊；王下 2:24 伯特利林中两只母熊；但 7:5","url":"/audio-bank/creatures/bear_growl_heavy.m4a","kb":21,"isLoop":false},{"no":"081","group":"卷五 · 圣经生物库 (24)","id":"wolf_jackal_howl","name":"旷野豺狼悠远夜嗥","detail":"荒场与犹大旷野远景长嗥","refs":"创 49:27；赛 11:6, 13:22；结 22:27；太 4:1 / 可 1:13 与野兽同处；约 10:12","url":"/audio-bank/creatures/wolf_jackal_howl.m4a","kb":28,"isLoop":false},{"no":"082","group":"卷五 · 圣经生物库 (24)","id":"leviathan_deep_surge","name":"利维坦深潭翻腾巨涌","detail":"超低频深海巨兽翻涌水波","refs":"约伯记 41:1–34 鳄鱼/利维坦使深渊开滚；诗 104:26；赛 27:1；启 12–13 海中兽","url":"/audio-bank/creatures/leviathan_deep_surge.m4a","kb":34,"isLoop":false},{"no":"083","group":"卷五 · 圣经生物库 (24)","id":"rooster_crow_dawn","name":"破晓公鸡四节长啼","detail":"黎明清亮公鸡啼叫（彼得三次不认主专属）","refs":"太 26:74 / 可 14:72 / 路 22:60 / 约 18:27 立时鸡就叫了","url":"/audio-bank/creatures/rooster_crow_dawn.m4a","kb":29,"isLoop":false},{"no":"084","group":"卷五 · 圣经生物库 (24)","id":"dove_coo_flutter","name":"白鸽斑鸠咕咕与四拍振翅","detail":"柔和三声咕咕配四下轻盈羽翼拍动","refs":"创 8:8–12 方舟放鸽；利 12:8；歌 2:12 斑鸠声；路 2:24；太 3:16 圣灵仿佛鸽子","url":"/audio-bank/creatures/dove_coo_flutter.m4a","kb":25,"isLoop":false},{"no":"085","group":"卷五 · 圣经生物库 (24)","id":"raven_croak_wadi","name":"基立溪乌鸦双啼","detail":"空谷溪涧两声沙哑乌鸦啼叫","refs":"创 8:7 挪亚放出乌鸦；王上 17:4–6 基立溪旁乌鸦早晚叼饼和肉供养以利亚；路 12:24","url":"/audio-bank/creatures/raven_croak_wadi.m4a","kb":21,"isLoop":false},{"no":"086","group":"卷五 · 圣经生物库 (24)","id":"eagle_soar_cry","name":"高空雄鹰盘旋长啸","detail":"高山峡谷远景清越鹰鸣","refs":"出 19:4 如鹰背负；申 32:11；伯 39:27；赛 40:31 如鹰展翅上腾；启 4:7, 8:13","url":"/audio-bank/creatures/eagle_soar_cry.m4a","kb":18,"isLoop":false},{"no":"087","group":"卷五 · 圣经生物库 (24)","id":"sparrow_chirp_eaves","name":"圣殿房檐麻雀燕子清啭","detail":"四声轻快灵动雀鸟清鸣","refs":"诗篇 84:3 麻雀为自己找着房屋，燕子找着抱雏之窝；太 10:29","url":"/audio-bank/creatures/sparrow_chirp_eaves.m4a","kb":18,"isLoop":false},{"no":"088","group":"卷五 · 圣经生物库 (24)","id":"quail_flock_wings","name":"旷野鹌鹑成群扑翼遮营","detail":"十六连拍密集羽翼低飞扑动声","refs":"出埃及记 16:13 晚上有鹌鹑飞来遮满营；民数记 11:31 风刮鹌鹑由海面飞来","url":"/audio-bank/creatures/quail_flock_wings.m4a","kb":24,"isLoop":false},{"no":"089","group":"卷五 · 圣经生物库 (24)","id":"great_fish_breach","name":"创世与约拿大鱼破水换气","detail":"巨鲸喷气与破浪翻身重落深海","refs":"创 1:21 神造大鱼；约拿书 1:17 安排一条大鱼吞了约拿、2:10 吐在旱地","url":"/audio-bank/creatures/great_fish_breach.m4a","kb":32,"isLoop":false},{"no":"090","group":"卷五 · 圣经生物库 (24)","id":"fish_shoal_splash","name":"满网群鱼密集拍水","detail":"群鱼跃水拍打船舷水花声","refs":"出 7:21；结 47:9–10 圣殿流出的河鱼甚多；路 5:6 两船鱼装满；约 21:11 一百五十三条大鱼","url":"/audio-bank/creatures/fish_shoal_splash.m4a","kb":22,"isLoop":false},{"no":"091","group":"卷五 · 圣经生物库 (24)","id":"serpent_hiss_slither","name":"毒蛇吐信与沙石潜行","detail":"高频嘶声与鳞片擦沙声","refs":"创 3:1 伊甸园蛇；出 4:3, 7:10 杖变蛇；民 21:6–9 火蛇与铜蛇；徒 28:3 马耳他毒蛇","url":"/audio-bank/creatures/serpent_hiss_slither.m4a","kb":22,"isLoop":false},{"no":"092","group":"卷五 · 圣经生物库 (24)","id":"flies_bees_buzz","name":"野蜜蜂群双翅和鸣","detail":"三声部自然谐波蜂群嗡鸣","refs":"出 8:21；申 1:44；士 14:8 参孙见狮身内有一群蜜蜂与蜂蜜；诗 118:12","url":"/audio-bank/creatures/flies_bees_buzz.m4a","kb":24,"isLoop":false},{"no":"093","group":"卷六A · 战争与攻城 (8)","id":"battle_march_shield","name":"古代步兵砂石列阵与皮盾轻碰","detail":"整齐草靴踏石与木框牛皮盾牌闷响（零火药）","refs":"出 17:8；书 8；撒上 17:20 摆阵对峙；结 38；弗 6:11 全副军装","url":"/audio-bank/battle/battle_march_shield.m4a","kb":30,"isLoop":false},{"no":"094","group":"卷六A · 战争与攻城 (8)","id":"chariot_charge_wheels","name":"木轮战车石路奔袭与马蹄疾驰","detail":"辐条木轮滚压石路轰鸣配十一声急促马蹄","refs":"创 41:43, 50:9；出 14:6 法老六百战车；王上 18:44；王下 9:20 耶户赶车；鸿 2–3；徒 8:28","url":"/audio-bank/battle/chariot_charge_wheels.m4a","kb":30,"isLoop":false},{"no":"095","group":"卷六A · 战争与攻城 (8)","id":"chariot_mire_break","name":"战车陷泥挣扎与木轮脱落折断","detail":"泥水翻搅与硬木车轴脆裂重响","refs":"出 14:25 使埃及战车车轮脱落难以行走；士 4:15, 5:21 基顺河冲没西西拉铁车","url":"/audio-bank/battle/chariot_mire_break.m4a","kb":30,"isLoop":false},{"no":"096","group":"卷六A · 战争与攻城 (8)","id":"sling_whirl_stone","name":"大卫机弦四圈加速甩石破空击额","detail":"皮机弦四圈风声递升 → 石子破空 → 沉重击中闷响","refs":"撒母耳记上 17:49 大卫用机弦甩石打中歌利亚额头；士 20:16","url":"/audio-bank/battle/sling_whirl_stone.m4a","kb":27,"isLoop":false},{"no":"097","group":"卷六A · 战争与攻城 (8)","id":"archers_volley_wind","name":"远景群弓张弦与羽箭破风齐发","detail":"七张木弓弹弦与箭簇划破空气呼啸","refs":"撒上 20:36, 31:3 基利波山弓箭手；王上 22:34 有一人随便开弓；启 6:2","url":"/audio-bank/battle/archers_volley_wind.m4a","kb":24,"isLoop":false},{"no":"098","group":"卷六A · 战争与攻城 (8)","id":"jericho_wall_collapse","name":"耶利哥巨石城墙低频剪切轰塌","detail":"浑厚石砌基座震裂与巨石层叠滚落","refs":"约书亚记 6:20 百姓大声呼喊，城墙就塌陷；来 11:30","url":"/audio-bank/battle/jericho_wall_collapse.m4a","kb":40,"isLoop":false},{"no":"099","group":"卷六A · 战争与攻城 (8)","id":"gideon_jars_torches","name":"基甸三百陶瓶齐碎与火把腾燃","detail":"清脆陶瓦瓶连环碎裂配火把骤燃风声","refs":"士师记 7:19–20 打破瓶子左手拿着火把吹角；耶 19:10 摔碎窑匠瓦瓶","url":"/audio-bank/battle/gideon_jars_torches.m4a","kb":30,"isLoop":false},{"no":"100","group":"卷六A · 战争与攻城 (8)","id":"siege_ram_boom","name":"攻城撞木重击与大衮庙石柱轰塌","detail":"两记超低频重木撞击石门闷震","refs":"士 16:29–30 参孙抱大衮庙双柱倾塌；王下 25:1–10 / 耶 52 巴比伦攻破城墙；结 4:2, 21:22","url":"/audio-bank/battle/siege_ram_boom.m4a","kb":32,"isLoop":false},{"no":"101","group":"卷六B · 节期与古乐器 (12)","id":"kinnor_harp_phrase","name":"大卫十弦琴（Kinnor）温润拨奏","detail":"物理建模羊肠弦六音上行圣咏琶音","refs":"创 1:11, 26；撒上 16:23 大卫拿琴驱恶魔；王下 3:15；代上 25；诗 137:2；哈 3:19；启 5:8, 14:2, 15:2","url":"/audio-bank/feasts/kinnor_harp_phrase.m4a","kb":34,"isLoop":false},{"no":"102","group":"卷六B · 节期与古乐器 (12)","id":"nevel_lyre_deep","name":"十二弦古瑟（Nevel）浑厚低音和弦","detail":"大型木共鸣箱低音拨弦和鸣","refs":"撒下 6:5；代上 15:20；诗 33:2, 57:8, 92:3, 150:3 鼓瑟弹琴赞美","url":"/audio-bank/feasts/nevel_lyre_deep.m4a","kb":34,"isLoop":false},{"no":"103","group":"卷六B · 节期与古乐器 (12)","id":"miriam_tof_timbrel","name":"米利暗羊皮手鼓（Tof）欢快节拍","detail":"中东羊皮框鼓 Doum-Tek 律动与细微铜铃片","refs":"出埃及记 15:20 女先知米利暗手拿铃鼓跳舞；士 11:34；诗 149:3, 150:4","url":"/audio-bank/feasts/miriam_tof_timbrel.m4a","kb":30,"isLoop":false},{"no":"104","group":"卷六B · 节期与古乐器 (12)","id":"levite_cymbals_ring","name":"利未祭司手工铜钹（Tziltzelim）双响","detail":"厚铸青铜双钹清亮绵长泛音","refs":"代上 15:19, 16:5；代下 20:21；拉 3:10；尼 12:27；诗篇 150:5 用大响的钹和高声的钹赞美；林前 13:1","url":"/audio-bank/feasts/levite_cymbals_ring.m4a","kb":32,"isLoop":false},{"no":"105","group":"卷六B · 节期与古乐器 (12)","id":"shofar_tekiah_long","name":"公羊角号（Tekiah）庄严五度长鸣","detail":"旋角公羊角号长音上扬五度泛音","refs":"出 19:16, 19 西奈山角声渐高；利 23:24 吹角节、25:9 禧年；撒下 6:15；王上 1:39；诗 47:5, 81:3, 98:6","url":"/audio-bank/feasts/shofar_tekiah_long.m4a","kb":31,"isLoop":false},{"no":"106","group":"卷六B · 节期与古乐器 (12)","id":"shofar_shevarim_wail","name":"公羊角号（Shevarim）三折悲叹呜咽","detail":"三段式叹息上滑羊角号声（禁食悔改专用）","refs":"约珥书 2:12–17 锡安吹角禁食哭泣、祭司在坛前泣求","url":"/audio-bank/feasts/shofar_shevarim_wail.m4a","kb":31,"isLoop":false},{"no":"107","group":"卷六B · 节期与古乐器 (12)","id":"shofar_teruah_alarm","name":"公羊角号（Teruah）九连急促警报","detail":"九声短促碎音紧急号角","refs":"书 6:4–16 绕耶利哥吹角；士 7:18 基甸吹角；尼 4:18–20 修墙听角声聚集；珥 2:1；番 1:16","url":"/audio-bank/feasts/shofar_teruah_alarm.m4a","kb":28,"isLoop":false},{"no":"108","group":"卷六B · 节期与古乐器 (12)","id":"silver_trumpets_pair","name":"祭司锤制双银号（Chatzozerah）齐鸣","detail":"纯五度清亮金属双银号庄严合鸣","refs":"民 10:2 锤制两枝银号；王上 8；代下 5:12 一百二十祭司吹号；拉 3:10；林前 15:52 末次号筒；帖前 4:16；启 1:10, 8:6, 11:15","url":"/audio-bank/feasts/silver_trumpets_pair.m4a","kb":26,"isLoop":false},{"no":"109","group":"卷六B · 节期与古乐器 (12)","id":"ugab_shepherd_flute","name":"犹八牧人双簧芦笛（Ugab）悠扬乐句","detail":"温暖气息感古芦笛四音田园旋律","refs":"创世记 4:21 犹八是一切弹琴吹箫之人的祖师；伯 21:12；诗 150:4","url":"/audio-bank/feasts/ugab_shepherd_flute.m4a","kb":32,"isLoop":false},{"no":"110","group":"卷六B · 节期与古乐器 (12)","id":"sukkot_lulav_water","name":"住棚节摇动棕树枝与西罗亚金壶倾水","detail":"四方摇晃棕柳枝叶沙沙声配清泉倾注祭坛","refs":"利 23:40 住棚节拿美好树果与棕树枝欢乐；尼 8:15；亚 14:16；约 7:37–38 节期最大之日活水江河","url":"/audio-bank/feasts/sukkot_lulav_water.m4a","kb":28,"isLoop":false},{"no":"111","group":"卷六B · 节期与古乐器 (12)","id":"temple_coins_scatter","name":"洁净圣殿推翻木桌与银钱滚落石板","detail":"厚木桌倾倒闷响配二十八枚银铜钱币叮当散落","refs":"约翰福音 2:15 / 马太福音 21:12 倒出兑换银钱之人的银钱、推翻桌子","url":"/audio-bank/feasts/temple_coins_scatter.m4a","kb":31,"isLoop":false},{"no":"112","group":"卷六B · 节期与古乐器 (12)","id":"purim_scroll_joy","name":"普珥节展开皮卷（Megillah）与欢庆拨弦","detail":"羊皮书卷舒展声配明亮大调四音拨弦","refs":"以斯帖记 8–9 章 普珥日脱离仇敌转忧为喜、送礼欢筵","url":"/audio-bank/feasts/purim_scroll_joy.m4a","kb":28,"isLoop":false},{"no":"113","group":"卷六C · 旧约先知神迹 (22)","id":"cherub_flaming_sword","name":"伊甸东门基路伯四面转动发火焰的剑","detail":"带旋转多普勒频移的炽热火剑呼啸","refs":"创世记 3:24 安设基路伯和四面转动发火焰的剑，把守生命树的道路","url":"/audio-bank/miracles/cherub_flaming_sword.m4a","kb":28,"isLoop":false},{"no":"114","group":"卷六C · 旧约先知神迹 (22)","id":"fountains_great_deep","name":"大渊的泉源都裂开、天窗敞开","detail":"地壳深层低频崩裂与地下巨水喷涌","refs":"创世记 7:11 当日大渊的泉源都裂开了，天上的窗户也敞开了","url":"/audio-bank/miracles/fountains_great_deep.m4a","kb":40,"isLoop":false},{"no":"115","group":"卷六C · 旧约先知神迹 (22)","id":"smoking_furnace_torch","name":"冒烟的炉与烧着的火把经过肉块","detail":"静夜深沉低频火风缓移立约声","refs":"创世记 15:17 日落天黑，有冒烟的炉并烧着的火把从那些肉块中经过","url":"/audio-bank/miracles/smoking_furnace_torch.m4a","kb":26,"isLoop":false},{"no":"116","group":"卷六C · 旧约先知神迹 (22)","id":"brimstone_fire_rain","name":"天降硫磺与火倾覆平原城邑","detail":"高空轰鸣火雨倾泻声","refs":"创世记 19:24 当时耶和华将硫磺与火从天上降与所多玛和蛾摩拉","url":"/audio-bank/miracles/brimstone_fire_rain.m4a","kb":30,"isLoop":false},{"no":"117","group":"卷六C · 旧约先知神迹 (22)","id":"waterskin_empty_drops","name":"夏甲旷野皮袋水尽最后三滴水声","detail":"空皮袋干涸低频空腔滴水渐弱","refs":"创世记 21:15 皮袋的水用尽了，夏甲就把孩子撇在小树底下放声大哭","url":"/audio-bank/miracles/waterskin_empty_drops.m4a","kb":22,"isLoop":false},{"no":"118","group":"卷六C · 旧约先知神迹 (22)","id":"anointing_oil_stone","name":"伯特利清早立石柱浇奠橄榄膏油","detail":"温润浓稠橄榄油缓缓倾注石面声","refs":"创世记 28:18 雅各把所枕的石头立作柱子，浇油在上面；撒上 10:1, 16:13；亚 4","url":"/audio-bank/miracles/anointing_oil_stone.m4a","kb":24,"isLoop":false},{"no":"119","group":"卷六C · 旧约先知神迹 (22)","id":"jabbok_night_wrestle","name":"雅博渡口夜间泥沙角力沉步","detail":"五记克制沉重的河滩砂石角力踏步","refs":"创世记 32:24–25 只剩下雅各一人，有一人来和他摔跤直到黎明","url":"/audio-bank/miracles/jabbok_night_wrestle.m4a","kb":26,"isLoop":false},{"no":"120","group":"卷六C · 旧约先知神迹 (22)","id":"nile_reeds_basket","name":"尼罗河边芦荻微风与蒲草箱轻晃水波","detail":"芦苇叶摩挲声配河岸轻柔拍水","refs":"出埃及记 2:3 取蒲草箱抹上石漆松香，将婴孩摩西放在河边芦荻中","url":"/audio-bank/miracles/nile_reeds_basket.m4a","kb":26,"isLoop":false},{"no":"121","group":"卷六C · 旧约先知神迹 (22)","id":"sea_parting_walls","name":"大东风分开红海水墙左右轰立","detail":"强劲东风推开巨浪与两侧水墙轰鸣耸立","refs":"出埃及记 14:21–22 便用大东风使海水一夜退去，水便分开作墙垣；书 3:16 约旦河水立起成垒","url":"/audio-bank/miracles/sea_parting_walls.m4a","kb":40,"isLoop":false},{"no":"122","group":"卷六C · 旧约先知神迹 (22)","id":"rock_struck_gush","name":"木杖击打何烈磐石裂开活水奔涌","detail":"清脆击石声 → 岩缝崩开 → 丰沛清泉喷涌","refs":"出埃及记 17:6 我必在何烈的磐石那里站在你面前，你要击打磐石，从它里面必有水流出来；民 20:11","url":"/audio-bank/miracles/rock_struck_gush.m4a","kb":32,"isLoop":false},{"no":"123","group":"卷六C · 旧约先知神迹 (22)","id":"stone_tablets_shatter","name":"摩西山下发烈怒摔碎两块十诫石版","detail":"厚重石版撞击山脚巨岩碎裂与六片石块散落","refs":"出埃及记 32:19 摩西便发烈怒，把两块版扔在手里，摔碎在山下","url":"/audio-bank/miracles/stone_tablets_shatter.m4a","kb":26,"isLoop":false},{"no":"124","group":"卷六C · 旧约先知神迹 (22)","id":"strange_fire_flash","name":"拿答与亚比户献凡火骤然爆燃","detail":"短促炽烈火焰疾闪声","refs":"利未记 10:1–2 献上凡火，就有火从耶和华面前出来烧灭他们","url":"/audio-bank/miracles/strange_fire_flash.m4a","kb":21,"isLoop":false},{"no":"125","group":"卷六C · 旧约先知神迹 (22)","id":"earth_split_korah","name":"大地裂开吞灭可拉叛党帐棚","detail":"深层大地低频轰鸣张口震动","refs":"民数记 16:31–32 他们脚下的地就开了口，把他们和家眷都吞下去","url":"/audio-bank/miracles/earth_split_korah.m4a","kb":34,"isLoop":false},{"no":"126","group":"卷六C · 旧约先知神迹 (22)","id":"gibeon_sun_stillness","name":"基遍日头停留、亚雅仑谷月亮止住","detail":"时间凝固般晶莹三度纯泛音长悬","refs":"约书亚记 10:12–13 日头在天当中停住，不急速下落，约有一日之久","url":"/audio-bank/miracles/gibeon_sun_stillness.m4a","kb":32,"isLoop":false},{"no":"127","group":"卷六C · 旧约先知神迹 (22)","id":"mulberry_treetop_march","name":"利乏音谷桑树梢上有神军脚步的风声","detail":"高处树冠枝叶沙沙配六步空灵行军节拍","refs":"撒母耳记下 5:24 你听见桑树梢上有脚步的声音，就要急速前去","url":"/audio-bank/miracles/mulberry_treetop_march.m4a","kb":30,"isLoop":false},{"no":"128","group":"卷六C · 旧约先知神迹 (22)","id":"temple_dressed_stone_set","name":"所罗门建殿凿成巨石静默严丝合缝安放","detail":"零铁器敲打，唯有采石场凿好巨石平推落座沉稳声","refs":"列王纪上 6:7 建殿的时候，锤子、斧子和别样铁器的响声都没有听见；该 1–2","url":"/audio-bank/miracles/temple_dressed_stone_set.m4a","kb":28,"isLoop":false},{"no":"129","group":"卷六C · 旧约先知神迹 (22)","id":"fire_from_heaven","name":"迦密山与献殿天火降下吞尽燔祭沟水","detail":"高空烈火轰然降落与蒸发沟水滋滋声","refs":"列王纪上 18:38 耶和华降下火来，烧尽燔祭木柴石头尘土，又舔干沟里的水；代下 7:1","url":"/audio-bank/miracles/fire_from_heaven.m4a","kb":32,"isLoop":false},{"no":"130","group":"卷六C · 旧约先知神迹 (22)","id":"horeb_still_small_voice","name":"何烈山烈风地震火后「微小安静的声音」","detail":"前半段风震渐退 → 后半段纯净空灵微声留白","refs":"列王纪上 19:11–12 烈风、地震、火中耶和华却不在其中；火后有微小安静的声音","url":"/audio-bank/miracles/horeb_still_small_voice.m4a","kb":40,"isLoop":false},{"no":"131","group":"卷六C · 旧约先知神迹 (22)","id":"whirlwind_chariot_fire","name":"火车火马隔开二人、以利亚乘旋风升天","detail":"立体盘旋上升飓风与火焰呼啸","refs":"列王纪下 2:11 有火车火马将二人隔开，以利亚就乘旋风升天去了；结 1:4, 10 狂风火云四活物","url":"/audio-bank/miracles/whirlwind_chariot_fire.m4a","kb":34,"isLoop":false},{"no":"132","group":"卷六C · 旧约先知神迹 (22)","id":"widow_oil_vessels_fill","name":"以利沙与寡妇空器皿注油音高渐满上升","detail":"空陶罐共振频率随油注满连续平滑上扬","refs":"列王纪下 4:4–6 向邻舍借空器皿关门倒油，器皿都满了油才止住","url":"/audio-bank/miracles/widow_oil_vessels_fill.m4a","kb":30,"isLoop":false},{"no":"133","group":"卷六C · 旧约先知神迹 (22)","id":"isaiah_altar_live_coal","name":"圣殿门槛震动与撒拉弗火剪取红炭沾口","detail":"低频殿宇门槛震动配红炭轻触微响","refs":"以赛亚书 6:4, 6–7 因呼喊者的声音门槛的根基震动，撒拉弗用火剪从坛上取红炭沾我的口；启 8:5","url":"/audio-bank/miracles/isaiah_altar_live_coal.m4a","kb":28,"isLoop":false},{"no":"134","group":"卷六C · 旧约先知神迹 (22)","id":"ezekiel_dry_bones_rattle","name":"平原骸骨有响声骨与骨互相联络、四风吹入站起大军","detail":"二十二记清脆骨骼碰撞联络声渐入四方生气大风","refs":"以西结书 37:7–10 我正说预言的时候就有响声，骨头与骨头互相联络，气息进入就活了站起成为极大军队","url":"/audio-bank/miracles/ezekiel_dry_bones_rattle.m4a","kb":38,"isLoop":false},{"no":"135","group":"卷六D · 新约启示与动作 (26)","id":"priest_golden_bells","name":"大祭司以弗得外袍底边纯金铃铛步履","detail":"四步沉稳步伐伴随高频晶莹纯金小铃泛音","refs":"出埃及记 28:33–35 袍子周围底边挂金铃铛和石榴，进圣所听见声音；利 16；来 9","url":"/audio-bank/foley/priest_golden_bells.m4a","kb":30,"isLoop":false},{"no":"136","group":"卷六D · 新约启示与动作 (26)","id":"roman_caligae_armor","name":"罗马百夫长与千夫长钉靴甲叶踏石","detail":"四步厚重皮钉靴与金属甲片整齐碰撞","refs":"太 8:5, 27:54 百夫长；徒 10:1 哥尼流、21:31–32 千夫长带兵丁跑下来","url":"/audio-bank/foley/roman_caligae_armor.m4a","kb":26,"isLoop":false},{"no":"137","group":"卷六D · 新约启示与动作 (26)","id":"prison_chains_clink","name":"监牢铁链微响与天使救彼得/腓立比锁链脱落","detail":"清脆熟铁锁链碰撞松脱声","refs":"创 40；徒 12:7 铁链从彼得手上脱落、16:26 腓立比半夜地大震动众囚锁链松开；提后 1:16；启 20:1","url":"/audio-bank/foley/prison_chains_clink.m4a","kb":24,"isLoop":false},{"no":"138","group":"卷六D · 新约启示与动作 (26)","id":"scribe_reed_scroll","name":"展开羊皮书卷与芦苇笔书写经文","detail":"柔韧羊皮卷展开声配四笔芦苇尖沙沙书写","refs":"王下 22:8；尼 8:5 以斯拉开卷；耶 36；但 5:5 指头写墙；路 4:17 拿撒勒会堂展开以赛亚书；保罗书信；启 1:11, 2–3","url":"/audio-bank/foley/scribe_reed_scroll.m4a","kb":27,"isLoop":false},{"no":"139","group":"卷六D · 新约启示与动作 (26)","id":"shepherd_staff_steps","name":"牧人与使徒手扶木杖石路前行","detail":"三记坚实橄榄木手杖点地声","refs":"创 32:10 我只拿着我的杖过这约旦河；出 12:11；可 6:8 除拐杖外什么都不带；全书行程幕","url":"/audio-bank/foley/shepherd_staff_steps.m4a","kb":26,"isLoop":false},{"no":"140","group":"卷六D · 新约启示与动作 (26)","id":"well_pitcher_water","name":"古石圈井放下陶罐汲水与倾水饮用","detail":"陶瓶入水咕嘟冒泡与清凉井水倾倒声","refs":"创 24:16 利百加下井打水、29:10 雅各滚石饮羊；出 2:16；约翰福音 4:7 撒玛利亚妇人雅各井打水","url":"/audio-bank/foley/well_pitcher_water.m4a","kb":27,"isLoop":false},{"no":"141","group":"卷六D · 新约启示与动作 (26)","id":"nazareth_carpenter_wood","name":"拿撒勒木匠作坊手工刨木与拉锯","detail":"三推手工木刨削出木花温润声","refs":"马太福音 13:55 木匠的儿子；马可福音 6:3 这不是那木匠么","url":"/audio-bank/foley/nazareth_carpenter_wood.m4a","kb":26,"isLoop":false},{"no":"142","group":"卷六D · 新约启示与动作 (26)","id":"potter_wheel_clay","name":"窑匠木转轮旋转与湿泥塑形","detail":"木轴转轮低沉匀速旋转与手掌抚泥声","refs":"耶利米书 18:2–4 下到窑匠家里，见他转轮作器皿；赛 64:8；罗 9:21","url":"/audio-bank/foley/potter_wheel_clay.m4a","kb":26,"isLoop":false},{"no":"143","group":"卷六D · 新约启示与动作 (26)","id":"millstone_grinding","name":"家用玄武岩石磨匀速推磨麦粒","detail":"上下两块粗孔石磨沉稳低频摩擦声","refs":"出 11:5；士 16:21；箴 31；传 12:4 推磨的稀少声音低微；耶 25:10；太 24:41 两女人推磨","url":"/audio-bank/foley/millstone_grinding.m4a","kb":28,"isLoop":false},{"no":"144","group":"卷六D · 新约启示与动作 (26)","id":"fisherman_cast_net","name":"加利利渔夫甩开圆网破风落水","detail":"麻网空中舒展呼啸与铅坠入水溅花","refs":"太 4:18 彼得安得烈撒网；路 5:4 下网打鱼；约 21:6 把网撒在船右边","url":"/audio-bank/foley/fisherman_cast_net.m4a","kb":26,"isLoop":false},{"no":"145","group":"卷六D · 新约启示与动作 (26)","id":"wheat_reap_thresh","name":"伯利恒麦田镰刀割麦与禾场打麦","detail":"四下干爽麦秆收割与打麦沙沙声","refs":"路得记 2:3 拾取麦穗、3:2 波阿斯在禾场簸大麦；太 13:30；启 14:15 伸出镰刀收割熟透庄稼","url":"/audio-bank/foley/wheat_reap_thresh.m4a","kb":27,"isLoop":false},{"no":"146","group":"卷六D · 新约启示与动作 (26)","id":"cana_stone_jars_pour","name":"迦拿婚筵六口洁净石缸倒水满溢","detail":"清亮水流注入厚壁石灰岩石缸共鸣","refs":"约翰福音 2:6–7 照犹太人洁净规矩有六口石缸，耶稣说把缸倒满了水","url":"/audio-bank/foley/cana_stone_jars_pour.m4a","kb":28,"isLoop":false},{"no":"147","group":"卷六D · 新约启示与动作 (26)","id":"capernaum_roof_tiles","name":"迦百农四友拆通屋顶泥瓦缒下瘫子","detail":"五记屋顶泥块瓦片拨开轻落声","refs":"马可福音 2:4 / 路加福音 5:19 拆了耶稣所在的地方的房顶，既拆通了就把瘫子连所躺卧的褥子缒下来","url":"/audio-bank/foley/capernaum_roof_tiles.m4a","kb":25,"isLoop":false},{"no":"148","group":"卷六D · 新约启示与动作 (26)","id":"walk_on_water_steps","name":"四更天海面赤足轻踏风浪水波","detail":"四步清澈水面踏波微响","refs":"马太福音 14:25 / 马可福音 6:48 / 约翰福音 6:19 夜里四更天，耶稣在海面上走往门徒那里去","url":"/audio-bank/foley/walk_on_water_steps.m4a","kb":28,"isLoop":false},{"no":"149","group":"卷六D · 新约启示与动作 (26)","id":"tomb_stone_roll_open","name":"伯大尼与复活清晨石槽圆墓石隆隆滚开","detail":"沉重圆形石灰岩封门大石沿石槽滚动摩擦声","refs":"约翰福音 11:41 把石头挪开（拉撒路复活）；太 27:60, 28:2 / 可 16:4 / 路 24:2 石头已经从墓门滚开了","url":"/audio-bank/foley/tomb_stone_roll_open.m4a","kb":32,"isLoop":false},{"no":"150","group":"卷六D · 新约启示与动作 (26)","id":"alabaster_jar_perfume","name":"伯大尼马利亚打破真哪哒香膏玉瓶","detail":"清脆雪花石膏玉瓶碎裂渐化四音温暖竖琴馨香泛音","refs":"马可福音 14:3 / 马太福音 26:7 / 约翰福音 12:3 打破玉瓶，把至贵的真哪哒香膏浇在耶稣头上（屋里满了膏的香气）","url":"/audio-bank/foley/alabaster_jar_perfume.m4a","kb":30,"isLoop":false},{"no":"151","group":"卷六D · 新约启示与动作 (26)","id":"basin_foot_washing","name":"最后晚餐前铜盆盛水为门徒洗脚","detail":"温水舀入铜盆与轻柔洗涤水声","refs":"约翰福音 13:4–5 就离席站起来脱了衣服，拿一条手巾束腰，随后把水倒在盆里洗门徒的脚","url":"/audio-bank/foley/basin_foot_washing.m4a","kb":27,"isLoop":false},{"no":"152","group":"卷六D · 新约启示与动作 (26)","id":"bread_break_cup_pour","name":"设立圣餐擘开无酵饼与倾倒葡萄汁入杯","detail":"清脆薄无酵饼擘开声配葡萄酒缓缓注杯","refs":"太 26:26–27 / 可 14:22 / 路 22:19, 24:30 以马忤斯擘饼；林前 11:23–25","url":"/audio-bank/foley/bread_break_cup_pour.m4a","kb":29,"isLoop":false},{"no":"153","group":"卷六D · 新约启示与动作 (26)","id":"thirty_silver_temple_floor","name":"犹大把三十块银钱丢在圣殿石地回响","detail":"十八枚推罗银舍客勒在大殿石地弹跳长混响","refs":"马太福音 27:5 犹大就把那银钱丢在殿里，出去吊死了","url":"/audio-bank/foley/thirty_silver_temple_floor.m4a","kb":30,"isLoop":false},{"no":"154","group":"卷六D · 新约启示与动作 (26)","id":"pilate_handwash_water","name":"彼拉多铺华石处拿水在众人面前洗手","detail":"金属水壶倾水洗手声","refs":"马太福音 27:24 彼拉多见说也无济于事，反要生乱，就拿水在众人面前洗手","url":"/audio-bank/foley/pilate_handwash_water.m4a","kb":28,"isLoop":false},{"no":"155","group":"卷六D · 新约启示与动作 (26)","id":"via_dolorosa_beam_steps","name":"背十字架沉重木梁与石板苦路步履","detail":"三步沉重踏石配粗木横梁拖擦石面声","refs":"路加福音 23:26 / 约翰福音 19:17 耶稣背着自己的十字架出来，到了髑髅地","url":"/audio-bank/foley/via_dolorosa_beam_steps.m4a","kb":30,"isLoop":false},{"no":"156","group":"卷六D · 新约启示与动作 (26)","id":"golgotha_distant_echo","name":"各各他极远景三声克制低频闷响与长混响留白","detail":"绝不直白渲染血腥，仅以三记遥远庄严低频回声留白","refs":"约 19:18 / 路 23:33 / 太 27:35 到了髑髅地，就在那里钉他在十字架上","url":"/audio-bank/foley/golgotha_distant_echo.m4a","kb":40,"isLoop":false},{"no":"157","group":"卷六D · 新约启示与动作 (26)","id":"temple_veil_torn_quake","name":"圣殿厚织幔子从上到下裂为两半与地大震动磐石崩裂","detail":"厚重细麻织物撕裂声紧接超低频地动山摇","refs":"马太福音 27:51 / 马可福音 15:38 / 路加福音 23:45 忽然殿里的幔子从上到下裂为两半，地也震动，磐石也崩裂","url":"/audio-bank/foley/temple_veil_torn_quake.m4a","kb":37,"isLoop":false},{"no":"158","group":"卷六D · 新约启示与动作 (26)","id":"tiberias_charcoal_fish","name":"提比哩亚海边清晨炭火烤鱼饼滋滋微响","detail":"温暖红炭细微噼啪与鲜鱼烘烤声","refs":"约翰福音 21:9 他们上了岸，就看见那里有炭火，上面有鱼，又有饼","url":"/audio-bank/foley/tiberias_charcoal_fish.m4a","kb":27,"isLoop":false},{"no":"159","group":"卷六D · 新约启示与动作 (26)","id":"pentecost_rushing_wind","name":"五旬节从天上有响声下来好像一阵大风吹过充满全屋","detail":"浑厚饱满立体气流灌满楼房空间共鸣","refs":"使徒行传 2:2 忽然从天上有响声下来，好像一阵大风吹过，充满了他们所坐的屋子","url":"/audio-bank/foley/pentecost_rushing_wind.m4a","kb":34,"isLoop":false},{"no":"160","group":"卷六D · 新约启示与动作 (26)","id":"anchors_millstone_plunge","name":"船尾抛下四锚铁索与大力天使举大磨石投海轰沉","detail":"粗铁链滑出落水紧接巨石砸入万丈深海轰鸣","refs":"使徒行传 27:29 从船尾抛下四个锚；启示录 18:21 有一位大力天使举起一块石头好像大磨石扔在海里（巴比伦大城永不再见）","url":"/audio-bank/foley/anchors_millstone_plunge.m4a","kb":36,"isLoop":false}];
+
+    const PLAY_SVG = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg>';
+    const PAUSE_SVG = '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>';
+
+    const groups = ['全部 (160)', ...new Set(ITEMS.map((x) => x.group))];
+    let activeGroup = '全部 (160)';
+    let query = '';
+    let currentIdx = -1;
+    let seqPlay = false;
+    let loopMode = 'auto'; // 'auto' | 'on' | 'off'
+
+    const audio = new Audio();
+    audio.preload = 'auto';
+    audio.crossOrigin = 'anonymous';
+
+    let audioCtx = null;
+    let gainNode = null;
+    let hwWarm = false;
+    let switchToken = 0;
+
+    function ensureAudioGraph() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) {
+          audioCtx = new AC();
+          const srcNode = audioCtx.createMediaElementSource(audio);
+          gainNode = audioCtx.createGain();
+          gainNode.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+          srcNode.connect(gainNode);
+          gainNode.connect(audioCtx.destination);
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        return audioCtx.resume();
+      }
+      return Promise.resolve();
+    }
+
+    function rampOut(ms) {
+      if (!audioCtx || !gainNode || audio.paused) return Promise.resolve();
+      const now = audioCtx.currentTime;
+      gainNode.gain.cancelScheduledValues(now);
+      gainNode.gain.setValueAtTime(Math.max(0.0001, gainNode.gain.value), now);
+      gainNode.gain.linearRampToValueAtTime(0.0001, now + ms / 1000);
+      return new Promise((r) => setTimeout(r, ms + 6));
+    }
+
+    function rampIn(ms) {
+      if (!audioCtx || !gainNode) {
+        audio.volume = 0.86;
+        return;
+      }
+      const now = audioCtx.currentTime;
+      gainNode.gain.cancelScheduledValues(now);
+      gainNode.gain.setValueAtTime(0.0001, now);
+      gainNode.gain.linearRampToValueAtTime(0.86, now + ms / 1000);
+    }
+
+    const tabsEl = document.getElementById('tabs');
+    const gridEl = document.getElementById('grid');
+    const qEl = document.getElementById('q');
+    const seqBtn = document.getElementById('seqBtn');
+    const loopBtn = document.getElementById('loopBtn');
+    const barPlay = document.getElementById('barPlay');
+    const nowTitle = document.getElementById('nowTitle');
+    const nowSub = document.getElementById('nowSub');
+    const curTime = document.getElementById('curTime');
+    const durTime = document.getElementById('durTime');
+    const seek = document.getElementById('seek');
+
+    function getFiltered() {
+      const kw = query.trim().toLowerCase();
+      return ITEMS.filter((it) => {
+        if (activeGroup !== '全部 (160)' && it.group !== activeGroup) return false;
+        if (!kw) return true;
+        return (
+          it.id.toLowerCase().includes(kw) ||
+          it.name.toLowerCase().includes(kw) ||
+          it.detail.toLowerCase().includes(kw) ||
+          it.refs.toLowerCase().includes(kw)
+        );
+      });
+    }
+
+    function fmt(sec) {
+      if (!Number.isFinite(sec) || sec < 0) return '0:00';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return m + ':' + String(s).padStart(2, '0');
+    }
+
+    function computeShouldLoop(item) {
+      if (seqPlay) return false;
+      if (loopMode === 'on') return true;
+      if (loopMode === 'off') return false;
+      return Boolean(item && item.isLoop);
+    }
+
+    function renderTabs() {
+      tabsEl.innerHTML = '';
+      groups.forEach((g) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'tab' + (g === activeGroup ? ' active' : '');
+        b.textContent = g;
+        b.onclick = () => {
+          activeGroup = g;
+          renderTabs();
+          renderGrid();
+        };
+        tabsEl.appendChild(b);
+      });
+    }
+
+    function renderGrid() {
+      const list = getFiltered();
+      gridEl.innerHTML = '';
+      list.forEach((it) => {
+        const globalIdx = ITEMS.indexOf(it);
+        const isPlayingThis = globalIdx === currentIdx && !audio.paused;
+        const card = document.createElement('div');
+        card.className = 'card' + (globalIdx === currentIdx ? ' playing' : '');
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'play-btn';
+        btn.innerHTML = isPlayingThis ? PAUSE_SVG : PLAY_SVG;
+        btn.onclick = () => toggleItem(globalIdx);
+
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        meta.innerHTML =
+          '<div class="row1">' +
+          '<span class="no">#' + it.no + '</span>' +
+          '<span class="title"></span>' +
+          '<span class="badge">' + (it.isLoop ? '无缝循环母带' : '单发微音效') + ' · ' + it.kb + ' KB</span>' +
+          '</div>' +
+          '<div class="id-line">' + it.id + '  (' + it.url + ')</div>' +
+          '<div class="desc"></div>' +
+          '<div class="refs"></div>';
+        meta.querySelector('.title').textContent = it.name;
+        meta.querySelector('.desc').textContent = it.detail;
+        meta.querySelector('.refs').textContent = '经文：' + it.refs;
+
+        card.appendChild(btn);
+        card.appendChild(meta);
+        gridEl.appendChild(card);
+      });
+    }
+
+    async function playIndex(idx) {
+      if (idx < 0 || idx >= ITEMS.length) return;
+      const myToken = ++switchToken;
+      await ensureAudioGraph();
+      if (!hwWarm) {
+        await new Promise((r) => setTimeout(r, 45));
+        hwWarm = true;
+      } else {
+        await rampOut(28);
+      }
+      if (myToken !== switchToken) return;
+      currentIdx = idx;
+      const it = ITEMS[idx];
+      audio.pause();
+      audio.src = it.url + '?v=2';
+      audio.loop = computeShouldLoop(it);
+      audio.currentTime = 0;
+      if (audioCtx && gainNode) {
+        gainNode.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+      }
+      nowTitle.textContent = '#' + it.no + ' · ' + it.name + ' (' + it.id + ')';
+      nowSub.textContent = it.detail + ' ｜ 经文：' + it.refs;
+      try {
+        await audio.play();
+        if (myToken === switchToken) rampIn(65);
+      } catch {}
+      syncBarIcon();
+      renderGrid();
+    }
+
+    async function toggleItem(idx) {
+      if (currentIdx === idx) {
+        if (audio.paused) {
+          await ensureAudioGraph();
+          if (audioCtx && gainNode) gainNode.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+          await audio.play().catch(() => {});
+          rampIn(55);
+        } else {
+          await rampOut(30);
+          audio.pause();
+        }
+        syncBarIcon();
+        renderGrid();
+      } else {
+        await playIndex(idx);
+      }
+    }
+
+    function syncBarIcon() {
+      barPlay.innerHTML = !audio.paused && currentIdx >= 0 ? PAUSE_SVG : PLAY_SVG;
+    }
+
+    barPlay.onclick = () => {
+      if (currentIdx < 0) {
+        const list = getFiltered();
+        if (list.length > 0) playIndex(ITEMS.indexOf(list[0]));
+        return;
+      }
+      toggleItem(currentIdx);
+    };
+
+    seqBtn.onclick = () => {
+      seqPlay = !seqPlay;
+      seqBtn.classList.toggle('active', seqPlay);
+      if (currentIdx >= 0) audio.loop = computeShouldLoop(ITEMS[currentIdx]);
+      if (seqPlay && (currentIdx < 0 || audio.paused)) {
+        const list = getFiltered();
+        if (list.length > 0) playIndex(ITEMS.indexOf(list[0]));
+      }
+    };
+
+    loopBtn.onclick = () => {
+      loopMode = loopMode === 'auto' ? 'on' : loopMode === 'on' ? 'off' : 'auto';
+      const label = loopMode === 'auto' ? '按母带默认' : loopMode === 'on' ? '强制开启' : '全部关闭';
+      loopBtn.textContent = '单曲循环：' + label;
+      loopBtn.classList.toggle('active', loopMode === 'on');
+      if (currentIdx >= 0) audio.loop = computeShouldLoop(ITEMS[currentIdx]);
+    };
+
+    qEl.oninput = () => {
+      query = qEl.value;
+      renderGrid();
+    };
+
+    audio.addEventListener('play', () => { syncBarIcon(); renderGrid(); });
+    audio.addEventListener('pause', () => { syncBarIcon(); renderGrid(); });
+    audio.addEventListener('timeupdate', () => {
+      curTime.textContent = fmt(audio.currentTime);
+      if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        durTime.textContent = fmt(audio.duration);
+        seek.value = String(Math.round((audio.currentTime / audio.duration) * 1000));
+      }
+    });
+    audio.addEventListener('ended', () => {
+      if (seqPlay) {
+        const list = getFiltered();
+        const pos = list.findIndex((x) => ITEMS.indexOf(x) === currentIdx);
+        if (pos >= 0 && pos + 1 < list.length) {
+          playIndex(ITEMS.indexOf(list[pos + 1]));
+          return;
+        }
+      }
+      syncBarIcon();
+      renderGrid();
+    });
+    seek.oninput = () => {
+      if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        audio.currentTime = (Number(seek.value) / 1000) * audio.duration;
+      }
+    };
+
+    renderTabs();
+    renderGrid();
+  </script>
+</body>
+</html>

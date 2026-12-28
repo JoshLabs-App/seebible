@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 24,
+  "status": "reviewed",
+  "description": "勉励房屋因智慧建造立稳、患难之日不可胆怯，嘱咐解救被拉去受死之人且莫因仇敌跌倒欢喜；末段记述经过懒惰人田地与无知人葡萄园，见荆棘刺草满布、石墙坍塌而得警醒。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 24:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 24:1",
+      "verses": "1-34",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-34",
+      "title": "莫嫉妒恶人且患难胆怯力微",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

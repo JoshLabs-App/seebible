@@ -1,0 +1,83 @@
+{
+ "book": "john",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "在夜间往橄榄山途中，耶稣向门徒讲论我是真葡萄树、我父是栽培的人，吩咐门徒常在他里面就多结果子，因为离了他就不能作什么；又赐彼此相爱的命令，称门徒为朋友而非仆人；预警世人若恨他们，恨他们以先已经恨了主，并应许从父那里差保惠师就是真理的圣灵来为他作见证，门徒也要作见证。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 往橄榄山途中",
+  "ref": "约 15:1"
+ },
+ "time": {
+  "zh": "夜间（往橄榄山途中）",
+  "ref": "约 15:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.45,
+    -0.2
+   ],
+   "action": "夜间途中向门徒讲论真葡萄树比喻、彼此相爱与保惠师作见证",
+   "ref": "约 15:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "eleven_apostles",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "front-right",
+   "at": [
+    0.65,
+    0.15
+   ],
+   "count": 1,
+   "action": "十一个门徒跟随耶稣聆听教训并领受作见证的嘱咐",
+   "ref": "约 15:4",
+   "verses": "1-27",
+   "registered": true,
+   "label": "门徒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "真葡萄树与枝子之喻 · 常在主爱里",
+   "focus": [
+    "jesus",
+    "eleven_apostles"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-17",
+   "title": "彼此相爱 · 称门徒为朋友",
+   "focus": [
+    "jesus",
+    "eleven_apostles"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-27",
+   "title": "世人恨恶 · 真理的圣灵作见证",
+   "focus": [
+    "jesus",
+    "eleven_apostles"
+   ]
+  }
+ ],
+ "qwenReview": {
+  "fixes": [
+   "彻底删除 flora.vineyard、flora.grape_cluster、flora.vine_branch 与未登记的 building.road_dust——15:1-8「真葡萄树与枝子」为比喻讲论，严禁放置葡萄树/枝子/果子实物",
+   "按安静讲论章规则仅保留在场人物 person.jesus.adult 与 person.group_eleven_apostles（count:1），time.sun 改为 night",
+   "补全 verses、at、label 与 3 段讲论 shots"
+  ]
+ }
+}

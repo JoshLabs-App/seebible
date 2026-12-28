@@ -1,0 +1,213 @@
+{
+ "book": "gen",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "起初神创造天地。地是空虚混沌，渊面黑暗，神的灵运行在水面上。神说要有光，就有了光，把光暗分开；造空气，将水分开，称空气为天；使旱地露出来，地上发生青草菜蔬和结果子的树木；造两个大光与众星；造出大鱼和各样飞鸟，又造牲畜、昆虫、野兽；末了照着自己的形像造男造女，赐福给他们，看一切所造的都甚好。",
+ "place": {
+  "id": "gen_primordial",
+  "zh": "起初 · 渊面黑暗",
+  "ref": "创 1:1-2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "11-31",
+   "id": "fruit_tree_a",
+   "asset": "flora.pomegranate",
+   "at": [
+    -2.6,
+    -0.2
+   ],
+   "action": "地上发生结果子的树木，各从其类",
+   "ref": "创 1:11",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-31",
+   "id": "fruit_tree_b",
+   "asset": "flora.almond",
+   "at": [
+    2.8,
+    -0.3
+   ],
+   "action": "地发生结果子的树木，各从其类",
+   "ref": "创 1:12",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-31",
+   "id": "fish",
+   "asset": "fauna.great_fish",
+   "at": [
+    -3.4,
+    0.9
+   ],
+   "action": "神造出大鱼和水中滋生各样有生命的动物，各从其类",
+   "ref": "创 1:21",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-31",
+   "id": "birds",
+   "asset": "fauna.bird",
+   "at": [
+    0.2,
+    -0.9
+   ],
+   "action": "神造出各样飞鸟，各从其类",
+   "ref": "创 1:21",
+   "count": 3,
+   "spread": 0.8,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "24-31",
+   "id": "livestock",
+   "asset": "fauna.sheep",
+   "at": [
+    -1.8,
+    0.9
+   ],
+   "action": "神造出牲畜，各从其类",
+   "ref": "创 1:24",
+   "count": 2,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "24-31",
+   "id": "wild_beast",
+   "asset": "fauna.gazelle",
+   "at": [
+    1.8,
+    0.8
+   ],
+   "action": "神造出野兽，各从其类",
+   "ref": "创 1:24",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "24-31",
+   "id": "insect",
+   "asset": "fauna.harvest_ant",
+   "at": [
+    0.4,
+    1.1
+   ],
+   "action": "神造出昆虫，各从其类",
+   "ref": "创 1:24",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "26-31",
+   "id": "man",
+   "asset": "person.adam.prime",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "神照着自己的形像造男",
+   "ref": "创 1:27",
+   "label": "男人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "26-31",
+   "id": "woman",
+   "asset": "person.eve.young",
+   "at": [
+    0.6,
+    0.4
+   ],
+   "action": "神照着自己的形像造女",
+   "ref": "创 1:27",
+   "label": "女人",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "起初 · 渊面黑暗",
+   "focus": []
+  },
+  {
+   "id": "s2",
+   "verses": "3-5",
+   "title": "头一日 · 要有光",
+   "focus": []
+  },
+  {
+   "id": "s3",
+   "verses": "6-8",
+   "title": "第二日 · 空气与天",
+   "focus": []
+  },
+  {
+   "id": "s4",
+   "verses": "9-10",
+   "title": "第三日 · 旱地露出",
+   "focus": []
+  },
+  {
+   "id": "s5",
+   "verses": "11-13",
+   "title": "第三日 · 青草果树",
+   "focus": [
+    "fruit_tree_a",
+    "fruit_tree_b"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "14-19",
+   "title": "第四日 · 两大光与众星",
+   "focus": []
+  },
+  {
+   "id": "s7",
+   "verses": "20-23",
+   "title": "第五日 · 大鱼飞鸟",
+   "focus": [
+    "fish",
+    "birds"
+   ]
+  },
+  {
+   "id": "s8",
+   "verses": "24-25",
+   "title": "第六日 · 地上活物",
+   "focus": [
+    "livestock",
+    "wild_beast",
+    "insect"
+   ]
+  },
+  {
+   "id": "s9",
+   "verses": "26-31",
+   "title": "第六日 · 造男造女",
+   "focus": [
+    "man",
+    "woman",
+    "fruit_tree_a"
+   ]
+  }
+ ]
+}

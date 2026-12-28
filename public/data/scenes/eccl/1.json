@@ -1,0 +1,48 @@
+{
+  "book": "eccl",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "在耶路撒冷作王、大卫的儿子传道者宣告凡事都是虚空，论日光之下世代更替与万事循环，感叹加增知识反加增忧伤。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "传 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "传 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "preacher",
+      "asset": "person.solomon_elder_ecclesiastes",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧言语",
+      "ref": "传 1:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "传道者"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "传道者叹虚空并论日光下事",
+      "focus": [
+        "preacher"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除传1未明载书卷元素"
+    ]
+  }
+}

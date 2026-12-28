@@ -1,0 +1,71 @@
+{
+  "book": "prov",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "以色列王大卫儿子所罗门阐明箴言宗旨，宣告敬畏耶和华是知识的开端；劝诫儿女听从父母训诲、勿随恶人埋伏流血掳财（如飞鸟眼前设网罗仍不躲避），并记述智慧在街市宽阔处与城门口呼喊劝世人回转。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 1:1",
+      "verses": "1-33",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "所罗门箴言书卷",
+      "ref": "箴 1:1",
+      "verses": "1-33",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "敬畏耶和华是知识的开端",
+      "focus": [
+        "solomon",
+        "scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-33",
+      "title": "戒随恶人并听从智慧呼喊",
+      "focus": [
+        "solomon",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "按箴1:17原文修正「眼前设网罗仍不躲避」"
+    ]
+  }
+}

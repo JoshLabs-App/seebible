@@ -1,0 +1,269 @@
+{
+ "book": "2sam",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "便雅悯人示巴吹角号召以色列人背叛，犹大人紧随大卫回耶路撒冷王宫。亚玛撒招兵耽延，大卫遣亚比筛领兵追击；约押至基遍大磐石旁趁亲嘴刺杀亚玛撒，随后围困伯玛迦的亚比拉筑垒撞城。城上一聪明妇人向约押陈情保城，转劝众人除灭示巴交城外，约押吹角撤军回耶路撒冷。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 基遍大磐石 · 亚比拉",
+  "ref": "撒下 20:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.8
+   ],
+   "action": "大卫返回所进的耶路撒冷王宫",
+   "ref": "撒下 20:3",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    -0.4
+   ],
+   "action": "回耶路撒冷进宫殿，并派亚玛撒、亚比筛追赶示巴",
+   "ref": "撒下 20:3",
+   "verses": "2-6",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "sheba",
+   "asset": "person.sheba",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "吹角发动叛乱，后逃入伯玛迦的亚比拉被围",
+   "ref": "撒下 20:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "示巴",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      3,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shofar_rebel",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.6
+   ],
+   "action": "示巴吹角聚众叛乱之角",
+   "ref": "撒下 20:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "gibeon_stone",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -1.4
+   ],
+   "action": "基遍的大磐石",
+   "ref": "撒下 20:8",
+   "verses": "8-12",
+   "registered": true
+  },
+  {
+   "id": "amasa",
+   "asset": "person.amasa",
+   "anchor": "center",
+   "at": [
+    0.7,
+    -0.2
+   ],
+   "action": "招兵耽延后至基遍大磐石旁迎见追兵",
+   "ref": "撒下 20:9",
+   "verses": "4-12",
+   "registered": true,
+   "label": "亚玛撒"
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.7
+   ],
+   "action": "奉大卫命率兵从耶路撒冷出去追赶示巴",
+   "ref": "撒下 20:6",
+   "verses": "6-10",
+   "registered": true,
+   "label": "亚比筛",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.1,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.3
+   ],
+   "action": "在基遍大磐石旁刺杀亚玛撒，随后围困亚比拉城筑垒",
+   "ref": "撒下 20:8",
+   "verses": "7-23",
+   "registered": true,
+   "label": "约押",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.2,
+      -0.2
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      1.8,
+      -0.2
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      -1.8,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joab_troops",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    1
+   ],
+   "action": "基利提人、比利提人与约押所率追击勇士",
+   "ref": "撒下 20:7",
+   "verses": "7-22",
+   "registered": true,
+   "label": "追兵勇士",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      1.4,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abel_wall",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -1.8
+   ],
+   "action": "伯玛迦的亚比拉城墙，约押众民筑垒撞城",
+   "ref": "撒下 20:15",
+   "verses": "14-22",
+   "registered": true
+  },
+  {
+   "id": "abel_woman",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    2.7,
+    -0.9
+   ],
+   "action": "在亚比拉城上向约押陈情保城，劝众除叛止战",
+   "ref": "撒下 20:16",
+   "verses": "16-22",
+   "registered": true,
+   "label": "聪明妇人"
+  },
+  {
+   "id": "shofar_withdraw",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.3
+   ],
+   "action": "约押收兵离城所吹的角",
+   "ref": "撒下 20:22",
+   "verses": "22",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "示巴吹角叛乱大卫回耶路撒冷",
+   "focus": [
+    "palace",
+    "david",
+    "sheba",
+    "shofar_rebel"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-13",
+   "title": "基遍大磐石旁约押刺杀亚玛撒",
+   "focus": [
+    "gibeon_stone",
+    "amasa",
+    "abishai",
+    "joab",
+    "joab_troops"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "14-26",
+   "title": "围亚比拉聪明妇人劝众止战",
+   "focus": [
+    "abel_wall",
+    "abel_woman",
+    "sheba",
+    "joab",
+    "joab_troops",
+    "shofar_withdraw"
+   ]
+  }
+ ]
+}

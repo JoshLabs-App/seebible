@@ -1,0 +1,56 @@
+{
+ "book": "hos",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "吹角警报仇敌如鹰攻打耶和华的家，责以色列擅立君王制造偶像；宣告撒玛利亚的牛犊必被打碎，民所种的是风、所收的是暴风，宫殿必被火烧。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "撒玛利亚",
+  "ref": "何 8:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 8:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 8:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "牛犊必打碎民种风收暴风",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

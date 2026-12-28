@@ -1,0 +1,55 @@
+{
+  "cityId": "jerusalem",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-08",
+  "sources": [
+    {
+      "id": "src_jerusalem_openbible_geo",
+      "title": "OpenBible.info 耶路撒冷圣经地理与 Palestine 1928 Grid 坐标基准",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY)",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-08",
+      "file": "openbible-geo.json",
+      "sha256": "256510b30ebcdd8f5e89fe7fb8ffaf52f02d01261e79df907026e0889cacc7ef"
+    },
+    {
+      "id": "src_jerusalem_primary_texts",
+      "title": "耶路撒冷一手原典史料摘要（和合本 / 约瑟夫斯 / 米示拿尺寸篇）",
+      "authority": "圣经和合本 + Flavius Josephus + Sefaria Mishnah Middot",
+      "referenceUrls": [
+        "https://www.sefaria.org/Mishnah_Middot"
+      ],
+      "frozenDate": "2026-12-08",
+      "file": "primary-texts.md",
+      "sha256": "544398d76365471c3c728f8f80614555c6c3bd27900d19cdba53fa643d0cb038"
+    },
+    {
+      "id": "src_jerusalem_arch_benchmarks",
+      "title": "耶路撒冷考古测绘与模型基准（Ritmeyer / Avi-Yonah / 大卫城 / BiblePlaces）",
+      "authority": "Leen Ritmeyer + Israel Museum Model + City of David + BiblePlaces",
+      "referenceUrls": [
+        "https://www.ritmeyer.com/",
+        "https://www.imj.org.il/en/wings/shrine-book/model-jerusalem-second-temple-period",
+        "https://cityofdavid.org.il/",
+        "https://www.bibleplaces.com/"
+      ],
+      "frozenDate": "2026-12-08",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "77f7241dd760068448eaa84e8ac8cf0405ea515e01e054ff7d302ac83afdbc91"
+    },
+    {
+      "id": "src_jerusalem_walls_gates",
+      "title": "第二圣殿时期城墙与城门：约瑟夫、经文与地点对照",
+      "authority": "约瑟夫《犹太战记》5.136–175 + 圣经和合本 + 《密西拿·米多》 + 以色列博物馆 1:50 模型",
+      "referenceUrls": [
+        "https://www.sefaria.org/Mishnah_Middot",
+        "https://www.imj.org.il/en/wings/shrine-book/model-jerusalem-second-temple-period"
+      ],
+      "frozenDate": "2026-12-12",
+      "file": "second-temple-walls-gates.md",
+      "sha256": "d6bb3c34638ce52ea1bf73c7010c9299022f64441263e231ed4b1c73c2710f80"
+    }
+  ]
+}

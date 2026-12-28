@@ -1,0 +1,120 @@
+{
+  "cityId": "jerusalem",
+  "sourceName": "OpenBible.info Bible Geocoding (CC-BY)",
+  "sourceUrl": "https://www.openbible.info/geo/",
+  "frozenDate": "2026-12-08",
+  "notes": "所有坐标与 Palestine 1928 Grid 均为 2026-12-08 核验后的 OpenBible.info 与本仓库现行锚点记录。",
+  "locations": [
+    {
+      "id": "jerusalem_general",
+      "nameZh": "耶路撒冷（古城区中心）",
+      "nameEn": "Jerusalem",
+      "lat": 31.776667,
+      "lon": 35.234167,
+      "palestine1928Grid": "172266/131547",
+      "certainty": "考古确凿",
+      "note": "OpenBible.info 耶路撒冷总坐标"
+    },
+    {
+      "id": "temple_mount_anchor",
+      "nameZh": "圣殿山 / 摩利亚山锚点（项目现行主锚）",
+      "nameEn": "Temple Mount (Mount Moriah)",
+      "lat": 31.778000,
+      "lon": 35.235400,
+      "palestine1928Grid": null,
+      "certainty": "考古确凿",
+      "note": "项目现行 jerusalemBlueprint.ts / THREE_ANCHOR_SITES 锚定中心"
+    },
+    {
+      "id": "city_of_david",
+      "nameZh": "大卫城（东南山脊核心）",
+      "nameEn": "City of David",
+      "latRange": [31.7720, 31.7740],
+      "lonRange": [35.2340, 35.2360],
+      "lat": 31.7730,
+      "lon": 35.2350,
+      "certainty": "考古确凿",
+      "note": "位于圣殿山正南偏东狭长东南山脊（Ophel 以南、汲沦谷西侧、泰罗平谷东侧）"
+    },
+    {
+      "id": "gihon_spring",
+      "nameZh": "基训泉",
+      "nameEn": "Gihon Spring",
+      "lat": 31.772919,
+      "lon": 35.236383,
+      "palestine1928Grid": "172476/131131",
+      "certainty": "考古确凿",
+      "note": "大卫城东坡汲沦谷底常年涌流淡水泉源，希西家水道起点"
+    },
+    {
+      "id": "pool_of_siloam",
+      "nameZh": "西罗亚池",
+      "nameEn": "Pool of Siloam",
+      "lat": 31.770556,
+      "lon": 35.235000,
+      "palestine1928Grid": "172345/130869",
+      "certainty": "考古确凿",
+      "note": "位于大卫城最南端谷底，全城地势最低处之一，承接基训泉引水"
+    },
+    {
+      "id": "en_rogel",
+      "nameZh": "隐罗结",
+      "nameEn": "En-rogel",
+      "lat": 31.767198,
+      "lon": 35.235985,
+      "palestine1928Grid": "172438/130497",
+      "certainty": "主流拟定",
+      "note": "通常拟定为汲沦谷与欣嫩子谷交汇南端 Bir Ayub 水井"
+    },
+    {
+      "id": "pool_of_bethesda",
+      "nameZh": "毕士大池",
+      "nameEn": "Pool of Bethesda",
+      "lat": 31.781389,
+      "lon": 35.235833,
+      "palestine1928Grid": "172423/132071",
+      "certainty": "考古确凿",
+      "note": "圣殿山北侧、羊门旁（约 5:2）双池蓄水设施"
+    },
+    {
+      "id": "golgotha",
+      "nameZh": "各各他（传统圣墓教堂遗址）",
+      "nameEn": "Golgotha / Calvary",
+      "lat": 31.778444,
+      "lon": 35.229750,
+      "palestine1928Grid": "171847/131744",
+      "certainty": "主流拟定",
+      "note": "第二圣殿时期（约 19:20；来 13:12）位于第二道北墙之外、圣殿山以西偏北的采石场高坡"
+    },
+    {
+      "id": "kidron_valley",
+      "nameZh": "汲沦谷",
+      "nameEn": "Kidron Valley",
+      "lat": 31.780278,
+      "lon": 35.240000,
+      "palestine1928Grid": "172818/131948",
+      "certainty": "考古确凿",
+      "note": "圣殿山与大卫城正东侧的季节性干涸深谷（Wadi Kidron），仅冬雨暴雨后短暂行洪"
+    },
+    {
+      "id": "hinnom_valley",
+      "nameZh": "欣嫩子谷",
+      "nameEn": "Hinnom Valley",
+      "lat": 31.769167,
+      "lon": 35.228056,
+      "palestine1928Grid": "171687/130715",
+      "certainty": "考古确凿",
+      "note": "绕经耶路撒冷西侧与南侧的天然深谷防御边界"
+    },
+    {
+      "id": "mount_of_olives",
+      "nameZh": "橄榄山",
+      "nameEn": "Mount of Olives",
+      "lat": 31.777946,
+      "lon": 35.245686,
+      "palestine1928Grid": "173357/131689",
+      "certainty": "考古确凿",
+      "note": "汲沦谷正东侧石灰岩山岭，海拔略高于圣殿山，隔谷正对圣殿东门"
+    }
+  ]
+}

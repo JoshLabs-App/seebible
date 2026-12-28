@@ -1,0 +1,486 @@
+{
+  "book": "2kgs",
+  "chapter": 9,
+  "status": "reviewed",
+  "description": "以利沙差一个先知门徒带膏油往基列的拉末，在众军长中找到耶户，带进严密的屋子，将膏油倒在他头上，宣告耶和华膏他作以色列王，要击杀亚哈全家，耶洗别必在耶斯列田里被狗所吃，说完就开门逃跑。众军长听了耶户转述，急忙把衣服铺在台阶，吹角说耶户作王了。耶户坐车往耶斯列，守望的人见他们来，约兰差两个骑马的去问平安都被叫在后头，约兰与犹大王亚哈谢各坐车出去，在拿伯的田那里遇见耶户，耶户开弓射中约兰脊背，将他抛在拿伯田间；亚哈谢逃跑，在姑珥坡被击伤，逃到米吉多死了。耶户到耶斯列，耶洗别擦粉梳头从窗户观看，耶户叫太监把她扔下来，她的血溅在墙上和马上，被践踏；耶户进去吃喝，吩咐埋葬她，只寻得头骨、脚和手掌。",
+  "place": {
+    "id": "ke_jezreel",
+    "zh": "基列的拉末 · 耶斯列",
+    "ref": "王下 9:1"
+  },
+  "time": {
+    "zh": "约兰十一至十二年间（经文未记具体日期）",
+    "ref": "王下 9:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "house1",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "耶户进去的严密的屋子",
+      "ref": "王下 9:6",
+      "verses": "2-10",
+      "registered": true
+    },
+    {
+      "id": "prophet_a",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "以利沙差去的少年先知门徒，在众军长中对耶户说话",
+      "ref": "王下 9:4",
+      "verses": "4-5",
+      "registered": true,
+      "label": "先知门徒"
+    },
+    {
+      "id": "oil",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.1
+      ],
+      "action": "以利沙吩咐拿去的一瓶膏油",
+      "ref": "王下 9:1",
+      "verses": "1-6",
+      "registered": true
+    },
+    {
+      "id": "captains",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "都坐着的众军长，把衣服铺在台阶上",
+      "ref": "王下 9:5",
+      "verses": "5-13",
+      "registered": true,
+      "label": "军长",
+      "count": 5,
+      "spread": 0.7
+    },
+    {
+      "id": "jehu_a",
+      "asset": "person.jehu.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.2
+      ],
+      "action": "被少年先知称作将军，起来进屋",
+      "ref": "王下 9:5",
+      "verses": "5",
+      "registered": true,
+      "label": "耶户"
+    },
+    {
+      "id": "jehu_b",
+      "asset": "person.jehu.king",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        -0.6
+      ],
+      "action": "在屋里被倒膏油，听宣告作以色列王",
+      "ref": "王下 9:6",
+      "verses": "6-10",
+      "registered": true,
+      "label": "耶户",
+      "enterFrom": "jehu_a"
+    },
+    {
+      "id": "prophet_b",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.4
+      ],
+      "action": "将膏油倒在耶户头上，说完开门逃跑",
+      "ref": "王下 9:6",
+      "verses": "6-10",
+      "registered": true,
+      "label": "先知门徒"
+    },
+    {
+      "id": "jehu_c",
+      "asset": "person.jehu.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.2
+      ],
+      "action": "出来回到主人的臣仆那里，转述先知的话",
+      "ref": "王下 9:11",
+      "verses": "11-13",
+      "registered": true,
+      "label": "耶户",
+      "enterFrom": "jehu_b"
+    },
+    {
+      "id": "horn",
+      "asset": "prop.shofar",
+      "anchor": "center",
+      "at": [
+        1.5,
+        0.4
+      ],
+      "action": "众人吹角，说耶户作王了",
+      "ref": "王下 9:13",
+      "verses": "13",
+      "registered": true
+    },
+    {
+      "id": "watchtower",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        -1.4
+      ],
+      "action": "耶斯列的楼，守望的人站在上面",
+      "ref": "王下 9:17",
+      "verses": "17-20",
+      "registered": true
+    },
+    {
+      "id": "watchman",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -0.8
+      ],
+      "action": "站在耶斯列的楼上，看见一群人来",
+      "ref": "王下 9:17",
+      "verses": "17-20",
+      "registered": true,
+      "label": "守望人"
+    },
+    {
+      "id": "jehu_chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        1.7,
+        -0.1
+      ],
+      "action": "耶户坐车往耶斯列去，车赶得甚猛",
+      "ref": "王下 9:16",
+      "verses": "16-26",
+      "registered": true
+    },
+    {
+      "id": "jehu_d",
+      "asset": "person.jehu.king",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.3
+      ],
+      "action": "坐车往耶斯列，开满了弓射中约兰",
+      "ref": "王下 9:16",
+      "verses": "16-26",
+      "registered": true,
+      "label": "耶户"
+    },
+    {
+      "id": "followers",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.4
+      ],
+      "action": "耶户带着的一群人（小群示意）",
+      "ref": "王下 9:17",
+      "verses": "17",
+      "registered": true,
+      "label": "随从",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "rider1",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "约兰差去问平安的骑马的，被耶户叫在后头",
+      "ref": "王下 9:17",
+      "verses": "17-18",
+      "registered": true,
+      "label": "骑马者"
+    },
+    {
+      "id": "rider2",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.4
+      ],
+      "action": "约兰第二次差去的骑马的，也不回来",
+      "ref": "王下 9:19",
+      "verses": "19-20",
+      "registered": true,
+      "label": "骑马者"
+    },
+    {
+      "id": "joram_chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.3
+      ],
+      "action": "约兰坐自己的车出去迎接耶户",
+      "ref": "王下 9:21",
+      "verses": "21-24",
+      "registered": true
+    },
+    {
+      "id": "joram",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        0.1
+      ],
+      "action": "在拿伯的田那里遇见耶户，转车逃跑，被射中脊背",
+      "ref": "王下 9:21",
+      "verses": "21-24",
+      "registered": true,
+      "label": "约兰"
+    },
+    {
+      "id": "ahaz_chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        -1.9,
+        -0.2
+      ],
+      "action": "亚哈谢坐自己的车出去",
+      "ref": "王下 9:21",
+      "verses": "21-27",
+      "registered": true
+    },
+    {
+      "id": "ahaziah",
+      "asset": "person.ahaziah_judah.king",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.2
+      ],
+      "action": "看见这光景，从园亭之路逃跑",
+      "ref": "王下 9:21",
+      "verses": "21-27",
+      "registered": true,
+      "label": "亚哈谢"
+    },
+    {
+      "id": "naboth_field",
+      "asset": "prop.field_machpelah",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.2
+      ],
+      "action": "耶斯列人拿伯的田",
+      "ref": "王下 9:21",
+      "verses": "21-26",
+      "registered": true
+    },
+    {
+      "id": "bow",
+      "asset": "prop.bow_arrows",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.5
+      ],
+      "action": "耶户开满了弓射中约兰",
+      "ref": "王下 9:24",
+      "verses": "24",
+      "registered": true
+    },
+    {
+      "id": "bidkar",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.0
+      ],
+      "action": "耶户的军长，奉命把约兰抛在拿伯田间",
+      "ref": "王下 9:25",
+      "verses": "25-26",
+      "registered": true,
+      "label": "毕甲"
+    },
+    {
+      "id": "jez_palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.5
+      ],
+      "action": "耶斯列的王宫，耶洗别从窗户往外观看",
+      "ref": "王下 9:30",
+      "verses": "30-33",
+      "registered": true
+    },
+    {
+      "id": "jezebel",
+      "asset": "person.jezebel.queen",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        -0.6
+      ],
+      "action": "擦粉、梳头，从窗户往外观看，被扔下来",
+      "ref": "王下 9:30",
+      "verses": "30-33",
+      "registered": true,
+      "label": "耶洗别"
+    },
+    {
+      "id": "eunuchs",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -0.6
+      ],
+      "action": "从窗户往外看的两三个太监，奉命把她扔下来",
+      "ref": "王下 9:32",
+      "verses": "32-33",
+      "registered": true,
+      "label": "太监",
+      "count": 3,
+      "spread": 0.5
+    },
+    {
+      "id": "jehu_e",
+      "asset": "person.jehu.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.2
+      ],
+      "action": "到了耶斯列，叫太监把耶洗别扔下来，进去吃喝",
+      "ref": "王下 9:30",
+      "verses": "30-36",
+      "registered": true,
+      "label": "耶户"
+    },
+    {
+      "id": "jehu_horse",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.1
+      ],
+      "action": "耶户的车马，她的血溅在马上",
+      "ref": "王下 9:30",
+      "verses": "30-33",
+      "registered": true
+    },
+    {
+      "id": "table",
+      "asset": "prop.dining_table",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.7
+      ],
+      "action": "耶户进去吃喝",
+      "ref": "王下 9:34",
+      "verses": "34",
+      "registered": true
+    },
+    {
+      "id": "food",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.5
+      ],
+      "action": "耶户进去吃了喝了",
+      "ref": "王下 9:34",
+      "verses": "34",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "少年先知在拉末膏耶户",
+      "focus": [
+        "house1",
+        "prophet_a",
+        "oil",
+        "captains",
+        "jehu_a",
+        "jehu_b",
+        "prophet_b",
+        "jehu_c",
+        "horn"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-29",
+      "title": "耶户在耶斯列射杀约兰",
+      "focus": [
+        "watchtower",
+        "watchman",
+        "jehu_chariot",
+        "jehu_d",
+        "followers",
+        "rider1",
+        "rider2",
+        "joram_chariot",
+        "joram",
+        "ahaz_chariot",
+        "ahaziah",
+        "naboth_field",
+        "bow",
+        "bidkar"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "30-37",
+      "title": "耶洗别被扔下窗户",
+      "focus": [
+        "jez_palace",
+        "jezebel",
+        "eunuchs",
+        "jehu_e",
+        "jehu_horse",
+        "table",
+        "food"
+      ]
+    }
+  ]
+}

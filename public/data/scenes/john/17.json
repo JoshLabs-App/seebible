@@ -1,0 +1,76 @@
+{
+ "book": "john",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "夜间，耶稣说了临别的话，就举目望天向父祷告：时候到了，愿父荣耀你的儿子，使儿子也荣耀你，将永生赐给父所赐给他的人；求圣父因自己的名保守门徒脱离那恶者，用真理使他们成圣，叫他们合而为一；又不但为这些人祈求，也为那些因他们的话信他的人祈求，愿所有信徒完完全全地合而为一，看见父所赐给他的荣耀。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷",
+  "ref": "约 17:1"
+ },
+ "time": {
+  "zh": "夜间",
+  "ref": "约 17:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.3
+   ],
+   "action": "举目望天向父祷告，求保守门徒并用真理使他们成圣",
+   "ref": "约 17:1",
+   "verses": "1-26",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "count": 1,
+   "action": "在旁静听耶稣向圣父祈求",
+   "ref": "约 17:6",
+   "verses": "1-26",
+   "registered": true,
+   "label": "门徒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "举目望天求父荣耀儿子",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-19",
+   "title": "求圣父保守并成圣门徒",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-26",
+   "title": "为众信徒求完完全全合一",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  }
+ ]
+}

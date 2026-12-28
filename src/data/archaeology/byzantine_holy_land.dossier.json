@@ -1,0 +1,679 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "byzantine_holy_land",
+  "tier": "A",
+  "kind": "theme",
+  "exhibitsOnly": true,
+  "nameZh": "拜占庭圣地与早期教会遗迹",
+  "nameEn": "Byzantine Holy Land and Early Church Remains",
+  "decisionRef": "D-558",
+  "anchor": {
+    "lat": 31.7167,
+    "lon": 35.7933,
+    "elevationM": 0,
+    "climateZone": "遗迹在以色列、巴勒斯坦与约旦，多半是 4–6 世纪教堂的地面镶嵌画"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/byzantine_holy_land/manifest.json",
+  "museumProfile": {
+    "summaryZh": "14 件与圣地教堂、会堂相关的遗物：4–6 世纪的镶嵌画、地图和朝圣小件。朝圣者在耶稣、先知的足迹上盖起教堂，会堂的地面则用图画讲述圣经故事；另有几件 15–18 世纪埃塞俄比亚东正教的圣像与十字架，看同样的福音书故事在非洲的教会里怎样传下来。镶嵌画是核对圣经地点和故事传统的重要旁证。每件写明怎么发现、现在在哪里、与经文的关系，也写明学者还在争论什么。",
+    "historicalArcSummary": "君士坦丁（4 世纪）之后，圣地陆续盖起纪念圣经事件的教堂。这些教堂的地面用小石块拼成图画，保留到今天。它们记下的是 4–6 世纪人的理解：哪里是耶稣出生、喂饱五千人的地方，不等于那些事件的现场证据；本馆分开写明。",
+    "eraOverviews": {
+      "bh_constantine": {
+        "titleZh": "君士坦丁时期的教堂",
+        "periodLabel": "约公元 4 世纪",
+        "summaryZh": "皇室出资在耶稣降生、受难与复活的地方盖教堂，伯利恒的降生教堂是其中之一；同一时期加利利的哈末提比哩亚会堂铺上黄道镶嵌画。",
+        "keyScriptures": [
+          "太 2:1",
+          "路 2:4"
+        ],
+        "certainty": "主流拟定"
+      },
+      "bh_byzantine": {
+        "titleZh": "拜占庭时期的教堂与地图",
+        "periodLabel": "约公元 5–6 世纪",
+        "summaryZh": "加利利、约旦河东的教堂地面镶嵌画，马达巴的圣地镶嵌地图，以及贝特阿尔法与采弗拉会堂的圣经故事镶嵌画。",
+        "keyScriptures": [
+          "可 6:41",
+          "约 3:23",
+          "申 34:1"
+        ],
+        "certainty": "主流拟定"
+      },
+      "bh_ethiopia": {
+        "titleZh": "埃塞俄比亚东正教传统",
+        "periodLabel": "约 15–18 世纪",
+        "summaryZh": "同一批福音书故事在非洲东北部的教会里怎样画、怎样传：木板圣像与游行十字架，用的是埃塞俄比亚自己的画法。",
+        "keyScriptures": [
+          "太 27:29",
+          "路 23:33",
+          "加 6:14"
+        ],
+        "certainty": "主流拟定"
+      }
+    },
+    "cards": [
+      {
+        "id": "madaba_map",
+        "nameZh": "马达巴镶嵌地图",
+        "nameEn": "Madaba Mosaic Map",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Ἱερουσαλήμ ἡ ἁγία πόλις",
+          "transliteration": "Hierousalēm hē hagia polis",
+          "meaningZh": "圣城耶路撒冷"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "bh_byzantine"
+        ],
+        "dimensions": {
+          "approxMeters": "教堂地面的镶嵌地图，原图东西向地域从黎巴嫩到尼罗河三角洲"
+        },
+        "scriptureRefs": [
+          "约 3:23",
+          "申 34:1",
+          "书 4:19"
+        ],
+        "ancientTextRefs": [
+          "马达巴地图"
+        ],
+        "keyVerse": {
+          "ref": "约 3:23",
+          "textZh": "约翰在靠近撒冷的哀嫩也施洗；因为那里水多，众人都去受洗。"
+        },
+        "archaeologySummary": "约旦马达巴圣乔治堂地面上的 6 世纪（一般认为在 6 世纪中叶）镶嵌地图，用希腊文标出圣地的城镇、河流和圣经地点，耶路撒冷画在中央，是现存较早的圣地地图。",
+        "discovery": "1884 年马达巴建新教堂时先发现了镶嵌残迹，1896 年清理地面时才认出这是一幅地图。地图只剩一部分，原图相当大。",
+        "nowAt": "约旦马达巴圣乔治堂（原地）",
+        "scriptureLink": "地图上标着希腊文 Ainon（哀嫩），注明现称撒法撒（Sapsaphas），对应约翰为人施洗的“靠近撒冷的哀嫩”（约 3:23）；还有死海、耶利哥、吉甲的十二块石头（书 4:19）等圣经地点。",
+        "debate": "地图上所标地点是 6 世纪人对圣经地点的认定，有的与今天学者的看法不同。地图残缺，原貌多有推测。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.7167,
+          "lon": 35.7933
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "john",
+          "chapter": 3,
+          "eraLabel": "约旦马达巴圣乔治堂"
+        },
+        "sourceIds": [
+          "src_bh_madaba_map",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "tabgha_loaves_fishes_mosaic",
+        "nameZh": "塔布嘉“饼和鱼”镶嵌画",
+        "nameEn": "Tabgha Loaves and Fishes Mosaic",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Ἑπτάπηγον",
+          "transliteration": "Heptapegon",
+          "meaningZh": "七泉（塔布嘉的古名）"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "bh_byzantine"
+        ],
+        "dimensions": {
+          "approxMeters": "教堂地面镶嵌画，一个盛饼的篮子和两条鱼"
+        },
+        "scriptureRefs": [
+          "可 6:41",
+          "太 14:19",
+          "约 6:9"
+        ],
+        "ancientTextRefs": [
+          "七泉（Heptapegon）"
+        ],
+        "keyVerse": {
+          "ref": "可 6:41",
+          "textZh": "耶稣拿着这五个饼，两条鱼，望着天祝福，擘开饼，递给门徒，摆在众人面前，也把那两条鱼分给众人。"
+        },
+        "archaeologySummary": "加利利海西北岸塔布嘉“增饼堂”祭坛前的 5 世纪镶嵌画：一个盛着面饼的篮子，两边各一条鱼。",
+        "discovery": "1932 年德国考古队在这里发掘出拜占庭教堂，地面镶嵌画保留了下来。图片是早年的照片。",
+        "nowAt": "以色列加利利海塔布嘉增饼堂（原地）",
+        "scriptureLink": "耶稣拿着五个饼、两条鱼，祝谢了，擘开饼递给门徒（可 6:41；太 14:19；约 6:9）。传统认为这一带是事件的地点，教堂就是为纪念而建。",
+        "debate": "喂饱五千人具体在加利利海哪里，福音书没有写明，塔布嘉只是 4–5 世纪朝圣者的认定；画上是四个饼还是五个，各家描述不一。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.8728,
+          "lon": 35.5528
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "mark",
+          "chapter": 6,
+          "eraLabel": "加利利海塔布嘉"
+        },
+        "sourceIds": [
+          "src_bh_tabgha_loaves_fishes_mosaic",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "nativity_church_floor_mosaic",
+        "nameZh": "伯利恒降生教堂的君士坦丁时期地面镶嵌",
+        "nameEn": "Constantinian Floor Mosaic, Church of the Nativity",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Βηθλεέμ",
+          "transliteration": "Bēthleem",
+          "meaningZh": "伯利恒"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "bh_constantine"
+        ],
+        "dimensions": {
+          "approxMeters": "教堂中殿地面的几何图案镶嵌"
+        },
+        "scriptureRefs": [
+          "太 2:1",
+          "路 2:4",
+          "弥 5:2"
+        ],
+        "ancientTextRefs": [
+          "降生教堂"
+        ],
+        "keyVerse": {
+          "ref": "太 2:1",
+          "textZh": "当希律王的时候，耶稣生在犹太的伯利恒。有几个博士从东方来到耶路撒冷，说："
+        },
+        "archaeologySummary": "伯利恒降生教堂中殿地面下留存的 4 世纪君士坦丁时期镶嵌地面，主要是几何图案。后来的 6 世纪查士丁尼重建新殿，旧地面被盖在新地面下。",
+        "discovery": "20 世纪 30 年代英国考古学家发掘，在今中殿地面下发现旧地面，现在部分用活板门开口供人看。",
+        "nowAt": "巴勒斯坦伯利恒降生教堂（原地）",
+        "scriptureLink": "马太福音 2:1 说耶稣生在犹太的伯利恒。教堂由君士坦丁和母亲海伦娜出资建于 4 世纪，是仍在使用的古老教堂之一。",
+        "debate": "耶稣出生的具体地点，福音书只说伯利恒；教堂建在被称为“降生洞”的山洞之上，这是 2–4 世纪逐渐形成的传统。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.7043,
+          "lon": 35.2074
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "matt",
+          "chapter": 2,
+          "eraLabel": "伯利恒降生教堂"
+        },
+        "sourceIds": [
+          "src_bh_nativity_church_floor_mosaic",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "nebo_moses_memorial_mosaics",
+        "nameZh": "尼波山摩西纪念堂的镶嵌地面",
+        "nameEn": "Floor Mosaics, Memorial Church of Moses, Mount Nebo",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Νέβο",
+          "transliteration": "Nebo",
+          "meaningZh": "尼波山"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "bh_byzantine"
+        ],
+        "dimensions": {
+          "approxMeters": "教堂中殿与侧堂的彩色石块镶嵌"
+        },
+        "scriptureRefs": [
+          "申 34:1",
+          "申 32:49",
+          "民 27:12"
+        ],
+        "ancientTextRefs": [
+          "尼波山摩西纪念堂"
+        ],
+        "keyVerse": {
+          "ref": "申 34:1",
+          "textZh": "摩西从摩押平原登尼波山，上了那与耶利哥相对的毗斯迦山顶。耶和华把基列全地直到但，"
+        },
+        "archaeologySummary": "约旦尼波山顶（Siyagha）拜占庭教堂里的镶嵌画。图 1 是执事堂兼洗礼堂的地面，画着猎人、牧羊与动物，约成于 530 年前后；图 2 是侧堂的墙面镶嵌，约成于 6 世纪末至 7 世纪初。",
+        "discovery": "山顶遗迹在 20 世纪 30 年代起由方济各会的考古学家发掘，之后修成保护建筑。",
+        "nowAt": "约旦尼波山摩西纪念堂（原地）",
+        "scriptureLink": "申命记 34:1 说摩西从摩押平原上尼波山，登了毗斯迦山顶，耶和华把全地指给他看。教堂建来纪念摩西，传统认为这一带就是那座山。",
+        "debate": "尼波山与毗斯迦的确切位置，圣经没有给出可以勘定的坐标；纪念堂是 4–7 世纪朝圣者的认定。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.7683,
+          "lon": 35.7254
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "deut",
+          "chapter": 34,
+          "eraLabel": "约旦尼波山"
+        },
+        "sourceIds": [
+          "src_bh_nebo_moses_memorial_mosaics",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "beth_alpha_synagogue_mosaic",
+        "nameZh": "贝特阿尔法会堂的镶嵌地板",
+        "nameEn": "Beth Alpha Synagogue Mosaic",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "בֵּית אַלְפָא",
+          "transliteration": "Bet Alfa",
+          "meaningZh": "贝特阿尔法（遗址名）"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "bh_byzantine"
+        ],
+        "dimensions": {
+          "approxMeters": "会堂地面镶嵌画，分三幅：以撒被捆、十二宫黄道圈、约柜与烛台"
+        },
+        "scriptureRefs": [
+          "创 22:1",
+          "创 22:2",
+          "创 22:12"
+        ],
+        "ancientTextRefs": [
+          "贝特阿尔法会堂"
+        ],
+        "keyVerse": {
+          "ref": "创 22:2",
+          "textZh": "神说：「你带着你的儿子，就是你独生的儿子，你所爱的以撒，往摩利亚地去，在我所要指示你的山上，把他献为燔祭。」"
+        },
+        "archaeologySummary": "以色列北部耶斯列平原边的一座 6 世纪犹太会堂，地面铺满镶嵌画。三幅图从入口往里依次是：亚伯拉罕献以撒的画面、中央有太阳神的十二宫黄道圈、约柜与烛台；图中带有希腊文与亚兰文题字。",
+        "discovery": "1928 年基布兹赫弗茨巴的成员挖灌溉渠时碰到镶嵌画；1929 年希伯来大学的苏肯尼克（Eleazar Sukenik）主持发掘。",
+        "nowAt": "以色列贝特阿尔法国家公园（原地，建有保护棚）",
+        "scriptureLink": "其中一幅画的是创世记 22 章：神吩咐亚伯拉罕把独生子以撒献为燔祭，天使拦住他，旁边有献祭用的公羊（创 22:2、12–13）。这说明拜占庭时代的犹太会众用图画讲述圣经故事。",
+        "debate": "会堂里为什么铺一圈黄道十二宫，还画着太阳神，学者有不同解释：有人说是借用当时通行的装饰样式，有人说与犹太历法或礼拜周期有关，没有定论。题字提到的皇帝名叫“查士丁”，究竟是查士丁一世（518–527）还是二世（565–578），也有争论，一般取前者。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.5189,
+          "lon": 35.4283
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 22,
+          "eraLabel": "贝特阿尔法会堂"
+        },
+        "sourceIds": [
+          "src_bh_beth_alpha_synagogue_mosaic",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "hammat_tiberias_synagogue",
+        "nameZh": "哈末提比哩亚会堂的黄道镶嵌画",
+        "nameEn": "Hammat Tiberias Synagogue Mosaic",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "חמת טבריה",
+          "transliteration": "Ḥammat Ṭeveryah",
+          "meaningZh": "提比哩亚的温泉（哈末）"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "bh_constantine"
+        ],
+        "dimensions": {
+          "approxMeters": "会堂地面镶嵌画：中央是十二宫黄道圈，另有成排的希腊文捐赠题字"
+        },
+        "scriptureRefs": [
+          "书 19:35",
+          "约 6:23",
+          "约 21:1"
+        ],
+        "ancientTextRefs": [
+          "哈末（Hammath）",
+          "提比哩亚"
+        ],
+        "keyVerse": {
+          "ref": "书 19:35",
+          "textZh": "坚固的城就是：西丁、侧耳、哈末、拉甲、基尼烈、"
+        },
+        "archaeologySummary": "加利利海西岸提比哩亚城南温泉区的一座 4 世纪犹太会堂，地板中间是十二宫黄道圈，圈心画着驾着太阳车的太阳神，四角是四季；入口一侧铺有两列希腊文捐赠题字，两边各卧一头狮子。",
+        "discovery": "1961–1963 年以色列考古学家多坦（Moshe Dothan）主持发掘，在这片温泉区下面找到好几层会堂。黄道圈镶嵌画属于其中较晚的一层。",
+        "nowAt": "以色列哈末提比哩亚国家公园（原地）",
+        "scriptureLink": "和合本在拿弗他利支派的坚固城里列出“哈末”（书 19:35），学者认为就是这里的温泉区；福音书里的提比哩亚城（约 6:23）就建在它北边。",
+        "debate": "黄道圈和太阳神出现在犹太会堂里，怎样理解学者没有定论；“哈末”是否就是这处遗址，也是推断。会堂建于何时，说法在 4 世纪的前后几十年之间，这里取 4 世纪。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.7667,
+          "lon": 35.5333
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "john",
+          "chapter": 6,
+          "eraLabel": "提比哩亚温泉"
+        },
+        "sourceIds": [
+          "src_bh_hammat_tiberias_synagogue",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "sepphoris_synagogue_zodiac",
+        "nameZh": "采弗拉会堂的黄道镶嵌画",
+        "nameEn": "Sepphoris Synagogue Zodiac Mosaic",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Σεπφωρίς",
+          "transliteration": "Sepphōris",
+          "meaningZh": "采弗拉（希腊文名，希伯来文称 Tzippori）"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "bh_byzantine"
+        ],
+        "dimensions": {
+          "approxMeters": "会堂中厅地面镶嵌画，分成多条横幅，中央是十二宫黄道圈"
+        },
+        "scriptureRefs": [
+          "创 18:1",
+          "创 22:2",
+          "出 25:31"
+        ],
+        "ancientTextRefs": [
+          "采弗拉（Sepphoris）"
+        ],
+        "keyVerse": {
+          "ref": "创 22:2",
+          "textZh": "神说：「你带着你的儿子，就是你独生的儿子，你所爱的以撒，往摩利亚地去，在我所要指示你的山上，把他献为燔祭。」"
+        },
+        "archaeologySummary": "加利利采弗拉国家公园里的一座 5 世纪犹太会堂，中厅地板分成几条横幅：有亚伯拉罕接待三位客人和献以撒的画面，中央是十二宫黄道圈和太阳神，还有会幕与圣殿器物的图案，并带亚兰文题字。",
+        "discovery": "1993 年希伯来大学的魏斯（Zeev Weiss）与内策尔（Ehud Netzer）带队发掘，找到这座会堂。",
+        "nowAt": "以色列采弗拉国家公园（原地）",
+        "scriptureLink": "画中的故事来自创世记：亚伯拉罕在幔利橡树下接待三位客人（创 18:1），神吩咐他献以撒（创 22:2）；会幕与圣殿的器物图案，让人想到出埃及记里金灯台等的样式（出 25:31）。采弗拉在福音书里没有直接出现，但它是加利利的大城，离拿撒勒不远。",
+        "debate": "和贝特阿尔法一样，黄道圈为什么出现在会堂里，没有定论；会堂的年代学者多定在 5 世纪前期，也有人定得稍晚，有的资料写作 6 世纪。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.7544,
+          "lon": 35.2767
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "luke",
+          "chapter": 1,
+          "eraLabel": "采弗拉国家公园"
+        },
+        "sourceIds": [
+          "src_bh_sepphoris_synagogue_zodiac",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "eulogia_bread_mold",
+        "nameZh": "圣墓教堂的“祝福饼”木模（拜占庭）",
+        "nameEn": "Mold for a Eulogia (Blessing) Bread",
+        "category": "small_find",
+        "eraPhases": [
+          "bh_byzantine"
+        ],
+        "dimensions": {
+          "approxMeters": "木，直径 8.8、厚 1.9 厘米，约公元 7–10 世纪；藏品号 1951.152"
+        },
+        "scriptureRefs": [
+          "约 19:41",
+          "太 27:60",
+          "可 16:6"
+        ],
+        "ancientTextRefs": [
+          "圣墓"
+        ],
+        "keyVerse": {
+          "ref": "约 19:41",
+          "textZh": "在耶稣钉十字架的地方有一个园子，园子里有一座新坟墓，是从来没有葬过人的。"
+        },
+        "archaeologySummary": "一块圆形木模，用来给面包压出图案。克利夫兰艺术博物馆说，模上刻的是耶路撒冷各各他山上的圣墓教堂，这类面饼大概是分给朝圣者、作为纪念带回家的“祝福饼”。",
+        "discovery": "1951 年由保罗·马伦夫妇捐给克利夫兰艺术博物馆，馆方记作拜占庭时期的巴勒斯坦，没有公开出土地。",
+        "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+        "scriptureLink": "在耶稣被钉十字架的地方有一个园子，园里有一座没有葬过人的新坟墓，他们就把耶稣安放在那里（约 19:41–42）。四世纪起君士坦丁在这里建了圣墓教堂，成为基督徒朝圣的中心。",
+        "debate": "模上的图案是否就是圣墓教堂的立面、模子准确的年代与用途，学者只是推测（馆方也只说“大概”）。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.7784,
+          "lon": 35.2296
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "john",
+          "chapter": 19,
+          "eraLabel": "耶路撒冷圣墓教堂"
+        },
+        "sourceIds": [
+          "src_bh_eulogia_bread_mold",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "cleveland_ampulla_crucifixion",
+        "nameZh": "圣地朝圣者的铅锡小瓶：钉十字架与升天（克利夫兰）",
+        "nameEn": "Pilgrim's Ampulla with the Crucifixion and the Ascension",
+        "category": "small_find",
+        "eraPhases": [
+          "bh_byzantine"
+        ],
+        "dimensions": {
+          "approxMeters": "锡铅合金，附皮革残片，高 6.3、宽 4.6、厚 1.5 厘米，约公元 600 年（7 世纪初）；藏品号 1999.46"
+        },
+        "scriptureRefs": [
+          "路 23:33",
+          "路 24:50",
+          "徒 1:9"
+        ],
+        "ancientTextRefs": [
+          "朝圣小瓶"
+        ],
+        "keyVerse": {
+          "ref": "徒 1:9",
+          "textZh": "说了这话，他们正看的时候，他就被取上升，有一朵云彩把他接去，便看不见他了。"
+        },
+        "archaeologySummary": "一只铸成扁平的朝圣小瓶，一面是耶稣钉十字架，另一面是耶稣升天。馆方说，这类小瓶是朝圣者在圣地买来盛圣油或圣水的纪念品，瓶身上的图案对应耶稣一生的事和发生的地点（圣地）；因为在意大利蒙扎和博比奥两地的藏品里发现了成批同类，被称作“蒙扎型”。",
+        "discovery": "没有出土记录。克利夫兰艺术博物馆用约翰·L·塞弗伦斯基金购入，馆方标明属拜占庭早期的巴勒斯坦制品。",
+        "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+        "scriptureLink": "“到了一个地方，名叫髑髅地，就在那里把耶稣钉在十字架上。”（路 23:33）“耶稣领他们到伯大尼的对面，就举手给他们祝福。正祝福的时候，他就离开他们，被带到天上去了。”（路 24:50–51）“说了这话，他们正看的时候，他就被取上升，有一朵云彩把他接去，便看不见他了。”（徒 1:9）",
+        "debate": "小瓶具体是在耶路撒冷的哪座圣所买的，馆方没有细分；“蒙扎型”的瓶子一般被认为产自耶路撒冷或附近，这件只能说来自巴勒斯坦。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.7784,
+          "lon": 35.2296
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "luke",
+          "chapter": 23,
+          "eraLabel": "耶路撒冷圣墓教堂一带"
+        },
+        "sourceIds": [
+          "src_bh_cleveland_ampulla_crucifixion",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "aic_jerusalem_pilgrim_jug",
+        "nameZh": "耶路撒冷的朝圣玻璃瓶：十字与菱形（芝加哥）",
+        "nameEn": "Pilgrimage Jug with Christian Symbols",
+        "category": "small_find",
+        "eraPhases": [
+          "bh_byzantine"
+        ],
+        "dimensions": {
+          "approxMeters": "模吹玻璃，高 15、宽 9.1、厚 7 厘米，约公元 578–636 年（馆方写“耶路撒冷”）；藏品号 1947.958"
+        },
+        "scriptureRefs": [
+          "约 19:41",
+          "路 24:6",
+          "太 28:6"
+        ],
+        "ancientTextRefs": [
+          "朝圣者"
+        ],
+        "keyVerse": {
+          "ref": "太 28:6",
+          "textZh": "他不在这里，照他所说的，已经复活了。你们来看安放主的地方。"
+        },
+        "archaeologySummary": "一只六角形的玻璃小瓶，每个面上都压出图案，十字与菱形相间。馆方说，耶路撒冷城外的玻璃作坊成批造过这种六角、八角的瓶子，有的带基督教符号，有的带犹太教符号；带基督教符号的像这一只，多半是装圣地的油卖给朝圣者的。",
+        "discovery": "1931 年之前归芝加哥的西奥多·罗宾逊夫妇，1947 年捐给芝加哥艺术博物馆，没有出土记录。",
+        "nowAt": "美国芝加哥艺术博物馆（Open Access）",
+        "scriptureLink": "天使对妇女们说：“他不在这里，照他所说的，已经复活了。你们来看安放主的地方。”（太 28:6）圣墓所在的耶路撒冷，是拜占庭时期基督徒朝圣的中心，朝圣者带着盛圣油的瓶子回家作纪念。",
+        "debate": "瓶子的年代（578–636 年）是馆方给的范围；是否真装过圣地的油，只是馆方的推测（“probably”）。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.7784,
+          "lon": 35.2296
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "matt",
+          "chapter": 28,
+          "eraLabel": "耶路撒冷圣墓教堂一带"
+        },
+        "sourceIds": [
+          "src_bh_aic_jerusalem_pilgrim_jug",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "ethiopian_icon_thorns_descent",
+        "nameZh": "埃塞俄比亚圣像双联画：荆冠基督与卸下十字架",
+        "nameEn": "Ethiopian diptych icon: Christ crowned with thorns and the Descent from the Cross",
+        "category": "small_find",
+        "eraPhases": [
+          "bh_ethiopia"
+        ],
+        "dimensions": {
+          "approxMeters": "木板彩绘双联画，铁合页、皮革封背，高 67 × 宽 81 厘米，1700 年以后；藏品号 2004-7-3"
+        },
+        "scriptureRefs": [
+          "太 27:29",
+          "太 27:30",
+          "约 19:38",
+          "约 19:39"
+        ],
+        "ancientTextRefs": [
+          "四福音书"
+        ],
+        "keyVerse": {
+          "ref": "太 27:29",
+          "textZh": "用荆棘编作冠冕，戴在他头上，拿一根苇子放在他右手里，跪在他面前，戏弄他，说：「恭喜，犹太人的王啊！」"
+        },
+        "archaeologySummary": "一件大尺寸的埃塞俄比亚东正教双联画。左面是戴着荆棘冠的基督半身像，两旁各有一个穿土耳其式衣服的小人在打他的头；右面是把耶稣的身体从十字架上卸下来的场景，架着梯子，圣母马利亚、亚利马太的约瑟、尼哥底母等人围在旁边。馆方说它大到可以在节日的游行里让许多人看见，用铁合页和手工锤出的搭扣连成一对。",
+        "discovery": "1968 年起属于约瑟与帕特里夏·布鲁米特夫妇，2004 年捐给史密森尼国家非洲艺术博物馆。它原来供奉在哪座教堂，馆方没有记录。",
+        "nowAt": "美国华盛顿史密森尼国家非洲艺术博物馆（Open Access）",
+        "scriptureLink": "福音书写兵丁“用荆棘编作冠冕，戴在他头上”，又“拿苇子打他的头”（太 27:29–30）。耶稣死后，是“亚利马太人约瑟”去求彼拉多领走他的身体（约 19:38），尼哥底母也来了，“带着没药和沉香”（约 19:39）。这件双联画把两段连在一起画。",
+        "debate": "荆冠与卸下十字架并在一对板上，是埃塞俄比亚圣像的画法，不是福音书的叙事顺序。馆方还列出撒罗米和以利沙伯在卸下十字架的场景里，约 19:38–40 那一段没有提到她们。兵丁画成土耳其式的衣服，是画家按自己时代的样子画的，不是 1 世纪罗马兵的装束。年代只能写到“1700 年以后”。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_bh_ethiopian_icon_thorns_descent",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "ethiopian_triptych_crucifixion",
+        "nameZh": "埃塞俄比亚圣像三联画：十字架受难与圣母子（16 世纪初）",
+        "nameEn": "Ethiopian triptych icon: the Crucifixion and the Virgin with Child",
+        "category": "small_find",
+        "eraPhases": [
+          "bh_ethiopia"
+        ],
+        "dimensions": {
+          "approxMeters": "木板、石膏、布，彩绘三联画，高 31 × 宽 41.5 厘米，16 世纪初；藏品号 98-3-1"
+        },
+        "scriptureRefs": [
+          "路 23:33",
+          "路 23:39",
+          "路 23:41",
+          "路 23:43",
+          "约 19:26",
+          "约 19:27"
+        ],
+        "ancientTextRefs": [
+          "四福音书"
+        ],
+        "keyVerse": {
+          "ref": "路 23:33",
+          "textZh": "到了一个地方，名叫「髑髅地」，就在那里把耶稣钉在十字架上，又钉了两个犯人：一个在左边，一个在右边。"
+        },
+        "archaeologySummary": "一件三联画，三块板上分格画满人物。右板上方是十字架上的耶稣，两旁是马利亚和约翰，还有两个一起被钉的犯人；中板是圣母抱着孩子，两位天使在旁；左板上方画基督下到阴间、亚当与夏娃和等待拯救的义人，下方有骑马的圣乔治等圣徒。馆方说，画里善人用正面或四分之三的脸，恶人（如被钉的犯人）画成侧脸。",
+        "discovery": "1972 年由西罗·塔代奥（Ciro Taddeo）在亚的斯亚贝巴购入，1998 年捐给史密森尼国家非洲艺术博物馆；更早是哪座教堂或哪个家庭的收藏，馆方没有记录。",
+        "nowAt": "美国华盛顿史密森尼国家非洲艺术博物馆（Open Access）",
+        "scriptureLink": "路加写到“就在那里把耶稣钉在十字架上，又钉了两个犯人：一个在左边，一个在右边”（路 23:33）；其中一个讥诮他，另一个说“我们是应该的”（路 23:41），耶稣回答“今日你要同我在乐园里了”（路 23:43）。约翰福音写耶稣见母亲和他所爱的门徒站在旁边（约 19:26–27）。右板的画面对应这几处经文。",
+        "debate": "三联画里的圣徒多半没有题名，馆方只说“可能是使徒和其他圣徒”，具体是谁不能肯定。左板“基督下到阴间”的故事在经文里只有零星提示，主要来自教会传统，画面不能当作福音书的直接叙述。16 世纪初是风格断代。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_bh_ethiopian_triptych_crucifixion",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "ethiopian_triptych_virgin_apostles",
+        "nameZh": "埃塞俄比亚圣像三联画：圣母子与十二使徒（15 世纪）",
+        "nameEn": "Ethiopian triptych icon: the Virgin and Child with the twelve Apostles",
+        "category": "small_find",
+        "eraPhases": [
+          "bh_ethiopia"
+        ],
+        "dimensions": {
+          "approxMeters": "木板彩绘三联画，高 28.5 × 宽 41.5 厘米，重 2.3 公斤，15 世纪中后期；藏品号 2004-7-1"
+        },
+        "scriptureRefs": [
+          "太 10:2",
+          "路 2:7",
+          "徒 1:13"
+        ],
+        "ancientTextRefs": [
+          "四福音书"
+        ],
+        "keyVerse": {
+          "ref": "太 10:2",
+          "textZh": "这十二使徒的名：头一个叫西门（又称彼得），还有他兄弟安得烈，西庇太的儿子雅各和雅各的兄弟约翰，"
+        },
+        "archaeologySummary": "一件三联画：中板是头戴冠冕的圣母，怀里抱着正在吃奶的婴孩基督，两旁各有一位带彩色翅膀的天使；左右两板各分三层，每层画两位门徒，共十二人。馆方根据十二使徒的画法，把它定在 15 世纪中期或后期，并说圣母戴冠的样子要到 15 世纪才传入埃塞俄比亚的画中。",
+        "discovery": "1968 年起属于约瑟与帕特里夏·布鲁米特夫妇，2004 年捐给史密森尼国家非洲艺术博物馆，修复得到史密森尼妇女委员会资助。更早的来历馆方没有记录。",
+        "nowAt": "美国华盛顿史密森尼国家非洲艺术博物馆（Open Access）",
+        "scriptureLink": "十二使徒的名字在福音书里列了出来：“这十二使徒的名：头一个叫西门（又称彼得）”（太 10:2）；犹大离去之后，十一位使徒在耶路撒冷的楼房聚集（徒 1:13）。中板母子的画面可以对照路加写的降生：“用布包起来，放在马槽里”（路 2:7），但这件画的是哺乳的圣母像，不是降生的场景。",
+        "debate": "圣母头戴冠冕，是后来教会的信仰表达，福音书里没有这样的描写。两块侧板上的十二个门徒没有题名，各人是谁，画上认不出来。15 世纪这个年代是依据风格与十二使徒的排法推出的。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_bh_ethiopian_triptych_virgin_apostles",
+          "src_bh_primary_texts"
+        ]
+      },
+      {
+        "id": "ethiopian_processional_cross",
+        "nameZh": "埃塞俄比亚铜铸游行十字架（15 世纪）",
+        "nameEn": "Ethiopian processional cross, cast copper alloy",
+        "category": "small_find",
+        "eraPhases": [
+          "bh_ethiopia"
+        ],
+        "dimensions": {
+          "approxMeters": "铜合金整体铸造，高 24.7 × 宽 11.3 × 厚 2.3 厘米，15 世纪；藏品号 97-19-3"
+        },
+        "scriptureRefs": [
+          "林前 1:18",
+          "加 6:14"
+        ],
+        "ancientTextRefs": [
+          "使徒书信"
+        ],
+        "keyVerse": {
+          "ref": "加 6:14",
+          "textZh": "但我断不以别的夸口，只夸我们主耶稣基督的十字架；因这十字架，就我而论，世界已经钉在十字架上；就世界而论，我已经钉在十字架上。"
+        },
+        "archaeologySummary": "一枚整块铸成的铜合金十字架，镂空的纹样由许多小十字和菱形组成，中间是一个马耳他式十字；下面是一根空心的管，原来插在长杆上，在节日的游行里举着走。馆方说，埃塞俄比亚的神职人员随时都带着十字架，其中游行用的十字架做得更讲究。更晚的十字架多用黄铜，十字架的横臂和杆子是分开铆接的。",
+        "discovery": "出自埃塞俄比亚，经亚的斯亚贝巴的古董商之手，1980 年经埃塞俄比亚国家博物馆批准出口，卖给巴黎的雷米·奥杜安（Rémy Audouin），1997 年史密森尼国家非洲艺术博物馆购入。具体出自哪座教堂，没有记录。",
+        "nowAt": "美国华盛顿史密森尼国家非洲艺术博物馆（Open Access）",
+        "scriptureLink": "保罗写道：“因为十字架的道理，在那灭亡的人为愚拙；在我们得救的人却为神的大能。”（林前 1:18）又说：“但我断不以别的夸口，只夸我们主耶稣基督的十字架”（加 6:14）。游行十字架把这个标记举在会众前面。",
+        "debate": "馆方说基督教在公元 330 年前后由阿克苏姆的阿扎纳王引入埃塞俄比亚，这是教会传统的说法，学界对确切年代还有讨论。十字架的年代是按工艺（整体铸造）和纹样推出的，约 15 世纪。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_bh_ethiopian_processional_cross",
+          "src_bh_primary_texts"
+        ]
+      }
+    ]
+  }
+}

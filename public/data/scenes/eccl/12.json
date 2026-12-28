@@ -1,0 +1,60 @@
+{
+  "book": "eccl",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "传道者劝少年人趁年幼记念造物主，总结全书：敬畏神、谨守他的诫命，这是人所当尽的本分。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "传 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "传 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "preacher",
+      "asset": "person.solomon_elder_ecclesiastes",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧言语",
+      "ref": "传 12:8",
+      "verses": "1-14",
+      "registered": true,
+      "label": "传道者"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "传道者凭正直写下的诚实言语",
+      "ref": "传 12:10",
+      "verses": "9-14",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "趁年幼记念造主并结语敬畏",
+      "focus": [
+        "preacher",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

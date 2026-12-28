@@ -1,0 +1,251 @@
+{
+ "book": "2sam",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "大卫治服非利士和摩押，又击败琐巴王哈大底谢与大马色亚兰人，在大马色和以东设防营；将哈大底谢的金盾牌并哈马王陀以之子约兰献来的金银铜器分别为圣献给神。大卫在耶路撒冷作以色列王秉公行义，记约押、撒督、亚希米勒与比拿雅等朝臣。",
+ "place": {
+  "id": "ke_dan",
+  "zh": "大马色亚兰 · 耶路撒冷",
+  "ref": "撒下 8:5"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.3
+   ],
+   "action": "征战四境大获全胜，在大马色与以东设防营，将夺来金银献给耶和华",
+   "ref": "撒下 8:6",
+   "verses": "1-14",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -0.3,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.5
+   ],
+   "action": "随大卫出征非利士、摩押、亚兰与以东的军队",
+   "ref": "撒下 8:6",
+   "verses": "1-14",
+   "registered": true,
+   "label": "以色列军"
+  },
+  {
+   "id": "aramean_foes",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.4
+   ],
+   "action": "琐巴王哈大底谢与大马色亚兰援军，败在大卫手下",
+   "ref": "撒下 8:5",
+   "verses": "3-6",
+   "registered": true,
+   "label": "亚兰军"
+  },
+  {
+   "id": "chariots",
+   "asset": "prop.canaan_iron_chariot",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.8
+   ],
+   "action": "所夺哈大底谢留下的一百辆车（摆列代表）",
+   "ref": "撒下 8:4",
+   "verses": "4-6",
+   "registered": true,
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "horses",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    3.0,
+    -0.7
+   ],
+   "action": "战车马匹",
+   "ref": "撒下 8:4",
+   "verses": "4",
+   "registered": true,
+   "count": 4,
+   "spread": 0.7
+  },
+  {
+   "id": "gold_shields",
+   "asset": "prop.round_shield",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.6
+   ],
+   "action": "从哈大底谢臣仆夺回带到耶路撒冷的金盾牌",
+   "ref": "撒下 8:7",
+   "verses": "7-12",
+   "registered": true,
+   "count": 3,
+   "spread": 0.6
+  },
+  {
+   "id": "joram",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.9
+   ],
+   "action": "哈马王陀以打发儿子约兰带着金银铜器皿来问安祝福",
+   "ref": "撒下 8:10",
+   "verses": "9-11",
+   "registered": true,
+   "label": "约兰",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_court",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.5
+   ],
+   "action": "作以色列众人的王，向众民秉公行义",
+   "ref": "撒下 8:15",
+   "verses": "15-18",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david"
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.1
+   ],
+   "action": "洗鲁雅的儿子约押作全军元帅",
+   "ref": "撒下 8:16",
+   "verses": "16-18",
+   "registered": true,
+   "label": "约押"
+  },
+  {
+   "id": "zadok",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.2
+   ],
+   "action": "亚希突的儿子撒督作祭司长",
+   "ref": "撒下 8:17",
+   "verses": "17-18",
+   "registered": true,
+   "label": "撒督"
+  },
+  {
+   "id": "ahimelech",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.1
+   ],
+   "action": "亚比亚他的儿子亚希米勒作祭司长",
+   "ref": "撒下 8:17",
+   "verses": "17-18",
+   "registered": true,
+   "label": "亚希米勒"
+  },
+  {
+   "id": "benaiah",
+   "asset": "person.benaiah.warrior",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.9
+   ],
+   "action": "耶何耶大的儿子比拿雅统辖基利提人和比利提人",
+   "ref": "撒下 8:18",
+   "verses": "18",
+   "registered": true,
+   "label": "比拿雅"
+  },
+  {
+   "id": "royal_guard",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    1.1
+   ],
+   "action": "归比拿雅统辖的基利提人与比利提人护卫",
+   "ref": "撒下 8:18",
+   "verses": "18",
+   "registered": true,
+   "label": "护卫军"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "大卫征战四境 · 设防营于大马色",
+   "focus": [
+    "david",
+    "israel_army",
+    "aramean_foes",
+    "chariots",
+    "horses",
+    "gold_shields",
+    "joram"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-18",
+   "title": "大卫秉公行义 · 朝廷百官名录",
+   "focus": [
+    "david_court",
+    "joab",
+    "zadok",
+    "ahimelech",
+    "benaiah",
+    "royal_guard"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "book": "2chr",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "第七年，耶何耶大奋勇自强，与五个百夫长立约，召聚利未人和以色列的族长到耶路撒冷，会众在神殿里与王子立约；按班次布置守卫，将大卫王的枪和盾牌交给百夫长，立约阿施作王，给他戴冠冕、交律法书、膏他。亚他利雅听见喧哗来到殿里，喊叫「反了」，被带到王宫的马门杀了。耶何耶大与民和王立约作耶和华的民，众民拆毁巴力庙，杀了巴力的祭司玛坦；他又设立守门的把守殿门，请王从殿里下来，由上门进入王宫，坐在国位上，合城都安静。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "代下 23:3"
+ },
+ "time": {
+  "zh": "安息日进班",
+  "ref": "代下 23:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jehoiada",
+   "asset": "person.jehoiada.priest",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "奋勇自强、与百夫长立约并立王的祭司耶何耶大",
+   "ref": "代下 23:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "耶何耶大"
+  },
+  {
+   "id": "captains",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "与耶何耶大立约、领受兵器的百夫长",
+   "ref": "代下 23:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "百夫长",
+   "count": 5,
+   "spread": 0.9
+  },
+  {
+   "id": "clan_heads",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被召聚到耶路撒冷的利未人和以色列族长",
+   "ref": "代下 23:2",
+   "verses": "2-3",
+   "registered": true,
+   "label": "族长"
+  },
+  {
+   "id": "joash",
+   "asset": "person.joash_judah.king",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "被立为王的约阿施",
+   "ref": "代下 23:3",
+   "verses": "3-21",
+   "registered": true,
+   "label": "约阿施"
+  },
+  {
+   "id": "guards",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "手拿兵器把守殿门、护卫王的利未人",
+   "ref": "代下 23:4",
+   "verses": "4-10",
+   "registered": true,
+   "label": "利未人",
+   "count": 6,
+   "spread": 0.9
+  },
+  {
+   "id": "spears",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "耶何耶大交给百夫长的大卫王的枪",
+   "ref": "代下 23:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "shield",
+   "asset": "prop.round_shield",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "耶何耶大交给百夫长的盾牌",
+   "ref": "代下 23:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "temple_altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.85
+   ],
+   "action": "站在坛和殿那里的人群中间的坛",
+   "ref": "代下 23:10",
+   "verses": "10",
+   "registered": true
+  },
+  {
+   "id": "crown",
+   "asset": "prop.crown_nezer",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "给王子戴上的冠冕",
+   "ref": "代下 23:11",
+   "verses": "11",
+   "registered": true
+  },
+  {
+   "id": "law",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "交给王子的律法书",
+   "ref": "代下 23:11",
+   "verses": "11",
+   "registered": true
+  },
+  {
+   "id": "oil",
+   "asset": "prop.anointing_oil_horn",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.85
+   ],
+   "action": "耶何耶大和众子膏王所用的膏油",
+   "ref": "代下 23:11",
+   "verses": "11",
+   "registered": true
+  },
+  {
+   "id": "athaliah",
+   "asset": "person.athaliah.queen",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "撕裂衣服喊叫「反了」、在马门被杀的亚他利雅",
+   "ref": "代下 23:12",
+   "verses": "12-15",
+   "registered": true,
+   "label": "亚他利雅",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      2.0,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "temple_gate",
+   "asset": "building.jachin_boaz_bronze_pillars",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "王站在殿门的柱旁",
+   "ref": "代下 23:13",
+   "verses": "13",
+   "registered": true
+  },
+  {
+   "id": "trumpets",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "侍立在王左右的吹号人所吹的号",
+   "ref": "代下 23:13",
+   "verses": "13",
+   "registered": true
+  },
+  {
+   "id": "trumpeters",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.5
+   ],
+   "action": "侍立在王左右的吹号的人",
+   "ref": "代下 23:13",
+   "verses": "13",
+   "registered": true,
+   "label": "吹号者",
+   "count": 3,
+   "spread": 0.7
+  },
+  {
+   "id": "horse_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "王宫的马门",
+   "ref": "代下 23:15",
+   "verses": "15",
+   "registered": true
+  },
+  {
+   "id": "matthan",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "在坛前被杀的巴力的祭司玛坦",
+   "ref": "代下 23:17",
+   "verses": "17",
+   "registered": true,
+   "label": "玛坦"
+  },
+  {
+   "id": "baal_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "被民拆毁的巴力的坛",
+   "ref": "代下 23:17",
+   "verses": "17",
+   "registered": true
+  },
+  {
+   "id": "singers",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "欢乐歌唱的祭司利未人",
+   "ref": "代下 23:18",
+   "verses": "18",
+   "registered": true,
+   "label": "歌唱者"
+  },
+  {
+   "id": "gatekeepers",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被设立把守耶和华殿各门的守门的",
+   "ref": "代下 23:19",
+   "verses": "19",
+   "registered": true,
+   "label": "守门者",
+   "count": 3,
+   "spread": 0.8
+  },
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "王进入的王宫",
+   "ref": "代下 23:20",
+   "verses": "20-21",
+   "registered": true
+  },
+  {
+   "id": "throne",
+   "asset": "prop.throne_royal",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "王坐在国位上的宝座",
+   "ref": "代下 23:20",
+   "verses": "20",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "耶何耶大立约，立约阿施",
+   "focus": [
+    "jehoiada",
+    "captains",
+    "clan_heads",
+    "joash",
+    "guards",
+    "spears",
+    "shield",
+    "temple_altar",
+    "crown",
+    "law",
+    "oil"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-21",
+   "title": "亚他利雅被杀，国民欢乐",
+   "focus": [
+    "jehoiada",
+    "captains",
+    "joash",
+    "athaliah",
+    "temple_gate",
+    "trumpets",
+    "trumpeters",
+    "horse_gate",
+    "matthan",
+    "baal_altar",
+    "singers",
+    "gatekeepers",
+    "palace",
+    "throne"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+  "book": "gen",
+  "chapter": 25,
+  "status": "reviewed",
+  "description": "亚伯拉罕又娶了一妻，名叫基土拉，她给他生了心兰、约珊、米但、米甸、伊施巴和书亚。亚伯拉罕将一切所有的都给了以撒，又把礼物分给庶出的众子，趁自己还在世，打发他们往东方去。亚伯拉罕享寿一百七十五岁，气绝而死，他两个儿子以撒、以实玛利把他埋葬在麦比拉洞里。亚伯拉罕死后，神赐福给以撒；以实玛利有十二个儿子，作了十二族的族长，享寿一百三十七岁。以撒四十岁娶了利百加，他为不生育的妻子祈求耶和华，利百加就怀了孕，孩子们在她腹中彼此相争；先产的身体发红，起名叫以扫，随后产的手抓住以扫的脚跟，起名叫雅各。孩子渐长，以扫善于打猎，常在田野，雅各为人安静，常住在帐棚里。有一天以扫从田野回来累昏了，向雅各要红汤喝，起了誓把长子的名分卖给雅各；雅各给他饼和红豆汤，他吃了喝了，起来走了。",
+  "place": {
+    "id": "gen_hebron",
+    "zh": "麦比拉洞 · 帐棚",
+    "ref": "创 25:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 25:8",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-6",
+      "id": "keturah",
+      "asset": "person.keturah",
+      "at": [
+        -1.8,
+        0.7
+      ],
+      "action": "亚伯拉罕后来又娶的基土拉",
+      "ref": "创 25:1",
+      "label": "基土拉",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-8",
+      "id": "abraham",
+      "asset": "person.abraham.prime",
+      "at": [
+        -0.2,
+        0.5
+      ],
+      "action": "享寿一百七十五岁，气绝而死",
+      "ref": "创 25:7",
+      "label": "亚伯拉罕",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-26",
+      "id": "isaac",
+      "asset": "person.isaac.adult",
+      "at": [
+        0.9,
+        0.5
+      ],
+      "action": "得亚伯拉罕一切所有，与以实玛利葬父，为不生育的妻子祈求耶和华",
+      "ref": "创 25:9",
+      "label": "以撒",
+      "walk": [
+        {
+          "from": 19,
+          "at": [
+            -0.7,
+            0.5
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "9",
+      "id": "ishmael",
+      "asset": "person.ishmael.teen",
+      "at": [
+        -1.2,
+        0.8
+      ],
+      "action": "与以撒同葬父亲",
+      "ref": "创 25:9",
+      "label": "以实玛利",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "9-11",
+      "id": "cave",
+      "asset": "building.cave_machpelah",
+      "at": [
+        2.4,
+        -0.7
+      ],
+      "action": "麦比拉洞，亚伯拉罕葬在其中",
+      "ref": "创 25:9",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "19-26",
+      "id": "rebekah",
+      "asset": "person.rebekah.young",
+      "at": [
+        0.9,
+        0.6
+      ],
+      "action": "以撒所娶的妻，不生育，后来怀了孕",
+      "ref": "创 25:20",
+      "label": "利百加",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-34",
+      "id": "jacob",
+      "asset": "person.jacob.young",
+      "at": [
+        -0.6,
+        0.6
+      ],
+      "action": "为人安静，常住在帐棚里，熬汤，换得长子名分",
+      "ref": "创 25:27",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-34",
+      "id": "esau",
+      "asset": "person.esau.adult",
+      "at": [
+        1.6,
+        0.6
+      ],
+      "action": "善于打猎，常在田野，累昏了向雅各要红汤，把长子名分卖给雅各",
+      "ref": "创 25:27",
+      "label": "以扫",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-34",
+      "id": "tent",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        -2.6,
+        -0.7
+      ],
+      "action": "雅各常住的帐棚",
+      "ref": "创 25:27",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "29-34",
+      "id": "pottage",
+      "asset": "prop.pottage_red",
+      "at": [
+        0.5,
+        1.1
+      ],
+      "action": "雅各所熬的红汤，红豆汤",
+      "ref": "创 25:29",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "基土拉的儿子",
+      "focus": [
+        "keturah",
+        "abraham"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-11",
+      "title": "亚伯拉罕去世，葬于麦比拉洞",
+      "focus": [
+        "abraham",
+        "isaac",
+        "ishmael",
+        "cave"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "12-18",
+      "title": "以实玛利的后代",
+      "focus": [
+        "ishmael"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "19-26",
+      "title": "以撒祈求，双子出生",
+      "focus": [
+        "isaac",
+        "rebekah"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "27-34",
+      "title": "红豆汤换长子名分",
+      "focus": [
+        "jacob",
+        "esau",
+        "pottage",
+        "tent"
+      ]
+    }
+  ]
+}

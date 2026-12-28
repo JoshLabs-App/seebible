@@ -1,0 +1,292 @@
+{
+ "book": "1sam",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "大卫从拿约逃回与约拿单在田野再次起誓结盟，约定以色磐石与射箭暗号。初一、初二大卫座位空设，扫罗发怒并向约拿单抡枪。第三日早晨约拿单带童子出到田野射箭在前头，打发童子拿弓箭回城后，大卫从磐石南边出来拜别，二人哭泣道别。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "基比亚 · 田野与王宫",
+  "ref": "撒上 20:1"
+ },
+ "time": {
+  "zh": "初一初二赴席，第三日早晨田野射箭",
+  "ref": "撒上 20:35",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "david_field",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    1.0
+   ],
+   "action": "与约拿单在田野诉说危境并结盟立约",
+   "ref": "撒上 20:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -3.6,
+      1.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonathan_field",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.8
+   ],
+   "action": "往田野与大卫起誓，约定以色磐石射箭为号",
+   "ref": "撒上 20:4",
+   "verses": "1-23",
+   "registered": true,
+   "label": "约拿单",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -2.7,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palace",
+   "asset": "building.palace_rock",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -3.2
+   ],
+   "action": "基比亚扫罗坐席之处",
+   "ref": "撒上 20:25",
+   "verses": "24-34",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -1.2
+   ],
+   "action": "初一、初二王坐席吃饭，大卫座位空设",
+   "ref": "撒上 20:24",
+   "verses": "24-34",
+   "registered": true
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    3.4,
+    -1.6
+   ],
+   "action": "初二追问大卫去向，发怒向约拿单抡枪",
+   "ref": "撒上 20:25",
+   "verses": "24-34",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "abner",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    4.0,
+    -0.9
+   ],
+   "action": "元帅押尼珥坐在扫罗旁边",
+   "ref": "撒上 20:25",
+   "verses": "25",
+   "registered": true,
+   "label": "押尼珥"
+  },
+  {
+   "id": "jonathan_feast",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    1.7,
+    -1.0
+   ],
+   "action": "初二替大卫答话遭父亲抡枪，气忿离席",
+   "ref": "撒上 20:25",
+   "verses": "24-34",
+   "registered": true,
+   "label": "约拿单",
+   "enterFrom": "jonathan_field"
+  },
+  {
+   "id": "saul_spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    2.9,
+    -0.7
+   ],
+   "action": "扫罗向约拿单抡起欲刺的枪",
+   "ref": "撒上 20:33",
+   "verses": "33",
+   "registered": true
+  },
+  {
+   "id": "ezel_rock",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -3.6,
+    -0.6
+   ],
+   "action": "田野中的以色磐石，大卫藏身其南边等候",
+   "ref": "撒上 20:41",
+   "verses": "24-41",
+   "registered": true
+  },
+  {
+   "id": "jonathan_arrows",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    -0.4
+   ],
+   "action": "第三日早晨带童子到田野射箭示警，后与大卫哭别回城",
+   "ref": "撒上 20:35",
+   "verses": "35-42",
+   "registered": true,
+   "label": "约拿单",
+   "enterFrom": "jonathan_feast"
+  },
+  {
+   "id": "boy_attendant",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    -0.9
+   ],
+   "action": "随约拿单跑去捡箭并带弓箭回城的童子",
+   "ref": "撒上 20:35",
+   "verses": "35-40",
+   "registered": true,
+   "label": "童子",
+   "walk": [
+    {
+     "from": 36,
+     "at": [
+      -4.2,
+      -1.2
+     ]
+    },
+    {
+     "from": 38,
+     "at": [
+      -1.8,
+      -0.7
+     ]
+    },
+    {
+     "from": 40,
+     "at": [
+      1.5,
+      -1.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bow_arrows",
+   "asset": "prop.bow_arrows",
+   "anchor": "center",
+   "at": [
+    -4.1,
+    -0.8
+   ],
+   "action": "约拿单射在童子前头的箭与交还童子的弓",
+   "ref": "撒上 20:36",
+   "verses": "35-40",
+   "registered": true
+  },
+  {
+   "id": "david_farewell",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    0.2
+   ],
+   "action": "在以色磐石南边等候，童子去后出来俯伏拜别并哭泣起行",
+   "ref": "撒上 20:41",
+   "verses": "25-42",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_field",
+   "walk": [
+    {
+     "from": 41,
+     "at": [
+      -1.9,
+      0.0
+     ]
+    },
+    {
+     "from": 42,
+     "at": [
+      -5.2,
+      1.8
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-23",
+   "title": "田野结盟 · 约拿单定射箭暗号",
+   "focus": [
+    "david_field",
+    "jonathan_field",
+    "ezel_rock"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "24-34",
+   "title": "初二席上空座 · 扫罗抡枪发怒",
+   "focus": [
+    "palace",
+    "dining_table",
+    "saul",
+    "abner",
+    "jonathan_feast",
+    "saul_spear"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "35-42",
+   "title": "射箭传信 · 以色磐石旁泣别",
+   "focus": [
+    "ezel_rock",
+    "jonathan_arrows",
+    "boy_attendant",
+    "bow_arrows",
+    "david_farewell"
+   ]
+  }
+ ]
+}

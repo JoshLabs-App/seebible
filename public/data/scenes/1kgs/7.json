@@ -1,0 +1,361 @@
+{
+  "book": "1kgs",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "所罗门为自己建造宫室十三年，又建利巴嫩林宫、设审判座位的廊子，并为法老的女儿建一宫。所罗门差人往推罗召户兰来，户兰造两根铜柱立在殿廊前，右边起名雅斤、左边起名波阿斯，又铸铜海与十二只铜牛、十个盆座和盆，这一切在约但平原借胶泥铸成。所罗门又造金坛、陈设饼的金桌子和灯台等器具，作完殿的一切工，把大卫分别为圣的金银器皿放在府库里。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷所罗门宫室与耶和华殿",
+    "ref": "王上 7:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门为自己建造、十三年方才造成的宫室",
+      "ref": "王上 7:1",
+      "verses": "1-8",
+      "registered": true
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.3
+      ],
+      "action": "为自己建造宫室，又为法老的女儿建造一宫",
+      "ref": "王上 7:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "forest_house",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.4
+      ],
+      "action": "利巴嫩林宫，有香柏木柱",
+      "ref": "王上 7:2",
+      "verses": "2-6",
+      "registered": true
+    },
+    {
+      "id": "cedar_pillars",
+      "asset": "flora.cedar",
+      "anchor": "center",
+      "at": [
+        -3.0,
+        -0.6
+      ],
+      "count": 3,
+      "action": "林宫的香柏木柱",
+      "ref": "王上 7:2",
+      "verses": "2-3",
+      "registered": true
+    },
+    {
+      "id": "judgment_throne",
+      "asset": "prop.throne_royal",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.4
+      ],
+      "action": "廊中设立审判的座位",
+      "ref": "王上 7:7",
+      "verses": "7",
+      "registered": true
+    },
+    {
+      "id": "pharaoh_house",
+      "asset": "building.palace.gerarian",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -1.5
+      ],
+      "action": "所罗门为所娶法老的女儿建造的宫",
+      "ref": "王上 7:8",
+      "verses": "8",
+      "registered": true
+    },
+    {
+      "id": "palace_stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.6
+      ],
+      "action": "按着尺寸凿成的宝贵石头",
+      "ref": "王上 7:9",
+      "verses": "9-12",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.4
+      ],
+      "action": "差遣人往推罗召户兰来",
+      "ref": "王上 7:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "huram",
+      "asset": "person.huram_tyre",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.5
+      ],
+      "action": "拿弗他利寡妇的儿子，善于各样铜作，为殿造成一切铜工",
+      "ref": "王上 7:14",
+      "verses": "14-45",
+      "registered": true,
+      "label": "户兰"
+    },
+    {
+      "id": "pillars",
+      "asset": "building.jachin_boaz_bronze_pillars",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.6
+      ],
+      "action": "立在殿廊前头的两根铜柱，右边雅斤，左边波阿斯",
+      "ref": "王上 7:21",
+      "verses": "15-45",
+      "registered": true
+    },
+    {
+      "id": "bronze_sea",
+      "asset": "prop.bronze_sea_oxen",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.8
+      ],
+      "action": "十二只铜牛驮着的铜海",
+      "ref": "王上 7:23",
+      "verses": "23-45",
+      "registered": true
+    },
+    {
+      "id": "stands",
+      "asset": "prop.bronze_water_stand",
+      "anchor": "center",
+      "at": [
+        2.8,
+        0.0
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "十个铜盆座",
+      "ref": "王上 7:27",
+      "verses": "27-45",
+      "registered": true
+    },
+    {
+      "id": "basins",
+      "asset": "prop.bronze_laver",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        -0.5
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "安在座上的十个铜盆",
+      "ref": "王上 7:38",
+      "verses": "38-45",
+      "registered": true
+    },
+    {
+      "id": "huram_b",
+      "asset": "person.huram_tyre",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "遵王命在约但平原借胶泥铸成这一切",
+      "ref": "王上 7:46",
+      "verses": "46-47",
+      "registered": true,
+      "label": "户兰",
+      "enterFrom": "huram"
+    },
+    {
+      "id": "cast_basins",
+      "asset": "prop.bronze_laver",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.0
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "在约但平原借胶泥铸成的铜器",
+      "ref": "王上 7:46",
+      "verses": "46-47",
+      "registered": true
+    },
+    {
+      "id": "solomon_c",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.4
+      ],
+      "action": "作完耶和华殿的一切工，把大卫分别为圣的金银器皿放进府库",
+      "ref": "王上 7:48",
+      "verses": "48-51",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_b"
+    },
+    {
+      "id": "temple",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.8
+      ],
+      "action": "耶和华的殿",
+      "ref": "王上 7:48",
+      "verses": "48-51",
+      "registered": true
+    },
+    {
+      "id": "gold_altar",
+      "asset": "prop.golden_incense_altar",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.4
+      ],
+      "action": "殿里的金坛",
+      "ref": "王上 7:48",
+      "verses": "48",
+      "registered": true
+    },
+    {
+      "id": "table",
+      "asset": "prop.showbread",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.2
+      ],
+      "action": "陈设饼的金桌子",
+      "ref": "王上 7:48",
+      "verses": "48",
+      "registered": true
+    },
+    {
+      "id": "lampstand",
+      "asset": "prop.lampstand_gold",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.4
+      ],
+      "count": 2,
+      "spread": 1.0,
+      "action": "内殿前的精金灯台",
+      "ref": "王上 7:49",
+      "verses": "49",
+      "registered": true
+    },
+    {
+      "id": "gold_cups",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.8
+      ],
+      "count": 2,
+      "spread": 0.6,
+      "action": "精金的杯与盘",
+      "ref": "王上 7:50",
+      "verses": "50",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "所罗门建造王宫与利巴嫩林宫",
+      "focus": [
+        "palace",
+        "solomon_a",
+        "forest_house",
+        "cedar_pillars",
+        "judgment_throne",
+        "pharaoh_house",
+        "palace_stones"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-45",
+      "title": "户兰为圣殿铸铜柱铜海盆座",
+      "focus": [
+        "solomon_b",
+        "huram",
+        "pillars",
+        "bronze_sea",
+        "stands",
+        "basins"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "46-47",
+      "title": "在约但平原借胶泥铸成",
+      "focus": [
+        "huram_b",
+        "cast_basins"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "48-51",
+      "title": "金坛金灯台与府库",
+      "focus": [
+        "solomon_c",
+        "temple",
+        "gold_altar",
+        "table",
+        "lampstand",
+        "gold_cups"
+      ]
+    }
+  ]
+}

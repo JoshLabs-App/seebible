@@ -1,0 +1,87 @@
+{
+ "book": "neh",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "亚达薛西王二十年基斯流月，作王酒政的尼希米在书珊城宫中，从自犹大来的弟兄哈拿尼和几个人口中得知耶路撒冷城墙拆毁、城门被火焚烧、被掳归回剩下的人遭大难受凌辱，遂坐下哭泣悲哀几日，在天上的神面前禁食祈祷认罪，求神使他在王面前蒙恩。",
+ "place": {
+  "id": "ke_susa",
+  "zh": "书珊城王宫",
+  "ref": "尼 1:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "尼 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "susa_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "亚达薛西王二十年基斯流月，尼希米所在的书珊城王宫",
+   "ref": "尼 1:1",
+   "verses": "1-11",
+   "registered": true,
+   "scale": 1.35
+  },
+  {
+   "id": "nehemiah",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.4
+   ],
+   "action": "作王酒政，听闻耶路撒冷光景后坐下哭泣、禁食祈祷认罪",
+   "ref": "尼 1:4",
+   "verses": "1-11",
+   "registered": true,
+   "label": "尼希米"
+  },
+  {
+   "id": "hanani",
+   "asset": "person.hanani.adult",
+   "anchor": "center",
+   "at": [
+    1,
+    0.5
+   ],
+   "action": "尼希米的弟兄哈拿尼，从犹大来禀报耶路撒冷光景",
+   "ref": "尼 1:2",
+   "verses": "2-4",
+   "registered": true,
+   "label": "哈拿尼"
+  },
+  {
+   "id": "judah_men",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.8
+   ],
+   "action": "同哈拿尼从犹大来的几个人，述说城墙拆毁城门被烧",
+   "ref": "尼 1:2",
+   "verses": "2-3",
+   "registered": true,
+   "label": "犹大人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "书珊闻城墙拆毁禁食祈祷",
+   "focus": [
+    "susa_palace",
+    "nehemiah",
+    "hanani",
+    "judah_men"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "为以色列君王作起哀歌，先喻母亲如母狮养育两只少壮狮子，一被钩入埃及坑中、一被用钩放笼带到巴比伦王处；再喻盛茂葡萄树被拔东旱风吹干烧灭无权杖留存。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 19:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 19:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 19:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 19:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "为以色列王作狮子葡萄树哀歌",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

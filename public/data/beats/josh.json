@@ -1,0 +1,1407 @@
+{
+  "version": 1,
+  "bookId": "josh",
+  "people": {
+    "joshua": {
+      "zh": "约书亚",
+      "figureId": "joshua"
+    },
+    "rahab": {
+      "zh": "喇合",
+      "figureId": "rahab"
+    },
+    "king_jericho": {
+      "zh": "耶利哥王"
+    },
+    "achan": {
+      "zh": "亚干"
+    },
+    "king_ai": {
+      "zh": "艾城王"
+    },
+    "adonizedek": {
+      "zh": "亚多尼洗德"
+    },
+    "king_hebron": {
+      "zh": "希伯仑王"
+    },
+    "king_jarmuth": {
+      "zh": "耶末王"
+    },
+    "king_lachish": {
+      "zh": "拉吉王"
+    },
+    "king_eglon": {
+      "zh": "伊矶伦王"
+    },
+    "jabin": {
+      "zh": "夏琐王耶宾"
+    },
+    "eleazar": {
+      "zh": "以利亚撒"
+    },
+    "caleb": {
+      "zh": "迦勒",
+      "figureId": "caleb"
+    },
+    "othniel": {
+      "zh": "俄陀聂"
+    },
+    "achsah": {
+      "zh": "押撒"
+    },
+    "zelophehad_daughters": {
+      "zh": "西罗非哈的女儿"
+    },
+    "phinehas": {
+      "zh": "非尼哈"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "神吩咐约书亚过约旦河",
+        "event": "摩西死后，耶和华晓谕约书亚率众过约旦河得应许之地，勉励他刚强壮胆、昼夜思想谨守律法书。",
+        "placeId": "ex_nebo",
+        "placeLabel": "什亭营地（约旦河东）",
+        "placeRef": "书 1:2",
+        "approx": true,
+        "placeNote": "经文记摩西死后神在约旦河东摩押平原（什亭营地）晓谕约书亚（书 1:1–2），台口取河东平原干地示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "什亭营地",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ]
+      },
+      {
+        "from": 10,
+        "to": 18,
+        "title": "备粮待渡与河东支派同往",
+        "event": "约书亚命官长传令三日内过河，又嘱流便、迦得与玛拿西半支派勇士带兵器在前助战，众民矢言听从。",
+        "placeId": "ex_nebo",
+        "placeLabel": "什亭营地（约旦河东）",
+        "placeRef": "书 1:11",
+        "approx": true,
+        "placeNote": "以色列众人尚驻扎约旦河东什亭营地预备三日内过河（书 1:10–11），台口取河东平原干地示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "什亭营地",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 1:10"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "探子进耶利哥与喇合藏人",
+        "event": "约书亚从什亭暗派二探子窥耶利哥，进入喇合家；耶利哥王派人追索，喇合将二人藏在房顶麻秸中支走追兵。",
+        "placeId": "ex_nebo",
+        "toPlaceId": "ex_jericho",
+        "placeLabel": "什亭 → 耶利哥",
+        "placeRef": "书 2:1",
+        "approx": true,
+        "placeNote": "约书亚自约旦河东什亭营地暗派二探子前往耶利哥（书 2:1），起点以什亭营地台口示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "什亭营地",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua",
+          "rahab",
+          "king_jericho"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "书 2:1"
+          },
+          {
+            "kind": "gate",
+            "ref": "书 2:5"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 21,
+        "title": "喇合凭朱红线绳立约获救",
+        "event": "喇合告白耶和华是上天下地的神，求恩待其父家；探子以朱红线绳系窗为记立誓，喇合用绳缒二人下城墙。",
+        "placeId": "ex_jericho",
+        "placeLabel": "耶利哥城墙",
+        "placeRef": "书 2:15",
+        "cast": [
+          "rahab"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "书 2:15"
+          }
+        ]
+      },
+      {
+        "from": 22,
+        "to": 24,
+        "title": "探子山地藏三日回营复命",
+        "event": "二探子往山中隐藏三日避过追兵，随后下山渡过约旦河回到约书亚那里，回报耶利哥居民心已消化。",
+        "placeId": "ex_jericho",
+        "toPlaceId": "ex_nebo",
+        "placeLabel": "耶利哥山地 → 什亭",
+        "placeRef": "书 2:23",
+        "approx": true,
+        "placeNote": "二探子藏于耶利哥山地三日后渡约旦河回什亭营地向约书亚复命（书 2:22–23），终点以 ex_nebo 示意什亭。",
+        "cast": [
+          "joshua"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "什亭起行至约旦河边待渡",
+        "event": "约书亚与以色列众人离什亭来到约旦河边住宿三日，百姓自洁并拣选十二人，等候祭司抬约柜入水。",
+        "placeId": "ex_nebo",
+        "placeLabel": "什亭至约旦河边",
+        "placeRef": "书 3:1",
+        "approx": true,
+        "placeNote": "经文记众人离什亭来到约旦河边住宿三日待渡（书 3:1–2），台口取耶利哥对面约旦河东岸干地示意。",
+        "stage": {
+          "lat": 31.855,
+          "lon": 35.555,
+          "label": "约旦河东岸",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 3:1"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "书 3:6"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 17,
+        "title": "约柜入河断流百姓走干地",
+        "event": "抬约柜的祭司脚一入涨水，上流的水便在亚当城停住立垒；祭司站定干地，百姓在耶利哥对面尽都过河。",
+        "placeId": "ex_nebo",
+        "toPlaceId": "ex_gilgal",
+        "placeLabel": "约旦河 → 耶利哥对面",
+        "placeRef": "书 3:16",
+        "approx": true,
+        "placeNote": "百姓自约旦河东岸在耶利哥对面踏干地渡过约旦河（书 3:16–17），台口取河岸渡口干地示意。",
+        "stage": {
+          "lat": 31.855,
+          "lon": 35.542,
+          "label": "约旦河渡口",
+          "clearKm": 4
+        },
+        "cast": [],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "书 3:14"
+          },
+          {
+            "kind": "men",
+            "ref": "书 3:17"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "书 3:14"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "取河中十二石后河水复流",
+        "event": "十二支派各一人从祭司站立处扛出十二块石头，约书亚另立十二石在河中；祭司上岸，河水复涨过两岸。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "约旦河渡口",
+        "placeRef": "书 4:18",
+        "approx": true,
+        "placeNote": "经文记十二支派各一人从约旦河中扛石上岸，祭司脚落旱地后河水复流（书 4:5–18），台口取耶利哥对面河西渡口示意。",
+        "stage": {
+          "lat": 31.855,
+          "lon": 35.542,
+          "label": "约旦河渡口",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 4:10"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "书 4:10"
+          },
+          {
+            "kind": "stone_heap",
+            "ref": "书 4:8"
+          }
+        ]
+      },
+      {
+        "from": 19,
+        "to": 24,
+        "title": "正月初十吉甲安营立石",
+        "event": "正月初十日，百姓在耶利哥东边的吉甲安营；约书亚立起从河中取来的十二块石头，教导子孙永远记念神恩。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "吉甲营地",
+        "placeRef": "书 4:19",
+        "approx": true,
+        "placeNote": "百姓在耶利哥东边吉甲安营立石（书 4:19–20），吉甲遗址尚存数说并陈，台口取吉甲平原营地示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 4:19"
+          },
+          {
+            "kind": "stone_heap",
+            "ref": "书 4:20"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "吉甲除皮山第二次行割礼",
+        "event": "因旷野所生新一代未受割礼，约书亚照神吩咐造火石刀在除皮山为众民行割礼，将埃及的羞辱滚去。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "吉甲 · 除皮山",
+        "placeRef": "书 5:9",
+        "approx": true,
+        "placeNote": "经文记在吉甲除皮山行第二次割礼（书 5:3–9），台口取吉甲营地平原示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 5:8"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 12,
+        "title": "吉甲守逾越节吗哪止住",
+        "event": "正月十四日晚上以色列人在吉甲耶利哥平原守逾越节，次日吃迦南地出产的无酵饼与烘谷，吗哪从此止住。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "吉甲 · 耶利哥平原",
+        "placeRef": "书 5:10",
+        "approx": true,
+        "placeNote": "经文记以色列人在吉甲耶利哥平原守逾越节并吃迦南出产（书 5:10–11），台口取吉甲营地平原示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        },
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 5:10"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 15,
+        "title": "见耶和华军队元帅脱鞋",
+        "event": "约书亚靠近耶利哥时见一人拔刀对面站立，自称为耶和华军队的元帅；约书亚俯伏下拜并脱下脚上的鞋。",
+        "placeId": "ex_jericho",
+        "placeLabel": "靠近耶利哥",
+        "placeRef": "书 5:13",
+        "approx": true,
+        "placeNote": "约书亚靠近耶利哥城外时遇见耶和华军队的元帅（神圣显现，不列为人物；书 5:13–15），台口取耶利哥东郊平原示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.46,
+          "label": "靠近耶利哥",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "七祭司吹角抬约柜绕城六日",
+        "event": "耶利哥城门紧闭，七祭司拿羊角走在约柜前吹角，带兵器勇士与百姓按命静默绕城，六日每天绕城一次回营。",
+        "placeId": "ex_jericho",
+        "placeLabel": "耶利哥城外",
+        "placeRef": "书 6:1",
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "书 6:1"
+          },
+          {
+            "kind": "men",
+            "ref": "书 6:11"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "书 6:8"
+          },
+          {
+            "kind": "shofar",
+            "count": 7,
+            "ref": "书 6:8"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 27,
+        "title": "第七日呼喊城塌唯救喇合",
+        "event": "第七日绕城七次后祭司吹角、百姓大声呼喊，城墙塌陷；众人攻取焚城唯救出喇合全家，约书亚咒诅重修者。",
+        "placeId": "ex_jericho",
+        "placeLabel": "耶利哥城",
+        "placeRef": "书 6:20",
+        "cast": [
+          "joshua",
+          "rahab"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "书 6:22"
+          },
+          {
+            "kind": "ruins",
+            "ref": "书 6:24"
+          },
+          {
+            "kind": "men",
+            "ref": "书 6:20"
+          },
+          {
+            "kind": "shofar",
+            "count": 7,
+            "ref": "书 6:20"
+          },
+          {
+            "kind": "cattle",
+            "ref": "书 6:21"
+          },
+          {
+            "kind": "sheep",
+            "ref": "书 6:21"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "书 6:21"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "亚干取当灭物致艾城初败",
+        "event": "犹大支派亚干私取当灭之物，约书亚派三千人攻艾城却在敌前败逃，三十六人阵亡，众民心消化如水。",
+        "placeId": "ex_ai",
+        "placeLabel": "艾城",
+        "placeRef": "书 7:2",
+        "cast": [
+          "joshua",
+          "achan"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "书 7:5"
+          },
+          {
+            "kind": "men",
+            "ref": "书 7:4"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 15,
+        "title": "约书亚俯伏哀求神谕查罪",
+        "event": "约书亚与长老撕裂衣服在约柜前俯伏至晚；神指出民取了当灭之物并匿于家具中，命次日按支派逐级查出。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "以色列营中",
+        "placeRef": "书 7:6",
+        "approx": true,
+        "placeNote": "攻艾城初败后约书亚与长老在以色列营中约柜前俯伏至晚（书 7:6），以吉甲营地示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营中",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "书 7:6"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 26,
+        "title": "查出亚干并在亚割谷处决",
+        "event": "掣签取出亚干，他供认藏匿示拿衣服与金银在帐棚地下；众人将其一家连牲畜带到亚割谷用石头打死焚烧。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "营中至亚割谷",
+        "placeRef": "书 7:24",
+        "approx": true,
+        "placeNote": "查出亚干后带到亚割谷行刑并堆成大石堆（书 7:24–26），台口取耶利哥西南亚割谷干地一带示意。",
+        "stage": {
+          "lat": 31.825,
+          "lon": 35.425,
+          "label": "亚割谷",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua",
+          "achan"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "书 7:22"
+          },
+          {
+            "kind": "cattle",
+            "ref": "书 7:24"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "书 7:24"
+          },
+          {
+            "kind": "sheep",
+            "ref": "书 7:24"
+          },
+          {
+            "kind": "stone_heap",
+            "ref": "书 7:26"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "夜遣伏兵于艾城西城北安营",
+        "event": "神勉励约书亚勿惧，他夜间派三万勇士并挑五千人埋伏在伯特利与艾城之间，自率全军在艾城北边安营。",
+        "placeId": "ex_ai",
+        "placeLabel": "艾城北边与西边",
+        "placeRef": "书 8:11",
+        "approx": true,
+        "placeNote": "经文记伏兵埋伏在伯特利与艾城之间（城西），约书亚与全军在艾城北边山谷安营（书 8:9–13），台口取艾城西北山谷示意。",
+        "stage": {
+          "lat": 31.923,
+          "lon": 35.252,
+          "label": "艾城伏兵谷",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 8:10"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 29,
+        "title": "诈败诱敌伸出短枪火烧艾城",
+        "event": "艾城王倾城追击诈败的以色列人；约书亚伸出短枪，伏兵入城放火并前后夹击歼敌一万二千，焚城并葬艾城王。",
+        "placeId": "ex_ai",
+        "placeLabel": "艾城",
+        "placeRef": "书 8:18",
+        "cast": [
+          "joshua",
+          "king_ai"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "书 8:29"
+          },
+          {
+            "kind": "ruins",
+            "ref": "书 8:28"
+          },
+          {
+            "kind": "men",
+            "ref": "书 8:22"
+          },
+          {
+            "kind": "tree",
+            "ref": "书 8:29"
+          },
+          {
+            "kind": "stone_heap",
+            "ref": "书 8:29"
+          }
+        ]
+      },
+      {
+        "from": 30,
+        "to": 35,
+        "title": "以巴路山筑坛宣读律法书",
+        "event": "约书亚在以巴路山用整石筑坛献燔祭平安祭，在石上抄写律法，对着基利心与以巴路两山向全会众宣读祝福咒诅。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "以巴路山与基利心山",
+        "placeRef": "书 8:30",
+        "approx": true,
+        "placeNote": "经文记在以巴路山上用整石筑坛献祭，会众站在约柜两旁对基利心与以巴路两山（书 8:30–35），台口取以巴路山坡坛址示意。",
+        "stage": {
+          "lat": 32.233,
+          "lon": 35.273,
+          "label": "以巴路山祭坛",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "书 8:30"
+          },
+          {
+            "kind": "men",
+            "ref": "书 8:33"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "书 8:33"
+          },
+          {
+            "kind": "stone_heap",
+            "ref": "书 8:32"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "基遍人假扮远使在吉甲立约",
+        "event": "基遍居民用旧口袋、破酒袋、补鞋与发霉干饼驮驴上，到吉甲营假称从远方来；以色列人未求问神便与他们立和约。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "吉甲营中",
+        "placeRef": "书 9:6",
+        "approx": true,
+        "placeNote": "基遍使者到吉甲营中见约书亚与以色列人立和约（书 9:6），台口取吉甲营地示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营中",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "书 9:4"
+          },
+          {
+            "kind": "men",
+            "ref": "书 9:7"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 27,
+        "title": "查明近邻罚作劈柴挑水人",
+        "event": "三日后得知他们是近邻并来到基遍四城；首领因已指神起誓容其存活，约书亚罚他们为会众和坛作劈柴挑水的人。",
+        "placeId": "ex_gibeon",
+        "placeLabel": "基遍诸城",
+        "placeRef": "书 9:17",
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 9:18"
+          },
+          {
+            "kind": "city",
+            "ref": "书 9:17"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "五王围基遍约书亚祷日月止",
+        "event": "耶路撒冷等五王联军攻基遍；约书亚自吉甲终夜急援，神降大冰雹打死敌军并听其祷告使日月停留约一日之久。",
+        "placeId": "ex_gilgal",
+        "toPlaceId": "ex_gibeon",
+        "placeLabel": "吉甲 → 基遍",
+        "placeRef": "书 10:9",
+        "cast": [
+          "joshua",
+          "adonizedek",
+          "king_hebron",
+          "king_jarmuth",
+          "king_lachish",
+          "king_eglon"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 10:7"
+          },
+          {
+            "kind": "city",
+            "ref": "书 10:2"
+          },
+          {
+            "kind": "men",
+            "ref": "书 10:10"
+          }
+        ],
+        "approx": true,
+        "placeNote": "约书亚自吉甲夜行急援基遍并在伯和仑与亚雅仑谷大破五王联军（书 10:9-14），取亚雅仑谷一带露天台口作示意。",
+        "stage": {
+          "lat": 31.862,
+          "lon": 35.06,
+          "label": "亚雅仑谷",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 16,
+        "to": 27,
+        "title": "玛基大洞擒杀亚摩利五王",
+        "event": "五王藏玛基大洞被石封口看守，全军追敌后将五王带出，军长以脚踏其颈项，约书亚杀五王挂树至晚再抛入洞封石。",
+        "placeId": null,
+        "placeLabel": "玛基大",
+        "placeRef": "书 10:21",
+        "placeNote": "玛基大位于犹大低地，地标库暂未单独收录",
+        "cast": [
+          "joshua",
+          "adonizedek",
+          "king_hebron",
+          "king_jarmuth",
+          "king_lachish",
+          "king_eglon"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "count": 5,
+            "ref": "书 10:26"
+          },
+          {
+            "kind": "men",
+            "ref": "书 10:24"
+          },
+          {
+            "kind": "cave",
+            "ref": "书 10:16"
+          },
+          {
+            "kind": "stone_heap",
+            "ref": "书 10:18"
+          }
+        ]
+      },
+      {
+        "from": 28,
+        "to": 35,
+        "title": "连克玛基大立拿拉吉伊矶伦",
+        "event": "约书亚连续攻取玛基大与立拿，随后围攻并夺取拉吉、杀败来援的基色王荷兰，又乘胜于当日攻下伊矶伦。",
+        "placeId": "ke_lachish",
+        "placeLabel": "玛基大、立拿、拉吉与伊矶伦",
+        "placeRef": "书 10:31",
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 10:31"
+          },
+          {
+            "kind": "city",
+            "ref": "书 10:31"
+          }
+        ]
+      },
+      {
+        "from": 36,
+        "to": 43,
+        "title": "攻取希伯仑与底璧回营吉甲",
+        "event": "约书亚率军上攻并夺取希伯仑及底璧，扫荡南地与山地全境后回到吉甲的营中。",
+        "placeId": "gen_hebron",
+        "toPlaceId": "ex_gilgal",
+        "placeLabel": "希伯仑至底璧 → 吉甲",
+        "placeRef": "书 10:36",
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "书 10:43"
+          },
+          {
+            "kind": "city",
+            "ref": "书 10:37"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "米伦水边破北方联军烧夏琐",
+        "event": "夏琐王耶宾联合北方诸王率大军战车屯米伦水边；约书亚突袭大败敌军，砍马蹄筋焚战车，并转回夺城焚烧夏琐。",
+        "placeId": "ex_hazor",
+        "placeLabel": "米伦水边与夏琐",
+        "placeRef": "书 11:10",
+        "approx": true,
+        "placeNote": "北方诸王联军屯营米伦水边，约书亚突袭破敌后转回夺取焚烧夏琐（书 11:5–11），台口取上加利利米伦水边一带示意。",
+        "stage": {
+          "lat": 33.01,
+          "lon": 35.48,
+          "label": "米伦水边",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua",
+          "jabin"
+        ],
+        "scene": [
+          {
+            "kind": "ruins",
+            "ref": "书 11:11"
+          },
+          {
+            "kind": "men",
+            "ref": "书 11:7"
+          },
+          {
+            "kind": "horse",
+            "ref": "书 11:4"
+          },
+          {
+            "kind": "wagon",
+            "ref": "书 11:4"
+          },
+          {
+            "kind": "city",
+            "ref": "书 11:10"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 23,
+        "title": "夺全地剪除山地亚衲族人",
+        "event": "约书亚多年征战夺取从哈拉山至巴力迦得的全地，剪除山地亚衲族人，只余沿海三城有留下的，国中从此太平。",
+        "placeId": "ex_hazor",
+        "placeLabel": "迦南全地",
+        "placeRef": "书 11:16",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 11:21"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "追述河东击败西宏与噩二王",
+        "event": "追记摩西与以色列人在约旦河东击杀亚摩利王西宏与巴珊王噩，并将河东之地分给流便、迦得与玛拿西半支派。",
+        "placeId": "ex_heshbon",
+        "placeLabel": "约旦河东",
+        "placeRef": "书 12:2",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "追述摩西率以色列人在约旦河东击杀亚摩利王西宏与巴珊王噩（书 12:1–6），以希实本高原台口示意。",
+        "stage": {
+          "lat": 31.8,
+          "lon": 35.81,
+          "label": "约旦河东故地",
+          "clearKm": 4
+        },
+        "cast": []
+      },
+      {
+        "from": 7,
+        "to": 24,
+        "title": "约旦河西所杀三十一王名录",
+        "event": "详列约书亚与以色列人在约旦河西自耶利哥、耶路撒冷、拉吉、米吉多至夏琐、得撒等共三十一王的胜绩名录。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "约旦河西全境",
+        "placeRef": "书 12:7",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "本章第 7–24 节为约旦河西击杀三十一王名录总表（非叙事名录），以吉甲营地示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        },
+        "cast": [
+          "joshua"
+        ]
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "神谕未得之地与河东分地详录",
+        "event": "约书亚年迈，神指示尚余非利士等未得之地并命分地给九支派半，复详述摩西已分给河东两支派半及利未人无田产之例。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "约旦河西（并述河东）",
+        "placeRef": "书 13:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 13:30"
+          }
+        ]
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "以利亚撒与约书亚准备拈阄分地",
+        "event": "祭司以利亚撒、约书亚并各支派族长照神借摩西所吩咐，开始为九个半支派拈阄分地，利未人则得城邑郊野居住。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "迦南地",
+        "placeRef": "书 14:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "eleazar",
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 14:4"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 15,
+        "title": "八十五岁迦勒在吉甲获赐希伯仑",
+        "event": "迦勒到吉甲见约书亚，重温四十五年前专心跟从神之誓，虽八十五岁仍强壮求攻亚衲族山地；约书亚祝福并将希伯仑赐他。",
+        "placeId": "ex_gilgal",
+        "placeLabel": "吉甲",
+        "placeRef": "书 14:6",
+        "cast": [
+          "caleb",
+          "joshua"
+        ]
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "犹大支派四围疆界详录",
+        "event": "记述犹大支派按宗族拈阄所得产业从盐海南边、埃及小河、约旦河口至耶布斯南界及大海的四围地界。",
+        "placeId": "gen_hebron",
+        "placeLabel": "犹大支派地界",
+        "placeRef": "书 15:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 15:9"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 19,
+        "title": "迦勒赶亚衲族俄陀聂娶押撒",
+        "event": "迦勒在希伯仑赶出亚衲族三族长；俄陀聂攻夺底璧娶迦勒之女押撒，押撒下驴向父亲求田并获赐上泉下泉。",
+        "placeId": "gen_hebron",
+        "placeLabel": "希伯仑与底璧",
+        "placeRef": "书 15:13",
+        "cast": [
+          "caleb",
+          "othniel",
+          "achsah"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "count": 1,
+            "ref": "书 15:18"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 63,
+        "title": "犹大各城邑名录及耶布斯同住",
+        "event": "详列犹大支派南地、高原、山地与旷野各城邑，并记犹大人尚未能赶出耶路撒冷的耶布斯人。",
+        "placeId": "gen_hebron",
+        "placeLabel": "犹大各城邑",
+        "placeRef": "书 15:20",
+        "approx": true,
+        "quiet": true,
+        "cast": [],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 15:21"
+          }
+        ]
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "约瑟子孙与以法莲支派地界",
+        "event": "记述约瑟子孙从耶利哥经伯特利至海的分地及以法莲边界，并记以法莲未赶出基色迦南人而使之作苦工。",
+        "placeId": "gen_bethel",
+        "placeLabel": "以法莲地界",
+        "placeRef": "书 16:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 16:9"
+          }
+        ]
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "玛拿西分地与西罗非哈女儿得业",
+        "event": "记述玛拿西半支派宗族分地，西罗非哈五个女儿来到以利亚撒和约书亚面前，照摩西所吩咐在伯叔中分得产业。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "玛拿西地与会众前",
+        "placeRef": "书 17:4",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "eleazar",
+          "joshua",
+          "zelophehad_daughters"
+        ]
+      },
+      {
+        "from": 7,
+        "to": 18,
+        "title": "玛拿西地界与约书亚勉励开荒",
+        "event": "记玛拿西地界及未赶出伯善、米吉多等城居民；约瑟子孙嫌地窄且平原敌军有铁车，约书亚勉励其砍伐山地树林并胜敌。",
+        "placeId": "ex_megiddo",
+        "placeLabel": "玛拿西地与耶斯列平原",
+        "placeRef": "书 17:11",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 17:9"
+          }
+        ]
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "示罗立会幕遣人勘地拈阄",
+        "event": "全会众聚集示罗设立会幕；因尚余七支派未分地，约书亚派每支派三人走遍全地划明地势写册，在示罗神前拈阄分地。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗会幕",
+        "placeRef": "书 18:1",
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "书 18:1"
+          },
+          {
+            "kind": "men",
+            "ref": "书 18:1"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "书 18:1"
+          },
+          {
+            "kind": "city",
+            "ref": "书 18:9"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 28,
+        "title": "便雅悯支派疆界与二十六城",
+        "event": "记述便雅悯支派在犹大、约瑟之间拈阄所得地界，含耶利哥、伯特利、基遍、拉玛、米斯巴与耶布斯等城邑。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗（分便雅悯地）",
+        "placeRef": "书 18:10",
+        "quiet": true,
+        "cast": [],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 18:21"
+          }
+        ]
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 48,
+        "title": "西缅等六支派拈阄分地详录",
+        "event": "续记西缅、西布伦、以萨迦、亚设、拿弗他利与但六支派拈阄所得疆界与城邑，含但人攻占利善改名为但。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗会幕（分六支派地）",
+        "placeRef": "书 19:51",
+        "quiet": true,
+        "cast": [
+          "eleazar",
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 19:8"
+          }
+        ]
+      },
+      {
+        "from": 49,
+        "to": 51,
+        "title": "约书亚得亭拿西拉与分地告成",
+        "event": "众支派分地完毕，以色列人照神命将亭拿西拉赐给约书亚修城居住；以利亚撒、约书亚与族长在示罗会幕门口完成分业。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗会幕门口",
+        "placeRef": "书 19:51",
+        "cast": [
+          "eleazar",
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "书 19:51"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "书 19:51"
+          }
+        ]
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "设立河西河东六座逃城",
+        "event": "遵神晓谕为无心误杀人者设立逃城免遭报血仇，于河西定基低斯、示剑、希伯仑，于河东定比悉、基列拉末与哥兰。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "以色列全境（设六座逃城）",
+        "placeRef": "书 20:7",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "ref": "书 20:2"
+          }
+        ]
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 45,
+        "title": "分利未人四十八城与应许全验",
+        "event": "利未族长在示罗请分居城，以色列人按阄将四十八城及郊野分给亚伦祭司、哥辖、革顺与米拉利族；神赐福之言无一落空。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗",
+        "placeRef": "书 21:2",
+        "quiet": true,
+        "cast": [
+          "eleazar",
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "city",
+            "count": 2,
+            "ref": "书 21:27"
+          }
+        ]
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "约书亚祝福遣河东支派返乡",
+        "event": "约书亚称许流便、迦得与玛拿西半支派忠心助战，嘱其专心爱神并分掠物与弟兄，随即祝福打发他们从示罗回基列。",
+        "placeId": "ex_shiloh",
+        "toPlaceId": "ke_mahanaim",
+        "placeLabel": "示罗 → 基列",
+        "placeRef": "书 22:9",
+        "approx": true,
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "书 22:4"
+          },
+          {
+            "kind": "men",
+            "ref": "书 22:1"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 20,
+        "title": "约旦河边筑高坛会众遣非尼哈",
+        "event": "河东支派在靠近约旦河的迦南地筑高大坛；全会众聚示罗欲往征讨，先派祭司非尼哈与十首领前往基列质问是否背叛。",
+        "placeId": "ex_shiloh",
+        "toPlaceId": "ke_mahanaim",
+        "placeLabel": "示罗 → 基列地",
+        "placeRef": "书 22:13",
+        "approx": true,
+        "cast": [
+          "phinehas"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "书 22:10"
+          },
+          {
+            "kind": "men",
+            "ref": "书 22:12"
+          },
+          {
+            "kind": "tabernacle",
+            "ref": "书 22:19"
+          }
+        ],
+        "placeNote": "经文记河东支派在靠近约旦河一带迦南地筑大坛（书 22:10），确址未定，以约旦河谷东缘露天台口作示意。",
+        "stage": {
+          "lat": 32.18,
+          "lon": 35.58,
+          "label": "约旦河边证坛",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 21,
+        "to": 34,
+        "title": "陈明筑证坛原委两造和解称颂",
+        "event": "河东支派郑重表白筑坛非为献祭背逆，乃为后代作同属耶和华之证据；非尼哈与众会众以为美并称颂神，起名证坛。",
+        "placeId": "ke_mahanaim",
+        "placeLabel": "基列地证坛前",
+        "placeRef": "书 22:15",
+        "approx": true,
+        "cast": [
+          "phinehas"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "书 22:34"
+          },
+          {
+            "kind": "men",
+            "ref": "书 22:30"
+          }
+        ],
+        "placeNote": "经文记非尼哈与十首领到基列地会见河东支派查明证坛原委（书 22:15、21），以约旦河谷东缘露天台口作示意。",
+        "stage": {
+          "lat": 32.18,
+          "lon": 35.58,
+          "label": "约旦河边证坛",
+          "clearKm": 4
+        }
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "约书亚年迈召众长老嘱守圣约",
+        "event": "约书亚年迈召聚长老首领，见证神应许无一落空，切戒不可与余留外邦结亲拜别神，唯要专靠并爱耶和华免招灾祸。",
+        "placeId": null,
+        "placeLabel": "以色列地",
+        "placeRef": "书 23:2",
+        "quiet": true,
+        "placeNote": "经文未指明约书亚召聚众长老的具体城邑",
+        "cast": [
+          "joshua"
+        ]
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "示剑立约选定事奉耶和华",
+        "event": "约书亚聚众支派于示剑，述说从亚伯拉罕至今神恩，宣告「至于我和我家必定事奉耶和华」，众民立誓并立大石于橡树下作证。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "示剑",
+        "placeRef": "书 24:1",
+        "cast": [
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "书 24:26"
+          },
+          {
+            "kind": "pillar",
+            "ref": "书 24:26"
+          },
+          {
+            "kind": "men",
+            "ref": "书 24:1"
+          }
+        ]
+      },
+      {
+        "from": 29,
+        "to": 33,
+        "title": "约书亚与以利亚撒离世及葬约瑟",
+        "event": "约书亚百一十岁逝世葬亭拿西拉；以色列人将从埃及带来的约瑟骸骨葬在示剑雅各所买之地，大祭司以利亚撒亦离世归葬。",
+        "placeId": "ex_shechem_ebal",
+        "placeLabel": "亭拿西拉与示剑",
+        "placeRef": "书 24:32",
+        "approx": true,
+        "cast": []
+      }
+    ]
+  }
+}

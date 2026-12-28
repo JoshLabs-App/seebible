@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 13,
+  "status": "reviewed",
+  "description": "大卫在终日愁苦与仇敌压制中，四次呼问耶和华忘记、掩面要到几时，祈求神看顾使他眼目光明免得沉睡至死、使仇敌夸胜；随即转入信靠，因倚靠神的慈爱与救恩而心生快乐，向施厚恩的耶和华歌唱。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 13:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 13:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 13:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "愁苦哀问后仰望慈爱歌唱",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

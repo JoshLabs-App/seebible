@@ -1,0 +1,290 @@
+{
+ "version": 1,
+ "bookId": "mic",
+ "people": {
+  "micah": {
+   "zh": "弥迦",
+   "figureId": "micah"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "得默示论撒玛利亚耶路撒冷罪",
+    "event": "约坦、亚哈斯、希西家作犹大王时，摩利沙人弥迦得默示论撒玛利亚和耶路撒冷；宣告耶和华降临，必使撒玛利亚变为田野乱堆并打碎一切偶像。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大（论二京）",
+    "placeRef": "弥 1:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 16,
+    "title": "哀哭撒玛利亚伤痕延及犹大城",
+    "event": "先知赤脚露体大声哀号，因撒玛利亚伤痕无法医治且延及耶路撒冷城门；连呼迦特、拉吉、摩利设迦特等犹大诸城，叹息儿女必被掳离开。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 1:9",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "斥霸占田宅并应许余民聚集",
+    "event": "斥夜间图谋抢占田地房屋、驱逐妇人夺小孩子荣耀者，驳假先知禁人预言；最终应许必招聚雅各余剩之人如草场羊群，开路的直闯城门在前面行。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 2:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "斥首领祭司假先知锡安必耕田",
+    "event": "严斥雅各首领恶善好恶如剥民皮食肉，斥假先知为吃喝呼喊平安；指斥首领贿赂审判、祭司为雇价训诲，宣告锡安必被耕如田、殿山必成丛林高处。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷锡安",
+    "placeRef": "弥 3:12",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "预言末后殿山坚立万民流归",
+    "event": "预言末后耶和华殿的山必坚立超乎诸山，万民流归锡安学道；将刀打成犁头、不再学战事，人人都坐在自己葡萄树与无花果树下无人惊吓。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 4:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 6,
+    "to": 13,
+    "title": "锡安虽到巴比伦终必蒙救赎",
+    "event": "应许招聚瘸腿被赶出者作王治理；宣告锡安民虽当疼痛出城住田野往巴比伦去，神却必在那里救赎脱离仇敌，并使之起来踹谷献财于主。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 4:10",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "预言伯利恒必出亘古掌权牧者",
+    "event": "面对仇敌围攻，预言犹大诸城中为小的伯利恒以法他必出一位在以色列中作掌权的，其根源从亘古就有，必倚靠神大能牧养羊群、拯救脱离亚述。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 5:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 7,
+    "to": 15,
+    "title": "余民如露如狮必除偶像与邪术",
+    "event": "雅各余民在列国中如甘露又如百兽中狮子；神宣告必剪除马匹战车、保障、邪术占卜与雕刻偶像柱像，向不听从之列国在怒中施报。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 5:7",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "向山岭争辩行公义好怜悯谦卑",
+    "event": "召山岭听神与以色列争辩，追述出埃及并摩西、亚伦、米利暗及巴勒巴兰之事；明示神向世人所要的是行公义、好怜悯、存谦卑的心与神同行。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 6:8",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 9,
+    "to": 16,
+    "title": "斥诡诈法码与效法暗利家恶规",
+    "event": "斥城中富户行强暴说谎言、家藏小升斗与诡诈法码；宣告必击打使之吃不饱、撒种不收，因守暗利恶规行亚哈家所行必担当羞辱。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 6:10",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "叹虔诚人灭尽仍仰望神见光明",
+    "event": "哀叹虔诚人灭尽、官长要贿赂、骨肉反目；先知决意仰望等候救他的神，信虽跌倒必再起、虽坐黑暗耶和华必作光并为其伸冤。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 7:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 11,
+    "to": 20,
+    "title": "应许重修墙垣投一切罪于深海",
+    "event": "应许墙垣重修、民自亚述埃及归回；颂赞神赦免余民罪过、不永远怀怒、喜爱施恩，必将一切罪投于深海，按古时誓言向雅各亚伯拉罕施慈爱。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "弥 7:18",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "micah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

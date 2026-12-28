@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 149,
+  "status": "reviewed",
+  "description": "诗人呼召以色列圣民在圣民的会中向耶和华唱新歌，因锡安的王快乐而跳舞、击鼓弹琴歌颂；神以救恩为谦卑人妆饰，圣民手中有两刃的刀、用链子铁镣在列邦君王大臣身上施行所记录的审判。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 149:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 149:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 149:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "会众诗班"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 149:3",
+      "verses": "3-9",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "圣民向锡安王唱新歌喜乐跳舞",
+      "focus": [
+        "psalmist",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

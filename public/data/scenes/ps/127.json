@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 127,
+  "status": "reviewed",
+  "description": "所罗门上行之诗教导若不是耶和华建造房屋、看守城池，建造与看守之人尽都枉然，早起晚歇吃劳碌饭亦属枉然，唯有主所亲爱者必得安然睡觉；宣告儿女是耶和华所赐产业，如勇士手中箭充满箭袋，使在城门口与仇敌说话时不致羞愧。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷（推拟）",
+    "ref": "诗 127:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 127:2",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "所罗门上行之诗：论建造房屋与看守城池皆赖耶和华",
+      "ref": "诗 127:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "若非耶和华建造与看守尽都枉然",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

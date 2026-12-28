@@ -1,0 +1,65 @@
+{
+  "book": "jas",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "责备会堂重富轻贫、羞辱神所拣选贫穷人之偏心；指犯一条即犯众条，当照使人自由之律法说话行事，因怜悯原是向审判夸胜。斥空言祝福缺衣少食弟兄却不顾念，引亚伯拉罕献以撒与喇合接待使者证信心与行为并行，无行为的信心如身体没有灵魂一样是死的。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷（拟）",
+    "ref": "雅 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "雅 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "雅 2:1",
+      "verses": "1-26",
+      "registered": true
+    },
+    {
+      "id": "james",
+      "asset": "person.james_brother.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "雅各安静书写书信劝勉众圣徒",
+      "ref": "雅 2:1",
+      "verses": "1-26",
+      "registered": true,
+      "label": "雅各"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "戒按外貌待人守至尊律法",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-26",
+      "title": "信心没有行为就是死的",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    }
+  ]
+}

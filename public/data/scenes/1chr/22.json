@@ -1,0 +1,154 @@
+{
+ "book": "1chr",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "大卫吩咐聚集外邦人凿石，预备许多铁、铜和无数香柏木，因所罗门年幼，要先预备建殿的材料。他召来所罗门，嘱咐他建造耶和华的殿，转述神说他流了多人的血，不可建殿，儿子所罗门要作太平的人建殿；又吩咐以色列众首领帮助所罗门，起来建造圣所。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代上 22:1"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 22:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_a",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.4
+   ],
+   "action": "吩咐外邦人凿石、预备材料要建殿的大卫",
+   "ref": "代上 22:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "stonecutters",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    0.3
+   ],
+   "action": "被大卫派去凿石头的以色列地外邦人石匠",
+   "ref": "代上 22:2",
+   "verses": "1-2",
+   "registered": true,
+   "label": "石匠",
+   "count": 3,
+   "spread": 0.8
+  },
+  {
+   "id": "stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    -0.7
+   ],
+   "action": "石匠所凿的石头",
+   "ref": "代上 22:2",
+   "verses": "2",
+   "registered": true
+  },
+  {
+   "id": "tyrians",
+   "asset": "person.huram_tyre",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.3
+   ],
+   "action": "给大卫运香柏木的西顿人和推罗人",
+   "ref": "代上 22:4",
+   "verses": "3-4",
+   "registered": true,
+   "label": "推罗人"
+  },
+  {
+   "id": "cedar_a",
+   "asset": "flora.cedar",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.9
+   ],
+   "action": "西顿人、推罗人运来的无数香柏木",
+   "ref": "代上 22:4",
+   "verses": "3-4",
+   "registered": true
+  },
+  {
+   "id": "david_b",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "嘱咐所罗门建殿的大卫",
+   "ref": "代上 22:5",
+   "verses": "5-18",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "solomon_b",
+   "asset": "person.solomon.youth",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.4
+   ],
+   "action": "被大卫召来、受嘱咐建造殿宇的儿子所罗门",
+   "ref": "代上 22:5",
+   "verses": "5-16",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "leaders_b",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.2
+   ],
+   "action": "被大卫吩咐帮助所罗门的以色列众首领",
+   "ref": "代上 22:17",
+   "verses": "16-18",
+   "registered": true,
+   "label": "众首领"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "预备建殿材料",
+   "focus": [
+    "david_a",
+    "stonecutters",
+    "stones",
+    "tyrians",
+    "cedar_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-19",
+   "title": "嘱咐所罗门与众首领",
+   "focus": [
+    "david_b",
+    "solomon_b",
+    "leaders_b"
+   ]
+  }
+ ]
+}

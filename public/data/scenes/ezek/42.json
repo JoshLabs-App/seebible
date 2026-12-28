@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 42,
+ "status": "reviewed",
+ "description": "领至外院北边与南边三层圣屋供祭司吃至圣物及穿卸圣服之处，最后量度四围各长五百肘的四面院墙，用以分别圣地与俗地。（新圣殿与新地异象章，按规则不将异象圣殿画为实物，呈现以西结持苇领受并记录异象的安静背景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 42:1"
+ },
+ "time": {
+  "zh": "被掳第二十五年年初",
+  "ref": "结 42:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 42:1",
+   "verses": "1-20",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 42:1",
+   "verses": "1-20",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "异象量南北圣屋与五百肘圣墙",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

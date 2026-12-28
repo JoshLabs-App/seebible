@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "本章是家谱：便雅悯的子孙、所居的城邑，以及扫罗家的谱系。按非叙事章处理，不摆人物小人，落在基比亚（8:33 记扫罗为基士所生）示意。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "便雅悯与扫罗家谱",
+  "ref": "代上 8:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "便雅悯支派谱系名录",
+   "ref": "代上 8:8:33",
+   "verses": "1-40",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-40",
+   "title": "便雅悯支派与扫罗家的谱系",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

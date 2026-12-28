@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 30,
+ "status": "reviewed",
+ "description": "神命耶利米将所言一切安慰之话写在书上：虽雅各经历大艰难大灾难，神必折断外邦颈轭使以色列犹大被掳之人归回祖地事奉神和兴起的大卫王，医治昔日不能医治的创伤。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（承上）",
+  "ref": "耶 30:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 30:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 30:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 30:1",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "写安慰书预言以色列犹大必归",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

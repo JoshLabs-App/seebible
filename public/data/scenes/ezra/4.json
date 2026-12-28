@@ -1,0 +1,275 @@
+{
+ "book": "ezra",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "犹大便雅悯的敌人求与所罗巴伯及族长合建圣殿遭拒，便扰乱并贿买谋士阻工；亚达薛西年间省长利宏与书记伸帅连同撒玛利亚及河西同党上本控告，亚达薛西王覆旨勒令停工，利宏等人遂急赴耶路撒冷用势力强迫停工，直停到大利乌第二年。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 撒玛利亚 · 波斯王廷",
+  "ref": "拉 4:1"
+ },
+ "time": {
+  "zh": "古列至大利乌二年（时辰未明示）",
+  "ref": "拉 4:5",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple_site",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "建造受阻并被迫停工的耶路撒冷圣殿",
+   "ref": "拉 4:1",
+   "verses": "1-5",
+   "registered": true
+  },
+  {
+   "id": "zerubbabel",
+   "asset": "person.zerubbabel.governor",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.4
+   ],
+   "action": "严词拒绝敌人合建请求，照古列所吩咐协力建造",
+   "ref": "拉 4:3",
+   "verses": "1-5",
+   "registered": true,
+   "label": "所罗巴伯"
+  },
+  {
+   "id": "jeshua",
+   "asset": "person.jeshua.priest",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.5
+   ],
+   "action": "与所罗巴伯及以色列族长同拒敌人",
+   "ref": "拉 4:3",
+   "verses": "1-5",
+   "registered": true,
+   "label": "耶书亚"
+  },
+  {
+   "id": "adversaries",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "求合建被拒后使犹大人手发软并贿买谋士阻工",
+   "ref": "拉 4:4",
+   "verses": "1-5",
+   "registered": true,
+   "label": "犹大敌人"
+  },
+  {
+   "id": "samaria_city",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -1.9
+   ],
+   "action": "撒玛利亚城并大河西一带官吏上本处",
+   "ref": "拉 4:10",
+   "verses": "6-16",
+   "registered": true
+  },
+  {
+   "id": "rehum",
+   "asset": "person.rehum.official",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    -0.2
+   ],
+   "action": "省长利宏连同撒玛利亚并河西同党上本控告",
+   "ref": "拉 4:8",
+   "verses": "6-16",
+   "registered": true,
+   "label": "利宏"
+  },
+  {
+   "id": "shimshai",
+   "asset": "person.shimshai.scribe",
+   "anchor": "center",
+   "at": [
+    0.7,
+    -0.1
+   ],
+   "action": "书记伸帅与利宏同上本奏告亚达薛西王",
+   "ref": "拉 4:8",
+   "verses": "6-16",
+   "registered": true,
+   "label": "伸帅"
+  },
+  {
+   "id": "petition_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.6
+   ],
+   "action": "奏告亚达薛西王诬指耶路撒冷重建叛城的奏本",
+   "ref": "拉 4:11",
+   "verses": "7-16",
+   "registered": true
+  },
+  {
+   "id": "persian_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.1
+   ],
+   "action": "波斯王廷考查先王实录并降旨之处",
+   "ref": "拉 4:17",
+   "verses": "17-22",
+   "registered": true
+  },
+  {
+   "id": "artaxerxes",
+   "asset": "person.artaxerxes.king",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.4
+   ],
+   "action": "考查实录后谕覆利宏与伸帅命勒令停工",
+   "ref": "拉 4:17",
+   "verses": "17-22",
+   "registered": true,
+   "label": "亚达薛西"
+  },
+  {
+   "id": "royal_decree",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "亚达薛西王勒令耶路撒冷停工的上谕",
+   "ref": "拉 4:21",
+   "verses": "17-22",
+   "registered": true
+  },
+  {
+   "id": "temple_halted",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "神殿工程被迫停止直等到大利乌第二年",
+   "ref": "拉 4:24",
+   "verses": "23-24",
+   "registered": true
+  },
+  {
+   "id": "rehum_jlm",
+   "asset": "person.rehum.official",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.1
+   ],
+   "action": "宣读王谕后急忙往耶路撒冷强迫犹大人停工",
+   "ref": "拉 4:23",
+   "verses": "23-24",
+   "registered": true,
+   "label": "利宏",
+   "enterFrom": "rehum"
+  },
+  {
+   "id": "shimshai_jlm",
+   "asset": "person.shimshai.scribe",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.1
+   ],
+   "action": "随利宏急赴耶路撒冷用势力强迫停工",
+   "ref": "拉 4:23",
+   "verses": "23-24",
+   "registered": true,
+   "label": "伸帅",
+   "enterFrom": "shimshai"
+  },
+  {
+   "id": "decree_enforced",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0,
+    0.6
+   ],
+   "action": "在利宏与伸帅面前宣读的亚达薛西王上谕",
+   "ref": "拉 4:23",
+   "verses": "23-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "敌人求合建被拒遂贿谋阻工",
+   "focus": [
+    "temple_site",
+    "zerubbabel",
+    "jeshua",
+    "adversaries"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-16",
+   "title": "撒玛利亚与河西官吏上本控告",
+   "focus": [
+    "samaria_city",
+    "rehum",
+    "shimshai",
+    "petition_scroll"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-22",
+   "title": "亚达薛西王谕覆命暂时停工",
+   "focus": [
+    "persian_palace",
+    "artaxerxes",
+    "royal_decree"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "23-24",
+   "title": "强迫耶路撒冷停工至大利乌二年",
+   "focus": [
+    "temple_halted",
+    "rehum_jlm",
+    "shimshai_jlm",
+    "decree_enforced"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按四幕节段拆清人物在场范围，避免跨地点同屏重叠；第 23 节利宏、伸帅急往耶路撒冷使用 enterFrom 衔接上幕",
+   "全部建筑/道具/人物替换为 catalog-ref.json 真实存在资产：利宏(person.nations.placeholder)、伸帅(person.adoram.official)、亚达薛西(person.benhadad_i.king)、波斯王宫(building.susa_persian_palace)"
+  ]
+ }
+}

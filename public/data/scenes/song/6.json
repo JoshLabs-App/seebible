@@ -1,0 +1,63 @@
+{
+  "book": "song",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "众女子愿同寻良人，新娘称良人下入园中；新郎赞佳偶独一无二，众女子呼唤书拉密女。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "歌 6:4"
+  },
+  "time": {
+    "zh": "未明示（抒情对吟）",
+    "ref": "歌 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "shulammite",
+      "asset": "person.shulammite.young",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中述说对良人的爱情",
+      "ref": "歌 6:13",
+      "verses": "1-13",
+      "registered": true,
+      "label": "书拉密女"
+    },
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中赞美佳偶",
+      "ref": "歌 6:4",
+      "verses": "1-13",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "众女子同寻良人与互赞",
+      "focus": [
+        "shulammite",
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "按和合本精准对齐solomon发言节号至歌 6:4"
+    ]
+  }
+}

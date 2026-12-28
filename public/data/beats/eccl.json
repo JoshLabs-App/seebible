@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "bookId": "eccl",
+  "people": {
+    "preacher": {
+      "zh": "传道者",
+      "figureId": "solomon"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "传道者叹虚空并论日光下事",
+        "event": "在耶路撒冷作王的传道者感叹凡事都是虚空，列举世代过去、太阳运转、江河归海皆如循环无新事，纵然专心查究智慧知识，反觉多添愁烦忧伤。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 26,
+        "title": "试尽享乐财富终悟亦属捕风",
+        "event": "传道者试遍嬉笑美酒、建造房屋园囿与积蓄金银，见一切日光之下劳碌终须留给后人且不知其智愚；悟出人在劳碌中吃喝享福乃是出于神的手。",
+        "placeRef": "传 2:9",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "万务有定时且神将永生置心",
+        "event": "传道者颂述生有时死有时等万务定时，言神造万物各按其时成为美好并将永生安置世人心里；世人与兽气息无异终归尘土，唯当在所经营之事上喜乐。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "叹世间欺压孤单与二人同工",
+        "event": "传道者见受欺压者流泪无人安慰，又见人孤单无子仍为钱财劳碌不息；劝人满足一把享安静，指明二人同劳同睡胜过一人，三股合成的绳子不易折断。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "到神殿慎言并论贪财不如足",
+        "event": "教导到神殿要近前听胜过愚昧人献祭，不可冒失许愿而当还愿；指出贪爱银子永不知足、赤身而来必赤身而去，能吃用神所赐产业并心中喜乐乃是神恩。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "有资财不得享用比不生虚空",
+        "event": "传道者感叹人若蒙神赐丰富尊荣却不得亲自享用而由外人享用，纵活两千年生百子亦不如未见天日的落胎享安息；人一生的虚度如影经过，不知身后何事。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "往遭丧家思结局与神造正直",
+        "event": "论名誉胜膏油、往遭丧之家使人思及结局胜过往宴乐之家，切莫强求先前强过如今；坦言世上并无不行恶的义人，查明神造人原正直，人却寻出许多巧计。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "劝守王命且敬畏神终得福乐",
+        "event": "劝人谨守王命、认识无人能掌管生命留住死期；虽见恶人长寿享义人所遇、义人反遭恶报，仍准知敬畏神者终得福乐，且人终不能参透神在日光下的作为。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "结局相同当喜乐与智慧胜兵",
+        "event": "指出义人与恶人同有生死结局，活着的狗比死了的狮子强；劝人欢喜吃喝、与所爱之妻快活度日并尽力而为；又述贫穷智慧人救小城故事，言智慧胜过兵器。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "死苍蝇坏膏油：慎愚昧懒惰",
+        "event": "以死苍蝇使膏油发臭喻一点愚昧败坏尊荣，论掌权者发怒当柔和、铁器钝了当磨刃；警戒怠惰致房屋塌漏，并嘱咐莫在卧房私下咒诅君王与富户。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "撒粮水面勤作并趁幼年记神",
+        "event": "劝人当将粮食撒在水面并分给多人，莫因观望风云而不撒种收割，当早晚殷勤因不知神在万事上的作为；勉励少年人在幼年欢畅，却要记念这一切神必审问。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "趁年幼记念造主并结语敬畏",
+        "event": "劝人在衰老与死亡来临前趁年幼记念造主，以房屋看守发颤、水轮破烂喻老死归尘灵归神；末了总结：万事总意就是敬畏神谨守诫命，因一切事神必审问。",
+        "placeRef": "传 1:1",
+        "cast": [
+          "preacher"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "quiet": true,
+        "approx": true,
+        "placeNote": "传 1:1 记传道者在耶路撒冷作王宣讲，本章为智慧讲论，地点承 1:1 示意。"
+      }
+    ]
+  }
+}

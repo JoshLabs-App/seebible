@@ -1,0 +1,176 @@
+{
+ "book": "gen",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "神赐福给挪亚和他的儿子，吩咐他们生养众多，遍满了地，又与他们立约，说水不再成为洪水毁坏一切有血肉的活物，并把虹放在云彩中作立约的记号。出方舟的挪亚三个儿子是闪、含、雅弗，含是迦南的父亲。挪亚作起农夫来，栽了一个葡萄园，喝了园中的酒便醉了，在帐棚里赤着身子。含看见他父亲赤身，就到外边告诉两个弟兄；闪和雅弗拿件衣服搭在肩上，倒退着进去，给他们的父亲盖上。挪亚醒了酒，知道小儿子向他所做的事，就说迦南当受咒诅，又祝福闪和雅弗。挪亚活到九百五十岁。",
+ "place": {
+  "id": "gen_ararat",
+  "zh": "出方舟后 · 亚拉腊山一带",
+  "ref": "创 8:18"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 9:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "noah",
+   "asset": "person.noah.prime",
+   "at": [
+    -1.0,
+    0.6
+   ],
+   "action": "神赐福给挪亚；后来栽葡萄园，醉酒，在帐棚里赤着身子",
+   "ref": "创 9:1",
+   "label": "挪亚",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1.0,
+      0.3
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      2.4,
+      0.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "shem",
+   "asset": "person.shem.prime",
+   "at": [
+    0.2,
+    0.9
+   ],
+   "action": "挪亚的儿子闪，与雅弗拿衣服倒退着进去给父亲盖上",
+   "ref": "创 9:18",
+   "label": "闪",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      2.0,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-22",
+   "id": "ham",
+   "asset": "person.ham.prime",
+   "at": [
+    1.3,
+    0.9
+   ],
+   "action": "挪亚的儿子含，迦南的父亲；看见父亲赤身就到外边告诉两个弟兄",
+   "ref": "创 9:18",
+   "label": "含",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "japheth",
+   "asset": "person.japheth.prime",
+   "at": [
+    -0.9,
+    0.9
+   ],
+   "action": "挪亚的儿子雅弗，与闪拿衣服倒退着进去给父亲盖上",
+   "ref": "创 9:18",
+   "label": "雅弗",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      2.8,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-17",
+   "id": "rainbow",
+   "asset": "prop.rainbow_covenant",
+   "at": [
+    0.2,
+    -0.9
+   ],
+   "action": "神把虹放在云彩中，作与地立约的记号",
+   "ref": "创 9:13",
+   "scale": 1.3,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-29",
+   "id": "vineyard",
+   "asset": "flora.vineyard",
+   "at": [
+    1.0,
+    -0.8
+   ],
+   "action": "挪亚栽的葡萄园",
+   "ref": "创 9:20",
+   "scale": 1.0,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-27",
+   "id": "tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    2.7,
+    -0.5
+   ],
+   "action": "挪亚喝醉了，在帐棚里赤着身子",
+   "ref": "创 9:21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "彩虹之约",
+   "focus": [
+    "noah",
+    "shem",
+    "ham",
+    "japheth",
+    "rainbow"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-29",
+   "title": "挪亚醉酒",
+   "focus": [
+    "noah",
+    "shem",
+    "ham",
+    "japheth",
+    "tent",
+    "vineyard"
+   ]
+  }
+ ]
+}

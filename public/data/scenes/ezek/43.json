@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 43,
+ "status": "reviewed",
+ "description": "在东门见以色列神荣光如昔在迦巴鲁河边所见从东而来照入殿中，灵举以西结进内院见荣光充满全殿；神宣告永住中间并指示殿法则与祭坛尺寸及七日洁坛献祭典章。（新圣殿与新地异象章，按规则不将异象圣殿画为实物，呈现以西结持苇领受并记录异象的安静背景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 43:1"
+ },
+ "time": {
+  "zh": "被掳第二十五年年初",
+  "ref": "结 43:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 43:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 43:1",
+   "verses": "1-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-27",
+   "title": "异象神荣光自东门归回充满殿",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

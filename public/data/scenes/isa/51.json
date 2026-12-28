@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 51,
+ "status": "reviewed",
+ "description": "勉追求公义者追想磐石岩穴亚伯拉罕与撒拉；宣告神安慰锡安使沙漠像伊甸充满欢歌，公理救恩永存不旧如天消散；呼主膀臂兴起如古辟海领赎民归。；呼唤喝尽神忿怒之爵、众子躺卧市口的耶路撒冷兴起站立；宣告主已从她手中接过东倒西歪的杯，转递给那曾践踏苦待她背如街市的仇敌。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 51:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 51:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 51:1",
+   "verses": "1-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "追想祖宗磐石与锡安荒场像伊甸",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-23",
+   "title": "呼唤耶路撒冷起来不再喝忿怒杯",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

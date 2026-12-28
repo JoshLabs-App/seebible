@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 58,
+  "status": "reviewed",
+  "description": "大卫作金诗责问世上不按正直施行审判的掌权者，揭露恶人如塞耳的聋虺不听咒语、其毒如蛇，求神敲碎少壮狮子的大牙，并使他们像烧荆棘未热之锅被旋风刮去，彰显地上果有施行判断的神。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 58:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 58:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 58:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "斥责不公审判官求神伸张公义",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

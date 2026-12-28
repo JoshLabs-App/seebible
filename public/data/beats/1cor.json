@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "bookId": "1cor",
+  "people": {
+    "paul": {
+      "zh": "保罗",
+      "figureId": "paul"
+    },
+    "sosthenes": {
+      "zh": "所提尼"
+    },
+    "stephanas": {
+      "zh": "司提反"
+    },
+    "aquila": {
+      "zh": "亚居拉"
+    },
+    "priscilla": {
+      "zh": "百基拉"
+    },
+    "apollos": {
+      "zh": "亚波罗"
+    },
+    "fortunatus": {
+      "zh": "福徒拿都"
+    },
+    "achaicus": {
+      "zh": "亚该古"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "保罗与所提尼问安及感恩",
+        "event": "保罗同兄弟所提尼写信给在哥林多神的教会，祝愿恩惠平安，为他们蒙神赐口才知识与恩赐全备感恩，坚信神必坚固他们到底。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所（致哥林多）",
+        "placeRef": "林前 1:2",
+        "quiet": true,
+        "cast": [
+          "paul",
+          "sosthenes"
+        ],
+        "toPlaceId": "ap_corinth"
+      },
+      {
+        "from": 10,
+        "to": 31,
+        "title": "责分门结党并传钉十字架的基督",
+        "event": "因革来氏家人提起纷争，责备各人分属保罗、亚波罗、矶法之谬，述说只为基利司布、该犹与司提反家施洗；阐明十字架道理乃神大能，人当指主夸口。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "只传钉十架基督与圣灵",
+        "event": "追述昔日在哥林多不用高言大智，定意只知道耶稣基督并他钉十字架；阐明神奥秘的智慧唯借圣灵向人显明，属血气人不领会而属灵人有基督的心。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "同工栽种浇灌与立基督根基建造",
+        "event": "责备哥林多人仍属肉体嫉妒纷争如吃奶婴孩，指出保罗栽种、亚波罗浇灌惟神叫他生长；申明除耶稣基督外无人能立根基，信徒乃是神圣灵居住的殿。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "基督奥秘管家忠心与差派提摩太",
+        "event": "表明使徒作基督执事重在忠心不由人论断，对比信徒自满与使徒如定死罪人受辱劳苦；述说已打发忠心儿子提摩太前去提醒教导，并问愿见刑杖或慈爱。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "责教会容忍淫乱吩咐除掉恶人",
+        "event": "严责哥林多教会中有人收继母却仍自高不哀痛，吩咐聚会时奉主名将行此恶者赶出去好败坏肉体救灵魂，以除旧酵作无酵新团喻圣洁守逾越节。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "斥弟兄在不信者前告状求审",
+        "event": "责备弟兄彼此告状竟告在不义之人面前而宁可亏损；列举不义者不能承受神的国，提醒他们既已奉主名并借圣灵洗净成义，不可再行不义。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      },
+      {
+        "from": 12,
+        "to": 20,
+        "title": "身子是圣灵的殿当荣耀神",
+        "event": "阐明凡事都可行但不都有益，身子不是为淫乱乃为主，人不可与娼妓联合使基督肢体污秽；申明信徒身子是重价买来圣灵的殿，当在身子上荣耀神。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "论婚姻之道与守蒙召身分",
+        "event": "答复信中所问嫁娶、夫妻同房与和睦相处之理，嘱咐已婚勿离、不信配偶愿同住就勿离去；勉励无论是受割礼或作奴隶蒙召，各人仍要在神前守住本分。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      },
+      {
+        "from": 25,
+        "to": 40,
+        "title": "论童身守素专心为主挂虑",
+        "event": "因现今艰难劝勉守童身者无挂虑专心讨主喜悦，申明娶妻出嫁并非犯罪而守素安常更为有福，寡妇可自由再嫁但须嫁主里之人。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "祭偶像之物与体恤软弱者",
+        "event": "指出知识叫人自高而爱心造就人，偶像虽算不得什么，唯有人良心软弱；警戒不可因自己的自由吃祭物绊倒基督为其死的弟兄，宁可永远不吃肉免得叫弟兄跌倒。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "舍弃使徒权柄与攻克己身",
+        "event": "以使徒身分及与巴拿巴同工权柄说明传福音靠福音养生本属合理，自己却甘心不用此权、甘作众人仆人为要多得人；以赛跑斗拳为喻勉励攻克己身免被弃绝。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "引旷野鉴戒并远避拜偶像",
+        "event": "述说以色列人同在云海受洗吃灵食喝灵水仍多人倒毙旷野，警戒信徒不可贪恶、拜偶像、行奸淫、试探主发怨言；指出不可同饮主杯又饮鬼杯。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      },
+      {
+        "from": 23,
+        "to": 33,
+        "title": "凡事为荣耀神而行并求众人益处",
+        "event": "教导凡事都可行但不都造就人，市上所卖只管吃不必多问，赴席时若人指明是祭物则为对方良心不吃；总要不论吃喝或作何事皆为荣耀神而不使人跌倒。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "聚会蒙头权柄与男女秩序",
+        "event": "赞许坚守所传教训，阐明基督是各人的头、男人是女人的头，教导男女聚会祷告讲道蒙头之礼与权柄记号，并指明在主里女不离男、男不离女。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      },
+      {
+        "from": 17,
+        "to": 34,
+        "title": "责圣餐自私并重述主晚餐",
+        "event": "责备聚会吃主晚餐分门结党、各自先吃致有人饥饿有人醉酒；重述主被卖一夜祝谢擘饼立新约杯之教训，嘱咐先省察分辨主身体并聚会彼此等待。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "圣灵分赐恩赐与基督身子",
+        "event": "阐明恩赐职事功用虽别却同出一位圣灵与一主，圣灵随己意分赐恩赐叫人得益；以人身百节配搭为喻说明在基督里同为一身，不可互相轻看分门别类。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "论最妙的爱：爱永不止息",
+        "event": "指明若能说万人方言、行移山信心或舍身周济却没有爱就算不得什么；颂赞爱是恒久忍耐有恩慈、永不止息，信望爱常存而其中最大的是爱。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 25,
+        "title": "先知讲道造就教会胜方言",
+        "event": "劝勉追求爱并切慕作先知讲道以造就安慰劝勉教会，指出说方言若无人翻出来则不能造就人；强调在会中当用悟性说教导人的话使不信者也折服敬拜神。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      },
+      {
+        "from": 26,
+        "to": 40,
+        "title": "定聚会规矩按着次序而行",
+        "event": "规定聚会时说方言或作先知讲道均限二三人轮流并须翻出与察验，妇女在会中当沉静，申明神不叫人混乱乃叫人安静，一切当规规矩矩按次序行。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 34,
+        "title": "基督复活见证与死人复活",
+        "event": "重申基督按圣经受死埋葬第三天复活并显现给矶法、十二使徒、五百多弟兄、雅各及保罗之见证；驳斥死人不复活谬论，指明基督是初熟果子、败坏末敌死。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      },
+      {
+        "from": 35,
+        "to": 58,
+        "title": "麦粒喻灵体与号筒响得胜",
+        "event": "以麦粒种下生出形体喻血气身体复活成为荣耀不朽灵性身体；启示号筒末次吹响时死人复活活着人改变，欢呼主赐得胜并勉励竭力多作主工。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "七日捐资与以弗所行程",
+        "event": "吩咐照加拉太教会定规每七日第一日抽出进项预备捐资送耶路撒冷；述说自己仍住以弗所直等五旬节因主开广门，后经马其顿前去，并嘱善待提摩太及亚波罗。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "林前 16:8",
+        "quiet": true,
+        "cast": [
+          "paul",
+          "apollos"
+        ]
+      },
+      {
+        "from": 13,
+        "to": 24,
+        "title": "司提反来访与众同工问安",
+        "event": "勉励警醒刚强凭爱心行事，举荐亚该亚初结果子司提反一家并慰福徒拿都、亚该古来访补缺；代亚西亚众教会与亚居拉百基拉及家中教会问安，亲笔落款祝福。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所（致哥林多）",
+        "placeRef": "林前 16:19",
+        "quiet": true,
+        "cast": [
+          "paul",
+          "stephanas",
+          "aquila",
+          "priscilla",
+          "apollos",
+          "fortunatus",
+          "achaicus"
+        ],
+        "toPlaceId": "ap_corinth"
+      }
+    ]
+  }
+}

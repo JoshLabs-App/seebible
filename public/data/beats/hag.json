@@ -1,0 +1,171 @@
+{
+ "version": 1,
+ "bookId": "hag",
+ "people": {
+  "haggai": {
+   "zh": "哈该",
+   "figureId": "haggai"
+  },
+  "zerubbabel": {
+   "zh": "所罗巴伯",
+   "figureId": "zerubbabel"
+  },
+  "joshua": {
+   "zh": "约书亚",
+   "figureId": "joshua-the-high-priest"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "六月初一责民顾私宅任神殿荒凉",
+    "event": "大利乌王二年六月初一，神借哈该向省长所罗巴伯与大祭司约书亚传话，责百姓自住天花板屋却任神殿荒凉，致多撒少收且遭干旱，命上山取木建殿。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "该 1:1",
+    "quiet": true,
+    "cast": [
+     "haggai",
+     "zerubbabel",
+     "joshua"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "该 1:4"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "title": "省长祭司百姓敬畏兴起为殿作工",
+    "event": "所罗巴伯、约书亚与剩下百姓听从神和哈该的话存敬畏心；哈该奉差宣告神与他们同在，六月二十四日众人受激动起来为万军之耶和华的殿作工。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "该 1:14",
+    "cast": [
+     "haggai",
+     "zerubbabel",
+     "joshua"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "该 1:14"
+     },
+     {
+      "kind": "temple",
+      "ref": "该 1:14"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "七月勉励刚强作工预言后殿荣耀",
+    "event": "七月二十一日，神勉励所罗巴伯、约书亚及百姓刚强作工勿惧，因神与他们同在，又照出埃及立约之言有神的灵住他们中间；预言必震动天地万国运来珍宝，使这殿后来的荣耀大过先前的荣耀。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "该 2:1",
+    "quiet": true,
+    "cast": [
+     "haggai",
+     "zerubbabel",
+     "joshua"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "该 2:3"
+     }
+    ],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 10,
+    "to": 19,
+    "title": "九月问律法宣从今日起必赐福",
+    "event": "九月二十四日，神命哈该向祭司询问圣肉与沾污律法，指民手工作向来如受污致粮食酒油短缺遭旱风冰雹；宣告追想至今，从今日起必赐福与他们。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "该 2:11",
+    "cast": [
+     "haggai"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "该 2:11"
+     },
+     {
+      "kind": "altar",
+      "ref": "该 2:14"
+     },
+     {
+      "kind": "temple",
+      "ref": "该 2:15"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 20,
+    "to": 23,
+    "title": "二次临到应许以所罗巴伯为印",
+    "event": "同日神的话二次临到哈该，命告诉犹大省长所罗巴伯：神必震动天地、倾覆列国宝座与战车骑兵，到那日必拣选所罗巴伯如印。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "该 2:20",
+    "quiet": true,
+    "cast": [
+     "haggai",
+     "zerubbabel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

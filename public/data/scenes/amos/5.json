@@ -1,0 +1,65 @@
+{
+ "book": "amos",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "为以色列跌倒作哀歌，劝民寻求耶和华就必存活，莫往必归无有的伯特利、吉甲与别是巴；斥城门口屈枉穷乏人，劝恶恶好善秉公行义。；预告街市葡萄园将满哀号，警告耶和华之日乃是黑暗无光；宣告神厌恶虚假节期祭物琴声，惟愿公平如大水滚滚、公义如江河滔滔，否则掳至大马色外。（非叙事神谕与异象章，安静宣讲背景，不将异象或比喻画成实物。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "伯特利一带",
+  "ref": "摩 5:1"
+ },
+ "time": {
+  "zh": "大地震前二年",
+  "ref": "摩 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "amos",
+   "asset": "person.amos.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "提哥亚牧人先知阿摩司宣讲神谕",
+   "ref": "摩 5:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "阿摩司"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录阿摩司所宣讲默示的书卷",
+   "ref": "摩 5:1",
+   "verses": "1-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "作哀歌劝寻求神莫往伯特利",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-27",
+   "title": "厌虚假节期惟愿公平如大水",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  }
+ ]
+}

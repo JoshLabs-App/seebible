@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 55,
+  "status": "reviewed",
+  "description": "大卫遭素常在神殿同行的知己同伴背约攻击，城墙上昼夜见强暴争竞、欺压诡诈不离街市，心中惊惶切盼有翅膀像鸽子飞往旷野安息，随即定意晚上、早晨、晌午求告神，并劝人把重担卸给耶和华。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 55:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 55:17",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 55:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 55:1",
+      "verses": "1-23",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-23",
+      "title": "遭挚友背叛盼如鸽飞往旷野",
+      "focus": [
+        "david",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

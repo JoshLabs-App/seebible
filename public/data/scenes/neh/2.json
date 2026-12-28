@@ -1,0 +1,442 @@
+{
+ "book": "neh",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "尼散月尼希米奉酒面带愁容，默祷神后获亚达薛西王与王后旁观允准，赐予通行河西与取林木诏书，并派军长马兵护送；和伦人参巴拉与亚扪人多比雅闻之甚恼怒。抵耶路撒冷三日后，尼希米夜间骑牲口出谷门经野狗井、粪厂门、泉门与王池察看毁墙，次日激励官长祭司百姓起来建造，斥责参巴拉、多比雅与基善的嗤笑。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "书珊城王宫 · 河西 · 耶路撒冷城垣",
+  "ref": "尼 2:11"
+ },
+ "time": {
+  "zh": "夜间巡视城墙",
+  "ref": "尼 2:12",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "susa_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    -3.8,
+    -2.2
+   ],
+   "action": "亚达薛西王二十年尼散月尼希米奉酒的书珊王宫",
+   "ref": "尼 2:1",
+   "verses": "1-8",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "royal_throne",
+   "asset": "prop.throne_royal",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.8
+   ],
+   "action": "王与王后所坐之处",
+   "ref": "尼 2:6",
+   "verses": "1-8",
+   "registered": true
+  },
+  {
+   "id": "royal_decree",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.2
+   ],
+   "action": "王所赐通知河西省长与亚萨的诏书",
+   "ref": "尼 2:7",
+   "verses": "7-9",
+   "registered": true
+  },
+  {
+   "id": "nehemiah_susa",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "action": "在王面前奉酒面带愁容、默祷天上之神",
+   "ref": "尼 2:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "尼希米"
+  },
+  {
+   "id": "artaxerxes",
+   "asset": "person.artaxerxes.king",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.1
+   ],
+   "action": "亚达薛西王问愁容缘由并允准差遣赐诏书",
+   "ref": "尼 2:2",
+   "verses": "1-8",
+   "registered": true,
+   "label": "亚达薛西"
+  },
+  {
+   "id": "queen",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    -3.3,
+    0.2
+   ],
+   "action": "坐在王旁边的王后",
+   "ref": "尼 2:6",
+   "verses": "6-8",
+   "registered": true,
+   "label": "王后"
+  },
+  {
+   "id": "cavalry_horses",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    1.1
+   ],
+   "action": "王所派护送尼希米往河西的马兵坐骑",
+   "ref": "尼 2:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "nehemiah_road",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.6
+   ],
+   "action": "抵达河西省长处交付王的诏书",
+   "ref": "尼 2:9",
+   "verses": "9-10",
+   "registered": true,
+   "label": "尼希米",
+   "enterFrom": "nehemiah_susa"
+  },
+  {
+   "id": "escort_captain",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.3
+   ],
+   "action": "王派护送尼希米的军长与马兵",
+   "ref": "尼 2:9",
+   "verses": "9-10",
+   "registered": true,
+   "label": "军长马兵"
+  },
+  {
+   "id": "governors_west",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.4
+   ],
+   "action": "接收王诏书的大河西省长",
+   "ref": "尼 2:9",
+   "verses": "9-10",
+   "registered": true,
+   "label": "河西省长"
+  },
+  {
+   "id": "sanballat_heard",
+   "asset": "person.sanballat.horonite",
+   "anchor": "center",
+   "at": [
+    2.7,
+    0.7
+   ],
+   "action": "和伦人参巴拉听闻来意就甚恼怒",
+   "ref": "尼 2:10",
+   "verses": "10",
+   "registered": true,
+   "label": "参巴拉"
+  },
+  {
+   "id": "tobiah_heard",
+   "asset": "person.tobiah.ammonite",
+   "anchor": "center",
+   "at": [
+    3.8,
+    0.9
+   ],
+   "action": "亚扪人多比雅听闻来意就甚恼怒",
+   "ref": "尼 2:10",
+   "verses": "10",
+   "registered": true,
+   "label": "多比雅"
+  },
+  {
+   "id": "broken_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "拆毁待修的耶路撒冷城墙",
+   "ref": "尼 2:13",
+   "verses": "11-20",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.8
+   ],
+   "action": "荒凉拆毁的城垣残迹",
+   "ref": "尼 2:17",
+   "verses": "11-20",
+   "registered": true
+  },
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.5
+   ],
+   "action": "夜间出入的谷门、粪厂门与泉门",
+   "ref": "尼 2:13",
+   "verses": "11-20",
+   "registered": true
+  },
+  {
+   "id": "dragon_well",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    -0.9
+   ],
+   "action": "夜间察看经过的野狗井与王池",
+   "ref": "尼 2:13",
+   "verses": "13-15",
+   "registered": true
+  },
+  {
+   "id": "night_mount",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.7
+   ],
+   "action": "尼希米夜间巡视城墙所骑的牲口",
+   "ref": "尼 2:12",
+   "verses": "12-15",
+   "registered": true
+  },
+  {
+   "id": "nehemiah_jlm",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    0.1
+   ],
+   "action": "夜间出谷门经粪厂门泉门巡墙，后号召众人起来建造",
+   "ref": "尼 2:13",
+   "verses": "11-20",
+   "registered": true,
+   "label": "尼希米",
+   "enterFrom": "nehemiah_road",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -1.5,
+      0.2
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      0.6,
+      0.4
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      -2.2,
+      0.2
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      -1,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "night_companions",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -3.8,
+    0.6
+   ],
+   "action": "夜间与尼希米一同起来巡墙的几个人",
+   "ref": "尼 2:12",
+   "verses": "12-15",
+   "registered": true,
+   "label": "同行之人"
+  },
+  {
+   "id": "jlm_officials",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.8
+   ],
+   "action": "听见勉励奋勇起来建造的贵胄官长",
+   "ref": "尼 2:16",
+   "verses": "16-20",
+   "registered": true,
+   "label": "官长贵胄"
+  },
+  {
+   "id": "jlm_priests",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.6
+   ],
+   "action": "同听宣告并响应建造的祭司",
+   "ref": "尼 2:16",
+   "verses": "16-20",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "jlm_people",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    2,
+    0.9
+   ],
+   "action": "同心说「我们起来建造吧」的犹大平民",
+   "ref": "尼 2:18",
+   "verses": "16-20",
+   "registered": true,
+   "label": "犹大平民"
+  },
+  {
+   "id": "sanballat",
+   "asset": "person.sanballat.horonite",
+   "anchor": "center",
+   "at": [
+    3.1,
+    0.5
+   ],
+   "action": "和伦人参巴拉嗤笑藐视犹大人建造",
+   "ref": "尼 2:19",
+   "verses": "19-20",
+   "registered": true,
+   "label": "参巴拉"
+  },
+  {
+   "id": "tobiah",
+   "asset": "person.tobiah.ammonite",
+   "anchor": "center",
+   "at": [
+    4,
+    0.7
+   ],
+   "action": "亚扪人多比雅同声嗤笑藐视",
+   "ref": "尼 2:19",
+   "verses": "19-20",
+   "registered": true,
+   "label": "多比雅"
+  },
+  {
+   "id": "geshem",
+   "asset": "person.geshem.arab",
+   "anchor": "center",
+   "at": [
+    4.9,
+    0.5
+   ],
+   "action": "亚拉伯人基善随同嗤笑反诘是否背叛王",
+   "ref": "尼 2:19",
+   "verses": "19-20",
+   "registered": true,
+   "label": "基善"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "面呈愁容蒙王允准往建犹大",
+   "focus": [
+    "susa_palace",
+    "royal_throne",
+    "nehemiah_susa",
+    "artaxerxes",
+    "queen",
+    "royal_decree"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-10",
+   "title": "率骑护送入河西遭参巴拉恼怒",
+   "focus": [
+    "nehemiah_road",
+    "escort_captain",
+    "cavalry_horses",
+    "governors_west",
+    "royal_decree",
+    "sanballat_heard",
+    "tobiah_heard"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "11-20",
+   "title": "夜巡毁墙并号召众民起来建造",
+   "focus": [
+    "broken_wall",
+    "ruins",
+    "city_gate",
+    "dragon_well",
+    "night_mount",
+    "nehemiah_jlm",
+    "night_companions",
+    "jlm_officials",
+    "jlm_priests",
+    "jlm_people",
+    "sanballat",
+    "tobiah",
+    "geshem"
+   ]
+  }
+ ]
+}

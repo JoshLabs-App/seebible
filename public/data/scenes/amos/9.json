@@ -1,0 +1,65 @@
+{
+ "book": "amos",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "先知见主立祭坛旁命击打柱顶，无论逃往阴间、天上、迦密或海底皆必被捉；宣告灭绝有罪之国却如用筛子筛谷，不将雅各家灭绝净尽。；应许那日必建立大卫倒塌的帐幕、堵住破口，耕种接续收割，使被掳的以色列民归回重修荒废城邑、栽种葡萄园果木园，永不再被拔出。（非叙事神谕与异象章，安静宣讲背景，不将异象或比喻画成实物。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "伯特利祭坛旁",
+  "ref": "摩 9:1"
+ },
+ "time": {
+  "zh": "大地震前二年",
+  "ref": "摩 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "amos",
+   "asset": "person.amos.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "提哥亚牧人先知阿摩司宣讲神谕",
+   "ref": "摩 9:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "阿摩司"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录阿摩司所宣讲默示的书卷",
+   "ref": "摩 9:1",
+   "verses": "1-15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "见主立祭坛旁击柱顶筛谷余民",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-15",
+   "title": "应许重修大卫倒塌帐幕归回",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "book": "john",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "犹太人的节期到了，耶稣上耶路撒冷，来到靠近羊门的毕士大池，池旁有五个廊子，躺着许多病人；耶稣对一个病了三十八年的人说「起来，拿你的褥子走吧」，那人立刻痊愈拿起褥子走了。那天是安息日，犹太人责问那人并逼迫耶稣；后来耶稣在殿里遇见他，又向犹太人申明子看见父所作才作，父将赐生命与审判的权柄交与子，并举施洗约翰、父交托的事、父自己与摩西的书作见证。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 毕士大池与殿",
+  "ref": "约 5:2"
+ },
+ "time": {
+  "zh": "安息日",
+  "ref": "约 5:9",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "pool",
+   "asset": "building.pool_bethesda",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -1.5
+   ],
+   "action": "靠近羊门的毕士大池，旁边有五个廊子",
+   "ref": "约 5:2",
+   "verses": "2-13",
+   "registered": true
+  },
+  {
+   "id": "sheep_gate",
+   "asset": "building.gate_city",
+   "anchor": "back-left",
+   "at": [
+    -3.2,
+    -2.0
+   ],
+   "action": "耶路撒冷羊门",
+   "ref": "约 5:2",
+   "verses": "2-13",
+   "registered": true
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "right",
+   "at": [
+    2.5,
+    -2.0
+   ],
+   "action": "耶路撒冷圣殿，耶稣在殿里重遇医好的人并讲论",
+   "ref": "约 5:14",
+   "verses": "14-47",
+   "registered": true
+  },
+  {
+   "id": "bed_mat",
+   "asset": "prop.bed_mat_paralytic",
+   "anchor": "front-right",
+   "at": [
+    0.4,
+    -0.3
+   ],
+   "action": "病了三十八年之人所躺、后拿起来行走的褥子",
+   "ref": "约 5:8",
+   "verses": "5-12",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.5,
+    -0.3
+   ],
+   "action": "在毕士大池医病，后躲开人多之处并在殿里重遇他",
+   "ref": "约 5:6",
+   "verses": "6-47",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      1.8,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "invalid",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-right",
+   "at": [
+    0.4,
+    -0.1
+   ],
+   "action": "病了三十八年，立刻痊愈拿起褥子行走，后在殿里遇主",
+   "ref": "约 5:5",
+   "verses": "5-15",
+   "registered": true,
+   "label": "病人",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      1.2,
+      0.2
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      2.6,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sick_person_a",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "毕士大池廊子里躺着的许多病人之一",
+   "ref": "约 5:3",
+   "verses": "3-9",
+   "registered": true,
+   "label": "病人"
+  },
+  {
+   "id": "sick_person_b",
+   "asset": "person.prophet.placeholder",
+   "anchor": "far",
+   "at": [
+    -1.5,
+    -0.8
+   ],
+   "action": "毕士大池廊子里躺着的另一病人",
+   "ref": "约 5:3",
+   "verses": "3-9",
+   "registered": true,
+   "label": "病人"
+  },
+  {
+   "id": "jews",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    2.1,
+    0.4
+   ],
+   "action": "安息日责问拿褥子并逼迫耶稣、想要杀他的犹太人",
+   "ref": "约 5:10",
+   "verses": "10-47",
+   "registered": true,
+   "label": "犹太人",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      2.6,
+      0.4
+     ]
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "毕士大池医治三十八年病人",
+   "focus": [
+    "pool",
+    "sheep_gate",
+    "bed_mat",
+    "jesus",
+    "invalid",
+    "sick_person_a",
+    "sick_person_b"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-18",
+   "title": "安息日逼迫与殿里重遇",
+   "focus": [
+    "temple",
+    "jesus",
+    "invalid",
+    "jews"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-47",
+   "title": "申明父子同工与四重见证",
+   "focus": [
+    "temple",
+    "jesus",
+    "jews"
+   ]
+  }
+ ]
+}

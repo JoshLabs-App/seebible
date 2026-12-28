@@ -1,0 +1,64 @@
+{
+ "book": "joel",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "约珥传讲末后神谕：神必使犹大和耶路撒冷被掳之人归回，聚集万民在约沙法谷施行审判，神住在锡安圣山，犹大必存到永远。（非叙事末日神谕，保持安静背景。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "锡安耶路撒冷",
+  "ref": "珥 3:17"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "珥 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "joel",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知约珥宣讲万民受审与锡安永存的默示",
+   "ref": "珥 3:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "约珥"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录耶和华话语的书卷",
+   "ref": "珥 3:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "宣告聚万民下约沙法谷审判",
+   "focus": [
+    "joel",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-21",
+   "title": "应许锡安复兴犹大存到永远",
+   "focus": [
+    "joel"
+   ]
+  }
+ ]
+}

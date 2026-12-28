@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "预言攻击随己心发预言却不堵破口的愚顽先知，以未泡透灰抹墙喻其粉饰假平安必遭狂风冰雹拆毁，又斥责擅用靠枕头巾猎取性命说谎占卜的女先知。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 13:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 13:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 13:1",
+   "verses": "1-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-23",
+   "title": "责随己心抹墙说假平安众先知",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

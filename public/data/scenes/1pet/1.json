@@ -1,0 +1,65 @@
+{
+  "book": "1pet",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "彼得问候分散在本都、加拉太、加帕多家、亚西亚、庇推尼寄居的信徒；颂赞神借基督复活赐天上基业与试炼中喜乐，众先知曾考察这救恩。勉谨慎自守、效法召人之神圣洁度寄居日子，因得赎非凭能坏金银乃凭无瑕羔羊宝血；借神活泼永存之道重生，当从心里彼此切实相爱。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "巴比伦（多指罗马）",
+    "ref": "彼前 5:13"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "彼前 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "彼前 1:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "彼得安静书写书信劝勉众圣徒",
+      "ref": "彼前 1:1",
+      "verses": "1-25",
+      "registered": true,
+      "label": "彼得"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "致小亚细亚寄居者活盼望",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-25",
+      "title": "凭宝血得赎当圣洁切实相爱",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    }
+  ]
+}

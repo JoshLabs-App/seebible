@@ -1,0 +1,1628 @@
+{
+  "version": 1,
+  "bookId": "john",
+  "people": {
+    "jesus": {
+      "zh": "耶稣",
+      "figureId": "jesus"
+    },
+    "john_baptist": {
+      "zh": "约翰",
+      "figureId": "john-the-baptist"
+    },
+    "andrew": {
+      "zh": "安得烈"
+    },
+    "peter": {
+      "zh": "西门彼得",
+      "figureId": "peter"
+    },
+    "philip_apostle": {
+      "zh": "腓力"
+    },
+    "nathanael": {
+      "zh": "拿但业"
+    },
+    "mary": {
+      "zh": "耶稣的母亲马利亚",
+      "figureId": "mary-mother-of-jesus"
+    },
+    "nicodemus": {
+      "zh": "尼哥底母"
+    },
+    "samaritan_woman": {
+      "zh": "撒玛利亚妇人"
+    },
+    "royal_official": {
+      "zh": "大臣"
+    },
+    "invalid_bethesda": {
+      "zh": "病了三十八年的人"
+    },
+    "twelve_apostles": {
+      "zh": "十二门徒"
+    },
+    "disciples": {
+      "zh": "门徒"
+    },
+    "judas_iscariot": {
+      "zh": "加略人犹大",
+      "figureId": "judas-iscariot"
+    },
+    "adulterous_woman": {
+      "zh": "被拿的妇人"
+    },
+    "man_born_blind": {
+      "zh": "生来瞎眼的人"
+    },
+    "lazarus": {
+      "zh": "拉撒路",
+      "figureId": "lazarus"
+    },
+    "martha": {
+      "zh": "马大",
+      "figureId": "martha"
+    },
+    "mary_bethany": {
+      "zh": "马利亚"
+    },
+    "caiaphas": {
+      "zh": "大祭司该亚法"
+    },
+    "thomas": {
+      "zh": "多马"
+    },
+    "beloved_disciple": {
+      "zh": "耶稣所爱的那门徒",
+      "figureId": "约翰"
+    },
+    "judas_not_iscariot": {
+      "zh": "犹大（非加略人）"
+    },
+    "malchus": {
+      "zh": "马勒古"
+    },
+    "annas": {
+      "zh": "亚那"
+    },
+    "pilate": {
+      "zh": "彼拉多"
+    },
+    "mary_magdalene": {
+      "zh": "抹大拉的马利亚"
+    },
+    "joseph_arimathea": {
+      "zh": "亚利马太人约瑟"
+    },
+    "james_zebedee": {
+      "zh": "西庇太的儿子雅各"
+    },
+    "two_disciples": {
+      "zh": "另外两个门徒"
+    },
+    "priests_levites": {
+      "zh": "祭司和利未人"
+    },
+    "unnamed_disciple": {
+      "zh": "另一门徒"
+    },
+    "servants": {
+      "zh": "用人"
+    },
+    "steward": {
+      "zh": "管筵席的"
+    },
+    "bridegroom": {
+      "zh": "新郎"
+    },
+    "temple_traders": {
+      "zh": "殿里做买卖的人"
+    },
+    "jews": {
+      "zh": "犹太人"
+    },
+    "john_disciples": {
+      "zh": "约翰的门徒"
+    },
+    "samaritans": {
+      "zh": "撒玛利亚人"
+    },
+    "boy_loaves_fish": {
+      "zh": "带五饼二鱼的孩童"
+    },
+    "jesus_brothers": {
+      "zh": "耶稣的弟兄"
+    },
+    "pharisees_scribes": {
+      "zh": "法利赛人与文士"
+    },
+    "temple_officers": {
+      "zh": "圣殿差役"
+    },
+    "blind_mans_parents": {
+      "zh": "生来瞎眼者的父母"
+    },
+    "door_maid": {
+      "zh": "看门的使女"
+    },
+    "mary_clopas": {
+      "zh": "革罗罢的妻子马利亚"
+    },
+    "mother_sister": {
+      "zh": "耶稣母亲的姐妹"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "太初有道并道成了肉身",
+        "event": "序言阐明太初有道，道就是神，万物借他造，生命就是人的光；道成肉身住在人中间充充满满有恩典真理，将人未见之神表明出来，约翰为他作见证。",
+        "placeId": null,
+        "placeLabel": "道成肉身序言",
+        "placeRef": "约 1:14",
+        "quiet": true,
+        "placeNote": "神学宣讲序言，未记具体地面场景。",
+        "cast": [
+          "jesus",
+          "john_baptist"
+        ]
+      },
+      {
+        "from": 19,
+        "to": 34,
+        "title": "约但河外伯大尼作见证",
+        "event": "犹太人从耶路撒冷差祭司利未人到约但河外伯大尼问约翰身份，他明说自己是修直主道的声音；次日见耶稣指认为神的羔羊，见证圣灵仿佛鸽子降下。",
+        "placeId": "gp_bethany_jordan",
+        "placeLabel": "约但河外伯大尼",
+        "placeRef": "约 1:28",
+        "approx": true,
+        "placeNote": "约 1:28 约但河外伯大尼约翰施洗之处，露天河岸台口示意，清出周边聚落。",
+        "stage": {
+          "lat": 31.8371,
+          "lon": 35.5471,
+          "label": "约但河外伯大尼",
+          "clearKm": 5
+        },
+        "cast": [
+          "john_baptist",
+          "priests_levites",
+          "jesus"
+        ]
+      },
+      {
+        "from": 35,
+        "to": 42,
+        "title": "安得烈与西门跟从主改名矶法",
+        "event": "再次日约翰与两个门徒见耶稣行走，二门徒便跟从并与他同住；其中安得烈找着哥哥西门领他来见耶稣，耶稣看着他赐名矶法。",
+        "placeId": "gp_bethany_jordan",
+        "placeLabel": "约但河外伯大尼",
+        "placeRef": "约 1:35",
+        "approx": true,
+        "placeNote": "承接约 1:28 约但河外伯大尼露天河岸台口示意。",
+        "stage": {
+          "lat": 31.8371,
+          "lon": 35.5471,
+          "label": "约但河外伯大尼",
+          "clearKm": 5
+        },
+        "cast": [
+          "john_baptist",
+          "jesus",
+          "andrew",
+          "unnamed_disciple",
+          "peter"
+        ]
+      },
+      {
+        "from": 43,
+        "to": 51,
+        "title": "往加利利途召腓力与拿但业",
+        "event": "又次日耶稣欲往加利利，遇见并呼召腓力；腓力找来拿但业，耶稣说出先在无花果树底下看见他，拿但业认他是神的儿子、以色列的王。",
+        "placeId": "gp_bethany_jordan",
+        "placeLabel": "往加利利途中",
+        "placeRef": "约 1:43",
+        "approx": true,
+        "placeNote": "约 1:43 耶稣欲往加利利去，经文未另记城邑，沿用约但河外伯大尼出发台口示意。",
+        "stage": {
+          "lat": 31.8371,
+          "lon": 35.5471,
+          "label": "约但河外伯大尼",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus",
+          "philip_apostle",
+          "nathanael"
+        ],
+        "scene": [
+          {
+            "kind": "fig",
+            "count": 1,
+            "ref": "约 1:48"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "加利利迦拿婚筵以水变酒",
+        "event": "第三日在加利利迦拿娶亲筵席酒尽，耶稣母亲嘱用人遵他吩咐；耶稣叫把六口石缸倒满水，舀出成好酒送给管筵席的，门徒就信了他。",
+        "placeId": "gp_cana",
+        "placeLabel": "加利利迦拿",
+        "placeRef": "约 2:1",
+        "approx": true,
+        "placeNote": "约 2:1 加利利迦拿娶亲筵席，用迦拿台口（clearKm: 3）。",
+        "stage": {
+          "lat": 32.7472,
+          "lon": 35.3391,
+          "label": "加利利迦拿",
+          "clearKm": 3
+        },
+        "cast": [
+          "jesus",
+          "mary",
+          "disciples",
+          "servants",
+          "steward",
+          "bridegroom"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "count": 1,
+            "ref": "约 2:1"
+          },
+          {
+            "kind": "stone_jar",
+            "count": 6,
+            "ref": "约 2:6"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 12,
+        "title": "与母弟兄门徒下迦百农小住",
+        "event": "迦拿婚筵以后，耶稣与他的母亲、弟兄和门徒一同下迦百农去，在那里住了不多几日。",
+        "placeId": "gp_cana",
+        "toPlaceId": "gp_capernaum",
+        "placeLabel": "迦拿 → 迦百农",
+        "placeRef": "约 2:12",
+        "approx": true,
+        "placeNote": "约 2:12 自迦拿启程下迦百农小住。",
+        "stage": {
+          "lat": 32.7472,
+          "lon": 35.3391,
+          "label": "加利利迦拿",
+          "clearKm": 3
+        },
+        "cast": [
+          "jesus",
+          "mary",
+          "jesus_brothers",
+          "disciples"
+        ]
+      },
+      {
+        "from": 13,
+        "to": 25,
+        "title": "逾越节上耶路撒冷洁净圣殿",
+        "event": "逾越节近耶稣上耶路撒冷，用绳作鞭赶出殿里卖牛羊鸽子的与兑换银钱的、推翻桌子；论拆殿三日必重立，众人见神迹信名他却洞悉人心。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷圣殿",
+        "placeRef": "约 2:13",
+        "cast": [
+          "jesus",
+          "disciples",
+          "temple_traders",
+          "jews"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 2:14"
+          },
+          {
+            "kind": "cattle",
+            "ref": "约 2:14"
+          },
+          {
+            "kind": "sheep",
+            "ref": "约 2:14"
+          },
+          {
+            "kind": "dove",
+            "ref": "约 2:16"
+          },
+          {
+            "kind": "men",
+            "ref": "约 2:23"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "尼哥底母夜访论重生与神爱世人",
+        "event": "犹太官法利赛人尼哥底母夜里来见耶稣；耶稣论人必须从水和圣灵重生才进神国，以举蛇喻人子被举，并阐明神爱世人赐独生子叫信者得永生。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷夜间",
+        "placeRef": "约 3:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "jesus",
+          "nicodemus"
+        ]
+      },
+      {
+        "from": 22,
+        "to": 36,
+        "title": "哀嫩施洗并见证主必兴旺",
+        "event": "耶稣与门徒在犹太地施洗，约翰在靠近撒冷的哀嫩施洗；约翰的门徒与一犹太人辩论后告之众人往耶稣去，约翰见证他必兴旺我必衰微。",
+        "placeId": "gp_bethany_jordan",
+        "placeLabel": "哀嫩近撒冷",
+        "placeRef": "约 3:23",
+        "approx": true,
+        "placeNote": "约 3:23 约翰在靠近撒冷的哀嫩施洗，因为那里水多；地标归入约但河流域（gp_bethany_jordan），哀嫩露天台口示意。",
+        "stage": {
+          "lat": 32.398,
+          "lon": 35.515,
+          "label": "哀嫩近撒冷",
+          "clearKm": 5
+        },
+        "cast": [
+          "john_baptist",
+          "john_disciples",
+          "jews",
+          "jesus",
+          "disciples"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 3:23"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 42,
+        "title": "叙加雅各井旁向妇人论活水",
+        "event": "往加利利经撒玛利亚叙加，午正坐雅各井旁，向打水妇人论活水与拜父并明言自己是基督；妇人留水罐报城里，众人出城听道留住两天信服。",
+        "placeId": "gp_sychar",
+        "placeLabel": "叙加雅各井",
+        "placeRef": "约 4:5",
+        "approx": true,
+        "placeNote": "约 4:5–6 撒玛利亚叙加城外雅各井旁，用叙加台口示意（clearKm: 4）。",
+        "stage": {
+          "lat": 32.2096,
+          "lon": 35.2852,
+          "label": "叙加雅各井",
+          "clearKm": 4
+        },
+        "cast": [
+          "jesus",
+          "samaritan_woman",
+          "disciples",
+          "samaritans"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "count": 1,
+            "ref": "约 4:6"
+          },
+          {
+            "kind": "stone_jar",
+            "count": 1,
+            "ref": "约 4:28"
+          },
+          {
+            "kind": "men",
+            "ref": "约 4:30"
+          }
+        ]
+      },
+      {
+        "from": 43,
+        "to": 54,
+        "title": "迦拿一句话医好大臣之子",
+        "event": "住两天后往加利利到迦拿，一大臣求医迦百农垂死儿子；耶稣说回去吧你儿子活了，大臣信而归途遇仆报昨日未时热退，遂与全家都信。",
+        "placeId": "gp_cana",
+        "placeLabel": "加利利迦拿",
+        "placeRef": "约 4:46",
+        "approx": true,
+        "placeNote": "约 4:46 耶稣又到了加利利的迦拿，用迦拿台口示意（clearKm: 3）。",
+        "stage": {
+          "lat": 32.7472,
+          "lon": 35.3391,
+          "label": "加利利迦拿",
+          "clearKm": 3
+        },
+        "cast": [
+          "jesus",
+          "royal_official",
+          "servants"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "毕士大池安息日医三十八年瘫病",
+        "event": "过节上耶路撒冷，在羊门旁毕士大池医好病三十八年之人，令拿褥子走；因安息日遭犹太人逼迫，殿里重遇后主言父子作事愈起杀机。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷毕士大池与殿",
+        "placeRef": "约 5:2",
+        "cast": [
+          "jesus",
+          "invalid_bethesda",
+          "jews"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "count": 1,
+            "ref": "约 5:2"
+          },
+          {
+            "kind": "men",
+            "ref": "约 5:3"
+          },
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 5:14"
+          }
+        ]
+      },
+      {
+        "from": 19,
+        "to": 47,
+        "title": "殿中申明父子同工与四重见证",
+        "event": "耶稣向犹太人申明子看见父所作才作、父将生命与审判权交子；举施洗约翰、所行之事、父及摩西的书作见证，责其不肯来得生命。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷圣殿",
+        "placeRef": "约 5:14",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "jesus",
+          "jews"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "伯赛大野地五饼二鱼饱五千人",
+        "event": "耶稣渡加利利海上山，试验腓力后由安得烈引见带五饼二鱼的孩童；主祝谢分给坐下约五千人吃饱余碎十二篮，见众欲强逼作王遂独自退上山。",
+        "placeId": "gp_bethsaida",
+        "placeLabel": "伯赛大野地",
+        "placeRef": "约 6:1",
+        "approx": true,
+        "placeNote": "经文记渡过加利利海上山草多之处（参路 9:10 伯赛大），台口取加利利海东北岸伯赛大野地，只作示意。",
+        "stage": {
+          "lat": 32.905,
+          "lon": 35.642,
+          "label": "伯赛大野地",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus",
+          "philip_apostle",
+          "andrew",
+          "boy_loaves_fish",
+          "twelve_apostles"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 6:10"
+          },
+          {
+            "kind": "loaves_fish",
+            "ref": "约 6:9"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 21,
+        "title": "夜间门徒摇橹主履海面登船",
+        "event": "晚上门徒下海边上船往迦百农，天黑遇狂风海翻；摇橹行十里多路见耶稣在海面上走近来惊怕，主安抚后接他上船，船立时到了所要去之地。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "迦百农海边",
+        "placeRef": "约 6:17",
+        "approx": true,
+        "placeNote": "门徒夜间渡海往迦百农去；台口取迦百农北岸陆地与紧贴岸边水域，立牌小人站在陆地上。",
+        "stage": {
+          "lat": 32.89,
+          "lon": 35.5753,
+          "label": "迦百农海边",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus",
+          "twelve_apostles"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "约 6:21"
+          }
+        ]
+      },
+      {
+        "from": 22,
+        "to": 59,
+        "title": "迦百农会堂宣讲生命的粮",
+        "event": "次日众人乘船追寻至迦百农；耶稣在会堂教训人，指明父赐天上真粮胜过祖宗旷野所吃吗哪，宣告「我就是生命的粮」，犹太人为这话争论。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "迦百农会堂",
+        "placeRef": "约 6:59",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "经文记这些话是耶稣在迦百农会堂里教训人说的；取迦百农陆地台口示意。",
+        "stage": {
+          "lat": 32.89,
+          "lon": 35.5753,
+          "label": "迦百农会堂",
+          "clearKm": 4
+        },
+        "cast": [
+          "jesus",
+          "jews"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "约 6:22"
+          },
+          {
+            "kind": "men",
+            "ref": "约 6:24"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "约 6:59"
+          }
+        ]
+      },
+      {
+        "from": 60,
+        "to": 71,
+        "title": "门徒多有退去彼得认主永生道",
+        "event": "门徒中好些人嫌这话甚难遂退去不再同行；耶稣问十二门徒是否也要去，彼得答「你有永生之道，我们还归从谁呢」；主并点出其中一人是魔鬼，指犹大。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "迦百农会堂",
+        "placeRef": "约 6:59",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "紧接前段迦百农会堂教训，门徒多有退去，主问十二门徒。",
+        "stage": {
+          "lat": 32.89,
+          "lon": 35.5753,
+          "label": "迦百农会堂",
+          "clearKm": 4
+        },
+        "cast": [
+          "jesus",
+          "peter",
+          "judas_iscariot",
+          "twelve_apostles",
+          "disciples"
+        ],
+        "scene": [
+          {
+            "kind": "synagogue",
+            "ref": "约 6:67"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "加利利游行不随弟兄上过节",
+        "event": "耶稣在加利利游行，不愿在犹太游行；弟兄催他上住棚节，他留后暗暗上去，节期中众人议论他。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "加利利",
+        "placeRef": "约 7:1",
+        "approx": true,
+        "placeNote": "经文只说耶稣在加利利游行，未写具体城镇；取迦百农台口作为加利利示意舞台。",
+        "stage": {
+          "lat": 32.89,
+          "lon": 35.5753,
+          "label": "加利利",
+          "clearKm": 4
+        },
+        "cast": [
+          "jesus",
+          "jesus_brothers"
+        ],
+        "toPlaceId": "gp_jerusalem"
+      },
+      {
+        "from": 14,
+        "to": 36,
+        "title": "住棚节暗上殿教训差役未动手",
+        "event": "弟兄上去后耶稣暗暗上耶路撒冷过节；节期上殿教训人，众惊奇未学过却明书；祭司长和法利赛人打发差役捉拿他，却因时候未到无人下手。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷圣殿",
+        "placeRef": "约 7:14",
+        "cast": [
+          "jesus",
+          "pharisees_scribes",
+          "temple_officers"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 7:20"
+          },
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 7:28"
+          }
+        ]
+      },
+      {
+        "from": 37,
+        "to": 52,
+        "title": "末日高声呼召尼哥底母申辩",
+        "event": "节期末日耶稣站着高声邀渴者来喝，指明信者要受圣灵；众人起了纷争却无人下手，差役空手叹无人如他说话，尼哥底母依律法申辩反遭同僚讥讽。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷圣殿与公会",
+        "placeRef": "约 7:37",
+        "cast": [
+          "jesus",
+          "nicodemus",
+          "pharisees_scribes",
+          "temple_officers"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 7:40"
+          },
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 7:37"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "殿里以指画地不定被拿妇人罪",
+        "event": "耶稣往橄榄山去，清早回殿坐下教训百姓；文士法利赛人带行淫被拿妇人来试探，他弯腰在地上画字并说无罪者先打，众人老少退去后他不定她罪。",
+        "placeId": "gp_bethany_olives",
+        "toPlaceId": "gp_jerusalem",
+        "placeLabel": "橄榄山 → 耶路撒冷殿里",
+        "placeRef": "约 8:1",
+        "cast": [
+          "jesus",
+          "adulterous_woman",
+          "pharisees_scribes"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 8:2"
+          },
+          {
+            "kind": "men",
+            "ref": "约 8:2"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 30,
+        "title": "殿库房宣告我是世界的光",
+        "event": "耶稣在殿里的库房教训人，宣告「我是世界的光」，指明差他来的父与他同在作见证；也论自己从上头来，说这话时就有许多人信他。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷殿里库房",
+        "placeRef": "约 8:20",
+        "quiet": true,
+        "cast": [
+          "jesus",
+          "pharisees_scribes"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 8:20"
+          },
+          {
+            "kind": "men",
+            "ref": "约 8:30"
+          }
+        ]
+      },
+      {
+        "from": 31,
+        "to": 59,
+        "title": "论真理自由与躲石从殿里出去",
+        "event": "耶稣对信他的犹太人论真理必叫人得以自由，责不信者效法魔鬼而非亚伯拉罕；终宣告「还没有亚伯拉罕就有了我」，众人拿石要打他，他却躲藏出殿。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷殿里",
+        "placeRef": "约 8:59",
+        "cast": [
+          "jesus",
+          "jews"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 8:59"
+          },
+          {
+            "kind": "men",
+            "ref": "约 8:31"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "和泥抹眼西罗亚池洗开生来瞎子",
+        "event": "耶稣见生来瞎眼的人，答门徒说要在他身上显出神作为；遂吐唾沫和泥抹其眼睛，吩咐往西罗亚池子洗，他去一洗回头就看见了。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷 · 西罗亚池",
+        "placeRef": "约 9:7",
+        "cast": [
+          "jesus",
+          "man_born_blind",
+          "disciples"
+        ]
+      },
+      {
+        "from": 8,
+        "to": 12,
+        "title": "邻舍惊问讨饭瞎子眼睛怎开",
+        "event": "邻舍和素常见他讨饭的人认出他，惊问他的眼睛怎么开的；他述说名叫耶稣的人和泥抹眼叫往西罗亚池洗就看见，但不知耶稣在哪里。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "约 9:8",
+        "approx": true,
+        "placeNote": "经文未写街巷具体位置，归入耶路撒冷。",
+        "cast": [
+          "man_born_blind"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 9:8"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 34,
+        "title": "法利赛人两次盘问并传父母赶出",
+        "event": "众人带他到法利赛人那里；因安息日开眼起纷争，又叫父母来问却畏惧不敢明言；二次盘问那人直陈非从神来不能作此，反遭骂赶出去。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "约 9:13",
+        "approx": true,
+        "placeNote": "经文只记带到法利赛人那里，未明言具体院落或会堂，归入耶路撒冷。",
+        "cast": [
+          "man_born_blind",
+          "blind_mans_parents",
+          "pharisees_scribes"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 9:18"
+          }
+        ]
+      },
+      {
+        "from": 35,
+        "to": 41,
+        "title": "主寻见得医治者受其下拜认信",
+        "event": "耶稣听说他被赶出后来遇见他，问是否信神儿子并显明就是自己，那人立即下拜说「主啊，我信」；主对同在的法利赛人论属灵瞎眼。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "约 9:35",
+        "approx": true,
+        "placeNote": "经文未写遇见他的具体街区，归入耶路撒冷。",
+        "cast": [
+          "jesus",
+          "man_born_blind",
+          "pharisees_scribes"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "论羊的门与好牧人为羊舍命",
+        "event": "耶稣宣讲羊圈的门与好牧人之比：我是羊的门，好牧人为羊舍命且认识自己的羊，另有羊要合成一群；犹太人为这些话又起了纷争。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "约 10:1",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "承前章末在耶路撒冷对法利赛人与犹太人讲论；羊圈、羊群与豺狼为比喻，不摆实物。",
+        "cast": [
+          "jesus",
+          "pharisees_scribes"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 10:19"
+          }
+        ]
+      },
+      {
+        "from": 22,
+        "to": 39,
+        "title": "修殿节所罗门廊下宣告与父为一",
+        "event": "冬天修殿节，耶稣在殿里所罗门廊下行走；犹太人围问是否基督，他宣告「我与父原为一」，众人又拿石要打且要拿他，他却逃出他们的手走了。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷圣殿所罗门廊",
+        "placeRef": "约 10:23",
+        "cast": [
+          "jesus"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 10:23"
+          },
+          {
+            "kind": "men",
+            "ref": "约 10:24"
+          }
+        ]
+      },
+      {
+        "from": 40,
+        "to": 42,
+        "title": "往约但河外约翰起初施洗处",
+        "event": "耶稣又往约但河外去，到了约翰起初施洗的地方就住在那里；许多人来到他那里见证约翰指着他所说的话都是真的，信耶稣的人就多了。",
+        "placeId": "gp_bethany_jordan",
+        "placeLabel": "约旦河外伯大尼",
+        "placeRef": "约 10:40",
+        "approx": true,
+        "placeNote": "经文记往约但河外约翰起初施洗的地方（参约 1:28 伯大尼）；台口取约旦河外伯大尼河岸。",
+        "stage": {
+          "lat": 31.8371,
+          "lon": 35.5471,
+          "label": "约旦河外伯大尼",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 10:41"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "闻拉撒路病留两日往犹太",
+        "event": "伯大尼的拉撒路患病，姐妹马大、马利亚打发人报信；耶稣仍在约旦河外所居之地住了两日，明言拉撒路已死是为叫门徒信，邀门徒往犹太去，多马说同去同死。",
+        "placeId": "gp_bethany_jordan",
+        "toPlaceId": "gp_bethany_olives",
+        "placeLabel": "约旦河外伯大尼",
+        "placeRef": "约 11:6",
+        "approx": true,
+        "placeNote": "约 10:40 记耶稣住在约旦河外约翰起初施洗之处（伯大尼），约 11:6 记仍在所居之地住了两天，第 15 节起程往犹太伯大尼；台口取约旦河外伯大尼河岸。",
+        "stage": {
+          "lat": 31.8371,
+          "lon": 35.5471,
+          "label": "约旦河外伯大尼",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus",
+          "thomas",
+          "disciples"
+        ]
+      },
+      {
+        "from": 17,
+        "to": 44,
+        "title": "伯大尼墓前叫拉撒路复活",
+        "event": "耶稣到伯大尼时拉撒路入墓已四天；马大出迎认信基督，马利亚同哭泣的犹太人来见主，耶稣也哭了；挪开洞墓石头祷告后大声呼叫，拉撒路裹布手巾走出来。",
+        "placeId": "gp_bethany_olives",
+        "placeLabel": "伯大尼",
+        "placeRef": "约 11:18",
+        "cast": [
+          "jesus",
+          "martha",
+          "mary_bethany",
+          "lazarus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 11:19"
+          },
+          {
+            "kind": "tomb",
+            "count": 1,
+            "ref": "约 11:38"
+          }
+        ]
+      },
+      {
+        "from": 45,
+        "to": 53,
+        "title": "该亚法预言公会商议杀主",
+        "event": "见神迹的犹太人多有信主的，也有人去报法利赛人；祭司长和法利赛人聚集公会，大祭司该亚法预言一人替百姓死，从那日起他们就商议要杀耶稣。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷公会",
+        "placeRef": "约 11:47",
+        "approx": true,
+        "cast": [
+          "caiaphas"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 11:47"
+          }
+        ]
+      },
+      {
+        "from": 54,
+        "to": 54,
+        "title": "耶稣退往近旷野以法莲城",
+        "event": "耶稣不再显然行在犹太人中间，就离开那里往靠近旷野的地方去，到了一座名叫以法莲的城，就在那里和门徒同住。",
+        "placeId": "gp_judean_wilderness",
+        "placeLabel": "以法莲城",
+        "placeRef": "约 11:54",
+        "approx": true,
+        "placeNote": "经文记「靠近旷野的地方，名叫以法莲」，以犹大旷野地标配合传统以法莲城台口坐标作示意。",
+        "stage": {
+          "lat": 31.956,
+          "lon": 35.301,
+          "label": "以法莲城",
+          "clearKm": 4
+        },
+        "cast": [
+          "jesus",
+          "disciples"
+        ]
+      },
+      {
+        "from": 55,
+        "to": 57,
+        "title": "逾越节前众在殿里寻耶稣",
+        "event": "犹太人逾越节近了，许多人从乡下上耶路撒冷洁净自己，站在殿里彼此询问耶稣；祭司长和法利赛人早已吩咐得知其处即报明好去拿他。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷圣殿",
+        "placeRef": "约 11:56",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 11:55"
+          },
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "约 11:56"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "伯大尼坐席马利亚香膏抹主",
+        "event": "逾越节前六日耶稣在伯大尼坐席，马大伺候、拉撒路同席；马利亚拿极贵真哪哒香膏抹主脚并用头发擦；犹大责浪费，主言为安葬存留；祭司长欲杀拉撒路。",
+        "placeId": "gp_bethany_olives",
+        "placeLabel": "伯大尼",
+        "placeRef": "约 12:1",
+        "cast": [
+          "jesus",
+          "martha",
+          "lazarus",
+          "mary_bethany",
+          "judas_iscariot"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "约 12:3"
+          },
+          {
+            "kind": "men",
+            "ref": "约 12:9"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 19,
+        "title": "众持棕枝喊和散那主骑驴入京",
+        "event": "第二天许多上节的人拿着棕树枝出去迎接耶稣，高呼和散那；耶稣得一驴驹骑上进城，见证拉撒路复活之众作证，法利赛人见世人都随从他去。",
+        "placeId": "gp_bethany_olives",
+        "toPlaceId": "gp_jerusalem",
+        "placeLabel": "伯大尼 → 耶路撒冷",
+        "placeRef": "约 12:12",
+        "cast": [
+          "jesus",
+          "disciples"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 12:12"
+          },
+          {
+            "kind": "donkeys",
+            "count": 1,
+            "ref": "约 12:14"
+          },
+          {
+            "kind": "palm",
+            "ref": "约 12:13"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 36,
+        "title": "希利尼人求见主言得荣耀时到",
+        "event": "过节礼拜的几个希利尼人托腓力、安得烈求见耶稣；主言人子得荣耀时到，讲一粒麦子之喻，求父荣耀己名遂有天声应答，嘱人趁有光行走，说完隐藏。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "约 12:20",
+        "cast": [
+          "jesus",
+          "philip_apostle",
+          "andrew"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 12:29"
+          }
+        ]
+      },
+      {
+        "from": 37,
+        "to": 50,
+        "title": "记众仍不信并主大声宣告是光",
+        "event": "主虽行多神迹众人仍不信以应验以赛亚话，官长中虽有信的因怕法利赛人不敢承认；耶稣大声宣告信他即信差他来的父，他作光来世界为拯救世界。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "约 12:44",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "jesus"
+        ]
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "逾越节前离席束巾为门徒洗脚",
+        "event": "逾越节以前吃晚饭时，耶稣知道离世归父时到，离席脱衣束手巾倒水洗门徒脚；彼得初拒后求连手头都洗；主洗完复坐，嘱门徒也当彼此洗脚。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷晚餐楼房",
+        "placeRef": "约 13:2",
+        "approx": true,
+        "cast": [
+          "jesus",
+          "peter",
+          "judas_iscariot",
+          "disciples"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "约 13:2"
+          }
+        ]
+      },
+      {
+        "from": 21,
+        "to": 30,
+        "title": "蘸饼递犹大指明卖主者夜出",
+        "event": "耶稣忧愁明言有一人要卖他，西门彼得点头请耶稣所爱的那门徒问是谁；主蘸一点饼递给加略人犹大，犹大受饼后立刻在夜间出去。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷晚餐楼房",
+        "placeRef": "约 13:30",
+        "approx": true,
+        "cast": [
+          "jesus",
+          "beloved_disciple",
+          "peter",
+          "judas_iscariot",
+          "disciples"
+        ]
+      },
+      {
+        "from": 31,
+        "to": 38,
+        "title": "赐相爱新命令并预言彼得不认",
+        "event": "犹大出去后，耶稣言人子得了荣耀，赐下彼此相爱的新命令；西门彼得愿为主舍命，主却预言鸡叫以先彼得要三次不认他。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷晚餐楼房",
+        "placeRef": "约 13:31",
+        "approx": true,
+        "cast": [
+          "jesus",
+          "peter",
+          "disciples"
+        ]
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "论道路真理生命与保惠师",
+        "event": "耶稣安慰门徒去原为预备住处，答多马与腓力宣告自己是道路真理生命、看见他就是看见父；应许父必赐真理圣灵保惠师永在并留下平安，末起身离席。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷楼房",
+        "placeRef": "约 14:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "jesus",
+          "thomas",
+          "philip_apostle",
+          "judas_not_iscariot",
+          "disciples"
+        ]
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "论真葡萄树与世人恨恶门徒",
+        "event": "耶稣宣告自己是真葡萄树、父是栽培者，门徒常在他里面才多结果子；吩咐彼此相爱称门徒为朋友，预警世人必恨他们，应许差真理的圣灵保惠师来作见证。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷往橄榄山途中",
+        "placeRef": "约 15:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "jesus",
+          "disciples"
+        ]
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "应许圣灵引导并宣告已经胜世界",
+        "event": "耶稣预警门徒将被赶出会堂甚至遭杀，明言他去才差保惠师来叫世人为罪义审判自责、引门徒明白一切真理；又说忧愁必变喜乐，门徒终信主从神来，主宣告已胜世界。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "约 16:1",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "接续约 14:31 离席后、18:1 过汲沦溪前的临别讲论，经文未指明具体处所。",
+        "cast": [
+          "jesus",
+          "disciples"
+        ]
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 26,
+        "title": "举目望天大祭司祷告求合而为一",
+        "event": "耶稣举目望天向父祷告：求荣耀子以荣耀父、求圣父保守门徒脱离恶者并用真理成圣，又为因他们话信主的人祈求，愿所有信徒在父子里面完完全全合而为一。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "约 17:1",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "耶稣说完临别讲论举目望天向父祷告，至约 18:1 方过汲沦溪，经文未指明具体处所。",
+        "cast": [
+          "jesus",
+          "disciples"
+        ]
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "过汲沦溪入园犹大领兵拿耶稣",
+        "event": "耶稣同门徒过汲沦溪进园子；犹大领一队兵与差役携灯笼火把兵器前来，耶稣说「我就是」众人退倒地，护门徒离去；彼得拔刀削马勒古右耳后主命收刀入鞘。",
+        "placeId": "gp_bethany_olives",
+        "placeLabel": "汲沦溪外园子",
+        "placeRef": "约 18:1",
+        "cast": [
+          "jesus",
+          "judas_iscariot",
+          "peter",
+          "malchus",
+          "disciples"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 18:3"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 27,
+        "title": "亚那院受盘问彼得炭火旁三不认",
+        "event": "耶稣被捆先解往亚那受盘问并遭差役掌打，后解往大祭司该亚法；彼得借熟识门徒进院，在炭火旁烤火被看门使女及仆人质问，三次不认主后立时鸡叫。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷亚那与该亚法院子",
+        "placeRef": "约 18:13",
+        "cast": [
+          "jesus",
+          "annas",
+          "caiaphas",
+          "peter",
+          "beloved_disciple",
+          "door_maid"
+        ],
+        "scene": [
+          {
+            "kind": "courtyard",
+            "ref": "约 18:15"
+          },
+          {
+            "kind": "charcoal_fire",
+            "ref": "约 18:18"
+          },
+          {
+            "kind": "men",
+            "ref": "约 18:18"
+          }
+        ]
+      },
+      {
+        "from": 28,
+        "to": 40,
+        "title": "解往彼拉多前为真理作证",
+        "event": "天早众人解耶稣到巡抚衙门外；彼拉多进内审问，耶稣答「我的国不属这世界，特为给真理作见证」；彼拉多出外宣称查无罪，众人喊要巴拉巴。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷巡抚衙门",
+        "placeRef": "约 18:28",
+        "cast": [
+          "jesus",
+          "pilate"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 18:28"
+          }
+        ]
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "鞭打荆棘冠袍铺华石处交钉十架",
+        "event": "彼拉多鞭打耶稣，兵丁编荆棘冠冕戴他头穿紫袍掌打戏弄；祭司长喊钉十架且称释放即背叛该撒，约午正彼拉多在铺华石处（厄巴大）坐堂，终将耶稣交去钉十架。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷铺华石处（厄巴大）",
+        "placeRef": "约 19:13",
+        "cast": [
+          "jesus",
+          "pilate"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "约 19:6"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 37,
+        "title": "各各他钉十架托母于爱徒喊成了",
+        "event": "耶稣背十架往各各他钉于二囚之间，挂三语名号；兵丁分外衣拈阄里衣；母马利亚、革罗罢妻马利亚、抹大拉马利亚与爱徒站旁，主托母于爱徒、喊「成了」气断，兵扎肋旁血流。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷各各他",
+        "placeRef": "约 19:17",
+        "cast": [
+          "jesus",
+          "mary",
+          "mother_sister",
+          "mary_clopas",
+          "mary_magdalene",
+          "beloved_disciple"
+        ],
+        "scene": [
+          {
+            "kind": "cross",
+            "count": 1,
+            "ref": "约 19:17"
+          },
+          {
+            "kind": "men",
+            "ref": "约 19:20"
+          }
+        ]
+      },
+      {
+        "from": 38,
+        "to": 42,
+        "title": "约瑟与尼哥底母园墓安葬",
+        "event": "暗作门徒的亚利马太约瑟向彼拉多领去耶稣身体，尼哥底母携约百斤没药沉香同来，用细麻布加香料裹好，因预备日近安放在十字架旁园子的新坟墓。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "各各他旁园子新坟墓",
+        "placeRef": "约 19:41",
+        "cast": [
+          "joseph_arimathea",
+          "nicodemus"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "count": 1,
+            "ref": "约 19:41"
+          }
+        ]
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "空坟向抹大拉马利亚显现",
+        "event": "七日第一日清早天黑，抹大拉马利亚见墓石挪开跑报彼得与那门徒；二人奔看细麻布与另卷裹头巾；马利亚墓外哭时转见复活的耶稣呼叫她名，往报门徒已见主。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷园子坟墓",
+        "placeRef": "约 20:1",
+        "cast": [
+          "mary_magdalene",
+          "peter",
+          "beloved_disciple",
+          "jesus"
+        ],
+        "scene": [
+          {
+            "kind": "tomb",
+            "count": 1,
+            "ref": "约 20:1"
+          }
+        ]
+      },
+      {
+        "from": 19,
+        "to": 31,
+        "title": "屋中两次显现使多马信服",
+        "event": "当晚门都关了，主站门徒当中愿平安、指手肋并吹气说受圣灵；八日后多马同在，主叫他伸指摸手探肋旁，多马认「我的主！我的神！」；末记写书要人信主得生命。",
+        "placeId": "gp_jerusalem",
+        "placeLabel": "耶路撒冷门徒聚处",
+        "placeRef": "约 20:19",
+        "cast": [
+          "jesus",
+          "thomas",
+          "disciples"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "约 20:26"
+          }
+        ]
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "七门徒整夜打鱼无获",
+        "event": "耶稣在提比哩亚海边又向门徒显现：彼得、多马、拿但业、西庇太的两个儿子和另两个门徒在一处；彼得说我打鱼去，众人上船同去，那一夜没有打着什么。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "提比哩亚海边",
+        "placeRef": "约 21:1",
+        "approx": true,
+        "placeNote": "经文只说在提比哩亚海边（即加利利海），没写哪段湖岸；台口取迦百农西南的塔布加湖岸（四世纪起的传统指认），只作示意。",
+        "stage": {
+          "lat": 32.8778,
+          "lon": 35.55,
+          "label": "提比哩亚海边",
+          "clearKm": 5
+        },
+        "cast": [
+          "peter",
+          "thomas",
+          "nathanael",
+          "james_zebedee",
+          "beloved_disciple",
+          "two_disciples"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "约 21:3"
+          }
+        ]
+      },
+      {
+        "from": 4,
+        "to": 8,
+        "title": "天亮主嘱撒网船右边",
+        "event": "天将亮，耶稣站在岸上，门徒不知道是他；主叫他们把网撒在船的右边，鱼多得拉不上来；那门徒说是主，彼得束上外衣跳在海里，其余的在小船上把网鱼拉过来，离岸约二百肘。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "提比哩亚海边",
+        "placeRef": "约 21:1",
+        "approx": true,
+        "placeNote": "经文只说在提比哩亚海边（即加利利海），没写哪段湖岸；台口取迦百农西南的塔布加湖岸（四世纪起的传统指认），只作示意。",
+        "stage": {
+          "lat": 32.8778,
+          "lon": 35.55,
+          "label": "提比哩亚海边",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus",
+          "peter",
+          "thomas",
+          "nathanael",
+          "james_zebedee",
+          "beloved_disciple",
+          "two_disciples"
+        ],
+        "scene": [
+          {
+            "kind": "fish",
+            "ref": "约 21:6"
+          },
+          {
+            "kind": "boat",
+            "ref": "约 21:8"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 14,
+        "title": "岸上炭火鱼饼早饭",
+        "event": "上了岸见那里有炭火，上面有鱼又有饼；彼得把网拉到岸上，满了大鱼共一百五十三条，网却没有破；耶稣叫他们来吃早饭，拿饼和鱼给他们，这是复活后第三次向门徒显现。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "提比哩亚海边",
+        "placeRef": "约 21:1",
+        "approx": true,
+        "placeNote": "经文只说在提比哩亚海边（即加利利海），没写哪段湖岸；台口取迦百农西南的塔布加湖岸（四世纪起的传统指认），只作示意。",
+        "stage": {
+          "lat": 32.8778,
+          "lon": 35.55,
+          "label": "提比哩亚海边",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus",
+          "peter",
+          "thomas",
+          "nathanael",
+          "james_zebedee",
+          "beloved_disciple",
+          "two_disciples"
+        ],
+        "scene": [
+          {
+            "kind": "charcoal_fire",
+            "ref": "约 21:9"
+          },
+          {
+            "kind": "fish",
+            "count": 153,
+            "ref": "约 21:11"
+          },
+          {
+            "kind": "bread_fish",
+            "ref": "约 21:13"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 19,
+        "title": "三问彼得你爱我吗",
+        "event": "吃完早饭，耶稣三次问西门彼得你爱我吗，三次托付他喂养、牧养主的羊；又说他年老时要被人束上带到不愿意去的地方，指明他要怎样死荣耀神，并对他说你跟从我吧。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "提比哩亚海边",
+        "placeRef": "约 21:1",
+        "approx": true,
+        "placeNote": "经文只说在提比哩亚海边（即加利利海），没写哪段湖岸；台口取迦百农西南的塔布加湖岸（四世纪起的传统指认），只作示意。",
+        "stage": {
+          "lat": 32.8778,
+          "lon": 35.55,
+          "label": "提比哩亚海边",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus",
+          "peter"
+        ]
+      },
+      {
+        "from": 20,
+        "to": 23,
+        "title": "彼得问那门徒将来",
+        "event": "彼得转过来看见耶稣所爱的那门徒跟着，就问主这人将来如何；耶稣说我若要他等到我来的时候，与你何干，你跟从我吧；于是弟兄中间传说那门徒不死。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "提比哩亚海边",
+        "placeRef": "约 21:1",
+        "approx": true,
+        "placeNote": "经文只说在提比哩亚海边（即加利利海），没写哪段湖岸；台口取迦百农西南的塔布加湖岸（四世纪起的传统指认），只作示意。",
+        "stage": {
+          "lat": 32.8778,
+          "lon": 35.55,
+          "label": "提比哩亚海边",
+          "clearKm": 5
+        },
+        "cast": [
+          "jesus",
+          "peter",
+          "beloved_disciple"
+        ]
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "title": "门徒见证记载此事",
+        "event": "为这些事作见证并记载这事的就是这门徒，我们也知道他的见证是真的；耶稣所行的事还有许多，若一一写出，所写的书就是世界也容不下。",
+        "placeId": "gp_capernaum",
+        "placeLabel": "提比哩亚海边",
+        "placeRef": "约 21:1",
+        "approx": true,
+        "placeNote": "经文只说在提比哩亚海边（即加利利海），没写哪段湖岸；台口取迦百农西南的塔布加湖岸（四世纪起的传统指认），只作示意。",
+        "stage": {
+          "lat": 32.8778,
+          "lon": 35.55,
+          "label": "提比哩亚海边",
+          "clearKm": 5
+        },
+        "cast": [
+          "beloved_disciple"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "颂赞主使强暴高城变乱堆并作贫穷人避风保障；宣告在这山上主必设摆肥甘筵席、除灭帕子吞灭死亡擦去眼泪，并践踏骄傲的摩押。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 25:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 25:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 25:1",
+   "verses": "1-12",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "赞美主吞灭死亡并擦去各人眼泪",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

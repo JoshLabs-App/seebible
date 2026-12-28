@@ -1,0 +1,203 @@
+{
+  "book": "acts",
+  "chapter": 23,
+  "status": "reviewed",
+  "description": "大祭司亚拿尼亚命人打保罗嘴，保罗言因盼死人复活受审令法利赛撒都该两党大吵，千夫长抢回营楼；主当夜安慰他必往罗马见证。四十余犹太人起誓不杀保罗不吃不喝并谋中途刺杀；保罗外甥听闻埋伏进营楼报信，由百夫长领见千夫长秘密陈明并受嘱勿言。千夫长写信禀巡抚腓力斯，当夜派步兵二百、马兵七十、长枪手二百护保罗经安提帕底抵该撒利亚，腓力斯命看守在希律衙门里。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷公会 · 营楼至该撒利亚",
+    "ref": "徒 23:1,10,33"
+  },
+  "time": {
+    "zh": "天亮起誓至夜间九点押送",
+    "ref": "徒 23:12",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "caesarea",
+      "asset": "building.caesarea_harbor_theater",
+      "anchor": "center",
+      "at": [
+        2.1,
+        -2.1
+      ],
+      "action": "该撒利亚希律衙门",
+      "ref": "徒 23:33",
+      "verses": "23-35",
+      "registered": true
+    },
+    {
+      "id": "letter",
+      "asset": "prop.sealed_scroll",
+      "anchor": "center",
+      "at": [
+        1.1,
+        0.7
+      ],
+      "action": "千夫长吕西亚写给巡抚腓力斯的公文书信",
+      "ref": "徒 23:25",
+      "verses": "25-33",
+      "registered": true
+    },
+    {
+      "id": "horses",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.9
+      ],
+      "action": "连夜护送保罗往该撒利亚的罗马马兵坐骑（代表）",
+      "ref": "徒 23:23",
+      "verses": "23-32",
+      "registered": true,
+      "count": 2,
+      "spread": 0.7
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1,
+        -0.2
+      ],
+      "action": "在公会申辩后蒙千夫长连夜派重兵护送往该撒利亚",
+      "ref": "徒 23:1",
+      "verses": "1-35",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 23,
+          "at": [
+            1,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ananias_hp",
+      "asset": "person.ananias_high_priest.elder",
+      "anchor": "center",
+      "at": [
+        -2.1,
+        -0.4
+      ],
+      "action": "大祭司亚拿尼亚在公会吩咐打保罗的嘴",
+      "ref": "徒 23:2",
+      "verses": "1-10",
+      "registered": true,
+      "label": "大祭司"
+    },
+    {
+      "id": "sanhedrin",
+      "asset": "person.group_sanhedrin_elders",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.4
+      ],
+      "action": "法利赛人与撒都该人意见分歧大起争吵",
+      "ref": "徒 23:6",
+      "verses": "1-10",
+      "registered": true,
+      "label": "公会众人"
+    },
+    {
+      "id": "pauls_nephew",
+      "asset": "person.pauls_nephew.youth",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.5
+      ],
+      "action": "保罗的外甥进营楼密报四十余人埋伏之计",
+      "ref": "徒 23:16",
+      "verses": "16-22",
+      "registered": true,
+      "label": "保罗外甥"
+    },
+    {
+      "id": "lysias",
+      "asset": "person.claudius_lysias.commander",
+      "anchor": "center",
+      "at": [
+        0.3,
+        -0.4
+      ],
+      "action": "千夫长闻暗杀计谋即调派步兵马兵夜间护送",
+      "ref": "徒 23:10",
+      "verses": "10-30",
+      "registered": true,
+      "label": "千夫长"
+    },
+    {
+      "id": "soldiers",
+      "asset": "person.group_roman_soldiers_cohort",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -1
+      ],
+      "action": "夜间护送保罗的罗马步兵、马兵与长枪手（群像代表）",
+      "ref": "徒 23:23",
+      "verses": "23-33",
+      "registered": true,
+      "label": "罗马兵丁"
+    },
+    {
+      "id": "felix",
+      "asset": "person.felix.governor",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.2
+      ],
+      "action": "巡抚腓力斯看过书信命将保罗看守在希律衙门",
+      "ref": "徒 23:33",
+      "verses": "33-35",
+      "registered": true,
+      "label": "腓力斯"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "公会两党争吵千夫长抢回营楼",
+      "focus": [
+        "paul",
+        "ananias_hp",
+        "sanhedrin",
+        "lysias"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-22",
+      "title": "四十余人誓杀与外甥入营楼报信",
+      "focus": [
+        "paul",
+        "pauls_nephew",
+        "lysias"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "23-35",
+      "title": "夜间重兵护送保罗至该撒利亚",
+      "focus": [
+        "caesarea",
+        "letter",
+        "horses",
+        "paul",
+        "lysias",
+        "soldiers",
+        "felix"
+      ]
+    }
+  ]
+}

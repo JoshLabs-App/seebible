@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 140,
+  "status": "reviewed",
+  "description": "大卫恳求耶和华救他脱离图谋争战、舌头尖利如蛇毒的凶恶强暴人，他们暗设网罗、绳索与圈套谋害；大卫仰望在争战日子遮蔽自己头颅的主，深信神必为困苦穷乏人伸冤，义人必称赞主名。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 140:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 140:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 140:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "求救脱离口如蛇毒的强暴人",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

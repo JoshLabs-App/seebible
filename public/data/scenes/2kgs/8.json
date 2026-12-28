@@ -1,0 +1,470 @@
+{
+  "book": "2kgs",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "以利沙对所救活儿子的妇人说要往可住的地方去住，因耶和华命饥荒降在这地七年；妇人带全家往非利士地住了七年，回来为房屋田地哀告王，恰逢基哈西正告诉王以利沙使死人复活的事，王就吩咐太监把她的田地和出产都还给她。以利沙来到大马士革，亚兰王便哈达患病，差哈薛带四十个骆驼驮的礼物去问，以利沙说病必能好但必要死，又望着哈薛哭，说他必苦害以色列人并作亚兰王；次日哈薛拿被窝浸水蒙住王脸，王就死了，哈薛篡位。犹大王约兰娶亚哈的女儿，行恶；以东背叛，约兰夜里攻打撒益，犹大兵逃跑，他与列祖同睡葬在大卫城。其子亚哈谢登基一年，他母亲是亚他利雅，效法亚哈家，与约兰同往拉末与哈薛争战，约兰受伤回耶斯列医治，亚哈谢下去看望他。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "非利士地 · 撒玛利亚 · 大马士革 · 耶路撒冷 · 耶斯列",
+    "ref": "王下 8:1"
+  },
+  "time": {
+    "zh": "饥荒七年后及约兰五年至亚哈谢一年（分幕相隔数年）",
+    "ref": "王下 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "woman1",
+      "asset": "person.shunammite_woman.prime",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.2
+      ],
+      "action": "带全家往非利士地去住七年",
+      "ref": "王下 8:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "书念妇"
+    },
+    {
+      "id": "family",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "妇人带去的全家",
+      "ref": "王下 8:2",
+      "verses": "2",
+      "registered": true,
+      "label": "全家",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "house1",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "妇人为自己的房屋田地哀告",
+      "ref": "王下 8:3",
+      "verses": "3",
+      "registered": true
+    },
+    {
+      "id": "field1",
+      "asset": "prop.field_machpelah",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -0.9
+      ],
+      "action": "妇人的田地",
+      "ref": "王下 8:3",
+      "verses": "3",
+      "registered": true
+    },
+    {
+      "id": "king1",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.2
+      ],
+      "action": "王与基哈西谈话，为妇人派太监还她田地",
+      "ref": "王下 8:4",
+      "verses": "4-6",
+      "registered": true,
+      "label": "以王约兰"
+    },
+    {
+      "id": "gehazi",
+      "asset": "person.gehazi.prime",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.0
+      ],
+      "action": "告诉王以利沙使死人复活的事",
+      "ref": "王下 8:4",
+      "verses": "4-5",
+      "registered": true,
+      "label": "基哈西"
+    },
+    {
+      "id": "woman2",
+      "asset": "person.shunammite_woman.prime",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.4
+      ],
+      "action": "回来为房屋田地哀告王",
+      "ref": "王下 8:3",
+      "verses": "3-6",
+      "registered": true,
+      "label": "书念妇"
+    },
+    {
+      "id": "son",
+      "asset": "person.child.placeholder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.4
+      ],
+      "action": "以利沙所救活的儿子",
+      "ref": "王下 8:5",
+      "verses": "5-6",
+      "registered": true,
+      "label": "她儿子"
+    },
+    {
+      "id": "eunuch",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.3,
+        0.1
+      ],
+      "action": "王为她派的太监",
+      "ref": "王下 8:6",
+      "verses": "6",
+      "registered": true,
+      "label": "太监"
+    },
+    {
+      "id": "dam_palace",
+      "asset": "building.damascus_aram_palace",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.4
+      ],
+      "action": "大马士革亚兰王宫",
+      "ref": "王下 8:7",
+      "verses": "7-15",
+      "registered": true
+    },
+    {
+      "id": "benhadad",
+      "asset": "person.benhadad_aram",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.3
+      ],
+      "action": "亚兰王便哈达患病",
+      "ref": "王下 8:7",
+      "verses": "7-15",
+      "registered": true,
+      "label": "便哈达"
+    },
+    {
+      "id": "elisha",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.1
+      ],
+      "action": "来到大马士革，看着哈薛哭，说他必作亚兰王",
+      "ref": "王下 8:7",
+      "verses": "7-13",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "hazael1",
+      "asset": "person.hazael.king",
+      "anchor": "center",
+      "at": [
+        0.3,
+        0.3
+      ],
+      "action": "奉命带礼物去问病，站在神人面前",
+      "ref": "王下 8:8",
+      "verses": "8-13",
+      "registered": true,
+      "label": "哈薛"
+    },
+    {
+      "id": "camels",
+      "asset": "fauna.camel",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.4
+      ],
+      "action": "驮着大马士革各样美物的四十个骆驼（小群示意）",
+      "ref": "王下 8:9",
+      "verses": "9",
+      "registered": true,
+      "count": 8,
+      "spread": 0.9
+    },
+    {
+      "id": "hazael2",
+      "asset": "person.hazael.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -0.1
+      ],
+      "action": "回去见主人，次日用被窝蒙住王的脸",
+      "ref": "王下 8:14",
+      "verses": "14-15",
+      "registered": true,
+      "label": "哈薛",
+      "enterFrom": "hazael1"
+    },
+    {
+      "id": "blanket",
+      "asset": "prop.linen_wrapping",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.1
+      ],
+      "action": "浸在水中蒙住王脸的被窝",
+      "ref": "王下 8:15",
+      "verses": "15",
+      "registered": true
+    },
+    {
+      "id": "jeh_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -1.1
+      ],
+      "action": "葬在大卫城他列祖的坟地里",
+      "ref": "王下 8:24",
+      "verses": "24",
+      "registered": true
+    },
+    {
+      "id": "jehoram",
+      "asset": "person.jehoram_judah.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -0.2
+      ],
+      "action": "犹大王，娶亚哈的女儿，行恶；夜间率战车攻打以东人",
+      "ref": "王下 8:16",
+      "verses": "16-24",
+      "registered": true,
+      "label": "犹王约兰"
+    },
+    {
+      "id": "chariots",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "约兰率领往撒益去的战车",
+      "ref": "王下 8:21",
+      "verses": "21",
+      "registered": true,
+      "count": 3,
+      "spread": 0.8
+    },
+    {
+      "id": "edomites",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.9,
+        0.2
+      ],
+      "action": "背叛犹大、围困约兰的以东人（小群示意）",
+      "ref": "王下 8:20",
+      "verses": "20-22",
+      "registered": true,
+      "label": "以东人",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "judah_flee",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.5
+      ],
+      "action": "逃跑各回各家的犹大兵（小群示意）",
+      "ref": "王下 8:21",
+      "verses": "21",
+      "registered": true,
+      "label": "犹大兵",
+      "count": 8,
+      "spread": 0.9
+    },
+    {
+      "id": "palace2",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -1.5
+      ],
+      "action": "亚哈谢在耶路撒冷的王宫",
+      "ref": "王下 8:26",
+      "verses": "25-27",
+      "registered": true
+    },
+    {
+      "id": "ahaziah1",
+      "asset": "person.ahaziah_judah.king",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.0
+      ],
+      "action": "登基作王一年，效法亚哈家",
+      "ref": "王下 8:25",
+      "verses": "25-27",
+      "registered": true,
+      "label": "犹亚哈谢"
+    },
+    {
+      "id": "athaliah",
+      "asset": "person.athaliah.queen",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.0
+      ],
+      "action": "亚哈谢的母亲，暗利的孙女",
+      "ref": "王下 8:26",
+      "verses": "26",
+      "registered": true,
+      "label": "亚他利雅"
+    },
+    {
+      "id": "joram2",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.1
+      ],
+      "action": "在拉末被亚兰人打伤，回耶斯列医治",
+      "ref": "王下 8:28",
+      "verses": "28-29",
+      "registered": true,
+      "label": "以王约兰"
+    },
+    {
+      "id": "ahaziah2",
+      "asset": "person.ahaziah_judah.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.1
+      ],
+      "action": "下到耶斯列看望约兰",
+      "ref": "王下 8:29",
+      "verses": "29",
+      "registered": true,
+      "label": "犹亚哈谢",
+      "enterFrom": "ahaziah1"
+    },
+    {
+      "id": "jez_house",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "约兰在耶斯列医治所受的伤",
+      "ref": "王下 8:29",
+      "verses": "29",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-2",
+      "title": "妇人避饥荒往非利士地",
+      "focus": [
+        "woman1",
+        "family"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "3-6",
+      "title": "妇人哀告王归还房屋田地",
+      "focus": [
+        "house1",
+        "field1",
+        "king1",
+        "gehazi",
+        "woman2",
+        "son",
+        "eunuch"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "7-15",
+      "title": "以利沙在大马士革预言哈薛作王",
+      "focus": [
+        "dam_palace",
+        "benhadad",
+        "elisha",
+        "hazael1",
+        "camels",
+        "hazael2",
+        "blanket"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "16-24",
+      "title": "犹大王约兰行恶以东背叛",
+      "focus": [
+        "jeh_tomb",
+        "jehoram",
+        "chariots",
+        "edomites",
+        "judah_flee"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "25-27",
+      "title": "亚哈谢登基效法亚哈家",
+      "focus": [
+        "palace2",
+        "ahaziah1",
+        "athaliah"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "28-29",
+      "title": "约兰在拉末受伤回耶斯列",
+      "focus": [
+        "joram2",
+        "ahaziah2",
+        "jez_house"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 45,
+ "status": "reviewed",
+ "description": "指示拈阄分地时献长二万五千肘宽一万肘为圣供地归祭司利未人与王，严令王用公道天平法码不可欺压民业，并定正月一日洁净圣所及正月七月守节赎罪献祭条例。（新圣殿与新地异象章，按规则不将异象圣殿画为实物，呈现以西结持苇领受并记录异象的安静背景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 45:1"
+ },
+ "time": {
+  "zh": "被掳第二十五年年初",
+  "ref": "结 45:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 45:1",
+   "verses": "1-25",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 45:1",
+   "verses": "1-25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-25",
+   "title": "异象划圣供地定度衡与节期祭",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

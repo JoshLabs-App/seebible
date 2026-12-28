@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 144,
+  "status": "reviewed",
+  "description": "大卫称颂那教导他手争战的磐石、山寨与盾牌，惊叹人不过如一口气与快逝影儿竟蒙顾念；祈求主伸手救他脱离大水与外邦人谎言并害命之刀，立志用十弦瑟唱新歌；祝愿儿女如树栽与殿角石、仓盈满、羊孳生千万、牛驮满驮且街市无哭号。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 144:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 144:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 144:1",
+      "verses": "1-15",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 144:9",
+      "verses": "9-15",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "教导手争战并祈求和平丰盛",
+      "focus": [
+        "david",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

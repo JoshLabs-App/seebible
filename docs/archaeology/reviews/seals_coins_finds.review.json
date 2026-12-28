@@ -1,0 +1,14 @@
+{
+  "cityId": "seals_coins_finds",
+  "decisionRef": "D-558",
+  "reviewDate": "2026-12-23",
+  "reviewerRole": "收集工人自审（逐件核对，不是独立审稿人；待独立复审，见 HANDOFF）",
+  "verdict": "PASS",
+  "bundleSha256": "24a7e536b4b850b6b4bab9c483d29fae561ee10057dc09886be2d2191f235c70",
+  "perFileSha256": {
+    "src/data/archaeology/seals_coins_finds.dossier.json": "31781ed9464acf06967d9b020b7ea79e6d1ad52e99f7fd93cfe8945e3e3b2a90",
+    "docs/sources-frozen/seals_coins_finds/manifest.json": "3918dec9af33302d514029a1c02f60807d676f5aedf014c333306d0a5114ee79"
+  },
+  "summary": "来源页逐张核对：说明里的材质、年代、出处地、数字、馆藏号、署名授权对照 Commons 文件页、馆方或图书馆页面，错的已改，不确定的加「一般认为」",
+  "checklist": []
+}

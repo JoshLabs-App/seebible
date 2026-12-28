@@ -1,0 +1,98 @@
+{
+ "book": "exo",
+ "chapter": 37,
+ "status": "reviewed",
+ "description": "比撒列用皂荚木包精金制造约柜与二基路伯施恩座，又造陈设饼桌子、锤出精金七盏灯台、包精金烧香坛，并按做香之法配制圣膏油与净香料的馨香。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈营地",
+  "ref": "出 37:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 37:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "bezalel",
+   "asset": "person.bezalel.prime",
+   "at": [
+    0,
+    0.7
+   ],
+   "action": "精工制造约柜、陈设饼桌、精金灯台与香坛",
+   "ref": "出 37:1",
+   "label": "比撒列",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "at": [
+    -2.4,
+    -0.8
+   ],
+   "action": "皂荚木包精金约柜与施恩座",
+   "ref": "出 37:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-29",
+   "id": "showbread",
+   "asset": "prop.showbread",
+   "at": [
+    -0.8,
+    -1.1
+   ],
+   "action": "包精金的陈设饼桌子",
+   "ref": "出 37:10",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-29",
+   "id": "lampstand",
+   "asset": "prop.lampstand_gold",
+   "at": [
+    0.9,
+    -1.1
+   ],
+   "action": "精金锤出的七盏灯台",
+   "ref": "出 37:17",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-29",
+   "id": "incense_altar",
+   "asset": "prop.golden_incense_altar",
+   "at": [
+    2.4,
+    -0.8
+   ],
+   "action": "皂荚木包精金的烧香坛",
+   "ref": "出 37:25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-29",
+   "title": "制造约柜、桌子、灯台与香坛",
+   "focus": [
+    "bezalel",
+    "ark",
+    "showbread",
+    "lampstand",
+    "incense_altar"
+   ]
+  }
+ ]
+}

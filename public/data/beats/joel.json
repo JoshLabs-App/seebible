@@ -1,0 +1,226 @@
+{
+ "version": 1,
+ "bookId": "joel",
+ "people": {
+  "joel": {
+   "zh": "约珥",
+   "figureId": "joel"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "四重蝗灾吞吃全地果木枯干",
+    "event": "耶和华的话临到毗土珥的儿子约珥，唤老年人与国中居民听闻剪虫、蝗虫、蝻子、蚂蚱接连吞吃；谷酒油枯竭，果树枯干，殿中素祭奠祭断绝。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "珥 1:9",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "joel"
+    ],
+    "scene": [
+     {
+      "kind": "locust",
+      "ref": "珥 1:4"
+     },
+     {
+      "kind": "temple",
+      "ref": "珥 1:9"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 13,
+    "to": 20,
+    "title": "召祭司长老赴殿禁食哀求",
+    "event": "命祭司束麻布在祭坛前痛哭过夜，招聚长老与居民到耶和华殿分定禁食严肃会，宣告耶和华之日临近，田野草场火烧溪水干涸。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "珥 1:14",
+    "quiet": true,
+    "cast": [
+     "joel"
+    ],
+    "scene": [
+     {
+      "kind": "altar",
+      "ref": "珥 1:13"
+     },
+     {
+      "kind": "temple",
+      "ref": "珥 1:14"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "锡安吹角告警大军如蝗来袭",
+    "event": "命在锡安圣山吹角发颤，宣告耶和华黑暗幽冥的日子临近；蝗虫大军如马兵勇士蹿墙爬城不乱队伍，神在军旅前发声，日月星宿皆无光。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安圣山",
+    "placeRef": "珥 2:1",
+    "quiet": true,
+    "cast": [
+     "joel"
+    ],
+    "scene": [
+     {
+      "kind": "shofar",
+      "ref": "珥 2:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 12,
+    "to": 17,
+    "title": "劝撕裂心肠归主祭司坛前泣求",
+    "event": "神呼召百姓禁食哭泣、撕裂心肠归向有恩典怜悯的神；命在锡安吹角招聚老幼与新郎新妇，祭司在廊子和祭坛中间泣求顾惜产业。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "珥 2:17",
+    "quiet": true,
+    "cast": [
+     "joel"
+    ],
+    "scene": [
+     {
+      "kind": "shofar",
+      "ref": "珥 2:15"
+     },
+     {
+      "kind": "altar",
+      "ref": "珥 2:17"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 18,
+    "to": 27,
+    "title": "神怜恤赶散北军降秋雨春雨",
+    "event": "耶和华发怒前怜恤百姓，应允赶逐北方军队入东西海，赐秋雨春雨使禾场满麦、酒油盈溢，并补还蝗虫军队那些年所吞吃的。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "珥 2:18",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "joel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 28,
+    "to": 32,
+    "title": "应许浇灌圣灵求告主名必救",
+    "event": "预言日后神必将灵浇灌凡有血气的，儿女说预言、老人作异梦、少年见异象；在日月变色奇事显出前，凡在锡安耶路撒冷求告主名的必得救。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安耶路撒冷",
+    "placeRef": "珥 2:32",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "joel"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "聚万民下约沙法谷施行审判",
+    "event": "宣告使犹大耶路撒冷被掳归回时，必聚万民下约沙法谷（断定谷）审判其分地卖民之罪；神必从锡安吼叫作百姓保障，外邦不再经过圣城。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "珥 3:16",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "joel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "title": "泉源从殿流出犹大存到永远",
+    "event": "预言那日大山滴甜酒、小山流奶子，必有泉源从耶和华殿流出滋润什亭谷；埃及以东荒凉，犹大与耶路撒冷必存到万代。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "珥 3:18",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "joel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

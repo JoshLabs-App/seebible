@@ -1,0 +1,46 @@
+{
+  "book": "eccl",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "传道者教导到神的殿要谨慎脚步、近前听胜过愚昧人献祭，不可冒失许愿，又论贪爱银子永不知足。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "传 5:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "传 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "preacher",
+      "asset": "person.solomon_elder_ecclesiastes",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧言语",
+      "ref": "传 5:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "传道者"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "到神殿慎言并论贪财不如足",
+      "focus": [
+        "preacher"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "book": "exo",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "耶和华向摩西重申以大能膀臂救赎以色列人归己为民之约，以色列人因苦工愁烦不听摩西；随后记流便、西缅与利未家谱，指明神所差遣往见法老的正是亚伦和摩西。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及地",
+  "ref": "出 6:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 6:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-30",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.7,
+    0.4
+   ],
+   "action": "领受神重申的拯救之约并向以色列人转告",
+   "ref": "出 6:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-30",
+   "id": "aaron",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    0.8,
+    0.4
+   ],
+   "action": "同摩西蒙神吩咐往埃及王法老那里去",
+   "ref": "出 6:13",
+   "label": "亚伦",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-30",
+   "title": "重申拯救之约",
+   "focus": [
+    "moses",
+    "aaron"
+   ]
+  }
+ ]
+}

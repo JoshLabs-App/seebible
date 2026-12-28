@@ -1,0 +1,69 @@
+{
+  "cityId": "capernaum",
+  "sourceName": "OpenBible.info Bible Geocoding (CC-BY) & Franciscan Capernaum Excavations",
+  "sourceUrl": "https://www.openbible.info/geo/",
+  "frozenDate": "2026-12-09",
+  "notes": "所有坐标为 2026-12-09 核验后的 OpenBible.info 与加利利海考古测绘记录；迦百农全城坐落于低于地中海海平面约 212 米的约旦裂谷火山玄武岩北岸。",
+  "locations": [
+    {
+      "id": "capernaum_village_core",
+      "nameZh": "迦百农古村核心区",
+      "nameEn": "Capernaum (Tell Hum)",
+      "lat": 32.880300,
+      "lon": 35.575300,
+      "elevationM": -212,
+      "certainty": "考古确凿",
+      "note": "加利利海西北岸 Tell Hum 遗址，海拔约 -212m，主城区由本地黑色火山玄武岩砌筑"
+    },
+    {
+      "id": "capernaum_synagogue_site",
+      "nameZh": "迦百农会堂双地层遗址（1世纪玄武岩底层 + 4世纪白石灰岩上层）",
+      "nameEn": "Capernaum Synagogue Site",
+      "lat": 32.881100,
+      "lon": 35.575300,
+      "elevationM": -209,
+      "certainty": "考古确凿",
+      "note": "下层为 1 世纪黑玄武岩铺面与墙基（约 22m×16.5m），上层叠压 4–5 世纪白石灰岩大礼堂（约 24.2m×18.5m）"
+    },
+    {
+      "id": "house_of_peter_insula",
+      "nameZh": "彼得之家与圣宅区 / 五世纪八角堂",
+      "nameEn": "House of Peter (Insula I / Insula Sacra)",
+      "lat": 32.880300,
+      "lon": 35.575400,
+      "elevationM": -210,
+      "certainty": "主流拟定",
+      "note": "会堂以南约 30 米，一间内部约 5.8m×6.45m 的一世纪房间经抹灰改作早期聚会所，五世纪上盖八角教堂（地层与八角堂考古确凿，归属彼得之家主流拟定）"
+    },
+    {
+      "id": "galilee_boat_ginosar",
+      "nameZh": "加利利海一世纪古渔船出土地（基诺萨尔）",
+      "nameEn": "Ancient Galilee Boat Discovery Site (Ginosar)",
+      "lat": 32.845300,
+      "lon": 35.525600,
+      "elevationM": -212,
+      "certainty": "考古确凿",
+      "note": "1986 年大旱出土于迦百农西南湖滨基诺萨尔泥滩，1 世纪木质渔船实物标尺"
+    },
+    {
+      "id": "via_maris_capernaum",
+      "nameZh": "沿海大道北岸干线（Via Maris 迦百农段）",
+      "nameEn": "Via Maris near Capernaum",
+      "lat": 32.883500,
+      "lon": 35.573000,
+      "elevationM": -195,
+      "certainty": "主流拟定",
+      "note": "连接加利利与大马士革的商路干线，迦百农紧邻安提帕与腓力辖区边境，合理对应税关设置背景"
+    },
+    {
+      "id": "heptapegon_spring_area",
+      "nameZh": "塔布加七泉与革尼撒勒平原北缘",
+      "nameEn": "Heptapegon / Tabgha Springs (Candidate for Spring of Capharnaum)",
+      "lat": 32.873200,
+      "lon": 35.549800,
+      "elevationM": -210,
+      "certainty": "两说并陈",
+      "note": "约瑟夫斯《犹太战史》3.10.8 记「迦百农泉」浇灌革尼撒勒平原；学界多指距村西南约 2.5km 之塔布加涌泉，亦有指村旁昔日淡水涌泉者"
+    }
+  ]
+}

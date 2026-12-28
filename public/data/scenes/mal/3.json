@@ -1,0 +1,72 @@
+{
+ "book": "mal",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "玛拉基预言立约的使者必忽然进入他的殿炼净利未人；责备百姓夺取当纳的十分之一，呼召全然送入圣殿仓库；又记敬畏耶和华的人彼此谈论，神在面前立记念册。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "玛 3:10"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "玛 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "malachi",
+   "asset": "person.malachi.prime",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.3
+   ],
+   "action": "先知玛拉基宣告立约使者临到与纳十一奉献",
+   "ref": "玛 3:1",
+   "verses": "1-18",
+   "registered": true,
+   "label": "玛拉基"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "记录敬畏耶和华之人的记念册",
+   "ref": "玛 3:16",
+   "verses": "13-18",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "预言立约使者进殿炼利未人",
+   "focus": [
+    "malachi"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-12",
+   "title": "呼召将十分之一送入仓库",
+   "focus": [
+    "malachi"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-18",
+   "title": "敬畏主者彼此谈论神立记念册",
+   "focus": [
+    "malachi",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+  "book": "acts",
+  "chapter": 21,
+  "status": "reviewed",
+  "description": "一行开船经哥士、罗底、帕大喇换船赴叙利亚，在推罗住七日，门徒全家送至岸边跪祷作别，随后行尽水路抵多利买同住一日。众人抵该撒利亚住传福音的腓利家；先知亚迦布拿保罗腰带捆己手脚预言他在圣城被捆，保罗毅然明言为主名死也甘愿。众人收拾行李同住老门徒拿孙家，次日见雅各与众长老述说外邦事工，遂从其劝带四位有愿在身者同入圣殿行洁净之礼。七日将完亚西亚犹太人诬保罗带外邦人污殿，合城暴动拉他出殿欲杀；千夫长带兵两条铁链锁拿进营楼，准他在台阶向百姓发言。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "推罗岸边 · 该撒利亚与耶路撒冷圣殿",
+    "ref": "徒 21:3,8,27"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 21:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "tyre_harbor",
+      "asset": "building.tyre_harbor",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -2.1
+      ],
+      "action": "推罗海港与城外岸边跪祷送别",
+      "ref": "徒 21:3",
+      "verses": "1-7",
+      "registered": true
+    },
+    {
+      "id": "ship",
+      "asset": "prop.roman_grain_ship",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        1.5
+      ],
+      "action": "往腓尼基与推罗去的商船（船贴岸）",
+      "ref": "徒 21:2",
+      "verses": "1-7",
+      "registered": true,
+      "scale": 1.5
+    },
+    {
+      "id": "temple",
+      "asset": "building.temple_herod_hd",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -2.2
+      ],
+      "action": "耶路撒冷希律圣殿与营楼台阶",
+      "ref": "徒 21:27",
+      "verses": "26-40",
+      "registered": true
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        1.7,
+        0.7
+      ],
+      "action": "千夫长吩咐用两条铁链捆锁保罗",
+      "ref": "徒 21:33",
+      "verses": "33-40",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        -0.2
+      ],
+      "action": "经推罗、该撒利亚上耶路撒冷，在殿中被捕于营楼台阶向百姓摆手",
+      "ref": "徒 21:4",
+      "verses": "1-40",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 15,
+          "at": [
+            0.8,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke",
+      "asset": "person.luke.adult",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -0.3
+      ],
+      "action": "路加同行至耶路撒冷见雅各与众长老",
+      "ref": "徒 21:1",
+      "verses": "1-26",
+      "registered": true,
+      "label": "路加",
+      "walk": [
+        {
+          "from": 15,
+          "at": [
+            -0.2,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philip",
+      "asset": "person.philip_evangelist.adult",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "传福音的腓利在该撒利亚家中接待保罗一行",
+      "ref": "徒 21:8",
+      "verses": "8-14",
+      "registered": true,
+      "label": "腓利"
+    },
+    {
+      "id": "agabus",
+      "asset": "person.agabus.prophet",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.3
+      ],
+      "action": "先知亚迦布用保罗腰带捆自己手脚预言被捆",
+      "ref": "徒 21:10",
+      "verses": "10-14",
+      "registered": true,
+      "label": "亚迦布"
+    },
+    {
+      "id": "mnason",
+      "asset": "person.mnason.elder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.8
+      ],
+      "action": "久为门徒的居比路人拿孙接待住宿",
+      "ref": "徒 21:16",
+      "verses": "15-17",
+      "registered": true,
+      "label": "拿孙"
+    },
+    {
+      "id": "james",
+      "asset": "person.james_brother.elder",
+      "anchor": "center",
+      "at": [
+        0.3,
+        -0.8
+      ],
+      "action": "主的兄弟雅各与众长老在耶路撒冷听取外邦宣教见证",
+      "ref": "徒 21:18",
+      "verses": "18-26",
+      "registered": true,
+      "label": "雅各"
+    },
+    {
+      "id": "lysias",
+      "asset": "person.claudius_lysias.commander",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.2
+      ],
+      "action": "千夫长带兵丁跑来救出保罗并准他在台阶上说话",
+      "ref": "徒 21:31",
+      "verses": "31-40",
+      "registered": true,
+      "label": "千夫长"
+    },
+    {
+      "id": "soldiers",
+      "asset": "person.group_roman_soldiers_cohort",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.3
+      ],
+      "action": "千夫长手下的罗马兵丁与百夫长",
+      "ref": "徒 21:32",
+      "verses": "32-40",
+      "registered": true,
+      "label": "罗马兵丁"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "乘船经帕大喇推罗多利买南下",
+      "focus": [
+        "tyre_harbor",
+        "ship",
+        "paul",
+        "luke"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-14",
+      "title": "该撒利亚腓利家亚迦布捆带预言",
+      "focus": [
+        "paul",
+        "luke",
+        "philip",
+        "agabus"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "15-26",
+      "title": "上耶路撒冷见雅各并入殿行洁净",
+      "focus": [
+        "temple",
+        "paul",
+        "luke",
+        "mnason",
+        "james"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "27-40",
+      "title": "圣殿骚乱千夫长锁拿准台阶发言",
+      "focus": [
+        "temple",
+        "chains",
+        "paul",
+        "lysias",
+        "soldiers"
+      ]
+    }
+  ]
+}

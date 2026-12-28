@@ -1,0 +1,288 @@
+{
+  "book": "ruth",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "士师秉政时伯利恒遭遇饥荒，以利米勒携妻拿俄米和二子玛伦、基连往摩押地寄居；二子娶摩押女子俄珥巴、路得约十年，父子三人先后离世。拿俄米听见耶和华眷顾百姓赐粮，便与二儿妇起身返犹大；摩押归途上俄珥巴亲嘴而别，路得定意死生相随。二人同行回到伯利恒，正是动手割大麦的时候，合城惊讶。",
+  "place": {
+    "id": "gp_bethlehem",
+    "zh": "伯利恒 · 摩押归途",
+    "ref": "得 1:1, 19"
+  },
+  "time": {
+    "zh": "动手割大麦的时候（未明示时刻）",
+    "ref": "得 1:22",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "elimelech",
+      "asset": "person.elimelech.prime",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -0.6
+      ],
+      "action": "携妻拿俄米和二子往摩押地寄居后离世",
+      "ref": "得 1:2",
+      "verses": "1-3",
+      "registered": true,
+      "label": "以利米勒"
+    },
+    {
+      "id": "naomi_moab",
+      "asset": "person.naomi.elder",
+      "anchor": "center",
+      "at": [
+        -1.3,
+        -0.4
+      ],
+      "action": "随夫携二子寄居摩押，后成寡妇",
+      "ref": "得 1:2",
+      "verses": "1-5",
+      "registered": true,
+      "label": "拿俄米"
+    },
+    {
+      "id": "mahlon",
+      "asset": "person.mahlon.young",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -0.8
+      ],
+      "action": "在摩押娶妻后与兄弟同逝",
+      "ref": "得 1:2",
+      "verses": "1-5",
+      "registered": true,
+      "label": "玛伦"
+    },
+    {
+      "id": "kilion",
+      "asset": "person.kilion.young",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -0.8
+      ],
+      "action": "在摩押娶妻后与兄长同逝",
+      "ref": "得 1:2",
+      "verses": "1-5",
+      "registered": true,
+      "label": "基连"
+    },
+    {
+      "id": "orpah_moab",
+      "asset": "person.orpah.young",
+      "anchor": "center",
+      "at": [
+        1.7,
+        -0.3
+      ],
+      "action": "摩押女子嫁入以利米勒家约十年",
+      "ref": "得 1:4",
+      "verses": "4-5",
+      "registered": true,
+      "label": "俄珥巴"
+    },
+    {
+      "id": "ruth_moab",
+      "asset": "person.ruth_prime_bethlehem_mother",
+      "anchor": "center",
+      "at": [
+        2.6,
+        -0.3
+      ],
+      "action": "摩押女子嫁入以利米勒家约十年",
+      "ref": "得 1:4",
+      "verses": "4-5",
+      "registered": true,
+      "label": "路得"
+    },
+    {
+      "id": "naomi_road",
+      "asset": "person.naomi.elder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.2
+      ],
+      "action": "起行离开所住地方回犹大地，劝二儿妇回娘家",
+      "ref": "得 1:7",
+      "verses": "6-18",
+      "registered": true,
+      "label": "拿俄米",
+      "enterFrom": "naomi_moab",
+      "walk": [
+        {
+          "from": 7,
+          "at": [
+            -0.4,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orpah_road",
+      "asset": "person.orpah.young",
+      "anchor": "center",
+      "at": [
+        -1.9,
+        0.3
+      ],
+      "action": "放声哭泣，与婆婆亲嘴而别回本国去",
+      "ref": "得 1:14",
+      "verses": "6-14",
+      "registered": true,
+      "label": "俄珥巴",
+      "enterFrom": "orpah_moab",
+      "walk": [
+        {
+          "from": 14,
+          "at": [
+            -3.3,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruth_road",
+      "asset": "person.ruth_prime_bethlehem_mother",
+      "anchor": "center",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "action": "舍不得婆婆，誓言「你的国就是我的国，你的神就是我的神」",
+      "ref": "得 1:16",
+      "verses": "6-18",
+      "registered": true,
+      "label": "路得",
+      "enterFrom": "ruth_moab",
+      "walk": [
+        {
+          "from": 16,
+          "at": [
+            0.3,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naomi",
+      "asset": "person.naomi.elder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.3
+      ],
+      "action": "与路得同行来到伯利恒，对合城说当叫她玛拉",
+      "ref": "得 1:19",
+      "verses": "19-22",
+      "registered": true,
+      "label": "拿俄米",
+      "enterFrom": "naomi_road"
+    },
+    {
+      "id": "ruth",
+      "asset": "person.ruth_prime_bethlehem_mother",
+      "anchor": "center",
+      "at": [
+        0.3,
+        -0.2
+      ],
+      "action": "随拿俄米从摩押地回来到伯利恒",
+      "ref": "得 1:22",
+      "verses": "19-22",
+      "registered": true,
+      "label": "路得",
+      "enterFrom": "ruth_road"
+    },
+    {
+      "id": "bethlehem_women",
+      "asset": "person.abram_wife",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.5
+      ],
+      "action": "合城惊讶相问：这是拿俄米么",
+      "ref": "得 1:19",
+      "verses": "19-21",
+      "registered": true,
+      "label": "伯利恒妇"
+    },
+    {
+      "id": "bethlehem_city",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -2
+      ],
+      "action": "伯利恒城邑，合城人惊讶二人归来",
+      "ref": "得 1:19",
+      "verses": "19-22",
+      "registered": true
+    },
+    {
+      "id": "barley_field",
+      "asset": "prop.field_machpelah",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        -1.6
+      ],
+      "action": "正是动手割大麦的时候",
+      "ref": "得 1:22",
+      "verses": "22",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "饥荒迁摩押 · 以利米勒与二子离世",
+      "focus": [
+        "elimelech",
+        "naomi_moab",
+        "mahlon",
+        "kilion",
+        "orpah_moab",
+        "ruth_moab"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-18",
+      "title": "摩押归途 · 俄珥巴辞别与路得矢志相随",
+      "focus": [
+        "naomi_road",
+        "orpah_road",
+        "ruth_road"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "19-22",
+      "title": "割大麦时回到伯利恒 · 合城惊讶",
+      "focus": [
+        "naomi",
+        "ruth",
+        "bethlehem_women",
+        "bethlehem_city",
+        "barley_field"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "按约 21 样板重写：全元素补齐 verses/at/label/registered，复用 catalog-ref 有效资产（路得用专属立牌，拿俄米/俄珥巴/以利米勒/玛伦/基连/伯利恒妇女各自用互不重叠的通用立牌）。",
+      "按得 1:6-19 走位加入 enterFrom 与 walk（起行归途、俄珥巴亲嘴而别、路得同行进伯利恒）。"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+ "book": "jer",
+ "chapter": 43,
+ "status": "reviewed",
+ "description": "亚撒利雅、约哈难和傲慢人指斥耶利米说谎，违命强挟耶利米、巴录及所有余民进入埃及来到答比匿；耶和华命耶利米在答比匿法老宫门砖砌之处，当犹大人眼前藏几块大石，预言巴比伦王尼布甲尼撒必在此支搭宝座与华盖。",
+ "place": {
+  "id": "ke_lachish",
+  "zh": "埃及答比匿法老宫门",
+  "ref": "耶 43:7"
+ },
+ "time": {
+  "zh": "进入埃及答比匿后",
+  "ref": "耶 43:7",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "pharaoh_gate",
+   "asset": "building.palace.gerarian",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "埃及答比匿法老宫门砖砌处",
+   "ref": "耶 43:9",
+   "verses": "8-13",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "被强挟下答比匿，在法老宫门砖砌处藏大石作兆",
+   "ref": "耶 43:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "耶利米",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      0.0,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baruch",
+   "asset": "person.baruch.scribe",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.4
+   ],
+   "action": "与耶利米一同被强挟进入埃及的巴录",
+   "ref": "耶 43:3",
+   "verses": "1-7",
+   "registered": true,
+   "label": "巴录"
+  },
+  {
+   "id": "johanan",
+   "asset": "person.johanan.commander",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "不听神命率众强挟先知下埃及的约哈难",
+   "ref": "耶 43:4",
+   "verses": "1-7",
+   "registered": true,
+   "label": "约哈难"
+  },
+  {
+   "id": "azariah",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.4
+   ],
+   "action": "斥先知说谎的亚撒利雅",
+   "ref": "耶 43:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "亚撒利雅"
+  },
+  {
+   "id": "stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.4
+   ],
+   "action": "藏在法老宫门砖砌处灰泥中的几块大石",
+   "ref": "耶 43:9",
+   "verses": "8-13",
+   "registered": true
+  },
+  {
+   "id": "judeans",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.9
+   ],
+   "action": "在答比匿目睹藏石预兆的犹大人",
+   "ref": "耶 43:9",
+   "verses": "8-13",
+   "registered": true,
+   "label": "犹大人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "约哈难等强挟先知众人下答比匿",
+   "focus": [
+    "jeremiah",
+    "baruch",
+    "johanan",
+    "azariah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-13",
+   "title": "答比匿宫门藏石预言尼布甲尼撒",
+   "focus": [
+    "pharaoh_gate",
+    "jeremiah",
+    "stones",
+    "judeans"
+   ]
+  }
+ ]
+}

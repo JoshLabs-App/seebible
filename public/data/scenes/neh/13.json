@@ -1,0 +1,373 @@
+{
+ "book": "neh",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "念摩西律法书后以色列民与闲杂人绝交；尼希米向亚达薛西王告假重返耶路撒冷，见祭司以利亚实将殿库大屋予多比雅，遂怒抛家具洁净屋子，招回利未人恢复十一奉献；又见人安息日榨酒、驴驮货物及推罗人卖鱼，乃于安息日前黄昏关锁城门驱逐宿夜商人；并责打娶外邦女子者，逐出大祭司孙子即参巴拉女婿。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷神殿院内与城门",
+  "ref": "尼 13:7"
+ },
+ "time": {
+  "zh": "安息日前一日城门有黑影时",
+  "ref": "尼 13:19",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -2.4
+   ],
+   "action": "尼希米洁净库房并重聚利未人供职的神的殿",
+   "ref": "尼 13:4",
+   "verses": "1-31",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "law_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.3
+   ],
+   "action": "当日念给百姓听的摩西律法书",
+   "ref": "尼 13:1",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "assembly_1",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "action": "听见摩西律法书即与一切闲杂人绝交的以色列民",
+   "ref": "尼 13:3",
+   "verses": "1-3",
+   "registered": true,
+   "label": "以色列民"
+  },
+  {
+   "id": "chamber",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.7
+   ],
+   "action": "以利亚实予多比雅后被尼希米抛空洁净的殿库大屋",
+   "ref": "尼 13:5",
+   "verses": "4-14",
+   "registered": true
+  },
+  {
+   "id": "frankincense",
+   "asset": "flora.frankincense",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.5
+   ],
+   "action": "洁净屋子后重新搬进的乳香",
+   "ref": "尼 13:9",
+   "verses": "5-14",
+   "registered": true
+  },
+  {
+   "id": "grain_store",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.4
+   ],
+   "action": "众人重新送入库房的五谷十分之一与素祭",
+   "ref": "尼 13:12",
+   "verses": "5-14",
+   "registered": true
+  },
+  {
+   "id": "wine_oil",
+   "asset": "prop.skin_bottle",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.5
+   ],
+   "action": "送入库房的新酒和油",
+   "ref": "尼 13:12",
+   "verses": "5-14",
+   "registered": true
+  },
+  {
+   "id": "eliashib",
+   "asset": "person.eliashib.priest",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "在神殿院内为多比雅预备大屋子的祭司以利亚实",
+   "ref": "尼 13:4",
+   "verses": "4-14",
+   "registered": true,
+   "label": "以利亚实"
+  },
+  {
+   "id": "nehemiah",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "重返洁净殿库、关锁城门守安息日并责打杂婚者",
+   "ref": "尼 13:7",
+   "verses": "6-31",
+   "registered": true,
+   "label": "尼希米",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "from": 23,
+     "at": [
+      -0.8,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "levites_singers",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.6
+   ],
+   "action": "被尼希米招聚回来照旧供职的利未人与歌唱者",
+   "ref": "尼 13:10",
+   "verses": "10-14",
+   "registered": true,
+   "label": "利未诗班"
+  },
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -1.9
+   ],
+   "action": "安息日前有黑影时关锁并派仆与利未人把守的城门",
+   "ref": "尼 13:19",
+   "verses": "15-22",
+   "registered": true
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.1
+   ],
+   "action": "安息日驮着禾捆、酒、葡萄、无花果进城的驴",
+   "ref": "尼 13:15",
+   "verses": "15-21",
+   "registered": true
+  },
+  {
+   "id": "winepress",
+   "asset": "prop.winepress_vat",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -0.5
+   ],
+   "action": "犹大有人在安息日踹酒榨",
+   "ref": "尼 13:15",
+   "verses": "15-18",
+   "registered": true
+  },
+  {
+   "id": "grapes",
+   "asset": "flora.grape_cluster",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.2
+   ],
+   "action": "安息日运入城中的葡萄",
+   "ref": "尼 13:15",
+   "verses": "15-18",
+   "registered": true
+  },
+  {
+   "id": "merchandise",
+   "asset": "prop.caravan_packs",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.9
+   ],
+   "action": "推罗人运进耶路撒冷售卖的鱼和各样货物",
+   "ref": "尼 13:16",
+   "verses": "16-21",
+   "registered": true
+  },
+  {
+   "id": "nobles",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    0.7
+   ],
+   "action": "因安息日买卖而遭尼希米斥责的犹大贵胄",
+   "ref": "尼 13:17",
+   "verses": "17-18",
+   "registered": true,
+   "label": "犹大贵胄"
+  },
+  {
+   "id": "tyrian_merchants",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    3.1,
+    0.8
+   ],
+   "action": "在安息日卖鱼货并被警戒不得在城外宿夜的推罗商人",
+   "ref": "尼 13:16",
+   "verses": "16-21",
+   "registered": true,
+   "label": "推罗商人"
+  },
+  {
+   "id": "gate_guards",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.3
+   ],
+   "action": "关锁城门并在安息日把守的仆人与利未人",
+   "ref": "尼 13:19",
+   "verses": "19-22",
+   "registered": true,
+   "label": "守门仆人"
+  },
+  {
+   "id": "intermarried",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.7
+   ],
+   "action": "娶外邦女子遭尼希米斥责并指神起誓离绝的犹大人",
+   "ref": "尼 13:23",
+   "verses": "23-27",
+   "registered": true,
+   "label": "娶外邦者"
+  },
+  {
+   "id": "priest_grandson",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.4
+   ],
+   "action": "身为参巴拉女婿而被赶出去的大祭司以利亚实孙子",
+   "ref": "尼 13:28",
+   "verses": "28-29",
+   "registered": true,
+   "label": "参巴拉婿"
+  },
+  {
+   "id": "priests_cleansed",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.5
+   ],
+   "action": "洁净后重新派定班次各尽其职的祭司与利未人",
+   "ref": "尼 13:30",
+   "verses": "30-31",
+   "registered": true,
+   "label": "祭司利未"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "诵读律法与一切闲杂人绝交",
+   "focus": [
+    "temple",
+    "law_scroll",
+    "assembly_1"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-14",
+   "title": "清理殿院多比雅屋并恢复供职",
+   "focus": [
+    "temple",
+    "chamber",
+    "frankincense",
+    "grain_store",
+    "wine_oil",
+    "eliashib",
+    "nehemiah",
+    "levites_singers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-22",
+   "title": "斥安息日买卖并闭城门守圣日",
+   "focus": [
+    "city_gate",
+    "nehemiah",
+    "nobles",
+    "tyrian_merchants",
+    "gate_guards",
+    "donkeys",
+    "winepress",
+    "grapes",
+    "merchandise"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "23-31",
+   "title": "责打杂婚者逐参巴拉女婿定柴献",
+   "focus": [
+    "temple",
+    "nehemiah",
+    "intermarried",
+    "priest_grandson",
+    "priests_cleansed"
+   ]
+  }
+ ]
+}

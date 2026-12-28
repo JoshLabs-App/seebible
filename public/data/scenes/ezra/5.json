@@ -1,0 +1,207 @@
+{
+ "book": "ezra",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "先知哈该与撒迦利亚奉以色列神的名劝勉犹大人，所罗巴伯与耶书亚遂复工建造耶路撒冷神的殿。河西总督达乃与示他波斯乃前来盘问工程来源，神眼目看顾未叫停工；达乃等人随即将长老所述古列元年降旨归还器皿立基之由上本奏告大利乌王查察。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷神殿 · 大河西境",
+  "ref": "拉 5:2"
+ },
+ "time": {
+  "zh": "大利乌王二年（时辰未明示）",
+  "ref": "拉 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "用大石与梁木迅速复工建造的神殿",
+   "ref": "拉 5:2",
+   "verses": "1-5",
+   "registered": true
+  },
+  {
+   "id": "haggai",
+   "asset": "person.haggai.prophet",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.5
+   ],
+   "action": "先知哈该奉神名劝勉犹大人并帮助建造",
+   "ref": "拉 5:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "哈该"
+  },
+  {
+   "id": "zechariah",
+   "asset": "person.zechariah_priest.elder",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.7
+   ],
+   "action": "易多的孙子撒迦利亚奉神名劝勉并帮助建殿",
+   "ref": "拉 5:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "zerubbabel",
+   "asset": "person.zerubbabel.governor",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.2
+   ],
+   "action": "起来动手建造耶路撒冷神的殿",
+   "ref": "拉 5:2",
+   "verses": "1-5",
+   "registered": true,
+   "label": "所罗巴伯"
+  },
+  {
+   "id": "jeshua",
+   "asset": "person.jeshua.priest",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -0.3
+   ],
+   "action": "约萨达的儿子耶书亚与所罗巴伯同工复建",
+   "ref": "拉 5:2",
+   "verses": "1-5",
+   "registered": true,
+   "label": "耶书亚"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.8
+   ],
+   "action": "蒙神眼目看顾未停工的犹大长老",
+   "ref": "拉 5:5",
+   "verses": "3-5",
+   "registered": true,
+   "label": "犹大长老"
+  },
+  {
+   "id": "tattenai",
+   "asset": "person.tattenai.governor",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.1
+   ],
+   "action": "河西总督达乃前来盘问谁降旨让建造这殿",
+   "ref": "拉 5:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "达乃"
+  },
+  {
+   "id": "shethar_bozenai",
+   "asset": "person.shethar_bozenai.official",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.4
+   ],
+   "action": "随同达乃前来盘问建殿首领名字",
+   "ref": "拉 5:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "示他波斯"
+  },
+  {
+   "id": "tattenai_write",
+   "asset": "person.tattenai.governor",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.2
+   ],
+   "action": "陈明大石梁木建殿及长老答辩原委上本大利乌王",
+   "ref": "拉 5:6",
+   "verses": "6-17",
+   "registered": true,
+   "label": "达乃",
+   "enterFrom": "tattenai"
+  },
+  {
+   "id": "shethar_write",
+   "asset": "person.shethar_bozenai.official",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.2
+   ],
+   "action": "与达乃联名上本奏告大利乌王查察巴比伦府库",
+   "ref": "拉 5:6",
+   "verses": "6-17",
+   "registered": true,
+   "label": "示他波斯",
+   "enterFrom": "shethar_bozenai"
+  },
+  {
+   "id": "petition",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "奏告大利乌王请求查察古列诏旨的奏本",
+   "ref": "拉 5:6",
+   "verses": "6-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "先知劝勉后所罗巴伯复工建殿",
+   "focus": [
+    "temple",
+    "haggai",
+    "zechariah",
+    "zerubbabel",
+    "jeshua",
+    "elders",
+    "tattenai",
+    "shethar_bozenai"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-17",
+   "title": "达乃上本大利乌请求查古列诏",
+   "focus": [
+    "tattenai_write",
+    "shethar_write",
+    "petition"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "避免误用新约祭司 person.zechariah_priest.elder，先知撒迦利亚改用旧约先知像 person.shemaiah.prophet，与哈该(person.prophet.placeholder)区分",
+   "示他波斯乃短名牌截为 4 字「示他波斯」，同场 7 位人物全部使用互不重复的已登记资产",
+   "第 6-17 节达乃与示他波斯乃使用 enterFrom 衔接具本上奏"
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "book": "num",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "摩西立完并膏抹帐幕与祭坛，以色列十二支派族长先献六辆篷车十二只牛给利未人抬帐幕，再分十二日依次献银盘银碗金盂与祭牲行献坛礼；摩西进会幕时听见施恩座二基路伯中间有声音与他说话。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野会幕",
+  "ref": "民 7:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-89",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.4
+   ],
+   "action": "摩西立完并膏抹成圣的帐幕",
+   "ref": "民 7:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-89",
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "at": [
+    -2.5,
+    -0.6
+   ],
+   "action": "受膏后十二族长行献坛礼的坛",
+   "ref": "民 7:10",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "89-89",
+   "id": "ark_covenant",
+   "asset": "prop.ark_covenant",
+   "at": [
+    2.4,
+    -1.1
+   ],
+   "action": "法柜施恩座，摩西进会幕听见发声",
+   "ref": "民 7:89",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-9",
+   "id": "wagons",
+   "asset": "prop.wagon_egyptian",
+   "at": [
+    -3.4,
+    0.9
+   ],
+   "count": 2,
+   "spread": 0.7,
+   "action": "众族长献上的篷车（经文共六辆）",
+   "ref": "民 7:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-9",
+   "id": "oxen",
+   "asset": "fauna.calf",
+   "at": [
+    -2.2,
+    1.3
+   ],
+   "count": 2,
+   "spread": 0.65,
+   "action": "拉篷车的牛（经文共十二只）",
+   "ref": "民 7:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-89",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.4,
+    0.3
+   ],
+   "action": "收下篷车交给利未人，后进会幕听神说话",
+   "ref": "民 7:6",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 89,
+     "at": [
+      0.6,
+      -1.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-88",
+   "id": "tribal_chiefs",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    1.2,
+    1.3
+   ],
+   "action": "以色列十二支派族长依次献上供物",
+   "ref": "民 7:2",
+   "label": "十二族长",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "膏抹帐幕与献六车十二牛",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "tribal_chiefs",
+    "wagons",
+    "oxen"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-88",
+   "title": "十二族长十二日献坛礼",
+   "focus": [
+    "tabernacle",
+    "altar_burnt",
+    "moses",
+    "tribal_chiefs"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "89-89",
+   "title": "施恩座二基路伯间听主声",
+   "focus": [
+    "tabernacle",
+    "ark_covenant",
+    "moses"
+   ]
+  }
+ ]
+}

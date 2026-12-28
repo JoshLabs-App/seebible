@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 97,
+  "status": "reviewed",
+  "description": "诗人宣告耶和华作王，密云幽暗在四围、烈火与闪电光照世界、诸山见主面消化如蜡；愿事奉雕刻偶像者尽蒙羞愧，锡安与犹大城邑听见神的判断就欢喜，亮光与喜乐为义人预备。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 97:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 97:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 97:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "密云烈火显王权锡安与犹大欢喜",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

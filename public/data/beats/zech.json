@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "bookId": "zech",
+ "people": {
+  "zechariah": {
+   "zh": "撒迦利亚",
+   "figureId": "zechariah-prophet"
+  },
+  "joshua": {
+   "zh": "约书亚",
+   "figureId": "joshua-the-high-priest"
+  },
+  "zerubbabel": {
+   "zh": "所罗巴伯",
+   "figureId": "zerubbabel"
+  },
+  "heldai": {
+   "zh": "黑玳"
+  },
+  "tobijah": {
+   "zh": "多比雅"
+  },
+  "jedaiah": {
+   "zh": "耶大雅"
+  },
+  "josiah": {
+   "zh": "约西亚"
+  },
+  "sharezer": {
+   "zh": "沙利色"
+  },
+  "regemmelech": {
+   "zh": "利坚米勒"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "大利乌二年八月呼召百姓转向神",
+    "event": "大利乌王二年八月，神的话临到撒迦利亚，呼召以色列人莫效法列祖，当回头离开恶道恶行转向神，重申众先知所传言语律例已然临到列祖。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 1:1",
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 7,
+    "to": 17,
+    "title": "番石榴树骑马者异象应许建殿",
+    "event": "十一月二十四日夜间，撒迦利亚见红黄白马在番石榴树间回禀全地平静，神发出安慰话宣告为耶路撒冷火热，必施怜悯重建圣殿、拉准绳兴盛城邑。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 1:7",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 18,
+    "to": 21,
+    "title": "四角与四匠人异象",
+    "event": "撒迦利亚举目见打散犹大、以色列和耶路撒冷的四角，神又指示四个匠人前来威吓列国、打掉举起打散犹大地的角。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 1:18",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "准绳量城异象呼召巴比伦民逃回",
+    "event": "撒迦利亚见一人手拿准绳去量耶路撒冷，宣告城必人畜甚多如无墙乡村，神必作四围火城并住其中；呼召与巴比伦人同住的锡安民逃回。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 2:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "大祭司约书亚换衣戴冠冕异象",
+    "event": "异象中大祭司约书亚穿污衣站立，撒但作对遭责备；天使命脱去污衣换华美衣、戴洁净冠冕，预言必使大卫苗裔发出，在一日间除掉这地罪孽。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 3:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah",
+     "joshua"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "金灯台与两橄榄树异象",
+    "event": "撒迦利亚被唤醒见纯金七盏灯台与左右两棵橄榄树，明示所罗巴伯不倚靠势力才能乃倚靠神的灵必立殿根基且完成此工，两树乃站在主旁的两受膏者。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 4:6",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah",
+     "zerubbabel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 4,
+    "title": "飞行书卷异象咒诅偷窃起假誓",
+    "event": "撒迦利亚见长二十肘宽十肘的飞行书卷，知其为发出行遍全地的咒诅，必进入偷窃与起假誓者之家，连房屋带木石都毁灭。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 5:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 5,
+    "to": 11,
+    "title": "量器妇人被抬往示拿地安置",
+    "event": "撒迦利亚见量器中坐着代表罪恶的妇人被圆铅封口，又见两个翅膀如鹳鸟的妇人将量器抬起，要飞往示拿地盖屋安置。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 5:5",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "四辆马车从两铜山间巡行遍地",
+    "event": "撒迦利亚见红、黑、白及斑点壮马所套四车从两铜山间出来，代表天的四风巡行遍地，往北方去的已在北方安慰神的心。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 6:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 9,
+    "to": 15,
+    "title": "制金银冠冕戴在约书亚头上",
+    "event": "神命从巴比伦来的黑玳、多比雅、耶大雅处取金银，在约西亚家里作冠冕戴在大祭司约书亚头上，预言大卫苗裔建殿掌王权作祭司，冠冕存殿为记念。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 6:10",
+    "cast": [
+     "zechariah",
+     "heldai",
+     "tobijah",
+     "jedaiah",
+     "josiah",
+     "joshua"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "亚 6:14"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "伯特利差人问禁食之礼神问动机",
+    "event": "大利乌王四年九月初四，伯特利人打发沙利色和利坚米勒等来殿恳求并问五月哭泣斋戒是否当行；神问这七十年五月七月禁食岂是向他而守。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "亚 7:2",
+    "cast": [
+     "zechariah",
+     "sharezer",
+     "regemmelech"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "亚 7:2"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 14,
+    "title": "重申行公义怜悯戒心硬如金刚石",
+    "event": "神重申昔日借先知吩咐按至理判断、以慈爱怜悯弟兄、勿欺寡妇孤儿寄居穷人；列祖塞耳使心硬如金刚石不听，致旋风吹散地变荒凉。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 7:8",
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "8": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "应许重回锡安老幼街上安居和平",
+    "event": "神为锡安火热，应许回到耶路撒冷使成诚实圣城，老人拄杖坐街、孩童满街玩耍；召东方西方子民归回，劝民手要强壮、诚实判断使人和睦。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 8:3",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 18,
+    "to": 23,
+    "title": "禁食变欢喜节期列邦来求神",
+    "event": "宣告四、五、七、十月禁食将变为犹大家欢喜快乐的节期；将来必有多城与强国民众到耶路撒冷求恩，十人拉住一个犹大人的衣襟请求同去。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 8:22",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "9": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "默示临亚兰推罗与非利士四城",
+    "event": "默示应验在大马色、哈马、推罗、西顿及非利士诸城，除去骄傲与可憎之物使余民归神，神并亲在自己家四围安营看顾使敌军不得往来。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 9:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 9,
+    "to": 17,
+    "title": "预言谦和之王骑驴驹进城领民胜",
+    "event": "呼召锡安耶路撒冷大大欢呼，因公义施行拯救之王谦谦和和骑着驴驹来到；除灭战车向列国讲和平，释放被囚者并保护民胜过希腊众子。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安耶路撒冷",
+    "placeRef": "亚 9:9",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "10": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "劝向神求春雨必领犹大约瑟归回",
+    "event": "劝民春雨时向神求雨莫信家神卜士；神责恶劣牧人并眷顾犹大羊群使如骏马，应许坚固犹大家与约瑟家，领他们从埃及与亚述归回居住。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 10:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "11": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "牧养将宰群羊折二杖丢三十块钱",
+    "event": "利巴嫩巴珊树林哀号；撒迦利亚奉命牧养将宰群羊，先后折断荣美与联索二杖，将三十块钱工价在殿中丢给窑户，神并咒诅丢弃羊群的无用牧人。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "亚 11:4",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "亚 11:13"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "12": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "圣城如昏醉杯与重石头灭来犯敌",
+    "event": "论以色列默示：神必使被围耶路撒冷向万民成为昏醉之杯与重石头，犹大族长如火盆火把烧灭四围列国，神保护居民并定意灭绝来攻各国。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 12:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 10,
+    "to": 14,
+    "title": "浇灌恳求之灵合城各族各自悲哀",
+    "event": "神必将施恩叫人恳求的灵浇灌大卫家和耶路撒冷居民，他们必仰望所扎的并大大悲哀如丧独生子，大卫、拿单、利未、示每等各家男女各处悲哀。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 12:10",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "13": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "开除罪泉源击牧人余民经火熬炼",
+    "event": "宣告那日必为大卫家和耶路撒冷开泉源洗除罪污，除灭偶像与假先知；刀剑击打牧人使羊分散，全地存留的三分之一必经火熬炼归主为民。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "亚 13:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "14": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "耶和华立橄榄山活水自圣城流出",
+    "event": "耶和华之日万国攻城一半被掳，神出去站在橄榄山使山分裂成谷；那日到晚才有光明，活水从耶路撒冷冬夏流向东西海，神作全地独一之王。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷橄榄山",
+    "placeRef": "亚 14:4",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 12,
+    "to": 21,
+    "title": "列国余民年年上圣城守住棚节",
+    "event": "攻城列国遭灾殃彼此扰乱，剩余之人必年年上耶路撒冷敬拜万军之耶和华并守住棚节，不上者地无雨；那日马铃与殿锅皆归耶和华为圣。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "亚 14:16",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zechariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "book": "2sam",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "约押入内直谏劝大卫安慰众军，大卫遂起身坐在玛哈念城门口见百姓。以色列与犹大挽回心意迎王过约旦河回吉甲，洗巴与示每涉水迎接，示每俯伏认罪获大卫拦阻亚比筛起誓不杀。米非波设迎王申辩，王命与洗巴均分地土；八旬巴西莱送王过河，辞谢入京养老只荐金罕同行，犹大人与以色列人在吉甲起争论。",
+ "place": {
+  "id": "ke_mahanaim",
+  "zh": "玛哈念 · 约旦河渡口 · 吉甲",
+  "ref": "撒下 19:8"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 19:8",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -3,
+    -1.8
+   ],
+   "action": "玛哈念城门口，大卫起来坐在城门口见众民",
+   "ref": "撒下 19:8",
+   "verses": "1-8",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.5
+   ],
+   "action": "听约押直谏后坐城门口见百姓，过约旦河回吉甲赦示每、辞巴西莱",
+   "ref": "撒下 19:8",
+   "verses": "1-43",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      0.2,
+      -0.3
+     ]
+    },
+    {
+     "from": 39,
+     "at": [
+      2.2,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.1
+   ],
+   "action": "入内直谏劝王出去安慰众军的心",
+   "ref": "撒下 19:5",
+   "verses": "1-8",
+   "registered": true,
+   "label": "约押"
+  },
+  {
+   "id": "jordan_bank",
+   "asset": "building.jordan_river_bank",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -1.8
+   ],
+   "action": "约旦河渡口，犹大人与以色列民迎接大卫王过河",
+   "ref": "撒下 19:15",
+   "verses": "15-40",
+   "registered": true
+  },
+  {
+   "id": "ferry_boat",
+   "asset": "prop.fishing_boat",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.9
+   ],
+   "action": "摆渡船过去，渡大卫王的家眷过约旦河",
+   "ref": "撒下 19:18",
+   "verses": "18",
+   "registered": true
+  },
+  {
+   "id": "shimei",
+   "asset": "person.shimei.benjamin",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.3
+   ],
+   "action": "率便雅悯人趟过约旦河，俯伏认罪获大卫起誓赦免",
+   "ref": "撒下 19:18",
+   "verses": "16-23",
+   "registered": true,
+   "label": "示每",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      0.6,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.4
+   ],
+   "action": "因示每曾咒骂王而请治死他，被大卫拦阻",
+   "ref": "撒下 19:21",
+   "verses": "21-23",
+   "registered": true,
+   "label": "亚比筛"
+  },
+  {
+   "id": "ziba",
+   "asset": "person.ziba.servant",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.9
+   ],
+   "action": "带十五个儿子、二十个仆人趟过约旦河迎接王",
+   "ref": "撒下 19:17",
+   "verses": "17-29",
+   "registered": true,
+   "label": "洗巴"
+  },
+  {
+   "id": "mephibosheth",
+   "asset": "person.mephibosheth.lame",
+   "anchor": "center",
+   "at": [
+    1.1,
+    1.1
+   ],
+   "action": "未修脚剃须洗衣来迎接王，向王申诉被洗巴欺哄",
+   "ref": "撒下 19:24",
+   "verses": "24-30",
+   "registered": true,
+   "label": "米非波设"
+  },
+  {
+   "id": "barzillai",
+   "asset": "person.barzillai.aged",
+   "anchor": "center",
+   "at": [
+    1.7,
+    -0.5
+   ],
+   "action": "八十岁从罗基琳下来送王过约旦河，辞谢入京只荐金罕同行",
+   "ref": "撒下 19:31",
+   "verses": "31-39",
+   "registered": true,
+   "label": "巴西莱",
+   "walk": [
+    {
+     "from": 39,
+     "at": [
+      1,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chimham",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.2
+   ],
+   "action": "随大卫王过约旦河往吉甲去",
+   "ref": "撒下 19:38",
+   "verses": "37-40",
+   "registered": true,
+   "label": "金罕",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      2.9,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "judah_israel_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    3.2,
+    1
+   ],
+   "action": "在吉甲为迎王过河先后起硬话争论的以色列人与犹大人",
+   "ref": "撒下 19:41",
+   "verses": "40-43",
+   "registered": true,
+   "label": "众支派"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "约押直谏劝王坐城门安慰众军",
+   "focus": [
+    "city_gate",
+    "david",
+    "joab"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-23",
+   "title": "过约旦河回吉甲大卫赦免示每",
+   "focus": [
+    "jordan_bank",
+    "ferry_boat",
+    "david",
+    "shimei",
+    "abishai",
+    "ziba"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "24-30",
+   "title": "米非波设迎王申辩均分田产",
+   "focus": [
+    "david",
+    "mephibosheth",
+    "ziba"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "31-43",
+   "title": "辞别巴西莱过河抵吉甲起争论",
+   "focus": [
+    "jordan_bank",
+    "david",
+    "barzillai",
+    "chimham",
+    "judah_israel_elders"
+   ]
+  }
+ ]
+}

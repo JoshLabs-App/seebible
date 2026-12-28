@@ -1,0 +1,46 @@
+{
+  "book": "eccl",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "传道者回顾自己曾试尽享乐、建造房屋园囿与积蓄财宝，终悟日光之下劳碌亦属捕风，人在劳碌中吃喝享福乃出于神的手。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "传 2:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "传 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "preacher",
+      "asset": "person.solomon_elder_ecclesiastes",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧言语",
+      "ref": "传 2:1",
+      "verses": "1-26",
+      "registered": true,
+      "label": "传道者"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-26",
+      "title": "试尽享乐财富终悟亦属捕风",
+      "focus": [
+        "preacher"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

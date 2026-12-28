@@ -1,0 +1,89 @@
+{
+  "book": "ps",
+  "chapter": 137,
+  "status": "reviewed",
+  "description": "被掳的百姓坐在巴比伦河边，一追想锡安就哭泣，把琴挂在当地柳树上，拒绝向掳掠抢夺他们的人唱锡安之歌；发誓永不忘记耶路撒冷，否则宁愿右手忘记技巧、舌头贴于上膛，并呼求神记念以东仇与公义报应巴比伦。",
+  "place": {
+    "id": "ke_babylon",
+    "zh": "巴比伦河边",
+    "ref": "诗 137:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 137:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "exile_man",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.4
+      ],
+      "action": "被掳至巴比伦河边坐下追想锡安哭泣",
+      "ref": "诗 137:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "被掳民"
+    },
+    {
+      "id": "exile_woman",
+      "asset": "person.abram_wife",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.4
+      ],
+      "action": "同在巴比伦河边哀哭追念耶路撒冷",
+      "ref": "诗 137:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "被掳民"
+    },
+    {
+      "id": "willows",
+      "asset": "building.babylon_river_willows",
+      "anchor": "back-left",
+      "at": [
+        -2.4,
+        -1.6
+      ],
+      "action": "巴比伦河边的柳树",
+      "ref": "诗 137:2",
+      "verses": "1-9",
+      "registered": true
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.7,
+        -0.7
+      ],
+      "action": "挂在巴比伦河边柳树上的琴",
+      "ref": "诗 137:2",
+      "verses": "2-9",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "巴比伦河边挂琴哭泣追想锡安",
+      "focus": [
+        "exile_man",
+        "exile_woman",
+        "willows",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

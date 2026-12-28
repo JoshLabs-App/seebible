@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 10,
+  "status": "reviewed",
+  "description": "诗人问耶和华在患难时为何站在远处隐藏，痛陈恶人骄横贪财、心无神明，在村庄隐密处如狮子蹲在洞中埋伏，拉网掳去无倚无靠的困苦人；最终呼求神起来举手，坚信神已看见并永远为王，必为孤儿与受欺压者伸冤。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 10:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 10:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "求神起来为孤儿贫民伸冤",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

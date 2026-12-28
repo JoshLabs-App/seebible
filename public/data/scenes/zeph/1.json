@@ -1,0 +1,42 @@
+{
+ "book": "zeph",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "犹大王约西亚年间，西番雅得耶和华的话，宣告必除灭犹大和耶路撒冷的巴力偶像与恶行，耶和华的大日临近。（非叙事神谕，安静宣讲背景。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "番 1:1"
+ },
+ "time": {
+  "zh": "约西亚王年间",
+  "ref": "番 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zephaniah",
+   "asset": "person.zephaniah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知西番雅在耶路撒冷传讲神谕",
+   "ref": "番 1:1",
+   "verses": "1-18",
+   "registered": true,
+   "label": "西番雅"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-18",
+   "title": "约西亚年间论耶和华大日审判",
+   "focus": [
+    "zephaniah"
+   ]
+  }
+ ]
+}

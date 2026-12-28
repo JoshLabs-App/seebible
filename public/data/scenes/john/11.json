@@ -1,0 +1,450 @@
+{
+ "book": "john",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "伯大尼的拉撒路病了，马大和马利亚打发人去见耶稣；耶稣在约旦河外所居之地仍住了两天，后带门徒往犹太去，多马说我们也去和他同死吧。耶稣到了伯大尼，拉撒路在坟墓里已经四天了。马大出迎认信耶稣是基督、是神的儿子，马利亚听见夫子叫就急忙起身俯伏在耶稣脚前哭；耶稣看见她和同来的犹太人哭，心里悲叹又甚忧愁，耶稣哭了。来到洞墓前挪开石头，耶稣举目望天祷告，大声呼叫「拉撒路出来」，那死人就手脚裹着布、脸上包着手巾走出来。多有犹太人信他，也有人去报法利赛人；祭司长和法利赛人聚集公会，大祭司该亚法预言耶稣替这一国死，从那日起商议要杀他。耶稣往靠近旷野的以法莲城和门徒同住；逾越节近了，许多从乡下上耶路撒冷的人站在殿里寻找耶稣。",
+ "place": {
+  "id": "gp_bethany_olives",
+  "zh": "伯大尼",
+  "ref": "约 11:18"
+ },
+ "time": {
+  "zh": "逾越节近了",
+  "ref": "约 11:55",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus_jordan",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    0.2
+   ],
+   "action": "听见拉撒路病了仍在约旦河外所居之地住两天，后召门徒往犹太去",
+   "ref": "约 11:6",
+   "verses": "1-16",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "thomas",
+   "asset": "person.thomas.apostle",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "称为低土马的多马，对同作门徒的说我们也去和他同死吧",
+   "ref": "约 11:16",
+   "verses": "1-16",
+   "registered": true,
+   "label": "多马"
+  },
+  {
+   "id": "disciples_jordan",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "center",
+   "at": [
+    -4.4,
+    0.4
+   ],
+   "count": 1,
+   "action": "随耶稣议论往犹太去，听耶稣明言拉撒路死了",
+   "ref": "约 11:7",
+   "verses": "1-16",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "lazarus_tomb",
+   "asset": "building.lazarus_tomb_cave",
+   "anchor": "back-left",
+   "at": [
+    -1.4,
+    -1.6
+   ],
+   "scale": 1.3,
+   "action": "拉撒路所安放的洞墓，有一块石头挡着",
+   "ref": "约 11:38",
+   "verses": "17-44",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.3
+   ],
+   "action": "到伯大尼迎见马大与马利亚，心里悲叹哭了，来到墓前呼叫拉撒路出来",
+   "ref": "约 11:43",
+   "verses": "17-44",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_jordan",
+   "walk": [
+    {
+     "from": 38,
+     "at": [
+      -0.6,
+      -1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "martha",
+   "asset": "person.martha.adult",
+   "anchor": "front-left",
+   "at": [
+    0.65,
+    -0.1
+   ],
+   "action": "出去迎接耶稣并认信，后回去暗暗叫妹子马利亚，再同到坟墓前",
+   "ref": "约 11:20",
+   "verses": "20-44",
+   "registered": true,
+   "label": "马大",
+   "walk": [
+    {
+     "from": 28,
+     "at": [
+      -1.55,
+      0.45
+     ]
+    },
+    {
+     "from": 39,
+     "at": [
+      0.25,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary_bethany",
+   "asset": "person.mary_bethany.adult",
+   "anchor": "front-right",
+   "at": [
+    -2.2,
+    0.8
+   ],
+   "action": "原坐在家里，听见夫子叫就急忙起身俯伏在耶稣脚前哭，后随至墓前",
+   "ref": "约 11:32",
+   "verses": "19-44",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      0.45,
+      -0.25
+     ]
+    },
+    {
+     "from": 38,
+     "at": [
+      0.95,
+      -0.75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mourners_men",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -2.8,
+    1.1
+   ],
+   "action": "来安慰马大马利亚的犹太人，见马利亚起身便跟着往坟墓去哭，后多有信主的",
+   "ref": "约 11:19",
+   "verses": "19-45",
+   "registered": true,
+   "label": "犹太人",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      1.35,
+      0.15
+     ]
+    },
+    {
+     "from": 38,
+     "at": [
+      1.55,
+      -0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mourners_women",
+   "asset": "person.woman.placeholder",
+   "anchor": "far",
+   "at": [
+    -3.5,
+    1.3
+   ],
+   "action": "同在家里安慰马利亚，后跟着往坟墓去哭",
+   "ref": "约 11:31",
+   "verses": "19-45",
+   "registered": true,
+   "label": "安慰者",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      2.05,
+      0.35
+     ]
+    },
+    {
+     "from": 38,
+     "at": [
+      2.25,
+      -0.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lazarus",
+   "asset": "person.lazarus.adult",
+   "anchor": "back-left",
+   "at": [
+    -1.35,
+    -1.35
+   ],
+   "action": "听见呼叫就从洞墓中走出来，手脚裹着布、脸上包着手巾",
+   "ref": "约 11:44",
+   "verses": "44",
+   "registered": true,
+   "label": "拉撒路",
+   "walk": [
+    {
+     "from": 44,
+     "at": [
+      -1.35,
+      -0.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linen_wrapping",
+   "asset": "prop.linen_wrapping",
+   "anchor": "back-left",
+   "at": [
+    -0.9,
+    -1.0
+   ],
+   "action": "拉撒路手脚所裹的布与脸上所包的手巾，耶稣嘱咐解开叫他走",
+   "ref": "约 11:44",
+   "verses": "44",
+   "registered": true
+  },
+  {
+   "id": "pharisee_informer",
+   "asset": "person.pharisee.adult",
+   "anchor": "right",
+   "at": [
+    2.1,
+    1.1
+   ],
+   "action": "去见法利赛人将耶稣所作的事告诉他们",
+   "ref": "约 11:46",
+   "verses": "46-47",
+   "registered": true,
+   "label": "报信者"
+  },
+  {
+   "id": "caiaphas",
+   "asset": "person.caiaphas.elder",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.8
+   ],
+   "action": "本年作大祭司，预言耶稣将要替这一国死",
+   "ref": "约 11:49",
+   "verses": "47-53",
+   "registered": true,
+   "label": "该亚法"
+  },
+  {
+   "id": "sanhedrin",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    3.7,
+    0.95
+   ],
+   "count": 1,
+   "action": "祭司长和法利赛人聚集公会，从那日起商议要杀耶稣",
+   "ref": "约 11:47",
+   "verses": "47-53",
+   "registered": true,
+   "label": "公会"
+  },
+  {
+   "id": "jesus_ephraim",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -3.8,
+    -1.6
+   ],
+   "action": "不再显然行在犹太人中间，退往靠近旷野的以法莲城与门徒同住",
+   "ref": "约 11:54",
+   "verses": "54",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus"
+  },
+  {
+   "id": "disciples_ephraim",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -4.6,
+    -1.4
+   ],
+   "count": 1,
+   "action": "在以法莲城与耶稣同住",
+   "ref": "约 11:54",
+   "verses": "54",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "far",
+   "at": [
+    3.8,
+    -2.0
+   ],
+   "scale": 1.4,
+   "action": "耶路撒冷圣殿，上节众人站在殿里寻找耶稣",
+   "ref": "约 11:56",
+   "verses": "55-57",
+   "registered": true
+  },
+  {
+   "id": "pilgrims_a",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    3.1,
+    -1.0
+   ],
+   "action": "从乡下上耶路撒冷洁净自己，站在殿里彼此询问他不来过节么",
+   "ref": "约 11:55",
+   "verses": "55-57",
+   "registered": true,
+   "label": "乡下人"
+  },
+  {
+   "id": "pilgrims_b",
+   "asset": "person.apostle.placeholder",
+   "anchor": "far",
+   "at": [
+    3.9,
+    -0.85
+   ],
+   "action": "站在殿里寻找耶稣",
+   "ref": "约 11:56",
+   "verses": "55-57",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "temple_leaders",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "far",
+   "at": [
+    4.7,
+    -1.0
+   ],
+   "count": 1,
+   "action": "祭司长和法利赛人早已吩咐得知耶稣去向即报明拿他",
+   "ref": "约 11:57",
+   "verses": "57",
+   "registered": true,
+   "label": "祭司长"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "约旦河外闻病 · 多马言同死",
+   "focus": [
+    "jesus_jordan",
+    "thomas",
+    "disciples_jordan"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-44",
+   "title": "伯大尼洞墓 · 拉撒路复活",
+   "focus": [
+    "lazarus_tomb",
+    "jesus",
+    "martha",
+    "mary_bethany",
+    "mourners_men",
+    "mourners_women",
+    "lazarus",
+    "linen_wrapping"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "45-53",
+   "title": "该亚法预言替死 · 公会商议杀主",
+   "focus": [
+    "pharisee_informer",
+    "caiaphas",
+    "sanhedrin"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "54",
+   "title": "退往近旷野的以法莲城",
+   "focus": [
+    "jesus_ephraim",
+    "disciples_ephraim"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "55-57",
+   "title": "逾越节前殿里寻耶稣",
+   "focus": [
+    "temple",
+    "pilgrims_a",
+    "pilgrims_b",
+    "temple_leaders"
+   ]
+  }
+ ],
+ "qwenReview": {
+  "fixes": [
+   "place.id 由不存在的 gp_bethany 改为 gp_bethany_olives，与分幕第2幕一致",
+   "全部元素补齐 verses、at、label 与合法白名单资产（building.lazarus_tomb_cave、prop.linen_wrapping、person.group_sanhedrin_elders、building.temple_herod_hd）",
+   "移除未登记的 prop.stone_round、prop.linen_cloth 与不在白名单的 person.crowd.placeholder",
+   "按 D-404 为耶稣、马大、马利亚、哭泣犹太人及拉撒路补充经文驱动走位"
+  ]
+ }
+}

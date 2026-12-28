@@ -1,0 +1,232 @@
+{
+ "book": "num",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "正月间全会众到寻的旷野加低斯，米利暗死葬于此。会众因无水争闹，摩西、亚伦到会幕俯伏，神命摩西吩咐磐石出水，摩西却用杖击打磐石两下，虽流出大水却被判不得领民进应许地。随后以东王拒绝借道，全会众迁至何珥山，摩西领亚伦与以利亚撒上山脱圣衣给以利亚撒穿上，亚伦死在山顶，全会众哀哭三十日。",
+ "place": {
+  "id": "ex_kadesh",
+  "zh": "加低斯与何珥山",
+  "ref": "民 20:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    -2.8,
+    -1.8
+   ],
+   "action": "摩西亚伦俯伏求问并取杖的会幕",
+   "ref": "民 20:6",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-13",
+   "id": "rock",
+   "asset": "prop.stone_heap",
+   "at": [
+    2.6,
+    -1
+   ],
+   "action": "米利巴磐石，摩西击打两下流出许多水",
+   "ref": "民 20:11",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-12",
+   "id": "staff",
+   "asset": "prop.moses_staff",
+   "at": [
+    1.6,
+    -0.5
+   ],
+   "action": "摩西从耶和华面前取出的杖",
+   "ref": "民 20:9",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-28",
+   "id": "ephod",
+   "asset": "prop.ephod_breastplate",
+   "at": [
+    2.8,
+    -1.3
+   ],
+   "action": "何珥山上由亚伦脱下给以利亚撒穿上的大祭司圣衣",
+   "ref": "民 20:26",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-1",
+   "id": "miriam",
+   "asset": "person.miriam_elder_red_sea_timbrel",
+   "at": [
+    -3.4,
+    0.5
+   ],
+   "action": "米利暗死在加低斯并葬在那里",
+   "ref": "民 20:1",
+   "label": "米利暗",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1,
+    0.4
+   ],
+   "action": "击打磐石出水、差使借道并领亚伦以利亚撒上何珥山",
+   "ref": "民 20:6",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      1.2,
+      -0.4
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      1.8,
+      -1.2
+     ]
+    },
+    {
+     "from": 28,
+     "at": [
+      -0.6,
+      0.8
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-28",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.1,
+    0.4
+   ],
+   "action": "同摩西招聚会众到磐石前，后上何珥山交圣衣离世",
+   "ref": "民 20:6",
+   "label": "亚伦",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.3,
+      -0.3
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      2.4,
+      -1.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-29",
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "at": [
+    0.8,
+    0.7
+   ],
+   "action": "随摩西亚伦上何珥山穿上圣衣接续大祭司职",
+   "ref": "民 20:25",
+   "label": "以利亚撒",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      3.1,
+      -1.3
+     ]
+    },
+    {
+     "from": 28,
+     "at": [
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2.1
+   ],
+   "action": "会众缺水争闹喝磐石水，后见亚伦离世哀哭三十日",
+   "ref": "民 20:2",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "米利暗离世与击打磐石出水",
+   "focus": [
+    "tabernacle",
+    "miriam",
+    "moses",
+    "aaron",
+    "staff",
+    "rock",
+    "congregation"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-21",
+   "title": "差使向以东王请求借道被拒",
+   "focus": [
+    "moses",
+    "congregation"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-29",
+   "title": "登何珥山亚伦交圣衣离世",
+   "focus": [
+    "moses",
+    "aaron",
+    "eleazar",
+    "ephod",
+    "congregation"
+   ]
+  }
+ ]
+}

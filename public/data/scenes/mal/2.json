@@ -1,0 +1,65 @@
+{
+ "book": "mal",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "玛拉基警戒祭司不可偏离正道、废弃利未之约，并斥责犹大人行事诡诈、娶事奉外邦神的女子为妻、休弃幼年盟约的妻，以致哭泣眼泪遮盖耶和华的坛。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "玛 2:13"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "玛 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "malachi",
+   "asset": "person.malachi.prime",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.3
+   ],
+   "action": "先知玛拉基警戒祭司并斥责犹大人诡诈休妻",
+   "ref": "玛 2:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "玛拉基"
+  },
+  {
+   "id": "priest",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.2
+   ],
+   "action": "受警戒当存知识守利未之约的众祭司",
+   "ref": "玛 2:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "祭司"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "戒祭司废弃利未之约",
+   "focus": [
+    "malachi",
+    "priest"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-17",
+   "title": "斥娶外邦女与休弃盟约之妻",
+   "focus": [
+    "malachi"
+   ]
+  }
+ ]
+}

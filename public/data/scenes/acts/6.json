@@ -1,0 +1,208 @@
+{
+  "book": "acts",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "因寡妇供给生怨言，十二使徒嘱众选出七位圣灵充满、智慧充足之人管理饭食，使徒专心祈祷传道并按手立司提反腓利等七人。司提反行大奇事神迹，各会堂人与之辩论敌不住便买出假见证耸动百姓长老捉他到公会；坐着的人见其面貌好像天使的面貌。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷 · 选立七执事与公会",
+    "ref": "徒 6:5,12"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "synagogue",
+      "asset": "building.synagogue",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -2.1
+      ],
+      "action": "利百地拿等各会堂的人起来与司提反辩论",
+      "ref": "徒 6:9",
+      "verses": "9-15",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        0.4
+      ],
+      "action": "十二使徒召聚众门徒提议选立七人并祷告按手",
+      "ref": "徒 6:2",
+      "verses": "1-7",
+      "registered": true,
+      "label": "彼得"
+    },
+    {
+      "id": "john",
+      "asset": "person.john.apostle",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        0.5
+      ],
+      "action": "使徒同心为所选七执事祷告按手",
+      "ref": "徒 6:2",
+      "verses": "1-7",
+      "registered": true,
+      "label": "约翰"
+    },
+    {
+      "id": "stephen",
+      "asset": "person.stephen.deacon",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.1
+      ],
+      "action": "满得恩惠能力的司提反被拿至公会，面貌好像天使",
+      "ref": "徒 6:5",
+      "verses": "5-15",
+      "registered": true,
+      "label": "司提反",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            1.2,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philip",
+      "asset": "person.philip_evangelist.adult",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -0.4
+      ],
+      "action": "七执事之一腓利蒙选按手",
+      "ref": "徒 6:5",
+      "verses": "5-7",
+      "registered": true,
+      "label": "腓利"
+    },
+    {
+      "id": "prochorus",
+      "asset": "person.prochorus.deacon",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        -0.6
+      ],
+      "action": "七执事之一伯罗哥罗蒙选按手",
+      "ref": "徒 6:5",
+      "verses": "5-7",
+      "registered": true,
+      "label": "伯罗哥罗"
+    },
+    {
+      "id": "nicanor",
+      "asset": "person.nicanor.deacon",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -0.8
+      ],
+      "action": "七执事之一尼迦挪蒙选按手",
+      "ref": "徒 6:5",
+      "verses": "5-7",
+      "registered": true,
+      "label": "尼迦挪"
+    },
+    {
+      "id": "timon",
+      "asset": "person.timon.deacon",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.8
+      ],
+      "action": "七执事之一提门蒙选按手",
+      "ref": "徒 6:5",
+      "verses": "5-7",
+      "registered": true,
+      "label": "提门"
+    },
+    {
+      "id": "parmenas",
+      "asset": "person.parmenas.deacon",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.6
+      ],
+      "action": "七执事之一巴米拿蒙选按手",
+      "ref": "徒 6:5",
+      "verses": "5-7",
+      "registered": true,
+      "label": "巴米拿"
+    },
+    {
+      "id": "nicolas",
+      "asset": "person.nicolas.deacon",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.4
+      ],
+      "action": "七执事之一尼哥拉蒙选按手",
+      "ref": "徒 6:5",
+      "verses": "5-7",
+      "registered": true,
+      "label": "尼哥拉"
+    },
+    {
+      "id": "sanhedrin",
+      "asset": "person.group_sanhedrin_elders",
+      "anchor": "center",
+      "at": [
+        2,
+        0.7
+      ],
+      "action": "公会众人定睛看司提反",
+      "ref": "徒 6:12",
+      "verses": "12-15",
+      "registered": true,
+      "label": "公会众人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "按手选立七位执事管理饭食",
+      "focus": [
+        "peter",
+        "john",
+        "stephen",
+        "philip",
+        "prochorus",
+        "nicanor",
+        "timon",
+        "parmenas",
+        "nicolas"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-15",
+      "title": "司提反被买假见证捉拿入公会",
+      "focus": [
+        "synagogue",
+        "stephen",
+        "sanhedrin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "book": "eccl",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "传道者劝人将粮食撒在水面、早晚殷勤撒种而不必测度风向，趁幼年之时欢喜并当知道神必照所行审问。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "传 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "传 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "preacher",
+      "asset": "person.solomon_elder_ecclesiastes",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧言语",
+      "ref": "传 11:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "传道者"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "撒粮水面勤作并趁幼年记神",
+      "focus": [
+        "preacher"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "按传11原文改写撒粮撒种与幼年之时"
+    ]
+  }
+}

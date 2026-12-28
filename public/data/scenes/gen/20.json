@@ -1,0 +1,190 @@
+{
+  "book": "gen",
+  "chapter": 20,
+  "status": "reviewed",
+  "description": "亚伯拉罕迁到加低斯和书珥中间的基拉耳寄居，称撒拉为妹子，基拉耳王亚比米勒差人把撒拉取了去。夜间神在梦中警戒亚比米勒，说撒拉是别人的妻子，要他归还，那人是先知，会为他祷告。亚比米勒清早召众臣仆，又召亚伯拉罕责问，把牛、羊、仆婢赐给他，将撒拉归还，另给一千银子；亚伯拉罕祷告神，神就医好了亚比米勒和他的妻子并众女仆，她们便能生育。",
+  "place": {
+    "id": "gen_gerar",
+    "zh": "基拉耳",
+    "ref": "创 20:1"
+  },
+  "time": {
+    "zh": "夜间与清早",
+    "ref": "创 20:8",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-18",
+      "id": "abraham",
+      "asset": "person.abraham.prime",
+      "at": [
+        -2.2,
+        0.6
+      ],
+      "action": "寄居在基拉耳，称妻子为妹子；被亚比米勒责问后为他祷告",
+      "ref": "创 20:1",
+      "label": "亚伯拉罕",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-18",
+      "id": "sarah",
+      "asset": "person.sarah.elder",
+      "at": [
+        -0.8,
+        0.8
+      ],
+      "action": "被基拉耳王取了去，后被归还丈夫",
+      "ref": "创 20:1",
+      "label": "撒拉",
+      "walk": [
+        {
+          "from": 2,
+          "at": [
+            2.0,
+            0.9
+          ]
+        },
+        {
+          "from": 14,
+          "at": [
+            -1.0,
+            0.8
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "2-18",
+      "id": "abimelech",
+      "asset": "person.abimelech_gerar.king",
+      "at": [
+        3.4,
+        0.3
+      ],
+      "action": "基拉耳王，差人取了撒拉；夜间被神警戒，清早召亚伯拉罕责问，归还撒拉",
+      "ref": "创 20:2",
+      "label": "亚比米勒",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-9",
+      "id": "servants",
+      "asset": "person.prophet.placeholder",
+      "at": [
+        4.8,
+        1.3
+      ],
+      "action": "亚比米勒的众臣仆，听了这些事都甚惧怕",
+      "ref": "创 20:8",
+      "label": "臣仆",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-18",
+      "id": "sheep",
+      "asset": "fauna.sheep",
+      "at": [
+        -4.0,
+        1.3
+      ],
+      "action": "亚比米勒赐给亚伯拉罕的羊",
+      "ref": "创 20:14",
+      "count": 3,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-18",
+      "id": "cattle",
+      "asset": "fauna.calf",
+      "at": [
+        -5.0,
+        0.6
+      ],
+      "action": "亚比米勒赐给亚伯拉罕的牛",
+      "ref": "创 20:14",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-18",
+      "id": "bondservants",
+      "asset": "person.egyptian.placeholder",
+      "at": [
+        -3.2,
+        1.9
+      ],
+      "action": "亚比米勒赐给亚伯拉罕的仆婢",
+      "ref": "创 20:14",
+      "label": "仆婢",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-18",
+      "id": "queen",
+      "asset": "person.abram_wife",
+      "at": [
+        4.6,
+        0.9
+      ],
+      "action": "亚比米勒的妻子，被神医好能生育",
+      "ref": "创 20:17",
+      "label": "王妻",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-18",
+      "id": "maid",
+      "asset": "person.bilhah.maidservant",
+      "at": [
+        5.6,
+        1.5
+      ],
+      "action": "亚比米勒的女仆，被神医好能生育",
+      "ref": "创 20:17",
+      "label": "女仆",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "亚比米勒取了撒拉",
+      "focus": [
+        "abraham",
+        "sarah",
+        "abimelech"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-18",
+      "title": "归还撒拉，神医好亚比米勒家",
+      "focus": [
+        "abimelech",
+        "servants",
+        "abraham",
+        "sarah",
+        "sheep",
+        "cattle",
+        "bondservants",
+        "queen",
+        "maid"
+      ]
+    }
+  ]
+}

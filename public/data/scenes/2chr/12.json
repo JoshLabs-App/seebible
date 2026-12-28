@@ -1,0 +1,253 @@
+{
+ "book": "2chr",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "罗波安的国坚立强盛时离弃耶和华的律法，王第五年埃及王示撒带战车一千二百辆、马兵六万和路比人、苏基人、古实人上来攻取犹大坚固城，来到耶路撒冷。先知示玛雅对聚集的首领说耶和华因离弃而使他们落在示撒手里，王和首领自卑，耶和华就使他们略得拯救，但必作示撒的仆人。示撒夺了耶和华殿和王宫的宝物及所罗门造的金盾牌，罗波安造铜盾牌代替，交守王宫门的护卫长看守。罗波安作王十七年，与列祖同睡，葬在大卫城，儿子亚比雅接续他作王。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 12:2"
+ },
+ "time": {
+  "zh": "罗波安第五年",
+  "ref": "代下 12:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jerusalem_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    -1.3
+   ],
+   "action": "被示撒攻取之前的犹大首都耶路撒冷",
+   "ref": "代下 12:4",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "rehoboam",
+   "asset": "person.rehoboam.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "离弃耶和华的律法，后在示撒面前自卑",
+   "ref": "代下 12:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "罗波安"
+  },
+  {
+   "id": "shemaiah",
+   "asset": "person.shemaiah.prophet",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.5
+   ],
+   "action": "先知示玛雅去见罗波安和众首领，传耶和华的话",
+   "ref": "代下 12:5",
+   "verses": "5-8",
+   "registered": true,
+   "label": "示玛雅"
+  },
+  {
+   "id": "judah_leaders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.3
+   ],
+   "action": "因示撒聚集在耶路撒冷的犹大首领",
+   "ref": "代下 12:5",
+   "verses": "5-6",
+   "registered": true,
+   "label": "众首领"
+  },
+  {
+   "id": "shishak",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.6
+   ],
+   "action": "埃及王示撒上来攻打耶路撒冷",
+   "ref": "代下 12:2",
+   "verses": "2-9",
+   "registered": true,
+   "label": "示撒",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      -3.4,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "egypt_chariots",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    0.1
+   ],
+   "action": "示撒的战车一千二百辆、马兵六万（以小队代表）",
+   "ref": "代下 12:3",
+   "verses": "3-4",
+   "registered": true,
+   "count": 4
+  },
+  {
+   "id": "egypt_army",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.9
+   ],
+   "action": "跟从示撒出埃及的路比人、苏基人和古实人（以小群代表）",
+   "ref": "代下 12:3",
+   "verses": "3-4",
+   "registered": true,
+   "label": "埃及军",
+   "count": 6
+  },
+  {
+   "id": "plunder",
+   "asset": "prop.caravan_packs",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    1.1
+   ],
+   "action": "示撒夺走的耶和华殿和王宫里的宝物",
+   "ref": "代下 12:9",
+   "verses": "9-9",
+   "registered": true
+  },
+  {
+   "id": "gold_shields",
+   "asset": "prop.round_shield",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.7
+   ],
+   "action": "所罗门制造、被示撒夺去的金盾牌",
+   "ref": "代下 12:9",
+   "verses": "9-9",
+   "registered": true,
+   "count": 3
+  },
+  {
+   "id": "bronze_shields",
+   "asset": "prop.round_shield",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.8
+   ],
+   "action": "罗波安制造代替金盾牌的铜盾牌",
+   "ref": "代下 12:10",
+   "verses": "10-11",
+   "registered": true,
+   "count": 3
+  },
+  {
+   "id": "guard_captain",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.0
+   ],
+   "action": "守王宫门的护卫长，看守铜盾牌",
+   "ref": "代下 12:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "护卫长"
+  },
+  {
+   "id": "rehoboam_tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -0.7
+   ],
+   "action": "罗波安葬在大卫城里",
+   "ref": "代下 12:16",
+   "verses": "16-16",
+   "registered": true
+  },
+  {
+   "id": "abijah_heir",
+   "asset": "person.abijah_judah.king",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.5
+   ],
+   "action": "接续罗波安作王的儿子亚比雅",
+   "ref": "代下 12:16",
+   "verses": "16-16",
+   "registered": true,
+   "label": "亚比雅"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "示撒上来攻打耶路撒冷",
+   "focus": [
+    "jerusalem_wall",
+    "rehoboam",
+    "shemaiah",
+    "judah_leaders",
+    "shishak",
+    "egypt_chariots",
+    "egypt_army"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-12",
+   "title": "示撒夺宝物罗波安造铜盾牌",
+   "focus": [
+    "jerusalem_wall",
+    "rehoboam",
+    "shishak",
+    "plunder",
+    "gold_shields",
+    "bronze_shields",
+    "guard_captain"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-16",
+   "title": "罗波安作王十七年与列祖同睡",
+   "focus": [
+    "rehoboam",
+    "rehoboam_tomb",
+    "abijah_heir"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

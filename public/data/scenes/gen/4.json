@@ -1,0 +1,272 @@
+{
+ "book": "gen",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "亚当和妻子夏娃同房，生了该隐和亚伯。亚伯是牧羊的，该隐是种地的。该隐拿地里的出产为供物献给耶和华，亚伯也将羊群中头生的和羊的脂油献上；耶和华看中亚伯和他的供物，看不中该隐和他的供物，该隐就大大发怒。该隐在田间起来打他兄弟亚伯，把他杀了。耶和华给该隐立一个记号，该隐便离开耶和华的面，去住在伊甸东边挪得之地，建造了一座城，按他儿子以诺的名叫作以诺城。后代拉麦娶了两个妻；亚大生雅八，是住帐棚牧养牲畜之人的祖师。亚当又与妻子同房，生了塞特。",
+ "place": {
+  "id": "gen_east_edon",
+  "zh": "伊甸东边挪得之地",
+  "ref": "创 4:16"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 4:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1",
+   "id": "adam_a",
+   "asset": "person.adam.prime",
+   "at": [
+    -2.8,
+    0.7
+   ],
+   "action": "亚当与妻子夏娃同房",
+   "ref": "创 4:1",
+   "label": "亚当",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1",
+   "id": "eve_a",
+   "asset": "person.eve.young",
+   "at": [
+    -1.9,
+    0.7
+   ],
+   "action": "夏娃怀孕，生了该隐",
+   "ref": "创 4:1",
+   "label": "夏娃",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-8",
+   "id": "sheep_abel",
+   "asset": "fauna.sheep",
+   "at": [
+    2.6,
+    0.8
+   ],
+   "action": "亚伯是牧羊的",
+   "ref": "创 4:2",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-5",
+   "id": "grain_offering",
+   "asset": "prop.prop_grain_sack_hd",
+   "at": [
+    -0.8,
+    -0.2
+   ],
+   "action": "该隐拿地里的出产为供物献给耶和华",
+   "ref": "创 4:3",
+   "scale": 0.9,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-8",
+   "id": "abel",
+   "asset": "person.abel.prime",
+   "at": [
+    1.2,
+    0.4
+   ],
+   "action": "牧羊的亚伯，献上羊群中头生的和羊的脂油",
+   "ref": "创 4:2",
+   "label": "亚伯",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.9,
+      -0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-17",
+   "id": "cain",
+   "asset": "person.cain.prime",
+   "at": [
+    -0.6,
+    0.4
+   ],
+   "action": "种地的该隐，献上地里的出产；后来在田间杀了兄弟，离开耶和华的面",
+   "ref": "创 4:3",
+   "label": "该隐",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.3,
+      -0.4
+     ]
+    },
+    {
+     "from": 16,
+     "at": [
+      3.0,
+      0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-24",
+   "id": "city_enoch",
+   "asset": "building.gate_city",
+   "at": [
+    2.0,
+    -0.9
+   ],
+   "action": "该隐建造的一座城，按儿子以诺的名叫作以诺",
+   "ref": "创 4:17",
+   "scale": 0.9,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-24",
+   "id": "lamech",
+   "asset": "person.lamech_cain.prime",
+   "at": [
+    0.2,
+    0.6
+   ],
+   "action": "拉麦娶了两个妻，亚大和洗拉",
+   "ref": "创 4:18",
+   "label": "拉麦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-24",
+   "id": "tent_jabal",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -2.4,
+    -0.6
+   ],
+   "action": "雅八是住帐棚牧养牲畜之人的祖师",
+   "ref": "创 4:20",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-24",
+   "id": "sheep_jabal",
+   "asset": "fauna.sheep",
+   "at": [
+    -1.8,
+    0.9
+   ],
+   "action": "牧养牲畜",
+   "ref": "创 4:20",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-26",
+   "id": "adam_b",
+   "asset": "person.adam.prime",
+   "at": [
+    -2.2,
+    0.7
+   ],
+   "action": "亚当又与妻子同房，生了一个儿子",
+   "ref": "创 4:25",
+   "label": "亚当",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-26",
+   "id": "eve_b",
+   "asset": "person.eve.young",
+   "at": [
+    -1.3,
+    0.7
+   ],
+   "action": "夏娃给他起名叫塞特",
+   "ref": "创 4:25",
+   "label": "夏娃",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-26",
+   "id": "seth",
+   "asset": "person.seth.prime",
+   "at": [
+    -0.2,
+    0.7
+   ],
+   "action": "塞特，夏娃说神另给她立了一个儿子",
+   "ref": "创 4:25",
+   "label": "塞特",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "该隐与亚伯献祭",
+   "focus": [
+    "cain",
+    "abel",
+    "grain_offering",
+    "sheep_abel",
+    "adam_a",
+    "eve_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-16",
+   "title": "该隐在田间杀弟",
+   "focus": [
+    "cain",
+    "abel"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-24",
+   "title": "该隐的后代",
+   "focus": [
+    "cain",
+    "city_enoch",
+    "lamech",
+    "tent_jabal",
+    "sheep_jabal"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "25-26",
+   "title": "塞特出生",
+   "focus": [
+    "adam_b",
+    "eve_b",
+    "seth"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "book": "john",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "耶稣安慰门徒说心里不要忧愁，你们信神也当信我；在我父的家里有许多住处，我去原是为你们预备地方，预备了就必再来接你们。多马问不知道往哪里去怎么知道那条路，耶稣说我就是道路、真理、生命，若不借着我没有人能到父那里去。腓力求主将父显给他们看，耶稣说人看见了我就是看见了父。又应许求父另外赐一位保惠师，就是真理的圣灵永远与门徒同在，不撇下他们为孤儿；回答非加略人犹大之问，留下自己的平安赐给门徒，末了因这世界的王将到，说起来我们走吧。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 楼房",
+  "ref": "约 14:1"
+ },
+ "time": {
+  "zh": "夜间（晚饭后）",
+  "ref": "约 14:30",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "upper_room",
+   "asset": "building.upper_room_jerusalem",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.0
+   ],
+   "scale": 1.4,
+   "action": "楼房临别讲论之处，末了耶稣说起来我们走吧",
+   "ref": "约 14:31",
+   "verses": "1-31",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.5
+   ],
+   "action": "安慰门徒，答多马、腓力与犹大问，应许真理圣灵并留下平安，末了起身同行",
+   "ref": "约 14:6",
+   "verses": "1-31",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      2.1,
+      0.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thomas",
+   "asset": "person.thomas.apostle",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    0.1
+   ],
+   "action": "问主不知道往哪里去怎么知道那条路",
+   "ref": "约 14:5",
+   "verses": "1-31",
+   "registered": true,
+   "label": "多马"
+  },
+  {
+   "id": "philip",
+   "asset": "person.philip.apostle",
+   "anchor": "front-right",
+   "at": [
+    -0.45,
+    0.55
+   ],
+   "action": "求主将父显给我们看就知足了",
+   "ref": "约 14:8",
+   "verses": "1-31",
+   "registered": true,
+   "label": "腓力"
+  },
+  {
+   "id": "judas_not_iscariot",
+   "asset": "person.judas_not_iscariot.apostle",
+   "anchor": "right",
+   "at": [
+    0.55,
+    0.5
+   ],
+   "action": "犹大（不是加略人犹大）问为何向我们显现不向世人显现",
+   "ref": "约 14:22",
+   "verses": "1-31",
+   "registered": true,
+   "label": "犹大"
+  },
+  {
+   "id": "eleven_apostles",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "left",
+   "at": [
+    1.45,
+    -0.15
+   ],
+   "count": 1,
+   "action": "其余门徒安静聆听临别教训与保惠师应许，末随主起身",
+   "ref": "约 14:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      2.9,
+      0.4
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "道路真理生命 · 答多马与腓力",
+   "focus": [
+    "upper_room",
+    "jesus",
+    "thomas",
+    "philip",
+    "eleven_apostles"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-24",
+   "title": "应许真理的圣灵 · 答犹大问",
+   "focus": [
+    "jesus",
+    "judas_not_iscariot",
+    "eleven_apostles"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "25-31",
+   "title": "留下平安 · 起身同行",
+   "focus": [
+    "upper_room",
+    "jesus",
+    "thomas",
+    "philip",
+    "judas_not_iscariot",
+    "eleven_apostles"
+   ]
+  }
+ ],
+ "qwenReview": {
+  "fixes": [
+   "time.sun 改为 night（接续约 13:30 夜间），替换全部非白名单资产：building.upper_room_jerusalem、person.jesus.adult、person.philip.apostle、person.group_eleven_apostles",
+   "移除未经登记的 prop.table_dinner 与不准确的多余道具，保持安静讲论章干净在场人物",
+   "补全全元素 verses、at、label 与 14:31 起身离席走位，按分段拆分为 3 个 shots"
+  ]
+ }
+}

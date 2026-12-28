@@ -1,0 +1,137 @@
+{
+ "book": "num",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "出埃及第二年正月，以色列人在西奈旷野守逾越节，并为因死尸不洁或远行者设二月十四日补守之例。立起帐幕那日起，日间有云彩、夜间有火形状遮盖法柜帐幕，云收起行、云停安营。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野会幕",
+  "ref": "民 9:1"
+ },
+ "time": {
+  "zh": "出埃及第二年正月十四日黄昏（及昼夜云火柱）",
+  "ref": "民 9:5",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-23",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.3
+   ],
+   "action": "法柜的帐幕",
+   "ref": "民 9:15",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-23",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    -0.8,
+    -1.6
+   ],
+   "action": "日间遮盖帐幕的云彩，指引安营起行",
+   "ref": "民 9:15",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-23",
+   "id": "pillar_fire",
+   "asset": "prop.pillar_of_fire",
+   "at": [
+    0.9,
+    -1.6
+   ],
+   "action": "从晚上到早晨如火形状显在帐幕上",
+   "ref": "民 9:15",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-14",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.5
+   ],
+   "action": "吩咐百姓守逾越节并求问补守条例",
+   "ref": "民 9:4",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-14",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.8,
+    0.5
+   ],
+   "action": "同摩西听不洁之人求问",
+   "ref": "民 9:6",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-14",
+   "id": "passover_bread",
+   "asset": "prop.prop_passover_bread_cup_hd",
+   "at": [
+    -2.3,
+    0.6
+   ],
+   "action": "无酵饼与苦菜守逾越节",
+   "ref": "民 9:11",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-23",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    3,
+    -0.4
+   ],
+   "action": "遵云彩引领安营起行的营帐",
+   "ref": "民 9:17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "第二年正月守逾越节与补守例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "passover_bread"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-23",
+   "title": "日间云彩夜间火柱引领行止",
+   "focus": [
+    "tabernacle",
+    "pillar_cloud",
+    "pillar_fire",
+    "camp_tent"
+   ]
+  }
+ ]
+}

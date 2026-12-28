@@ -1,0 +1,207 @@
+{
+ "book": "gen",
+ "chapter": 39,
+ "status": "reviewed",
+ "description": "约瑟被带下埃及去，法老的内臣护卫长埃及人波提乏从以实玛利人手下买了他；耶和华与他同在，主人就派他管理家务，把一切所有的都交在他手里。后来主人的妻天天和约瑟说话，约瑟不听从；她拉住他的衣裳，约瑟把衣裳丢在她手里，跑到外边去了。妇人叫家里的人来，反说约瑟要戏弄她，主人听了怒气发作，把约瑟下在王的囚犯被囚的监里。耶和华与约瑟同在，向他施恩，使他在司狱的眼前蒙恩，司狱就把监里所有的囚犯都交在约瑟手下。",
+ "place": {
+  "id": "gen_memphis_on",
+  "zh": "埃及 · 波提乏家与王的监",
+  "ref": "创 39:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 39:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "joseph",
+   "asset": "person.joseph.young",
+   "at": [
+    -0.8,
+    0.8
+   ],
+   "action": "被下到埃及，波提乏买了他，派他管理家务；拒绝主母，丢下衣裳跑到外边",
+   "ref": "创 39:1",
+   "label": "约瑟",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -1.7,
+      0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-6",
+   "id": "potiphar",
+   "asset": "person.potiphar.middle",
+   "at": [
+    1.0,
+    0.8
+   ],
+   "action": "法老的内臣护卫长，买了约瑟，把一切所有的都交在他手里",
+   "ref": "创 39:1",
+   "label": "波提乏",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-19",
+   "id": "house",
+   "asset": "building.house_nomad",
+   "at": [
+    2.6,
+    -0.8
+   ],
+   "action": "约瑟住在主人埃及人家里",
+   "ref": "创 39:2",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-19",
+   "id": "wife",
+   "asset": "person.potiphar_wife.young",
+   "at": [
+    0.7,
+    0.8
+   ],
+   "action": "天天对约瑟说话，拉住他的衣裳，反说他要戏弄她",
+   "ref": "创 39:7",
+   "label": "主母",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "14-15",
+   "id": "housemen",
+   "asset": "person.egyptian.placeholder",
+   "at": [
+    -3.0,
+    1.1
+   ],
+   "action": "被主母叫来听她诉说的家里人",
+   "ref": "创 39:14",
+   "count": 2,
+   "spread": 0.6,
+   "label": "家人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "16-19",
+   "id": "potiphar_return",
+   "asset": "person.potiphar.middle",
+   "at": [
+    2.3,
+    0.9
+   ],
+   "action": "回家听妻子的话，怒气发作",
+   "ref": "创 39:16",
+   "label": "波提乏",
+   "enterFrom": "potiphar",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-23",
+   "id": "joseph_prison",
+   "asset": "person.joseph_prime_prison_interpreter",
+   "at": [
+    -0.8,
+    0.8
+   ],
+   "action": "被下在王的囚犯被囚的监里，得司狱喜悦，管理监里一切事",
+   "ref": "创 39:20",
+   "label": "约瑟",
+   "enterFrom": "joseph",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-23",
+   "id": "prison",
+   "asset": "building.prison_egyptian_hd",
+   "at": [
+    2.4,
+    -0.9
+   ],
+   "action": "王的囚犯被囚的监",
+   "ref": "创 39:20",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-23",
+   "id": "jailer",
+   "asset": "person.egyptian.placeholder",
+   "at": [
+    0.7,
+    0.9
+   ],
+   "action": "把监里的囚犯都交在约瑟手下的司狱",
+   "ref": "创 39:21",
+   "label": "司狱",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-23",
+   "id": "prisoners",
+   "asset": "person.nations.placeholder",
+   "at": [
+    -2.9,
+    1.0
+   ],
+   "action": "监里的囚犯",
+   "ref": "创 39:22",
+   "count": 2,
+   "spread": 0.6,
+   "label": "囚犯",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "波提乏家",
+   "focus": [
+    "joseph",
+    "potiphar",
+    "house"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-19",
+   "title": "拒绝主母",
+   "focus": [
+    "joseph",
+    "wife",
+    "housemen",
+    "potiphar_return"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-23",
+   "title": "监里蒙恩",
+   "focus": [
+    "joseph_prison",
+    "jailer",
+    "prison",
+    "prisoners"
+   ]
+  }
+ ]
+}

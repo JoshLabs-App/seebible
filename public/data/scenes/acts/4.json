@@ -1,0 +1,236 @@
+{
+  "book": "acts",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "祭司、守殿官与撒都该人恼怒使徒传说死人复活，下手拿住二人押到次日；听道信主的人甚多，男丁数目约到五千。次日官府长老与大祭司亚那该亚法聚集审问，彼得声明除耶稣外别无拯救；官长见治好的人站着无话可驳遂恐吓释放。二人回会友处述说经过，众人同心高声祷告求主使仆人大放胆量并行神迹；祷告完了聚会地方震动，众人被圣灵充满。信的人一心一意凡物公用，卖掉田产房屋放使徒脚前分给各人；生在居比路的利未人约瑟（巴拿巴）也卖田将价银献上。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷 · 圣殿与公会",
+    "ref": "徒 4:1-6"
+  },
+  "time": {
+    "zh": "天已晚了至次日",
+    "ref": "徒 4:3",
+    "sun": "dusk"
+  },
+  "elements": [
+    {
+      "id": "temple",
+      "asset": "building.temple_herod_hd",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -2.1
+      ],
+      "action": "使徒在殿里向百姓讲道",
+      "ref": "徒 4:1",
+      "verses": "1-4",
+      "registered": true
+    },
+    {
+      "id": "upper_room",
+      "asset": "building.upper_room_jerusalem",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -2.1
+      ],
+      "action": "门徒聚会处同心祷告震动并凡物公用",
+      "ref": "徒 4:23",
+      "verses": "23-37",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -0.1
+      ],
+      "action": "被圣灵充满在公会放胆分诉，获释后回会友处",
+      "ref": "徒 4:8",
+      "verses": "1-37",
+      "registered": true,
+      "label": "彼得",
+      "walk": [
+        {
+          "from": 23,
+          "at": [
+            1,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john",
+      "asset": "person.john.apostle",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        -0.2
+      ],
+      "action": "约翰同彼得受审后回聚会处祷告",
+      "ref": "徒 4:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "约翰",
+      "walk": [
+        {
+          "from": 23,
+          "at": [
+            0.2,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lame_man",
+      "asset": "person.lame_man_gate.adult",
+      "anchor": "center",
+      "at": [
+        0.3,
+        0.2
+      ],
+      "action": "治好了的人站在使徒旁边叫公会无可驳斥",
+      "ref": "徒 4:14",
+      "verses": "14-22",
+      "registered": true,
+      "label": "瘸腿者"
+    },
+    {
+      "id": "annas",
+      "asset": "person.annas.elder",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.7
+      ],
+      "action": "大祭司亚那在公会审问使徒",
+      "ref": "徒 4:6",
+      "verses": "5-22",
+      "registered": true,
+      "label": "亚那"
+    },
+    {
+      "id": "caiaphas",
+      "asset": "person.caiaphas.elder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.6
+      ],
+      "action": "该亚法同在公会审问使徒",
+      "ref": "徒 4:6",
+      "verses": "5-22",
+      "registered": true,
+      "label": "该亚法"
+    },
+    {
+      "id": "sanhedrin",
+      "asset": "person.group_sanhedrin_elders",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -1.2
+      ],
+      "action": "官府长老和文士在耶路撒冷聚集",
+      "ref": "徒 4:5",
+      "verses": "5-22",
+      "registered": true,
+      "label": "公会众人"
+    },
+    {
+      "id": "barnabas",
+      "asset": "person.barnabas.apostle",
+      "anchor": "center",
+      "at": [
+        2.1,
+        0.3
+      ],
+      "action": "巴拿巴卖了田地把价银放在使徒脚前",
+      "ref": "徒 4:36",
+      "verses": "36-37",
+      "registered": true,
+      "label": "巴拿巴"
+    },
+    {
+      "id": "believers_temple",
+      "asset": "person.group_early_church_believers",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        1.1
+      ],
+      "action": "听道信主男丁约五千（圣殿听道）",
+      "ref": "徒 4:4",
+      "verses": "4",
+      "registered": true,
+      "label": "信主众人"
+    },
+    {
+      "id": "believers_gather",
+      "asset": "person.group_early_church_believers",
+      "anchor": "center",
+      "at": [
+        0.8,
+        1.1
+      ],
+      "action": "使徒获释后回到会友那里同心合意祷告",
+      "ref": "徒 4:23",
+      "verses": "23-37",
+      "registered": true,
+      "label": "众门徒"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "彼得约翰被拿收押五千男丁信主",
+      "focus": [
+        "temple",
+        "peter",
+        "john",
+        "believers_temple"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-22",
+      "title": "公会受审宣告除耶稣别无拯救",
+      "focus": [
+        "peter",
+        "john",
+        "lame_man",
+        "annas",
+        "caiaphas",
+        "sanhedrin"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "23-31",
+      "title": "会友高声祷告聚处震动得圣灵",
+      "focus": [
+        "upper_room",
+        "peter",
+        "john",
+        "believers_gather"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "32-37",
+      "title": "信徒卖产分给各人与巴拿巴献银",
+      "focus": [
+        "upper_room",
+        "peter",
+        "barnabas",
+        "believers_gather"
+      ]
+    }
+  ]
+}

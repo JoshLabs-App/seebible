@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "劝离开基督道理开端进到完全，警告蒙光照尝天恩而离弃者难从新懊悔，如田地喝屡次雨水却长荆棘便被废弃焚烧。勉效法亚伯拉罕恒久忍耐承受应许；神指着自己起誓显明旨意不改，这通入幔内的指望如灵魂坚固之锚，因耶稣作先锋进入。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 6:1",
+      "verses": "1-20",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "离开开端竭力进到完全",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-20",
+      "title": "神起誓立应许作灵魂之锚",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "book": "1kgs",
+  "chapter": 16,
+  "status": "reviewed",
+  "description": "耶和华的话临到哈拿尼的儿子耶户，责备以色列王巴沙行耶罗波安所行的道；巴沙葬在得撒，儿子以拉在得撒家宰亚杂家里喝醉，被管理一半战车的心利杀死，心利灭了巴沙全家。民在基比顿营中立元帅暗利为王，暗利围困得撒，心利放火焚烧王宫自焚；暗利用二他连得银子买了撒玛利亚山造城。暗利的儿子亚哈娶西顿王谒巴力的女儿耶洗别，在撒玛利亚为巴力筑坛；伯特利人希伊勒重修耶利哥城。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "得撒 · 撒玛利亚",
+    "ref": "王上 16:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 16:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "baasha",
+      "asset": "person.baasha.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "被先知责备行耶罗波安所行的道的以色列王",
+      "ref": "王上 16:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "巴沙"
+    },
+    {
+      "id": "jehu_prophet",
+      "asset": "person.jehu_prophet.prophet",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "哈拿尼的儿子，奉耶和华的话责备巴沙的先知",
+      "ref": "王上 16:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "耶户"
+    },
+    {
+      "id": "baasha_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        2.0,
+        -0.6
+      ],
+      "action": "巴沙葬在得撒的坟墓",
+      "ref": "王上 16:6",
+      "verses": "6",
+      "registered": true
+    },
+    {
+      "id": "arza_house",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.8
+      ],
+      "action": "得撒家宰亚杂的家",
+      "ref": "王上 16:9",
+      "verses": "8-10",
+      "registered": true
+    },
+    {
+      "id": "elah",
+      "asset": "person.elah.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "在家宰亚杂家里喝醉被心利所杀的以色列王",
+      "ref": "王上 16:9",
+      "verses": "8-10",
+      "registered": true,
+      "label": "以拉"
+    },
+    {
+      "id": "arza",
+      "asset": "person.obadiah_steward.prime",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.5
+      ],
+      "action": "以拉在他家里喝醉的得撒家宰",
+      "ref": "王上 16:9",
+      "verses": "9-10",
+      "registered": true,
+      "label": "亚杂"
+    },
+    {
+      "id": "feast_cup",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.6
+      ],
+      "action": "以拉喝醉时所用的杯",
+      "ref": "王上 16:9",
+      "verses": "9-10",
+      "registered": true
+    },
+    {
+      "id": "zimri_a",
+      "asset": "person.zimri.king",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.3
+      ],
+      "action": "管理一半战车的臣子，进去杀了以拉并篡位",
+      "ref": "王上 16:9",
+      "verses": "9-12",
+      "registered": true,
+      "label": "心利"
+    },
+    {
+      "id": "zimri_chariots",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        2.8,
+        -0.6
+      ],
+      "action": "心利所管理的一半战车（摆列代表）",
+      "ref": "王上 16:9",
+      "verses": "9",
+      "registered": true
+    },
+    {
+      "id": "camp",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.2
+      ],
+      "action": "民在基比顿围攻非利士时安的营",
+      "ref": "王上 16:15",
+      "verses": "15-16",
+      "registered": true
+    },
+    {
+      "id": "omri_a",
+      "asset": "person.omri.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "被民在营中立为以色列王的元帅暗利",
+      "ref": "王上 16:15",
+      "verses": "15-16",
+      "registered": true,
+      "label": "暗利"
+    },
+    {
+      "id": "camp_soldiers",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.6
+      ],
+      "count": 6,
+      "spread": 0.4,
+      "action": "在营中立暗利作王的以色列众人（摆列代表）",
+      "ref": "王上 16:16",
+      "verses": "15-16",
+      "registered": true,
+      "label": "营中众人"
+    },
+    {
+      "id": "tirzah_palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "心利放火焚烧的得撒王宫",
+      "ref": "王上 16:18",
+      "verses": "17-20",
+      "registered": true
+    },
+    {
+      "id": "fire",
+      "asset": "prop.torch_fire",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.0
+      ],
+      "count": 2,
+      "spread": 0.8,
+      "action": "心利在宫中放的火",
+      "ref": "王上 16:18",
+      "verses": "18",
+      "registered": true
+    },
+    {
+      "id": "omri_b",
+      "asset": "person.omri.king",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.4
+      ],
+      "action": "率领以色列众人围困得撒",
+      "ref": "王上 16:17",
+      "verses": "17-20",
+      "registered": true,
+      "label": "暗利",
+      "enterFrom": "omri_a"
+    },
+    {
+      "id": "zimri_b",
+      "asset": "person.zimri.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -0.2
+      ],
+      "action": "见城破失，进王宫卫所放火自焚",
+      "ref": "王上 16:18",
+      "verses": "17-20",
+      "registered": true,
+      "label": "心利",
+      "enterFrom": "zimri_a"
+    },
+    {
+      "id": "siege_army",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.6
+      ],
+      "count": 6,
+      "spread": 0.4,
+      "action": "随暗利围困得撒的以色列众人（摆列代表）",
+      "ref": "王上 16:17",
+      "verses": "17",
+      "registered": true,
+      "label": "围城兵"
+    },
+    {
+      "id": "omri_c",
+      "asset": "person.omri.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "买撒玛利亚山造城，作恶比以前的列王更甚",
+      "ref": "王上 16:23",
+      "verses": "21-28",
+      "registered": true,
+      "label": "暗利",
+      "enterFrom": "omri_b"
+    },
+    {
+      "id": "shemer",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "以二他连得银子卖撒玛利亚山给暗利的山的原主撒玛",
+      "ref": "王上 16:24",
+      "verses": "24",
+      "registered": true,
+      "label": "撒玛"
+    },
+    {
+      "id": "samaria_hill_city",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.8
+      ],
+      "action": "暗利在山上所造、起名撒玛利亚的城",
+      "ref": "王上 16:24",
+      "verses": "24",
+      "registered": true
+    },
+    {
+      "id": "omri_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.6
+      ],
+      "action": "暗利葬在撒玛利亚的坟墓",
+      "ref": "王上 16:28",
+      "verses": "28",
+      "registered": true
+    },
+    {
+      "id": "palace_a",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.6
+      ],
+      "action": "亚哈在撒玛利亚的王宫",
+      "ref": "王上 16:29",
+      "verses": "29-33",
+      "registered": true
+    },
+    {
+      "id": "ahab",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "行耶和华眼中看为恶的事，事奉敬拜巴力",
+      "ref": "王上 16:29",
+      "verses": "29-33",
+      "registered": true,
+      "label": "亚哈"
+    },
+    {
+      "id": "jezebel",
+      "asset": "person.jezebel.queen",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "西顿王谒巴力的女儿，亚哈所娶的妻",
+      "ref": "王上 16:31",
+      "verses": "31-33",
+      "registered": true,
+      "label": "耶洗别"
+    },
+    {
+      "id": "baal_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        2.0,
+        -0.4
+      ],
+      "action": "亚哈在撒玛利亚巴力庙里为巴力所筑的坛",
+      "ref": "王上 16:32",
+      "verses": "32",
+      "registered": true
+    },
+    {
+      "id": "hiel",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "重修耶利哥城的伯特利人希伊勒",
+      "ref": "王上 16:34",
+      "verses": "34",
+      "registered": true,
+      "label": "希伊勒"
+    },
+    {
+      "id": "jericho",
+      "asset": "building.jericho_fallen_walls",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.9
+      ],
+      "action": "被希伊勒重修的耶利哥城",
+      "ref": "王上 16:34",
+      "verses": "34",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "耶户责备巴沙巴沙葬在得撒",
+      "focus": [
+        "baasha",
+        "jehu_prophet",
+        "baasha_tomb"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-14",
+      "title": "心利在得撒杀以拉篡位灭巴沙家",
+      "focus": [
+        "arza_house",
+        "elah",
+        "arza",
+        "feast_cup",
+        "zimri_a",
+        "zimri_chariots"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "15-16",
+      "title": "民在基比顿营中立暗利作王",
+      "focus": [
+        "camp",
+        "omri_a",
+        "camp_soldiers"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "17-20",
+      "title": "暗利围困得撒心利自焚",
+      "focus": [
+        "tirzah_palace",
+        "fire",
+        "omri_b",
+        "zimri_b",
+        "siege_army"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "21-28",
+      "title": "暗利买撒玛利亚山建城",
+      "focus": [
+        "omri_c",
+        "shemer",
+        "samaria_hill_city",
+        "omri_tomb"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "29-33",
+      "title": "亚哈娶耶洗别事奉巴力",
+      "focus": [
+        "palace_a",
+        "ahab",
+        "jezebel",
+        "baal_altar"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "34-34",
+      "title": "希伊勒重修耶利哥城",
+      "focus": [
+        "hiel",
+        "jericho"
+      ]
+    }
+  ]
+}

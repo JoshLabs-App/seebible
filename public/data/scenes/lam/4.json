@@ -1,0 +1,50 @@
+{
+ "book": "lam",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "痛陈黄金失光、圣所石头倒在市口，锡安贵胄枯干黑如煤炭，妇人饥极煮子为食，列王原不信敌能入耶路撒冷城门。；指明惨祸因先知祭司在城中流义人血，百姓盼望外邦援助枉然、受膏者在坑中被捉，宣告锡安刑罚受足而以东必喝苦杯。（城破废墟哀歌，安静背景，不具象化诗歌比喻。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷废墟",
+  "ref": "哀 4:1"
+ },
+ "time": {
+  "zh": "耶路撒冷沦陷后",
+  "ref": "哀 4:1",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米在耶路撒冷废墟前作哀歌哭泣祈求",
+   "ref": "哀 4:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "耶利米"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "饥荒惨象与圣所石头倾倒",
+   "focus": [
+    "jeremiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-22",
+   "title": "先知祭司流血与受膏者被捉",
+   "focus": [
+    "jeremiah"
+   ]
+  }
+ ]
+}

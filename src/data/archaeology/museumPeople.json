@@ -1,0 +1,1373 @@
+{
+  "people": [
+    {
+      "id": "david",
+      "nameZh": "大卫",
+      "keys": [
+        "1sam:david",
+        "2sam:david",
+        "1kgs:david",
+        "1chr:david",
+        "ps:david"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "tel_dan_stele",
+          "link": "named",
+          "note": "碑上写着“大卫家”，指他建立的王朝。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "mesha_stele",
+          "link": "likely",
+          "note": "碑上有一处残缺，有人读作“大卫家”，学者仍在讨论。"
+        },
+        {
+          "cityId": "jerusalem",
+          "cardId": "city_of_david_ridge",
+          "link": "context",
+          "note": "他攻取锡安保障以后住在这道山脊上，称为大卫城。"
+        }
+      ]
+    },
+    {
+      "id": "solomon",
+      "nameZh": "所罗门",
+      "keys": [
+        "1kgs:solomon",
+        "2chr:solomon",
+        "1chr:solomon",
+        "prov:solomon",
+        "song:solomon",
+        "ps:solomon"
+      ],
+      "cards": [
+        {
+          "cityId": "jerusalem",
+          "cardId": "solomon_temple_complex",
+          "link": "context",
+          "note": "他在位第四年开始建造圣殿。"
+        },
+        {
+          "cityId": "jerusalem",
+          "cardId": "solomon_bronze_altar_and_sea",
+          "link": "context",
+          "note": "铜坛和铜海都是他为圣殿所造。"
+        }
+      ]
+    },
+    {
+      "id": "rehoboam",
+      "nameZh": "罗波安",
+      "keys": [
+        "1kgs:rehoboam",
+        "2chr:rehoboam"
+      ],
+      "cards": [
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "shishak_karnak_relief",
+          "link": "context",
+          "note": "他在位第五年，示撒上来攻取耶路撒冷。浮雕没有写他的名字。"
+        }
+      ]
+    },
+    {
+      "id": "shishak",
+      "nameZh": "示撒",
+      "keys": [
+        "2chr:shishak"
+      ],
+      "cards": [
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "shishak_karnak_relief",
+          "link": "named",
+          "note": "一般认为他就是法老舍顺克一世，浮雕是他的凯旋记录。"
+        }
+      ]
+    },
+    {
+      "id": "omri",
+      "nameZh": "暗利",
+      "keys": [
+        "1kgs:omri"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "mesha_stele",
+          "link": "named",
+          "note": "碑文写以色列王暗利压制摩押。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "black_obelisk",
+          "link": "named",
+          "note": "题记称耶户为“暗利之子”，用的是他的名字。"
+        }
+      ]
+    },
+    {
+      "id": "ahab",
+      "nameZh": "亚哈",
+      "keys": [
+        "1kgs:ahab",
+        "2chr:ahab"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "kurkh_monolith",
+          "link": "named",
+          "note": "对方联军名单里有“以色列人亚哈”。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "samaria_ivories",
+          "link": "context",
+          "note": "列王纪上 22:39 记他修造象牙宫。"
+        }
+      ]
+    },
+    {
+      "id": "mesha",
+      "nameZh": "米沙",
+      "keys": [
+        "2kgs:mesha"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "mesha_stele",
+          "link": "named",
+          "note": "这块碑是他自己立的。"
+        }
+      ]
+    },
+    {
+      "id": "jehu",
+      "nameZh": "耶户",
+      "keys": [
+        "2kgs:jehu",
+        "2chr:jehu"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "black_obelisk",
+          "link": "named",
+          "note": "题记写收了耶户的贡物。跪着的是他本人还是使臣没有定论，少数学者认为题记指另一位王。"
+        }
+      ]
+    },
+    {
+      "id": "joram_israel",
+      "nameZh": "约兰（以色列王）",
+      "keys": [
+        "2kgs:joram_israel",
+        "2chr:joram_israel"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "tel_dan_stele",
+          "link": "likely",
+          "note": "碑上被杀的以色列王名字残缺，多数学者补读为约兰。"
+        }
+      ]
+    },
+    {
+      "id": "ahaziah_judah",
+      "nameZh": "亚哈谢（犹大王）",
+      "keys": [
+        "2kgs:ahaziah_judah",
+        "2chr:ahaziah"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "tel_dan_stele",
+          "link": "likely",
+          "note": "碑上被杀的“大卫家”的王名字残缺，多数学者补读为亚哈谢。"
+        }
+      ]
+    },
+    {
+      "id": "hazael",
+      "nameZh": "哈薛",
+      "keys": [
+        "2kgs:hazael"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "tel_dan_stele",
+          "link": "likely",
+          "note": "多数学者认为立碑的亚兰王就是他，碑上没有留下他的名字。"
+        }
+      ]
+    },
+    {
+      "id": "amos",
+      "nameZh": "阿摩司",
+      "keys": [
+        "amos:amos"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "samaria_ivories",
+          "link": "context",
+          "note": "他责备撒玛利亚人躺卧在象牙床上（摩 6:4）。"
+        }
+      ]
+    },
+    {
+      "id": "hezekiah",
+      "nameZh": "希西家",
+      "keys": [
+        "2kgs:hezekiah",
+        "2chr:hezekiah",
+        "isa:hezekiah"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "hezekiah_bulla",
+          "link": "named",
+          "note": "泥印上有他的名字和父亲亚哈斯的名字。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "taylor_prism",
+          "link": "named",
+          "note": "西拿基立写自己把希西家困在耶路撒冷。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "siloam_inscription",
+          "link": "context",
+          "note": "多数学者认为铭文记的就是他挖的水道，铭文没有写王的名字。"
+        },
+        {
+          "cityId": "jerusalem",
+          "cardId": "gihon_spring_and_hezekiah_tunnel",
+          "link": "context",
+          "note": "他塞住基训的上源，引水直下到大卫城的西边（代下 32:30）。"
+        },
+        {
+          "cityId": "nineveh_susa",
+          "cardId": "lachish_siege_ramp_gate",
+          "link": "context",
+          "note": "拉吉在他作王的时候被亚述围攻。"
+        }
+      ]
+    },
+    {
+      "id": "ahaz",
+      "nameZh": "亚哈斯",
+      "keys": [
+        "2kgs:ahaz",
+        "2chr:ahaz",
+        "isa:ahaz"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "hezekiah_bulla",
+          "link": "named",
+          "note": "泥印写明希西家是亚哈斯的儿子。"
+        }
+      ]
+    },
+    {
+      "id": "sennacherib",
+      "nameZh": "西拿基立",
+      "keys": [
+        "2kgs:sennacherib",
+        "2chr:sennacherib",
+        "isa:sennacherib"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "taylor_prism",
+          "link": "named",
+          "note": "这是他自己的战功记录。"
+        },
+        {
+          "cityId": "nineveh_susa",
+          "cardId": "nineveh_sennacherib_palace_lachish",
+          "link": "named",
+          "note": "拉吉浮雕出自他的王宫，题记写着他的名字。"
+        },
+        {
+          "cityId": "nineveh_susa",
+          "cardId": "lachish_siege_ramp_gate",
+          "link": "context",
+          "note": "他的军队攻打拉吉时堆起的土坡还在原处。"
+        }
+      ]
+    },
+    {
+      "id": "isaiah",
+      "nameZh": "以赛亚",
+      "keys": [
+        "isa:isaiah",
+        "2kgs:isaiah",
+        "2chr:isaiah"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "great_isaiah_scroll",
+          "link": "context",
+          "note": "这卷死海古卷抄的是以赛亚书。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "sargon_relief",
+          "link": "context",
+          "note": "以赛亚书 20:1 提到撒珥根，这座王宫就是撒珥根的。"
+        }
+      ]
+    },
+    {
+      "id": "shebna",
+      "nameZh": "舍伯那",
+      "keys": [
+        "isa:shebna"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "shebna_lintel",
+          "link": "likely",
+          "note": "墓主是“家宰”，名字残缺。认作舍伯那是学者的推想。"
+        }
+      ]
+    },
+    {
+      "id": "jehoiachin",
+      "nameZh": "约雅斤",
+      "keys": [
+        "2kgs:jehoiachin",
+        "2chr:jehoiachin",
+        "jer:jehoiachin"
+      ],
+      "cards": [
+        {
+          "cityId": "babylon",
+          "cardId": "bab_jehoiachin_rations",
+          "link": "named",
+          "note": "泥板写明配给犹大王约雅斤的油。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "nebuchadnezzar_chronicle",
+          "link": "context",
+          "note": "泥板记尼布甲尼撒捉了犹大的王，按年代就是他，但没有写名字。"
+        }
+      ]
+    },
+    {
+      "id": "zedekiah",
+      "nameZh": "西底家",
+      "keys": [
+        "2kgs:zedekiah",
+        "2chr:zedekiah",
+        "jer:zedekiah"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "nebuchadnezzar_chronicle",
+          "link": "context",
+          "note": "泥板记巴比伦另立一王，按年代就是他，但没有写名字。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "lachish_letters",
+          "link": "context",
+          "note": "书信写在他作王的末年，犹大快要亡国的时候。"
+        }
+      ]
+    },
+    {
+      "id": "jeremiah",
+      "nameZh": "耶利米",
+      "keys": [
+        "jer:jeremiah",
+        "2chr:jeremiah",
+        "lam:jeremiah"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "lachish_letters",
+          "link": "context",
+          "note": "耶利米书 34:7 提到的拉吉和亚西加，书信里也有。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "nebo_sarsekim_tablet",
+          "link": "context",
+          "note": "耶利米书 39:3 记下的巴比伦首领，有一位与泥板上的人很接近。"
+        },
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "elephantine_papyri",
+          "link": "context",
+          "note": "耶利米书 44 章是对住在埃及的犹大人说的。象岛的犹太人什么时候到埃及，没有定论。"
+        }
+      ]
+    },
+    {
+      "id": "nebuchadnezzar",
+      "nameZh": "尼布甲尼撒",
+      "keys": [
+        "2kgs:nebuchadnezzar",
+        "dan:nebuchadnezzar",
+        "jer:nebuchadnezzar",
+        "2chr:nebuchadnezzar"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "nebuchadnezzar_chronicle",
+          "link": "named",
+          "note": "逐年记他作王时的征战。"
+        },
+        {
+          "cityId": "babylon",
+          "cardId": "bab_ishtar_gate",
+          "link": "named",
+          "note": "这座城门是他修建的，留有他的建造铭文。"
+        },
+        {
+          "cityId": "babylon",
+          "cardId": "bab_southern_palace_throne",
+          "link": "context",
+          "note": "这是他在巴比伦的王宫。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "nebo_sarsekim_tablet",
+          "link": "named",
+          "note": "泥板的日期写在他在位第十年。"
+        }
+      ]
+    },
+    {
+      "id": "ezekiel",
+      "nameZh": "以西结",
+      "keys": [
+        "ezek:ezekiel"
+      ],
+      "cards": [
+        {
+          "cityId": "babylon",
+          "cardId": "bab_chebar_canal",
+          "link": "context",
+          "note": "他在迦巴鲁河边被掳的人中看见异象（结 1:1）。"
+        }
+      ]
+    },
+    {
+      "id": "belshazzar",
+      "nameZh": "伯沙撒",
+      "keys": [
+        "dan:belshazzar"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "nabonidus_cylinder",
+          "link": "named",
+          "note": "拿波尼度在铭文里为长子伯沙撒祈求。"
+        },
+        {
+          "cityId": "babylon",
+          "cardId": "bab_southern_palace_throne",
+          "link": "context",
+          "note": "常有人推想他的大宴就设在这座王宫，经文没有写是哪一座。"
+        }
+      ]
+    },
+    {
+      "id": "daniel",
+      "nameZh": "但以理",
+      "keys": [
+        "dan:daniel"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "nabonidus_cylinder",
+          "link": "context",
+          "note": "但以理书 5 章的伯沙撒王，在这里找到了同时代的记录。"
+        },
+        {
+          "cityId": "babylon",
+          "cardId": "bab_ishtar_gate",
+          "link": "context",
+          "note": "他在巴比伦的年间，尼布甲尼撒修建了这座城门。"
+        }
+      ]
+    },
+    {
+      "id": "cyrus",
+      "nameZh": "古列",
+      "keys": [
+        "ezra:cyrus",
+        "2chr:cyrus"
+      ],
+      "cards": [
+        {
+          "cityId": "babylon",
+          "cardId": "bab_cyrus_cylinder",
+          "link": "named",
+          "note": "这是以他的名义写的。圆柱没有提到犹大人。"
+        }
+      ]
+    },
+    {
+      "id": "zerubbabel",
+      "nameZh": "所罗巴伯",
+      "keys": [
+        "ezra:zerubbabel",
+        "hag:zerubbabel",
+        "zech:zerubbabel"
+      ],
+      "cards": [
+        {
+          "cityId": "jerusalem",
+          "cardId": "zerubbabel_return_temple",
+          "link": "context",
+          "note": "他带领归回的人重建圣殿。"
+        }
+      ]
+    },
+    {
+      "id": "darius",
+      "nameZh": "大利乌",
+      "keys": [
+        "ezra:darius"
+      ],
+      "cards": [
+        {
+          "cityId": "nineveh_susa",
+          "cardId": "susa_apadana_throne_hall",
+          "link": "context",
+          "note": "书珊的王宫由他开始兴建。"
+        }
+      ]
+    },
+    {
+      "id": "ahasuerus",
+      "nameZh": "亚哈随鲁",
+      "keys": [
+        "esth:ahasuerus"
+      ],
+      "cards": [
+        {
+          "cityId": "nineveh_susa",
+          "cardId": "susa_apadana_throne_hall",
+          "link": "context",
+          "note": "以斯帖记 1 章的筵席就在书珊城。他通常被认作波斯王薛西一世。"
+        }
+      ]
+    },
+    {
+      "id": "esther",
+      "nameZh": "以斯帖",
+      "keys": [
+        "esth:esther"
+      ],
+      "cards": [
+        {
+          "cityId": "nineveh_susa",
+          "cardId": "susa_courtyard_ester_mordecai",
+          "link": "context",
+          "note": "她进王宫的内院去见王，事在书珊（斯 5:1）。"
+        }
+      ]
+    },
+    {
+      "id": "mordecai",
+      "nameZh": "末底改",
+      "keys": [
+        "esth:mordecai"
+      ],
+      "cards": [
+        {
+          "cityId": "nineveh_susa",
+          "cardId": "susa_courtyard_ester_mordecai",
+          "link": "context",
+          "note": "他坐在书珊的朝门（斯 2:19）。"
+        }
+      ]
+    },
+    {
+      "id": "nehemiah",
+      "nameZh": "尼希米",
+      "keys": [
+        "neh:nehemiah"
+      ],
+      "cards": [
+        {
+          "cityId": "nineveh_susa",
+          "cardId": "susa_apadana_throne_hall",
+          "link": "context",
+          "note": "他听见耶路撒冷的消息时，正在书珊城的宫中（尼 1:1）。"
+        }
+      ]
+    },
+    {
+      "id": "sanballat",
+      "nameZh": "参巴拉",
+      "keys": [
+        "neh:sanballat"
+      ],
+      "cards": [
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "elephantine_papyri",
+          "link": "named",
+          "note": "前 407 年的一封信写有撒玛利亚省长参巴拉的名字，并提到他的两个儿子。一般认为他就是尼希米记里的参巴拉。"
+        }
+      ]
+    },
+    {
+      "id": "noah",
+      "nameZh": "挪亚",
+      "keys": [
+        "gen:noah"
+      ],
+      "cards": [
+        {
+          "cityId": "ur_shinar",
+          "cardId": "ararat_noah_ark_tebah",
+          "link": "context",
+          "note": "方舟停在亚拉腊山上（创 8:4）。至今没有得到确认的方舟遗迹。"
+        }
+      ]
+    },
+    {
+      "id": "abraham",
+      "nameZh": "亚伯拉罕",
+      "keys": [
+        "gen:abraham",
+        "gen:abram"
+      ],
+      "cards": [
+        {
+          "cityId": "ur_shinar",
+          "cardId": "ur_courtyard_houses",
+          "link": "context",
+          "note": "他出身迦勒底的吾珥。这些民居让人看到那时城里人怎样居住。"
+        },
+        {
+          "cityId": "ur_shinar",
+          "cardId": "haran_beehive_wells",
+          "link": "context",
+          "note": "他离开吾珥以后住在哈兰。"
+        },
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "beni_hasan_asiatics",
+          "link": "context",
+          "note": "他也曾下到埃及。壁画画的是另一群亚洲来的人，不是他。"
+        }
+      ]
+    },
+    {
+      "id": "jacob",
+      "nameZh": "雅各",
+      "keys": [
+        "gen:jacob"
+      ],
+      "cards": [
+        {
+          "cityId": "ur_shinar",
+          "cardId": "haran_beehive_wells",
+          "link": "context",
+          "note": "他在哈兰附近田间的井旁遇见拉结（创 29 章）。"
+        },
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "avaris_goshen",
+          "link": "context",
+          "note": "他全家下埃及，住在歌珊地。"
+        }
+      ]
+    },
+    {
+      "id": "joseph",
+      "nameZh": "约瑟",
+      "keys": [
+        "gen:joseph"
+      ],
+      "cards": [
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "avaris_goshen",
+          "link": "context",
+          "note": "他把父亲和弟兄安置在歌珊地。"
+        },
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "heliopolis_obelisk",
+          "link": "context",
+          "note": "他娶了安城祭司的女儿亚西纳。"
+        }
+      ]
+    },
+    {
+      "id": "asenath",
+      "nameZh": "亚西纳",
+      "keys": [
+        "gen:asenath"
+      ],
+      "cards": [
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "heliopolis_obelisk",
+          "link": "context",
+          "note": "她的父亲波提非拉是安城的祭司。"
+        }
+      ]
+    },
+    {
+      "id": "moses",
+      "nameZh": "摩西",
+      "keys": [
+        "exo:moses",
+        "lev:moses",
+        "num:moses",
+        "deu:moses",
+        "ps:moses",
+        "matt:moses",
+        "mark:moses",
+        "luke:moses"
+      ],
+      "cards": [
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "rekhmire_brickmakers",
+          "link": "context",
+          "note": "他出去看他弟兄的重担（出 2:11）。壁画画的是同类的做砖苦工，画中人不是以色列人。"
+        },
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "pi_rameses",
+          "link": "context",
+          "note": "以色列人从兰塞起行出埃及（出 12:37）。"
+        },
+        {
+          "cityId": "sinai_tabernacle",
+          "cardId": "sinai_wilderness_tabernacle",
+          "link": "context",
+          "note": "会幕照着山上指示他的样式建造。"
+        }
+      ]
+    },
+    {
+      "id": "aaron",
+      "nameZh": "亚伦",
+      "keys": [
+        "exo:aaron",
+        "lev:aaron",
+        "num:aaron"
+      ],
+      "cards": [
+        {
+          "cityId": "sinai_tabernacle",
+          "cardId": "sinai_golden_incense_altar",
+          "link": "context",
+          "note": "他每早晚在这坛上烧香（出 30:7–8）。"
+        }
+      ]
+    },
+    {
+      "id": "bezalel",
+      "nameZh": "比撒列",
+      "keys": [
+        "exo:bezalel"
+      ],
+      "cards": [
+        {
+          "cityId": "sinai_tabernacle",
+          "cardId": "sinai_ark_of_covenant",
+          "link": "context",
+          "note": "约柜是他用皂荚木做的（出 37:1）。"
+        }
+      ]
+    },
+    {
+      "id": "pharaoh_oppression",
+      "nameZh": "苦待以色列人的法老",
+      "keys": [
+        "exo:pharaoh_oppression"
+      ],
+      "cards": [
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "pi_rameses",
+          "link": "context",
+          "note": "以色列人为他建造积货城兰塞（出 1:11）。经文没有写出这位法老的名字。"
+        }
+      ]
+    },
+    {
+      "id": "pharaoh_exodus",
+      "nameZh": "出埃及时的法老",
+      "keys": [
+        "exo:pharaoh_exodus"
+      ],
+      "cards": [
+        {
+          "cityId": "egypt_goshen",
+          "cardId": "pi_rameses",
+          "link": "context",
+          "note": "以色列人离开埃及时从兰塞起行（出 12:37）。经文没有写出这位法老的名字。"
+        }
+      ]
+    },
+    {
+      "id": "joshua",
+      "nameZh": "约书亚",
+      "keys": [
+        "josh:joshua",
+        "exo:joshua",
+        "num:joshua",
+        "deu:joshua",
+        "judg:joshua"
+      ],
+      "cards": [
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "jericho_stone_revetment_mudbrick",
+          "link": "context",
+          "note": "耶利哥是他过约旦河后攻取的第一座城。城墙的年代有争议。"
+        },
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "gilgal_twelve_stones",
+          "link": "context",
+          "note": "他把从约旦河取来的十二块石头立在吉甲。"
+        },
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "ebal_gerizim_stone_altar",
+          "link": "context",
+          "note": "他在以巴路山筑了一座坛（书 8:30）。这处石堆是不是那座坛，有争议。"
+        },
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "shechem_oak_well",
+          "link": "context",
+          "note": "他在示剑立了大石作见证（书 24:26）。"
+        }
+      ]
+    },
+    {
+      "id": "rahab",
+      "nameZh": "喇合",
+      "keys": [
+        "josh:rahab"
+      ],
+      "cards": [
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "jericho_city_gate_rahab",
+          "link": "context",
+          "note": "她的房子在城墙上。这里出土过靠着城墙盖的民居。"
+        }
+      ]
+    },
+    {
+      "id": "hannah",
+      "nameZh": "哈拿",
+      "keys": [
+        "1sam:hannah"
+      ],
+      "cards": [
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "shiloh_tabernacle_platform",
+          "link": "context",
+          "note": "她在示罗求告耶和华，后来生了撒母耳。"
+        }
+      ]
+    },
+    {
+      "id": "eli",
+      "nameZh": "以利",
+      "keys": [
+        "1sam:eli"
+      ],
+      "cards": [
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "shiloh_tabernacle_platform",
+          "link": "context",
+          "note": "他在示罗作祭司。"
+        }
+      ]
+    },
+    {
+      "id": "samuel",
+      "nameZh": "撒母耳",
+      "keys": [
+        "1sam:samuel"
+      ],
+      "cards": [
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "shiloh_tabernacle_platform",
+          "link": "context",
+          "note": "他小时候在示罗事奉，夜里听见耶和华呼叫他。"
+        }
+      ]
+    },
+    {
+      "id": "elisha",
+      "nameZh": "以利沙",
+      "keys": [
+        "2kgs:elisha",
+        "1kgs:elisha"
+      ],
+      "cards": [
+        {
+          "cityId": "jericho_shiloh",
+          "cardId": "jericho_tell_el_sultan_spring",
+          "link": "context",
+          "note": "他治好了耶利哥的水（王下 2:19–22）。"
+        }
+      ]
+    },
+    {
+      "id": "jesus",
+      "nameZh": "主耶稣",
+      "keys": [
+        "luke:jesus",
+        "matt:jesus",
+        "mark:jesus",
+        "john:jesus",
+        "acts:jesus"
+      ],
+      "cards": [
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "bethlehem_limestone_manger_cave",
+          "link": "context",
+          "note": "他生在伯利恒，放在马槽里。具体地点是早期教会的传统。"
+        },
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "nazareth_first_century_house",
+          "link": "context",
+          "note": "他在拿撒勒长大。这座房子不能确定是谁家的。"
+        },
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "jordan_bethabara_baptism",
+          "link": "context",
+          "note": "他在约旦河受施洗约翰的洗。"
+        },
+        {
+          "cityId": "capernaum",
+          "cardId": "cap_first_century_basalt_synagogue",
+          "link": "context",
+          "note": "他在迦百农的会堂里教训人。"
+        },
+        {
+          "cityId": "capernaum",
+          "cardId": "cap_galilee_fishing_boat",
+          "link": "context",
+          "note": "他和门徒渡湖，用的就是这一类船。"
+        },
+        {
+          "cityId": "jerusalem",
+          "cardId": "pool_of_bethesda",
+          "link": "context",
+          "note": "他在这里医好一个病了三十八年的人（约 5 章）。"
+        },
+        {
+          "cityId": "jerusalem",
+          "cardId": "pool_of_siloam",
+          "link": "context",
+          "note": "他叫生来瞎眼的人到这池子里去洗（约 9:7）。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "tiberius_denarius",
+          "link": "context",
+          "note": "他指着银钱上的像说，该撒的物当归给该撒。通常认为就是这种银币。"
+        },
+        {
+          "cityId": "jerusalem",
+          "cardId": "golgotha_outside_wall",
+          "link": "context",
+          "note": "他在各各他被钉十字架。"
+        }
+      ]
+    },
+    {
+      "id": "mary_mother",
+      "nameZh": "耶稣的母亲马利亚",
+      "keys": [
+        "luke:mary",
+        "matt:mary_mother",
+        "john:mary",
+        "mark:mary_mother",
+        "acts:mary_mother"
+      ],
+      "cards": [
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "bethlehem_limestone_manger_cave",
+          "link": "context",
+          "note": "她在伯利恒生了头胎的儿子，放在马槽里。"
+        },
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "nazareth_first_century_house",
+          "link": "context",
+          "note": "她住在拿撒勒。这座房子不能确定是谁家的。"
+        }
+      ]
+    },
+    {
+      "id": "joseph_nazareth",
+      "nameZh": "拿撒勒人约瑟",
+      "keys": [
+        "matt:joseph_gospel",
+        "luke:joseph"
+      ],
+      "cards": [
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "bethlehem_limestone_manger_cave",
+          "link": "context",
+          "note": "他带着马利亚上伯利恒报名上册。"
+        }
+      ]
+    },
+    {
+      "id": "herod_great",
+      "nameZh": "大希律",
+      "keys": [
+        "matt:herod_great"
+      ],
+      "cards": [
+        {
+          "cityId": "jerusalem",
+          "cardId": "herod_temple_platform_and_stoa",
+          "link": "context",
+          "note": "圣殿山的巨石平台是他扩建的。"
+        },
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "bethlehem_herodium_backdrop",
+          "link": "context",
+          "note": "这座要塞是他修建的，约瑟夫记载他葬在这里。"
+        }
+      ]
+    },
+    {
+      "id": "herod_antipas",
+      "nameZh": "希律安提帕",
+      "keys": [
+        "luke:herod_antipas",
+        "matt:herod_antipas",
+        "mark:herod_antipas"
+      ],
+      "cards": [
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "sepphoris_herodian_city",
+          "link": "context",
+          "note": "他重建塞佛瑞斯，起初以这里为加利利的首府。"
+        }
+      ]
+    },
+    {
+      "id": "john_baptist",
+      "nameZh": "施洗约翰",
+      "keys": [
+        "luke:john_baptist",
+        "matt:john_baptist",
+        "mark:john_baptist",
+        "john:john_baptist"
+      ],
+      "cards": [
+        {
+          "cityId": "bethlehem_nazareth",
+          "cardId": "jordan_bethabara_baptism",
+          "link": "context",
+          "note": "他在约旦河外施洗（约 1:28）。"
+        }
+      ]
+    },
+    {
+      "id": "peter",
+      "nameZh": "彼得",
+      "keys": [
+        "luke:peter",
+        "matt:peter",
+        "mark:peter",
+        "john:peter",
+        "acts:peter",
+        "1pet:peter",
+        "2pet:peter"
+      ],
+      "cards": [
+        {
+          "cityId": "capernaum",
+          "cardId": "cap_house_of_peter_insula",
+          "link": "likely",
+          "note": "这间屋很早就被基督徒当作彼得的家，主流看法认同，但没有铭文写明屋主。"
+        },
+        {
+          "cityId": "capernaum",
+          "cardId": "cap_galilee_fishing_boat",
+          "link": "context",
+          "note": "他本是打鱼的，用的就是这一类船。"
+        }
+      ]
+    },
+    {
+      "id": "matthew",
+      "nameZh": "马太",
+      "keys": [
+        "matt:matthew",
+        "mark:matthew",
+        "luke:matthew",
+        "mark:levi",
+        "luke:levi",
+        "acts:matthew"
+      ],
+      "cards": [
+        {
+          "cityId": "capernaum",
+          "cardId": "cap_via_maris_customs",
+          "link": "context",
+          "note": "他坐在税关上的时候，耶稣呼召他（太 9:9）。"
+        }
+      ]
+    },
+    {
+      "id": "john_apostle",
+      "nameZh": "约翰",
+      "keys": [
+        "matt:john",
+        "mark:john",
+        "luke:john_apostle",
+        "acts:john",
+        "rev:john",
+        "1john:john",
+        "2john:john",
+        "3john:john"
+      ],
+      "cards": [
+        {
+          "cityId": "rome_patmos",
+          "cardId": "patmos_apocalypse_grotto",
+          "link": "context",
+          "note": "启示录 1:9 记约翰在拔摩岛上。山洞的位置出于后来的传统。"
+        }
+      ]
+    },
+    {
+      "id": "pilate",
+      "nameZh": "彼拉多",
+      "keys": [
+        "matt:pilate",
+        "mark:pilate",
+        "luke:pilate",
+        "john:pilate"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "pilate_stone",
+          "link": "named",
+          "note": "石上刻着他的名字和官衔，是他在世时留下的。"
+        }
+      ]
+    },
+    {
+      "id": "caiaphas",
+      "nameZh": "该亚法",
+      "keys": [
+        "matt:caiaphas",
+        "john:caiaphas",
+        "acts:caiaphas"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "caiaphas_ossuary",
+          "link": "likely",
+          "note": "骨匣刻着“约瑟，该亚法之子”。多数学者认为就是他，匣上没有写“大祭司”。"
+        }
+      ]
+    },
+    {
+      "id": "paul",
+      "nameZh": "保罗",
+      "keys": [
+        "acts:paul",
+        "acts:saul",
+        "rom:paul",
+        "1cor:paul",
+        "2cor:paul",
+        "gal:paul",
+        "eph:paul",
+        "phil:paul",
+        "col:paul",
+        "1thess:paul",
+        "2thess:paul",
+        "1tim:paul",
+        "2tim:paul",
+        "titus:paul",
+        "phlm:paul"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "gallio_inscription",
+          "link": "context",
+          "note": "迦流的任期可以考定，保罗在哥林多的年代就由此推算。铭文没有提到保罗。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "politarch_inscription",
+          "link": "context",
+          "note": "他在帖撒罗尼迦时，耶孙等人被拉到这样的“地方官”面前。"
+        },
+        {
+          "cityId": "athens_ephesus",
+          "cardId": "athens_areopagus_hill",
+          "link": "context",
+          "note": "他被带到亚略巴古讲论那位创造天地的神。"
+        },
+        {
+          "cityId": "athens_ephesus",
+          "cardId": "corinth_bema_judgement_seat",
+          "link": "context",
+          "note": "犹太人把他拉到迦流的公堂。"
+        },
+        {
+          "cityId": "athens_ephesus",
+          "cardId": "ephesus_great_theater",
+          "link": "context",
+          "note": "以弗所人拥进戏园时，门徒不许他进去（徒 19:30）。"
+        },
+        {
+          "cityId": "artifact_witness",
+          "cardId": "temple_warning",
+          "link": "context",
+          "note": "有人控告他带希腊人进殿，正与这条禁令有关。"
+        },
+        {
+          "cityId": "rome_patmos",
+          "cardId": "malta_alexandrian_grain_ship",
+          "link": "context",
+          "note": "他被解往罗马，中途换乘一只亚历山大的船（徒 27:6），后来在马耳他搁浅。"
+        },
+        {
+          "cityId": "rome_patmos",
+          "cardId": "rome_appian_way_gates",
+          "link": "context",
+          "note": "他走这条大道进罗马，弟兄们出来迎接。"
+        }
+      ]
+    },
+    {
+      "id": "trophimus",
+      "nameZh": "特罗非摩",
+      "keys": [
+        "acts:trophimus"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "temple_warning",
+          "link": "context",
+          "note": "犹太人以为保罗带他进了殿（徒 21:29）。"
+        }
+      ]
+    },
+    {
+      "id": "jason",
+      "nameZh": "耶孙",
+      "keys": [
+        "acts:jason"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "politarch_inscription",
+          "link": "context",
+          "note": "他被拉到帖撒罗尼迦的地方官那里（徒 17:6）。铭文没有提到他。"
+        }
+      ]
+    },
+    {
+      "id": "gallio",
+      "nameZh": "迦流",
+      "keys": [
+        "acts:gallio"
+      ],
+      "cards": [
+        {
+          "cityId": "artifact_witness",
+          "cardId": "gallio_inscription",
+          "link": "named",
+          "note": "革老丢皇帝的信里提到他的名字。"
+        },
+        {
+          "cityId": "athens_ephesus",
+          "cardId": "corinth_bema_judgement_seat",
+          "link": "context",
+          "note": "他在哥林多的公堂上不受理控告保罗的案子。"
+        }
+      ]
+    },
+    {
+      "id": "dionysius",
+      "nameZh": "丢尼修",
+      "keys": [
+        "acts:dionysius"
+      ],
+      "cards": [
+        {
+          "cityId": "athens_ephesus",
+          "cardId": "athens_areopagus_hill",
+          "link": "context",
+          "note": "他是亚略巴古的官，听了保罗的话就信了。"
+        }
+      ]
+    },
+    {
+      "id": "erastus",
+      "nameZh": "以拉都",
+      "keys": [
+        "rom:erastus"
+      ],
+      "cards": [
+        {
+          "cityId": "athens_ephesus",
+          "cardId": "corinth_erastus_inscription",
+          "link": "likely",
+          "note": "罗马书 16:23 说他是城内管银库的。铺石上的同名官员是不是他，仍有讨论。"
+        }
+      ]
+    }
+  ]
+}

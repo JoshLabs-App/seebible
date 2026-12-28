@@ -1,0 +1,213 @@
+{
+ "book": "dan",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "尼布甲尼撒王二年作梦难解，怒令灭绝巴比伦哲士。但以理婉言见护卫长亚略求宽限，回居所与三友同心祷告，神在夜间异象显明奥秘；但以理入宫向王述说巨像之梦并讲解四国兴替，王下拜称颂神，高升但以理和三友治理巴比伦省。（梦中巨像不画为实物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦王宫与但以理居所",
+  "ref": "但 2:1"
+ },
+ "time": {
+  "zh": "夜间异象显明至次日入宫",
+  "ref": "但 2:19",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -2.5
+   ],
+   "action": "尼布甲尼撒王宫",
+   "ref": "但 2:1",
+   "verses": "1-49",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "daniel_home",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -2.0
+   ],
+   "action": "但以理与三友同祷的居所",
+   "ref": "但 2:17",
+   "verses": "14-23",
+   "registered": true
+  },
+  {
+   "id": "nebuchadnezzar",
+   "asset": "person.nebuchadnezzar.king",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.2
+   ],
+   "action": "作梦烦乱召哲士，后听但以理解梦下拜高升他",
+   "ref": "但 2:1",
+   "verses": "1-49",
+   "registered": true,
+   "label": "巴比伦王"
+  },
+  {
+   "id": "chaldean",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.6
+   ],
+   "action": "回答王无人能知梦的迦勒底哲士",
+   "ref": "但 2:4",
+   "verses": "2-13",
+   "registered": true,
+   "label": "迦勒底人"
+  },
+  {
+   "id": "arioch",
+   "asset": "person.arioch.commander",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "王的护卫长亚略领但以理进见王",
+   "ref": "但 2:14",
+   "verses": "14-25",
+   "registered": true,
+   "label": "亚略",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      -0.5,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daniel_home_p",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.2
+   ],
+   "action": "与三友同求天上神显明奥秘",
+   "ref": "但 2:17",
+   "verses": "14-23",
+   "registered": true,
+   "label": "但以理"
+  },
+  {
+   "id": "daniel_court",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.1
+   ],
+   "action": "进王宫为王述梦并讲解四国兴替",
+   "ref": "但 2:26",
+   "verses": "24-49",
+   "registered": true,
+   "label": "但以理",
+   "enterFrom": "daniel_home_p"
+  },
+  {
+   "id": "hananiah",
+   "asset": "person.hananiah.prime",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.5
+   ],
+   "action": "与但以理同心祷告的哈拿尼雅",
+   "ref": "但 2:17",
+   "verses": "17-23",
+   "registered": true,
+   "label": "哈拿尼雅"
+  },
+  {
+   "id": "mishael",
+   "asset": "person.mishael.prime",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.1
+   ],
+   "action": "与但以理同心祷告的米沙利",
+   "ref": "但 2:17",
+   "verses": "17-23",
+   "registered": true,
+   "label": "米沙利"
+  },
+  {
+   "id": "azariah",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    3.9,
+    0.6
+   ],
+   "action": "与但以理同心祷告的亚撒利雅",
+   "ref": "但 2:17",
+   "verses": "17-23",
+   "registered": true,
+   "label": "亚撒利雅"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "王作梦难解下令灭哲士",
+   "focus": [
+    "palace",
+    "nebuchadnezzar",
+    "chaldean"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-23",
+   "title": "求宽限与三友同祷蒙显奥秘",
+   "focus": [
+    "daniel_home",
+    "arioch",
+    "daniel_home_p",
+    "hananiah",
+    "mishael",
+    "azariah"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "24-45",
+   "title": "入宫述巨像之梦解四国兴替",
+   "focus": [
+    "palace",
+    "nebuchadnezzar",
+    "arioch",
+    "daniel_court"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "46-49",
+   "title": "王下拜高升但以理与三友",
+   "focus": [
+    "palace",
+    "nebuchadnezzar",
+    "daniel_court"
+   ]
+  }
+ ]
+}

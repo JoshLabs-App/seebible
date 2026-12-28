@@ -1,0 +1,2340 @@
+{
+ "version": 1,
+ "bookId": "jer",
+ "people": {
+  "jeremiah": {
+   "zh": "耶利米",
+   "figureId": "jeremiah"
+  },
+  "baruch": {
+   "zh": "巴录",
+   "figureId": "baruch"
+  },
+  "pashhur": {
+   "zh": "巴施户珥（音麦之子）"
+  },
+  "zedekiah": {
+   "zh": "西底家",
+   "figureId": "zedekiah"
+  },
+  "ahikam": {
+   "zh": "亚希甘"
+  },
+  "uriah": {
+   "zh": "乌利亚"
+  },
+  "jehoiakim": {
+   "zh": "约雅敬"
+  },
+  "hananiah": {
+   "zh": "哈拿尼雅（假先知）"
+  },
+  "hanamel": {
+   "zh": "哈拿篾"
+  },
+  "jaazaniah": {
+   "zh": "雅撒尼亚（利甲族）"
+  },
+  "micaiah": {
+   "zh": "米该亚（基玛利雅之子）"
+  },
+  "jehudi": {
+   "zh": "犹底"
+  },
+  "irijah": {
+   "zh": "伊利雅（守门官）"
+  },
+  "ebed_melech": {
+   "zh": "以伯米勒"
+  },
+  "nebuchadnezzar": {
+   "zh": "尼布甲尼撒",
+   "figureId": "nebuchadnezzar"
+  },
+  "nebuzaradan": {
+   "zh": "尼布撒拉旦"
+  },
+  "gedaliah": {
+   "zh": "基大利"
+  },
+  "johanan": {
+   "zh": "约哈难"
+  },
+  "ishmael": {
+   "zh": "以实玛利（尼探雅之子）"
+  },
+  "azariah": {
+   "zh": "亚撒利雅（何沙雅之子）"
+  },
+  "seraiah": {
+   "zh": "西莱雅（尼利亚之子）"
+  },
+  "jehoiachin": {
+   "zh": "约雅斤"
+  },
+  "evil_merodach": {
+   "zh": "以未米罗达"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 3,
+    "title": "亚拿突祭司耶利米蒙神晓谕之始",
+    "event": "记明便雅悯地亚拿突城祭司希勒家的儿子耶利米从约西亚十三年起至西底家十一年五月耶路撒冷人被掳期间所得耶和华的话。",
+    "placeId": "ke_anathoth",
+    "placeLabel": "便雅悯地亚拿突城",
+    "placeRef": "耶 1:1",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "stage": {
+     "lat": 31.814,
+     "lon": 35.261,
+     "label": "亚拿突",
+     "clearKm": 3
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「亚拿突」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 4,
+    "to": 19,
+    "title": "耶利米蒙召作先知见二异象",
+    "event": "神宣告未造胎先分派耶利米作列国先知，摸他口赐下拔出拆毁建立栽植之言，并借杏树枝与从北倾来的烧开锅二异象示北方灾祸临犹大且坚立他如铜墙。",
+    "placeId": "ke_anathoth",
+    "placeLabel": "亚拿突（承上）",
+    "placeRef": "耶 1:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.814,
+     "lon": 35.261,
+     "label": "亚拿突",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「亚拿突」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 37,
+    "title": "向圣城喊叫责离弃活水泉源",
+    "event": "神命耶利米向耶路撒冷追念幼年恩爱，严责以色列如离弃活水泉源却凿破裂不能存水之池、拜偶像又奔走埃及与亚述之路自取羞愧。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 2:2",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 25,
+    "title": "呼唤背道以色列归回赐合心牧者",
+    "event": "责备犹大见背道以色列受罚仍不真情归回只假意行诈，呼唤背道儿女认罪回来，应许赐合神心意的牧者并以耶路撒冷为耶和华宝座。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 3:17",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 31,
+    "title": "开垦荒地除污秽并见北方大毁灭",
+    "event": "呼召犹大和耶路撒冷开垦荒地行心割礼洗去恶念，预言北方狮子出丛林、大军围困如云车旋风使地空虚混沌，先知痛心肺腑如听锡安产难哭号。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 4:5",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 31,
+    "title": "街市遍寻公义人不得与责假先知",
+    "event": "命人在耶路撒冷街上寻觅一位行公义求诚实者皆不可得，贵胄与穷人同背神轭；神宣告必使远方强国如吞吃庄稼城邑，痛斥先知说假预言祭司把持权柄。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 5:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 30,
+    "title": "吹角逃出圣城警北方军围困",
+    "event": "警戒便雅悯人逃出耶路撒冷吹角立号旗，因北方军队砍树筑垒围攻；民却厌弃神言、先知祭司轻轻忽忽医治创伤说平安，民终成炼不净的银渣。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 6:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 34,
+    "title": "立殿门口宣讲莫仗圣殿虚言",
+    "event": "神命耶利米站在耶和华殿门口宣告若不改正作为就不可倚靠这是耶和华殿的谎言，使圣殿成贼窝必如示罗被毁，并斥在欣嫩子谷陀斐特焚烧儿女之罪。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿门口",
+    "placeRef": "耶 7:2",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "8": [
+   {
+    "from": 1,
+    "to": 22,
+    "title": "严责恒久背道不归与为百姓伤痛",
+    "event": "宣告君王首领祭司百姓骸骨必被掘出抛散于所拜日月星辰之下；责民不如鹤鸟燕子识归期反自夸有律法而笔写谎言，耶利米痛哭叹基列岂无乳香医生。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 8:5",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "9": [
+   {
+    "from": 1,
+    "to": 26,
+    "title": "昼夜为民哭泣并论惟当夸认识神",
+    "event": "先知痛惜民中诡诈弯舌说谎愿昼夜哭泣，预言耶路撒冷成乱堆野狗住处并召唱哀歌妇女举哀；末宣智慧勇士财主勿自夸，惟夸认识神行慈爱公平公义。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 9:11",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "10": [
+   {
+    "from": 1,
+    "to": 25,
+    "title": "嘲偶像虚无颂真神创造大能",
+    "event": "警戒莫效法列国为天象惊惶或砍木镀金银造无声不能行之偶像，颂赞耶和华是真神活神永王以智慧立世界；末了求神从宽惩治不至灭绝并倾怒不认识神之列国。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 9:11",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "11": [
+   {
+    "from": 1,
+    "to": 23,
+    "title": "宣讲遵约与亚拿突人谋杀先知",
+    "event": "命耶利米在犹大城邑和耶路撒冷街市宣告听从古约否则必受咒诅，因耶路撒冷与街道同多巴力坛且众民同谋背叛；继揭露亚拿突人谋害耶利米反遭神追讨之定局。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大与耶路撒冷",
+    "placeRef": "耶 11:6",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "12": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "问恶人为何亨通论恶邻拔回",
+    "event": "耶利米向神诉苦为何恶人道路亨通、连本家弟兄也行诡诈；神答既与步行疲倦怎能与马赛跑，宣告暂弃产业交仇敌后必再怜悯以色列并警戒周围恶邻。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 11:6",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "13": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "往伯拉河磐石穴藏坏麻布带",
+    "event": "耶利米遵命买麻布腰带束腰不沾水，往伯拉河藏在磐石穴中，多日后再去刨出已变坏无用，以此预表神必照样败坏犹大与耶路撒冷的大骄傲。",
+    "placeId": "ke_anathoth",
+    "placeLabel": "伯拉河边磐石穴",
+    "placeRef": "耶 13:4",
+    "placeNote": "经文记「伯拉」（Perath），学界有亚拿突东北帕拉谷（Wadi Fara）与幼发拉底河两说并陈，台口取亚拿突近旁帕拉谷磐石穴示意。",
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "cave",
+      "ref": "耶 13:4"
+     }
+    ],
+    "stage": {
+     "lat": 31.833,
+     "lon": 35.318,
+     "label": "伯拉磐石穴",
+     "clearKm": 5
+    },
+    "approx": true
+   },
+   {
+    "from": 12,
+    "to": 27,
+    "title": "酒坛满醉喻与君王太后自卑",
+    "event": "以各坛盛满酒喻神必使坐大卫宝座的君王祭司先知和居民酩酊大醉自相碰撞，劝君王太后摘下华冠坐下边，因南城关闭犹大净被掳掠、恶习如豹斑难改。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 13:13",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "14": [
+   {
+    "from": 1,
+    "to": 22,
+    "title": "大旱之灾先知为民认罪求神垂顾",
+    "event": "犹大城门衰败水池干涸农夫蒙头羞愧，神却禁耶利米为这民祈求好，斥责说假平安的假先知必同遭饥荒刀剑；耶利米仍代表百姓认罪求神记念立约赐下甘霖。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 14:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "15": [
+   {
+    "from": 1,
+    "to": 21,
+    "title": "虽摩西撒母耳代求亦不顾惜",
+    "event": "神宣判虽摩西撒母耳代求也不顾惜，定死亡刀杀饥荒掳掠四样灾因玛拿西在耶路撒冷所行之恶；耶利米叹息生为举世相争之人却蒙神安慰应许使他如坚固铜墙。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 15:4",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "16": [
+   {
+    "from": 1,
+    "to": 21,
+    "title": "命不可娶妻生子也不进丧宴",
+    "event": "神禁耶利米在此地娶妻生子、进丧家举哀或赴宴席坐吃喝，示圣城丧亡欢乐止息之兆，却也应许日后领民从北方和各国归回胜过出埃及并使外邦来认真神。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 16:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "17": [
+   {
+    "from": 1,
+    "to": 18,
+    "title": "铁笔铭罪与倚靠神如树栽于水旁",
+    "event": "指犹大罪已用铁笔金刚钻刻在心版坛角，宣称倚靠人血肉膀臂者如沙漠杜松、倚靠耶和华者如水旁青翠树结果不止；叹人心比万物诡诈，耶利米求神医治拯救。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 16:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 19,
+    "to": 27,
+    "title": "站各城门口警守安息日勿担担",
+    "event": "神命耶利米站在平民门口与耶路撒冷各门口向君王百姓宣告：若谨守圣安息日不担担入城则大卫宝座永存，否则必在各门点火烧毁耶路撒冷宫殿不能熄灭。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷各城门口",
+    "placeRef": "耶 17:19",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "18": [
+   {
+    "from": 1,
+    "to": 12,
+    "title": "下窑匠家观转轮重捏泥器皿",
+    "event": "耶利米遵命下到窑匠家里，正见窑匠转轮作器皿坏了又用泥另作别器；神藉此晓谕以色列家在神手中如泥在窑匠手中，列国若转离恶或善神亦转意。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "窑匠家里",
+    "placeRef": "耶 18:2",
+    "approx": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 18:2"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 13,
+    "to": 23,
+    "title": "责民忘真神先知遭谋求伸冤",
+    "event": "叹以色列如处女行极可憎之事离弃黎巴嫩雪水却信假神；百姓设谋以舌头击打挖坑害耶利米，先知愤而向神陈诉昔日为他们代求今竟以恶报善求神罚办。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 18:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "pit",
+      "ref": "耶 18:20"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "19": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "欣嫩子谷长老前打碎窑匠瓦瓶",
+    "event": "耶利米买窑匠瓦瓶，带百姓与祭司长老出到欣嫩子谷哈珥西门口，斥责民在陀斐特焚烧儿女献巴力，随后当众打碎瓦瓶宣告必照样打碎这民与城至无处可葬。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷欣嫩子谷哈珥西门",
+    "placeRef": "耶 19:2",
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 19:2"
+     },
+     {
+      "kind": "men",
+      "ref": "耶 19:1"
+     },
+     {
+      "kind": "house",
+      "ref": "耶 19:13"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 19:13"
+     },
+     {
+      "kind": "city",
+      "ref": "耶 19:15"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "20": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "巴施户珥枷耶利米反闻被掳",
+    "event": "殿总管祭司巴施户珥听闻预言便责打耶利米，枷在殿内便雅悯高门；次日释放时耶利米称他名为玛歌珥米撒毕（四面惊吓），宣告他与全家朋友必被掳死葬巴比伦。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "圣殿便雅悯高门",
+    "placeRef": "耶 20:2",
+    "cast": [
+     "pashhur",
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 20:2"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 7,
+    "to": 18,
+    "title": "心中如火烧骨与咒己生哀歌",
+    "event": "耶利米向神哭诉受尽凌辱嘲笑，欲闭口不提神名却觉其言如烧着火闭塞骨中不能自禁；唱赞美信靠之歌后旋又因终身见劳碌愁苦羞愧而咒诅自己出生之日。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 20:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "city",
+      "ref": "耶 20:16"
+     },
+     {
+      "kind": "ruins",
+      "ref": "耶 20:16"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "21": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "西底家求问反闻围城降敌生路",
+    "event": "尼布甲尼撒攻打耶路撒冷时，西底家差巴施户珥与祭司西番雅求问耶和华；耶利米答神必亲自交战并使西底家与城归巴比伦手，惟出去归降迦勒底人必得存活。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 21:4",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "22": [
+   {
+    "from": 1,
+    "to": 30,
+    "title": "下犹大王宫评判诸王结局",
+    "event": "命耶利米下到犹大王宫劝王施行公平公义，否则王宫必成荒场；依次评判被掳不回的沙龙（约哈斯）、剥削民工遭埋如驴的约雅敬，以及如印戒被摘掳巴比伦算无子的哥尼雅。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷犹大王宫",
+    "placeRef": "耶 22:1",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "23": [
+   {
+    "from": 1,
+    "to": 40,
+    "title": "责恶牧假先知应许公义苗裔",
+    "event": "斥责赶散羊群的牧人，应许从大卫兴起名为耶和华我们的义之公义苗裔领以色列归回；继长篇责备耶路撒冷行奸淫说谎言的假先知自称神有默示而欺哄百姓。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 23:14",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "24": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "殿前两筐好坏无花果之异象",
+    "event": "耶哥尼雅与首领工匠铁匠被掳巴比伦后，神在殿前指给耶利米看两筐无花果：极好者喻被掳巴比伦的犹大人必蒙眷顾归回，极坏者喻西底家与留居埃及余民必遭刀剑饥荒灭绝。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿前",
+    "placeRef": "耶 24:1",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "25": [
+   {
+    "from": 1,
+    "to": 38,
+    "title": "宣服事巴比伦七十年与怒杯",
+    "event": "约雅敬四年尼布甲尼撒元年，耶利米总结二十三年宣讲未获听从，预言全地荒凉服事巴比伦七十年后示沙克亦必受罚，并宣告神必令犹大埃及推罗西顿等万国共饮忿怒之酒杯。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 25:2",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "26": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "殿院传言如示罗被拿受审",
+    "event": "约雅敬登基时耶利米在殿院宣讲若不听从这殿必如示罗、这城必成咒诅；祭司先知与众民抓住他定死罪，首领自王宫上到殿新门口审问，耶利米坦言实奉神差不可流无辜血。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "圣殿院内与新门口",
+    "placeRef": "耶 26:10",
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 26:10"
+     },
+     {
+      "kind": "men",
+      "ref": "耶 26:8"
+     },
+     {
+      "kind": "city",
+      "ref": "耶 26:2"
+     },
+     {
+      "kind": "ruins",
+      "ref": "耶 26:9"
+     },
+     {
+      "kind": "temple",
+      "ref": "耶 26:9"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 26:10"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 16,
+    "to": 19,
+    "title": "首领长老引弥迦旧例护免死",
+    "event": "首领和众民改口称耶利米不当死；几名国中长老起立追述希西家年间摩利沙人弥迦曾预言锡安成荒田，希西家非但未杀反敬畏求恩免灾，警惕众民不可自害己命。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "圣殿新门口",
+    "placeRef": "耶 26:10",
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 26:17"
+     },
+     {
+      "kind": "ruins",
+      "ref": "耶 26:18"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 20,
+    "to": 23,
+    "title": "追记乌利亚逃埃及被捉杀戮",
+    "event": "附记曾有一位同照耶利米话说预言的基列耶琳人乌利亚，因避约雅敬王追杀逃往埃及，仍被以利拿单带人从埃及捉回，遭王用刀杀害抛尸平民坟地。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（追记）",
+    "placeRef": "耶 26:23",
+    "approx": true,
+    "cast": [
+     "uriah",
+     "jehoiakim"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 24,
+    "to": 24,
+    "title": "亚希甘护卫耶利米脱离民手",
+    "event": "然而沙番的儿子亚希甘极力保护耶利米，不将他交在百姓手中治死他。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 26:10",
+    "approx": true,
+    "cast": [
+     "ahikam",
+     "jeremiah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "27": [
+   {
+    "from": 1,
+    "to": 22,
+    "title": "颈戴木轭向西底家列国劝降",
+    "event": "西底家年间神命耶利米作绳索与轭戴在颈上，托以东摩押亚扪推罗西顿使臣及告诫西底家和祭司百姓：惟将颈项放在巴比伦王轭下必得存活，所剩殿器皿亦必带往巴比伦待眷顾方归。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 27:3",
+    "quiet": true,
+    "cast": [
+     "jeremiah",
+     "zedekiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "28": [
+   {
+    "from": 1,
+    "to": 17,
+    "title": "殿中假先知哈拿尼雅折轭亡",
+    "event": "西底家四年五月，假先知哈拿尼雅当众在殿中预言二年内折断巴比伦王轭且夺走耶利米颈上木轭折断；耶利米奉命反宣告以铁轭代木轭并预言他同年必死，七月间哈拿尼雅果然身亡。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "耶 28:1",
+    "cast": [
+     "hananiah",
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 28:5"
+     },
+     {
+      "kind": "temple",
+      "ref": "耶 28:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "29": [
+   {
+    "from": 1,
+    "to": 32,
+    "title": "寄信劝被掳巴比伦之民安居",
+    "event": "耶利米从耶路撒冷托使臣寄信与被掳到巴比伦的众民长老祭司，嘱其盖屋栽园生养为所居城求平安，因七十年满后神必眷顾领回，并严斥巴比伦假先知亚哈、西底家与示玛雅。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（寄信往巴比伦）",
+    "placeRef": "耶 29:1",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "30": [
+   {
+    "from": 1,
+    "to": 24,
+    "title": "写安慰书预言以色列犹大必归",
+    "event": "神命耶利米将所言一切安慰之话写在书上：虽雅各经历大艰难大灾难，神必折断外邦颈轭使以色列犹大被掳之人归回祖地事奉神和兴起的大卫王，医治昔日不能医治的创伤。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 29:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "31": [
+   {
+    "from": 1,
+    "to": 40,
+    "title": "永远之爱吸引并应许立新约",
+    "event": "赞神以永远的爱吸引以色列必欢乐重修，以法莲如蒙恩爱子回头哭泣得怜悯；宣告日子将到要与以色列犹大另立新约将律法写在心上、人人从最小到至大都认识神，圣城必再建永存。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（承上）",
+    "placeRef": "耶 31:38",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "32": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "护卫兵院囚中买亚拿突田地",
+    "event": "西底家十年围城中耶利米被囚在王宫护卫兵院内；叔叔儿子哈拿篾果然前来求赎买亚拿突田地，耶利米依赎回之理平十七舍客勒银子买地画押，当众交封缄契卷与巴录瓦器保存。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "王宫护卫兵院内",
+    "placeRef": "耶 32:2",
+    "cast": [
+     "jeremiah",
+     "hanamel",
+     "baruch"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 32:12"
+     },
+     {
+      "kind": "courtyard",
+      "ref": "耶 32:2"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 32:2"
+     },
+     {
+      "kind": "house",
+      "ref": "耶 32:15"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 16,
+    "to": 44,
+    "title": "交契后祷告并闻必再买田应许",
+    "event": "耶利米将买契交巴录后向神祈祷叹问此城正筑垒受攻为何仍命买田；神回答虽因以色列自幼作恶必将此城交迦勒底人手焚烧，日后却必立永约招聚归回使犹大全地再买田地。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "王宫护卫兵院内",
+    "placeRef": "耶 32:2",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 32:29"
+     },
+     {
+      "kind": "city",
+      "ref": "耶 32:44"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "33": [
+   {
+    "from": 1,
+    "to": 26,
+    "title": "囚院领受公义苗裔复归应许",
+    "event": "耶利米仍囚护卫兵院内第二次蒙神启示，应许求告必指示又大又难之事，宣告医治洁净荒凉城邑使新郎新妇欢声与数点羊群再现，并确保大卫后裔宝座与利未祭司之约如昼夜定例永存。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "王宫护卫兵院内",
+    "placeRef": "耶 33:1",
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "34": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "拉吉亚西加危急时向王宣城破",
+    "event": "尼布甲尼撒正攻打耶路撒冷及犹大仅剩的坚固城拉吉与亚西加时，耶利米向西底家传话：城必交巴比伦手焚烧，西底家必见巴比伦王眼被带去却不致被刀杀死，平安而终受举哀。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 34:6",
+    "quiet": true,
+    "cast": [
+     "jeremiah",
+     "zedekiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 22,
+    "title": "责君民劈牛立约释奴复反悔",
+    "event": "西底家曾与众民劈牛犊分成两半从其中经过立约释放希伯来奴婢，随后却反悔再强逼他们为奴；神藉耶利米谴责背约之罪，宣告必叫巴比伦暂退之军队重返焚烧圣城与犹大城邑。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 34:8",
+    "quiet": true,
+    "cast": [
+     "jeremiah",
+     "zedekiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "35": [
+   {
+    "from": 1,
+    "to": 19,
+    "title": "圣殿屋中试利甲族人守祖训",
+    "event": "约雅敬年间耶利米领利甲族人雅撒尼亚全族进圣殿一屋，摆满酒碗杯请饮；众人因遵先祖约拿达禁酒不盖房只住帐棚之嘱严拒，神藉此对比犹大不听从并应许利甲后裔永不缺人侍立。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶和华殿内屋子",
+    "placeRef": "耶 35:4",
+    "cast": [
+     "jeremiah",
+     "jaazaniah"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 35:4"
+     },
+     {
+      "kind": "men",
+      "ref": "耶 35:3"
+     },
+     {
+      "kind": "temple",
+      "ref": "耶 35:4"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "36": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "巴录录卷并于禁食日殿中宣读",
+    "event": "约雅敬四年神命耶利米将从约西亚起的话写在书卷上；耶利米因受拘管不能进殿，遂口述由巴录写成，至五年九月禁食日巴录在殿上院基玛利雅屋内宣读给耶路撒冷与犹大众民听。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷与圣殿上院",
+    "placeRef": "耶 36:10",
+    "cast": [
+     "jeremiah",
+     "baruch"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 36:10"
+     },
+     {
+      "kind": "men",
+      "ref": "耶 36:9"
+     },
+     {
+      "kind": "temple",
+      "ref": "耶 36:5"
+     },
+     {
+      "kind": "city",
+      "ref": "耶 36:6"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 11,
+    "to": 19,
+    "title": "首领召巴录念卷后劝藏匿",
+    "event": "米该亚听见后下王宫文士屋转告众首领，众首领差犹底召巴录持卷前来念给他们听；众首领闻之害怕面面相观，问明录自耶利米口中后决定禀告王并嘱耶利米与巴录藏匿勿泄踪迹。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "王宫文士屋",
+    "placeRef": "耶 36:12",
+    "cast": [
+     "micaiah",
+     "jehudi",
+     "baruch"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 36:12"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 36:12"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 20,
+    "to": 32,
+    "title": "约雅敬焚卷耶利米巴录重录",
+    "event": "王坐在过冬房屋火盆旁听犹底念三四篇即用文士刀割破扔火焚尽，虽有大臣求情仍不顾且下令捉拿却被神隐藏；神命耶利米严判约雅敬绝嗣弃尸，并由巴录再录前卷且添许多相仿的话。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "王宫过冬房屋",
+    "placeRef": "耶 36:22",
+    "cast": [
+     "jehoiakim",
+     "jehudi",
+     "jeremiah",
+     "baruch"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 36:22"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "37": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "法老军出围暂退先知言必焚城",
+    "event": "西底家代哥尼雅作王却不听神言；埃及法老军队出兵使围困耶路撒冷的迦勒底人暂撤，西底家差犹甲与西番雅求祷，耶利米传话指埃及军必回本国，迦勒底人必再攻取并用火焚城。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 37:5",
+    "quiet": true,
+    "cast": [
+     "zedekiah",
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 37:5"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 11,
+    "to": 16,
+    "title": "往便雅悯途中被捕殴打囚狱",
+    "event": "迦勒底军暂离之际耶利米出城往便雅悯地领分业，行至便雅悯门被守门官伊利雅诬指投降敌军；首领恼怒殴打耶利米并将他囚在当作监牢的文士约拿单房屋地牢中多日。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "便雅悯门与约拿单狱",
+    "placeRef": "耶 37:13",
+    "cast": [
+     "jeremiah",
+     "irijah"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 37:13"
+     },
+     {
+      "kind": "house",
+      "ref": "耶 37:15"
+     },
+     {
+      "kind": "men",
+      "ref": "耶 37:11"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 17,
+    "to": 21,
+    "title": "西底家暗问后改囚护卫兵院",
+    "event": "西底家打发人提耶利米入宫私下探问有否神言，耶利米直告王必交巴比伦手并恳求勿再发回约拿单房屋免死其中；王遂下令改囚护卫兵院中每日自饼铺街取一饼给他直待饼尽。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "王宫与护卫兵院",
+    "placeRef": "耶 37:17",
+    "cast": [
+     "zedekiah",
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 37:20"
+     },
+     {
+      "kind": "courtyard",
+      "ref": "耶 37:21"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "38": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "首领控耶利米将他系入淤泥井",
+    "event": "示法提雅等首领听见耶利米劝民出去归降迦勒底人必活、留城必死，便向西底家求治死他；王任由其行，众人遂拿住耶利米用绳系下护卫兵院无水唯有淤泥的玛基雅牢狱深陷泥中。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "护卫兵院牢狱",
+    "placeRef": "耶 38:6",
+    "cast": [
+     "zedekiah",
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 38:3"
+     },
+     {
+      "kind": "courtyard",
+      "ref": "耶 38:6"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 7,
+    "to": 13,
+    "title": "以伯米勒领三十人碎布绳拉救",
+    "event": "王宫太监古实人以伯米勒在便雅悯门口禀告西底家救命免饿死；王命他带三十人去，以伯米勒从王宫库房取碎布破衣缒下垫在耶利米腋下用绳拉上，仍留护卫兵院中。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "便雅悯门与护卫兵院",
+    "placeRef": "耶 38:7",
+    "cast": [
+     "ebed_melech",
+     "zedekiah",
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 38:7"
+     },
+     {
+      "kind": "men",
+      "count": 30,
+      "ref": "耶 38:10"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 38:7"
+     },
+     {
+      "kind": "courtyard",
+      "ref": "耶 38:13"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 14,
+    "to": 28,
+    "title": "殿第三门秘谈劝王归降勿泄密",
+    "event": "西底家召耶利米进圣殿第三门誓不杀他求问密旨；耶利米明言若投降巴比伦首领则王与城俱存，否则城焚且后妃儿女被掳；王惧怕戏弄嘱勿向首领实言，耶利米遂守约居院中直至城破。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "圣殿第三门",
+    "placeRef": "耶 38:14",
+    "cast": [
+     "zedekiah",
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 38:14"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 38:22"
+     },
+     {
+      "kind": "house",
+      "ref": "耶 38:26"
+     },
+     {
+      "kind": "courtyard",
+      "ref": "耶 38:28"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "39": [
+   {
+    "from": 1,
+    "to": 4,
+    "title": "西底家十一年城破王夜遁逃",
+    "event": "西底家九年十月巴比伦围城，十一年四月初九城破，巴比伦诸首领坐中门；西底家偕兵丁夜间自王园两城间门逃出往亚拉巴奔逃。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷中门与王园门",
+    "placeRef": "耶 39:3",
+    "cast": [
+     "zedekiah"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 39:3"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 5,
+    "to": 7,
+    "title": "耶利哥获王押利比拉剜眼锁链",
+    "event": "迦勒底军在耶利哥平原追上西底家，押到哈马地利比拉尼布甲尼撒面前受审；巴比伦王在西底家眼前杀其众子与犹大贵胄，随后剜去其眼用铜链锁往巴比伦。",
+    "placeId": "ke_jerusalem_temple",
+    "toPlaceId": "ke_riblah",
+    "placeLabel": "耶路撒冷经耶利哥至利比拉",
+    "placeRef": "耶 39:5",
+    "cast": [
+     "zedekiah",
+     "nebuchadnezzar"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 39:5"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 14,
+    "title": "敌焚宫拆墙留穷人善待耶利米",
+    "event": "迦勒底人火烧王宫民宅拆毁城墙，护卫长尼布撒拉旦将余民掳巴比伦惟留穷人分给葡萄园田地，并遵尼布甲尼撒嘱咐从护卫兵院提出耶利米交基大利带回住在民中。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 39:8",
+    "cast": [
+     "nebuzaradan",
+     "jeremiah",
+     "gedaliah"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 39:8"
+     },
+     {
+      "kind": "ruins",
+      "ref": "耶 39:8"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 39:8"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 15,
+    "to": 18,
+    "title": "追记神在囚院应许救以伯米勒",
+    "event": "追记耶利米尚囚护卫兵院时所得神言，嘱他向古实人以伯米勒宣告：神降灾与圣城之言必验，但因以伯米勒倚靠神必得搭救性命如掠物不倒在刀下。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "护卫兵院（追记）",
+    "placeRef": "耶 39:15",
+    "quiet": true,
+    "cast": [
+     "jeremiah",
+     "ebed_melech"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "40": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "拉玛获释耶利米往米斯巴见省长",
+    "event": "耶利米原锁在被掳人中到拉玛，护卫长尼布撒拉旦解其手链赠粮礼物任择往巴比伦或回本地；耶利米遂遵指前往米斯巴见受立为省长的基大利，同住境内剩下之民中。",
+    "placeId": "ex_mizpah",
+    "placeLabel": "拉玛至米斯巴",
+    "placeRef": "耶 40:6",
+    "approx": true,
+    "cast": [
+     "nebuzaradan",
+     "jeremiah",
+     "gedaliah"
+    ],
+    "scene": [
+     {
+      "kind": "city",
+      "ref": "耶 40:5"
+     }
+    ],
+    "stage": {
+     "lat": 31.835,
+     "lon": 35.185,
+     "label": "米斯巴",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「米斯巴」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 7,
+    "to": 16,
+    "title": "余民聚米斯巴基大利不信密告",
+    "event": "田野军长以实玛利、约哈难等与散居摩押亚扪以东的犹大余民齐聚米斯巴归基大利，积蓄酒油果子；约哈难密报亚扪王派以实玛利行刺求先杀之，基大利不信且严止。",
+    "placeId": "ex_mizpah",
+    "placeLabel": "米斯巴",
+    "placeRef": "耶 40:12",
+    "cast": [
+     "gedaliah",
+     "ishmael",
+     "johanan"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 40:12"
+     },
+     {
+      "kind": "city",
+      "ref": "耶 40:10"
+     }
+    ],
+    "stage": {
+     "lat": 31.835,
+     "lon": 35.185,
+     "label": "米斯巴",
+     "clearKm": 3
+    },
+    "approx": true,
+    "placeNote": "台口落于「米斯巴」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "41": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "以实玛利在米斯巴杀基大利",
+    "event": "七月间宗室以实玛利带十人到米斯巴同席时拔刀刺杀基大利及众犹大人与迦勒底兵丁；次日又诱杀八十名往殿献素祭乳香的北方客，抛尸亚撒旧坑并掳众公主百姓往亚扪。",
+    "placeId": "ex_mizpah",
+    "placeLabel": "米斯巴",
+    "placeRef": "耶 41:1",
+    "cast": [
+     "ishmael",
+     "gedaliah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "count": 80,
+      "ref": "耶 41:5"
+     },
+     {
+      "kind": "temple",
+      "ref": "耶 41:5"
+     },
+     {
+      "kind": "pit",
+      "ref": "耶 41:7"
+     }
+    ],
+    "stage": {
+     "lat": 31.835,
+     "lon": 35.185,
+     "label": "米斯巴",
+     "clearKm": 3
+    },
+    "approx": true,
+    "placeNote": "台口落于「米斯巴」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "title": "约哈难基遍大水旁追夺回众人",
+    "event": "约哈难与众军长闻讯率众追赶，在基遍大水旁遇上以实玛利；被掳众人欢喜转身归向约哈难，以实玛利仅率八人脱逃往亚扪人那里去。",
+    "placeId": "ex_mizpah",
+    "placeLabel": "基遍大水旁（米斯巴南）",
+    "placeRef": "耶 41:12",
+    "approx": true,
+    "cast": [
+     "johanan",
+     "ishmael"
+    ],
+    "scene": [
+     {
+      "kind": "well",
+      "ref": "耶 41:12"
+     },
+     {
+      "kind": "men",
+      "ref": "耶 41:13"
+     }
+    ],
+    "stage": {
+     "lat": 31.835,
+     "lon": 35.185,
+     "label": "米斯巴",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「米斯巴」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 16,
+    "to": 18,
+    "title": "畏迦勒底人众退驻伯利恒旁",
+    "event": "约哈难与众军长救回基大利所留百姓兵丁妇女孩童太监，带到靠近伯利恒的金罕寓住下，因惧怕迦勒底人追究基大利被杀一事而预备逃入埃及。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "靠近伯利恒的金罕寓",
+    "placeRef": "耶 41:17",
+    "cast": [
+     "johanan"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 41:16"
+     }
+    ],
+    "stage": {
+     "lat": 31.7044,
+     "lon": 35.2075,
+     "label": "伯利恒旁金罕寓",
+     "clearKm": 3
+    },
+    "approx": true,
+    "placeNote": "金罕寓靠近伯利恒，地标库未单列王国时期伯利恒，主地标挂耶路撒冷，台口落在伯利恒旁金罕寓坐标。"
+   }
+  ],
+  "42": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "军长百姓求先知代祷誓言必听",
+    "event": "军长约哈难、耶撒尼亚和众百姓从最小到至大进前求耶利米向神代祷指明当走之路，并以耶和华为诚实见证起誓无论神答好歹必听从遵行。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "伯利恒旁金罕寓（承上）",
+    "placeRef": "耶 41:17",
+    "approx": true,
+    "cast": [
+     "johanan",
+     "azariah",
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.7044,
+     "lon": 35.2075,
+     "label": "伯利恒旁金罕寓",
+     "clearKm": 3
+    },
+    "placeNote": "金罕寓靠近伯利恒，地标库未单列王国时期伯利恒，主地标挂耶路撒冷，台口落在伯利恒旁金罕寓坐标。"
+   },
+   {
+    "from": 7,
+    "to": 22,
+    "title": "神严嘱留居犹大勿下埃及受死",
+    "event": "十天后神回应赐耶利米传与众人：若仍留居这地神必建立栽植使巴比伦王发怜悯，若硬意下埃及必遭所惧怕的刀剑饥荒瘟疫灭绝；并揭穿众人心中诡诈本无意听从。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "伯利恒旁金罕寓（承上）",
+    "placeRef": "耶 41:17",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah",
+     "johanan",
+     "azariah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.7044,
+     "lon": 35.2075,
+     "label": "伯利恒旁金罕寓",
+     "clearKm": 3
+    },
+    "placeNote": "金罕寓靠近伯利恒，地标库未单列王国时期伯利恒，主地标挂耶路撒冷，台口落在伯利恒旁金罕寓坐标。"
+   }
+  ],
+  "43": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "约哈难等强挟先知众人下答比匿",
+    "event": "亚撒利雅、约哈难与狂傲人诬指耶利米说谎乃受巴录挑唆，违抗神命率余民、众公主并强带耶利米与巴录一同进入埃及到达答比匿。",
+    "placeId": "ke_jerusalem_temple",
+    "toPlaceId": "gen_goshen",
+    "placeLabel": "金罕寓至埃及答比匿",
+    "placeRef": "耶 43:7",
+    "approx": true,
+    "cast": [
+     "azariah",
+     "johanan",
+     "jeremiah",
+     "baruch"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 43:5"
+     }
+    ],
+    "stage": {
+     "lat": 31.7044,
+     "lon": 35.2075,
+     "label": "伯利恒旁金罕寓",
+     "clearKm": 3
+    },
+    "placeNote": "金罕寓靠近伯利恒，地标库未单列王国时期伯利恒，主地标挂耶路撒冷，台口落在伯利恒旁金罕寓坐标。"
+   },
+   {
+    "from": 8,
+    "to": 13,
+    "title": "答比匿宫门藏石预言尼布甲尼撒",
+    "event": "在答比匿神命耶利米当众拿大石头藏于法老宫门砌砖灰泥中，预言尼布甲尼撒必在其上支搭宝座宝帐、焚烧埃及神庙打碎伯示麦柱像、得埃及如牧人披外衣。",
+    "placeId": "ke_lachish",
+    "placeLabel": "埃及答比匿法老宫门",
+    "placeRef": "耶 43:9",
+    "approx": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 43:9"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 43:9"
+     }
+    ],
+    "stage": {
+     "lat": 30.86,
+     "lon": 32.17,
+     "label": "埃及答比匿",
+     "clearKm": 4
+    },
+    "placeNote": "答比匿位于埃及东北尼罗河三角洲东缘，地标库未单列王国时期埃及城邑，主地标挂犹大西南重镇拉吉，台口落在埃及答比匿真实坐标。"
+   }
+  ],
+  "44": [
+   {
+    "from": 1,
+    "to": 30,
+    "title": "责居埃及犹大人拜天后并争辩",
+    "event": "向居密夺、答比匿、挪弗和巴忒罗的犹大人谴责重蹈耶路撒冷拜偶像覆辙；众民与妇女竟悍然坚称必照常向天后烧香，神宣判埃及余民必遭刀剑饥荒灭绝且合弗拉必交仇敌手。",
+    "placeId": "ke_lachish",
+    "placeLabel": "埃及诸城（答比匿等）",
+    "placeRef": "耶 44:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 30.86,
+     "lon": 32.17,
+     "label": "埃及答比匿",
+     "clearKm": 4
+    },
+    "placeNote": "答比匿位于埃及东北尼罗河三角洲东缘，地标库未单列王国时期埃及城邑，主地标挂犹大西南重镇拉吉，台口落在埃及答比匿真实坐标。"
+   }
+  ],
+  "45": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "勉巴录勿图大事神必保全其命",
+    "event": "约雅敬四年巴录照耶利米口述写成书卷后哀叹忧愁困乏，耶利米传神慰勉之言：灾祸将临凡有血气者，切莫为自己图谋大事，惟无论往何处去神必以他的命为掠物保全。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（追记约雅敬四年）",
+    "placeRef": "耶 45:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah",
+     "baruch"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "46": [
+   {
+    "from": 1,
+    "to": 28,
+    "title": "论埃及：法老尼哥败于迦基米施",
+    "event": "开启论列国预言：宣告约雅敬四年法老尼哥大军在伯拉河迦基米施被尼布甲尼撒击溃，继预言尼布甲尼撒日后攻破挪弗与埃及偶像；末后安慰雅各勿惧因必蒙神挽回。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论埃及预言）",
+    "placeRef": "耶 46:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "47": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "论非利士：北方大水战车毁灭",
+    "event": "法老攻迦萨前论非利士预言：北方如涨溢大水涌来，马蹄战车隆隆震耳，父亲手软不顾儿女，迦萨秃头、亚实基伦静默，耶和华之刀奉派执行海边毁灭直至成命。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论非利士预言）",
+    "placeRef": "耶 47:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "48": [
+   {
+    "from": 1,
+    "to": 47,
+    "title": "论摩押安逸必倾覆及末后归回",
+    "event": "细数尼波、希实本等摩押诸城倾覆，责摩押自幼安逸如未曾倒换容器的清酒、倚仗势力狂傲自夸又嗤笑以色列；基抹与祭司被掳，惧怕陷坑网罗接踵而至，惟末后仍使摩押归回。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论摩押预言）",
+    "placeRef": "耶 48:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "49": [
+   {
+    "from": 1,
+    "to": 39,
+    "title": "论亚扪以东大马色基达与以拦",
+    "event": "连续向亚扪拉巴、以东（如鹰高筑巢必如所多玛倾覆）、惊惶的大马色、东方的基达夏琐以及以拦（折断弓箭散居四方后末后归回）逐一宣告神主权审判。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论列国预言）",
+    "placeRef": "耶 49:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "50": [
+   {
+    "from": 1,
+    "to": 46,
+    "title": "论巴比伦：北方大国攻取报仇",
+    "event": "宣告彼勒与米罗达蒙羞、北方大国摆阵射箭如海浪匉訇攻取巴比伦使其永成荒凉，唤被掳以色列人逃出巴比伦流泪寻求耶和华立永约；曾经打散全地的大锤必被砍断破坏。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论巴比伦预言）",
+    "placeRef": "耶 50:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "51": [
+   {
+    "from": 1,
+    "to": 58,
+    "title": "续论玛代王毁灭巴比伦城墙",
+    "event": "续论昔日神手中使万国沉醉的金杯巴比伦忽然倾覆，耶和华激动玛代君王为圣殿报仇，使城内勇士衰尽、宽阔城墙坍塌、高大城门被火焚烧，呼召以色列民在远方追想耶路撒冷。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷（论巴比伦预言）",
+    "placeRef": "耶 51:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 59,
+    "to": 64,
+    "title": "西莱雅携书往巴比伦宣读沉河",
+    "event": "西底家四年王宫大臣西莱雅随王上巴比伦，耶利米将巴比伦灾祸写在书上托他携往宣读，读完后将石头拴在书上扔进伯拉河中宣告巴比伦必沉下去不再兴起。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦与伯拉河",
+    "placeRef": "耶 51:61",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "jeremiah",
+     "seraiah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "52": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "附记西底家背叛遭围饥荒城破",
+    "event": "西底家作王九年十月初十日因背叛巴比伦王，尼布甲尼撒率全军筑垒围困耶路撒冷至十一年四月初九日，城内大饥荒无粮，城破夜间西底家率兵丁出王园门向亚拉巴逃走。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "耶 52:4",
+    "cast": [
+     "zedekiah",
+     "nebuchadnezzar"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "耶 52:7"
+     },
+     {
+      "kind": "men",
+      "ref": "耶 52:6"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 11,
+    "title": "耶利哥获王押利比拉剜眼囚巴",
+    "event": "迦勒底军在耶利哥平原追上溃散军中的西底家，解往哈马地利比拉；尼布甲尼撒在他眼前杀其众子和犹大首领，剜去双眼用铜链锁往巴比伦囚至死日。",
+    "placeId": "ke_jerusalem_temple",
+    "toPlaceId": "ke_riblah",
+    "placeLabel": "耶路撒冷经耶利哥至利比拉",
+    "placeRef": "耶 52:9",
+    "cast": [
+     "zedekiah",
+     "nebuchadnezzar"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "耶 52:8"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 12,
+    "to": 23,
+    "title": "尼布撒拉旦焚殿拆墙运铜柱海",
+    "event": "尼布甲尼撒十九年五月初十，护卫长尼布撒拉旦入耶路撒冷火烧圣殿王宫大户房屋、拆毁四围城墙、掳去百姓仅留穷人耕种，并打碎殿中铜柱盆座铜海与金银铜器运往巴比伦。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "耶 52:12",
+    "cast": [
+     "nebuzaradan"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "耶 52:13"
+     },
+     {
+      "kind": "pillar",
+      "count": 2,
+      "ref": "耶 52:20"
+     },
+     {
+      "kind": "ruins",
+      "ref": "耶 52:14"
+     },
+     {
+      "kind": "palace",
+      "ref": "耶 52:13"
+     },
+     {
+      "kind": "temple",
+      "ref": "耶 52:13"
+     },
+     {
+      "kind": "menorah",
+      "ref": "耶 52:19"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 24,
+    "to": 30,
+    "title": "祭司押利比拉被杀三批被掳数",
+    "event": "尼布撒拉旦拿住大祭司西莱雅、副祭司西番亚和城中官长六十国民带到利比拉由巴比伦王击杀；总计尼布甲尼撒七年、十八年、二十三年三批共掳犹大人四千六百名。",
+    "placeId": "ke_riblah",
+    "placeLabel": "哈马地利比拉",
+    "placeRef": "耶 52:26",
+    "cast": [
+     "nebuzaradan",
+     "nebuchadnezzar"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "count": 60,
+      "ref": "耶 52:25"
+     }
+    ],
+    "stage": {
+     "lat": 34.455,
+     "lon": 36.565,
+     "label": "利比拉",
+     "clearKm": 4
+    },
+    "approx": true,
+    "placeNote": "台口落于「利比拉」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 31,
+    "to": 34,
+    "title": "约雅斤囚三十七年蒙抬举出监",
+    "event": "约雅斤被掳三十七年后，巴比伦王以未米罗达元年十二月二十五日提约雅斤出监说恩言，赐他脱去囚服并升高位过众王，日日赐食物终身在巴比伦王面前吃饭。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫",
+    "placeRef": "耶 52:31",
+    "cast": [
+     "jehoiachin",
+     "evil_merodach"
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦",
+     "clearKm": 3
+    },
+    "scene": [],
+    "approx": true,
+    "placeNote": "台口落于「巴比伦」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

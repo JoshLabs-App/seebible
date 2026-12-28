@@ -1,0 +1,106 @@
+{
+  "book": "job",
+  "chapter": 34,
+  "status": "reviewed",
+  "description": "以利户呼唤智慧人细听，驳斥约伯质疑神不公，陈明全能者断不作恶、按人所行报应各人，责约伯用无知识之言轻慢神。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 34:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "elihu",
+      "asset": "person.elihu.young",
+      "anchor": "front-left",
+      "at": [
+        -1.8,
+        0.3
+      ],
+      "action": "以利户辩护全能者断不至行恶不义",
+      "ref": "伯 34:1",
+      "verses": "1-37",
+      "registered": true,
+      "label": "以利户"
+    },
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        -0.4
+      ],
+      "action": "静听以利户陈言",
+      "ref": "伯 2:8",
+      "verses": "1-37",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "eliphaz",
+      "asset": "person.eliphaz.elder",
+      "anchor": "right",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "三友不再回答，在旁静听",
+      "ref": "伯 2:11",
+      "verses": "1-37",
+      "registered": true,
+      "label": "以利法"
+    },
+    {
+      "id": "bildad",
+      "asset": "person.bildad.elder",
+      "anchor": "right",
+      "at": [
+        2.2,
+        -0.3
+      ],
+      "action": "三友不再回答，在旁静听",
+      "ref": "伯 2:11",
+      "verses": "1-37",
+      "registered": true,
+      "label": "比勒达"
+    },
+    {
+      "id": "zophar",
+      "asset": "person.zophar.elder",
+      "anchor": "right",
+      "at": [
+        1.6,
+        -1
+      ],
+      "action": "三友不再回答，在旁静听",
+      "ref": "伯 2:11",
+      "verses": "1-37",
+      "registered": true,
+      "label": "琐法"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-37",
+      "title": "以利户：全能者断不作恶",
+      "focus": [
+        "elihu",
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

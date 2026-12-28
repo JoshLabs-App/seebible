@@ -1,0 +1,364 @@
+{
+  "book": "gen",
+  "chapter": 50,
+  "status": "reviewed",
+  "description": "约瑟伏在父亲面上哀哭，吩咐医生用香料薰他父亲，医生用了四十天，埃及人为他哀哭了七十天。约瑟请法老家的人转求法老，法老准他上去，照着誓言葬埋父亲。法老的臣仆、法老家的长老和埃及地的长老，以及约瑟的全家、弟兄们都同他上去，又有车辆马兵；只有孩子、羊群牛群留在歌珊地。到了约旦河外亚达的禾场，大大地号咷痛哭，哀哭七日；雅各的儿子们把他葬在幔利前、麦比拉田间的洞里，约瑟葬了父亲就回埃及去。哥哥们怕约瑟报复，约瑟说神的意思原是好的。约瑟活了一百一十岁，叫以色列的子孙起誓，要把他的骸骨搬上去；约瑟死了，人用香料薰了他，把他收殓在棺材里，停在埃及。",
+  "place": {
+    "id": "gen_goshen",
+    "zh": "歌珊地（承上文）",
+    "ref": "创 47:27"
+  },
+  "time": {
+    "zh": "雅各去世之后至约瑟临终",
+    "ref": "创 50:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-3",
+      "id": "joseph_a",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.0,
+        0.2
+      ],
+      "action": "伏在父亲面上哀哭，与他亲嘴，吩咐医生薰他父亲",
+      "ref": "创 50:1",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-3",
+      "id": "jacob_body",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.6,
+        0.1
+      ],
+      "action": "雅各已去世，被医生用香料薰",
+      "ref": "创 50:2",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "2-3",
+      "id": "physicians",
+      "asset": "person.egyptian.placeholder",
+      "at": [
+        -2.2,
+        0.8
+      ],
+      "action": "约瑟的仆人，用香料薰以色列",
+      "ref": "创 50:2",
+      "count": 2,
+      "spread": 0.6,
+      "label": "医生",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "4-6",
+      "id": "joseph_b",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.4,
+        -0.3
+      ],
+      "action": "对法老家的人说，请他们报告法老，准他上去葬父",
+      "ref": "创 50:4",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "4-6",
+      "id": "pharaoh_house",
+      "asset": "person.royal_official.adult",
+      "at": [
+        -0.6,
+        0.5
+      ],
+      "action": "法老家的人，约瑟托他们转求法老",
+      "ref": "创 50:4",
+      "label": "法老家臣",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-9",
+      "id": "joseph_c",
+      "asset": "person.joseph.prime",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "上去葬父，同行的有法老的臣仆、长老和他全家",
+      "ref": "创 50:7",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-9",
+      "id": "servants",
+      "asset": "person.royal_official.adult",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "action": "法老的臣仆，同约瑟上去",
+      "ref": "创 50:7",
+      "label": "臣仆",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-9",
+      "id": "egypt_elders",
+      "asset": "person.egyptian.placeholder",
+      "at": [
+        -2.8,
+        0.9
+      ],
+      "action": "埃及地的长老，同约瑟上去",
+      "ref": "创 50:7",
+      "label": "埃及长老",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-9",
+      "id": "brothers_a",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        1.6,
+        0.9
+      ],
+      "action": "约瑟的弟兄们和他父的家，同去",
+      "ref": "创 50:8",
+      "label": "众兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "9",
+      "id": "chariots",
+      "asset": "prop.egypt_chariot",
+      "at": [
+        2.6,
+        -0.7
+      ],
+      "action": "又有车辆马兵，成了很大的一营",
+      "ref": "创 50:9",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "9",
+      "id": "horsemen",
+      "asset": "fauna.horse.chariot",
+      "at": [
+        3.0,
+        0.3
+      ],
+      "action": "同上去的马兵",
+      "ref": "创 50:9",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-14",
+      "id": "joseph_d",
+      "asset": "person.joseph.prime",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "为父亲哀哭七日，葬在麦比拉洞里，葬了之后回埃及",
+      "ref": "创 50:10",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-11",
+      "id": "canaanites",
+      "asset": "person.jewish_listener.adult",
+      "at": [
+        -1.3,
+        0.8
+      ],
+      "action": "迦南地的居民见了亚达禾场的哀哭",
+      "ref": "创 50:11",
+      "label": "迦南人",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-14",
+      "id": "brothers_b",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        1.8,
+        0.8
+      ],
+      "action": "雅各的儿子们把他搬到迦南地，葬在洞里",
+      "ref": "创 50:12",
+      "label": "众兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "12-14",
+      "id": "cave",
+      "asset": "building.cave_machpelah",
+      "at": [
+        -2.3,
+        -0.9
+      ],
+      "action": "幔利前麦比拉田间的洞，亚伯拉罕向赫人以弗仑买来的",
+      "ref": "创 50:13",
+      "scale": 1.1,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-21",
+      "id": "joseph_e",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.4,
+        -0.3
+      ],
+      "action": "对害怕的哥哥们说：你们不必惧怕，神的意思原是好的；安慰他们",
+      "ref": "创 50:19",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-21",
+      "id": "brothers_c",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -0.4,
+        0.9
+      ],
+      "action": "见父亲死了，怕约瑟报复，俯伏在他面前，说我们是你的仆人",
+      "ref": "创 50:18",
+      "label": "众兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "22-26",
+      "id": "joseph_f",
+      "asset": "person.joseph_elder_egypt_oath",
+      "at": [
+        0.8,
+        0.1
+      ],
+      "action": "活了一百一十岁，叫以色列的子孙起誓，要把他的骸骨搬上去",
+      "ref": "创 50:25",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "24-25",
+      "id": "brothers_d",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -1.8,
+        0.9
+      ],
+      "action": "以色列的子孙，受约瑟嘱咐起誓",
+      "ref": "创 50:25",
+      "label": "众兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "26",
+      "id": "coffin",
+      "asset": "prop.coffin_egyptian",
+      "at": [
+        0.0,
+        -0.8
+      ],
+      "action": "人把约瑟收殓在棺材里，停在埃及",
+      "ref": "创 50:26",
+      "scale": 0.9,
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "哀哭与薰尸",
+      "focus": [
+        "joseph_a",
+        "jacob_body",
+        "physicians"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "4-6",
+      "title": "约瑟求法老准他去葬",
+      "focus": [
+        "joseph_b",
+        "pharaoh_house"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "7-9",
+      "title": "大队人上去葬父",
+      "focus": [
+        "joseph_c",
+        "servants",
+        "egypt_elders",
+        "brothers_a",
+        "chariots",
+        "horsemen"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "10-14",
+      "title": "葬在麦比拉洞",
+      "focus": [
+        "joseph_d",
+        "canaanites",
+        "brothers_b",
+        "cave"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "15-21",
+      "title": "神的意思原是好的",
+      "focus": [
+        "joseph_e",
+        "brothers_c"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "22-26",
+      "title": "约瑟临终，骸骨之约",
+      "focus": [
+        "joseph_f",
+        "brothers_d",
+        "coffin"
+      ]
+    }
+  ]
+}

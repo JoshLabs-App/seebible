@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "教导我儿如寻找银子与隐藏珍宝般求智慧聪明，便明白敬畏耶和华、认识神；神为正直人作盾牌，智慧保守人脱离恶道与油嘴滑舌外女通往阴间之路，使正直人安居世上。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 2:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "求智慧便明白敬畏神免恶道",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

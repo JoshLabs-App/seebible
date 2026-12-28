@@ -1,0 +1,65 @@
+{
+ "book": "zech",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "神为锡安火热，应许回到耶路撒冷使成诚实圣城，老人拄杖坐街、孩童满街玩耍；召东方西方子民归回，劝民手要强壮、诚实判断使人和睦。；宣告四、五、七、十月禁食将变为犹大家欢喜快乐的节期；将来必有多城与强国民众到耶路撒冷求恩，十人拉住一个犹大人的衣襟请求同去。（非叙事复兴与末世神谕章，安静宣讲背景，不将比喻与预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 8:1"
+ },
+ "time": {
+  "zh": "大利乌王年间",
+  "ref": "亚 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 8:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 8:1",
+   "verses": "1-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "应许重回锡安老幼街上安居和平",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-23",
+   "title": "禁食变欢喜节期列邦来求神",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

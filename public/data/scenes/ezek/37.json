@@ -1,0 +1,80 @@
+{
+ "book": "ezek",
+ "chapter": 37,
+ "status": "reviewed",
+ "description": "以西结在异象中见平原满布枯骨因气息而复生成极大军队（异象不画成实物）；随后神命他在被掳百姓眼前取两根木杖，分别写上犹大与约瑟，在手中接连为一，宣告南北二国必合为一国、立永远平安之约。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 37:18"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "结 37:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "领受枯骨复苏异象并在百姓眼前将两木杖接连为一",
+   "ref": "结 37:1",
+   "verses": "1-28",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "exile_a",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.3
+   ],
+   "action": "见两木杖合一而发问的本国子民",
+   "ref": "结 37:18",
+   "verses": "15-28",
+   "registered": true,
+   "label": "被掳之民"
+  },
+  {
+   "id": "exile_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.5
+   ],
+   "action": "聆听南北合一与平安之约应许的百姓",
+   "ref": "结 37:18",
+   "verses": "15-28",
+   "registered": true,
+   "label": "以色列民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "平原枯骨复生成极大军队异象",
+   "focus": [
+    "ezekiel"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-28",
+   "title": "两木杖接连为一立永远平安约",
+   "focus": [
+    "ezekiel",
+    "exile_a",
+    "exile_b"
+   ]
+  }
+ ]
+}

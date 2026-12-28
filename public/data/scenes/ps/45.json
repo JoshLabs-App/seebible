@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 45,
+  "status": "reviewed",
+  "description": "可拉后裔的爱慕训诲歌，调用百合花为王书写美辞；赞美王腰间佩刀威严荣美、为真理谦卑公义坐车得胜，其宝座永永远远，衣服散发没药沉香肉桂香气，象牙宫有丝弦乐声；王后佩戴俄斐金饰、穿金线锦绣衣，随陪伴童女欢喜进入王宫，推罗民也来送礼。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 45:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 45:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 45:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "可拉后裔"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 45:8",
+      "verses": "8-17",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "王室婚礼的爱慕赞歌",
+      "focus": [
+        "korah_sons",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

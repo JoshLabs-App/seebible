@@ -1,0 +1,176 @@
+{
+ "book": "matt",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "耶稣离开加利利，来到犹太的境界约但河外，治好随行众人的病人。法利赛人来试探问休妻，主引创世造男造女、二人成为一体阐明神配合的人不可分开；有人带着小孩子来要他按手祷告，门徒责备却被主制止，主给他们按手后离开那地方。有一个少年人来问当行何善得永生，听见要变卖所有分给穷人来跟从就忧忧愁愁走了；主感叹财主进天国难，彼得问撇下所有的将来得什么，主应许跟从者必得百倍并承受永生。",
+ "place": {
+  "id": "gp_bethany_jordan",
+  "zh": "犹太境界 · 约但河外",
+  "ref": "太 19:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 19:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.4
+   ],
+   "action": "在约但河外医病、论休妻、给小孩子按手并回答少年人与门徒",
+   "ref": "太 19:1",
+   "verses": "1-30",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -2.2,
+    0.7
+   ],
+   "action": "许多人跟着耶稣并蒙医治",
+   "ref": "太 19:2",
+   "verses": "2-9",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.6,
+    -0.1
+   ],
+   "count": 1,
+   "action": "法利赛人前来试探问休妻",
+   "ref": "太 19:3",
+   "verses": "3-9",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.4,
+    -0.8
+   ],
+   "count": 1,
+   "action": "先责备带小孩来的人，后听主论财主进天国而希奇",
+   "ref": "太 19:10",
+   "verses": "10-30",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "parents",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-right",
+   "at": [
+    1.8,
+    0.6
+   ],
+   "action": "带着小孩子来见耶稣，求他按手祷告",
+   "ref": "太 19:13",
+   "verses": "13-15",
+   "registered": true,
+   "label": "带孩之人"
+  },
+  {
+   "id": "child",
+   "asset": "person.child.placeholder",
+   "anchor": "front-right",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "来到耶稣跟前，蒙按手祷告",
+   "ref": "太 19:14",
+   "verses": "13-15",
+   "registered": true,
+   "label": "小孩子"
+  },
+  {
+   "id": "rich_young_man",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    0.2
+   ],
+   "action": "问当行何善得永生，听见要变卖所有就忧忧愁愁走了",
+   "ref": "太 19:16",
+   "verses": "16-22",
+   "registered": true,
+   "label": "那少年人",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      3.5,
+      1.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -0.8,
+    0.3
+   ],
+   "action": "问主我们已经撇下所有的跟从你，将来要得什么",
+   "ref": "太 19:27",
+   "verses": "27-30",
+   "registered": true,
+   "label": "彼得"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "约但河外医病论休妻",
+   "focus": [
+    "jesus",
+    "crowd",
+    "pharisees",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-15",
+   "title": "为小孩子按手祷告",
+   "focus": [
+    "jesus",
+    "disciples",
+    "parents",
+    "child"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-30",
+   "title": "少年人问永生与撇下得百倍",
+   "focus": [
+    "jesus",
+    "rich_young_man",
+    "disciples",
+    "peter"
+   ]
+  }
+ ]
+}

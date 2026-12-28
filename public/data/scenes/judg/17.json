@@ -1,0 +1,148 @@
+{
+ "book": "judg",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "那时以色列中没有王，各人任意而行。以法莲山地的米迦将一千一百舍客勒银子还给母亲，母亲拿出二百舍客勒交银匠雕刻铸成偶像安在屋内；米迦设神堂、造以弗得与家神像，起初分派儿子作祭司，后以年给十舍客勒银子、一套衣服和食物雇请从犹大伯利恒路经此地的少年利未人作私家祭司。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "以法莲山地米迦家",
+  "ref": "士 17:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 17:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "micah",
+   "asset": "person.micah_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0
+   ],
+   "action": "还母银子、设神堂造以弗得，并雇少年利未人作祭司",
+   "ref": "士 17:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "米迦"
+  },
+  {
+   "id": "micah_mother",
+   "asset": "person.micah_mother.prime",
+   "anchor": "center",
+   "at": [
+    -2,
+    -0.2
+   ],
+   "action": "分出二百舍客勒银子交银匠雕刻并铸成偶像",
+   "ref": "士 17:3",
+   "verses": "2-4",
+   "registered": true,
+   "label": "米迦母"
+  },
+  {
+   "id": "micah_son",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.7
+   ],
+   "action": "米迦起初分派作祭司的儿子",
+   "ref": "士 17:5",
+   "verses": "5",
+   "registered": true,
+   "label": "米迦之子"
+  },
+  {
+   "id": "jonathan_levite",
+   "asset": "person.jonathan_levite.prime",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "离开犹大伯利恒行路至以法莲山地，受雇住米迦家作祭司",
+   "ref": "士 17:10",
+   "verses": "7-13",
+   "registered": true,
+   "label": "利未人",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.9,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -1.8
+   ],
+   "action": "米迦的住宅与私设的神堂",
+   "ref": "士 17:4",
+   "verses": "4-12",
+   "registered": true
+  },
+  {
+   "id": "silver",
+   "asset": "prop.thirty_silver_coins",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    -0.8
+   ],
+   "action": "归还母亲的银子、交银匠铸像的二百舍客勒与年给祭司的十舍客勒银子",
+   "ref": "士 17:4",
+   "verses": "2-10",
+   "registered": true
+  },
+  {
+   "id": "ephod",
+   "asset": "prop.ephod_breastplate",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -1
+   ],
+   "action": "米迦所制造的以弗得（家中雕刻铸像暂缺专用资产）",
+   "ref": "士 17:5",
+   "verses": "5",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "米迦还银 · 私设神堂造以弗得",
+   "focus": [
+    "micah",
+    "micah_mother",
+    "micah_son",
+    "house",
+    "silver",
+    "ephod"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-13",
+   "title": "伯利恒少年利未人受雇作祭司",
+   "focus": [
+    "micah",
+    "jonathan_levite",
+    "house",
+    "silver"
+   ]
+  }
+ ]
+}

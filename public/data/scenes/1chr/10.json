@@ -1,0 +1,203 @@
+{
+ "book": "1chr",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "非利士人与以色列人在基利波山交战，以色列人逃跑，扫罗被弓箭手射伤，伏刀而死，他的儿子约拿单等也死了。次日非利士人剥扫罗的军装、割下首级示众；基列雅比的勇士将扫罗父子的尸身送到雅比，葬在橡树下，禁食七日。",
+ "place": {
+  "id": "ke_gilboa",
+  "zh": "基利波山",
+  "ref": "代上 10:1"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "saul_s1",
+   "asset": "person.saul_elder_endor_weary",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.2
+   ],
+   "action": "在基利波山被弓箭手追上、射伤甚重的扫罗",
+   "ref": "代上 10:3",
+   "verses": "1-6",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "jonathan_s1",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    0.4
+   ],
+   "action": "被非利士人追杀的扫罗之子",
+   "ref": "代上 10:2",
+   "verses": "2-6",
+   "registered": true,
+   "label": "约拿单"
+  },
+  {
+   "id": "armor_bearer",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "action": "扫罗吩咐刺他、因惧怕不肯，后见扫罗死也伏刀而死的拿兵器的人",
+   "ref": "代上 10:4",
+   "verses": "4-5",
+   "registered": true,
+   "label": "拿兵器的"
+  },
+  {
+   "id": "philistines_s1",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.2
+   ],
+   "action": "在基利波山紧追扫罗父子的非利士人",
+   "ref": "代上 10:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "非利士人"
+  },
+  {
+   "id": "fleeing_israel",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    -0.6
+   ],
+   "action": "见军兵逃跑弃城而逃的以色列众人",
+   "ref": "代上 10:7",
+   "verses": "1-7",
+   "registered": true,
+   "label": "以色列人",
+   "count": 4,
+   "spread": 0.7
+  },
+  {
+   "id": "bow_s1",
+   "asset": "prop.bow_arrows",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.9
+   ],
+   "action": "射伤扫罗的弓箭",
+   "ref": "代上 10:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "sword_s1",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.9
+   ],
+   "action": "扫罗伏在上面的刀",
+   "ref": "代上 10:4",
+   "verses": "4-5",
+   "registered": true
+  },
+  {
+   "id": "philistines_s2",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "次日来剥被杀之人衣服的非利士人",
+   "ref": "代上 10:8",
+   "verses": "8-10",
+   "registered": true,
+   "label": "非利士人"
+  },
+  {
+   "id": "saul_armor",
+   "asset": "prop.round_shield",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "被剥去的扫罗军装",
+   "ref": "代上 10:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "jabesh_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "起身把扫罗与诸子尸身送到雅比的基列雅比勇士",
+   "ref": "代上 10:12",
+   "verses": "11-12",
+   "registered": true,
+   "label": "雅比勇士",
+   "count": 3,
+   "spread": 0.6
+  },
+  {
+   "id": "jabesh_oak",
+   "asset": "flora.oak.mamre",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.6
+   ],
+   "action": "葬扫罗与诸子尸骨之处的橡树",
+   "ref": "代上 10:12",
+   "verses": "11-12",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "基利波山上扫罗兵败而死",
+   "focus": [
+    "saul_s1",
+    "jonathan_s1",
+    "armor_bearer",
+    "philistines_s1"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-10",
+   "title": "非利士人剥扫罗军装",
+   "focus": [
+    "philistines_s2",
+    "saul_armor"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "11-14",
+   "title": "雅比勇士葬扫罗父子",
+   "focus": [
+    "jabesh_men",
+    "jabesh_oak"
+   ]
+  }
+ ]
+}

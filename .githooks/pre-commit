@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+node "$ROOT/scripts/check-boundaries.mjs"
+# 决定号查重（_shared-standards G-2）：只在暂存了 docs/DECISIONS.md 时才查新增标题撞号
+if [ -f "$HOME/bin/check-decision-ids.mjs" ]; then
+  node "$HOME/bin/check-decision-ids.mjs"
+fi

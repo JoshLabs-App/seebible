@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 25,
+  "status": "reviewed",
+  "description": "大卫的心仰望耶和华，祈求指示神的道、以真理引导教训，勿记幼年罪愆与过犯；称颂神良善正直必引领谦卑人、与敬畏者亲密指示他的约；在孤独困苦与仇敌环伺中求神将脚从网里拉出，并求神救赎以色列脱离一切愁苦。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 25:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 25:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 25:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "仰望神指示道路与赦免罪过",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

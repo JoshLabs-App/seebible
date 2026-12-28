@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 31,
+  "status": "reviewed",
+  "description": "大卫投靠耶和华，将灵魂交在诚实救赎他的神手里；在愁苦叹息、邻舍躲避、四围惊吓与谗谤之中仍坚心倚靠，称颂神在坚固城里施展奇妙慈爱，劝勉圣民都要爱神并壮胆等候。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 31:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 31:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 31:1",
+      "verses": "1-24",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "将灵魂交在信实神手里",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

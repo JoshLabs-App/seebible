@@ -1,0 +1,334 @@
+{
+ "book": "john",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "彼拉多将耶稣鞭打了，兵丁用荆棘编作冠冕戴在他头上、穿上紫袍掌打戏弄；约有午正，彼拉多在铺华石处（厄巴大）坐堂，祭司长喊着「除掉他！钉他在十字架上！」，彼拉多遂将耶稣交给他们。耶稣背着自己的十字架到了各各他被钉，还有两个人在两边；兵丁分他的外衣、为里衣拈阄；母亲马利亚、革罗罢的妻子马利亚、抹大拉的马利亚和所爱的那门徒站在旁，耶稣将母亲托付那门徒，喊「成了」便将灵魂交付神了。一兵拿枪扎他的肋旁，有血和水流出来。亚利马太人约瑟求彼拉多领去耶稣身体，尼哥底母带着没药和沉香约一百斤前来，用细麻布加上香料裹好，安放在十字架旁园子的新坟墓里。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 铺华石处、各各他与园墓",
+  "ref": "约 19:13"
+ },
+ "time": {
+  "zh": "约午正至预备日傍晚",
+  "ref": "约 19:14",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "judgment_seat",
+   "asset": "building.judgment_seat_pilate_hd",
+   "anchor": "left",
+   "at": [
+    -3.0,
+    -1.6
+   ],
+   "action": "铺华石处（厄巴大）的审判台",
+   "ref": "约 19:13",
+   "verses": "1-16",
+   "registered": true
+  },
+  {
+   "id": "crown_thorns",
+   "asset": "prop.prop_crown_of_thorns_hd",
+   "anchor": "left",
+   "at": [
+    -2.5,
+    0.3
+   ],
+   "action": "兵丁用荆棘编作戴在耶稣头上的冠冕",
+   "ref": "约 19:2",
+   "verses": "2-5",
+   "registered": true
+  },
+  {
+   "id": "jesus_trial",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -3.2,
+    -0.2
+   ],
+   "action": "受鞭打、戴荆棘冠冕穿紫袍，于铺华石处被交去钉十字架",
+   "ref": "约 19:5",
+   "verses": "1-16",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -2.7,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pilate",
+   "asset": "person.pilate.prime",
+   "anchor": "left",
+   "at": [
+    -3.9,
+    -0.6
+   ],
+   "action": "在铺华石处坐堂，终将耶稣交给他们去钉十字架",
+   "ref": "约 19:13",
+   "verses": "1-16",
+   "registered": true,
+   "label": "彼拉多"
+  },
+  {
+   "id": "soldiers_trial",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "front-left",
+   "at": [
+    -2.0,
+    0.1
+   ],
+   "count": 1,
+   "action": "鞭打耶稣，戴荆棘冠穿紫袍戏弄并掌打他",
+   "ref": "约 19:2",
+   "verses": "1-16",
+   "registered": true,
+   "label": "兵丁"
+  },
+  {
+   "id": "sanhedrin_trial",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-left",
+   "at": [
+    -2.8,
+    1.1
+   ],
+   "count": 1,
+   "action": "祭司长和差役喊着说钉他十字架",
+   "ref": "约 19:6",
+   "verses": "4-16",
+   "registered": true,
+   "label": "祭司众人"
+  },
+  {
+   "id": "cross",
+   "asset": "building.cross.golgotha",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.3
+   ],
+   "action": "髑髅地（各各他）的十字架",
+   "ref": "约 19:17",
+   "verses": "17-37",
+   "registered": true
+  },
+  {
+   "id": "spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.1
+   ],
+   "action": "兵丁拿来扎耶稣肋旁的枪",
+   "ref": "约 19:34",
+   "verses": "34-37",
+   "registered": true
+  },
+  {
+   "id": "jesus_cross",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.6
+   ],
+   "action": "在各各他被钉十字架，托付母亲于那门徒，喊「成了」交付灵魂",
+   "ref": "约 19:17",
+   "verses": "17-37",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_trial"
+  },
+  {
+   "id": "soldiers_cross",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.3
+   ],
+   "count": 1,
+   "action": "钉耶稣十字架、分外衣拈阄里衣，又一兵拿枪扎他肋旁",
+   "ref": "约 19:23",
+   "verses": "17-37",
+   "registered": true,
+   "label": "兵丁",
+   "enterFrom": "soldiers_trial"
+  },
+  {
+   "id": "mary",
+   "asset": "person.mary.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    0.5
+   ],
+   "action": "耶稣的母亲，站在十字架旁边",
+   "ref": "约 19:25",
+   "verses": "25-27",
+   "registered": true,
+   "label": "马利亚"
+  },
+  {
+   "id": "beloved_disciple",
+   "asset": "person.john.apostle",
+   "anchor": "front-left",
+   "at": [
+    -0.3,
+    0.6
+   ],
+   "action": "站在十字架旁，接耶稣母亲到自己家里并作见证",
+   "ref": "约 19:26",
+   "verses": "26-37",
+   "registered": true,
+   "label": "那门徒"
+  },
+  {
+   "id": "mary_clopas",
+   "asset": "person.mary_james.adult",
+   "anchor": "front-right",
+   "at": [
+    0.5,
+    0.9
+   ],
+   "action": "革罗罢的妻子马利亚，站在十字架旁边",
+   "ref": "约 19:25",
+   "verses": "25-27",
+   "registered": true,
+   "label": "革罗罢妻"
+  },
+  {
+   "id": "mary_magdalene",
+   "asset": "person.mary_magdalene",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    1.1
+   ],
+   "action": "抹大拉的马利亚，站在十字架旁边",
+   "ref": "约 19:25",
+   "verses": "25-27",
+   "registered": true,
+   "label": "抹大拉"
+  },
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -1.3
+   ],
+   "action": "钉十字架地方的园子里从未葬过人的新坟墓",
+   "ref": "约 19:41",
+   "verses": "38-42",
+   "registered": true
+  },
+  {
+   "id": "linen",
+   "asset": "prop.linen_wrapping",
+   "anchor": "right",
+   "at": [
+    3.2,
+    0.2
+   ],
+   "action": "照犹太人殡葬规矩加上香料裹身体用的细麻布",
+   "ref": "约 19:40",
+   "verses": "40-42",
+   "registered": true
+  },
+  {
+   "id": "joseph_arimathea",
+   "asset": "person.joseph_arimathea.mid",
+   "anchor": "right",
+   "at": [
+    2.5,
+    0.6
+   ],
+   "action": "向彼拉多求领耶稣身体，裹好安放在新坟墓里",
+   "ref": "约 19:38",
+   "verses": "38-42",
+   "registered": true,
+   "label": "约瑟"
+  },
+  {
+   "id": "nicodemus",
+   "asset": "person.nicodemus.elder",
+   "anchor": "right",
+   "at": [
+    3.9,
+    0.6
+   ],
+   "action": "带着没药和沉香约有一百斤前来同裹安葬",
+   "ref": "约 19:39",
+   "verses": "39-42",
+   "registered": true,
+   "label": "尼哥底母"
+  },
+  {
+   "id": "mother_sister",
+   "asset": "person.salome.adult",
+   "anchor": "left",
+   "at": [
+    -2.8,
+    -0.4
+   ],
+   "action": "耶稣母亲的姐妹，同站在十字架旁",
+   "ref": "约 19:25",
+   "verses": "25-27",
+   "registered": true,
+   "label": "母亲姐妹"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "鞭打荆棘冠与铺华石处定案",
+   "focus": [
+    "judgment_seat",
+    "pilate",
+    "jesus_trial",
+    "soldiers_trial",
+    "sanhedrin_trial",
+    "crown_thorns"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-37",
+   "title": "各各他钉十架与枪扎肋旁",
+   "focus": [
+    "cross",
+    "jesus_cross",
+    "soldiers_cross",
+    "mary",
+    "beloved_disciple",
+    "mary_clopas",
+    "mary_magdalene",
+    "spear",
+    "mother_sister"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "38-42",
+   "title": "约瑟与尼哥底母园墓安葬",
+   "focus": [
+    "tomb",
+    "linen",
+    "joseph_arimathea",
+    "nicodemus"
+   ]
+  }
+ ]
+}

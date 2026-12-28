@@ -1,0 +1,25 @@
+{
+  "cityId": "sinai_tabernacle",
+  "decisionRef": "D-362",
+  "reviewDate": "2026-12-09",
+  "reviewerRole": "旧约前三馆独立盲审官（只读子代理 ad74ed4f 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话",
+  "verdict": "PASS",
+  "bundleSha256": "51beaa3cc60797699294c24fafc2e092ae52a782ecb65d0e7ebbb649a00c6c22",
+  "perFileSha256": {
+    "src/data/archaeology/sinai_tabernacle.dossier.json": "1cc517f826f0e5fa1b8ddb6a2c00fd2a4495755170960bcb390cb17a4260d27f",
+    "public/models/tabernacle.glb": "2cabeb231287d70e9db812298b7b82f9e8618daf53f83d4a02aab065650d5314",
+    "public/models/ark-covenant.glb": "d8de4c1750512fb316a0a07058289e3fa2b75fb053e262cb4ee10c752bafa795",
+    "public/models/bronze-altar.glb": "e0f5fdda66948834c912292ecf79a8508523b1d247007da2a33f961dbb79cf67",
+    "public/models/menorah.glb": "8ddb52c4a9a0321acb224f08bb951936b06688d88bfd0d665e60e4c088f35000",
+    "public/models/showbread-table.glb": "e24d8b7793b9d0f88f5bca4c6e51124a159c085f707177563333fa4e0f0ec7b1",
+    "public/models/golden-incense-altar.glb": "c13d29a1b5c2e685250ea99ac95e834916756bddf587d71d09a3368f48a2c44c"
+  },
+  "summary": "完成西奈山与旷野会幕（圣幕及六大圣器按 45 cm/肘精密换算、杰贝勒穆萨与芦苇海定位诚实两说并陈、禁固定石殿穿越）S 级定案卡、冻结清单（含 Sefaria/BibleGateway 出埃及记原典链接）与 6 个权威 GLB 联合锁定。（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 6 处文字改动，不沿用改动者结论。全部通过，没有改动。详见 docs/museum-wording-D534.md 第三轮）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/sinai_tabernacle/ 三份文件 SHA-256 及出埃及记原典引用全部通过",
+    "反穿越与诚实分级 PASS：旷野禁建固定石殿，便携铜坛 bronze_altar_poles 严格限定旷野圣幕，西奈山与芦苇海均标两说并陈",
+    "原典与原文对齐 PASS：出 25–30 章六大圣器尺规换算及「幔前精金香坛」等细节经独立盲审复核 PASS",
+    "博物馆静态微包与 GLB PASS：sinai_tabernacle.json 8 张展品卡与 6 个 GLB 全部通过校验",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 6 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

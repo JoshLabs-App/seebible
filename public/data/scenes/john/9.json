@@ -1,0 +1,218 @@
+{
+ "book": "john",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "耶稣过去的时候，看见一个人生来是瞎眼的；门徒问是谁犯了罪，耶稣回答说要在他身上显出神的作为来。耶稣吐唾沫在地上和泥抹在瞎子的眼睛上，叫他往西罗亚池子里去洗；他去一洗，回头就看见了。邻舍惊问他的眼睛怎么开的，众人把这从前瞎眼的人带到法利赛人那里；因和泥开眼是在安息日，法利赛人两次盘问他，又传他的父母来问，父母因怕犹太人只说他已经成了人，法利赛人终将那人赶了出去。耶稣听说后遇见他，显明自己就是神的儿子，那人说「主啊，我信！」就拜耶稣；耶稣对同在那里的法利赛人论属灵的瞎眼。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 西罗亚池",
+  "ref": "约 9:7"
+ },
+ "time": {
+  "zh": "安息日白昼",
+  "ref": "约 9:14",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "pool_siloam",
+   "asset": "building.pool_siloam",
+   "anchor": "far",
+   "at": [
+    2.4,
+    -2.2
+   ],
+   "action": "西罗亚池",
+   "ref": "约 9:7",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "walls_jerusalem",
+   "asset": "building.jerusalem_wall",
+   "anchor": "far",
+   "at": [
+    -2.8,
+    -3.2
+   ],
+   "action": "耶路撒冷城垣",
+   "ref": "约 9:1",
+   "verses": "1-41",
+   "registered": true
+  },
+  {
+   "id": "jesus_heal",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.5
+   ],
+   "action": "吐唾沫和泥抹瞎子眼，命往西罗亚池去洗",
+   "ref": "约 9:6",
+   "verses": "1-7",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "man_born_blind",
+   "asset": "person.man_born_blind.adult",
+   "anchor": "front-left",
+   "at": [
+    0.3,
+    -0.2
+   ],
+   "action": "生来瞎眼，7节往西罗亚池一洗就看见，8节起面对邻舍与法利赛人作证",
+   "ref": "约 9:7",
+   "verses": "1-41",
+   "registered": true,
+   "label": "瞎眼者",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      1.8,
+      -1.3
+     ]
+    },
+    {
+     "from": 8,
+     "at": [
+      0.4,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "back-left",
+   "at": [
+    -1.8,
+    -0.8
+   ],
+   "count": 1,
+   "action": "问耶稣这人生来瞎眼是谁犯了罪",
+   "ref": "约 9:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "neighbors",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    1.5,
+    0.3
+   ],
+   "action": "邻舍与素常见他讨饭的人惊问，后带到法利赛人那里",
+   "ref": "约 9:8",
+   "verses": "8-13",
+   "registered": true,
+   "label": "邻舍"
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    -1.5,
+    0.1
+   ],
+   "count": 1,
+   "action": "因安息日开眼两次盘问并赶他出去，末了反问难道我们也瞎了眼么",
+   "ref": "约 9:15",
+   "verses": "13-41",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "father",
+   "asset": "person.pharisee.adult",
+   "anchor": "right",
+   "at": [
+    1.6,
+    -0.3
+   ],
+   "action": "生来瞎眼者的父亲，因怕犹太人只说他已经成了人",
+   "ref": "约 9:18",
+   "verses": "18-23",
+   "registered": true,
+   "label": "父亲"
+  },
+  {
+   "id": "mother",
+   "asset": "person.woman.placeholder",
+   "anchor": "right",
+   "at": [
+    2.4,
+    -0.1
+   ],
+   "action": "生来瞎眼者的母亲，畏惧犹太人不敢明言",
+   "ref": "约 9:18",
+   "verses": "18-23",
+   "registered": true,
+   "label": "母亲"
+  },
+  {
+   "id": "jesus_meet",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.6
+   ],
+   "action": "遇见被赶出的人，显明自己是神的儿子并受其敬拜",
+   "ref": "约 9:35",
+   "verses": "35-41",
+   "registered": true,
+   "label": "耶稣"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "和泥抹眼西罗亚池洗开瞎眼",
+   "focus": [
+    "jesus_heal",
+    "man_born_blind",
+    "disciples",
+    "pool_siloam"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-12",
+   "title": "邻舍惊问眼睛如何得开",
+   "focus": [
+    "man_born_blind",
+    "neighbors",
+    "pool_siloam"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-34",
+   "title": "法利赛人两次盘问传父母赶出",
+   "focus": [
+    "man_born_blind",
+    "pharisees",
+    "father",
+    "mother"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "35-41",
+   "title": "主寻见得医治者受其下拜",
+   "focus": [
+    "jesus_meet",
+    "man_born_blind",
+    "pharisees"
+   ]
+  }
+ ]
+}

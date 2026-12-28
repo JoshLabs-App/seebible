@@ -1,0 +1,65 @@
+{
+  "book": "rom",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "奉召作使徒的保罗致信在罗马的圣徒，为他们的信德感谢神，述说屡次定意往罗马相见分赐属灵恩赐、尽心传福音的心愿。宣告不以福音为耻，因神的义在福音上显明，义人必因信得生；又指明世人虽从造物晓得神永能却拜偶像、不荣耀神，以致神任凭人陷于诸般不义。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "罗 1:7",
+      "verses": "1-32",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 1:1",
+      "verses": "1-32",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "问安并切愿往罗马传福音",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "16-32",
+      "title": "福音本是神的大能与世人陷罪",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+ "book": "zech",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "撒迦利亚先见两铜山间四辆马车巡行遍地的夜间异象（异象不画实物）；随后奉命在约西亚家里取从巴比伦归来的黑玳、多比雅、耶大雅所献金银作冠冕，戴在大祭司约书亚头上，宣告大卫苗裔必建造耶和华的殿。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（约西亚家与圣殿）",
+  "ref": "亚 6:10"
+ },
+ "time": {
+  "zh": "大利乌王第二年",
+  "ref": "亚 6:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "zech_vision",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.4
+   ],
+   "action": "撒迦利亚在耶路撒冷领受第八夜间异象",
+   "ref": "亚 6:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "zech_crown",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "奉命进约西亚家取金银制冠冕戴于约书亚头上",
+   "ref": "亚 6:9",
+   "verses": "9-15",
+   "registered": true,
+   "label": "撒迦利亚",
+   "enterFrom": "zech_vision"
+  },
+  {
+   "id": "josiah_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "西番雅的儿子约西亚在耶路撒冷的家",
+   "ref": "亚 6:10",
+   "verses": "9-15",
+   "registered": true
+  },
+  {
+   "id": "joshua_hp",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.0
+   ],
+   "action": "大祭司约书亚受戴金银冠冕",
+   "ref": "亚 6:11",
+   "verses": "9-15",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "crown",
+   "asset": "prop.crown_nezer",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.8
+   ],
+   "action": "以金银所制戴在约书亚头上、后存殿中为记念的冠冕",
+   "ref": "亚 6:11",
+   "verses": "11-15",
+   "registered": true
+  },
+  {
+   "id": "josiah_host",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.3
+   ],
+   "action": "西番雅的儿子约西亚接待归回众人",
+   "ref": "亚 6:10",
+   "verses": "9-15",
+   "registered": true,
+   "label": "约西亚"
+  },
+  {
+   "id": "heldai",
+   "asset": "person.heldai.returnee",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.5
+   ],
+   "action": "从巴比伦来的黑玳（希连）献金银",
+   "ref": "亚 6:10",
+   "verses": "9-15",
+   "registered": true,
+   "label": "黑玳"
+  },
+  {
+   "id": "tobijah",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.2
+   ],
+   "action": "从巴比伦来的多比雅献金银",
+   "ref": "亚 6:10",
+   "verses": "9-15",
+   "registered": true,
+   "label": "多比雅"
+  },
+  {
+   "id": "jedaiah",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.6
+   ],
+   "action": "从巴比伦来的耶大雅献金银",
+   "ref": "亚 6:10",
+   "verses": "9-15",
+   "registered": true,
+   "label": "耶大雅"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "四辆马车巡行遍地之异象",
+   "focus": [
+    "zech_vision"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-15",
+   "title": "制金银冠冕戴在约书亚头上",
+   "focus": [
+    "josiah_house",
+    "zech_crown",
+    "joshua_hp",
+    "crown",
+    "josiah_host",
+    "heldai",
+    "tobijah",
+    "jedaiah"
+   ]
+  }
+ ]
+}

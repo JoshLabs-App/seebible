@@ -1,0 +1,74 @@
+{
+  "book": "1john",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "指若有人犯罪在父那里有义者耶稣基督作挽回祭；重申守诫命即认识主，爱弟兄便住光明中无绊跌，恨弟兄仍在黑暗里行。分别坚固小子、父老、少年人；警戒勿爱世界和肉体情欲、眼目情欲、今生骄傲，因这世界和情欲都要过去惟遵行神旨意永存。指出已有敌基督者出去显明非属神，界定不认父与子即是敌基督；勉将起初所听存在心里，按主所赐恩膏教训住在主里面。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所一带（拟）",
+    "ref": "约一 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "约一 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "约一 2:1",
+      "verses": "1-29",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "约翰安静书写书信劝勉众圣徒",
+      "ref": "约一 2:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "耶稣作中保与新旧相爱命令",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-17",
+      "title": "分写父老少年与戒勿爱世界",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "18-29",
+      "title": "末时明辨敌基督按恩膏住主里",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    }
+  ]
+}

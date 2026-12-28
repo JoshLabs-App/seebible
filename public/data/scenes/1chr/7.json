@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "本章是家谱：以萨迦、便雅悯、拿弗他利、玛拿西、以法莲、亚设诸支派的子孙、宗族与能上阵的人数。按非叙事章处理，不摆人物小人，落在以法莲山地的示罗示意。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "北方诸支派谱系",
+  "ref": "代上 7:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "北方诸支派谱系名录",
+   "ref": "代上 7:7:28",
+   "verses": "1-40",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-40",
+   "title": "以萨迦等支派的谱系",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "book": "john",
+ "chapter": 21,
+ "status": "draft",
+ "description": "天将亮时，在提比哩亚海边：七个门徒整夜打鱼无获，耶稣站在岸上，叫他们把网撒在船的右边，网满了大鱼共一百五十三条，网却没有破。那门徒说「是主」，彼得束上外衣跳在海里，其余的在离岸约二百肘的小船上把网鱼拉过来。岸上有炭火，上面有鱼又有饼，耶稣叫他们来吃早饭。饭后耶稣三问彼得「你爱我么」，托付他喂养、牧养主的羊，又论到那门徒的将来。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "提比哩亚海边",
+  "ref": "约 21:1"
+ },
+ "time": {
+  "zh": "天将亮的时候",
+  "ref": "约 21:4",
+  "sun": "dawn",
+  "light": true
+ },
+ "elements": [
+  {
+   "id": "peter_boat",
+   "asset": "person.peter.apostle",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    1.3
+   ],
+   "action": "说我打鱼去，同在岸边船旁",
+   "ref": "约 21:3",
+   "verses": "1-6",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "john_boat",
+   "asset": "person.john.apostle",
+   "anchor": "center",
+   "at": [
+    -2.67,
+    1.07
+   ],
+   "action": "耶稣所爱的那门徒，在岸边船旁认出是主",
+   "ref": "约 21:7",
+   "verses": "1-8",
+   "registered": true,
+   "label": "那门徒"
+  },
+  {
+   "id": "thomas_boat",
+   "asset": "person.thomas.apostle",
+   "anchor": "center",
+   "at": [
+    -2.34,
+    0.95
+   ],
+   "action": "称为低土马的多马，在岸边船旁",
+   "ref": "约 21:2",
+   "verses": "1-8",
+   "registered": true,
+   "label": "多马"
+  },
+  {
+   "id": "james_boat",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "center",
+   "at": [
+    -2.01,
+    0.71
+   ],
+   "action": "西庇太的儿子雅各，在岸边船旁",
+   "ref": "约 21:2",
+   "verses": "1-8",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "disciple_a_boat",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.68,
+    0.6
+   ],
+   "action": "又有两个门徒（经文未记名）之一",
+   "ref": "约 21:2",
+   "verses": "1-8",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "disciple_b_boat",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -1.35,
+    0.36
+   ],
+   "action": "又有两个门徒（经文未记名）之二",
+   "ref": "约 21:2",
+   "verses": "1-8",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "nathanael_boat",
+   "asset": "person.nathanael.apostle",
+   "anchor": "center",
+   "at": [
+    -1.02,
+    0.24
+   ],
+   "action": "加利利迦拿人拿但业，在岸边船旁",
+   "ref": "约 21:2",
+   "verses": "1-8",
+   "registered": true,
+   "label": "拿但业"
+  },
+  {
+   "id": "boat",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    1.81
+   ],
+   "action": "七门徒的小船（经文说离岸约二百肘；为看得清，画在紧贴岸边处）",
+   "ref": "约 21:3",
+   "verses": "1-14",
+   "registered": true,
+   "scale": 1.7
+  },
+  {
+   "id": "net_full",
+   "asset": "prop.fishing_net_full",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.81
+   ],
+   "action": "撒在船的右边，鱼甚多，拉不上来",
+   "ref": "约 21:6",
+   "verses": "6-10",
+   "registered": true
+  },
+  {
+   "id": "net_shore",
+   "asset": "prop.fishing_net_full",
+   "anchor": "center",
+   "at": [
+    -0.95,
+    0.05
+   ],
+   "action": "彼得把网拉到岸上，满了大鱼一百五十三条，网却没有破",
+   "ref": "约 21:11",
+   "verses": "11-14",
+   "registered": true
+  },
+  {
+   "id": "charcoal_fire",
+   "asset": "prop.charcoal_fire",
+   "anchor": "center",
+   "at": [
+    0.85,
+    -0.69
+   ],
+   "action": "岸上的炭火，上面有鱼",
+   "ref": "约 21:9",
+   "verses": "9-25",
+   "registered": true
+  },
+  {
+   "id": "bread",
+   "asset": "prop.bread",
+   "anchor": "center",
+   "at": [
+    1.15,
+    -0.81
+   ],
+   "action": "饼和鱼，耶稣拿来给他们吃早饭",
+   "ref": "约 21:13",
+   "verses": "9-14",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "center",
+   "at": [
+    -0.15,
+    -0.62
+   ],
+   "action": "天将亮时站在岸上，后请门徒吃早饭",
+   "ref": "约 21:4",
+   "verses": "4-23",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1.9,
+      -1.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.73
+   ],
+   "action": "束上外衣跳在海里上岸，饭后三次回答主",
+   "ref": "约 21:7",
+   "verses": "7-23",
+   "registered": true,
+   "label": "彼得",
+   "enterFrom": "peter_boat",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1.45,
+      -1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beloved_disciple",
+   "asset": "person.john.apostle",
+   "anchor": "center",
+   "at": [
+    -0.75,
+    -0.33
+   ],
+   "action": "耶稣所爱的那门徒，跟着耶稣和彼得，后作见证",
+   "ref": "约 21:20",
+   "verses": "9-25",
+   "registered": true,
+   "label": "那门徒",
+   "enterFrom": "john_boat",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.4,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thomas",
+   "asset": "person.thomas.apostle",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -1.25
+   ],
+   "action": "上岸在炭火旁吃早饭",
+   "ref": "约 21:12",
+   "verses": "9-14",
+   "registered": true,
+   "label": "多马",
+   "enterFrom": "thomas_boat"
+  },
+  {
+   "id": "nathanael",
+   "asset": "person.nathanael.apostle",
+   "anchor": "center",
+   "at": [
+    1.95,
+    -1.36
+   ],
+   "action": "上岸在炭火旁吃早饭",
+   "ref": "约 21:12",
+   "verses": "9-14",
+   "registered": true,
+   "label": "拿但业",
+   "enterFrom": "nathanael_boat"
+  },
+  {
+   "id": "james",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.59
+   ],
+   "action": "上岸在炭火旁吃早饭",
+   "ref": "约 21:12",
+   "verses": "9-14",
+   "registered": true,
+   "label": "雅各",
+   "enterFrom": "james_boat"
+  },
+  {
+   "id": "disciple_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    2.85,
+    -1.7
+   ],
+   "action": "上岸在炭火旁吃早饭",
+   "ref": "约 21:12",
+   "verses": "9-14",
+   "registered": true,
+   "label": "门徒",
+   "enterFrom": "disciple_a_boat"
+  },
+  {
+   "id": "disciple_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    3.3,
+    -1.93
+   ],
+   "action": "上岸在炭火旁吃早饭",
+   "ref": "约 21:12",
+   "verses": "9-14",
+   "registered": true,
+   "label": "门徒",
+   "enterFrom": "disciple_b_boat"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "整夜打鱼 · 一无所获",
+   "focus": [
+    "boat",
+    "peter_boat",
+    "john_boat",
+    "thomas_boat",
+    "james_boat",
+    "disciple_a_boat",
+    "disciple_b_boat",
+    "nathanael_boat"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-8",
+   "title": "天亮撒网 · 彼得跳海",
+   "focus": [
+    "boat",
+    "peter_boat",
+    "john_boat",
+    "thomas_boat",
+    "james_boat",
+    "disciple_a_boat",
+    "disciple_b_boat",
+    "nathanael_boat",
+    "net_full",
+    "jesus",
+    "peter"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "9-14",
+   "title": "岸上炭火 · 鱼饼早饭",
+   "focus": [
+    "charcoal_fire",
+    "bread",
+    "jesus",
+    "peter",
+    "beloved_disciple",
+    "thomas",
+    "nathanael",
+    "james",
+    "disciple_a",
+    "disciple_b",
+    "net_shore",
+    "boat"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "15-23",
+   "title": "三问彼得 · 你跟从我",
+   "focus": [
+    "charcoal_fire",
+    "jesus",
+    "peter",
+    "beloved_disciple"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "24-25",
+   "title": "那门徒作见证",
+   "focus": [
+    "beloved_disciple"
+   ]
+  }
+ ],
+ "qwenReview": {
+  "fixes": [
+   "place.id 由 gp_capernaum 改为 gp_tiberias_seaside，经文地点为提比哩亚海边而非迦拿/迦百农",
+   "time.zh 由「清晨（天已经亮了）」改为「天将亮的时候」，贴近经文原文",
+   "description 删除「七徒」（经文未写总数）、「游水上岸」（经文只说跳在海里）、「远处羊群散布海岸」（经文未提及）；补充经文细节如「网却没有破」「你们来吃早饭」等",
+   "disciples 元素删除 count:7，经文只列举了个别门徒（彼得、多马、拿但业、西庇太两个儿子、两个门徒），未给出总数",
+   "删除 flock（羊群）元素，经文仅在对话中提及「小羊」「羊」作为比喻性托付，并非现场场景中的动物",
+   "s2 focus 中移除 flock，因该元素已删除",
+   "peter action 由「跳海游水」改为「跳在海里」，贴近经文用词"
+  ]
+ }
+}

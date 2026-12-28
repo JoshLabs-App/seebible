@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 42,
+  "status": "reviewed",
+  "description": "可拉后裔在约旦地、黑门岭、米萨山一带作训诲诗，切慕永生神如鹿切慕溪水；昼夜流泪受敌辱骂‘你的神在哪里’，追忆昔日领众人欢呼往神殿守节，虽波浪洪涛漫过身，仍反复勉励己心应当仰望并称赞神。",
+  "place": {
+    "id": "ke_mahanaim",
+    "zh": "约旦河东至黑门山一带",
+    "ref": "诗 42:6"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 42:8",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 42:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "可拉后裔"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "如鹿切慕溪水般渴想神",
+      "focus": [
+        "korah_sons"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

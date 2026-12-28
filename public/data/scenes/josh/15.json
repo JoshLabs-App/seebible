@@ -1,0 +1,201 @@
+{
+ "book": "josh",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "详记犹大支派按宗族拈阄所得从盐海至大海的四围疆界。迦勒从希伯仑赶出亚衲族三个族长，其侄俄陀聂夺取底璧娶迦勒之女押撒为妻；押撒下驴向父求田，得赐上泉下泉。末段列举犹大支派南地、高原、山地与旷野诸城，并记犹大人尚未能赶出耶路撒冷的耶布斯人。",
+ "place": {
+  "id": "gen_hebron",
+  "zh": "希伯仑与犹大地界",
+  "ref": "书 15:13"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "judah_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0
+   ],
+   "action": "按宗族拈阄承受盐海至大海四围疆界的犹大支派宗族",
+   "ref": "书 15:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "犹大宗族"
+  },
+  {
+   "id": "boundary_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.3
+   ],
+   "action": "犹大支派按宗族所得之地四围交界名录",
+   "ref": "书 15:12",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "caleb",
+   "asset": "person.caleb.elder",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.3
+   ],
+   "action": "在希伯仑赶出亚衲族三族长，将押撒许配俄陀聂并赐水泉",
+   "ref": "书 15:14",
+   "verses": "13-19",
+   "registered": true,
+   "label": "迦勒"
+  },
+  {
+   "id": "anakim_chief",
+   "asset": "person.rephite.giant",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    -0.8
+   ],
+   "action": "被迦勒从希伯仑赶出的亚衲族族长（示筛、亚希幔、挞买）",
+   "ref": "书 15:14",
+   "verses": "13-15",
+   "registered": true,
+   "label": "亚衲族长"
+  },
+  {
+   "id": "othniel",
+   "asset": "person.othniel.prime",
+   "anchor": "center",
+   "at": [
+    0.1,
+    -0.3
+   ],
+   "action": "攻夺基列西弗（底璧）并娶迦勒之女押撒为妻",
+   "ref": "书 15:17",
+   "verses": "16-19",
+   "registered": true,
+   "label": "俄陀聂"
+  },
+  {
+   "id": "achsah",
+   "asset": "person.achsah.prime",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.1
+   ],
+   "action": "过门时下驴向父迦勒求田并求赐上泉下泉",
+   "ref": "书 15:18",
+   "verses": "16-19",
+   "registered": true,
+   "label": "押撒"
+  },
+  {
+   "id": "donkey",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    2.5,
+    0.2
+   ],
+   "action": "押撒所骑而后下驴求田的驴",
+   "ref": "书 15:18",
+   "verses": "18-19",
+   "registered": true
+  },
+  {
+   "id": "field_gift",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.9
+   ],
+   "action": "押撒劝丈夫向父求得的南地田产",
+   "ref": "书 15:18",
+   "verses": "18-19",
+   "registered": true
+  },
+  {
+   "id": "springs",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.9
+   ],
+   "action": "迦勒赐给女儿押撒的上泉与下泉",
+   "ref": "书 15:19",
+   "verses": "19",
+   "registered": true
+  },
+  {
+   "id": "judah_clans_end",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0
+   ],
+   "action": "承受南地、高原、山地与旷野各城邑的犹大宗族",
+   "ref": "书 15:20",
+   "verses": "20-63",
+   "registered": true,
+   "label": "犹大各城"
+  },
+  {
+   "id": "cities_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.3
+   ],
+   "action": "犹大支派南地、高原、山地与旷野城邑名录",
+   "ref": "书 15:20",
+   "verses": "20-63",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "犹大支派四围疆界详录",
+   "focus": [
+    "judah_elders",
+    "boundary_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-19",
+   "title": "迦勒赶亚衲族俄陀聂娶押撒",
+   "focus": [
+    "caleb",
+    "anakim_chief",
+    "othniel",
+    "achsah",
+    "donkey",
+    "field_gift",
+    "springs"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-63",
+   "title": "犹大各城邑名录及耶布斯同住",
+   "focus": [
+    "judah_clans_end",
+    "cities_scroll"
+   ]
+  }
+ ]
+}

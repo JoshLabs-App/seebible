@@ -1,0 +1,56 @@
+{
+  "book": "1cor",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "指出知识叫人自高而爱心造就人，偶像虽算不得什么，唯有人良心软弱；警戒不可因自己的自由吃祭物绊倒基督为其死的弟兄，宁可永远不吃肉免得叫弟兄跌倒。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林前 8:1",
+      "verses": "1-13",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 8:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "祭偶像之物与体恤软弱者",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

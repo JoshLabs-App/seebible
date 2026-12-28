@@ -1,0 +1,1957 @@
+{
+ "version": 1,
+ "sizes": [
+  720,
+  1440
+ ],
+ "ratio": "8:5",
+ "chapters": {
+  "gen.11": {
+   "book": "gen",
+   "chapter": 11,
+   "route": "gen_11_02",
+   "namedRoutes": [
+    "route_noah_babel",
+    "route_abraham_call"
+   ],
+   "hash": "f9e5ec5e603ce0a7",
+   "files": {
+    "720": "gen-11-720.webp",
+    "1440": "gen-11-1440.webp"
+   },
+   "bytes": {
+    "720": 33940,
+    "1440": 66636
+   }
+  },
+  "gen.12": {
+   "book": "gen",
+   "chapter": 12,
+   "route": "gen_12_00",
+   "namedRoutes": [
+    "route_abraham_call",
+    "route_abraham_egypt"
+   ],
+   "hash": "2a209b5a2f7f90b0",
+   "files": {
+    "720": "gen-12-720.webp",
+    "1440": "gen-12-1440.webp"
+   },
+   "bytes": {
+    "720": 34256,
+    "1440": 67738
+   }
+  },
+  "gen.22": {
+   "book": "gen",
+   "chapter": 22,
+   "route": "gen_22_00",
+   "namedRoutes": [
+    "route_abraham_moriah"
+   ],
+   "hash": "f5e98f0e7f6c7387",
+   "files": {
+    "720": "gen-22-720.webp",
+    "1440": "gen-22-1440.webp"
+   },
+   "bytes": {
+    "720": 34670,
+    "1440": 67428
+   }
+  },
+  "gen.28": {
+   "book": "gen",
+   "chapter": 28,
+   "route": "gen_28_02",
+   "namedRoutes": [
+    "route_jacob_odyssey"
+   ],
+   "hash": "71479707d9990556",
+   "files": {
+    "720": "gen-28-720.webp",
+    "1440": "gen-28-1440.webp"
+   },
+   "bytes": {
+    "720": 33850,
+    "1440": 67602
+   }
+  },
+  "gen.31": {
+   "book": "gen",
+   "chapter": 31,
+   "route": "gen_31_01",
+   "namedRoutes": [
+    "route_jacob_odyssey"
+   ],
+   "hash": "8bafcedf21a8487e",
+   "files": {
+    "720": "gen-31-720.webp",
+    "1440": "gen-31-1440.webp"
+   },
+   "bytes": {
+    "720": 33410,
+    "1440": 77742
+   }
+  },
+  "gen.35": {
+   "book": "gen",
+   "chapter": 35,
+   "route": "gen_35_00",
+   "namedRoutes": [
+    "route_jacob_odyssey"
+   ],
+   "hash": "6b1323609fddd778",
+   "files": {
+    "720": "gen-35-720.webp",
+    "1440": "gen-35-1440.webp"
+   },
+   "bytes": {
+    "720": 33910,
+    "1440": 68174
+   }
+  },
+  "gen.37": {
+   "book": "gen",
+   "chapter": 37,
+   "route": "gen_37_01",
+   "namedRoutes": [
+    "route_joseph_egypt"
+   ],
+   "hash": "d2ff4ecf564aab02",
+   "files": {
+    "720": "gen-37-720.webp",
+    "1440": "gen-37-1440.webp"
+   },
+   "bytes": {
+    "720": 33690,
+    "1440": 67430
+   }
+  },
+  "gen.42": {
+   "book": "gen",
+   "chapter": 42,
+   "route": "gen_42_00",
+   "namedRoutes": [
+    "route_joseph_egypt"
+   ],
+   "hash": "925f89b22105841d",
+   "files": {
+    "720": "gen-42-720.webp",
+    "1440": "gen-42-1440.webp"
+   },
+   "bytes": {
+    "720": 33770,
+    "1440": 68974
+   }
+  },
+  "gen.46": {
+   "book": "gen",
+   "chapter": 46,
+   "route": "gen_46_01",
+   "namedRoutes": [
+    "route_joseph_egypt"
+   ],
+   "hash": "6a182ed442dce295",
+   "files": {
+    "720": "gen-46-720.webp",
+    "1440": "gen-46-1440.webp"
+   },
+   "bytes": {
+    "720": 33166,
+    "1440": 66336
+   }
+  },
+  "gen.50": {
+   "book": "gen",
+   "chapter": 50,
+   "route": "gen_50_01",
+   "namedRoutes": [
+    "route_joseph_egypt"
+   ],
+   "hash": "d1299952ec8337f2",
+   "files": {
+    "720": "gen-50-720.webp",
+    "1440": "gen-50-1440.webp"
+   },
+   "bytes": {
+    "720": 34034,
+    "1440": 67772
+   }
+  },
+  "exod.2": {
+   "book": "exod",
+   "chapter": 2,
+   "route": "exo_2_01",
+   "namedRoutes": [
+    "route_moses_midian"
+   ],
+   "hash": "63950c67395f7193",
+   "files": {
+    "720": "exod-2-720.webp",
+    "1440": "exod-2-1440.webp"
+   },
+   "bytes": {
+    "720": 33724,
+    "1440": 67348
+   }
+  },
+  "exod.4": {
+   "book": "exod",
+   "chapter": 4,
+   "route": "exo_4_01",
+   "namedRoutes": [
+    "route_moses_midian"
+   ],
+   "hash": "ceb8d1e4db8af283",
+   "files": {
+    "720": "exod-4-720.webp",
+    "1440": "exod-4-1440.webp"
+   },
+   "bytes": {
+    "720": 33474,
+    "1440": 66912
+   }
+  },
+  "exod.12": {
+   "book": "exod",
+   "chapter": 12,
+   "route": "exo_12_02",
+   "namedRoutes": [
+    "route_exodus_sinai"
+   ],
+   "hash": "b1137149fd8c750b",
+   "files": {
+    "720": "exod-12-720.webp",
+    "1440": "exod-12-1440.webp"
+   },
+   "bytes": {
+    "720": 33624,
+    "1440": 69684
+   }
+  },
+  "exod.16": {
+   "book": "exod",
+   "chapter": 16,
+   "route": "exo_16_00",
+   "namedRoutes": [
+    "route_exodus_sinai"
+   ],
+   "hash": "918401a2e491e7a6",
+   "files": {
+    "720": "exod-16-720.webp",
+    "1440": "exod-16-1440.webp"
+   },
+   "bytes": {
+    "720": 33664,
+    "1440": 68128
+   }
+  },
+  "num.10": {
+   "book": "num",
+   "chapter": 10,
+   "route": "num_10_01",
+   "namedRoutes": [
+    "route_wilderness_40y"
+   ],
+   "hash": "8fbc339573c9f595",
+   "files": {
+    "720": "num-10-720.webp",
+    "1440": "num-10-1440.webp"
+   },
+   "bytes": {
+    "720": 33308,
+    "1440": 69878
+   }
+  },
+  "num.13": {
+   "book": "num",
+   "chapter": 13,
+   "route": "num_13_00",
+   "namedRoutes": [
+    "route_wilderness_40y"
+   ],
+   "hash": "24ca582488935807",
+   "files": {
+    "720": "num-13-720.webp",
+    "1440": "num-13-1440.webp"
+   },
+   "bytes": {
+    "720": 33804,
+    "1440": 69654
+   }
+  },
+  "num.20": {
+   "book": "num",
+   "chapter": 20,
+   "route": "num_20_02",
+   "namedRoutes": [
+    "route_wilderness_40y"
+   ],
+   "hash": "062b5b4ad9a7e2b7",
+   "files": {
+    "720": "num-20-720.webp",
+    "1440": "num-20-1440.webp"
+   },
+   "bytes": {
+    "720": 33418,
+    "1440": 68974
+   }
+  },
+  "josh.2": {
+   "book": "josh",
+   "chapter": 2,
+   "route": "josh_2_00",
+   "namedRoutes": [
+    "route_joshua_conquest"
+   ],
+   "hash": "e42c43825cd100d1",
+   "files": {
+    "720": "josh-2-720.webp",
+    "1440": "josh-2-1440.webp"
+   },
+   "bytes": {
+    "720": 36108,
+    "1440": 65008
+   }
+  },
+  "josh.3": {
+   "book": "josh",
+   "chapter": 3,
+   "route": "josh_3_01",
+   "namedRoutes": [
+    "route_joshua_conquest"
+   ],
+   "hash": "d5ddb1639472f48e",
+   "files": {
+    "720": "josh-3-720.webp",
+    "1440": "josh-3-1440.webp"
+   },
+   "bytes": {
+    "720": 35530,
+    "1440": 67542
+   }
+  },
+  "josh.10": {
+   "book": "josh",
+   "chapter": 10,
+   "route": "josh_10_00",
+   "namedRoutes": [
+    "route_joshua_conquest"
+   ],
+   "hash": "035a0d8c87627ed1",
+   "files": {
+    "720": "josh-10-720.webp",
+    "1440": "josh-10-1440.webp"
+   },
+   "bytes": {
+    "720": 36454,
+    "1440": 70260
+   }
+  },
+  "josh.22": {
+   "book": "josh",
+   "chapter": 22,
+   "route": "josh_22_00",
+   "namedRoutes": [],
+   "hash": "33c20428dbbdc2b1",
+   "files": {
+    "720": "josh-22-720.webp",
+    "1440": "josh-22-1440.webp"
+   },
+   "bytes": {
+    "720": 33430,
+    "1440": 67234
+   }
+  },
+  "judg.4": {
+   "book": "judg",
+   "chapter": 4,
+   "route": "judg_4_00",
+   "namedRoutes": [],
+   "hash": "f6b89294e0bc88da",
+   "files": {
+    "720": "judg-4-720.webp",
+    "1440": "judg-4-1440.webp"
+   },
+   "bytes": {
+    "720": 34440,
+    "1440": 74412
+   }
+  },
+  "judg.16": {
+   "book": "judg",
+   "chapter": 16,
+   "route": "judg_16_00",
+   "namedRoutes": [],
+   "hash": "d5d166428b88fbf0",
+   "files": {
+    "720": "judg-16-720.webp",
+    "1440": "judg-16-1440.webp"
+   },
+   "bytes": {
+    "720": 33036,
+    "1440": 66480
+   }
+  },
+  "judg.18": {
+   "book": "judg",
+   "chapter": 18,
+   "route": "judg_18_01",
+   "namedRoutes": [],
+   "hash": "eab313046ab8823d",
+   "files": {
+    "720": "judg-18-720.webp",
+    "1440": "judg-18-1440.webp"
+   },
+   "bytes": {
+    "720": 34922,
+    "1440": 64844
+   }
+  },
+  "judg.21": {
+   "book": "judg",
+   "chapter": 21,
+   "route": "judg_21_00",
+   "namedRoutes": [],
+   "hash": "a2649fe0ab86e913",
+   "files": {
+    "720": "judg-21-720.webp",
+    "1440": "judg-21-1440.webp"
+   },
+   "bytes": {
+    "720": 33852,
+    "1440": 67380
+   }
+  },
+  "ruth.1": {
+   "book": "ruth",
+   "chapter": 1,
+   "route": "ruth_1_00",
+   "namedRoutes": [],
+   "hash": "bcbe750572d967af",
+   "files": {
+    "720": "ruth-1-720.webp",
+    "1440": "ruth-1-1440.webp"
+   },
+   "bytes": {
+    "720": 33836,
+    "1440": 67248
+   }
+  },
+  "1sam.1": {
+   "book": "1sam",
+   "chapter": 1,
+   "route": "1sam_1_00",
+   "namedRoutes": [],
+   "hash": "1c11bbf5bc5efb4c",
+   "files": {
+    "720": "1sam-1-720.webp",
+    "1440": "1sam-1-1440.webp"
+   },
+   "bytes": {
+    "720": 33646,
+    "1440": 66548
+   }
+  },
+  "2sam.14": {
+   "book": "2sam",
+   "chapter": 14,
+   "route": "2sam_14_00",
+   "namedRoutes": [],
+   "hash": "227d0730d7e4047e",
+   "files": {
+    "720": "2sam-14-720.webp",
+    "1440": "2sam-14-1440.webp"
+   },
+   "bytes": {
+    "720": 34130,
+    "1440": 67106
+   }
+  },
+  "2sam.24": {
+   "book": "2sam",
+   "chapter": 24,
+   "route": "2sam_24_01",
+   "namedRoutes": [],
+   "hash": "7c54253d19ad8c3b",
+   "files": {
+    "720": "2sam-24-720.webp",
+    "1440": "2sam-24-1440.webp"
+   },
+   "bytes": {
+    "720": 34870,
+    "1440": 66140
+   }
+  },
+  "1kgs.2": {
+   "book": "1kgs",
+   "chapter": 2,
+   "route": "1kgs_2_02",
+   "namedRoutes": [],
+   "hash": "00a126efd26e06ae",
+   "files": {
+    "720": "1kgs-2-720.webp",
+    "1440": "1kgs-2-1440.webp"
+   },
+   "bytes": {
+    "720": 33132,
+    "1440": 67376
+   }
+  },
+  "1kgs.5": {
+   "book": "1kgs",
+   "chapter": 5,
+   "route": "1kgs_5_00",
+   "namedRoutes": [],
+   "hash": "ab4123ebb5d76e75",
+   "files": {
+    "720": "1kgs-5-720.webp",
+    "1440": "1kgs-5-1440.webp"
+   },
+   "bytes": {
+    "720": 33188,
+    "1440": 66346
+   }
+  },
+  "1kgs.7": {
+   "book": "1kgs",
+   "chapter": 7,
+   "route": "1kgs_7_01",
+   "namedRoutes": [],
+   "hash": "7afe5f4ef5383d04",
+   "files": {
+    "720": "1kgs-7-720.webp",
+    "1440": "1kgs-7-1440.webp"
+   },
+   "bytes": {
+    "720": 33234,
+    "1440": 67552
+   }
+  },
+  "1kgs.10": {
+   "book": "1kgs",
+   "chapter": 10,
+   "route": "1kgs_10_00",
+   "namedRoutes": [
+    "route_solomon_sheba"
+   ],
+   "hash": "e0db77ee78e72e3c",
+   "files": {
+    "720": "1kgs-10-720.webp",
+    "1440": "1kgs-10-1440.webp"
+   },
+   "bytes": {
+    "720": 33390,
+    "1440": 67682
+   }
+  },
+  "1kgs.15": {
+   "book": "1kgs",
+   "chapter": 15,
+   "route": "1kgs_15_03",
+   "namedRoutes": [],
+   "hash": "653f105115089889",
+   "files": {
+    "720": "1kgs-15-720.webp",
+    "1440": "1kgs-15-1440.webp"
+   },
+   "bytes": {
+    "720": 33778,
+    "1440": 67786
+   }
+  },
+  "1kgs.18": {
+   "book": "1kgs",
+   "chapter": 18,
+   "route": "1kgs_18_02",
+   "namedRoutes": [
+    "route_elijah_horeb"
+   ],
+   "hash": "5601773ccfdc0fe2",
+   "files": {
+    "720": "1kgs-18-720.webp",
+    "1440": "1kgs-18-1440.webp"
+   },
+   "bytes": {
+    "720": 34046,
+    "1440": 67178
+   }
+  },
+  "1kgs.19": {
+   "book": "1kgs",
+   "chapter": 19,
+   "route": "1kgs_19_00",
+   "namedRoutes": [
+    "route_elijah_horeb"
+   ],
+   "hash": "87add2a1ab2ef080",
+   "files": {
+    "720": "1kgs-19-720.webp",
+    "1440": "1kgs-19-1440.webp"
+   },
+   "bytes": {
+    "720": 33306,
+    "1440": 66924
+   }
+  },
+  "2kgs.2": {
+   "book": "2kgs",
+   "chapter": 2,
+   "route": "2kgs_2_00",
+   "namedRoutes": [],
+   "hash": "8fae80dd4869adfd",
+   "files": {
+    "720": "2kgs-2-720.webp",
+    "1440": "2kgs-2-1440.webp"
+   },
+   "bytes": {
+    "720": 33220,
+    "1440": 68308
+   }
+  },
+  "2kgs.3": {
+   "book": "2kgs",
+   "chapter": 3,
+   "route": "2kgs_3_00",
+   "namedRoutes": [],
+   "hash": "e4fdbddbb1f06ff4",
+   "files": {
+    "720": "2kgs-3-720.webp",
+    "1440": "2kgs-3-1440.webp"
+   },
+   "bytes": {
+    "720": 33128,
+    "1440": 68756
+   }
+  },
+  "2kgs.5": {
+   "book": "2kgs",
+   "chapter": 5,
+   "route": "2kgs_5_00",
+   "namedRoutes": [],
+   "hash": "30c0cc44c0b98341",
+   "files": {
+    "720": "2kgs-5-720.webp",
+    "1440": "2kgs-5-1440.webp"
+   },
+   "bytes": {
+    "720": 33348,
+    "1440": 66948
+   }
+  },
+  "2kgs.6": {
+   "book": "2kgs",
+   "chapter": 6,
+   "route": "2kgs_6_01",
+   "namedRoutes": [],
+   "hash": "9d46f36843387ebc",
+   "files": {
+    "720": "2kgs-6-720.webp",
+    "1440": "2kgs-6-1440.webp"
+   },
+   "bytes": {
+    "720": 33376,
+    "1440": 67668
+   }
+  },
+  "2kgs.10": {
+   "book": "2kgs",
+   "chapter": 10,
+   "route": "2kgs_10_00",
+   "namedRoutes": [],
+   "hash": "6bac897968e91e58",
+   "files": {
+    "720": "2kgs-10-720.webp",
+    "1440": "2kgs-10-1440.webp"
+   },
+   "bytes": {
+    "720": 33824,
+    "1440": 67076
+   }
+  },
+  "2kgs.14": {
+   "book": "2kgs",
+   "chapter": 14,
+   "route": "2kgs_14_03",
+   "namedRoutes": [],
+   "hash": "2732b6cef6288eb7",
+   "files": {
+    "720": "2kgs-14-720.webp",
+    "1440": "2kgs-14-1440.webp"
+   },
+   "bytes": {
+    "720": 33452,
+    "1440": 67526
+   }
+  },
+  "2kgs.16": {
+   "book": "2kgs",
+   "chapter": 16,
+   "route": "2kgs_16_00",
+   "namedRoutes": [],
+   "hash": "75fa7c5a2c63c672",
+   "files": {
+    "720": "2kgs-16-720.webp",
+    "1440": "2kgs-16-1440.webp"
+   },
+   "bytes": {
+    "720": 34908,
+    "1440": 69468
+   }
+  },
+  "2kgs.17": {
+   "book": "2kgs",
+   "chapter": 17,
+   "route": "2kgs_17_00",
+   "namedRoutes": [
+    "route_assyria_exile"
+   ],
+   "hash": "4eed6083247ac9f8",
+   "files": {
+    "720": "2kgs-17-720.webp",
+    "1440": "2kgs-17-1440.webp"
+   },
+   "bytes": {
+    "720": 34568,
+    "1440": 68076
+   }
+  },
+  "2kgs.18": {
+   "book": "2kgs",
+   "chapter": 18,
+   "route": "2kgs_18_02",
+   "namedRoutes": [
+    "route_assyria_exile"
+   ],
+   "hash": "24f2a977aecc6f69",
+   "files": {
+    "720": "2kgs-18-720.webp",
+    "1440": "2kgs-18-1440.webp"
+   },
+   "bytes": {
+    "720": 33984,
+    "1440": 67794
+   }
+  },
+  "2kgs.19": {
+   "book": "2kgs",
+   "chapter": 19,
+   "route": "2kgs_19_03",
+   "namedRoutes": [],
+   "hash": "c8a2be82c03c6cd6",
+   "files": {
+    "720": "2kgs-19-720.webp",
+    "1440": "2kgs-19-1440.webp"
+   },
+   "bytes": {
+    "720": 33852,
+    "1440": 66952
+   }
+  },
+  "2kgs.23": {
+   "book": "2kgs",
+   "chapter": 23,
+   "route": "2kgs_23_03",
+   "namedRoutes": [],
+   "hash": "442a4f5a311fa721",
+   "files": {
+    "720": "2kgs-23-720.webp",
+    "1440": "2kgs-23-1440.webp"
+   },
+   "bytes": {
+    "720": 33538,
+    "1440": 66866
+   }
+  },
+  "2kgs.24": {
+   "book": "2kgs",
+   "chapter": 24,
+   "route": "2kgs_24_01",
+   "namedRoutes": [
+    "route_babylon_exile"
+   ],
+   "hash": "e7ff25bc41a70703",
+   "files": {
+    "720": "2kgs-24-720.webp",
+    "1440": "2kgs-24-1440.webp"
+   },
+   "bytes": {
+    "720": 34404,
+    "1440": 67900
+   }
+  },
+  "2kgs.25": {
+   "book": "2kgs",
+   "chapter": 25,
+   "route": "2kgs_25_00",
+   "namedRoutes": [
+    "route_babylon_exile"
+   ],
+   "hash": "9d2fa801790b9371",
+   "files": {
+    "720": "2kgs-25-720.webp",
+    "1440": "2kgs-25-1440.webp"
+   },
+   "bytes": {
+    "720": 33660,
+    "1440": 67152
+   }
+  },
+  "1chr.14": {
+   "book": "1chr",
+   "chapter": 14,
+   "route": "1chr_14_01",
+   "namedRoutes": [],
+   "hash": "b8cc542c850fe7ec",
+   "files": {
+    "720": "1chr-14-720.webp",
+    "1440": "1chr-14-1440.webp"
+   },
+   "bytes": {
+    "720": 33078,
+    "1440": 67996
+   }
+  },
+  "1chr.18": {
+   "book": "1chr",
+   "chapter": 18,
+   "route": "1chr_18_00",
+   "namedRoutes": [],
+   "hash": "8e3b288a9e525db7",
+   "files": {
+    "720": "1chr-18-720.webp",
+    "1440": "1chr-18-1440.webp"
+   },
+   "bytes": {
+    "720": 34078,
+    "1440": 67774
+   }
+  },
+  "1chr.21": {
+   "book": "1chr",
+   "chapter": 21,
+   "route": "1chr_21_00",
+   "namedRoutes": [],
+   "hash": "a27a2b7a59a1bd54",
+   "files": {
+    "720": "1chr-21-720.webp",
+    "1440": "1chr-21-1440.webp"
+   },
+   "bytes": {
+    "720": 36860,
+    "1440": 67676
+   }
+  },
+  "2chr.1": {
+   "book": "2chr",
+   "chapter": 1,
+   "route": "2chr_1_01",
+   "namedRoutes": [],
+   "hash": "6c7786d2f29ff5ef",
+   "files": {
+    "720": "2chr-1-720.webp",
+    "1440": "2chr-1-1440.webp"
+   },
+   "bytes": {
+    "720": 34122,
+    "1440": 67948
+   }
+  },
+  "2chr.22": {
+   "book": "2chr",
+   "chapter": 22,
+   "route": "2chr_22_00",
+   "namedRoutes": [],
+   "hash": "4b57b20b9c463e18",
+   "files": {
+    "720": "2chr-22-720.webp",
+    "1440": "2chr-22-1440.webp"
+   },
+   "bytes": {
+    "720": 34432,
+    "1440": 66570
+   }
+  },
+  "2chr.25": {
+   "book": "2chr",
+   "chapter": 25,
+   "route": "2chr_25_01",
+   "namedRoutes": [],
+   "hash": "f1e88c22933d2ffa",
+   "files": {
+    "720": "2chr-25-720.webp",
+    "1440": "2chr-25-1440.webp"
+   },
+   "bytes": {
+    "720": 33896,
+    "1440": 68736
+   }
+  },
+  "2chr.33": {
+   "book": "2chr",
+   "chapter": 33,
+   "route": "2chr_33_00",
+   "namedRoutes": [
+    "route_babylon_exile"
+   ],
+   "hash": "fa5b50d0d0e2cde3",
+   "files": {
+    "720": "2chr-33-720.webp",
+    "1440": "2chr-33-1440.webp"
+   },
+   "bytes": {
+    "720": 33706,
+    "1440": 67122
+   }
+  },
+  "2chr.35": {
+   "book": "2chr",
+   "chapter": 35,
+   "route": "2chr_35_01",
+   "namedRoutes": [],
+   "hash": "27c6d1d2ff96b02a",
+   "files": {
+    "720": "2chr-35-720.webp",
+    "1440": "2chr-35-1440.webp"
+   },
+   "bytes": {
+    "720": 33352,
+    "1440": 69134
+   }
+  },
+  "2chr.36": {
+   "book": "2chr",
+   "chapter": 36,
+   "route": "2chr_36_01",
+   "namedRoutes": [
+    "route_babylon_exile"
+   ],
+   "hash": "e4fffc9cf56c2eae",
+   "files": {
+    "720": "2chr-36-720.webp",
+    "1440": "2chr-36-1440.webp"
+   },
+   "bytes": {
+    "720": 34422,
+    "1440": 67962
+   }
+  },
+  "ezra.1": {
+   "book": "ezra",
+   "chapter": 1,
+   "route": "ezra_1_01",
+   "namedRoutes": [
+    "route_ezra_nehemiah_return"
+   ],
+   "hash": "ee64ff88e794e497",
+   "files": {
+    "720": "ezra-1-720.webp",
+    "1440": "ezra-1-1440.webp"
+   },
+   "bytes": {
+    "720": 34254,
+    "1440": 67192
+   }
+  },
+  "ezra.2": {
+   "book": "ezra",
+   "chapter": 2,
+   "route": "ezra_2_00",
+   "namedRoutes": [
+    "route_ezra_nehemiah_return"
+   ],
+   "hash": "305c136c14bd41aa",
+   "files": {
+    "720": "ezra-2-720.webp",
+    "1440": "ezra-2-1440.webp"
+   },
+   "bytes": {
+    "720": 33774,
+    "1440": 67016
+   }
+  },
+  "ezra.7": {
+   "book": "ezra",
+   "chapter": 7,
+   "route": "ezra_7_00",
+   "namedRoutes": [
+    "route_ezra_nehemiah_return"
+   ],
+   "hash": "b06bd6b0c88b3eda",
+   "files": {
+    "720": "ezra-7-720.webp",
+    "1440": "ezra-7-1440.webp"
+   },
+   "bytes": {
+    "720": 33770,
+    "1440": 66972
+   }
+  },
+  "ezra.8": {
+   "book": "ezra",
+   "chapter": 8,
+   "route": "ezra_8_02",
+   "namedRoutes": [
+    "route_ezra_nehemiah_return"
+   ],
+   "hash": "302614e3e261bd72",
+   "files": {
+    "720": "ezra-8-720.webp",
+    "1440": "ezra-8-1440.webp"
+   },
+   "bytes": {
+    "720": 33620,
+    "1440": 68256
+   }
+  },
+  "neh.2": {
+   "book": "neh",
+   "chapter": 2,
+   "route": "neh_2_01",
+   "namedRoutes": [
+    "route_ezra_nehemiah_return"
+   ],
+   "hash": "9824e73859938185",
+   "files": {
+    "720": "neh-2-720.webp",
+    "1440": "neh-2-1440.webp"
+   },
+   "bytes": {
+    "720": 33988,
+    "1440": 67268
+   }
+  },
+  "isa.36": {
+   "book": "isa",
+   "chapter": 36,
+   "route": "isa_36_00",
+   "namedRoutes": [],
+   "hash": "1977ce21274718da",
+   "files": {
+    "720": "isa-36-720.webp",
+    "1440": "isa-36-1440.webp"
+   },
+   "bytes": {
+    "720": 34112,
+    "1440": 66948
+   }
+  },
+  "jer.39": {
+   "book": "jer",
+   "chapter": 39,
+   "route": "jer_39_01",
+   "namedRoutes": [
+    "route_babylon_exile"
+   ],
+   "hash": "e03bd379bdec7adc",
+   "files": {
+    "720": "jer-39-720.webp",
+    "1440": "jer-39-1440.webp"
+   },
+   "bytes": {
+    "720": 33494,
+    "1440": 67774
+   }
+  },
+  "jer.43": {
+   "book": "jer",
+   "chapter": 43,
+   "route": "jer_43_00",
+   "namedRoutes": [],
+   "hash": "0e00d2452751d728",
+   "files": {
+    "720": "jer-43-720.webp",
+    "1440": "jer-43-1440.webp"
+   },
+   "bytes": {
+    "720": 33648,
+    "1440": 67386
+   }
+  },
+  "jer.52": {
+   "book": "jer",
+   "chapter": 52,
+   "route": "jer_52_01",
+   "namedRoutes": [
+    "route_babylon_exile"
+   ],
+   "hash": "373cb39fad59967c",
+   "files": {
+    "720": "jer-52-720.webp",
+    "1440": "jer-52-1440.webp"
+   },
+   "bytes": {
+    "720": 34362,
+    "1440": 68006
+   }
+  },
+  "dan.1": {
+   "book": "dan",
+   "chapter": 1,
+   "route": "dan_1_00",
+   "namedRoutes": [
+    "route_babylon_exile"
+   ],
+   "hash": "caafd5726b542b1c",
+   "files": {
+    "720": "dan-1-720.webp",
+    "1440": "dan-1-1440.webp"
+   },
+   "bytes": {
+    "720": 34442,
+    "1440": 67228
+   }
+  },
+  "jonah.1": {
+   "book": "jonah",
+   "chapter": 1,
+   "route": "jonah_1_00",
+   "namedRoutes": [
+    "route_jonah_nineveh"
+   ],
+   "hash": "9be866bbd70938a9",
+   "files": {
+    "720": "jonah-1-720.webp",
+    "1440": "jonah-1-1440.webp"
+   },
+   "bytes": {
+    "720": 34216,
+    "1440": 67104
+   }
+  },
+  "jonah.2": {
+   "book": "jonah",
+   "chapter": 2,
+   "route": "jonah_2_01",
+   "namedRoutes": [
+    "route_jonah_nineveh"
+   ],
+   "hash": "3a35597bf090d8c4",
+   "files": {
+    "720": "jonah-2-720.webp",
+    "1440": "jonah-2-1440.webp"
+   },
+   "bytes": {
+    "720": 34468,
+    "1440": 67080
+   }
+  },
+  "matt.2": {
+   "book": "matt",
+   "chapter": 2,
+   "route": "matt_2_02",
+   "namedRoutes": [
+    "route_jesus_nativity_egypt"
+   ],
+   "hash": "3c22dfc7d1e09e21",
+   "files": {
+    "720": "matt-2-720.webp",
+    "1440": "matt-2-1440.webp"
+   },
+   "bytes": {
+    "720": 35264,
+    "1440": 66396
+   }
+  },
+  "matt.4": {
+   "book": "matt",
+   "chapter": 4,
+   "route": "matt_4_03",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "f45848da1d5b2ff2",
+   "files": {
+    "720": "matt-4-720.webp",
+    "1440": "matt-4-1440.webp"
+   },
+   "bytes": {
+    "720": 33756,
+    "1440": 67702
+   }
+  },
+  "matt.8": {
+   "book": "matt",
+   "chapter": 8,
+   "route": "matt_8_03",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "615f84af1d186747",
+   "files": {
+    "720": "matt-8-720.webp",
+    "1440": "matt-8-1440.webp"
+   },
+   "bytes": {
+    "720": 33682,
+    "1440": 67580
+   }
+  },
+  "matt.9": {
+   "book": "matt",
+   "chapter": 9,
+   "route": "matt_9_00",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "edfca4d29dc769c2",
+   "files": {
+    "720": "matt-9-720.webp",
+    "1440": "matt-9-1440.webp"
+   },
+   "bytes": {
+    "720": 33600,
+    "1440": 67282
+   }
+  },
+  "matt.14": {
+   "book": "matt",
+   "chapter": 14,
+   "route": "matt_14_02",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "0d9088fcae4feb1b",
+   "files": {
+    "720": "matt-14-720.webp",
+    "1440": "matt-14-1440.webp"
+   },
+   "bytes": {
+    "720": 34424,
+    "1440": 67036
+   }
+  },
+  "matt.15": {
+   "book": "matt",
+   "chapter": 15,
+   "route": "matt_15_02",
+   "namedRoutes": [
+    "route_jesus_north_transfiguration"
+   ],
+   "hash": "d601f7218b91c1a2",
+   "files": {
+    "720": "matt-15-720.webp",
+    "1440": "matt-15-1440.webp"
+   },
+   "bytes": {
+    "720": 33048,
+    "1440": 66824
+   }
+  },
+  "matt.16": {
+   "book": "matt",
+   "chapter": 16,
+   "route": "matt_16_00",
+   "namedRoutes": [
+    "route_jesus_north_transfiguration"
+   ],
+   "hash": "6ffb4a940b433145",
+   "files": {
+    "720": "matt-16-720.webp",
+    "1440": "matt-16-1440.webp"
+   },
+   "bytes": {
+    "720": 33588,
+    "1440": 66860
+   }
+  },
+  "matt.20": {
+   "book": "matt",
+   "chapter": 20,
+   "route": "matt_20_01",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "b21021002e1b0a77",
+   "files": {
+    "720": "matt-20-720.webp",
+    "1440": "matt-20-1440.webp"
+   },
+   "bytes": {
+    "720": 34742,
+    "1440": 69202
+   }
+  },
+  "matt.21": {
+   "book": "matt",
+   "chapter": 21,
+   "route": "matt_21_00",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "2732b78ee5d868b0",
+   "files": {
+    "720": "matt-21-720.webp",
+    "1440": "matt-21-1440.webp"
+   },
+   "bytes": {
+    "720": 33510,
+    "1440": 66652
+   }
+  },
+  "matt.24": {
+   "book": "matt",
+   "chapter": 24,
+   "route": "matt_24_00",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "f1d081b180b76faf",
+   "files": {
+    "720": "matt-24-720.webp",
+    "1440": "matt-24-1440.webp"
+   },
+   "bytes": {
+    "720": 33108,
+    "1440": 67638
+   }
+  },
+  "matt.26": {
+   "book": "matt",
+   "chapter": 26,
+   "route": "matt_26_03",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "d8d57e20e81e843e",
+   "files": {
+    "720": "matt-26-720.webp",
+    "1440": "matt-26-1440.webp"
+   },
+   "bytes": {
+    "720": 36066,
+    "1440": 67298
+   }
+  },
+  "mark.4": {
+   "book": "mark",
+   "chapter": 4,
+   "route": "mark_4_01",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "5cea413e892b09f8",
+   "files": {
+    "720": "mark-4-720.webp",
+    "1440": "mark-4-1440.webp"
+   },
+   "bytes": {
+    "720": 33538,
+    "1440": 67206
+   }
+  },
+  "mark.5": {
+   "book": "mark",
+   "chapter": 5,
+   "route": "mark_5_01",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "aabaaac1ad592013",
+   "files": {
+    "720": "mark-5-720.webp",
+    "1440": "mark-5-1440.webp"
+   },
+   "bytes": {
+    "720": 33542,
+    "1440": 67228
+   }
+  },
+  "mark.6": {
+   "book": "mark",
+   "chapter": 6,
+   "route": "mark_6_04",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "bf6eecff1a544f95",
+   "files": {
+    "720": "mark-6-720.webp",
+    "1440": "mark-6-1440.webp"
+   },
+   "bytes": {
+    "720": 33544,
+    "1440": 67098
+   }
+  },
+  "mark.8": {
+   "book": "mark",
+   "chapter": 8,
+   "route": "mark_8_00",
+   "namedRoutes": [
+    "route_jesus_north_transfiguration"
+   ],
+   "hash": "506730b70b3e2284",
+   "files": {
+    "720": "mark-8-720.webp",
+    "1440": "mark-8-1440.webp"
+   },
+   "bytes": {
+    "720": 31994,
+    "1440": 66696
+   }
+  },
+  "mark.9": {
+   "book": "mark",
+   "chapter": 9,
+   "route": "mark_9_02",
+   "namedRoutes": [
+    "route_jesus_north_transfiguration"
+   ],
+   "hash": "03ee1b4138cd5188",
+   "files": {
+    "720": "mark-9-720.webp",
+    "1440": "mark-9-1440.webp"
+   },
+   "bytes": {
+    "720": 33670,
+    "1440": 66984
+   }
+  },
+  "mark.10": {
+   "book": "mark",
+   "chapter": 10,
+   "route": "mark_10_02",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "f35abe1ee735b80b",
+   "files": {
+    "720": "mark-10-720.webp",
+    "1440": "mark-10-1440.webp"
+   },
+   "bytes": {
+    "720": 33102,
+    "1440": 66752
+   }
+  },
+  "mark.11": {
+   "book": "mark",
+   "chapter": 11,
+   "route": "mark_11_00",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "a2e07bc8f7275a00",
+   "files": {
+    "720": "mark-11-720.webp",
+    "1440": "mark-11-1440.webp"
+   },
+   "bytes": {
+    "720": 36744,
+    "1440": 66518
+   }
+  },
+  "mark.13": {
+   "book": "mark",
+   "chapter": 13,
+   "route": "mark_13_00",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "b3e49d504619b121",
+   "files": {
+    "720": "mark-13-720.webp",
+    "1440": "mark-13-1440.webp"
+   },
+   "bytes": {
+    "720": 33174,
+    "1440": 67690
+   }
+  },
+  "mark.14": {
+   "book": "mark",
+   "chapter": 14,
+   "route": "mark_14_04",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "be2a123b8cde42ea",
+   "files": {
+    "720": "mark-14-720.webp",
+    "1440": "mark-14-1440.webp"
+   },
+   "bytes": {
+    "720": 33222,
+    "1440": 67866
+   }
+  },
+  "luke.2": {
+   "book": "luke",
+   "chapter": 2,
+   "route": "luke_2_00",
+   "namedRoutes": [
+    "route_jesus_nativity_egypt"
+   ],
+   "hash": "63e59dbd1f1583b9",
+   "files": {
+    "720": "luke-2-720.webp",
+    "1440": "luke-2-1440.webp"
+   },
+   "bytes": {
+    "720": 34570,
+    "1440": 68148
+   }
+  },
+  "luke.8": {
+   "book": "luke",
+   "chapter": 8,
+   "route": "luke_8_02",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "da4cfb3e90d7dfa0",
+   "files": {
+    "720": "luke-8-720.webp",
+    "1440": "luke-8-1440.webp"
+   },
+   "bytes": {
+    "720": 33280,
+    "1440": 67456
+   }
+  },
+  "luke.19": {
+   "book": "luke",
+   "chapter": 19,
+   "route": "luke_19_02",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "cd874b36beaea28e",
+   "files": {
+    "720": "luke-19-720.webp",
+    "1440": "luke-19-1440.webp"
+   },
+   "bytes": {
+    "720": 34398,
+    "1440": 66700
+   }
+  },
+  "luke.21": {
+   "book": "luke",
+   "chapter": 21,
+   "route": "luke_21_02",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "f18dabfe1e63a241",
+   "files": {
+    "720": "luke-21-720.webp",
+    "1440": "luke-21-1440.webp"
+   },
+   "bytes": {
+    "720": 34744,
+    "1440": 67702
+   }
+  },
+  "luke.24": {
+   "book": "luke",
+   "chapter": 24,
+   "route": "luke_24_01",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "fce39b1c55d204eb",
+   "files": {
+    "720": "luke-24-720.webp",
+    "1440": "luke-24-1440.webp"
+   },
+   "bytes": {
+    "720": 33824,
+    "1440": 67614
+   }
+  },
+  "john.2": {
+   "book": "john",
+   "chapter": 2,
+   "route": "john_2_01",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "8e7b42a1a982e7bc",
+   "files": {
+    "720": "john-2-720.webp",
+    "1440": "john-2-1440.webp"
+   },
+   "bytes": {
+    "720": 34164,
+    "1440": 66848
+   }
+  },
+  "john.4": {
+   "book": "john",
+   "chapter": 4,
+   "route": "john_4_01",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "73c42d75e174abd0",
+   "files": {
+    "720": "john-4-720.webp",
+    "1440": "john-4-1440.webp"
+   },
+   "bytes": {
+    "720": 32970,
+    "1440": 65084
+   }
+  },
+  "john.6": {
+   "book": "john",
+   "chapter": 6,
+   "route": "john_6_00",
+   "namedRoutes": [
+    "route_jesus_galilee_ministry"
+   ],
+   "hash": "c5ea47c16c18732f",
+   "files": {
+    "720": "john-6-720.webp",
+    "1440": "john-6-1440.webp"
+   },
+   "bytes": {
+    "720": 34678,
+    "1440": 67520
+   }
+  },
+  "john.7": {
+   "book": "john",
+   "chapter": 7,
+   "route": "john_7_00",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "899d78f807128079",
+   "files": {
+    "720": "john-7-720.webp",
+    "1440": "john-7-1440.webp"
+   },
+   "bytes": {
+    "720": 33800,
+    "1440": 68694
+   }
+  },
+  "john.8": {
+   "book": "john",
+   "chapter": 8,
+   "route": "john_8_00",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "9ae35fc70874d039",
+   "files": {
+    "720": "john-8-720.webp",
+    "1440": "john-8-1440.webp"
+   },
+   "bytes": {
+    "720": 33100,
+    "1440": 67822
+   }
+  },
+  "john.11": {
+   "book": "john",
+   "chapter": 11,
+   "route": "john_11_00",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "e5197383a755c538",
+   "files": {
+    "720": "john-11-720.webp",
+    "1440": "john-11-1440.webp"
+   },
+   "bytes": {
+    "720": 34374,
+    "1440": 65034
+   }
+  },
+  "john.12": {
+   "book": "john",
+   "chapter": 12,
+   "route": "john_12_01",
+   "namedRoutes": [
+    "route_jesus_passion_ascension"
+   ],
+   "hash": "8cd45bb05315344a",
+   "files": {
+    "720": "john-12-720.webp",
+    "1440": "john-12-1440.webp"
+   },
+   "bytes": {
+    "720": 33316,
+    "1440": 67582
+   }
+  },
+  "acts.1": {
+   "book": "acts",
+   "chapter": 1,
+   "route": "acts_1_02",
+   "namedRoutes": [
+    "route_early_church_expansion"
+   ],
+   "hash": "00af271ddfe411a5",
+   "files": {
+    "720": "acts-1-720.webp",
+    "1440": "acts-1-1440.webp"
+   },
+   "bytes": {
+    "720": 32930,
+    "1440": 66500
+   }
+  },
+  "acts.9": {
+   "book": "acts",
+   "chapter": 9,
+   "route": "acts_9_00",
+   "namedRoutes": [
+    "route_early_church_expansion"
+   ],
+   "hash": "f4277ac9d0517877",
+   "files": {
+    "720": "acts-9-720.webp",
+    "1440": "acts-9-1440.webp"
+   },
+   "bytes": {
+    "720": 33098,
+    "1440": 66846
+   }
+  },
+  "acts.10": {
+   "book": "acts",
+   "chapter": 10,
+   "route": "acts_10_01",
+   "namedRoutes": [
+    "route_early_church_expansion"
+   ],
+   "hash": "1b3fb8acf23de6a4",
+   "files": {
+    "720": "acts-10-720.webp",
+    "1440": "acts-10-1440.webp"
+   },
+   "bytes": {
+    "720": 34130,
+    "1440": 66954
+   }
+  },
+  "acts.11": {
+   "book": "acts",
+   "chapter": 11,
+   "route": "acts_11_02",
+   "namedRoutes": [
+    "route_early_church_expansion"
+   ],
+   "hash": "760d435391bea0dd",
+   "files": {
+    "720": "acts-11-720.webp",
+    "1440": "acts-11-1440.webp"
+   },
+   "bytes": {
+    "720": 34498,
+    "1440": 67840
+   }
+  },
+  "acts.13": {
+   "book": "acts",
+   "chapter": 13,
+   "route": "acts_13_01",
+   "namedRoutes": [
+    "route_paul_journey_1"
+   ],
+   "hash": "bd2d11e80ff710ed",
+   "files": {
+    "720": "acts-13-720.webp",
+    "1440": "acts-13-1440.webp"
+   },
+   "bytes": {
+    "720": 33198,
+    "1440": 67580
+   }
+  },
+  "acts.14": {
+   "book": "acts",
+   "chapter": 14,
+   "route": "acts_14_00",
+   "namedRoutes": [
+    "route_paul_journey_1"
+   ],
+   "hash": "4043f9e1a7865fa9",
+   "files": {
+    "720": "acts-14-720.webp",
+    "1440": "acts-14-1440.webp"
+   },
+   "bytes": {
+    "720": 33354,
+    "1440": 67300
+   }
+  },
+  "acts.15": {
+   "book": "acts",
+   "chapter": 15,
+   "route": "acts_15_00",
+   "namedRoutes": [
+    "route_paul_journey_2"
+   ],
+   "hash": "cf2147a21e58761c",
+   "files": {
+    "720": "acts-15-720.webp",
+    "1440": "acts-15-1440.webp"
+   },
+   "bytes": {
+    "720": 33830,
+    "1440": 67412
+   }
+  },
+  "acts.16": {
+   "book": "acts",
+   "chapter": 16,
+   "route": "acts_16_00",
+   "namedRoutes": [
+    "route_paul_journey_2"
+   ],
+   "hash": "73c19a8693ecf951",
+   "files": {
+    "720": "acts-16-720.webp",
+    "1440": "acts-16-1440.webp"
+   },
+   "bytes": {
+    "720": 33748,
+    "1440": 67504
+   }
+  },
+  "acts.17": {
+   "book": "acts",
+   "chapter": 17,
+   "route": "acts_17_01",
+   "namedRoutes": [
+    "route_paul_journey_2"
+   ],
+   "hash": "350288910bef19cf",
+   "files": {
+    "720": "acts-17-720.webp",
+    "1440": "acts-17-1440.webp"
+   },
+   "bytes": {
+    "720": 33636,
+    "1440": 67378
+   }
+  },
+  "acts.18": {
+   "book": "acts",
+   "chapter": 18,
+   "route": "acts_18_02",
+   "namedRoutes": [
+    "route_paul_journey_2",
+    "route_paul_journey_3"
+   ],
+   "hash": "87925ffc951f0e28",
+   "files": {
+    "720": "acts-18-720.webp",
+    "1440": "acts-18-1440.webp"
+   },
+   "bytes": {
+    "720": 33694,
+    "1440": 68184
+   }
+  },
+  "acts.20": {
+   "book": "acts",
+   "chapter": 20,
+   "route": "acts_20_00",
+   "namedRoutes": [
+    "route_paul_journey_3"
+   ],
+   "hash": "5cd6b9e194095f45",
+   "files": {
+    "720": "acts-20-720.webp",
+    "1440": "acts-20-1440.webp"
+   },
+   "bytes": {
+    "720": 34080,
+    "1440": 67068
+   }
+  },
+  "acts.21": {
+   "book": "acts",
+   "chapter": 21,
+   "route": "acts_21_00",
+   "namedRoutes": [
+    "route_paul_journey_3"
+   ],
+   "hash": "9ec7e61f9fd2a584",
+   "files": {
+    "720": "acts-21-720.webp",
+    "1440": "acts-21-1440.webp"
+   },
+   "bytes": {
+    "720": 33626,
+    "1440": 67356
+   }
+  },
+  "acts.23": {
+   "book": "acts",
+   "chapter": 23,
+   "route": "acts_23_02",
+   "namedRoutes": [
+    "route_paul_voyage_rome"
+   ],
+   "hash": "fe61e21fb225f3b5",
+   "files": {
+    "720": "acts-23-720.webp",
+    "1440": "acts-23-1440.webp"
+   },
+   "bytes": {
+    "720": 33606,
+    "1440": 66960
+   }
+  },
+  "acts.25": {
+   "book": "acts",
+   "chapter": 25,
+   "route": "acts_25_00",
+   "namedRoutes": [
+    "route_paul_voyage_rome"
+   ],
+   "hash": "b1fd1dbf99f02685",
+   "files": {
+    "720": "acts-25-720.webp",
+    "1440": "acts-25-1440.webp"
+   },
+   "bytes": {
+    "720": 33832,
+    "1440": 66996
+   }
+  },
+  "acts.27": {
+   "book": "acts",
+   "chapter": 27,
+   "route": "acts_27_00",
+   "namedRoutes": [
+    "route_paul_voyage_rome"
+   ],
+   "hash": "8b5b64dd3137f906",
+   "files": {
+    "720": "acts-27-720.webp",
+    "1440": "acts-27-1440.webp"
+   },
+   "bytes": {
+    "720": 33584,
+    "1440": 66976
+   }
+  },
+  "acts.28": {
+   "book": "acts",
+   "chapter": 28,
+   "route": "acts_28_02",
+   "namedRoutes": [
+    "route_paul_voyage_rome"
+   ],
+   "hash": "08707d50b9eb1b75",
+   "files": {
+    "720": "acts-28-720.webp",
+    "1440": "acts-28-1440.webp"
+   },
+   "bytes": {
+    "720": 33992,
+    "1440": 66992
+   }
+  }
+ }
+}

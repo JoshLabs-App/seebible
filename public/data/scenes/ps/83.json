@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 83,
+  "status": "reviewed",
+  "description": "亚萨恳求神不要静默，揭露住帐棚的以东、以实玛利、摩押、亚扪、非利士等十族结盟阴谋剪灭以色列，求神待他们如在基顺河待西西拉与米甸人一般，如旋风尘土与烧着树林山岭的火焰四散羞愧，使世人知唯独耶和华是至高者。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 83:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 83:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 83:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "求神溃散同谋剪灭以色列的联军",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

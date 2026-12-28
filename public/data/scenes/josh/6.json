@@ -1,0 +1,347 @@
+{
+ "book": "josh",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "耶利哥城门因以色列人关得严紧，约书亚召祭司抬约柜，命七祭司拿七羊角走在约柜前吹角，带兵器勇士在前、后队随行，六日每日静默绕城一次。第七日黎明绕城七次后祭司吹角、百姓大声呼喊，城墙塌陷；众人攻取焚城并杀尽城中牛羊驴，唯遣二探子依誓救出喇合全家。",
+ "place": {
+  "id": "ex_jericho",
+  "zh": "耶利哥城",
+  "ref": "书 6:1"
+ },
+ "time": {
+  "zh": "清早黎明（第七日绕城七次）",
+  "ref": "书 6:15",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "jericho_walls",
+   "asset": "building.jericho_double_walls",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "城门关得严紧无人出入的耶利哥双重城墙",
+   "ref": "书 6:1",
+   "verses": "1-19",
+   "registered": true
+  },
+  {
+   "id": "jericho_fallen",
+   "asset": "building.jericho_fallen_walls",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "听见角声百姓呼喊后塌陷的耶利哥城墙",
+   "ref": "书 6:20",
+   "verses": "20-27",
+   "registered": true
+  },
+  {
+   "id": "jericho_ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -2.4
+   ],
+   "action": "众人用火将城和其中所有的焚烧成废墟",
+   "ref": "书 6:24",
+   "verses": "24-27",
+   "registered": true
+  },
+  {
+   "id": "rahab_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.5
+   ],
+   "action": "喇合的房屋，二探子从中救出喇合全家",
+   "ref": "书 6:22",
+   "verses": "17-25",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua_prime_jericho_spear",
+   "anchor": "center",
+   "at": [
+    -2,
+    0.2
+   ],
+   "action": "命祭司抬约柜绕城六日，第七日命大声呼喊夺城并咒诅重修者",
+   "ref": "书 6:6",
+   "verses": "6-27",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "priests_shofar",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.5
+   ],
+   "action": "七个祭司拿七个羊角走在耶和华约柜前一面走一面吹角",
+   "ref": "书 6:4",
+   "verses": "4-20",
+   "registered": true,
+   "label": "吹角祭司",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      1.1,
+      0.4
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      -0.8,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shofars",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "count": 7,
+   "at": [
+    -0.5,
+    0.3
+   ],
+   "action": "七个羊角，第七日祭司吹角声拖长",
+   "ref": "书 6:4",
+   "verses": "4-20",
+   "registered": true
+  },
+  {
+   "id": "ark_priests",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    0.1,
+    0.7
+   ],
+   "action": "抬耶和华的约柜随吹角祭司绕城",
+   "ref": "书 6:6",
+   "verses": "6-20",
+   "registered": true,
+   "label": "抬柜祭司",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      2,
+      0.5
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      0.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    0.5,
+    0.5
+   ],
+   "action": "耶和华的约柜，六日每日绕城一次、第七日绕城七次",
+   "ref": "书 6:8",
+   "verses": "4-20",
+   "registered": true
+  },
+  {
+   "id": "warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    1.3
+   ],
+   "action": "带兵器的勇士走在吹角祭司前绕城，城塌时往前直上夺城",
+   "ref": "书 6:7",
+   "verses": "7-21",
+   "registered": true,
+   "label": "带兵勇士",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      2.2,
+      1.1
+     ]
+    },
+    {
+     "from": 20,
+     "at": [
+      0.4,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.4,
+    1.5
+   ],
+   "action": "后队随约柜静默绕城六日，第七日听见角声大声呼喊进城",
+   "ref": "书 6:20",
+   "verses": "5-24",
+   "registered": true,
+   "label": "众百姓",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spy_a",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -3.1,
+    -0.3
+   ],
+   "action": "奉约书亚命进喇合家，按所起之誓救出喇合与她的亲眷",
+   "ref": "书 6:22",
+   "verses": "22-23",
+   "registered": true,
+   "label": "探子甲"
+  },
+  {
+   "id": "spy_b",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.6
+   ],
+   "action": "与同伴将喇合的父母、弟兄并一切亲眷带到以色列营外安置",
+   "ref": "书 6:23",
+   "verses": "22-23",
+   "registered": true,
+   "label": "探子乙"
+  },
+  {
+   "id": "rahab",
+   "asset": "person.rahab.prime",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    0.7
+   ],
+   "action": "因隐藏使者，与父家并她所有的都救活住在以色列中",
+   "ref": "书 6:25",
+   "verses": "17-25",
+   "registered": true,
+   "label": "喇合"
+  },
+  {
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.4
+   ],
+   "action": "耶利哥城中所杀尽的牛",
+   "ref": "书 6:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.7
+   ],
+   "action": "耶利哥城中所杀尽的羊",
+   "ref": "书 6:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    3.2,
+    1.3
+   ],
+   "action": "耶利哥城中所杀尽的驴",
+   "ref": "书 6:21",
+   "verses": "21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "七祭司吹角抬约柜绕城六日",
+   "focus": [
+    "jericho_walls",
+    "joshua",
+    "priests_shofar",
+    "shofars",
+    "ark_priests",
+    "ark",
+    "warriors",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-27",
+   "title": "第七日呼喊城塌唯救喇合",
+   "focus": [
+    "jericho_walls",
+    "jericho_fallen",
+    "jericho_ruins",
+    "rahab_house",
+    "joshua",
+    "priests_shofar",
+    "shofars",
+    "ark_priests",
+    "ark",
+    "warriors",
+    "israelites",
+    "spy_a",
+    "spy_b",
+    "rahab",
+    "cattle",
+    "sheep",
+    "donkeys"
+   ]
+  }
+ ]
+}

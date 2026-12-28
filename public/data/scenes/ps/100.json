@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 100,
+  "status": "reviewed",
+  "description": "称谢诗呼召普天下向耶和华欢呼乐意事奉、歌唱来到他面前，晓得我们是神所造、是他的民也是他草场的羊，应当称谢进入他的门、赞美进入他的院，因他慈爱信实直到万代。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 100:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 100:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 100:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "普天下欢呼称谢进入他的门",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

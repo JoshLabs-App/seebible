@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 66,
+ "status": "reviewed",
+ "description": "宣告天为座地为脚凳，主唯看顾虚心痛悔因神言战兢者，斥假冒伪善献祭；惊叹锡安未劬劳即生国生民，神必如母亲安慰儿女并使平安如河归向耶路撒冷。；宣告主必在火中如旋风降临审判，灭绝园内食可憎物者；必显神迹差逃脱者往他施普勒海岛传荣，万国送回弟兄供献，万民月朔安息日在新天地敬拜。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 66:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 66:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 66:1",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "看顾虚心痛悔者与锡安如母安慰",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-24",
+   "title": "火中审判与万民新天地拜",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "book": "exo",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "摩西牧养岳父叶忒罗的羊群来到神的山何烈山，见荆棘被火烧着却没有烧毁。神从荆棘中呼叫摩西脱鞋，启示自己为自有永有的耶和华、亚伯拉罕以撒雅各的神，差遣他往埃及领以色列人出离苦境。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "何烈山 · 神的山",
+  "ref": "出 3:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "2-22",
+   "id": "burning_bush",
+   "asset": "prop.burning_bush",
+   "at": [
+    1.5,
+    -0.8
+   ],
+   "action": "被火烧着却没有烧毁的荆棘",
+   "ref": "出 3:2",
+   "scale": 1.25,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-22",
+   "id": "moses",
+   "asset": "person.moses.prime",
+   "at": [
+    -1.4,
+    0.5
+   ],
+   "action": "牧羊至何烈山，过去观看荆棘大异象并蒙脸听召",
+   "ref": "出 3:1",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      0.2,
+      0
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-22",
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "at": [
+    -3,
+    1
+   ],
+   "count": 3,
+   "spread": 0.65,
+   "action": "摩西牧养的叶忒罗羊群",
+   "ref": "出 3:1",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "何烈山荆棘火焰中蒙召",
+   "focus": [
+    "burning_bush",
+    "moses",
+    "sheep"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-22",
+   "title": "启示自有永有之名差往埃及",
+   "focus": [
+    "burning_bush",
+    "moses"
+   ]
+  }
+ ]
+}

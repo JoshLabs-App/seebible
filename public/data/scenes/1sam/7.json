@@ -1,0 +1,243 @@
+{
+ "book": "1sam",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "基列耶琳人接约柜放在亚比拿达家中二十年。撒母耳呼召以色列人除掉巴力与亚斯他录，聚集米斯巴打水浇在神前禁食认罪；非利士人上来攻打时，撒母耳献吃奶羊羔呼求，神大发雷声惊乱敌军，遂立以便以谢石。此后撒母耳巡行伯特利、吉甲、米斯巴并回拉玛筑坛。",
+ "place": {
+  "id": "ex_mizpah",
+  "zh": "基列耶琳 · 米斯巴 · 拉玛",
+  "ref": "撒上 7:5"
+ },
+ "time": {
+  "zh": "米斯巴聚会、献祭击敌之白昼",
+  "ref": "撒上 7:9",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "abinadab_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "基列耶琳山上亚比拿达的家",
+   "ref": "撒上 7:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -0.6
+   ],
+   "action": "安放在亚比拿达家中二十年的耶和华约柜",
+   "ref": "撒上 7:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "eleazar_keeper",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -2,
+    -0.4
+   ],
+   "action": "受分派看守约柜的亚比拿达儿子以利亚撒",
+   "ref": "撒上 7:1",
+   "verses": "1",
+   "registered": true,
+   "label": "以利亚撒"
+  },
+  {
+   "id": "kiriath_men",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    0.2
+   ],
+   "action": "将约柜接上基列耶琳的居民",
+   "ref": "撒上 7:1",
+   "verses": "1",
+   "registered": true,
+   "label": "耶琳众人"
+  },
+  {
+   "id": "samuel",
+   "asset": "person.samuel_prime_mizpah_judge",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.5
+   ],
+   "action": "劝众归向神，在米斯巴献羊羔呼求立石，并巡行四城回拉玛筑坛",
+   "ref": "撒上 7:5",
+   "verses": "3-17",
+   "registered": true,
+   "label": "撒母耳",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      2.4,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israelites_mizpah",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.4
+   ],
+   "action": "除掉外邦神聚集米斯巴打水认罪，并出城追击非利士人的以色列众",
+   "ref": "撒上 7:6",
+   "verses": "5-11",
+   "registered": true,
+   "label": "以色列众",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      0.8,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water_jar",
+   "asset": "prop.stone_jar",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.1
+   ],
+   "action": "米斯巴聚会打水浇在耶和华面前的盛水石器",
+   "ref": "撒上 7:6",
+   "verses": "6",
+   "registered": true
+  },
+  {
+   "id": "suckling_lamb",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.2
+   ],
+   "action": "撒母耳献与耶和华作全牲燔祭的一只吃奶羊羔",
+   "ref": "撒上 7:9",
+   "verses": "9",
+   "registered": true
+  },
+  {
+   "id": "altar_mizpah",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.8
+   ],
+   "action": "米斯巴献全牲燔祭之处",
+   "ref": "撒上 7:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "philistines",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2,
+    0.3
+   ],
+   "action": "上来攻击米斯巴却被神雷声惊乱溃败的非利士军",
+   "ref": "撒上 7:7",
+   "verses": "7-11",
+   "registered": true,
+   "label": "非利士军",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      3.8,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ebenezer_stone",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1,
+    -0.2
+   ],
+   "action": "立在米斯巴和善中间的纪念石——以便以谢",
+   "ref": "撒上 7:12",
+   "verses": "12",
+   "registered": true
+  },
+  {
+   "id": "ramah_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    3,
+    -0.9
+   ],
+   "action": "撒母耳回到拉玛本家为耶和华筑的坛",
+   "ref": "撒上 7:17",
+   "verses": "15-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "基列耶琳 · 约柜安放二十年",
+   "focus": [
+    "abinadab_house",
+    "ark",
+    "eleazar_keeper",
+    "kiriath_men",
+    "samuel"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-14",
+   "title": "米斯巴献羊羔 · 大败敌立以便以谢",
+   "focus": [
+    "samuel",
+    "israelites_mizpah",
+    "water_jar",
+    "suckling_lamb",
+    "altar_mizpah",
+    "philistines",
+    "ebenezer_stone"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-17",
+   "title": "巡行伯特利吉甲 · 回拉玛筑坛",
+   "focus": [
+    "samuel",
+    "ramah_altar"
+   ]
+  }
+ ]
+}

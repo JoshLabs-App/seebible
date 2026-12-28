@@ -1,0 +1,615 @@
+{
+ "version": 1,
+ "bookId": "esth",
+ "people": {
+  "ahasuerus": {
+   "zh": "亚哈随鲁王"
+  },
+  "vashti": {
+   "zh": "瓦实提"
+  },
+  "memucan": {
+   "zh": "米母干"
+  },
+  "mordecai": {
+   "zh": "末底改",
+   "figureId": "mordecai"
+  },
+  "esther": {
+   "zh": "以斯帖",
+   "figureId": "esther"
+  },
+  "hegai": {
+   "zh": "希该"
+  },
+  "haman": {
+   "zh": "哈曼",
+   "figureId": "haman"
+  },
+  "hatach": {
+   "zh": "哈他革"
+  },
+  "zeresh": {
+   "zh": "细利斯"
+  },
+  "harbonah": {
+   "zh": "哈波拿"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "亚哈随鲁摆设盛筵",
+    "event": "亚哈随鲁王在书珊城宫中，先为百二十七省首领臣仆设摆一百八十日富荣之展，又在御园设筵七日；王后瓦实提亦另为妇女设筵。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫与御园",
+    "placeRef": "斯 1:2",
+    "approx": true,
+    "placeNote": "取书珊波斯王宫阿帕达纳大殿与御园遗址一带示意。",
+    "stage": {
+     "lat": 32.1892,
+     "lon": 48.2485,
+     "label": "书珊城王宫与御园",
+     "clearKm": 3
+    },
+    "cast": [
+     "ahasuerus",
+     "vashti"
+    ],
+    "scene": [
+     {
+      "kind": "pillar",
+      "ref": "斯 1:6"
+     },
+     {
+      "kind": "men",
+      "ref": "斯 1:5"
+     },
+     {
+      "kind": "persian_palace",
+      "ref": "斯 1:2"
+     },
+     {
+      "kind": "courtyard",
+      "ref": "斯 1:5"
+     }
+    ]
+   },
+   {
+    "from": 10,
+    "to": 22,
+    "title": "瓦实提抗命被废位分",
+    "event": "第七日王饮酒欢乐命太监召瓦实提戴冠见王，她却不肯前来；王大怒并采纳大臣米母干所议，降旨废黜瓦实提并通告各省丈夫在家作主。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫",
+    "placeRef": "斯 1:10",
+    "cast": [
+     "ahasuerus",
+     "vashti",
+     "memucan",
+     "harbonah"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "招聚处女与以斯帖入宫",
+    "event": "侍臣建议从各省招聚美貌处女入书珊女院，交太监希该照料；犹大人末底改所抚养的堂妹以斯帖亦被送入宫，蒙希该恩待并隐瞒宗族。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城女院",
+    "placeRef": "斯 2:8",
+    "cast": [
+     "ahasuerus",
+     "mordecai",
+     "esther",
+     "hegai"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "斯 2:9"
+     },
+     {
+      "kind": "persian_palace",
+      "ref": "斯 2:8"
+     }
+    ]
+   },
+   {
+    "from": 12,
+    "to": 18,
+    "title": "以斯帖蒙宠立为王后",
+    "event": "众女子洁净十二个月后挨次见王；亚哈随鲁王第七年十月，以斯帖进宫见王最蒙宠爱，王将冠冕戴在她头上立为王后，又设大筵并豁免租税。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫",
+    "placeRef": "斯 2:16",
+    "cast": [
+     "ahasuerus",
+     "esther",
+     "hegai"
+    ],
+    "scene": [
+     {
+      "kind": "persian_palace",
+      "ref": "斯 2:13"
+     }
+    ]
+   },
+   {
+    "from": 19,
+    "to": 23,
+    "title": "末底改揭发弑王阴谋",
+    "event": "末底改坐在朝门时，察知守门太监辟探与提列图谋害王，便借以斯帖奉末底改之名禀报；查实后二人被挂木头，其功记于王的历史。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城朝门",
+    "placeRef": "斯 2:21",
+    "approx": true,
+    "placeNote": "取书珊王宫南侧朝门广场遗址示意。",
+    "stage": {
+     "lat": 32.1886,
+     "lon": 48.2478,
+     "label": "书珊城朝门",
+     "clearKm": 3
+    },
+    "cast": [
+     "mordecai",
+     "esther",
+     "ahasuerus"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "斯 2:21"
+     }
+    ]
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "末底改不拜高升的哈曼",
+    "event": "亚哈随鲁王抬举亚甲族哈曼超乎众臣，惟独末底改在朝门不跪不拜；哈曼得知他是犹大人，遂心生毒计，图谋灭绝通国所有的犹大人。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城朝门",
+    "placeRef": "斯 3:2",
+    "approx": true,
+    "placeNote": "取书珊王宫南侧朝门广场遗址示意。",
+    "stage": {
+     "lat": 32.1886,
+     "lon": 48.2478,
+     "label": "书珊城朝门",
+     "clearKm": 3
+    },
+    "cast": [
+     "ahasuerus",
+     "haman",
+     "mordecai"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "斯 3:2"
+     }
+    ]
+   },
+   {
+    "from": 7,
+    "to": 15,
+    "title": "哈曼掣普珥传旨灭犹大",
+    "event": "十二年正月人前掣普珥选定十二月十三日，哈曼以银一万他连得奏请除灭犹大人，获王摘戒指准行；十三日急发诏书传遍各省，书珊城民大惊。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫",
+    "placeRef": "斯 3:15",
+    "cast": [
+     "haman",
+     "ahasuerus"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "斯 3:15"
+     }
+    ]
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "末底改披麻求以斯帖救族",
+    "event": "末底改撕裂衣服穿麻衣蒙灰在城中痛哭至朝门前，各省犹大人亦禁食哀号；以斯帖遣太监哈他革出问，末底改交上灭族诏书抄本嘱她进宫代求。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城朝门前",
+    "placeRef": "斯 4:6",
+    "approx": true,
+    "placeNote": "取书珊王宫朝门前宽阔广场示意。",
+    "stage": {
+     "lat": 32.1886,
+     "lon": 48.2478,
+     "label": "书珊城朝门前",
+     "clearKm": 3
+    },
+    "cast": [
+     "mordecai",
+     "esther",
+     "hatach"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "斯 4:6"
+     },
+     {
+      "kind": "men",
+      "ref": "斯 4:3"
+     },
+     {
+      "kind": "courtyard",
+      "ref": "斯 4:6"
+     }
+    ]
+   },
+   {
+    "from": 10,
+    "to": 17,
+    "title": "禁食三日：我若死就死吧",
+    "event": "以斯帖说明未蒙召擅入内院必死且三十日未召，末底改劝她焉知得位非为现今机会；她遂嘱招聚书珊犹大人同禁食三昼夜，决意违例见王。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫与城中",
+    "placeRef": "斯 4:16",
+    "approx": true,
+    "placeNote": "取书珊王宫与城中朝门广场一带示意。",
+    "stage": {
+     "lat": 32.1886,
+     "lon": 48.2478,
+     "label": "书珊城王宫与城中",
+     "clearKm": 3
+    },
+    "cast": [
+     "esther",
+     "mordecai",
+     "hatach"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "斯 4:16"
+     },
+     {
+      "kind": "courtyard",
+      "ref": "斯 4:11"
+     },
+     {
+      "kind": "persian_palace",
+      "ref": "斯 4:13"
+     }
+    ]
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "王伸金杖并赴头次筵席",
+    "event": "第三日以斯帖穿朝服立内院，王施恩向她伸出金杖，并带哈曼赴她所摆筵席；酒席间王问她所求，以斯帖请王与哈曼明日再赴第二次筵席。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫内院",
+    "placeRef": "斯 5:1",
+    "approx": true,
+    "placeNote": "取书珊王宫内院与大殿遗址示意。",
+    "stage": {
+     "lat": 32.1892,
+     "lon": 48.2485,
+     "label": "书珊城王宫内院",
+     "clearKm": 3
+    },
+    "cast": [
+     "esther",
+     "ahasuerus",
+     "haman"
+    ],
+    "scene": [
+     {
+      "kind": "courtyard",
+      "ref": "斯 5:1"
+     },
+     {
+      "kind": "persian_palace",
+      "ref": "斯 5:1"
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 14,
+    "title": "哈曼恼怒末底改立五丈木架",
+    "event": "哈曼欢喜出宫，却见朝门末底改不起不跪而怒；回家向妻细利斯与众友夸耀荣耀并诉烦恼，听从其言造立五丈高木架，欲明早求王挂末底改。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城哈曼家",
+    "placeRef": "斯 5:10",
+    "cast": [
+     "haman",
+     "mordecai",
+     "zeresh"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "斯 5:9"
+     },
+     {
+      "kind": "house",
+      "ref": "斯 5:10"
+     }
+    ]
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "王夜读历史命哈曼尊荣末底改",
+    "event": "那夜王失眠命人诵读历史，得知末底改救命未赏；适逢哈曼进院欲求挂末底改，王问如何尊荣所喜悦之人，哈曼误指自己而献策，反被命服事末底改游街。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫与街市",
+    "placeRef": "斯 6:11",
+    "approx": true,
+    "placeNote": "取书珊王宫外院至城里街市御道一带示意。",
+    "stage": {
+     "lat": 32.189,
+     "lon": 48.248,
+     "label": "书珊城王宫与街市",
+     "clearKm": 3
+    },
+    "cast": [
+     "ahasuerus",
+     "haman",
+     "mordecai"
+    ],
+    "scene": [
+     {
+      "kind": "courtyard",
+      "ref": "斯 6:4"
+     },
+     {
+      "kind": "persian_palace",
+      "ref": "斯 6:4"
+     },
+     {
+      "kind": "market",
+      "ref": "斯 6:9"
+     },
+     {
+      "kind": "horse",
+      "count": 1,
+      "ref": "斯 6:8"
+     }
+    ]
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "title": "哈曼蒙头回家被妻友预警",
+    "event": "末底改仍回朝门，哈曼却忧闷蒙头急归，向妻细利斯与众友述说所遇；他们直言既在犹大人末底改前始而败落，终必不能胜他，旋即太监来催赴席。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城哈曼家",
+    "placeRef": "斯 6:12",
+    "cast": [
+     "mordecai",
+     "haman",
+     "zeresh"
+    ],
+    "scene": [
+     {
+      "kind": "gate",
+      "ref": "斯 6:12"
+     },
+     {
+      "kind": "house",
+      "ref": "斯 6:12"
+     }
+    ]
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "二次筵席揭露哈曼并挂木架",
+    "event": "二次酒席间以斯帖恳求王救己命与本族，指认仇人就是恶人哈曼；王怒出御园，归见哈曼伏于榻上，太监哈波拿禀明其家所立五丈木架，王命将哈曼挂在其上。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫酒席处",
+    "placeRef": "斯 7:8",
+    "approx": true,
+    "placeNote": "取书珊王宫内廷酒席处与御园遗址示意。",
+    "stage": {
+     "lat": 32.1892,
+     "lon": 48.2485,
+     "label": "书珊城王宫酒席处",
+     "clearKm": 3
+    },
+    "cast": [
+     "ahasuerus",
+     "esther",
+     "haman",
+     "harbonah"
+    ],
+    "scene": [
+     {
+      "kind": "persian_palace",
+      "ref": "斯 7:8"
+     }
+    ]
+   }
+  ],
+  "8": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "王赐哈曼家产并准另发谕旨",
+    "event": "王将哈曼家产赐予王后以斯帖，追回戒指赐予入宫的末底改；以斯帖俯伏哭求除掉害犹大之谋，王伸出金杖准她与末底改奉王名盖印另写谕旨。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城王宫",
+    "placeRef": "斯 8:1",
+    "cast": [
+     "ahasuerus",
+     "esther",
+     "mordecai"
+    ]
+   },
+   {
+    "from": 9,
+    "to": 17,
+    "title": "驿卒飞传救命谕旨通国欢呼",
+    "event": "三月二十三日照末底改所嘱用各族文字写旨，准犹大人于亚达月十三日聚集自卫除敌，驿卒骑快马急传百二十七省；末底改穿朝服戴冠出朝，犹大人欢喜。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城与各省",
+    "placeRef": "斯 8:15",
+    "approx": true,
+    "placeNote": "取书珊城王宫御道起点示意；谕旨另传一百二十七省。",
+    "stage": {
+     "lat": 32.189,
+     "lon": 48.248,
+     "label": "书珊城与各省",
+     "clearKm": 3
+    },
+    "cast": [
+     "mordecai",
+     "ahasuerus"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "斯 8:15"
+     },
+     {
+      "kind": "horse",
+      "ref": "斯 8:10"
+     }
+    ]
+   }
+  ],
+  "9": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "亚达月十三日犹大人制伏仇敌",
+    "event": "亚达月十三日，各省首领总督因惧怕末底改而助犹大人，犹大人在各省聚集反制并击杀谋害他们的人。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊与王各省",
+    "placeRef": "斯 9:2",
+    "approx": true,
+    "placeNote": "经文涵盖书珊城与一百二十七省，以书珊城朝门广场为舞台中心。",
+    "stage": {
+     "lat": 32.1886,
+     "lon": 48.2478,
+     "label": "书珊与王各省",
+     "clearKm": 3
+    },
+    "cast": [
+     "mordecai"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "斯 9:2"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 15,
+    "title": "书珊除敌并悬哈曼十子尸首",
+    "event": "十三日书珊犹大人杀敌五百人及哈曼十子却未夺财；王问以斯帖所求，她求准明日续行并悬哈曼十子尸首，十四日再杀三百人。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城",
+    "placeRef": "斯 9:6",
+    "approx": true,
+    "placeNote": "取书珊城与王宫广场一带示意。",
+    "stage": {
+     "lat": 32.1886,
+     "lon": 48.2478,
+     "label": "书珊城",
+     "clearKm": 3
+    },
+    "cast": [
+     "ahasuerus",
+     "esther"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "斯 9:15"
+     }
+    ]
+   },
+   {
+    "from": 16,
+    "to": 19,
+    "title": "各省杀敌七万五千后设筵安息",
+    "event": "其余各省犹大人杀恨他们的人七万五千却未夺财，得享平安；乡村犹大人以十四日为吉日，书珊犹大人则以十五日为设筵欢乐之日。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊与各省",
+    "placeRef": "斯 9:18",
+    "approx": true,
+    "placeNote": "经文总叙各省与书珊犹大人设筵安息，以书珊城为舞台中心。",
+    "stage": {
+     "lat": 32.1886,
+     "lon": 48.2478,
+     "label": "书珊与各省",
+     "clearKm": 3
+    },
+    "cast": [],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "斯 9:16"
+     }
+    ]
+   },
+   {
+    "from": 20,
+    "to": 32,
+    "title": "末底改与以斯帖定立普珥日",
+    "event": "末底改写信嘱各省犹大人每年守亚达月十四、十五两日为普珥日，设筵馈赠周济穷人；以斯帖亦与末底改写第二封信坚立此永例。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城",
+    "placeRef": "斯 9:20",
+    "approx": true,
+    "placeNote": "取书珊城示意。",
+    "stage": {
+     "lat": 32.1886,
+     "lon": 48.2478,
+     "label": "书珊城",
+     "clearKm": 3
+    },
+    "cast": [
+     "mordecai",
+     "esther"
+    ],
+    "quiet": true
+   }
+  ],
+  "10": [
+   {
+    "from": 1,
+    "to": 3,
+    "title": "末底改作宰相为本族求好处",
+    "event": "亚哈随鲁王使旱地与海岛进贡，抬举末底改的事记在玛代波斯王史上；犹大人末底改作王宰相，在犹大人中为大并向本族说和平话。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城波斯朝廷",
+    "placeRef": "斯 10:2",
+    "cast": [
+     "ahasuerus",
+     "mordecai"
+    ],
+    "quiet": true
+   }
+  ]
+ }
+}

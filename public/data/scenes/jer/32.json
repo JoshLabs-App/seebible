@@ -1,0 +1,138 @@
+{
+ "book": "jer",
+ "chapter": 32,
+ "status": "reviewed",
+ "description": "西底家十年耶路撒冷被巴比伦军围困时，耶利米囚在王宫护卫兵院内；堂兄哈拿篾来请他按至亲赎业之例买下亚拿突田地，耶利米平银十七舍客勒画押封缄，交巴录存放在瓦器中，宣告这地必再有人买房屋田地葡萄园，并向神祈祷。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "王宫护卫兵院内",
+  "ref": "耶 32:2"
+ },
+ "time": {
+  "zh": "西底家王十年",
+  "ref": "耶 32:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "guard_court",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "王宫护卫兵院背景",
+   "ref": "耶 32:2",
+   "verses": "1-44",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "囚于护卫兵院平银买地交契约并向神祷告",
+   "ref": "耶 32:2",
+   "verses": "1-44",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "hanamel",
+   "asset": "person.hanamel.adult",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.2
+   ],
+   "action": "耶利米叔叔的儿子哈拿篾前来卖亚拿突田地",
+   "ref": "耶 32:7",
+   "verses": "7-12",
+   "registered": true,
+   "label": "哈拿篾"
+  },
+  {
+   "id": "baruch",
+   "asset": "person.baruch.scribe",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.3
+   ],
+   "action": "文士巴录接过封缄与敞开的契约存入瓦器",
+   "ref": "耶 32:12",
+   "verses": "12-15",
+   "registered": true,
+   "label": "巴录"
+  },
+  {
+   "id": "scales",
+   "asset": "prop.balance_scales",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.7
+   ],
+   "action": "平十七舍客勒银子的天平",
+   "ref": "耶 32:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "deed",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.7
+   ],
+   "action": "封缄与敞开的两份买地契约",
+   "ref": "耶 32:11",
+   "verses": "10-15",
+   "registered": true
+  },
+  {
+   "id": "jar",
+   "asset": "prop.stone_jar",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.6
+   ],
+   "action": "妥善存放契约可存多日的瓦器",
+   "ref": "耶 32:14",
+   "verses": "14-15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "护卫兵院囚中买亚拿突田地",
+   "focus": [
+    "guard_court",
+    "jeremiah",
+    "hanamel",
+    "baruch",
+    "scales",
+    "deed",
+    "jar"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-44",
+   "title": "交契后祷告并闻必再买田应许",
+   "focus": [
+    "guard_court",
+    "jeremiah"
+   ]
+  }
+ ]
+}

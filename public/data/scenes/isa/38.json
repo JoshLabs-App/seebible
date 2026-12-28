@@ -1,0 +1,119 @@
+{
+ "book": "isa",
+ "chapter": 38,
+ "status": "reviewed",
+ "description": "希西家病得要死，以赛亚传达留遗命之言；希西家转脸朝墙痛哭祈祷，神即刻借以赛亚应许加增十五年寿数并以亚哈斯日晷日影后退十度为兆，希西家病愈作感恩诗，并记以赛亚吩咐以无花果饼贴疮医治。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷王宫",
+  "ref": "赛 38:1"
+ },
+ "time": {
+  "zh": "希西家病危至痊愈",
+  "ref": "赛 38:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "希西家养病祈祷的耶路撒冷王宫",
+   "ref": "赛 38:2",
+   "verses": "1-22",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "hezekiah",
+   "asset": "person.hezekiah.king",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "希西家病危转脸朝墙痛哭祷告，蒙添寿十五年作诗称谢",
+   "ref": "赛 38:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "希西家"
+  },
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "以赛亚往见王传达添寿十五年与日影后退之兆",
+   "ref": "赛 38:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "isaiah_heal",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.2
+   ],
+   "action": "以赛亚吩咐取一块无花果饼贴在疮上医治",
+   "ref": "赛 38:21",
+   "verses": "21-22",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "song_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.5
+   ],
+   "action": "希西家病愈后所作的感恩诗卷",
+   "ref": "赛 38:9",
+   "verses": "9-20",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "希西家病危痛哭蒙添寿与日影退",
+   "focus": [
+    "palace",
+    "hezekiah",
+    "isaiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-20",
+   "title": "希西家痊愈作感恩诗颂扬救恩",
+   "focus": [
+    "palace",
+    "hezekiah",
+    "song_scroll"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "21-22",
+   "title": "无花果饼贴疮医治与问上殿兆头",
+   "focus": [
+    "palace",
+    "hezekiah",
+    "isaiah_heal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "book": "hab",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "哈巴谷站在望楼上等候神的回答；神吩咐他将默示明明写在版上，宣告义人必因信得生，并接连宣告五祸，终言惟耶和华在他的圣殿中，全地的人都当在他面前肃敬静默。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷望楼",
+  "ref": "哈 2:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "哈 2:1",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "habakkuk",
+   "asset": "person.habakkuk.prime",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    0.2
+   ],
+   "action": "立在望楼上等候神回答并写下默示",
+   "ref": "哈 2:1",
+   "verses": "1-20",
+   "registered": true,
+   "label": "哈巴谷"
+  },
+  {
+   "id": "tablet_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "神吩咐明明写上默示的版与笔",
+   "ref": "哈 2:2",
+   "verses": "2-20",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "立望楼等候默示义人因信得生",
+   "focus": [
+    "habakkuk",
+    "tablet_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-20",
+   "title": "宣告五祸全地在圣殿前静默",
+   "focus": [
+    "habakkuk",
+    "tablet_scroll"
+   ]
+  }
+ ]
+}

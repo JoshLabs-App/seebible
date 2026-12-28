@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 121,
+  "status": "reviewed",
+  "description": "朝圣者向山举目问帮助从何而来，笃信帮助乃从造天地的耶和华而来；宣告保护以色列的必不打盹也不睡觉，白日太阳不伤、夜间月亮不害，出入都蒙耶和华在右边荫庇保护直至永远。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷朝圣路",
+    "ref": "诗 121:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 121:6",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 121:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "向山举目确信造天地主永不打盹",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

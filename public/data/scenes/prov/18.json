@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 18,
+  "status": "reviewed",
+  "description": "警诫未听完先回答乃愚昧羞辱，宣告耶和华的名是坚固台使义人奔入安稳；指出弟兄结怨难和如取坚固城与坚寨门闩，生死在舌头权下，得贤妻蒙神恩惠，更有比弟兄更亲密的朋友。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 18:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 18:1",
+      "verses": "1-24",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "神名为坚固台与生死在舌头权下",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 119,
+  "status": "reviewed",
+  "description": "按希伯来二十二字母写成的一百七十六节长诗，诗人反复表达对耶和华律法、法度、训词、律例与言语的爱慕；在骄傲人欺压侮慢、患难与半夜醒起中仍昼夜默想主道，称主的话为脚前灯与路上光，末了自比亡羊恳求寻回。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 119:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 119:55",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 119:1",
+      "verses": "1-176",
+      "registered": true,
+      "label": "诗人"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "昼夜思想的耶和华律法书卷",
+      "ref": "诗 119:1",
+      "verses": "1-176",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-176",
+      "title": "按二十二字母爱慕律法之长诗",
+      "focus": [
+        "psalmist",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

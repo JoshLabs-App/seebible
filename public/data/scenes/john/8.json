@@ -1,0 +1,165 @@
+{
+ "book": "john",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "各人都回家去了，耶稣却往橄榄山去，清早又回到殿里坐下教训众百姓。文士和法利赛人带着一个行淫时被拿的妇人来试探他，耶稣弯着腰用指头在地上画字，直起腰来对他们说你们中间谁是没有罪的谁就可以先拿石头打她；他们从老到少一个一个出去了，耶稣也不定那妇人的罪。随后耶稣在殿里的库房教训人，宣告自己是世界的光、真理必叫人得以自由，并指明还没有亚伯拉罕就有了他；犹太人拿石头要打他，耶稣却躲藏，从殿里出去了。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 殿里",
+  "ref": "约 8:2"
+ },
+ "time": {
+  "zh": "清早",
+  "ref": "约 8:2",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.8
+   ],
+   "action": "耶路撒冷圣殿与殿里库房",
+   "ref": "约 8:2",
+   "verses": "2-59",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.7
+   ],
+   "action": "坐下教训、弯腰用指头在地上画字、直起腰宣告，59节躲藏从殿里出去",
+   "ref": "约 8:2",
+   "verses": "1-59",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 59,
+     "at": [
+      -3.6,
+      -1.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "woman",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-right",
+   "at": [
+    0.7,
+    -0.3
+   ],
+   "action": "行淫时被拿站在当中，蒙主不定罪后离去",
+   "ref": "约 8:3",
+   "verses": "3-11",
+   "registered": true,
+   "label": "妇人"
+  },
+  {
+   "id": "scribes_pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-left",
+   "at": [
+    -1.5,
+    -0.2
+   ],
+   "count": 1,
+   "action": "带妇人试探、9节从老到少出去，13节起在殿库房与耶稣辩论",
+   "ref": "约 8:3",
+   "verses": "3-30",
+   "registered": true,
+   "label": "法利赛人",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      -2.8,
+      0.4
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      -1.6,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_temple",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.8,
+    0.1
+   ],
+   "action": "清早到殿里听教训，30节多有信他，59节拿石头要打他",
+   "ref": "约 8:2",
+   "verses": "2-59",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "jews_temple",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    2.0,
+    -1.4
+   ],
+   "count": 1,
+   "action": "与耶稣辩论，末了拿石头要打他",
+   "ref": "约 8:31",
+   "verses": "31-59",
+   "registered": true,
+   "label": "犹太人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "清早殿里弯腰画地赦免妇人",
+   "focus": [
+    "temple",
+    "jesus",
+    "woman",
+    "scribes_pharisees",
+    "crowd_temple"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-30",
+   "title": "殿库房宣告自己是世界的光",
+   "focus": [
+    "temple",
+    "jesus",
+    "scribes_pharisees",
+    "crowd_temple"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "31-59",
+   "title": "论真理得自由与拿石逐主出殿",
+   "focus": [
+    "temple",
+    "jesus",
+    "scribes_pharisees",
+    "crowd_temple",
+    "jews_temple"
+   ]
+  }
+ ]
+}

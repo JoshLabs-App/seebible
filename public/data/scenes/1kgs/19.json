@@ -1,0 +1,324 @@
+{
+  "book": "1kgs",
+  "chapter": 19,
+  "status": "reviewed",
+  "description": "亚哈将以利亚所行的告诉耶洗别，耶洗别差人扬言明日要取他的性命；以利亚起来逃命，到犹大的别是巴将仆人留下，自己在旷野坐在罗腾树下求死，有天使叫他起来吃炭火烧的饼和一瓶水，他仗着这饮食走四十昼夜到了何烈山，住在洞中。耶和华的话临到他，叫他出来站在山上，有烈风、地震、火和微小的声音，他用外衣蒙脸站在洞口，耶和华吩咐他回去膏哈薛、耶户和以利沙；他遇见沙法的儿子以利沙耕地，将外衣搭在他身上，以利沙宰一对牛煮肉给民吃，就跟随以利亚。",
+  "place": {
+    "id": "ke_jezreel",
+    "zh": "耶斯列 · 别是巴旷野 · 何烈山",
+    "ref": "王上 19:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 19:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "ahab",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "将以利亚所行的和杀众先知的事都告诉耶洗别",
+      "ref": "王上 19:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "亚哈"
+    },
+    {
+      "id": "jezebel",
+      "asset": "person.jezebel.queen",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "差遣人去见以利亚，扬言明日要取他的性命",
+      "ref": "王上 19:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "耶洗别"
+    },
+    {
+      "id": "jezebel_messenger",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.5
+      ],
+      "action": "耶洗别差去见以利亚的人",
+      "ref": "王上 19:2",
+      "verses": "2",
+      "registered": true,
+      "label": "使者",
+      "walk": [
+        {
+          "from": 2,
+          "at": [
+            3.4,
+            0.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elijah_a",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "起来逃命，在旷野走一日，坐在罗腾树下求死",
+      "ref": "王上 19:3",
+      "verses": "3-8",
+      "registered": true,
+      "label": "以利亚"
+    },
+    {
+      "id": "servant",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.7
+      ],
+      "action": "被以利亚留在别是巴的仆人",
+      "ref": "王上 19:3",
+      "verses": "3",
+      "registered": true,
+      "label": "仆人"
+    },
+    {
+      "id": "broom_tree",
+      "asset": "flora.acacia_shrub",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.6
+      ],
+      "action": "以利亚坐卧其下的罗腾树",
+      "ref": "王上 19:4",
+      "verses": "4-8",
+      "registered": true
+    },
+    {
+      "id": "fire_bread",
+      "asset": "prop.charcoal_fire",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.2
+      ],
+      "action": "烧饼的炭火",
+      "ref": "王上 19:6",
+      "verses": "6",
+      "registered": true
+    },
+    {
+      "id": "bread",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "以利亚头旁炭火烧的饼",
+      "ref": "王上 19:6",
+      "verses": "6",
+      "registered": true
+    },
+    {
+      "id": "water_jar",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.6
+      ],
+      "action": "以利亚头旁的一瓶水",
+      "ref": "王上 19:6",
+      "verses": "6",
+      "registered": true
+    },
+    {
+      "id": "cave",
+      "asset": "building.cave_adullam",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.6
+      ],
+      "action": "以利亚在何烈山住的洞",
+      "ref": "王上 19:9",
+      "verses": "9-18",
+      "registered": true
+    },
+    {
+      "id": "elijah_b",
+      "asset": "person.elijah_elder_horeb_mantle",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "住在洞中，用外衣蒙上脸出来站在洞口",
+      "ref": "王上 19:9",
+      "verses": "9-18",
+      "registered": true,
+      "label": "以利亚",
+      "enterFrom": "elijah_a"
+    },
+    {
+      "id": "plowed_field",
+      "asset": "prop.field_machpelah",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        -0.8
+      ],
+      "action": "以利沙耕的地",
+      "ref": "王上 19:19",
+      "verses": "19-21",
+      "registered": true
+    },
+    {
+      "id": "oxen",
+      "asset": "fauna.plow_oxen_pair",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.2
+      ],
+      "count": 6,
+      "spread": 0.5,
+      "action": "在以利沙前头耕地的十二对牛（摆列代表）",
+      "ref": "王上 19:19",
+      "verses": "19-21",
+      "registered": true
+    },
+    {
+      "id": "elisha",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "耕地赶第十二对牛，后宰牛煮肉给民吃并跟随以利亚",
+      "ref": "王上 19:19",
+      "verses": "19-21",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "elijah_c",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "action": "将自己的外衣搭在以利沙身上",
+      "ref": "王上 19:19",
+      "verses": "19-21",
+      "registered": true,
+      "label": "以利亚",
+      "enterFrom": "elijah_b"
+    },
+    {
+      "id": "cooking_fire",
+      "asset": "prop.charcoal_fire",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.4
+      ],
+      "action": "以利沙用套牛的器具煮肉的火",
+      "ref": "王上 19:21",
+      "verses": "21",
+      "registered": true
+    },
+    {
+      "id": "plow_gear",
+      "asset": "prop.plow_sickle",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.2
+      ],
+      "action": "被用来煮肉的套牛的器具",
+      "ref": "王上 19:21",
+      "verses": "21",
+      "registered": true
+    },
+    {
+      "id": "eaters",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.7
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "吃以利沙所煮之肉的民",
+      "ref": "王上 19:21",
+      "verses": "21",
+      "registered": true,
+      "label": "众人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-2",
+      "title": "耶洗别扬言要杀以利亚",
+      "focus": [
+        "ahab",
+        "jezebel",
+        "jezebel_messenger"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "3-8",
+      "title": "以利亚逃往别是巴与旷野受供养",
+      "focus": [
+        "elijah_a",
+        "servant",
+        "broom_tree",
+        "fire_bread",
+        "bread",
+        "water_jar"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "9-18",
+      "title": "何烈山洞中耶和华的话临到以利亚",
+      "focus": [
+        "cave",
+        "elijah_b"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "19-21",
+      "title": "以利亚将外衣搭在以利沙身上",
+      "focus": [
+        "plowed_field",
+        "oxen",
+        "elisha",
+        "elijah_c",
+        "cooking_fire",
+        "plow_gear",
+        "eaters"
+      ]
+    }
+  ]
+}

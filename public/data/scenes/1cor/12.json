@@ -1,0 +1,56 @@
+{
+  "book": "1cor",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "阐明恩赐职事功用虽别却同出一位圣灵与一主，圣灵随己意分赐恩赐叫人得益；以人身百节配搭为喻说明在基督里同为一身，不可互相轻看分门别类。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林前 12:1",
+      "verses": "1-31",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 12:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-31",
+      "title": "圣灵分赐恩赐与基督身子",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

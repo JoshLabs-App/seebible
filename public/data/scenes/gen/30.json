@@ -1,0 +1,203 @@
+{
+  "book": "gen",
+  "chapter": 30,
+  "status": "reviewed",
+  "description": "拉结见自己不给雅各生子，就嫉妒她姐姐，对雅各说，你给我孩子，不然我就死了；雅各向她生气，她就把使女辟拉给雅各为妾，辟拉生了但、拿弗他利。利亚见自己不生育，也把使女悉帕给雅各为妾，悉帕生了迦得、亚设；利亚自己又生了以萨迦、西布伦和女儿底拿。神顾念拉结，使她能生育，生了约瑟。拉结生约瑟之后，雅各对拉班说请打发他回本乡本地去，拉班请他仍同住，请他定工价；二人约定以山羊绵羊中有点的、有斑的和黑色的作雅各的工价，拉班就把那样的羊挑出来，交在他儿子们手下，使自己和雅各相离三天的路程。雅各牧养拉班其余的羊，拿杨树、杏树、枫树的嫩枝剥成白纹，插在饮羊的水沟里和水槽里，羊来喝的时候配合，生出有纹、有点、有斑的来，雅各极其发大，得了许多的羊群、仆婢、骆驼和驴。",
+  "place": {
+    "id": "gen_haran",
+    "zh": "哈兰 · 旷野牧场",
+    "ref": "创 30:25"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 30:14",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-43",
+      "id": "jacob",
+      "asset": "person.jacob.adult",
+      "at": [
+        0.2,
+        0.5
+      ],
+      "action": "拉结向他要孩子，他回答不能代替神；后向拉班求去，牧养拉班的羊",
+      "ref": "创 30:1",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-24",
+      "id": "rachel",
+      "asset": "person.rachel.young",
+      "at": [
+        -1.8,
+        0.7
+      ],
+      "action": "嫉妒姐姐，把使女辟拉给雅各为妾，后来神顾念她，生了约瑟",
+      "ref": "创 30:1",
+      "label": "拉结",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "3-8",
+      "id": "bilhah",
+      "asset": "person.bilhah.maidservant",
+      "at": [
+        -3.0,
+        1.0
+      ],
+      "action": "拉结给雅各为妾的使女，生了但、拿弗他利",
+      "ref": "创 30:3",
+      "label": "辟拉",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "9-21",
+      "id": "leah",
+      "asset": "person.leah.young",
+      "at": [
+        1.8,
+        0.7
+      ],
+      "action": "把使女悉帕给雅各为妾，自己又生了以萨迦、西布伦和底拿",
+      "ref": "创 30:9",
+      "label": "利亚",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "9-13",
+      "id": "zilpah",
+      "asset": "person.zilpah.maidservant",
+      "at": [
+        3.0,
+        1.0
+      ],
+      "action": "利亚给雅各为妾的使女，生了迦得、亚设",
+      "ref": "创 30:9",
+      "label": "悉帕",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "25-43",
+      "id": "laban",
+      "asset": "person.laban.young",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "action": "挽留雅各，请他定工价，把有点有斑的羊挑出来",
+      "ref": "创 30:25",
+      "label": "拉班",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "32-43",
+      "id": "flock",
+      "asset": "fauna.sheep",
+      "at": [
+        2.8,
+        0.8
+      ],
+      "action": "有点的、有斑的和黑色的绵羊，作雅各的工价",
+      "ref": "创 30:32",
+      "count": 5,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "32-35",
+      "id": "goats",
+      "asset": "fauna.goat",
+      "at": [
+        3.6,
+        0.2
+      ],
+      "action": "有斑、有点的山羊",
+      "ref": "创 30:32",
+      "count": 3,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "37-42",
+      "id": "rods",
+      "asset": "flora.almond",
+      "at": [
+        1.2,
+        -0.9
+      ],
+      "action": "雅各剥成白纹的杨树、杏树、枫树嫩枝",
+      "ref": "创 30:37",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "43",
+      "id": "camels",
+      "asset": "fauna.camel",
+      "at": [
+        -3.0,
+        0.4
+      ],
+      "action": "雅各得了许多的骆驼",
+      "ref": "创 30:43",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "43",
+      "id": "donkeys",
+      "asset": "fauna.donkey",
+      "at": [
+        -3.6,
+        1.0
+      ],
+      "action": "雅各得了许多的驴",
+      "ref": "创 30:43",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "众子出生，神顾念拉结",
+      "focus": [
+        "jacob",
+        "rachel",
+        "leah",
+        "bilhah",
+        "zilpah"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "25-43",
+      "title": "有点有斑的羊",
+      "focus": [
+        "jacob",
+        "laban",
+        "flock",
+        "goats",
+        "rods",
+        "camels",
+        "donkeys"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 58,
+ "status": "reviewed",
+ "description": "责百姓禁食仍勒逼人作苦工并争竞打人；阐明神所拣选的禁食是解凶恶绳轭、分饼给饥饿者、收留赤身穷人，光必如晨曦发出；复勉敬守安息日享乐。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 58:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 58:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 58:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "真禁食解重轭与守安息日",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

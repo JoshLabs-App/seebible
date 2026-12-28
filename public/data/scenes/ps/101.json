@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 101,
+  "status": "reviewed",
+  "description": "大卫歌唱神的慈爱与公平，立志存完全的心行在家中，眼不看邪僻事，远离弯曲与说谎诡诈之人，呼召国中诚实人同住，每日早晨要从耶和华的城里剪除一切作孽的恶人。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 101:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 101:8",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 101:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "大卫立志存完全心治理家国",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

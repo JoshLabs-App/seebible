@@ -1,0 +1,287 @@
+{
+  "book": "2kgs",
+  "chapter": 24,
+  "status": "reviewed",
+  "description": "约雅敬年间，巴比伦王尼布甲尼撒上到犹大，约雅敬服事他三年，然后背叛；耶和华使迦勒底军、亚兰军、摩押军和亚扪人的军来攻击约雅敬，毁灭犹大，是因玛拿西所犯的一切罪。约雅敬死后，他儿子约雅斤十八岁登基，作王三个月；巴比伦王的军兵上到耶路撒冷围困城，尼布甲尼撒亲自来了，约雅斤和他母亲、臣仆、首领、太监一同出城投降。巴比伦王拿去殿里和王宫的宝物，毁坏殿里的金器，将耶路撒冷的众民、首领、勇士共一万人，连木匠、铁匠都掳了去，除了极贫穷的人以外没有剩下的，又将约雅斤、王母、后妃、太监和国中的大官掳到巴比伦。巴比伦王立约雅斤的叔叔玛探雅代替他作王，改名叫西底家；西底家二十一岁登基，在耶路撒冷作王十一年，行耶和华眼中看为恶的事。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "王下 24:1"
+  },
+  "time": {
+    "zh": "约雅敬至西底家年间，各段相隔数年",
+    "ref": "王下 24:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "jehoiakim",
+      "asset": "person.jehoiakim.king",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.3
+      ],
+      "action": "服事巴比伦王三年，然后背叛他",
+      "ref": "王下 24:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "约雅敬"
+    },
+    {
+      "id": "nebuchadnezzar",
+      "asset": "person.nebuchadnezzar.king",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.2
+      ],
+      "action": "上到犹大的巴比伦王",
+      "ref": "王下 24:1",
+      "verses": "1",
+      "registered": true,
+      "label": "巴比伦王"
+    },
+    {
+      "id": "chaldeans",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.8
+      ],
+      "action": "耶和华使来攻击约雅敬的迦勒底军（小群示意）",
+      "ref": "王下 24:2",
+      "verses": "2",
+      "registered": true,
+      "label": "迦勒底军",
+      "count": 5,
+      "spread": 0.8
+    },
+    {
+      "id": "raiders",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.9
+      ],
+      "action": "耶和华使来攻击约雅敬的亚兰、摩押、亚扪的军（小群示意）",
+      "ref": "王下 24:2",
+      "verses": "2",
+      "registered": true,
+      "label": "亚兰等军",
+      "count": 6,
+      "spread": 0.9
+    },
+    {
+      "id": "jer_wall",
+      "asset": "building.jerusalem_wall",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -1.7
+      ],
+      "action": "被巴比伦军兵围困的耶路撒冷",
+      "ref": "王下 24:10",
+      "verses": "10-12",
+      "registered": true
+    },
+    {
+      "id": "temple_jer",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        -1.6
+      ],
+      "action": "耶和华的殿，殿里的宝物被拿去，金器被毁坏",
+      "ref": "王下 24:13",
+      "verses": "13",
+      "registered": true
+    },
+    {
+      "id": "jehoiachin",
+      "asset": "person.jehoiachin.king",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.3
+      ],
+      "action": "十八岁登基，作王三个月，出城投降，被掳到巴比伦",
+      "ref": "王下 24:8",
+      "verses": "8-16",
+      "registered": true,
+      "label": "约雅斤"
+    },
+    {
+      "id": "queen_mother",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.3,
+        0.7
+      ],
+      "action": "与约雅斤一同出城投降、被掳的王母",
+      "ref": "王下 24:12",
+      "verses": "12-15",
+      "registered": true,
+      "label": "王母"
+    },
+    {
+      "id": "officials",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.85
+      ],
+      "action": "一同出城投降的臣仆、首领、太监（小群示意）",
+      "ref": "王下 24:12",
+      "verses": "12",
+      "registered": true,
+      "label": "臣仆",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "neb_siege",
+      "asset": "person.nebuchadnezzar.king",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.3
+      ],
+      "action": "亲自来到城下，拿住约雅斤，拿去殿里和王宫的宝物",
+      "ref": "王下 24:11",
+      "verses": "11-16",
+      "registered": true,
+      "label": "巴比伦王"
+    },
+    {
+      "id": "besiegers",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.7,
+        0.8
+      ],
+      "action": "上到耶路撒冷围困城的巴比伦军兵（小群示意）",
+      "ref": "王下 24:10",
+      "verses": "10-12",
+      "registered": true,
+      "label": "巴比伦兵",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "gold_vessels",
+      "asset": "prop.golden_censer",
+      "anchor": "center",
+      "at": [
+        0.9,
+        0.9
+      ],
+      "action": "殿里被毁坏的金器",
+      "ref": "王下 24:13",
+      "verses": "13",
+      "registered": true
+    },
+    {
+      "id": "captives",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.9
+      ],
+      "action": "被掳去的众民、勇士、木匠、铁匠（小群示意）",
+      "ref": "王下 24:14",
+      "verses": "14-16",
+      "registered": true,
+      "label": "被掳者",
+      "count": 12,
+      "spread": 1.0
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.8
+      ],
+      "action": "西底家在耶路撒冷作王的王宫",
+      "ref": "王下 24:18",
+      "verses": "18-19",
+      "registered": true
+    },
+    {
+      "id": "zedekiah",
+      "asset": "person.zedekiah.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "被巴比伦王立为王，改名西底家，作王十一年",
+      "ref": "王下 24:17",
+      "verses": "17-20",
+      "registered": true,
+      "label": "西底家"
+    },
+    {
+      "id": "neb_install",
+      "asset": "person.nebuchadnezzar.king",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.2
+      ],
+      "action": "立玛探雅代替约雅斤作王，给他改名",
+      "ref": "王下 24:17",
+      "verses": "17",
+      "registered": true,
+      "label": "巴比伦王"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "尼布甲尼撒上来约雅敬背叛",
+      "focus": [
+        "jehoiakim",
+        "nebuchadnezzar",
+        "chaldeans",
+        "raiders"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-16",
+      "title": "约雅斤出城投降被掳",
+      "focus": [
+        "jer_wall",
+        "temple_jer",
+        "jehoiachin",
+        "queen_mother",
+        "officials",
+        "neb_siege",
+        "besiegers",
+        "gold_vessels",
+        "captives"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "17-20",
+      "title": "巴比伦王立西底家",
+      "focus": [
+        "palace",
+        "zedekiah",
+        "neb_install"
+      ]
+    }
+  ]
+}

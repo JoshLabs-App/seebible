@@ -1,0 +1,173 @@
+{
+ "book": "esth",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "末底改撕裂衣服穿麻衣蒙灰在城中行走痛哭，停在朝门前；各省犹大人也大大悲哀禁食哭泣。以斯帖派太监哈他革出到朝门前宽阔处查问，末底改交上灭族旨意抄本，嘱她进宫为本族祈求。以斯帖说明未蒙召擅入内院必死且三十日未召，末底改劝她焉知得位非为现今机会；以斯帖遂嘱招聚书珊城所有犹大人同她与宫女禁食三昼三夜，决意违例见王，我若死就死吧。",
+ "place": {
+  "id": "ke_susa",
+  "zh": "书珊城朝门前与王宫",
+  "ref": "斯 4:2-16"
+ },
+ "time": {
+  "zh": "未明示（禁食三昼夜前）",
+  "ref": "斯 4:16",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "king_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.4
+   ],
+   "action": "书珊城朝门与门前宽阔处",
+   "ref": "斯 4:2",
+   "verses": "1-17",
+   "registered": true
+  },
+  {
+   "id": "susa_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -2.2
+   ],
+   "action": "书珊城王宫与内院",
+   "ref": "斯 4:11",
+   "verses": "4-17",
+   "registered": true
+  },
+  {
+   "id": "decree_copy",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    -0.7
+   ],
+   "action": "抄写传遍书珊城要灭绝犹大人的旨意",
+   "ref": "斯 4:8",
+   "verses": "8-9",
+   "registered": true
+  },
+  {
+   "id": "mordecai",
+   "asset": "person.mordecai.prime",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -0.2
+   ],
+   "action": "撕裂衣服穿麻衣蒙灰在城中行走痛哭，停在朝门前交旨意抄本嘱托以斯帖",
+   "ref": "斯 4:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "末底改",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      -2.2,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jews_mourning",
+   "asset": "person.group_niniveh_penitents",
+   "anchor": "center",
+   "at": [
+    -4.2,
+    0.4
+   ],
+   "action": "各省与书珊城犹大人穿麻衣躺灰中，禁食哭泣哀号",
+   "ref": "斯 4:3",
+   "verses": "3-16",
+   "registered": true,
+   "label": "犹大人"
+  },
+  {
+   "id": "esther",
+   "asset": "person.esther.queen",
+   "anchor": "center",
+   "at": [
+    2,
+    -0.8
+   ],
+   "action": "遣哈他革查问，嘱招聚书珊犹大人禁食三昼三夜，决意违例见王",
+   "ref": "斯 4:4",
+   "verses": "4-17",
+   "registered": true,
+   "label": "以斯帖"
+  },
+  {
+   "id": "hatach",
+   "asset": "person.adoram.official",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.6
+   ],
+   "action": "奉以斯帖之命出朝门宽阔处往来传话并带回旨意抄本",
+   "ref": "斯 4:5",
+   "verses": "5-12",
+   "registered": true,
+   "label": "哈他革",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -1.2,
+      -0.4
+     ]
+    },
+    {
+     "from": 9,
+     "at": [
+      0.9,
+      -0.6
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      -1.1,
+      -0.4
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "末底改披麻求以斯帖救族",
+   "focus": [
+    "king_gate",
+    "mordecai",
+    "jews_mourning",
+    "hatach",
+    "esther",
+    "decree_copy"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-17",
+   "title": "禁食三日：我若死就死吧",
+   "focus": [
+    "susa_palace",
+    "king_gate",
+    "esther",
+    "mordecai",
+    "hatach",
+    "jews_mourning"
+   ]
+  }
+ ]
+}

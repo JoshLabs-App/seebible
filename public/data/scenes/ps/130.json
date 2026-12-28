@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 130,
+  "status": "reviewed",
+  "description": "上行之诗中朝圣者从深处向耶和华求告，自问主若究察罪孽谁能站立，却因神有赦免之恩而愈加敬畏；自比守夜的等候天亮般专心等候主与仰望主话，劝以色列仰望慈爱丰盛的救赎之主。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷朝圣路",
+    "ref": "诗 130:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 130:6",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 130:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "从深处向主求告并等候主话",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

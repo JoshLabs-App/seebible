@@ -1,0 +1,50 @@
+{
+ "book": "lam",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "哀述主发烈怒使黑云遮蔽锡安，吞灭宫殿保障、拆毁圣所祭坛与城墙，长老与处女皆披麻撒灰静默悲哀。；描写城中街上孩童发昏绝气、过路人嗤笑摇头，呼唤锡安昼夜流泪举手向主祷告，求主垂看刀剑饥荒惨状。（城破废墟哀歌，安静背景，不具象化诗歌比喻。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷废墟",
+  "ref": "哀 2:1"
+ },
+ "time": {
+  "zh": "耶路撒冷沦陷后",
+  "ref": "哀 2:1",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米在耶路撒冷废墟前作哀歌哭泣祈求",
+   "ref": "哀 2:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "耶利米"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "主怒倾覆圣所与城墙",
+   "focus": [
+    "jeremiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-22",
+   "title": "城破饥荒哀号向主举手",
+   "focus": [
+    "jeremiah"
+   ]
+  }
+ ]
+}

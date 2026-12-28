@@ -1,0 +1,20 @@
+{
+  "cityId": "jericho_shiloh",
+  "decisionRef": "D-362",
+  "reviewDate": "2026-12-09",
+  "reviewerRole": "旧约前三馆独立盲审官（只读子代理 ad74ed4f 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）；D-545 底稿同步与迦百农尺寸独立盲审：未参与改动的独立只读会话（task_aa38288a3290）",
+  "verdict": "PASS",
+  "bundleSha256": "a3ea6e3af6eb548e1265fbdded011e9c10b7ac081816dc17114ddc2955b0c6bd",
+  "perFileSha256": {
+    "src/data/archaeology/jericho_shiloh.dossier.json": "0fd8bba11691fa10ab75d513077cdfbfe01deabf8a7986eff2d878430932b067",
+    "public/models/jericho-walls.glb": "23fec2483c60720d55084ebff673a76225c43e76813fed152391d60964de41e9"
+  },
+  "summary": "完成耶利哥、吉甲（约旦河西岸安营）、以巴路山、示罗与示剑 S 级定案卡、冻结清单（补齐 Sefaria 约书亚记/撒母耳记上原典及罗马大学遗址调研链接）与 jericho-walls.glb 联合锁定。（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；并按核对结果改了事实表述与确定度标签，依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 11 处文字改动，不沿用改动者结论。改 1 句：夹室位置由「内外泥砖墙之间」改为「坡脚石护墙与坡顶城墙之间的斜坡上」（Bryant Wood 1990 年原文及其所引 Sellin–Watzinger 平面）。「两说并陈」标签复核成立：Watzinger 改定中青铜、Kenyon 约前 1550、Wood 约前 1400 均在 Wood 原文中核到；Watzinger 1926 与 Kenyon 原书、碳十四论文未读到。拿不准未改：Stripling 的骨骸统计没找到正式报告；「有角陶瓮」疑为「领口缘陶瓮」。详见 docs/museum-wording-D534.md 第三轮）（2026-12-19 D-543 追出处核定 D-537 留下的拿不准条目，只改文字；独立盲审逐处自查出处，本馆被指出的问题已照改，哈希已重算，逐条依据见 docs/museum-wording-D534.md 第四轮。）（2026-12-19 D-545 冻结史料与定案表同步到 D-543 核定结果，迦百农方室尺寸、围墙周长与八角堂年代按发掘者原文改正；独立盲审指出的漏改已照改，冻结清单与本单哈希已重算，见 docs/museum-wording-D534.md 第五轮。）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/jericho_shiloh/ 三份基准 SHA-256 100% 匹配",
+    "反穿越与诚实分级 PASS：耶利哥泥砖土垣断代、吉甲脚印形石圈与以巴路山原石坛全部诚实标两说并陈",
+    "原典与地理对齐 PASS：修正吉甲为「河西岸、耶利哥东边安营」，与书 4:19 及地理坐标完全吻合",
+    "博物馆静态微包与 GLB PASS：jericho_shiloh.json 8 张展品卡与 jericho-walls.glb 全部通过校验",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 11 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

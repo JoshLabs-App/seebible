@@ -1,0 +1,65 @@
+{
+  "book": "eph",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "使徒保罗致信以弗所圣徒，颂赞父神在创世前借基督拣选并预定信徒得儿子名分、借爱子血得蒙救赎，受所应许的圣灵为基业凭据。听闻他们信从主并爱众圣徒而不住感谢祷告，祈求赐智慧启示的灵照明心中眼睛，认识神使基督复活升天坐右边并为教会作万有之首的大能。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马（致以弗所）",
+    "ref": "弗 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "弗 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "弗 1:1",
+      "verses": "1-23",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "弗 1:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "问安颂赞创世前基督拣选",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "15-23",
+      "title": "求智慧启示灵识万有之首",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

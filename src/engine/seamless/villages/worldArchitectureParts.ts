@@ -185,7 +185,7 @@ export function appendWorldCivilizationStructure(
   }
 
   if (s.kind === 'corner_watchtower') {
-    // AoE2 城墙四隅外凸守护碉楼：斜坡切石护基 + 方石塔体 + 外挑雪松木战廊 + 顶部石垛女墙 + 暗箭窗
+    // AoE2 城墙四隅外凸守望碉楼：斜坡切石护基 + 方石塔体 + 外挑雪松木战廊 + 顶部石垛女墙 + 暗箭窗
     pStone(w * 1.08, 3.0, d * 1.08, 0, -1.5, 0, cStoneShade);
     pStoneGeo(createTaperedFrustumGeometry(w * 1.02, d * 1.02, w * 0.86, d * 0.86, h * 0.34), 0, h * 0.17, 0, cStoneShade);
     pStone(w * 0.82, h * 0.56, d * 0.82, 0, h * 0.62, 0, cStone);

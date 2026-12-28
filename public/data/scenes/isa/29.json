@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 29,
+ "status": "reviewed",
+ "description": "哀叹大卫安营之城亚利伊勒遭困后，敌群反如梦景飞糠骤灭；斥百姓如封住书卷不识、仅以嘴唇亲近心却远离，主必行奇事灭智慧人聪明。；责在暗中深藏谋略、倒置窑匠与泥之辈；预言不日利巴嫩变肥田、聋子听书瞎子看见、谦卑穷乏人因神快乐，雅各家必不再羞愧尊主为圣。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 29:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 29:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 29:1",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "亚利伊勒被围与嘴唇亲近心远离",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-24",
+   "title": "窑匠泥土之喻与聋盲得听见复兴",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

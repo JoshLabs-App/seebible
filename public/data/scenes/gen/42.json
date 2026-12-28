@@ -1,0 +1,301 @@
+{
+  "book": "gen",
+  "chapter": 42,
+  "status": "reviewed",
+  "description": "饥荒之年，雅各打发约瑟的十个哥哥下埃及籴粮，不打发便雅悯同去。他们到了埃及，脸伏于地向约瑟下拜；约瑟认得他们，他们却不认得他，说他们是奸细，把他们下在监里三天，第三日释放，只把西缅在他们眼前捆绑留下，吩咐人把粮装满，各人的银子仍放在口袋里。他们在住宿处开口袋见到银子就发慌，回到迦南告诉雅各；雅各说便雅悯不可下去，流便以两个儿子作保也不肯。",
+  "place": {
+    "id": "gen_hebron",
+    "zh": "迦南地",
+    "ref": "创 42:5"
+  },
+  "time": {
+    "zh": "饥荒之年",
+    "ref": "创 42:5",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-5",
+      "id": "jacob",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.7,
+        0.1
+      ],
+      "action": "见埃及有粮，打发十个儿子下去籴粮，不打发便雅悯",
+      "ref": "创 42:1",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-5",
+      "id": "brothers_a",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        1.3,
+        0.8
+      ],
+      "action": "约瑟的十个哥哥，奉父命下埃及籴粮",
+      "ref": "创 42:3",
+      "label": "十兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-25",
+      "id": "joseph",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.7,
+        -0.4
+      ],
+      "action": "治理埃及的约瑟，认得哥哥们，假作严厉；转身退去哭了又回来",
+      "ref": "创 42:6",
+      "label": "约瑟",
+      "walk": [
+        {
+          "from": 24,
+          "at": [
+            2.6,
+            -0.9
+          ]
+        },
+        {
+          "from": 25,
+          "at": [
+            1.7,
+            -0.4
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-25",
+      "id": "brothers_b",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -1.8,
+        0.9
+      ],
+      "action": "哥哥们脸伏于地下拜；被下在监里三天",
+      "ref": "创 42:6",
+      "label": "十兄",
+      "walk": [
+        {
+          "from": 17,
+          "at": [
+            -2.3,
+            -0.3
+          ]
+        },
+        {
+          "from": 20,
+          "at": [
+            -1.8,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-25",
+      "id": "reuben_egypt",
+      "asset": "person.reuben.adult",
+      "at": [
+        -0.6,
+        1.0
+      ],
+      "action": "对弟兄们说：我岂没有对你们说不要伤害那孩子",
+      "ref": "创 42:22",
+      "label": "流便",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-25",
+      "id": "simeon",
+      "asset": "person.simeon.prime",
+      "at": [
+        0.4,
+        1.0
+      ],
+      "action": "被约瑟在他们眼前捆绑，留在埃及",
+      "ref": "创 42:24",
+      "label": "西缅",
+      "walk": [
+        {
+          "from": 24,
+          "at": [
+            2.1,
+            0.3
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-19",
+      "id": "prison",
+      "asset": "building.prison_egyptian_hd",
+      "at": [
+        -2.8,
+        -1.0
+      ],
+      "action": "约瑟把哥哥们一同下在监里三天",
+      "ref": "创 42:17",
+      "scale": 0.9,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "25-28",
+      "id": "sacks",
+      "asset": "prop.prop_grain_sack_hd",
+      "at": [
+        0.7,
+        -0.9
+      ],
+      "action": "约瑟吩咐把粮食装满他们的器具，各人的银子仍放在口袋里",
+      "ref": "创 42:25",
+      "scale": 0.8,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "26-28",
+      "id": "brothers_road",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -0.8,
+        0.9
+      ],
+      "action": "他们起行回去，住宿处有一人开口袋见银子",
+      "ref": "创 42:27",
+      "label": "十兄",
+      "enterFrom": "brothers_b",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "26-28",
+      "id": "donkeys",
+      "asset": "fauna.donkey",
+      "at": [
+        -2.6,
+        0.3
+      ],
+      "action": "他们把粮食驮在驴上",
+      "ref": "创 42:26",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "29-38",
+      "id": "jacob_home",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.7,
+        0.1
+      ],
+      "action": "听儿子们述说，说便雅悯不可与你们一同下去",
+      "ref": "创 42:36",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "29-38",
+      "id": "brothers_home",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        1.4,
+        0.8
+      ],
+      "action": "回到父亲那里，述说所遭遇的事",
+      "ref": "创 42:29",
+      "label": "十兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "29-38",
+      "id": "reuben_home",
+      "asset": "person.reuben.adult",
+      "at": [
+        0.3,
+        1.0
+      ],
+      "action": "对父亲说：你可以杀我的两个儿子；你将他交在我手里",
+      "ref": "创 42:37",
+      "label": "流便",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "35",
+      "id": "sacks_home",
+      "asset": "prop.prop_grain_sack_hd",
+      "at": [
+        1.9,
+        -0.7
+      ],
+      "action": "倒口袋，各人的银包都在口袋里",
+      "ref": "创 42:35",
+      "scale": 0.8,
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "雅各打发儿子籴粮",
+      "focus": [
+        "jacob",
+        "brothers_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-25",
+      "title": "哥哥们下拜，西缅被捆",
+      "focus": [
+        "joseph",
+        "brothers_b",
+        "reuben_egypt",
+        "simeon",
+        "prison"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "26-28",
+      "title": "路上开口袋见银子",
+      "focus": [
+        "brothers_road",
+        "donkeys",
+        "sacks"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "29-38",
+      "title": "回到迦南",
+      "focus": [
+        "jacob_home",
+        "brothers_home",
+        "reuben_home",
+        "sacks_home"
+      ]
+    }
+  ]
+}

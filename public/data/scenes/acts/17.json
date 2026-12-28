@@ -1,0 +1,181 @@
+{
+  "book": "acts",
+  "chapter": 17,
+  "status": "reviewed",
+  "description": "保罗西拉抵帖撒罗尼迦连三个安息日在会堂辩论基督受害复活，众人信服；不信犹太人聚匪闯耶孙家，官长取耶孙保状后释放。弟兄夜间送保罗西拉往庇哩亚，当地人天天查考圣经多有信主；帖撒罗尼迦犹太人赶来搅扰，弟兄遂送保罗赴雅典留西拉提摩太。保罗在雅典见满城偶像心里着急，在会堂与市上辩论耶稣和复活；以彼古罗和斯多亚两门学士遂带他到亚略巴古详问新道。保罗借「未识之神」坛宣讲创造宇宙的主必借复活者按公义审判天下；众人或讥诮或再听，亚略巴古官丢尼修与大马哩等信从。",
+  "place": {
+    "id": "ap_athens",
+    "zh": "帖撒罗尼迦 · 庇哩亚与雅典亚略巴古",
+    "ref": "徒 17:1,10,22"
+  },
+  "time": {
+    "zh": "夜间往庇哩亚至白昼亚略巴古",
+    "ref": "徒 17:10",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "synagogue",
+      "asset": "building.synagogue",
+      "anchor": "center",
+      "at": [
+        -1.9,
+        -2.1
+      ],
+      "action": "帖撒罗尼迦、庇哩亚与雅典的犹太人会堂",
+      "ref": "徒 17:1",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "unknown_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -2
+      ],
+      "action": "雅典所遇见写着「未识之神」的石坛",
+      "ref": "徒 17:23",
+      "verses": "22-34",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1,
+        -0.2
+      ],
+      "action": "在帖撒罗尼迦与庇哩亚辩道，后站在雅典亚略巴古当中宣讲创造主与复活之道",
+      "ref": "徒 17:1",
+      "verses": "1-34",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 22,
+          "at": [
+            0.6,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        -1.9,
+        -0.3
+      ],
+      "action": "西拉同保罗在帖撒罗尼迦与庇哩亚传道",
+      "ref": "徒 17:1",
+      "verses": "1-15",
+      "registered": true,
+      "label": "西拉"
+    },
+    {
+      "id": "jason",
+      "asset": "person.jason.adult",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.3
+      ],
+      "action": "耶孙接待保罗西拉并具保释放",
+      "ref": "徒 17:5",
+      "verses": "5-9",
+      "registered": true,
+      "label": "耶孙"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.4
+      ],
+      "action": "提摩太暂留庇哩亚候命赶往雅典",
+      "ref": "徒 17:14",
+      "verses": "14-15",
+      "registered": true,
+      "label": "提摩太"
+    },
+    {
+      "id": "dionysius",
+      "asset": "person.dionysius.official",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.1
+      ],
+      "action": "亚略巴古的官丢尼修贴近保罗信主",
+      "ref": "徒 17:34",
+      "verses": "34",
+      "registered": true,
+      "label": "丢尼修"
+    },
+    {
+      "id": "damaris",
+      "asset": "person.damaris.adult",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.2
+      ],
+      "action": "妇人大马哩同听道信主",
+      "ref": "徒 17:34",
+      "verses": "34",
+      "registered": true,
+      "label": "大马哩"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "帖撒罗尼迦会堂辩论与闯耶孙家",
+      "focus": [
+        "synagogue",
+        "paul",
+        "silas",
+        "jason"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-15",
+      "title": "庇哩亚天天查考圣经与转赴雅典",
+      "focus": [
+        "synagogue",
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "16-21",
+      "title": "雅典市上辩论受邀往亚略巴古",
+      "focus": [
+        "synagogue",
+        "paul"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "22-34",
+      "title": "亚略巴古讲论未识之神与复活",
+      "focus": [
+        "unknown_altar",
+        "paul",
+        "dionysius",
+        "damaris"
+      ]
+    }
+  ]
+}

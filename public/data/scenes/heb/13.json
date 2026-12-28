@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 13,
+  "status": "reviewed",
+  "description": "劝勉常存弟兄相爱、接待客旅、记念被捆者、尊重婚姻、不贪财；记念引导者并效法耶稣出营外忍受凌辱，常献颂赞与捐输祭。请为自己良心无亏代祷望早日回去，愿赐平安的神借永约之血成全众圣徒；告知兄弟提摩太已释放，并代从义大利来的人问安。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 13:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "来 13:22",
+      "verses": "1-25",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "相爱款客顺服出营外就主",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "18-25",
+      "title": "求代祷祝福并提摩太与问安",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

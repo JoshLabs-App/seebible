@@ -1,0 +1,46 @@
+{
+  "book": "eccl",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "传道者以智慧箴言对比名誉与膏油、遭丧之家与宴乐之家，坦言神造人原是正直，人却寻出许多巧计。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "传 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "传 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "preacher",
+      "asset": "person.solomon_elder_ecclesiastes",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧言语",
+      "ref": "传 7:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "传道者"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-29",
+      "title": "往遭丧家思结局与神造正直",
+      "focus": [
+        "preacher"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

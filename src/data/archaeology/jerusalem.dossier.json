@@ -1,0 +1,581 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "jerusalem",
+  "tier": "S",
+  "nameZh": "耶路撒冷",
+  "nameEn": "Jerusalem",
+  "decisionRef": "D-360",
+  "anchor": {
+    "lat": 31.778000,
+    "lon": 35.235400,
+    "elevationM": 755,
+    "climateZone": "犹大山地地中海半干旱石灰岩梯田带（750–820m，东邻犹大旷野雨影区）"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/jerusalem/manifest.json",
+  "museumProfile": {
+    "summaryZh": "耶路撒冷筑于东临汲沦干谷、西及南绕欣嫩子谷、中隔泰罗平谷的狭长石灰岩山脊之上，海拔约 755 米。全城历史重心自东南大卫城山脊逐步向北延展至摩利亚圣殿山，并于希西家与大希律时代向西山及北岭大幅扩建。",
+    "historicalArcSummary": "历经四座鲜明分期：列祖至出埃及前的「撒冷山寨」→ 所罗门至希西家的「第一圣殿王国山城」→ 波斯归回期的「所罗巴伯简朴殿与尼希米城垣」→ 大希律至公元 70 年的「三道城墙希律圣殿巨台」。",
+    "eraOverviews": {
+      "salem_site": {
+        "titleZh": "撒冷城与摩利亚山（列祖至出埃及前）",
+        "periodLabel": "约前 2000–1000 年（中/晚青铜至耶布斯时期）",
+        "summaryZh": "城邑仅限于东南山脊近基训泉一带的耶布斯/撒冷设防山寨，摩利亚山顶尚无圣殿建筑，为麦基洗德王与亚伯拉罕献以撒之地理关联区。",
+        "keyScriptures": ["创 14:18", "创 22:2", "书 15:8", "士 19:10–12"],
+        "certainty": "主流拟定"
+      },
+      "first_temple": {
+        "titleZh": "大卫城与所罗门第一圣殿（王国时期）",
+        "periodLabel": "约前 1000–586 年（铁器时代 II）",
+        "summaryZh": "大卫定都东南脊大卫城；所罗门向北扩展至摩利亚山 500×500 肘台基建第一圣殿，内院置固定大铜坛（20×20 肘）与十二铜牛铜海，民居为平顶四室石柱屋；希西家末年扩墙纳入西山并开凿水道引基训泉入西罗亚池。",
+        "keyScriptures": ["撒下 5:9", "王上 6:2–38", "王上 7:15–26", "代下 4:1", "王下 20:20"],
+        "certainty": "考古确凿"
+      },
+      "return_second_temple": {
+        "titleZh": "波斯归回期（所罗巴伯殿与尼希米修墙）",
+        "periodLabel": "前 538–前 4 世纪（波斯时期）",
+        "summaryZh": "公元前 586 年第一圣殿、铜柱、铜海被毁，约柜不再出现。归回余民首先在原址筑未动铁器石坛，后建成规模简朴之第二圣殿（拉 3:12）；尼希米领众按逆时针十门序列重修城墙。这时还没有希腊化柱廊、安东尼亚堡和罗马军团。",
+        "keyScriptures": ["王下 25:13", "拉 3:2–3", "拉 3:12", "尼 3:1–32"],
+        "certainty": "主流拟定"
+      },
+      "second_temple_herod": {
+        "titleZh": "希律扩建第二圣殿与新约圣城（福音至使徒前期）",
+        "periodLabel": "前 19 年–公元 70 年（早期罗马犹大行省）",
+        "summaryZh": "大希律填谷筑起约 488×280 米巨型琢边石砌平台，环以南面皇家柱廊与东面所罗门廊，西北角建四塔安东尼亚堡驻守罗马兵丁。主殿金门洁白巍峨，祭司内院立 32×32 肘未动铁器白石祭坛及南向斜坡；城南端为大石阶西罗亚池，北郊羊门旁有毕士大双池，第二道北墙外西北坡为各各他。",
+        "keyScriptures": ["太 21:12", "约 2:20", "约 5:2", "约 9:7", "约 10:23", "约 19:20", "徒 21:31–37", "来 13:12"],
+        "certainty": "考古确凿"
+      }
+    },
+    "cards": [
+      {
+        "id": "solomon_temple_complex",
+        "nameZh": "所罗门第一圣殿与雅斤波阿斯铜柱",
+        "nameEn": "Solomon's First Temple & Twin Bronze Pillars",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "בֵּית יְהוָה / יָכִין וּבֹעַז",
+          "transliteration": "Beit YHWH / Yakhin & Boaz",
+          "meaningZh": "耶和华的殿；立于东廊前的「他必建立（雅斤）」与「在他里面有力量（波阿斯）」"
+        },
+        "category": "temple",
+        "eraPhases": ["first_temple"],
+        "dimensions": {
+          "cubitStandard": "古希伯来皇家肘（约 52.5 cm）或常用肘（约 45 cm）",
+          "lengthCubits": 60,
+          "widthCubits": 20,
+          "heightCubits": 30,
+          "approxMeters": "主殿约 27–31.5 m × 9–10.5 m × 13.5–15.7 m；前廊深 10 肘；两铜柱含柱顶高 23 肘",
+          "note": "坐西朝东，外周贴建下/中/上 5/6/7 肘三层旁屋，置于 500×500 肘原始方台之内"
+        },
+        "scriptureRefs": ["王上 6:2–10", "王上 7:15–22", "结 8:16", "王上 8:1–6"],
+        "ancientTextRefs": ["约瑟夫斯《犹太古史》8.3"],
+        "archaeologySummary": "依据圣经详尽尺寸及 Leen Ritmeyer 对圣殿山原始 500×500 皇家肘方形圣域的岩面与东墙北段岩阶复原，第一圣殿规模精致紧凑、三面绕旁屋、东向迎日出。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.778000,
+          "lon": 35.235400
+        },
+        "sourceIds": ["src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "solomon_bronze_altar_and_sea",
+        "nameZh": "第一圣殿固定大铜坛与十二铜牛铜海",
+        "nameEn": "Solomon's Bronze Altar & Molten Sea",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "מִזְבַּח הַנְּחֹשֶׁת / יָם מוּצָק",
+          "transliteration": "Mizbeach haNechoshet / Yam Mutzak",
+          "meaningZh": "固定青铜祭坛与铸造的铜海"
+        },
+        "category": "sacred_vessel",
+        "eraPhases": ["first_temple"],
+        "dimensions": {
+          "cubitStandard": "古希伯来肘",
+          "lengthCubits": 20,
+          "widthCubits": 20,
+          "heightCubits": 10,
+          "approxMeters": "铜坛约 9–10.5 m 见方、高 4.5–5.2 m（无扛杠）；铜海直径 10 肘（约 4.5–5.2 m）、深 5 肘",
+          "note": "不同于出埃及记 27 章 5×5×3 肘、带皂荚木扛杠的旷野会幕便携坛"
+        },
+        "scriptureRefs": ["代下 4:1", "王上 7:23–26", "王下 25:13"],
+        "ancientTextRefs": ["约瑟夫斯《犹太古史》8.3.5"],
+        "archaeologySummary": "所罗门所造固定铜坛与十二铜牛驮负的大铜海立于殿东前院及东南隅；公元前 586 年巴比伦破城时被打碎掳走，故第二圣殿不再出现。",
+        "certainty": "主流拟定",
+        "sourceIds": ["src_jerusalem_primary_texts"]
+      },
+      {
+        "id": "zerubbabel_return_temple",
+        "nameZh": "所罗巴伯波斯归回期简朴第二圣殿",
+        "nameEn": "Zerubbabel's Post-Exilic Second Temple",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "בֵּית הַמִּקְדָּשׁ הַשֵּׁנִי",
+          "transliteration": "Beit haMikdash haSheni",
+          "meaningZh": "第二圣所（波斯居鲁士诏书准建之简朴殿宇）"
+        },
+        "category": "temple",
+        "eraPhases": ["return_second_temple"],
+        "dimensions": {
+          "approxMeters": "仍立于约 500×500 肘原始方台，古拉 6:3 记殿高宽达 60 肘（含基台或预备规格），装饰远逊所罗门金殿",
+          "note": "希律的大理石巨殿、皇家柱廊与安东尼亚堡要晚约 500 年，这时还没有"
+        },
+        "scriptureRefs": ["拉 3:8–13", "拉 6:3–15", "该 2:3"],
+        "ancientTextRefs": ["约瑟夫斯《犹太古史》11.4"],
+        "archaeologySummary": "Ritmeyer 指出波斯归回期仍沿用前 6 世纪前的 500 肘圣殿山方台，尚无哈斯蒙尼南扩及希律填谷巨台；老一辈曾见前殿而哭（拉 3:12），可见它远不如前殿。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.778000,
+          "lon": 35.235400
+        },
+        "sourceIds": ["src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "second_temple_unhewn_stone_altar",
+        "nameZh": "第二圣殿未动铁器白石燔祭坛（附南向斜坡）",
+        "nameEn": "Second Temple Unhewn Stone Altar & Keves Ramp",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "מִזְבֵּחַ אֲבָנִים שְׁלֵמוֹת / כֶּבֶשׁ",
+          "transliteration": "Mizbeach Avanim Shelemot / Keves",
+          "meaningZh": "未动铁器整石筑成之祭坛与南向渐升斜坡"
+        },
+        "category": "sacred_vessel",
+        "eraPhases": ["return_second_temple", "second_temple_herod"],
+        "dimensions": {
+          "cubitStandard": "圣殿常用肘（约 45–52 cm）",
+          "lengthCubits": 32,
+          "widthCubits": 32,
+          "approxMeters": "基座约 14.4–16.8 m 见方、逐层收分；南侧斜坡（Keves）长 32 肘、宽 16 肘",
+          "note": "立于祭司内院（圣殿正东门前），不在外邦人院；没有铜壳，也没有扛杠"
+        },
+        "scriptureRefs": ["申 27:5", "出 20:25", "拉 3:2–3"],
+        "ancientTextRefs": ["《米示拿·尺寸篇》（Mishnah Middot）3:1, 3:3, 3:4", "约瑟夫斯《犹太战记》5.5.6"],
+        "archaeologySummary": "《米示拿·尺寸篇》3:1–4 明载第二圣殿外祭坛与南侧斜坡皆采自伯基琳谷未受铁器击打的天然原石砌成，外覆灰泥。这是它与第一圣殿铜坛、会幕扛杠坛的不同之处。",
+        "certainty": "考古确凿",
+        "sourceIds": ["src_jerusalem_primary_texts"]
+      },
+      {
+        "id": "herod_temple_platform_and_stoa",
+        "nameZh": "大希律圣殿山巨台、皇家柱廊与所罗门廊",
+        "nameEn": "Herodian Temple Mount Esplanade, Royal Stoa & Solomon's Portico",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "τὸ ἱερὸν / στοὰ Σολομῶντος",
+          "transliteration": "to Hieron / Stoa Solomontos",
+          "meaningZh": "圣殿大院落与东侧所罗门柱廊"
+        },
+        "category": "temple",
+        "eraPhases": ["second_temple_herod"],
+        "dimensions": {
+          "approxMeters": "巨台西墙约 488 m、南墙约 280 m、东墙约 470 m、北墙约 315 m；主殿立面 100×100 肘（约 45 m）",
+          "note": "平台四围有柱廊，西北角连着安东尼亚堡"
+        },
+        "scriptureRefs": ["约 2:20", "太 21:12", "约 10:23", "徒 3:11"],
+        "ancientTextRefs": ["约瑟夫斯《犹太古史》15.11", "约瑟夫斯《犹太战记》5.5.1–5"],
+        "archaeologySummary": "圣殿山现存凸面琢边巨石挡土墙、罗宾逊拱门拱座与南阶胡尔达门遗址均考古确凿；南端三列柱皇家柱廊、东端所罗门廊及内外院 Soreg 石隔墙构成新约时期主舞台。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.778000,
+          "lon": 35.235400
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "antonia_fortress",
+        "nameZh": "安东尼亚堡（罗马营楼）",
+        "nameEn": "Antonia Fortress",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "παρεμβολή (Φρούριον Ἀντωνία)",
+          "transliteration": "Parembole / Antonia",
+          "meaningZh": "营楼（《使徒行传》中罗马千夫长驻军俯瞰圣殿院之堡垒）"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["second_temple_herod"],
+        "scriptureRefs": ["徒 21:31–37", "徒 22:24", "徒 23:10"],
+        "ancientTextRefs": ["约瑟夫斯《犹太战记》5.5.8"],
+        "archaeologySummary": "公元前 35 年前后由大希律建于圣殿山西北角高岩之上，设四角角楼，直接设台阶下通外邦人院以便罗马驻军弹压动乱；第一圣殿和波斯归回时期还没有这座堡垒。",
+        "certainty": "考古确凿",
+        "sourceIds": ["src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "city_of_david_ridge",
+        "nameZh": "大卫城与俄斐勒山脊",
+        "nameEn": "City of David & Ophel Ridge",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "עִיר דָּוִד / הָעֹפֶל",
+          "transliteration": "Ir David / haOphel",
+          "meaningZh": "大卫城与衔接圣殿山的俄斐勒高坡"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["salem_site", "first_temple", "return_second_temple", "second_temple_herod"],
+        "scriptureRefs": ["撒下 5:7–9", "代上 11:5–8", "尼 3:26–27"],
+        "ancientTextRefs": ["约瑟夫斯《犹太战记》5.4.1（下城东脊）"],
+        "archaeologySummary": "位于圣殿山正南偏东的狭长山脊（东西宽约 100–150 m），东临汲沦谷、西临泰罗平谷，不在城的西南。此处出土阶梯石构、皇家印章与铁器时代四室屋聚落。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.773000,
+          "lon": 35.235000
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "gihon_spring_and_hezekiah_tunnel",
+        "nameZh": "基训泉与希西家地下水道",
+        "nameEn": "Gihon Spring & Siloam Tunnel",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "גִּיחוֹן",
+          "transliteration": "Gichon",
+          "meaningZh": "涌出之泉（大卫城东坡汲沦谷底的天然常年泉眼）"
+        },
+        "category": "water",
+        "eraPhases": ["salem_site", "first_temple", "return_second_temple", "second_temple_herod"],
+        "dimensions": {
+          "approxMeters": "希西家水道全长约 533 m，自东坡基训泉穿岩引水至城南西罗亚池"
+        },
+        "scriptureRefs": ["王上 1:33", "代下 32:30", "王下 20:20"],
+        "ancientTextRefs": ["西罗亚古希伯来文碑铭（约前 701 年）"],
+        "archaeologySummary": "古代耶路撒冷唯一常年淡水泉源，直接决定了早先撒冷与大卫城定址于东南脊而非西山；尼希米水门即位于其上方东坡。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.772919,
+          "lon": 35.236383,
+          "palestine1928Grid": "172476/131131"
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "pool_of_siloam",
+        "nameZh": "西罗亚池（全城最南端谷底）",
+        "nameEn": "Pool of Siloam",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Σιλωάμ (שִׁלֹחַ)",
+          "transliteration": "Siloam / Shiloach",
+          "meaningZh": "奉差遣 / 引水渠口（位于大卫城最南端谷底的蓄水大池）"
+        },
+        "category": "water",
+        "eraPhases": ["first_temple", "return_second_temple", "second_temple_herod"],
+        "scriptureRefs": ["赛 8:6", "尼 3:15", "约 9:7"],
+        "ancientTextRefs": ["约瑟夫斯《犹太战记》5.4.1（下城最南端标界）"],
+        "archaeologySummary": "2004 年发掘确认的第二圣殿期宽阔阶梯石池位于大卫城最南端谷底（近泉门）；为朝圣者上圣殿前的洁净池及耶稣医治生来瞎眼者之地。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.770556,
+          "lon": 35.235000,
+          "palestine1928Grid": "172345/130869"
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "pool_of_bethesda",
+        "nameZh": "毕士大双池（羊门旁）",
+        "nameEn": "Pool of Bethesda",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Βηθεσδά (בֵּית חֶסְדָּא)",
+          "transliteration": "Bethesda",
+          "meaningZh": "怜悯之家（紧邻圣殿山北侧羊门的双蓄水池，绕以五廊子）"
+        },
+        "category": "water",
+        "eraPhases": ["second_temple_herod"],
+        "scriptureRefs": ["约 5:2"],
+        "ancientTextRefs": ["铜卷轴（3Q15）与圣安娜教堂北侧双池考古遗迹"],
+        "archaeologySummary": "考古发掘证实为南北串联的双池蓄水系统（四周四廊加中间一隔堤廊共五廊），位于圣殿山正北羊门外侧、贝泽大沟壑之中。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.781389,
+          "lon": 35.235833,
+          "palestine1928Grid": "172423/132071"
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "golgotha_outside_wall",
+        "nameZh": "各各他（第二道北墙外西北坡）",
+        "nameEn": "Golgotha / Calvary (Outside the Second Wall)",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Γολγοθᾶ (גֻּלְגֹּלֶת)",
+          "transliteration": "Golgotha",
+          "meaningZh": "髑髅地（公元 30 年时位于第二道北墙外侧的废弃采石岩丘）"
+        },
+        "category": "site_outside",
+        "eraPhases": ["second_temple_herod"],
+        "scriptureRefs": ["约 19:17–20", "来 13:12"],
+        "ancientTextRefs": ["Avi-Yonah 公元 66 年模型（第二道墙外西北，后于公元 41–44 年才被亚基帕三墙圈入）"],
+        "archaeologySummary": "无论按传统圣墓教堂遗址还是经文神学明文（「在城门外受苦」），公元 30 年的各各他都在耶路撒冷当时的城墙之外。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.778444,
+          "lon": 35.229750,
+          "palestine1928Grid": "171847/131744"
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "kidron_wadi_and_olives",
+        "nameZh": "汲沦季节性干谷与橄榄山",
+        "nameEn": "Wadi Kidron & Mount of Olives",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "נַחַל קִדְרוֹן / הַר הַזֵּיתִים",
+          "transliteration": "Nachal Qidron / Har haZeitim",
+          "meaningZh": "汲沦干溪谷（季节性山洪谷）与油橄榄林山"
+        },
+        "category": "water",
+        "eraPhases": ["salem_site", "first_temple", "return_second_temple", "second_temple_herod"],
+        "scriptureRefs": ["撒下 15:23,30", "约 18:1", "太 21:1", "路 22:39"],
+        "ancientTextRefs": ["约瑟夫斯《犹太战记》5.2.3"],
+        "archaeologySummary": "汲沦谷在一年绝大部分时节为干涸砾石溪谷（Wadi），不是终年有水的河；其东坡对面即为遍植油橄榄树的橄榄山，隔谷仰望圣殿东门。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.780278,
+          "lon": 35.240000,
+          "palestine1928Grid": "172818/131948"
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "iron_age_four_room_house",
+        "nameZh": "铁器时代犹大山地四室石柱屋",
+        "nameEn": "Iron Age Four-Room Courtyard House",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "בֵּית אַרְבַּעַת הַמֶּרְחָבִים",
+          "transliteration": "Beit Arbaat haMerchavim",
+          "meaningZh": "铁器时代以色列典型三纵一横石柱隔间平顶民居"
+        },
+        "category": "palace_quarter",
+        "eraPhases": ["first_temple", "return_second_temple"],
+        "scriptureRefs": ["代上 11:8", "尼 3:16"],
+        "ancientTextRefs": ["大卫城阿希埃尔（House of Ahiel）考古发掘报告"],
+        "archaeologySummary": "第一圣殿期城内斜坡民居以无拱顶、平顶泥木屋面、内部石柱分隔的「四室屋」为主，而非希腊化—罗马式宏阔拱廊大合院。",
+        "certainty": "考古确凿",
+        "sourceIds": ["src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "second_temple_walls_and_gates",
+        "nameZh": "第二圣殿时期城墙与城门",
+        "nameEn": "Second Temple Period City Walls and Gates",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "שַׁעַר הַצֹּאן / שַׁעַר הָעַיִן",
+          "transliteration": "Sha'ar haTzon / Sha'ar haAyin",
+          "meaningZh": "羊门 / 泉门（西罗亚门），尼希米记所载城门名"
+        },
+        "category": "wall_gate",
+        "eraPhases": [
+          "second_temple_herod"
+        ],
+        "dimensions": {
+          "cubitStandard": "皇家肘约 52.5 cm",
+          "approxMeters": "墙身高约 20 肘（约 10.5 m）、墙厚约 10 肘（约 5.25 m）、垛口 2 肘；方塔 20 肘见方；第一、第二城墙共 74 座塔",
+          "note": "约瑟夫只给了第三城墙的尺寸，第一、第二城墙按同一规格；圣殿山四面是平墙，没有方塔与垛口"
+        },
+        "scriptureRefs": [
+          "尼 3:1",
+          "尼 3:15",
+          "约 5:2",
+          "约 9:7",
+          "约 19:17–20",
+          "来 13:12"
+        ],
+        "ancientTextRefs": [
+          "约瑟夫斯《犹太战记》5.136–175",
+          "约瑟夫斯《犹太战记》5.145–146",
+          "《密西拿·米多》1:3"
+        ],
+        "archaeologySummary": "耶稣时代的耶路撒冷有第一、第二两道城墙（第三城墙约公元 41–44 年才动工）。城墙墙厚 10 肘、高 20 肘，塔 20 肘见方；城门两侧各立一座方塔。地图上的羊门（约 5:2）、西罗亚门（约 9:7，泉门）、艮那门、书珊门、户勒大门与艾赛尼门等，有的有发掘，有的只有文献位置，确定度逐门不同。耶稣在城门外受难（来 13:12），各各他落在第二城墙之外。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.7762,
+          "lon": 35.2292
+        },
+        "sourceIds": [
+          "src_jerusalem_primary_texts",
+          "src_jerusalem_arch_benchmarks",
+          "src_jerusalem_walls_gates"
+        ]
+      }
+    ]
+  },
+  "engineeringLocks": {
+    "singleMeterScale": true,
+    "eras": {
+      "salem_site": {
+        "wallShape": "ridge_narrow",
+        "forbidRectWall": true,
+        "requiredGates": [
+          { "id": "salem_east_water_access", "nameZh": "基训泉汲水坡口", "direction": "E", "scriptureRef": "撒下 5:8" }
+        ],
+        "requiredLandmarks": [
+          { "id": "salem_citadel", "nameZh": "东南山脊撒冷山寨", "relToWall": "inside", "quadrant": "SE", "certainty": "主流拟定", "sourceIds": ["src_jerusalem_arch_benchmarks"] },
+          { "id": "gihon_spring", "nameZh": "基训泉", "relToWall": "outside", "quadrant": "SE", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_openbible_geo"] }
+        ],
+        "requiredCrowds": ["ot_man_1_8dir", "shepherd_8dir"],
+        "forbiddenTags": ["solomon_temple", "herod_temple", "antonia_fort", "herod_colonnade", "roman_soldier", "israel_warrior", "arch_arcade", "banners"],
+        "allowedTempleModel": null,
+        "altarForm": "none"
+      },
+      "first_temple": {
+        "wallShape": "expanded_west_hill",
+        "forbidRectWall": true,
+        "requiredGates": [
+          { "id": "gate_east_temple", "nameZh": "东向门（对汲沦谷）", "direction": "E", "scriptureRef": "尼 3:29" },
+          { "id": "gate_south_fountain", "nameZh": "南向泉门/水池门", "direction": "SE", "scriptureRef": "尼 3:15" },
+          { "id": "gate_west_valley", "nameZh": "西向谷门", "direction": "W", "scriptureRef": "代下 26:9; 尼 3:13" },
+          { "id": "gate_north_fish", "nameZh": "北向城门", "direction": "N", "scriptureRef": "番 1:10; 尼 3:3" }
+        ],
+        "requiredLandmarks": [
+          { "id": "solomon_temple", "nameZh": "所罗门第一圣殿", "relToWall": "inside", "quadrant": "N", "certainty": "主流拟定", "sourceIds": ["src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"] },
+          { "id": "city_of_david", "nameZh": "大卫城与俄斐勒", "relToWall": "inside", "quadrant": "SE", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"] },
+          { "id": "pool_of_siloam", "nameZh": "西罗亚池（最南端）", "relToWall": "inside", "quadrant": "S", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"] }
+        ],
+        "requiredCrowds": ["israel_warrior_8dir", "temple_priest_8dir", "ot_man_1_8dir", "ot_woman_1_8dir"],
+        "forbiddenTags": ["herod_temple", "antonia_fort", "herod_colonnade", "roman_soldier", "tabernacle_poles", "arch_arcade", "banners"],
+        "allowedTempleModel": "/models/solomon-temple.glb",
+        "altarForm": "fixed_bronze_20x20"
+      },
+      "return_second_temple": {
+        "wallShape": "nehemiah_ridge",
+        "forbidRectWall": true,
+        "requiredGates": [
+          { "id": "gate_sheep_ne", "nameZh": "羊门（东北）", "direction": "NE", "scriptureRef": "尼 3:1" },
+          { "id": "gate_valley_w", "nameZh": "谷门（西）", "direction": "W", "scriptureRef": "尼 3:13" },
+          { "id": "gate_fountain_se", "nameZh": "泉门（东南）", "direction": "SE", "scriptureRef": "尼 3:15" },
+          { "id": "gate_east_e", "nameZh": "东门（东）", "direction": "E", "scriptureRef": "尼 3:29" }
+        ],
+        "requiredLandmarks": [
+          { "id": "zerubbabel_temple", "nameZh": "所罗巴伯简朴第二圣殿", "relToWall": "inside", "quadrant": "N", "certainty": "主流拟定", "sourceIds": ["src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"] },
+          { "id": "stone_altar_32x32", "nameZh": "未动铁器白石祭坛", "relToWall": "inside", "quadrant": "N", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_primary_texts"] },
+          { "id": "pool_of_siloam", "nameZh": "西罗亚池", "relToWall": "inside", "quadrant": "S", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_openbible_geo"] }
+        ],
+        "requiredCrowds": ["temple_priest_8dir", "ot_man_1_8dir", "ot_woman_1_8dir"],
+        "forbiddenTags": ["solomon_temple", "ark_covenant", "bronze_sea", "herod_temple", "antonia_fort", "herod_colonnade", "roman_soldier", "israel_warrior", "tabernacle_poles", "banners"],
+        "allowedTempleModel": "/models/zerubbabel-temple.glb",
+        "altarForm": "unhewn_stone_ramp_32x32"
+      },
+      "second_temple_herod": {
+        "wallShape": "herodian_three_walls",
+        "forbidRectWall": true,
+        "requiredGates": [
+          { "id": "gate_north_second_wall", "nameZh": "北城门（往东北/羊门与北郊）", "direction": "N", "scriptureRef": "约 5:2; 约瑟夫斯《战记》5.4.2" },
+          { "id": "gate_west_gennath", "nameZh": "西门（近希律宫与约帕路）", "direction": "W", "scriptureRef": "约瑟夫斯《战记》5.4.2" },
+          { "id": "gate_south_essenes_siloam", "nameZh": "南向门（临西罗亚池）", "direction": "S", "scriptureRef": "约 9:7; 约瑟夫斯《战记》5.4.2" },
+          { "id": "gate_east_golden", "nameZh": "东向城门（对橄榄山）", "direction": "E", "scriptureRef": "太 21:1; 徒 3:2" }
+        ],
+        "requiredLandmarks": [
+          { "id": "herod_temple", "nameZh": "希律第二圣殿与巨台", "relToWall": "inside", "quadrant": "NE", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_arch_benchmarks", "src_jerusalem_primary_texts"] },
+          { "id": "antonia_fortress", "nameZh": "安东尼亚堡（圣殿西北角）", "relToWall": "inside", "quadrant": "N", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"] },
+          { "id": "pool_of_siloam", "nameZh": "西罗亚池（全城最南端）", "relToWall": "inside", "quadrant": "S", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"] },
+          { "id": "pool_of_bethesda", "nameZh": "毕士大双池（羊门北侧）", "relToWall": "outside", "quadrant": "NE", "certainty": "考古确凿", "sourceIds": ["src_jerusalem_openbible_geo"] },
+          { "id": "golgotha", "nameZh": "各各他（第二道北墙外西北坡）", "relToWall": "outside", "quadrant": "NW", "certainty": "主流拟定", "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"] }
+        ],
+        "requiredCrowds": ["roman_soldier_8dir", "temple_priest_8dir", "pharisee_scribe_8dir", "nt_woman_1_8dir"],
+        "forbiddenTags": ["solomon_temple", "ark_covenant", "bronze_sea", "israel_warrior", "tabernacle_poles", "banners"],
+        "allowedTempleModel": "/models/herod-temple.glb",
+        "altarForm": "unhewn_stone_ramp_32x32"
+      }
+    },
+    "valleys": [
+      {
+        "id": "kidron_valley",
+        "nameZh": "汲沦干谷（Wadi Kidron）",
+        "flowMode": "seasonal_wadi",
+        "note": "圣殿山与大卫城东侧的季节性干涸砾石溪谷，禁止绘作终年碧水宽河与芦苇滩",
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "gihon_spring",
+        "nameZh": "基训泉（常年地下涌泉）",
+        "flowMode": "perennial_spring",
+        "note": "大卫城东坡下侧唯一常年涌水泉源",
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"]
+      }
+    ],
+    "topologyConstraints": [
+      {
+        "id": "north_south_spine_order",
+        "description": "南北山脊纵向排序必须严格符合：圣殿山（北）→ 大卫城/俄斐勒（正南偏东）→ 西罗亚池（最南谷底）",
+        "ruleType": "north_south_order",
+        "params": {
+          "orderNorthToSouth": ["temple_mount", "city_of_david", "pool_of_siloam"],
+          "davidEastOfCenter": true
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "golgotha_must_be_outside_wall",
+        "description": "各各他在 second_temple_herod 期必须位于城市外城墙多边形之外西北象限，绝对禁止被放大的主城包进城内",
+        "ruleType": "outside_wall",
+        "params": {
+          "targetId": "calvary",
+          "quadrant": "NW"
+        },
+        "sourceIds": ["src_jerusalem_openbible_geo", "src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"]
+      },
+      {
+        "id": "altar_in_inner_court_east_of_sanctuary",
+        "description": "燔祭坛必须位于圣殿东门前祭司内院，严禁摆出圣殿围墙外或混入外邦人院",
+        "ruleType": "east_of",
+        "params": {
+          "altarMustBeInsideTempleCourt": true,
+          "sanctuaryFacingDeg": 90
+        },
+        "sourceIds": ["src_jerusalem_primary_texts"]
+      },
+      {
+        "id": "no_duplicate_embedded_glb_parts",
+        "description": "禁止在蓝图外层重复挂载 GLB 内部已包含的台座、柱廊、安东尼亚堡、铜海与祭坛",
+        "ruleType": "no_duplicate_embedded",
+        "params": {
+          "strictSingleSourcePerPart": true
+        },
+        "sourceIds": ["src_jerusalem_primary_texts", "src_jerusalem_arch_benchmarks"]
+      }
+    ],
+    "glbEmbeddedManifest": [
+      {
+        "modelUrl": "/models/solomon-temple.glb",
+        "embeddedParts": ["temple_plinth_stairs", "temple_limestone_mass", "temple_cedar_roof", "temple_gold_doors", "temple_jachin_boaz_bronze"],
+        "forbidExternalIds": ["bronze_altar_tabernacle_copy", "duplicate_bronze_sea"],
+        "note": "现行 solomon_temple.py 在第 216-217 行内嵌了铜海与祭坛示意体块，必须剥离成单一权威源或严格禁止双挂"
+      },
+      {
+        "modelUrl": "/models/herod-temple.glb",
+        "embeddedParts": ["herod_platform_walls", "herod_outer_porticoes", "herod_stoa_roofs", "herod_inner_sanctuary", "herod_gold_facade"],
+        "forbidExternalIds": ["antonia_keep", "antonia_upper_pavilion", "antonia_turret_nw", "antonia_turret_ne", "antonia_turret_sw", "antonia_turret_se", "herod-royal-stoa-colonnade"],
+        "note": "现行 herod_temple.py 已内建圣殿山台座、西北安东尼亚堡、南皇家柱廊与东所罗门廊，严禁外层蓝图重复叠挂"
+      }
+    ],
+    "globalForbiddenTags": ["banners", "tabernacle_poles", "palm", "perennial_kidron_river"],
+    "allowedAbstractions": [
+      {
+        "id": "micro_sandtable_uniform_scale",
+        "scope": "全城沙盘比例尺允许按统一 meterScale 适度放大以保障手机端触控清晰",
+        "reason": "真实 1:1 城池在 12 级缩放视距下像素过小无法看清圣殿与山脊结构",
+        "hardBoundary": "严禁单独放大某建筑破坏全城统一比例；且城外邻近锚点（各各他、橄榄山）必须随缩放后的城墙边界保持真实墙外相对拓扑"
+      },
+      {
+        "id": "polygonal_ridge_wall_fit",
+        "scope": "外城墙允许采用 8–14 段折线多边形拟合山脊与河谷自然轮廓，而非逐块还原每一处不规则齿角",
+        "reason": "兼顾 WebGL 合批 1 DrawCall 性能与清晰识别度",
+        "hardBoundary": "严禁退化成规则正南正北长方形方城；必须真实体现各时代（撒冷狭脊 / 第一殿扩西山 / 归回收缩 / 希律三墙）面积与轮廓演化，且四向历史城门必须真实留空"
+      },
+      {
+        "id": "vernacular_house_clustering",
+        "scope": "城内非核心民居与城郊农庄允许用标准化合批模块（第一殿四室屋 / 第二殿石屋）集群代偿",
+        "reason": "避免数千栋独立建筑拖垮移动端帧率",
+        "hardBoundary": "第一圣殿严禁出现希罗式大拱廊合院；内城陡坡石阶巷严禁塞入大轮货车；城郊密度受犹大山地半干旱承载力限制，不搞满屏浓绿"
+      },
+      {
+        "id": "uncertain_site_honest_label",
+        "scope": "学界未定精确墙线（如尼希米西山边界或各各他传统点 vs 花园冢说）采用低调留白或「两说并陈」标注",
+        "reason": "恪守历史考古诚实分级原则，不把推测画成定论",
+        "hardBoundary": "绝对禁止违背经文或已知考古定论（例如决不允许把各各他圈入当时城墙内）"
+      }
+    ]
+  }
+}

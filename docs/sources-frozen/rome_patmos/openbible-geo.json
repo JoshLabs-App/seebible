@@ -1,0 +1,14 @@
+{
+  "cityId": "rome_patmos",
+  "sourceName": "OpenBible.info Bible Geocoding (CC-BY) & Parco Archeologico Colosseo / Ephesus-Patmos Surveys",
+  "sourceUrl": "https://www.openbible.info/geo/",
+  "frozenDate": "2026-12-09",
+  "notes": "使徒末后行程与启示录背景：罗马亚壁古道、罗马广场与帕拉蒂尼、玛麦尔丁地下石牢（两说）、大斗兽场时代分隔、马耳他圣保罗湾与爱琴海拔摩岛。",
+  "locations": [
+    { "id": "rome_forum", "nameZh": "罗马广场与皇宫山丘（Forum & Palatine）", "nameEn": "Forum Romanum & Palatine", "lat": 41.892500, "lon": 12.485300, "elevationM": 24, "certainty": "考古确凿", "note": "徒 28 章保罗抵达帝国中枢罗马" },
+    { "id": "via_appia_antiqua", "nameZh": "亚壁古道（Via Appia）进城段", "nameEn": "Via Appia", "lat": 41.884000, "lon": 12.502000, "elevationM": 32, "certainty": "考古确凿", "note": "自亚壁市与三馆进抵罗马城南门之古代石板军道" },
+    { "id": "malta_st_pauls_bay", "nameZh": "马耳他圣保罗湾（海难待考区）", "nameEn": "Malta (St. Paul's Bay)", "lat": 35.948000, "lon": 14.391000, "elevationM": 5, "certainty": "主流拟定", "note": "徒 27–28 章海难登岸米利大岛" },
+    { "id": "patmos_grotto_hill", "nameZh": "拔摩岛与启示洞山坡", "nameEn": "Island of Patmos", "lat": 37.316700, "lon": 26.545000, "elevationM": 135, "certainty": "考古确凿", "note": "爱琴海多德卡尼斯群岛小火山岩岛，约翰因神的道被放逐之处（启 1:9）" },
+    { "id": "laodicea_seven_churches", "nameZh": "老底嘉与亚细亚七教会环形邮路", "nameEn": "Laodicea & Seven Churches Circuit", "lat": 37.835800, "lon": 29.108600, "elevationM": 260, "certainty": "考古确凿", "note": "启 1:11 / 2–3 章致以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非与老底嘉七教会" }
+  ]
+}

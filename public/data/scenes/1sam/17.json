@@ -1,0 +1,448 @@
+{
+ "book": "1sam",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "非利士人与以色列人在以拉谷两山对峙。迦特人歌利亚早晚出阵骂阵四十日。耶西打发少年大卫早晨离开羊群送烘穗子、饼和奶饼到营中；大卫见歌利亚向永生神的军队骂阵，却不惯扫罗的战衣铠甲，遂在溪中挑选五块光滑石子，拿杖与机弦急跑迎战，用机弦甩石打中歌利亚额部，拔其刀割头获胜，以色列人追击敌军直到迦特和以革伦城门，押尼珥领大卫见扫罗。",
+ "place": {
+  "id": "ke_adullam",
+  "zh": "以拉谷",
+  "ref": "撒上 17:2"
+ },
+ "time": {
+  "zh": "早晚出阵四十日，晨起送粮决战",
+  "ref": "撒上 17:20",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "philistine_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -5.4,
+    -3.6
+   ],
+   "action": "非利士军安营在梭哥和亚西加中间的以弗大悯",
+   "ref": "撒上 17:1",
+   "verses": "1-53",
+   "registered": true
+  },
+  {
+   "id": "israel_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    5.4,
+    -3.6
+   ],
+   "action": "扫罗和以色列人在以拉谷安营",
+   "ref": "撒上 17:2",
+   "verses": "2-53",
+   "registered": true
+  },
+  {
+   "id": "philistine_army",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -4.6,
+    -1.3
+   ],
+   "action": "站在山边摆列队伍，见歌利亚死后溃逃",
+   "ref": "撒上 17:3",
+   "verses": "1-52",
+   "registered": true,
+   "label": "非利士军",
+   "walk": [
+    {
+     "from": 51,
+     "at": [
+      -6.8,
+      -2.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goliath",
+   "asset": "person.goliath.gath",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -0.7
+   ],
+   "action": "身高六肘零一虎口，出阵骂阵四十日，迎战后仆倒",
+   "ref": "撒上 17:4",
+   "verses": "4-51",
+   "registered": true,
+   "label": "歌利亚",
+   "walk": [
+    {
+     "from": 41,
+     "at": [
+      -1.2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shield_bearer",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.5
+   ],
+   "action": "拿盾牌的人走在歌利亚前面",
+   "ref": "撒上 17:7",
+   "verses": "7-41",
+   "registered": true,
+   "label": "拿盾牌人",
+   "walk": [
+    {
+     "from": 41,
+     "at": [
+      -0.6,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goliath_gear",
+   "asset": "prop.goliath_spear_shield",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.0
+   ],
+   "action": "头戴铜盔、身穿铠甲、背负铜戟并持粗枪",
+   "ref": "撒上 17:5",
+   "verses": "5-51",
+   "registered": true,
+   "walk": [
+    {
+     "from": 41,
+     "at": [
+      -0.9,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -1.6
+   ],
+   "action": "听见歌利亚骂阵惊惶，后召见大卫并在战后询问押尼珥",
+   "ref": "撒上 17:11",
+   "verses": "2-58",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      2.2,
+      -1.0
+     ]
+    },
+    {
+     "from": 55,
+     "at": [
+      3.0,
+      -1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    4.8,
+    -1.1
+   ],
+   "action": "与非利士人相对摆阵，惧怕逃跑，战后呐喊追赶敌军",
+   "ref": "撒上 17:2",
+   "verses": "2-53",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      5.8,
+      -2.0
+     ]
+    },
+    {
+     "from": 52,
+     "at": [
+      -2.6,
+      -1.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesse",
+   "asset": "person.jesse.elder",
+   "anchor": "center",
+   "at": [
+    6.4,
+    2.2
+   ],
+   "action": "伯利恒人耶西老迈，打发大卫送食物往军营",
+   "ref": "撒上 17:12",
+   "verses": "12-20",
+   "registered": true,
+   "label": "耶西"
+  },
+  {
+   "id": "sheep_flock",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    7.1,
+    3.1
+   ],
+   "action": "大卫平日牧放的羊群，早晨交托看守人",
+   "ref": "撒上 17:15",
+   "verses": "15-20",
+   "registered": true,
+   "count": 5,
+   "spread": 0.6
+  },
+  {
+   "id": "david_supply",
+   "asset": "person.david.young",
+   "anchor": "center",
+   "at": [
+    5.6,
+    1.5
+   ],
+   "action": "早晨起身带着食物到辎重营，跑到战场问哥哥们安",
+   "ref": "撒上 17:20",
+   "verses": "12-30",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      4.1,
+      0.2
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      2.7,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food_bundle",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    5.1,
+    1.9
+   ],
+   "action": "一伊法烘穗子、十个饼与十块奶饼，留在看守物件人手下",
+   "ref": "撒上 17:17",
+   "verses": "17-22",
+   "registered": true,
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      4.3,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eliab",
+   "asset": "person.eliab.adult",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.6
+   ],
+   "action": "长兄以利押跟随扫罗出征，听见大卫问话发怒",
+   "ref": "撒上 17:13",
+   "verses": "13-29",
+   "registered": true,
+   "label": "以利押"
+  },
+  {
+   "id": "brothers_two",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    4.3,
+    0.9
+   ],
+   "action": "次子亚比拿达与三子沙玛随扫罗出征",
+   "ref": "撒上 17:13",
+   "verses": "13-22",
+   "registered": true,
+   "label": "大卫二兄"
+  },
+  {
+   "id": "david_duel",
+   "asset": "person.david.young",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.5
+   ],
+   "action": "进见扫罗并脱下战衣，溪中拣石迎战，急跑甩石击杀歌利亚",
+   "ref": "撒上 17:32",
+   "verses": "31-58",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_supply",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      0.5,
+      0.8
+     ]
+    },
+    {
+     "from": 48,
+     "at": [
+      -0.3,
+      0.5
+     ]
+    },
+    {
+     "from": 51,
+     "at": [
+      -1.2,
+      0.4
+     ]
+    },
+    {
+     "from": 57,
+     "at": [
+      2.2,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saul_armor",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.6
+   ],
+   "action": "扫罗的战衣、铜盔、铠甲与佩刀，大卫穿戴不惯遂摘脱",
+   "ref": "撒上 17:39",
+   "verses": "38-39",
+   "registered": true
+  },
+  {
+   "id": "sling_stones",
+   "asset": "prop.david_sling_stones",
+   "anchor": "center",
+   "at": [
+    0.8,
+    1.2
+   ],
+   "action": "溪中挑选的五块光滑石子与手中的机弦",
+   "ref": "撒上 17:40",
+   "verses": "40-50",
+   "registered": true
+  },
+  {
+   "id": "abner",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -0.9
+   ],
+   "action": "元帅押尼珥在大卫得胜后领他到扫罗面前",
+   "ref": "撒上 17:55",
+   "verses": "55-58",
+   "registered": true,
+   "label": "押尼珥"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "以拉谷对峙 · 歌利亚骂阵",
+   "focus": [
+    "philistine_camp",
+    "israel_camp",
+    "philistine_army",
+    "goliath",
+    "shield_bearer",
+    "goliath_gear",
+    "saul",
+    "israel_army"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-30",
+   "title": "大卫受差送粮 · 军营问阵",
+   "focus": [
+    "jesse",
+    "sheep_flock",
+    "david_supply",
+    "food_bundle",
+    "eliab",
+    "brothers_two",
+    "goliath",
+    "israel_army"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "31-40",
+   "title": "辞去铠甲 · 溪中拣五石",
+   "focus": [
+    "saul",
+    "david_duel",
+    "saul_armor",
+    "sling_stones"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "41-58",
+   "title": "机弦甩石克敌 · 领见扫罗",
+   "focus": [
+    "david_duel",
+    "goliath",
+    "shield_bearer",
+    "goliath_gear",
+    "sling_stones",
+    "philistine_army",
+    "israel_army",
+    "saul",
+    "abner"
+   ]
+  }
+ ]
+}

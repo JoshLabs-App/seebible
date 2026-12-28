@@ -1,0 +1,338 @@
+{
+ "book": "neh",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "录载自所罗巴伯至约雅金、以利亚实、耶何耶大至押杜亚历代祭司与利未人族长；耶路撒冷城墙告成时招聚各处利未人洁净百姓、城门与城墙，称谢众人分作两大队在城墙上相迎绕行，文士以斯拉引领一队经泉门、水门，尼希米随另一队过炉楼、宽墙、羊门，两队会于神殿吹号奏乐献大祭，欢声闻于远处。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷城墙与神殿",
+  "ref": "尼 12:27"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "尼 12:27",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.6
+   ],
+   "action": "两队称谢众人会合并献大祭的神的殿",
+   "ref": "尼 12:40",
+   "verses": "1-47",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "register_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.4
+   ],
+   "action": "记在册上的历代祭司与利未人族长名录",
+   "ref": "尼 12:22",
+   "verses": "1-26",
+   "registered": true
+  },
+  {
+   "id": "eliashib",
+   "asset": "person.eliashib.priest",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.3
+   ],
+   "action": "名录中所记大祭司世代中的以利亚实",
+   "ref": "尼 12:10",
+   "verses": "10-26",
+   "registered": true,
+   "label": "以利亚实"
+  },
+  {
+   "id": "ezra_list",
+   "asset": "person.ezra.scribe",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.3
+   ],
+   "action": "历代祭司名录中所载文士以斯拉",
+   "ref": "尼 12:26",
+   "verses": "1-26",
+   "registered": true,
+   "label": "以斯拉"
+  },
+  {
+   "id": "nehemiah_list",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.3
+   ],
+   "action": "历代名录末段所记省长尼希米",
+   "ref": "尼 12:26",
+   "verses": "26",
+   "registered": true,
+   "label": "尼希米"
+  },
+  {
+   "id": "city_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.6
+   ],
+   "action": "两队称谢众人绕行其上的耶路撒冷城墙",
+   "ref": "尼 12:27",
+   "verses": "27-47",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "water_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.5
+   ],
+   "action": "游行队伍经过的泉门、水门、鱼门、羊门与护卫门",
+   "ref": "尼 12:37",
+   "verses": "27-47",
+   "registered": true
+  },
+  {
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    0,
+    -1.3
+   ],
+   "action": "那日众人献大祭而欢乐的祭坛",
+   "ref": "尼 12:43",
+   "verses": "40-47",
+   "registered": true
+  },
+  {
+   "id": "silver_trumpets",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -0.5
+   ],
+   "action": "吹号之祭司所持的号",
+   "ref": "尼 12:35",
+   "verses": "35-43",
+   "registered": true
+  },
+  {
+   "id": "kinnor_harp",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    -0.5
+   ],
+   "action": "利未人所持神人大卫的乐器",
+   "ref": "尼 12:36",
+   "verses": "27-43",
+   "registered": true
+  },
+  {
+   "id": "ezra",
+   "asset": "person.ezra.scribe",
+   "anchor": "center",
+   "at": [
+    -4,
+    -0.2
+   ],
+   "action": "引领第一队往右边经泉门、水门绕行城墙的文士以斯拉",
+   "ref": "尼 12:36",
+   "verses": "27-47",
+   "registered": true,
+   "label": "以斯拉",
+   "enterFrom": "ezra_list",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      -2.2,
+      -0.8
+     ]
+    },
+    {
+     "from": 40,
+     "at": [
+      -0.9,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nehemiah",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    4,
+    -0.2
+   ],
+   "action": "带首领上城并随第二队过宽墙羊门会于神殿的尼希米",
+   "ref": "尼 12:38",
+   "verses": "27-47",
+   "registered": true,
+   "label": "尼希米",
+   "enterFrom": "nehemiah_list",
+   "walk": [
+    {
+     "from": 38,
+     "at": [
+      2.2,
+      -0.8
+     ]
+    },
+    {
+     "from": 40,
+     "at": [
+      0.9,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "choir_levites",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    0.2
+   ],
+   "action": "称谢、歌唱、敲钹、鼓瑟、弹琴大声赞美的利未人诗班",
+   "ref": "尼 12:27",
+   "verses": "27-47",
+   "registered": true,
+   "label": "称谢诗班",
+   "walk": [
+    {
+     "from": 36,
+     "at": [
+      -1.7,
+      -0.3
+     ]
+    },
+    {
+     "from": 40,
+     "at": [
+      -0.4,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trumpeters",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.2
+   ],
+   "action": "行礼时吹号奏乐的祭司",
+   "ref": "尼 12:35",
+   "verses": "35-47",
+   "registered": true,
+   "label": "吹号祭司",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      1.6,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nobles",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    3.5,
+    0.7
+   ],
+   "action": "分队上城跟随绕行并站立殿中的犹大首领",
+   "ref": "尼 12:31",
+   "verses": "31-47",
+   "registered": true,
+   "label": "犹大首领",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      2.3,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joyful_crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0,
+    1.2
+   ],
+   "action": "连妇女带孩童一同献大祭大大欢乐的众民",
+   "ref": "尼 12:43",
+   "verses": "27-47",
+   "registered": true,
+   "label": "欢呼众民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-26",
+   "title": "自所罗巴伯至尼希米历代祭司录",
+   "focus": [
+    "temple",
+    "register_scroll",
+    "eliashib",
+    "ezra_list",
+    "nehemiah_list"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "27-47",
+   "title": "两队绕城行城墙告成礼并献大祭",
+   "focus": [
+    "temple",
+    "city_wall",
+    "water_gate",
+    "altar",
+    "silver_trumpets",
+    "kinnor_harp",
+    "ezra",
+    "nehemiah",
+    "choir_levites",
+    "trumpeters",
+    "nobles",
+    "joyful_crowd"
+   ]
+  }
+ ]
+}

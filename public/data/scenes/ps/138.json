@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 138,
+  "status": "reviewed",
+  "description": "大卫一心称谢耶和华、在诸神面前歌颂并向圣殿下拜赞美其慈爱诚实，深信地上君王听见神言语都要称谢；见证自己虽行在患难中神必将他救活并伸手抵挡发怒仇敌，神必成全关乎他的事。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 138:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 138:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 138:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "在诸神前歌颂并向圣殿下拜",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

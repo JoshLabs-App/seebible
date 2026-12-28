@@ -79,7 +79,7 @@ const CARTRIDGE_IDS = ['creation', 'ch27', 'ch33', 'exodus', 'kingdom', 'galilee
 const CUV_CANDIDATES = [
   process.env.SEEBIBLE_CUV_DIR,
   path.resolve(ROOT, '../01AskBible/public/scripture/cuv-simp'),
-  '/Users/you/Desktop/APP/圣经项目/01AskBible/public/scripture/cuv-simp',
+  '/Users/joshua/Desktop/APP/圣经项目/01AskBible/public/scripture/cuv-simp',
 ].filter(Boolean);
 const CUV_DIR = CUV_CANDIDATES.find((d) => fs.existsSync(d)) ?? null;
 const cuvCache = new Map();

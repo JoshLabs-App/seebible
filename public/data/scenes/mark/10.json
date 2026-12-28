@@ -1,0 +1,367 @@
+{
+  "book": "mark",
+  "chapter": 10,
+  "status": "reviewed",
+  "description": "耶稣来到犹太的境界并约旦河外教训众人，驳斥法利赛人休妻试探，进屋申明神配合的人不可分开，并抱起小孩子按手祝福。出来行路时一人跑来跪问承受永生，听说要变卖所有分给穷人来跟从就忧愁走了；主论倚靠钱财进神国之难，并应许彼得撇下者今世得百倍来世得永生。上耶路撒冷途中三度预言受死复活，雅各、约翰求居荣耀左右，主言人子来乃要服事人并舍命作多人的赎价。出耶利哥时，瞎子巴底买大喊求怜悯，主说你的信救了你，他立刻看见并在路上跟随。",
+  "place": {
+    "id": "gp_bethany_jordan",
+    "zh": "犹太境界约旦河外与耶利哥路旁",
+    "ref": "可 10:1,46"
+  },
+  "time": {
+    "zh": "行路往耶路撒冷途中",
+    "ref": "可 10:1,17,32",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "jesus_jordan",
+      "asset": "person.jesus.adult",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -0.4
+      ],
+      "action": "在约旦河外驳休妻试探，进屋按手祝福小孩，行路答求永生者并论进神国之难",
+      "ref": "可 10:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "耶稣",
+      "walk": [
+        {
+          "from": 10,
+          "at": [
+            -0.8,
+            -1.0
+          ]
+        },
+        {
+          "from": 17,
+          "at": [
+            0.9,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crowd_jordan",
+      "asset": "person.apostle.placeholder",
+      "anchor": "far",
+      "at": [
+        -1.1,
+        0.2
+      ],
+      "action": "聚集到耶稣那里听他照常教训",
+      "ref": "可 10:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "众人"
+    },
+    {
+      "id": "pharisees",
+      "asset": "person.royal_official.adult",
+      "anchor": "right",
+      "at": [
+        0.85,
+        -0.15
+      ],
+      "action": "前来试探耶稣问人休妻可以不可以",
+      "ref": "可 10:2",
+      "verses": "2-9",
+      "registered": true,
+      "label": "法利赛人"
+    },
+    {
+      "id": "house_jordan",
+      "asset": "building.hut_ancient",
+      "anchor": "back-left",
+      "at": [
+        -1.35,
+        -1.8
+      ],
+      "action": "约旦河外耶稣与门徒进入的屋子",
+      "ref": "可 10:10",
+      "verses": "10-16",
+      "registered": true
+    },
+    {
+      "id": "disciples_jordan",
+      "asset": "person.group_galilee_disciples",
+      "anchor": "left",
+      "at": [
+        -1.6,
+        -0.75
+      ],
+      "count": 1,
+      "action": "在屋里再问休妻之理，起初责备带小孩者，后希奇财主进神国之难",
+      "ref": "可 10:10",
+      "verses": "10-31",
+      "registered": true,
+      "label": "门徒",
+      "walk": [
+        {
+          "from": 17,
+          "at": [
+            0.25,
+            0.75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "child_jordan",
+      "asset": "person.child.placeholder",
+      "anchor": "front-left",
+      "at": [
+        -0.1,
+        -1.35
+      ],
+      "action": "被带来见耶稣，蒙主抱着按手祝福的小孩子",
+      "ref": "可 10:16",
+      "verses": "13-16",
+      "registered": true,
+      "label": "小孩子"
+    },
+    {
+      "id": "parent_jordan",
+      "asset": "person.samaritan_woman.adult",
+      "anchor": "front-right",
+      "at": [
+        0.65,
+        -1.15
+      ],
+      "action": "带着小孩子来见耶稣求主摸他们的人",
+      "ref": "可 10:13",
+      "verses": "13-16",
+      "registered": true,
+      "label": "带孩子者"
+    },
+    {
+      "id": "rich_man",
+      "asset": "person.royal_official.adult",
+      "anchor": "front-right",
+      "at": [
+        1.65,
+        0.55
+      ],
+      "action": "跑来跪问承受永生之道，因产业很多就变色忧愁走了",
+      "ref": "可 10:17",
+      "verses": "17-22",
+      "registered": true,
+      "label": "富人",
+      "walk": [
+        {
+          "from": 22,
+          "at": [
+            2.55,
+            1.05
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "left",
+      "at": [
+        0.1,
+        -0.1
+      ],
+      "action": "对主说我们已经撇下所有的跟从你了",
+      "ref": "可 10:28",
+      "verses": "28-31",
+      "registered": true,
+      "label": "彼得"
+    },
+    {
+      "id": "jesus_road",
+      "asset": "person.jesus.adult",
+      "anchor": "center",
+      "at": [
+        -2.8,
+        1.8
+      ],
+      "action": "上耶路撒冷走在前头三度预言受死复活，教导为首必作众人仆人",
+      "ref": "可 10:32",
+      "verses": "32-45",
+      "registered": true,
+      "label": "耶稣",
+      "enterFrom": "jesus_jordan"
+    },
+    {
+      "id": "twelve_road",
+      "asset": "person.group_twelve_apostles",
+      "anchor": "back-left",
+      "at": [
+        -3.75,
+        2.1
+      ],
+      "count": 1,
+      "action": "上路希奇听主预言受难，那十个听见雅各约翰所求就恼怒",
+      "ref": "可 10:32",
+      "verses": "32-45",
+      "registered": true,
+      "label": "十二门徒"
+    },
+    {
+      "id": "followers_road",
+      "asset": "person.apostle.placeholder",
+      "anchor": "far",
+      "at": [
+        -4.55,
+        2.35
+      ],
+      "action": "上耶路撒冷途中跟从害怕的人",
+      "ref": "可 10:32",
+      "verses": "32-34",
+      "registered": true,
+      "label": "跟从者"
+    },
+    {
+      "id": "james_road",
+      "asset": "person.james_zebedee.apostle",
+      "anchor": "right",
+      "at": [
+        -2.05,
+        2.1
+      ],
+      "action": "同约翰进前求在荣耀里坐主左右",
+      "ref": "可 10:35",
+      "verses": "35-41",
+      "registered": true,
+      "label": "雅各"
+    },
+    {
+      "id": "john_road",
+      "asset": "person.john.apostle",
+      "anchor": "right",
+      "at": [
+        -2.15,
+        1.3
+      ],
+      "action": "同雅各进前求在荣耀里坐主左右",
+      "ref": "可 10:35",
+      "verses": "35-41",
+      "registered": true,
+      "label": "约翰"
+    },
+    {
+      "id": "jesus_jericho",
+      "asset": "person.jesus.adult",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -1.6
+      ],
+      "action": "出耶利哥时站住叫过巴底买来，医治使他立刻看见",
+      "ref": "可 10:52",
+      "verses": "46-52",
+      "registered": true,
+      "label": "耶稣",
+      "enterFrom": "jesus_road"
+    },
+    {
+      "id": "disciples_jericho",
+      "asset": "person.group_galilee_disciples",
+      "anchor": "left",
+      "at": [
+        1.3,
+        -1.8
+      ],
+      "count": 1,
+      "action": "同耶稣并许多人出耶利哥",
+      "ref": "可 10:46",
+      "verses": "46-52",
+      "registered": true,
+      "label": "门徒"
+    },
+    {
+      "id": "bartimaeus",
+      "asset": "person.bartimaeus.prime",
+      "anchor": "front-right",
+      "at": [
+        3.2,
+        -1.2
+      ],
+      "action": "坐在路旁的瞎子巴底买大声呼求，丢下衣服跳起来走到耶稣前复明跟随",
+      "ref": "可 10:50",
+      "verses": "46-52",
+      "registered": true,
+      "label": "巴底买",
+      "walk": [
+        {
+          "from": 50,
+          "at": [
+            2.85,
+            -1.45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crowd_jericho",
+      "asset": "person.prophet.placeholder",
+      "anchor": "far",
+      "at": [
+        3.75,
+        -2.0
+      ],
+      "action": "出耶利哥同行众人，先责备巴底买后叫他过去",
+      "ref": "可 10:48",
+      "verses": "46-49",
+      "registered": true,
+      "label": "众人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "约旦河外论夫妻一体并祝福小孩",
+      "focus": [
+        "jesus_jordan",
+        "crowd_jordan",
+        "pharisees",
+        "house_jordan",
+        "disciples_jordan",
+        "child_jordan",
+        "parent_jordan"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "17-31",
+      "title": "劝富人变卖跟从论财主进国之难",
+      "focus": [
+        "jesus_jordan",
+        "disciples_jordan",
+        "rich_man",
+        "peter"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "32-45",
+      "title": "上京路三言受难与服事人的救赎",
+      "focus": [
+        "jesus_road",
+        "twelve_road",
+        "followers_road",
+        "james_road",
+        "john_road"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "46-52",
+      "title": "出耶利哥医好瞎子巴底买复明",
+      "focus": [
+        "jesus_jericho",
+        "disciples_jericho",
+        "bartimaeus",
+        "crowd_jericho"
+      ]
+    }
+  ]
+}

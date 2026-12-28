@@ -1,0 +1,98 @@
+{
+ "book": "matt",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "门徒问天国里谁是最大的，耶稣叫一个小孩子站在他们当中，教导若不回转变成小孩子的样式断不得进天国；又警戒不可使小子跌倒，以一百只羊寻找那只迷路的羊比喻天父不愿这小子里失丧一个，并教导挽回犯罪弟兄的步骤。彼得问当饶恕弟兄几次，耶稣答要到七十个七次，并设王免仆人一千万银子债而恶仆却因十两银子将同伴下监的比喻，警诫各人当从心里饶恕弟兄。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "迦百农",
+  "ref": "太 18:1"
+ },
+ "time": {
+  "zh": "当时",
+  "ref": "太 18:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.7
+   ],
+   "action": "叫小孩子站在当中教导谦卑，又答彼得并设恶仆比喻教导从心里饶恕",
+   "ref": "太 18:2",
+   "verses": "1-35",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "child",
+   "asset": "person.child.placeholder",
+   "anchor": "front-left",
+   "at": [
+    0.0,
+    0.1
+   ],
+   "count": 1,
+   "action": "被耶稣叫来站在门徒当中的小孩子",
+   "ref": "太 18:2",
+   "verses": "2-14",
+   "registered": true,
+   "label": "小孩子"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.1,
+    -0.3
+   ],
+   "count": 1,
+   "action": "问天国里谁是最大的并聆听谦卑、挽回与饶恕的教训",
+   "ref": "太 18:1",
+   "verses": "1-35",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    -0.3
+   ],
+   "action": "进前来问当饶恕弟兄几次，到七次可以吗",
+   "ref": "太 18:21",
+   "verses": "21-35",
+   "registered": true,
+   "label": "彼得"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "领小孩教谦卑与失羊挽回之道",
+   "focus": [
+    "jesus",
+    "child",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-35",
+   "title": "饶恕七十个七次与不怜悯恶仆",
+   "focus": [
+    "jesus",
+    "peter",
+    "disciples"
+   ]
+  }
+ ]
+}

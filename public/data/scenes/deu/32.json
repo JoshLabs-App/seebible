@@ -1,0 +1,113 @@
+{
+ "book": "deu",
+ "chapter": 32,
+ "status": "reviewed",
+ "description": "摩西与嫩的儿子约书亚在摩押平原将见证之歌的话说给以色列全会众听，颂赞耶和华是磐石、责备百姓忘恩悖逆并宣告神必为仆人伸冤。当日耶和华吩咐摩西登亚巴琳山中的尼波山，远远观看应许地迦南却不得进去。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原与尼波山前",
+  "ref": "申 32:49"
+ },
+ "time": {
+  "zh": "未明示（当日）",
+  "ref": "申 32:48",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "摩押平原以色列营帐",
+   "ref": "申 32:45",
+   "verses": "1-47",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.2
+   ],
+   "action": "与约书亚一同向百姓宣讲见证之歌，随后领受登尼波山之命",
+   "ref": "申 32:44",
+   "verses": "1-52",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 48,
+     "at": [
+      2.2,
+      -1.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.1
+   ],
+   "action": "与摩西同将这歌的话说给百姓听",
+   "ref": "申 32:44",
+   "verses": "1-47",
+   "label": "约书亚",
+   "registered": true
+  },
+  {
+   "id": "elders_people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.1,
+    1.6
+   ],
+   "action": "以色列众人静听见证之歌与临终警教",
+   "ref": "申 32:45",
+   "verses": "1-47",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-43",
+   "title": "摩西之歌颂神磐石",
+   "focus": [
+    "moses",
+    "joshua",
+    "elders_people",
+    "camp_tent"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "44-47",
+   "title": "摩西亚书亚警教众人",
+   "focus": [
+    "moses",
+    "joshua",
+    "elders_people"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "48-52",
+   "title": "神命摩西登尼波山望地",
+   "focus": [
+    "moses"
+   ]
+  }
+ ]
+}

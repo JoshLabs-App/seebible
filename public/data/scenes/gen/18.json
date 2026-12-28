@@ -1,0 +1,190 @@
+{
+  "book": "gen",
+  "chapter": 18,
+  "status": "reviewed",
+  "description": "那时正热，亚伯拉罕坐在幔利橡树那里的帐棚门口，见有三个人在对面站着，就跑去迎接，请他们在树下歇息，吩咐撒拉作饼，又牵牛犊，取奶油和奶摆在他们面前。他们说明年撒拉必生一个儿子，撒拉在帐棚门口暗笑。三人起行向所多玛观看，亚伯拉罕同行相送，仍旧站在耶和华面前，为所多玛代求，从五十个义人一直求到十个，最后回到自己的地方。",
+  "place": {
+    "id": "gen_hebron",
+    "zh": "希伯仑 · 幔利橡树",
+    "ref": "创 18:1"
+  },
+  "time": {
+    "zh": "天正热的时候",
+    "ref": "创 18:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-15",
+      "id": "oak",
+      "asset": "flora.oak.mamre",
+      "at": [
+        -0.6,
+        -0.8
+      ],
+      "action": "幔利橡树，亚伯拉罕请客人在树下歇息，自己站在树下旁边",
+      "ref": "创 18:1",
+      "scale": 1.2,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-15",
+      "id": "tent",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        2.4,
+        -0.6
+      ],
+      "action": "亚伯拉罕坐在帐棚门口，撒拉在帐棚里",
+      "ref": "创 18:1",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-15",
+      "id": "abraham_1",
+      "asset": "person.abraham_elder_tent_mamre",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "坐在帐棚门口，见三个人站在对面，跑去迎接，预备饼、奶油、奶和牛犊款待",
+      "ref": "创 18:1",
+      "label": "亚伯拉罕",
+      "walk": [
+        {
+          "from": 2,
+          "at": [
+            -1.4,
+            0.8
+          ]
+        },
+        {
+          "from": 6,
+          "at": [
+            1.4,
+            0.2
+          ]
+        },
+        {
+          "from": 7,
+          "at": [
+            -2.4,
+            1.0
+          ]
+        },
+        {
+          "from": 8,
+          "at": [
+            -0.2,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-15",
+      "id": "sarah_1",
+      "asset": "person.sarah.elder",
+      "at": [
+        3.0,
+        0.2
+      ],
+      "action": "亚伯拉罕吩咐她拿细面作饼；在帐棚门口听见明年必生儿子，心里暗笑",
+      "ref": "创 18:6",
+      "label": "撒拉",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-8",
+      "id": "servant_1",
+      "asset": "person.servant_abraham.elder",
+      "at": [
+        -2.8,
+        1.4
+      ],
+      "action": "把牛犊急忙预备好",
+      "ref": "创 18:7",
+      "label": "仆人",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-8",
+      "id": "calf_1",
+      "asset": "fauna.calf",
+      "at": [
+        -4.2,
+        1.0
+      ],
+      "action": "亚伯拉罕从牛群牵来又嫩又好的牛犊",
+      "ref": "创 18:7",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-33",
+      "id": "abraham_2",
+      "asset": "person.abraham_elder_tent_mamre",
+      "at": [
+        -1.0,
+        0.6
+      ],
+      "action": "同客人走一程；仍旧站在耶和华面前，为所多玛从五十个义人一直求到十个，然后回到自己的地方",
+      "ref": "创 18:16",
+      "label": "亚伯拉罕",
+      "enterFrom": "abraham_1",
+      "walk": [
+        {
+          "from": 16,
+          "at": [
+            2.4,
+            0.9
+          ]
+        },
+        {
+          "from": 22,
+          "at": [
+            1.6,
+            0.6
+          ]
+        },
+        {
+          "from": 33,
+          "at": [
+            -2.6,
+            0.4
+          ]
+        }
+      ],
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "幔利橡树下款待三位客人",
+      "focus": [
+        "abraham_1",
+        "sarah_1",
+        "oak",
+        "tent",
+        "calf_1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "16-33",
+      "title": "为所多玛代求",
+      "focus": [
+        "abraham_2"
+      ]
+    }
+  ]
+}

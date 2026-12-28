@@ -1,0 +1,91 @@
+{
+  "book": "job",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "约伯回答三友，讽刺他们自诩智慧，陈明自己也明白神的作为，并论神掌管万象与邦国兴衰。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.4
+      ],
+      "action": "约伯回答琐法称颂神至高权能",
+      "ref": "伯 12:1",
+      "verses": "1-25",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "eliphaz",
+      "asset": "person.eliphaz.elder",
+      "anchor": "right",
+      "at": [
+        1,
+        0.2
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-25",
+      "registered": true,
+      "label": "以利法"
+    },
+    {
+      "id": "bildad",
+      "asset": "person.bildad.elder",
+      "anchor": "right",
+      "at": [
+        2,
+        -0.3
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-25",
+      "registered": true,
+      "label": "比勒达"
+    },
+    {
+      "id": "zophar",
+      "asset": "person.zophar.elder",
+      "anchor": "right",
+      "at": [
+        1.4,
+        -1
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-25",
+      "registered": true,
+      "label": "琐法"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-25",
+      "title": "约伯讽三友自诩并论神掌管万象",
+      "focus": [
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

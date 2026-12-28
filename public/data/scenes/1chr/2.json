@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "本章是家谱：以色列的十二个儿子，犹大的后裔，法勒斯至耶西、大卫的世系，耶拉篾、迦勒的宗族及其子孙所居城邑。按非叙事章处理，不摆人物小人，落在犹大山地的提哥亚（2:24 提到提哥亚之父亚施户）示意。",
+ "place": {
+  "id": "ke_tekoa",
+  "zh": "犹大诸族谱系",
+  "ref": "代上 2:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "犹大支派谱系名录",
+   "ref": "代上 2:2:24",
+   "verses": "1-55",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-55",
+   "title": "以色列众子与犹大支派谱系",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

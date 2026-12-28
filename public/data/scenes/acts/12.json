@@ -1,0 +1,253 @@
+{
+  "book": "acts",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "希律王下手苦害教会，用刀杀约翰的哥哥雅各，见犹太人喜欢又拿彼得收监交付四班兵丁严守，教会切切为彼得祷告。希律提审前夜彼得被两条铁链锁着睡于二兵间，主使者光照拍醒他，铁链脱落，过两层监牢铁门自开领出街外，彼得方悟蒙救。彼得往马可之母马利亚家叩外门，使女罗大听声欢喜报信，众人见他惊奇；彼得嘱报雅各离去，希律杀看守后下该撒利亚。希律穿朝服坐位向推罗西顿人和谈，百姓高呼神声，希律不归荣耀与神被主使者罚而虫咬气绝；巴拿巴和扫罗带马可从耶路撒冷回来。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷监牢 · 马利亚家与该撒利亚",
+    "ref": "徒 12:4,12,19"
+  },
+  "time": {
+    "zh": "夜间得救至天亮",
+    "ref": "徒 12:6",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "prison_gate",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -2.1
+      ],
+      "action": "收押彼得的监牢与通往城内的铁门",
+      "ref": "徒 12:10",
+      "verses": "4-11",
+      "registered": true
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.6
+      ],
+      "action": "锁着彼得的两条铁链从手上脱落",
+      "ref": "徒 12:6",
+      "verses": "6-7",
+      "registered": true
+    },
+    {
+      "id": "mary_house",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -2
+      ],
+      "action": "称呼马可的约翰他母亲马利亚的家",
+      "ref": "徒 12:12",
+      "verses": "12-19",
+      "registered": true
+    },
+    {
+      "id": "caesarea",
+      "asset": "building.caesarea_harbor_theater",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -2.1
+      ],
+      "action": "希律下到该撒利亚坐位讲论",
+      "ref": "徒 12:19",
+      "verses": "19-23",
+      "registered": true
+    },
+    {
+      "id": "herod_jlm",
+      "asset": "person.herod_agrippa_i.king",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -0.8
+      ],
+      "action": "希律王在耶路撒冷下手苦害教会、拿住彼得",
+      "ref": "徒 12:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "希律王"
+    },
+    {
+      "id": "herod_caesarea",
+      "asset": "person.herod_agrippa_i.king",
+      "anchor": "center",
+      "at": [
+        2.1,
+        -0.4
+      ],
+      "action": "希律王下该撒利亚坐位讲论不归荣耀与神",
+      "ref": "徒 12:20",
+      "verses": "19-23",
+      "registered": true,
+      "label": "希律王"
+    },
+    {
+      "id": "james_z",
+      "asset": "person.james_zebedee.apostle",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -0.4
+      ],
+      "action": "约翰的哥哥雅各为主殉道",
+      "ref": "徒 12:2",
+      "verses": "1-2",
+      "registered": true,
+      "label": "雅各"
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -0.2
+      ],
+      "action": "彼得夜间脱链出铁门，来到马利亚家叩门述说主救他出监",
+      "ref": "徒 12:3",
+      "verses": "3-19",
+      "registered": true,
+      "label": "彼得",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            0.2,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhoda",
+      "asset": "person.rhoda.servant",
+      "anchor": "center",
+      "at": [
+        1.1,
+        0.1
+      ],
+      "action": "使女罗大听出彼得声音欢喜跑进去报信",
+      "ref": "徒 12:13",
+      "verses": "13-16",
+      "registered": true,
+      "label": "罗大"
+    },
+    {
+      "id": "blastus",
+      "asset": "person.blastus.official",
+      "anchor": "center",
+      "at": [
+        2.8,
+        0.1
+      ],
+      "action": "王的内侍臣伯拉斯都替推罗西顿人求和",
+      "ref": "徒 12:20",
+      "verses": "20-23",
+      "registered": true,
+      "label": "伯拉斯都"
+    },
+    {
+      "id": "barnabas",
+      "asset": "person.barnabas.apostle",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        1
+      ],
+      "action": "巴拿巴办完供给的事从耶路撒冷回来",
+      "ref": "徒 12:25",
+      "verses": "25",
+      "registered": true,
+      "label": "巴拿巴"
+    },
+    {
+      "id": "saul",
+      "asset": "person.saul_tarsus.youth",
+      "anchor": "center",
+      "at": [
+        0.2,
+        1
+      ],
+      "action": "扫罗同巴拿巴带马可回安提阿",
+      "ref": "徒 12:25",
+      "verses": "25",
+      "registered": true,
+      "label": "扫罗"
+    },
+    {
+      "id": "john_mark",
+      "asset": "person.john_mark.young",
+      "anchor": "center",
+      "at": [
+        1,
+        1
+      ],
+      "action": "称呼马可的约翰随同前去",
+      "ref": "徒 12:25",
+      "verses": "25",
+      "registered": true,
+      "label": "马可"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "希律用刀杀雅各又收彼得在监",
+      "focus": [
+        "prison_gate",
+        "herod_jlm",
+        "james_z",
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-11",
+      "title": "使者夜里拍醒彼得铁门自开出监",
+      "focus": [
+        "prison_gate",
+        "chains",
+        "peter"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "12-19",
+      "title": "彼得叩马利亚门述经过后离去",
+      "focus": [
+        "mary_house",
+        "caesarea",
+        "herod_caesarea",
+        "peter",
+        "rhoda"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "20-25",
+      "title": "希律被虫咬死三人自圣城归",
+      "focus": [
+        "caesarea",
+        "herod_caesarea",
+        "blastus",
+        "barnabas",
+        "saul",
+        "john_mark"
+      ]
+    }
+  ]
+}

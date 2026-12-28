@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "本章是家谱：犹大的后裔与各家，雅比斯与他的祷告，西缅的子孙与所居城邑。按非叙事章处理，不摆人物小人，落在犹大山地提哥亚（4:5）示意。",
+ "place": {
+  "id": "ke_tekoa",
+  "zh": "犹大与西缅诸族",
+  "ref": "代上 4:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 4:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "犹大与西缅谱系名录",
+   "ref": "代上 4:4:5",
+   "verses": "1-43",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-43",
+   "title": "犹大其余后裔与西缅的谱系",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "bookId": "ruth",
+  "people": {
+    "elimelech": {
+      "zh": "以利米勒"
+    },
+    "naomi": {
+      "zh": "拿俄米",
+      "figureId": "naomi"
+    },
+    "mahlon": {
+      "zh": "玛伦"
+    },
+    "kilion": {
+      "zh": "基连"
+    },
+    "orpah": {
+      "zh": "俄珥巴"
+    },
+    "ruth": {
+      "zh": "路得",
+      "figureId": "ruth"
+    },
+    "boaz": {
+      "zh": "波阿斯",
+      "figureId": "boaz"
+    },
+    "kinsman": {
+      "zh": "至近亲属"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "饥荒迁摩押以利米勒与二子离世",
+        "event": "士师秉政时伯利恒遇饥荒，以利米勒携妻拿俄米和二子迁往摩押；二子娶摩押女子俄珥巴、路得约十年，父子三人先后逝世。",
+        "placeId": "gp_bethlehem",
+        "toPlaceId": "ex_arnon",
+        "placeLabel": "伯利恒 → 摩押地",
+        "placeRef": "得 1:1",
+        "approx": true,
+        "placeNote": "经文只记自犹大伯利恒往摩押地寄居（得 1:1–2），未指明摩押境内具体城镇，以亚嫩谷与摩押高原（ex_arnon）示意。",
+        "cast": [
+          "elimelech",
+          "naomi",
+          "mahlon",
+          "kilion",
+          "orpah",
+          "ruth"
+        ]
+      },
+      {
+        "from": 6,
+        "to": 18,
+        "title": "拿俄米返乡路得矢志死生相随",
+        "event": "拿俄米闻神赐粮与百姓遂起身返犹大，劝二儿妇回娘家；俄珥巴亲嘴而别，路得誓言「你的国就是我的国，你的神就是我的神」。",
+        "placeId": "ex_arnon",
+        "placeLabel": "摩押归途",
+        "placeRef": "得 1:7",
+        "approx": true,
+        "placeNote": "经文仅记婆媳三人「离开所住的地方，要回犹大地去」（得 1:7），未指明摩押归途具体路段；台口取亚嫩谷北侧摩押高原西行道路一带，仅作示意。",
+        "stage": {
+          "lat": 31.54,
+          "lon": 35.71,
+          "label": "摩押归途",
+          "clearKm": 4
+        },
+        "cast": [
+          "naomi",
+          "orpah",
+          "ruth"
+        ]
+      },
+      {
+        "from": 19,
+        "to": 22,
+        "title": "割大麦时回到伯利恒合城惊讶",
+        "event": "拿俄米与路得回到伯利恒正是动手割大麦的时候；全城妇女惊讶相认，拿俄米悲称满满出去空空回来，宜叫她玛拉。",
+        "placeId": "ex_arnon",
+        "toPlaceId": "gp_bethlehem",
+        "placeLabel": "摩押 → 伯利恒",
+        "placeRef": "得 1:19",
+        "approx": true,
+        "placeNote": "二人从摩押归途回到伯利恒（得 1:19），起点承上幕摩押高原（ex_arnon）示意。",
+        "cast": [
+          "naomi",
+          "ruth"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "得 1:19"
+          },
+          {
+            "kind": "wheat",
+            "ref": "得 1:22"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "路得在波阿斯田间拾穗大蒙恩待",
+        "event": "路得辞别拿俄米来到亲族波阿斯田间拾麦穗；波阿斯闻她孝敬婆婆，赞其投靠以色列神翅膀下，赐饼水并嘱仆人抽留大麦，得一伊法。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "波阿斯麦田",
+        "placeRef": "得 2:3",
+        "approx": true,
+        "placeNote": "经文仅记路得「来到田间……恰巧到了波阿斯那块田里」（得 2:3），未指明田块具体方位；台口取伯利恒东侧牧野坡谷耕地一带，仅作示意。",
+        "stage": {
+          "lat": 31.698,
+          "lon": 35.235,
+          "label": "波阿斯麦田",
+          "clearKm": 4
+        },
+        "cast": [
+          "naomi",
+          "ruth",
+          "boaz"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "得 2:5"
+          },
+          {
+            "kind": "wheat",
+            "ref": "得 2:2"
+          },
+          {
+            "kind": "booth",
+            "ref": "得 2:7"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 23,
+        "title": "携麦返家拿俄米认出至近亲属",
+        "event": "路得进城将所拾大麦和剩食交给婆婆；拿俄米欢喜说明波阿斯乃本族至近亲属，嘱她紧随其使女拾穗直到收完大麦和小麦。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "伯利恒城内",
+        "placeRef": "得 2:18",
+        "cast": [
+          "ruth",
+          "naomi"
+        ],
+        "scene": [
+          {
+            "kind": "wheat",
+            "ref": "得 2:19"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "路得夜下禾场求波阿斯衣襟遮盖",
+        "event": "拿俄米教路得沐浴抹膏夜下禾场，等波阿斯吃喝睡卧麦堆旁时掀脚被躺下；波阿斯称赞她贤德，起誓明早若更近亲属不赎必尽本分。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "伯利恒禾场",
+        "placeRef": "得 3:2",
+        "approx": true,
+        "placeNote": "经文仅记拿俄米吩咐路得「下到场上」（得 3:3、6），古近东打谷场多设于城外高坡迎风处，未指明具体位置；台口取伯利恒东侧城外高坡，仅作示意。",
+        "stage": {
+          "lat": 31.701,
+          "lon": 35.224,
+          "label": "伯利恒禾场",
+          "clearKm": 4
+        },
+        "cast": [
+          "naomi",
+          "ruth",
+          "boaz"
+        ],
+        "scene": [
+          {
+            "kind": "wheat",
+            "ref": "得 3:2"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 18,
+        "title": "黎明前赠六簸箕大麦路得归报",
+        "event": "天快亮时波阿斯撮六簸箕大麦放入路得外衣，不使她空手回去见婆婆；拿俄米听后嘱路得安坐等候，深信波阿斯当日必办成此事。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "伯利恒禾场与城内",
+        "placeRef": "得 3:15",
+        "cast": [
+          "boaz",
+          "ruth",
+          "naomi"
+        ],
+        "scene": [
+          {
+            "kind": "wheat",
+            "count": 6,
+            "ref": "得 3:15"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "城门长老前脱鞋立证赎地娶路得",
+        "event": "波阿斯在城门邀十长老与那更近亲属议事；对方因恐有碍己产遂脱鞋让出赎权，波阿斯当众宣告置买以利米勒产业并娶路得，众人同声祝福。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "伯利恒城门",
+        "placeRef": "得 4:1",
+        "approx": true,
+        "placeNote": "经文仅记「波阿斯到了城门」（得 4:1），未指明城门具体方位；台口取伯利恒城门口一带并留白 3 公里避开多余耕牛驼队，仅作示意。",
+        "stage": {
+          "lat": 31.7052,
+          "lon": 35.211,
+          "label": "伯利恒城门",
+          "clearKm": 3
+        },
+        "cast": [
+          "boaz",
+          "kinsman"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "得 4:1"
+          },
+          {
+            "kind": "men",
+            "ref": "得 4:11"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 17,
+        "title": "波阿斯娶路得生子拿俄米作养母",
+        "event": "波阿斯娶路得，神使她怀孕生子；拿俄米抱在怀中作养母，邻舍妇人称颂神未使她断绝亲属，起名叫俄备得，乃耶西之父、大卫之祖。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "伯利恒",
+        "placeRef": "得 4:13",
+        "cast": [
+          "boaz",
+          "ruth",
+          "naomi"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "得 4:14"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 22,
+        "title": "法勒斯至大卫十代家谱",
+        "event": "记述从法勒斯、希斯仑、兰、亚米拿达、拿顺、撒门、波阿斯、俄备得、耶西直到大卫王的十代世系谱系。",
+        "placeId": "gp_bethlehem",
+        "placeLabel": "伯利恒（犹大谱系）",
+        "placeRef": "得 4:18",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "本段为法勒斯至大卫十代家谱总结（得 4:18–22），地点承上文伯利恒。",
+        "cast": []
+      }
+    ]
+  }
+}

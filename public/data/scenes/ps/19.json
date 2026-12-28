@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 19,
+  "status": "reviewed",
+  "description": "大卫颂赞诸天穹苍传扬神的荣耀，太阳如同新郎出洞房、勇士欢然奔路，普照天下；继而赞美耶和华的律法全备、法度确定、训词正直、典章真实，比极多的精金更可羡慕，比蜂房下滴的蜜更甘甜，祈求赦免隐而未现的过错并使言语意念蒙悦纳。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 19:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 19:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 19:1",
+      "verses": "1-14",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "昼夜思想的耶和华律法书卷",
+      "ref": "诗 19:7",
+      "verses": "7-14",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "诸天述说荣耀与律法全备",
+      "focus": [
+        "david",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

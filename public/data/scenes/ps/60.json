@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 60,
+  "status": "reviewed",
+  "description": "大卫与两河间及琐巴的亚兰争战、约押在盐谷击杀一万二千以东人时，大卫因百姓遇艰难哀求神医好裂口，求神为真理扬起旌旗、与军兵同去攻打坚固城与以东地，宣告唯倚靠神才得施展大能。",
+  "place": {
+    "id": "ke_dan",
+    "zh": "亚兰战地一带（推拟）",
+    "ref": "诗 60:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 60:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 60:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "亚兰与盐谷战事中之复兴祷告",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

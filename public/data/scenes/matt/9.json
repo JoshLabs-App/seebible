@@ -1,0 +1,366 @@
+{
+ "book": "matt",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "耶稣上船渡海回到自己的城迦百农，赦免并治好人用褥子抬来的瘫子。往前走时呼召坐在税关上的马太，并在屋里与税吏和罪人坐席，回答法利赛人与约翰门徒的疑问。管会堂的来俯伏求耶稣救已死的女儿；途中患十二年血漏的女人摸他衣裳䍁子立即痊愈；耶稣到管会堂家里撵出吹手和众人，拉着闺女的手使她起来。随后他摸两个瞎子的眼睛使之复明，赶出哑吧身上的鬼，并走遍各城各乡在会堂教训医病，看见众人困苦流离就怜悯他们。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "迦百农与加利利各城",
+  "ref": "太 9:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 9:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "boat",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "far",
+   "at": [
+    -2.5,
+    1.6
+   ],
+   "scale": 1.5,
+   "action": "耶稣渡过海回到自己城里所乘的船",
+   "ref": "太 9:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.4
+   ],
+   "action": "赦罪治病、呼召马太、使闺女起来并走遍各城",
+   "ref": "太 9:6",
+   "verses": "1-38",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "paralytic",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    -0.2
+   ],
+   "action": "由人抬来，得赦罪并起来回家",
+   "ref": "太 9:2",
+   "verses": "2-7",
+   "registered": true,
+   "label": "瘫子"
+  },
+  {
+   "id": "bed_mat",
+   "asset": "prop.bed_mat_paralytic",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    0.25
+   ],
+   "action": "抬瘫子到耶稣跟前的褥子",
+   "ref": "太 9:6",
+   "verses": "2-7",
+   "registered": true
+  },
+  {
+   "id": "scribes_9",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.5,
+    -0.3
+   ],
+   "count": 1,
+   "action": "心里说这人说僭妄的话了",
+   "ref": "太 9:3",
+   "verses": "3-8",
+   "registered": true,
+   "label": "文士"
+  },
+  {
+   "id": "pharisees_11",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.5,
+    -0.3
+   ],
+   "count": 1,
+   "action": "问门徒耶稣为何与税吏罪人同吃",
+   "ref": "太 9:11",
+   "verses": "11-13",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "pharisees_34",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.5,
+    -0.3
+   ],
+   "count": 1,
+   "action": "说他是靠着鬼王赶鬼",
+   "ref": "太 9:34",
+   "verses": "34",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "matthew",
+   "asset": "person.matthew.apostle",
+   "anchor": "front-left",
+   "at": [
+    -0.8,
+    0.0
+   ],
+   "action": "坐在税关上蒙召起来跟从耶稣",
+   "ref": "太 9:9",
+   "verses": "9-13",
+   "registered": true,
+   "label": "马太"
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.35
+   ],
+   "action": "屋里与税吏并罪人一同坐席的筵席桌",
+   "ref": "太 9:10",
+   "verses": "10-17",
+   "registered": true
+  },
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "back-left",
+   "at": [
+    -2.1,
+    -1.5
+   ],
+   "action": "坐席之屋、管会堂的家与两个瞎子进来的房子",
+   "ref": "太 9:10",
+   "verses": "10-31",
+   "registered": true
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -1.4,
+    -0.7
+   ],
+   "count": 1,
+   "action": "同耶稣坐席、跟往管会堂家并听庄稼之嘱",
+   "ref": "太 9:19",
+   "verses": "10-38",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "john_disciples",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "约翰的门徒来问为何耶稣门徒不禁食",
+   "ref": "太 9:14",
+   "verses": "14-17",
+   "registered": true,
+   "label": "约翰门徒"
+  },
+  {
+   "id": "jairus",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    -0.1
+   ],
+   "action": "管会堂的来俯伏求耶稣按手救女儿",
+   "ref": "太 9:18",
+   "verses": "18-26",
+   "registered": true,
+   "label": "管会堂的"
+  },
+  {
+   "id": "hemorrhage_woman",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.5,
+    0.3
+   ],
+   "action": "患十二年血漏，来到背后摸耶稣衣裳䍁子痊愈",
+   "ref": "太 9:20",
+   "verses": "20-22",
+   "registered": true,
+   "label": "血漏妇人"
+  },
+  {
+   "id": "girl",
+   "asset": "person.child.placeholder",
+   "anchor": "left",
+   "at": [
+    -1.4,
+    -1.3
+   ],
+   "action": "管会堂的闺女，被耶稣拉着手起来",
+   "ref": "太 9:25",
+   "verses": "23-25",
+   "registered": true,
+   "label": "闺女"
+  },
+  {
+   "id": "blind_man_1",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.7,
+    0.2
+   ],
+   "action": "两个瞎子之一，跟着喊叫并得摸眼复明",
+   "ref": "太 9:27",
+   "verses": "27-31",
+   "registered": true,
+   "label": "瞎子甲"
+  },
+  {
+   "id": "blind_man_2",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "两个瞎子之二，同信耶稣能医治而看见",
+   "ref": "太 9:27",
+   "verses": "27-31",
+   "registered": true,
+   "label": "瞎子乙"
+  },
+  {
+   "id": "mute_man",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    0.6,
+    0.2
+   ],
+   "action": "鬼附的哑吧，鬼被赶出后说出话来",
+   "ref": "太 9:32",
+   "verses": "32-34",
+   "registered": true,
+   "label": "哑吧"
+  },
+  {
+   "id": "synagogue",
+   "asset": "building.synagogue",
+   "anchor": "back-left",
+   "at": [
+    -2.1,
+    -1.6
+   ],
+   "action": "耶稣走遍各城各乡在其中教训人的会堂",
+   "ref": "太 9:35",
+   "verses": "35-38",
+   "registered": true
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.8,
+    0.5
+   ],
+   "action": "看见神迹惊奇归荣耀与神并跟随耶稣",
+   "ref": "太 9:8",
+   "verses": "1-38",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "回本城赦罪并治好瘫子",
+   "focus": [
+    "boat",
+    "jesus",
+    "paralytic",
+    "bed_mat",
+    "scribes_9",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-17",
+   "title": "税关召马太并与税吏坐席",
+   "focus": [
+    "jesus",
+    "matthew",
+    "dining_table",
+    "house",
+    "disciples",
+    "pharisees_11",
+    "john_disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-26",
+   "title": "医血漏妇人与叫闺女复活",
+   "focus": [
+    "jesus",
+    "jairus",
+    "hemorrhage_woman",
+    "house",
+    "girl",
+    "disciples",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "27-34",
+   "title": "医好两个瞎子与鬼附哑吧",
+   "focus": [
+    "jesus",
+    "blind_man_1",
+    "blind_man_2",
+    "mute_man",
+    "house",
+    "pharisees_34",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "35-38",
+   "title": "走遍各城各乡怜悯众人",
+   "focus": [
+    "jesus",
+    "synagogue",
+    "disciples",
+    "crowd"
+   ]
+  }
+ ]
+}

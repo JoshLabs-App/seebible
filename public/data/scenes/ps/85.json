@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 85,
+  "status": "reviewed",
+  "description": "可拉后裔称谢神已向地施恩、救回被掳的雅各并赦免过犯，再祈求彻底转回止息怒气使百姓欢喜；倾听耶和华应许将平安赐圣民，宣告慈爱诚实相遇、公义平安相亲，地也要多出土产。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 85:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 85:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 85:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "可拉后裔"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "被掳归回祈盼慈爱与公义相亲",
+      "focus": [
+        "korah_sons"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

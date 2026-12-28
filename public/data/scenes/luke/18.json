@@ -1,0 +1,199 @@
+{
+ "book": "luke",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "耶稣设不义的官与寡妇之喻教人常常祷告不可灰心，又向仗着自己是义人藐视别人的设法利赛人与税吏上殿祷告之喻。人抱婴孩来见耶稣，门徒责备却被主招呼让小孩子到他那里来；一个官问如何承受永生，听说要变卖一切分给穷人来跟从便甚忧愁，彼得说已撇下所有的跟从主。耶稣带着十二个门徒三度预言上耶路撒冷必被交给外邦人杀害并第三日复活。将近耶利哥时，坐在路旁讨饭的瞎子呼喊大卫的子孙耶稣可怜，主站住使他立刻看见并一路归荣耀与神。",
+ "place": {
+  "id": "gp_jericho_nt",
+  "zh": "往耶路撒冷途中与将近耶利哥路旁",
+  "ref": "路 18:35"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 18:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.3
+   ],
+   "action": "设祷告二喻、为小孩子祝福、答问永生的官、预言受死复活并医好耶利哥瞎子",
+   "ref": "路 18:1",
+   "verses": "1-43",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 35,
+     "at": [
+      1.4,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "self_righteous",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    0.2
+   ],
+   "count": 1,
+   "action": "仗着自己是义人藐视别人，听法利赛人与税吏祷告之喻",
+   "ref": "路 18:9",
+   "verses": "9-14",
+   "registered": true,
+   "label": "自义之人"
+  },
+  {
+   "id": "parent_holder",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.6,
+    0.5
+   ],
+   "action": "抱着自己的婴孩来见耶稣，要主摸他们",
+   "ref": "路 18:15",
+   "verses": "15-17",
+   "registered": true,
+   "label": "抱婴孩者"
+  },
+  {
+   "id": "child",
+   "asset": "person.child.placeholder",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    0.5
+   ],
+   "action": "被抱来见耶稣，蒙主招呼到他那里去",
+   "ref": "路 18:16",
+   "verses": "15-17",
+   "registered": true,
+   "label": "小孩子"
+  },
+  {
+   "id": "rich_ruler",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    1.1,
+    0.3
+   ],
+   "action": "问该作甚么事可以承受永生，听说要变卖一切分给穷人就甚忧愁",
+   "ref": "路 18:18",
+   "verses": "18-23",
+   "registered": true,
+   "label": "问道的官"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "left",
+   "at": [
+    -1.1,
+    -0.7
+   ],
+   "action": "对主说已经撇下自己所有的跟从你了",
+   "ref": "路 18:28",
+   "verses": "28-34",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "twelve_apostles",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "back-left",
+   "at": [
+    -2.3,
+    -0.4
+   ],
+   "count": 1,
+   "action": "先责备抱婴孩者，后听耶稣预言上耶路撒冷受难与第三日复活",
+   "ref": "路 18:31",
+   "verses": "1-34",
+   "registered": true,
+   "label": "十二门徒"
+  },
+  {
+   "id": "blind_man",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-right",
+   "at": [
+    3.2,
+    0.3
+   ],
+   "action": "坐在耶利哥路旁讨饭，呼叫求怜悯，主使他看见并跟随赞美神",
+   "ref": "路 18:35",
+   "verses": "35-43",
+   "registered": true,
+   "label": "讨饭瞎子",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      2.2,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    2.3,
+    0.9
+   ],
+   "action": "听问谁能得救；至耶利哥前行经过并看见神迹赞美神",
+   "ref": "路 18:36",
+   "verses": "26-43",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "切求伸冤寡妇与二人祷告之喻",
+   "focus": [
+    "jesus",
+    "twelve_apostles",
+    "self_righteous"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-34",
+   "title": "祝福小孩子 · 答富官并预言受难",
+   "focus": [
+    "jesus",
+    "parent_holder",
+    "child",
+    "rich_ruler",
+    "peter",
+    "twelve_apostles"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "35-43",
+   "title": "将近耶利哥医好讨饭瞎子",
+   "focus": [
+    "jesus",
+    "blind_man",
+    "crowd"
+   ]
+  }
+ ]
+}

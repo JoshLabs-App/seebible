@@ -1,0 +1,88 @@
+{
+ "book": "jer",
+ "chapter": 28,
+ "status": "reviewed",
+ "description": "西底家第四年五月，基遍先知哈拿尼雅在耶和华殿中当着祭司和众民折断耶利米颈项上的木轭，妄称二年内巴比伦轭必折断；耶利米随后奉命宣告必改换铁轭且哈拿尼雅当年必死，七月果然应验。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "耶 28:1"
+ },
+ "time": {
+  "zh": "西底家四年五月",
+  "ref": "耶 28:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "在殿中与哈拿尼雅对质并宣告铁轭之谕",
+   "ref": "耶 28:5",
+   "verses": "1-17",
+   "registered": true,
+   "label": "耶利米",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -2.2,
+      0.6
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      -1.0,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hananiah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.2
+   ],
+   "action": "假先知哈拿尼雅在殿中折断木轭，同年七月身亡",
+   "ref": "耶 28:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "哈拿尼雅"
+  },
+  {
+   "id": "priests_crowd",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.4
+   ],
+   "action": "在殿中目睹二先知对质的祭司与众民",
+   "ref": "耶 28:1",
+   "verses": "1-11",
+   "registered": true,
+   "label": "祭司众民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "殿中假先知哈拿尼雅折轭亡",
+   "focus": [
+    "jeremiah",
+    "hananiah",
+    "priests_crowd"
+   ]
+  }
+ ]
+}

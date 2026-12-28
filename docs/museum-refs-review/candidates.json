@@ -1,0 +1,2189 @@
+{
+ "generated": "2026-12-12",
+ "note": "第一阶段候选，未下载、未入库；缩略图直接引用维基共享资源",
+ "cities": {
+  "babylon": {
+   "nameZh": "巴比伦",
+   "cards": {
+    "bab_ishtar_gate": {
+     "nameZh": "伊什塔尔门与游行大道",
+     "nameEn": "Ishtar Gate & Processional Way",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Ishtar Gate in the Pergamon Museum -.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ishtar_Gate_in_the_Pergamon_Museum_-.jpg/960px-Ishtar_Gate_in_the_Pergamon_Museum_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishtar_Gate_in_the_Pergamon_Museum_-.jpg",
+       "author": "Kurt Kaiser",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "柏林佩加蒙博物馆复原的伊什塔尔门正面",
+       "role": "recommended",
+       "reasonZh": "分辨率高、正面构图，釉砖与龙、公牛浮雕清晰，CC0 免署名",
+       "originalWidth": 4608
+      },
+      {
+       "fileName": "Babylon processional way.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Babylon_processional_way.jpg/960px-Babylon_processional_way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon_processional_way.jpg",
+       "author": "Jononmac46",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "游行大道狮子釉砖浮雕",
+       "role": "alternate",
+       "reasonZh": "补足游行大道的狮子饰带",
+       "originalWidth": 3264
+      },
+      {
+       "fileName": "Pergamon Museum Processional Way from Babylon 8127.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pergamon_Museum_Processional_Way_from_Babylon_8127.jpg/960px-Pergamon_Museum_Processional_Way_from_Babylon_8127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pergamon_Museum_Processional_Way_from_Babylon_8127.jpg",
+       "author": "Dosseman",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "佩加蒙馆内游行大道复原墙",
+       "role": "alternate",
+       "reasonZh": "看大道两侧墙面与门前视角",
+       "originalWidth": 8256
+      }
+     ]
+    },
+    "bab_etemenanki_ziggurat": {
+     "nameZh": "埃特曼安吉七层阶梯塔庙",
+     "nameEn": "Etemenanki Ziggurat",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Model of the Etemenanki (Ziggurat of Babylon), Pergamon Museum, Berlin (2006).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Model_of_the_Etemenanki_%28Ziggurat_of_Babylon%29%2C_Pergamon_Museum%2C_Berlin_%282006%29.jpg/960px-Model_of_the_Etemenanki_%28Ziggurat_of_Babylon%29%2C_Pergamon_Museum%2C_Berlin_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_Etemenanki_(Ziggurat_of_Babylon),_Pergamon_Museum,_Berlin_(2006).jpg",
+       "author": "Ywpark2003 Soongsil University, Prof. Yong Woo Park",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "佩加蒙博物馆埃特曼安吉塔庙复原模型",
+       "role": "recommended",
+       "reasonZh": "博物馆实体复原模型，层级与台阶清楚",
+       "originalWidth": 2136
+      },
+      {
+       "fileName": "Remains of the foundations of the Etemnanki Zigurat.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Remains_of_the_foundations_of_the_Etemnanki_Zigurat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remains_of_the_foundations_of_the_Etemnanki_Zigurat.jpg",
+       "author": "Marjon Verburg",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "埃特曼安吉塔基遗存",
+       "role": "alternate",
+       "reasonZh": "唯一的遗址实拍，仅剩基址",
+       "originalWidth": 600
+      },
+      {
+       "fileName": "Etemenanki Berlin.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Etemenanki_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Etemenanki_Berlin.jpg",
+       "author": "O.Mustafin",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "埃特曼安吉模型（柏林）",
+       "role": "alternate",
+       "reasonZh": "另一角度的模型照",
+       "originalWidth": 800
+      }
+     ]
+    },
+    "bab_tower_of_babel_link": {
+     "nameZh": "示拿巴别塔与埃特曼安吉历史对应考",
+     "nameEn": "Tower of Babel & Etemenanki Identification",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Model of the Etemenanki (Ziggurat of Babylon), Pergamon Museum, Berlin (2006).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Model_of_the_Etemenanki_%28Ziggurat_of_Babylon%29%2C_Pergamon_Museum%2C_Berlin_%282006%29.jpg/960px-Model_of_the_Etemenanki_%28Ziggurat_of_Babylon%29%2C_Pergamon_Museum%2C_Berlin_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_Etemenanki_(Ziggurat_of_Babylon),_Pergamon_Museum,_Berlin_(2006).jpg",
+       "author": "Ywpark2003 Soongsil University, Prof. Yong Woo Park",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "佩加蒙博物馆埃特曼安吉模型（与巴别塔对应的塔庙）",
+       "role": "recommended",
+       "reasonZh": "「埃萨吉尔泥板」本身无合规授权照片，用模型代表塔庙形制",
+       "originalWidth": 2136
+      },
+      {
+       "fileName": "Remains of the foundations of the Etemnanki Zigurat.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Remains_of_the_foundations_of_the_Etemnanki_Zigurat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remains_of_the_foundations_of_the_Etemnanki_Zigurat.jpg",
+       "author": "Marjon Verburg",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "埃特曼安吉塔基遗存",
+       "role": "alternate",
+       "reasonZh": "对应遗址现状",
+       "originalWidth": 600
+      }
+     ]
+    },
+    "bab_southern_palace_throne": {
+     "nameZh": "尼布甲尼撒二世南宫与宝座厅",
+     "nameEn": "Southern Palace & Throne Room",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "The ancient city of Babylon, Iraq.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_ancient_city_of_Babylon%2C_Iraq.jpg/960px-The_ancient_city_of_Babylon%2C_Iraq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_ancient_city_of_Babylon,_Iraq.jpg",
+       "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "巴比伦遗址宫殿区复建墙体",
+       "role": "recommended",
+       "reasonZh": "检索到的合规照片中最贴近宫殿区；注意是上世纪复建墙，非原物",
+       "originalWidth": 2048
+      },
+      {
+       "fileName": "Ruins of the North Palace of Nebuchadnezzar II at Babylon, Saddam's palace appear on the background.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ruins_of_the_North_Palace_of_Nebuchadnezzar_II_at_Babylon%2C_Saddam%27s_palace_appear_on_the_background.jpg/960px-Ruins_of_the_North_Palace_of_Nebuchadnezzar_II_at_Babylon%2C_Saddam%27s_palace_appear_on_the_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_North_Palace_of_Nebuchadnezzar_II_at_Babylon,_Saddam%27s_palace_appear_on_the_background.jpg",
+       "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "北宫遗址（非南宫）",
+       "role": "alternate",
+       "reasonZh": "只是旁证，勿当作宝座厅",
+       "originalWidth": 2048
+      }
+     ]
+    },
+    "bab_jehoiachin_rations": {
+     "nameZh": "约雅斤王口粮楔形文字泥板",
+     "nameEn": "Jehoiachin's Rations Tablets (VAT 16288)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Jehoiachin Ration Tablet.JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Jehoiachin_Ration_Tablet.JPG/960px-Jehoiachin_Ration_Tablet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jehoiachin_Ration_Tablet.JPG",
+       "author": "Scallaham",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "约雅斤口粮泥板（佩加蒙馆）",
+       "role": "recommended",
+       "reasonZh": "直接拍摄该泥板",
+       "originalWidth": 2157
+      },
+      {
+       "fileName": "Jehoiachin Ration Tablet detail.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jehoiachin_Ration_Tablet_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jehoiachin_Ration_Tablet_detail.jpg",
+       "author": "Scallaham",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "口粮泥板细部",
+       "role": "alternate",
+       "reasonZh": "楔形文字近景",
+       "originalWidth": 816
+      }
+     ]
+    },
+    "bab_double_city_walls": {
+     "nameZh": "英古尔-恩利尔双道城墙体系",
+     "nameEn": "Double Walls (Imgur-Enlil & Nimit-Enlil)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Iraq. Babylon 'the great.' Various views of the crumbling ruins. Brick walls and towers near the Ishtar gate LOC matpc.16079.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._Brick_walls_and_towers_near_the_Ishtar_gate_LOC_matpc.16079.jpg/960px-Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._Brick_walls_and_towers_near_the_Ishtar_gate_LOC_matpc.16079.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._Brick_walls_and_towers_near_the_Ishtar_gate_LOC_matpc.16079.jpg",
+       "author": "Matson Collection",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "巴比伦城墙砖砌遗存（美国国会图书馆旧照）",
+       "role": "recommended",
+       "reasonZh": "公有领域，早期遗址实景",
+       "originalWidth": 4530
+      },
+      {
+       "fileName": "Detailed measurements of inner city wall of Imgur-Enlil, 605-562 BCE, Sippar or Babylon ,Currently at the British Museum.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Detailed_measurements_of_inner_city_wall_of_Imgur-Enlil%2C_605-562_BCE%2C_Sippar_or_Babylon_%2CCurrently_at_the_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detailed_measurements_of_inner_city_wall_of_Imgur-Enlil,_605-562_BCE,_Sippar_or_Babylon_,Currently_at_the_British_Museum.jpg",
+       "author": "SpeakingArch",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "内城墙英古尔-恩利尔尺寸图",
+       "role": "alternate",
+       "reasonZh": "带实测数据的示意图，非实物",
+       "originalWidth": 736
+      }
+     ]
+    },
+    "bab_cyrus_cylinder": {
+     "nameZh": "古列圆柱与波斯归回诏互证",
+     "nameEn": "Cyrus Cylinder (ME 90920)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Cyrus Cylinder, Babylon, Iraq, mid 500s BC, cuneiform on clay - British Museum - DSC01316.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cyrus_Cylinder%2C_Babylon%2C_Iraq%2C_mid_500s_BC%2C_cuneiform_on_clay_-_British_Museum_-_DSC01316.jpg/960px-Cyrus_Cylinder%2C_Babylon%2C_Iraq%2C_mid_500s_BC%2C_cuneiform_on_clay_-_British_Museum_-_DSC01316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder,_Babylon,_Iraq,_mid_500s_BC,_cuneiform_on_clay_-_British_Museum_-_DSC01316.jpg",
+       "author": "Daderot",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "大英博物馆藏古列圆柱",
+       "role": "recommended",
+       "reasonZh": "CC0，拍摄清楚",
+       "originalWidth": 4321
+      },
+      {
+       "fileName": "Cyrus Cylinder - British Museum - Joy of Museums.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Cyrus_Cylinder_-_British_Museum_-_Joy_of_Museums.jpg/960px-Cyrus_Cylinder_-_British_Museum_-_Joy_of_Museums.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder_-_British_Museum_-_Joy_of_Museums.jpg",
+       "author": "Joyofmuseums",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "古列圆柱馆内展示",
+       "role": "alternate",
+       "reasonZh": "带展柜环境",
+       "originalWidth": 5617
+      },
+      {
+       "fileName": "Cyrus Cylinder front.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Cyrus_Cylinder_front.jpg/960px-Cyrus_Cylinder_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder_front.jpg",
+       "author": "Prioryman",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "古列圆柱正面",
+       "role": "alternate",
+       "reasonZh": "CC BY-SA 3.0 备选",
+       "originalWidth": 2968
+      }
+     ]
+    },
+    "bab_euphrates_canals": {
+     "nameZh": "幼发拉底河古道与巴比伦运河网",
+     "nameEn": "Euphrates & Babylonian Canal Network",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Babylon, Iraq (ASTER).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Babylon%2C_Iraq_%28ASTER%29.jpg/960px-Babylon%2C_Iraq_%28ASTER%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon,_Iraq_(ASTER).jpg",
+       "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "巴比伦遗址卫星影像（ASTER）",
+       "role": "recommended",
+       "reasonZh": "可看遗址与幼发拉底河位置关系",
+       "originalWidth": 1400
+      },
+      {
+       "fileName": "Iraq. River scenes on the Euphrates taken at Hilla. 'By the rivers of Babylon.' An opalescent river scene LOC matpc.16128.tif",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Iraq._River_scenes_on_the_Euphrates_taken_at_Hilla._%27By_the_rivers_of_Babylon.%27_An_opalescent_river_scene_LOC_matpc.16128.tif/lossy-page1-960px-Iraq._River_scenes_on_the_Euphrates_taken_at_Hilla._%27By_the_rivers_of_Babylon.%27_An_opalescent_river_scene_LOC_matpc.16128.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraq._River_scenes_on_the_Euphrates_taken_at_Hilla._%27By_the_rivers_of_Babylon.%27_An_opalescent_river_scene_LOC_matpc.16128.tif",
+       "author": "Matson Collection",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "希拉附近幼发拉底河旧照",
+       "role": "alternate",
+       "reasonZh": "河道实景，公有领域",
+       "originalWidth": 4582
+      }
+     ]
+    },
+    "bab_chebar_canal": {
+     "nameZh": "以西结书迦巴鲁河（大运河 Naru Kabari）",
+     "nameEn": "Chebar Canal (Naru Kabari)",
+     "status": "none",
+     "photos": [],
+     "noPhotoReasonZh": "两次检索（Kebar/Shatt al-Nil/Nippur 运河）均未命中授权合规的实物照片；该运河是历史水道，现场无可拍遗迹"
+    }
+   }
+  },
+  "capernaum": {
+   "nameZh": "迦百农",
+   "cards": {
+    "cap_first_century_basalt_synagogue": {
+     "nameZh": "一世纪黑玄武岩会堂地层",
+     "nameEn": "1st-Century Black Basalt Synagogue Stratum",
+     "status": "none",
+     "photos": [],
+     "noPhotoReasonZh": "检索到的会堂照片均为四世纪白石灰岩会堂；一世纪玄武岩地基在地下，未找到合规授权的单独照片"
+    },
+    "cap_fourth_century_limestone_synagogue": {
+     "nameZh": "四世纪白石灰岩大礼堂会堂",
+     "nameEn": "4th-Century White Limestone Synagogue",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "106090 the ancient synagogue in capernaum PikiWiki Israel.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/106090_the_ancient_synagogue_in_capernaum_PikiWiki_Israel.jpg/960px-106090_the_ancient_synagogue_in_capernaum_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:106090_the_ancient_synagogue_in_capernaum_PikiWiki_Israel.jpg",
+       "author": "שלמה רודד",
+       "license": "CC BY 2.5",
+       "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+       "captionZh": "迦百农白石灰岩会堂遗址",
+       "role": "recommended",
+       "reasonZh": "唯一命中的合规照片，视角完整",
+       "originalWidth": 4032
+      }
+     ]
+    },
+    "cap_house_of_peter_insula": {
+     "nameZh": "彼得之家与圣宅区（Insula Sacra）",
+     "nameEn": "House of Peter & Insula Sacra",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Holy Land 2016 P0456 Capernaum ruins of Saint Peters House under Saint Peter Church.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Holy_Land_2016_P0456_Capernaum_ruins_of_Saint_Peters_House_under_Saint_Peter_Church.jpg/960px-Holy_Land_2016_P0456_Capernaum_ruins_of_Saint_Peters_House_under_Saint_Peter_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0456_Capernaum_ruins_of_Saint_Peters_House_under_Saint_Peter_Church.jpg",
+       "author": "Fallaner",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "圣彼得教堂下的彼得之家遗址",
+       "role": "recommended",
+       "reasonZh": "直接拍到住宅遗迹",
+       "originalWidth": 5184
+      },
+      {
+       "fileName": "Capernaum-inside the Church of the House of St. Peter (14530058481).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Capernaum-inside_the_Church_of_the_House_of_St._Peter_%2814530058481%29.jpg/960px-Capernaum-inside_the_Church_of_the_House_of_St._Peter_%2814530058481%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capernaum-inside_the_Church_of_the_House_of_St._Peter_(14530058481).jpg",
+       "author": "Israel_photo_gallery",
+       "license": "CC BY-SA 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+       "captionZh": "教堂内俯视遗址",
+       "role": "alternate",
+       "reasonZh": "高清全景",
+       "originalWidth": 11180
+      }
+     ]
+    },
+    "cap_octagonal_memorial_church": {
+     "nameZh": "五世纪拜占庭八角纪念教堂",
+     "nameEn": "5th-Century Octagonal Memorial Church",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Holy Land 2016 P0452 Capernaum Saint Peter Church.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Holy_Land_2016_P0452_Capernaum_Saint_Peter_Church.jpg/960px-Holy_Land_2016_P0452_Capernaum_Saint_Peter_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0452_Capernaum_Saint_Peter_Church.jpg",
+       "author": "Fallaner",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "彼得纪念教堂（现代教堂覆盖八角遗址）",
+       "role": "recommended",
+       "reasonZh": "能看到八角形外观",
+       "originalWidth": 5184
+      },
+      {
+       "fileName": "Cafarnao - Saint Peter church 1.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Cafarnao_-_Saint_Peter_church_1.jpg/960px-Cafarnao_-_Saint_Peter_church_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cafarnao_-_Saint_Peter_church_1.jpg",
+       "author": "Croberto68",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "教堂外观",
+       "role": "alternate",
+       "reasonZh": "公有领域",
+       "originalWidth": 2272
+      }
+     ]
+    },
+    "cap_galilee_fishing_boat": {
+     "nameZh": "一世纪加利利海木质渔船",
+     "nameEn": "1st-Century Sea of Galilee Boat (Ginosar)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Ancient Sea of Galilee Boat 1st Century AD at Yigal Allon Centre Ginosar Israel.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg/960px-Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+       "author": "Ywpark2003 Prof. Yong Woo Park",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "吉诺萨出土一世纪加利利渔船",
+       "role": "recommended",
+       "reasonZh": "CC0，实物照",
+       "originalWidth": 2560
+      },
+      {
+       "fileName": "Ginosar-Yigal Allon Museum-08-Boot-2010-gje.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ginosar-Yigal_Allon_Museum-08-Boot-2010-gje.jpg/960px-Ginosar-Yigal_Allon_Museum-08-Boot-2010-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginosar-Yigal_Allon_Museum-08-Boot-2010-gje.jpg",
+       "author": "Gerd Eichmann",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "渔船另一角度",
+       "role": "alternate",
+       "reasonZh": "船体结构",
+       "originalWidth": 4707
+      },
+      {
+       "fileName": "Ginosar-Yigal Allon Museum-10-Boot-Zeichnung-2010-gje.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ginosar-Yigal_Allon_Museum-10-Boot-Zeichnung-2010-gje.jpg/960px-Ginosar-Yigal_Allon_Museum-10-Boot-Zeichnung-2010-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginosar-Yigal_Allon_Museum-10-Boot-Zeichnung-2010-gje.jpg",
+       "author": "Gerd Eichmann",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "渔船结构图",
+       "role": "alternate",
+       "reasonZh": "带示意图",
+       "originalWidth": 4927
+      }
+     ]
+    },
+    "cap_basalt_insula_houses": {
+     "nameZh": "黑玄武岩合院民居与芦苇泥顶",
+     "nameEn": "Black Basalt Insulae Courtyard Houses",
+     "status": "none",
+     "photos": [],
+     "noPhotoReasonZh": "检索连续两次 429 限流失败，按规则跳过，待重试"
+    },
+    "cap_basalt_millstones_presses": {
+     "nameZh": "火山玄武岩驴拉大磨石与榨油装置",
+     "nameEn": "Basalt Millstones & Olive Presses",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Lower mill-stone at Capernaum (5830976474).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lower_mill-stone_at_Capernaum_%285830976474%29.jpg/960px-Lower_mill-stone_at_Capernaum_%285830976474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_mill-stone_at_Capernaum_(5830976474).jpg",
+       "author": "Ian Scott",
+       "license": "CC BY-SA 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+       "captionZh": "迦百农玄武岩磨石",
+       "role": "recommended",
+       "reasonZh": "实物近景",
+       "originalWidth": 4000
+      },
+      {
+       "fileName": "Olive processing installation at Capernaum (5825768989).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Olive_processing_installation_at_Capernaum_%285825768989%29.jpg/960px-Olive_processing_installation_at_Capernaum_%285825768989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olive_processing_installation_at_Capernaum_(5825768989).jpg",
+       "author": "Ian Scott",
+       "license": "CC BY-SA 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+       "captionZh": "迦百农榨油装置",
+       "role": "alternate",
+       "reasonZh": "榨油设施",
+       "originalWidth": 4000
+      },
+      {
+       "fileName": "Capernaum roman olive press by David Shankbone.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Capernaum_roman_olive_press_by_David_Shankbone.jpg/960px-Capernaum_roman_olive_press_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capernaum_roman_olive_press_by_David_Shankbone.jpg",
+       "author": "David Shankbone",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "罗马式榨油机构件",
+       "role": "alternate",
+       "reasonZh": "另一角度",
+       "originalWidth": 3264
+      }
+     ]
+    },
+    "cap_via_maris_customs": {
+     "nameZh": "沿海大道 Via Maris 与马太税关",
+     "nameEn": "Via Maris & Capernaum Customs Post",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Via Maris 0672 (520285798).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Via_Maris_0672_%28520285798%29.jpg/960px-Via_Maris_0672_%28520285798%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Maris_0672_(520285798).jpg",
+       "author": "James Emery from Douglasville, United States",
+       "license": "CC BY 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+       "captionZh": "沿海大道（Via Maris）路段",
+       "role": "recommended",
+       "reasonZh": "标注为 Via Maris 的现场照；与税关无直接关联",
+       "originalWidth": 3264
+      }
+     ]
+    },
+    "cap_spring_gennesaret": {
+     "nameZh": "约瑟夫斯所记「迦百农泉」确址考",
+     "nameEn": "Spring of Capharnaum (Tabgha vs Village Spring)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Northern views. Ain Tabgha. Copious spring LOC matpc.15349.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Northern_views._Ain_Tabgha._Copious_spring_LOC_matpc.15349.jpg/960px-Northern_views._Ain_Tabgha._Copious_spring_LOC_matpc.15349.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_views._Ain_Tabgha._Copious_spring_LOC_matpc.15349.jpg",
+       "author": "Matson Collection",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "塔布加泉（Ain Tabgha）旧照",
+       "role": "recommended",
+       "reasonZh": "公有领域，为约瑟夫斯所记泉的候选之一",
+       "originalWidth": 4524
+      }
+     ]
+    }
+   }
+  },
+  "ur_shinar": {
+   "nameZh": "吾珥与示拿",
+   "cards": {
+    "ur_nanna_ziggurat": {
+     "nameZh": "乌尔南穆月神南纳大塔庙",
+     "nameEn": "Great Ziggurat of Ur (Nanna)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Ziggurat of Ur Site in Nasiriyah 16.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ziggurat_of_Ur_Site_in_Nasiriyah_16.jpg/960px-Ziggurat_of_Ur_Site_in_Nasiriyah_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Site_in_Nasiriyah_16.jpg",
+       "author": "Alli Khalil",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "吾珥大塔庙正面与台阶",
+       "role": "recommended",
+       "reasonZh": "高分辨率正面",
+       "originalWidth": 7728
+      },
+      {
+       "fileName": "Ur-Ziggurat Stairs.JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ur-Ziggurat_Stairs.JPG/960px-Ur-Ziggurat_Stairs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ur-Ziggurat_Stairs.JPG",
+       "author": "Aziz1005",
+       "license": "CC BY 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+       "captionZh": "塔庙台阶近景",
+       "role": "alternate",
+       "reasonZh": "台阶结构",
+       "originalWidth": 2048
+      },
+      {
+       "fileName": "Ziggurat of Ur Iraq.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Ziggurat_of_Ur_Iraq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Iraq.jpg",
+       "author": "Russell Petcoff",
+       "license": "CC BY 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+       "captionZh": "塔庙侧面",
+       "role": "alternate",
+       "reasonZh": "CC BY 2.0",
+       "originalWidth": 480
+      }
+     ]
+    },
+    "ur_royal_cemeteries": {
+     "nameZh": "吾珥王陵与公羊金工遗珍",
+     "nameEn": "Royal Cemetery of Ur (Ram in a Thicket)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Ur, 2600 BC, Ram in the Thicket, Great Death Pit (9817443435).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ur%2C_2600_BC%2C_Ram_in_the_Thicket%2C_Great_Death_Pit_%289817443435%29.jpg/960px-Ur%2C_2600_BC%2C_Ram_in_the_Thicket%2C_Great_Death_Pit_%289817443435%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ur,_2600_BC,_Ram_in_the_Thicket,_Great_Death_Pit_(9817443435).jpg",
+       "author": "Gary Todd from Xinzheng, China",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "「灌木丛中的公羊」（吾珥王陵出土）",
+       "role": "recommended",
+       "reasonZh": "CC0，实物",
+       "originalWidth": 1161
+      },
+      {
+       "fileName": "Ram in the thicket (8).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ram_in_the_thicket_%288%29.jpg/960px-Ram_in_the_thicket_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ram_in_the_thicket_(8).jpg",
+       "author": "Torquatus",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "公羊另一角度",
+       "role": "alternate",
+       "reasonZh": "细部",
+       "originalWidth": 3072
+      },
+      {
+       "fileName": "Royal Tombs of Ur Objects from tomb PG 580.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Royal_Tombs_of_Ur_Objects_from_tomb_PG_580.jpg/960px-Royal_Tombs_of_Ur_Objects_from_tomb_PG_580.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Tombs_of_Ur_Objects_from_tomb_PG_580.jpg",
+       "author": "Gary Todd",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "王陵出土器物",
+       "role": "alternate",
+       "reasonZh": "CC0",
+       "originalWidth": 3032
+      }
+     ]
+    },
+    "ur_courtyard_houses": {
+     "nameZh": "吾珥中青铜时代泥砖合院民居",
+     "nameEn": "Old Babylonian / Isin-Larsa Courtyard Houses",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Flickr - The U.S. Army - Soldiers explore the biblical home of Abraham.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Flickr_-_The_U.S._Army_-_Soldiers_explore_the_biblical_home_of_Abraham.jpg/960px-Flickr_-_The_U.S._Army_-_Soldiers_explore_the_biblical_home_of_Abraham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Soldiers_explore_the_biblical_home_of_Abraham.jpg",
+       "author": "The U.S. Army",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "吾珥遗址「亚伯拉罕之家」",
+       "role": "recommended",
+       "reasonZh": "公有领域，遗址实拍；注意此「亚伯拉罕之家」为传统称谓",
+       "originalWidth": 2161
+      },
+      {
+       "fileName": "Ur 1 old street.png",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ur_1_old_street.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ur_1_old_street.png",
+       "author": "Zunkir",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "吾珥旧街平面/图示",
+       "role": "alternate",
+       "reasonZh": "非实物",
+       "originalWidth": 513
+      }
+     ]
+    },
+    "ur_ancient_persian_gulf": {
+     "nameZh": "中青铜古波斯湾海岸与吾珥河港",
+     "nameEn": "Mid-Bronze Persian Gulf Shoreline at Ur",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Iraq. Ur. (So called of the Chaldees). A general view of the ruins LOC matpc.16102.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Iraq._Ur._%28So_called_of_the_Chaldees%29._A_general_view_of_the_ruins_LOC_matpc.16102.jpg/960px-Iraq._Ur._%28So_called_of_the_Chaldees%29._A_general_view_of_the_ruins_LOC_matpc.16102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraq._Ur._(So_called_of_the_Chaldees)._A_general_view_of_the_ruins_LOC_matpc.16102.jpg",
+       "author": "Matson Collection",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "吾珥遗址全景（旧照）",
+       "role": "recommended",
+       "reasonZh": "只能展示遗址位置，古海岸线无照片",
+       "originalWidth": 4548
+      }
+     ]
+    },
+    "haran_beehive_wells": {
+     "nameZh": "哈兰圆顶土屋与列祖取妻水井",
+     "nameEn": "Haran Beehive Mudbrick & Patriarchal Well",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Harran Beehive houses 195.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Harran_Beehive_houses_195.jpg/960px-Harran_Beehive_houses_195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harran_Beehive_houses_195.jpg",
+       "author": "Dosseman",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "哈兰蜂巢形土屋",
+       "role": "recommended",
+       "reasonZh": "清晰的圆顶屋实拍",
+       "originalWidth": 6399
+      },
+      {
+       "fileName": "Beehive houses in Harran - panoramio.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Beehive_houses_in_Harran_-_panoramio.jpg/960px-Beehive_houses_in_Harran_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beehive_houses_in_Harran_-_panoramio.jpg",
+       "author": "Alen Ištoković",
+       "license": "CC BY 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+       "captionZh": "蜂巢屋群",
+       "role": "alternate",
+       "reasonZh": "CC BY 3.0",
+       "originalWidth": 2592
+      }
+     ]
+    },
+    "ararat_noah_ark_tebah": {
+     "nameZh": "亚拉腊山区与平顶方舟木箱（Tebah）",
+     "nameEn": "Mountains of Ararat & Noah's Ark (Tebah)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Mount Ararat, Two volcanic cones, Ararat Plain, Armenia.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Mount_Ararat%2C_Two_volcanic_cones%2C_Ararat_Plain%2C_Armenia.jpg/960px-Mount_Ararat%2C_Two_volcanic_cones%2C_Ararat_Plain%2C_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Ararat,_Two_volcanic_cones,_Ararat_Plain,_Armenia.jpg",
+       "author": "Vyacheslav Argenberg",
+       "license": "CC BY 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+       "captionZh": "亚拉腊山（地貌）",
+       "role": "recommended",
+       "reasonZh": "方舟无实物，仅可给山区地貌；勿当作方舟遗存",
+       "originalWidth": 4912
+      }
+     ]
+    },
+    "bab_babel_brick_bitumen": {
+     "nameZh": "示拿平原烧砖与天然石漆灰泥",
+     "nameEn": "Shinar Kiln-Baked Brick & Bitumen Mortar",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Stamped mud-brick of king Nebuchadnezzar II at Babylon, Iraq, 6th century BC.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Stamped_mud-brick_of_king_Nebuchadnezzar_II_at_Babylon%2C_Iraq%2C_6th_century_BC.jpg/960px-Stamped_mud-brick_of_king_Nebuchadnezzar_II_at_Babylon%2C_Iraq%2C_6th_century_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stamped_mud-brick_of_king_Nebuchadnezzar_II_at_Babylon,_Iraq,_6th_century_BC.jpg",
+       "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "尼布甲尼撒二世印记砖",
+       "role": "recommended",
+       "reasonZh": "实物砖，可见烧砖形制",
+       "originalWidth": 2048
+      },
+      {
+       "fileName": "A stamped brick at the ancient city of Babylon, bearing the name of Saddam Hussein, 1988 AD.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/A_stamped_brick_at_the_ancient_city_of_Babylon%2C_bearing_the_name_of_Saddam_Hussein%2C_1988_AD.jpg/960px-A_stamped_brick_at_the_ancient_city_of_Babylon%2C_bearing_the_name_of_Saddam_Hussein%2C_1988_AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_stamped_brick_at_the_ancient_city_of_Babylon,_bearing_the_name_of_Saddam_Hussein,_1988_AD.jpg",
+       "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "萨达姆印记复建砖",
+       "role": "alternate",
+       "reasonZh": "属现代复建，仅作对照",
+       "originalWidth": 2048
+      }
+     ]
+    },
+    "damascus_abraham_corridor": {
+     "nameZh": "大马士革绿洲与两河—迦南古商道",
+     "nameEn": "Damascus Oasis & Patriarchal Trade Route",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "ISS-36 Damascus, Syria.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/ISS-36_Damascus%2C_Syria.jpg/960px-ISS-36_Damascus%2C_Syria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS-36_Damascus,_Syria.jpg",
+       "author": "NASA",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "大马士革绿洲卫星照",
+       "role": "recommended",
+       "reasonZh": "能看出绿洲与荒漠对比",
+       "originalWidth": 4288
+      },
+      {
+       "fileName": "Damascus Old Town Midhat Pasha Street.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Damascus_Old_Town_Midhat_Pasha_Street.jpg/960px-Damascus_Old_Town_Midhat_Pasha_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus_Old_Town_Midhat_Pasha_Street.jpg",
+       "author": "Amani Sharaa",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "大马士革老城街道",
+       "role": "alternate",
+       "reasonZh": "CC0，现代城市面貌",
+       "originalWidth": 2368
+      }
+     ]
+    }
+   }
+  },
+  "sinai_tabernacle": {
+   "nameZh": "西奈与旷野会幕",
+   "cards": {
+    "sinai_wilderness_tabernacle": {
+     "nameZh": "旷野会幕营地与四层罩棚圣幕",
+     "nameEn": "Wilderness Tabernacle & Outer Courtyard",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "OhelMoedTimna.JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/OhelMoedTimna.JPG/960px-OhelMoedTimna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:OhelMoedTimna.JPG",
+       "author": "יעקב",
+       "license": "CC BY 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+       "captionZh": "提姆纳公园会幕全尺寸复原",
+       "role": "recommended",
+       "reasonZh": "实体复原，含外院",
+       "originalWidth": 2048
+      },
+      {
+       "fileName": "Stiftshuette Modell Timnapark.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Stiftshuette_Modell_Timnapark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stiftshuette_Modell_Timnapark.jpg",
+       "author": "Ruk7",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "提姆纳会幕模型",
+       "role": "alternate",
+       "reasonZh": "另一视角",
+       "originalWidth": 800
+      },
+      {
+       "fileName": "Bijbels Museum-Detail from a model of the tabernacle.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bijbels_Museum-Detail_from_a_model_of_the_tabernacle.jpg/960px-Bijbels_Museum-Detail_from_a_model_of_the_tabernacle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bijbels_Museum-Detail_from_a_model_of_the_tabernacle.jpg",
+       "author": "Yair Haklai",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "圣经博物馆会幕模型细部",
+       "role": "alternate",
+       "reasonZh": "荷兰圣经博物馆模型",
+       "originalWidth": 3264
+      }
+     ]
+    },
+    "sinai_ark_of_covenant": {
+     "nameZh": "包金约柜与施恩座二基路伯",
+     "nameEn": "Ark of the Covenant & Mercy Seat",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Ark of covenant replica.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Ark_of_covenant_replica.jpg/960px-Ark_of_covenant_replica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ark_of_covenant_replica.jpg",
+       "author": "Graph+sas",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "约柜现代复制品",
+       "role": "recommended",
+       "reasonZh": "约柜无实物；此为复制品，仅作形制参考",
+       "originalWidth": 1840
+      },
+      {
+       "fileName": "Arcaalianza.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Arcaalianza.jpg/960px-Arcaalianza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arcaalianza.jpg",
+       "author": "Kuro riu",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "约柜复制品",
+       "role": "alternate",
+       "reasonZh": "CC0",
+       "originalWidth": 1094
+      }
+     ]
+    },
+    "sinai_portable_bronze_altar": {
+     "nameZh": "外院附杠便携青铜燔祭坛",
+     "nameEn": "Portable Bronze Altar with Carrying Poles",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Tabernacle Courtyard.png",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tabernacle_Courtyard.png/960px-Tabernacle_Courtyard.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabernacle_Courtyard.png",
+       "author": "ChatGPT",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "会幕外院复原图",
+       "role": "recommended",
+       "reasonZh": "公有领域插图，非实物",
+       "originalWidth": 1535
+      },
+      {
+       "fileName": "Tabernacle-view.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tabernacle-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabernacle-view.jpg",
+       "author": "Gabriel L. Fink",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "会幕复原",
+       "role": "alternate",
+       "reasonZh": "CC BY-SA 3.0",
+       "originalWidth": 663
+      }
+     ]
+    },
+    "sinai_golden_lampstand_menorah": {
+     "nameZh": "纯金七枝灯台（Menorah）",
+     "nameEn": "Golden Lampstand (Menorah)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Arch of Titus Menorah 22.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Arch_of_Titus_Menorah_22.jpg/960px-Arch_of_Titus_Menorah_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah_22.jpg",
+       "author": "original file by Steerpike",
+       "license": "CC BY 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+       "captionZh": "提多凯旋门浮雕上的圣殿灯台",
+       "role": "recommended",
+       "reasonZh": "唯一古代同期图像证据",
+       "originalWidth": 1575
+      },
+      {
+       "fileName": "Menorah (Arc de Titus, Rome).jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Menorah_%28Arc_de_Titus%2C_Rome%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menorah_(Arc_de_Titus,_Rome).jpg",
+       "author": "Gunnar Bach Pedersen",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "提多门灯台浮雕",
+       "role": "alternate",
+       "reasonZh": "CC0",
+       "originalWidth": 455
+      }
+     ]
+    },
+    "sinai_table_of_showbread": {
+     "nameZh": "包金陈设饼桌（常设十二饼）",
+     "nameEn": "Table of Showbread",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Timna Tabernacle Table of Showbread.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Timna_Tabernacle_Table_of_Showbread.jpg/960px-Timna_Tabernacle_Table_of_Showbread.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timna_Tabernacle_Table_of_Showbread.jpg",
+       "author": "Ori229",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "提姆纳复原的陈设饼桌",
+       "role": "recommended",
+       "reasonZh": "复原品",
+       "originalWidth": 2068
+      },
+      {
+       "fileName": "Table of Shewbread (39793941122).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Table_of_Shewbread_%2839793941122%29.jpg/960px-Table_of_Shewbread_%2839793941122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Table_of_Shewbread_(39793941122).jpg",
+       "author": "Ben P L",
+       "license": "CC BY 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+       "captionZh": "陈设饼桌复制品",
+       "role": "alternate",
+       "reasonZh": "CC BY 2.0",
+       "originalWidth": 3607
+      }
+     ]
+    },
+    "sinai_golden_incense_altar": {
+     "nameZh": "幔子前包金烧香坛",
+     "nameEn": "Golden Altar of Incense",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Timna Tabernacle Incense altar.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Timna_Tabernacle_Incense_altar.jpg/960px-Timna_Tabernacle_Incense_altar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timna_Tabernacle_Incense_altar.jpg",
+       "author": "Ori229",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "提姆纳复原的烧香坛",
+       "role": "recommended",
+       "reasonZh": "复原品",
+       "originalWidth": 1920
+      },
+      {
+       "fileName": "Tabernacle Incense (39116502154).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Tabernacle_Incense_%2839116502154%29.jpg/960px-Tabernacle_Incense_%2839116502154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabernacle_Incense_(39116502154).jpg",
+       "author": "Ben P L",
+       "license": "CC BY 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+       "captionZh": "烧香坛复制品",
+       "role": "alternate",
+       "reasonZh": "CC BY 2.0",
+       "originalWidth": 4804
+      }
+     ]
+    },
+    "sinai_jebel_musa_horab": {
+     "nameZh": "西奈山 / 何烈山确址考（杰贝勒穆萨说等）",
+     "nameEn": "Mount Sinai / Horeb (Candidate Sites)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Mount Sinai morning 01.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mount_Sinai_morning_01.jpg/960px-Mount_Sinai_morning_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Sinai_morning_01.jpg",
+       "author": "Abraham",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "杰贝勒穆萨（西奈山）晨景",
+       "role": "recommended",
+       "reasonZh": "山体全貌",
+       "originalWidth": 2272
+      },
+      {
+       "fileName": "Sunrise from the summit of Mount Sinai or Gabal Musa.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sunrise_from_the_summit_of_Mount_Sinai_or_Gabal_Musa.jpg/960px-Sunrise_from_the_summit_of_Mount_Sinai_or_Gabal_Musa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_from_the_summit_of_Mount_Sinai_or_Gabal_Musa.jpg",
+       "author": "Sara Nabih",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "山顶日出",
+       "role": "alternate",
+       "reasonZh": "山顶视角",
+       "originalWidth": 3743
+      },
+      {
+       "fileName": "Panorama Mount Sinai south.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Panorama_Mount_Sinai_south.jpg/960px-Panorama_Mount_Sinai_south.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Mount_Sinai_south.jpg",
+       "author": "Florian Prischl",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "西奈山全景",
+       "role": "alternate",
+       "reasonZh": "超高分辨率",
+       "originalWidth": 7180
+      }
+     ]
+    },
+    "red_sea_crossing_yam_suph": {
+     "nameZh": "「芦苇海（Yam Suph）」过海渡口考",
+     "nameEn": "Yam Suph / Red Sea Crossing Candidates",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Great Bitter Lake from space (hires).JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Great_Bitter_Lake_from_space_%28hires%29.JPG/960px-Great_Bitter_Lake_from_space_%28hires%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Bitter_Lake_from_space_(hires).JPG",
+       "author": "NASA",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "苦湖卫星影像",
+       "role": "recommended",
+       "reasonZh": "候选渡口地区地貌",
+       "originalWidth": 3032
+      },
+      {
+       "fileName": "The Gulf of Aqaba and Gulf of Suez (iss071e183804).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_Gulf_of_Aqaba_and_Gulf_of_Suez_%28iss071e183804%29.jpg/960px-The_Gulf_of_Aqaba_and_Gulf_of_Suez_%28iss071e183804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Gulf_of_Aqaba_and_Gulf_of_Suez_(iss071e183804).jpg",
+       "author": "NASA Johnson Space Center",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "亚喀巴湾与苏伊士湾",
+       "role": "alternate",
+       "reasonZh": "公有领域",
+       "originalWidth": 8256
+      }
+     ]
+    }
+   }
+  },
+  "jericho_shiloh": {
+   "nameZh": "耶利哥与示罗",
+   "cards": {
+    "jericho_stone_revetment_mudbrick": {
+     "nameZh": "耶利哥石护壁、斜坡土垣与泥砖双重墙",
+     "nameEn": "Jericho Stone Revetment, Glacis & Mudbrick Walls",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Excavated walls of Jericho.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Excavated_walls_of_Jericho.jpg/960px-Excavated_walls_of_Jericho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Excavated_walls_of_Jericho.jpg",
+       "author": "Daniel Case",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "耶利哥出土城墙",
+       "role": "recommended",
+       "reasonZh": "实拍",
+       "originalWidth": 2748
+      },
+      {
+       "fileName": "Model of the round tower in Jericho (3).JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Model_of_the_round_tower_in_Jericho_%283%29.JPG/960px-Model_of_the_round_tower_in_Jericho_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_round_tower_in_Jericho_(3).JPG",
+       "author": "Hanay",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "耶利哥圆塔模型",
+       "role": "alternate",
+       "reasonZh": "新石器圆塔，非青铜时代城墙",
+       "originalWidth": 2233
+      },
+      {
+       "fileName": "Jericho from Tell es-Sultan 03.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jericho_from_Tell_es-Sultan_03.jpg/960px-Jericho_from_Tell_es-Sultan_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jericho_from_Tell_es-Sultan_03.jpg",
+       "author": "Davide Mauro",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "苏丹丘远眺",
+       "role": "alternate",
+       "reasonZh": "全景",
+       "originalWidth": 9078
+      }
+     ]
+    },
+    "jericho_city_gate_rahab": {
+     "nameZh": "耶利哥城垣夹室与城门边窗构造",
+     "nameEn": "City Wall Houses & Gate Context (Rahab)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Tell Es Sultan Area A - Middle Bronze II period, City walls and Buildings P1190790.JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tell_Es_Sultan_Area_A_-_Middle_Bronze_II_period%2C_City_walls_and_Buildings_P1190790.JPG/960px-Tell_Es_Sultan_Area_A_-_Middle_Bronze_II_period%2C_City_walls_and_Buildings_P1190790.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tell_Es_Sultan_Area_A_-_Middle_Bronze_II_period,_City_walls_and_Buildings_P1190790.JPG",
+       "author": "Deror_avi",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "苏丹丘中青铜II 城墙与建筑",
+       "role": "recommended",
+       "reasonZh": "与喇合时代城墙最接近",
+       "originalWidth": 3000
+      },
+      {
+       "fileName": "Tell Es Sultan Early Bronze II period City walls P1190773.JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tell_Es_Sultan_Early_Bronze_II_period_City_walls_P1190773.JPG/960px-Tell_Es_Sultan_Early_Bronze_II_period_City_walls_P1190773.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tell_Es_Sultan_Early_Bronze_II_period_City_walls_P1190773.JPG",
+       "author": "Deror_avi",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "早青铜II 城墙",
+       "role": "alternate",
+       "reasonZh": "较早期",
+       "originalWidth": 4000
+      }
+     ]
+    },
+    "jericho_tell_el_sultan_spring": {
+     "nameZh": "苏丹泉 / 以利沙甘泉（Ein es-Sultan）",
+     "nameEn": "Spring of Elisha / Ein es-Sultan",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Elisha Spring Fountain 05.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Elisha_Spring_Fountain_05.jpg/960px-Elisha_Spring_Fountain_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elisha_Spring_Fountain_05.jpg",
+       "author": "Immanuel Giel",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "以利沙泉",
+       "role": "recommended",
+       "reasonZh": "泉水实景",
+       "originalWidth": 3072
+      },
+      {
+       "fileName": "Ain-es-Sultan, the Sultan's Spring, commonly called the Fountain of Elisha, or the Prophet's Fountain (NYPL b10607452-80364).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ain-es-Sultan%2C_the_Sultan%27s_Spring%2C_commonly_called_the_Fountain_of_Elisha%2C_or_the_Prophet%27s_Fountain_%28NYPL_b10607452-80364%29.jpg/960px-Ain-es-Sultan%2C_the_Sultan%27s_Spring%2C_commonly_called_the_Fountain_of_Elisha%2C_or_the_Prophet%27s_Fountain_%28NYPL_b10607452-80364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ain-es-Sultan,_the_Sultan%27s_Spring,_commonly_called_the_Fountain_of_Elisha,_or_the_Prophet%27s_Fountain_(NYPL_b10607452-80364).jpg",
+       "author": "Scan by NYPL",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "苏丹泉旧照",
+       "role": "alternate",
+       "reasonZh": "公有领域旧照",
+       "originalWidth": 4126
+      }
+     ]
+    },
+    "gilgal_twelve_stones": {
+     "nameZh": "吉甲营地与脚印形围石遗址考",
+     "nameEn": "Gilgal Camp & Foot-Shaped Enclosures",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Gilgal Refa'im - Rujm el-Hiri.JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Gilgal_Refa%27im_-_Rujm_el-Hiri.JPG/960px-Gilgal_Refa%27im_-_Rujm_el-Hiri.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gilgal_Refa%27im_-_Rujm_el-Hiri.JPG",
+       "author": "אסף.צ",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "吉甲勒法音（Rujm el-Hiri）石圈",
+       "role": "recommended",
+       "reasonZh": "可能的「吉甲」候选遗址，仅供参考；确址有争议",
+       "originalWidth": 1582
+      },
+      {
+       "fileName": "Rujm-el-Hiri-862.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Rujm-el-Hiri-862.jpg/960px-Rujm-el-Hiri-862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rujm-el-Hiri-862.jpg",
+       "author": "Bukvoed",
+       "license": "CC BY 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+       "captionZh": "石圈近景",
+       "role": "alternate",
+       "reasonZh": "CC BY 4.0",
+       "originalWidth": 5472
+      }
+     ]
+    },
+    "shiloh_tabernacle_platform": {
+     "nameZh": "示罗山丘会幕圣域与北缘城垣",
+     "nameEn": "Shiloh Tabernacle Precinct (Tel Shiloh)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Tel Shiloh (biblical site) 2017.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Tel_Shiloh_%28biblical_site%29_2017.jpg/960px-Tel_Shiloh_%28biblical_site%29_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Shiloh_(biblical_site)_2017.jpg",
+       "author": "Deg777",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "示罗遗址",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3769
+      },
+      {
+       "fileName": "Ancient Shiloh IMG 2924.JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ancient_Shiloh_IMG_2924.JPG/960px-Ancient_Shiloh_IMG_2924.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Shiloh_IMG_2924.JPG",
+       "author": "Deror Avi",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "示罗遗址发掘区",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 5184
+      }
+     ]
+    },
+    "shiloh_storage_rooms_pottery": {
+     "nameZh": "示罗祭司储藏室、大陶瓮与焚毁层",
+     "nameEn": "Shiloh Priestly Storerooms & Destruction Layer",
+     "status": "none",
+     "photos": [],
+     "noPhotoReasonZh": "检索未命中示罗储藏室/陶瓮的合规授权照片（命中的均为以色列博物馆未授权或无关陶器）"
+    },
+    "ebal_gerizim_stone_altar": {
+     "nameZh": "以巴路山铁器 I 矩形原石坛考",
+     "nameEn": "Mount Ebal Iron Age I Structure (El-Burnat)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Mount Ebal 789.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Mount_Ebal_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Ebal_789.jpg",
+       "author": "Daniel Ventura",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "以巴路山",
+       "role": "recommended",
+       "reasonZh": "只有山景，无遗迹照片；遗迹现场照缺失",
+       "originalWidth": 800
+      }
+     ]
+    },
+    "shechem_oak_well": {
+     "nameZh": "示剑古城土垣城门与盟约大石",
+     "nameEn": "Shechem (Tell Balata) Gate & Covenant Pillar",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Tell Balata.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tell_Balata.jpg/960px-Tell_Balata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tell_Balata.jpg",
+       "author": "TrickyH",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "示剑（Tell Balata）遗址",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 5184
+      },
+      {
+       "fileName": "Tel Balata in 2022.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tel_Balata_in_2022.jpg/960px-Tel_Balata_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Balata_in_2022.jpg",
+       "author": "NaturalSoundsYEAH!",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "示剑遗址近年照片",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2016
+      }
+     ]
+    }
+   }
+  },
+  "nineveh_susa": {
+   "nameZh": "尼尼微与书珊",
+   "cards": {
+    "nineveh_nergal_mashki_gates": {
+     "nameZh": "尼尼微人首翼牛（Lamassu）城门体系",
+     "nameEn": "Nineveh Monumental Gates & Lamassu",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Nergal gate in Nineveh.JPG",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Nergal_gate_in_Nineveh.JPG/960px-Nergal_gate_in_Nineveh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nergal_gate_in_Nineveh.JPG",
+       "author": "JoAnn S. Makinano, U.S. Air Force",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "尼尼微拿甲门",
+       "role": "recommended",
+       "reasonZh": "公有领域",
+       "originalWidth": 2742
+      },
+      {
+       "fileName": "Nineveh mashki gate from west.JPG",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Nineveh_mashki_gate_from_west.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nineveh_mashki_gate_from_west.JPG",
+       "author": "Photo by Fredarch.",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "玛什基门（重建）",
+       "role": "alternate",
+       "reasonZh": "重建后城门",
+       "originalWidth": 612
+      }
+     ]
+    },
+    "nineveh_sennacherib_palace_lachish": {
+     "nameZh": "西拿基立「无敌王宫」与拉吉浮雕厅",
+     "nameEn": "Sennacherib Southwest Palace & Lachish Reliefs",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Lachish Relief, British Museum 14.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lachish_Relief%2C_British_Museum_14.jpg/960px-Lachish_Relief%2C_British_Museum_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lachish_Relief,_British_Museum_14.jpg",
+       "author": "Photograph by Mike Peel (www.mikepeel.net).",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "大英博物馆拉吉浮雕",
+       "role": "recommended",
+       "reasonZh": "实物浮雕",
+       "originalWidth": 3335
+      },
+      {
+       "fileName": "Lachish Relief, British Museum 3.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Lachish_Relief%2C_British_Museum_3.jpg/960px-Lachish_Relief%2C_British_Museum_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lachish_Relief,_British_Museum_3.jpg",
+       "author": "Photograph by Mike Peel (www.mikepeel.net).",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "拉吉浮雕另一段",
+       "role": "alternate",
+       "reasonZh": "",
+       "originalWidth": 3888
+      }
+     ]
+    },
+    "nineveh_ashurbanipal_library": {
+     "nameZh": "亚述巴尼拔皇家楔形文字图书馆",
+     "nameEn": "Royal Library of Ashurbanipal",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "The Flood Tablet or Tablet XI of the Epic of Gilgamesh, currently housed in the British Museum in London.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/The_Flood_Tablet_or_Tablet_XI_of_the_Epic_of_Gilgamesh%2C_currently_housed_in_the_British_Museum_in_London.jpg/960px-The_Flood_Tablet_or_Tablet_XI_of_the_Epic_of_Gilgamesh%2C_currently_housed_in_the_British_Museum_in_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Flood_Tablet_or_Tablet_XI_of_the_Epic_of_Gilgamesh,_currently_housed_in_the_British_Museum_in_London.jpg",
+       "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "尼尼微图书馆出土吉尔伽美什洪水泥板",
+       "role": "recommended",
+       "reasonZh": "实物",
+       "originalWidth": 6016
+      },
+      {
+       "fileName": "Library of Ashurbanipal The Flood Tablet.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Library_of_Ashurbanipal_The_Flood_Tablet.jpg/960px-Library_of_Ashurbanipal_The_Flood_Tablet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Library_of_Ashurbanipal_The_Flood_Tablet.jpg",
+       "author": "未署名",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "洪水泥板",
+       "role": "alternate",
+       "reasonZh": "CC BY-SA 3.0",
+       "originalWidth": 2274
+      }
+     ]
+    },
+    "lachish_siege_ramp_gate": {
+     "nameZh": "拉吉双门城楼与唯一保存亚述攻城斜坡",
+     "nameEn": "Tel Lachish Gate & Assyrian Siege Ramp",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Tel Lachish siege ramp.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Tel_Lachish_siege_ramp.jpg/960px-Tel_Lachish_siege_ramp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Lachish_siege_ramp.jpg",
+       "author": "DaringDonna",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "拉吉亚述攻城斜坡",
+       "role": "recommended",
+       "reasonZh": "实地",
+       "originalWidth": 6000
+      },
+      {
+       "fileName": "Six-chambered gate of Lachish (19654966132).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Six-chambered_gate_of_Lachish_%2819654966132%29.jpg/960px-Six-chambered_gate_of_Lachish_%2819654966132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Six-chambered_gate_of_Lachish_(19654966132).jpg",
+       "author": "Ian Scott",
+       "license": "CC BY-SA 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+       "captionZh": "拉吉六室城门",
+       "role": "alternate",
+       "reasonZh": "城门",
+       "originalWidth": 4000
+      },
+      {
+       "fileName": "LachishRamp053011.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/LachishRamp053011.jpg/960px-LachishRamp053011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:LachishRamp053011.jpg",
+       "author": "Wilson44691",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "攻城斜坡",
+       "role": "alternate",
+       "reasonZh": "",
+       "originalWidth": 4000
+      }
+     ]
+    },
+    "susa_apadana_throne_hall": {
+     "nameZh": "书珊城阿帕达纳百米柱厅（亚哈随鲁冬宫）",
+     "nameEn": "Apadana Palace at Susa",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Columns Square bases Apadana Susa.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Columns_Square_bases_Apadana_Susa.jpg/960px-Columns_Square_bases_Apadana_Susa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columns_Square_bases_Apadana_Susa.jpg",
+       "author": "Pentocelo",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "书珊阿帕达纳柱础",
+       "role": "recommended",
+       "reasonZh": "公有领域，遗址实拍",
+       "originalWidth": 3648
+      },
+      {
+       "fileName": "King's apartments Apadana Susa.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/King%27s_apartments_Apadana_Susa.jpg/960px-King%27s_apartments_Apadana_Susa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:King%27s_apartments_Apadana_Susa.jpg",
+       "author": "Pentocelo",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "书珊王室区遗址",
+       "role": "alternate",
+       "reasonZh": "",
+       "originalWidth": 3648
+      }
+     ]
+    },
+    "susa_courtyard_ester_mordecai": {
+     "nameZh": "书珊王宫「朝门」与御前内院平面序列",
+     "nameEn": "Royal Gate & Inner Courtyard at Susa",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Palace of Darius in Susa.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Palace_of_Darius_in_Susa.jpg/960px-Palace_of_Darius_in_Susa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Darius_in_Susa.jpg",
+       "author": "Saeedhamedian",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "书珊大流士宫遗址",
+       "role": "recommended",
+       "reasonZh": "CC0",
+       "originalWidth": 1707
+      },
+      {
+       "fileName": "Archers frieze Darius 1st Palace Suse Louvre AOD 488 a.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg/960px-Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg",
+       "author": "Unknown authorUnknown author",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "卢浮宫藏书珊弓箭手釉砖",
+       "role": "alternate",
+       "reasonZh": "出土文物，公有领域",
+       "originalWidth": 2540
+      }
+     ]
+    },
+    "persepolis_apadana_staircase": {
+     "nameZh": "波斯波利斯万邦朝贡石阶浮雕参照",
+     "nameEn": "Persepolis Apadana Tribute Staircase",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Bas-Relief on Apadana Staircase - Persepolis - Central Iran - 03 (7427777288).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bas-Relief_on_Apadana_Staircase_-_Persepolis_-_Central_Iran_-_03_%287427777288%29.jpg/960px-Bas-Relief_on_Apadana_Staircase_-_Persepolis_-_Central_Iran_-_03_%287427777288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bas-Relief_on_Apadana_Staircase_-_Persepolis_-_Central_Iran_-_03_(7427777288).jpg",
+       "author": "Adam Jones from Kelowna, BC, Canada",
+       "license": "CC BY-SA 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+       "captionZh": "波斯波利斯阿帕达纳台阶浮雕",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3648
+      },
+      {
+       "fileName": "Persepolis - Apadana 02.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Persepolis_-_Apadana_02.jpg/960px-Persepolis_-_Apadana_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis_-_Apadana_02.jpg",
+       "author": "Bernard Gagnon",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "阿帕达纳遗址",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2561
+      }
+     ]
+    },
+    "behisun_susa_royal_road": {
+     "nameZh": "书珊—撒狄波斯御道（Royal Road）驿传网络",
+     "nameEn": "Persian Royal Road Network",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Royal Road on map.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Royal_Road_on_map.jpg/960px-Royal_Road_on_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Road_on_map.jpg",
+       "author": "PayamAvarwand",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "御道地图",
+       "role": "recommended",
+       "reasonZh": "CC0 地图，不是实物",
+       "originalWidth": 1700
+      }
+     ]
+    }
+   }
+  },
+  "bethlehem_nazareth": {
+   "nameZh": "伯利恒与拿撒勒",
+   "cards": {
+    "bethlehem_limestone_manger_cave": {
+     "nameZh": "伯利恒石灰岩下层圈畜洞与石凿马槽",
+     "nameEn": "Bethlehem Limestone Cave & Stone Manger",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Grotto of the Nativity, Church of the Nativity, Bethlehem, Palestine1.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Grotto_of_the_Nativity%2C_Church_of_the_Nativity%2C_Bethlehem%2C_Palestine1.jpg/960px-Grotto_of_the_Nativity%2C_Church_of_the_Nativity%2C_Bethlehem%2C_Palestine1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grotto_of_the_Nativity,_Church_of_the_Nativity,_Bethlehem,_Palestine1.jpg",
+       "author": "Diego Delso",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "圣诞教堂降生洞",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2453
+      },
+      {
+       "fileName": "Grotto of Nativity, (Church of the Nativity), Feb. 1945 LOC matpc.12537.tif",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Grotto_of_Nativity%2C_%28Church_of_the_Nativity%29%2C_Feb._1945_LOC_matpc.12537.tif/lossy-page1-960px-Grotto_of_Nativity%2C_%28Church_of_the_Nativity%29%2C_Feb._1945_LOC_matpc.12537.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grotto_of_Nativity,_(Church_of_the_Nativity),_Feb._1945_LOC_matpc.12537.tif",
+       "author": "Matson Collection",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "降生洞旧照",
+       "role": "alternate",
+       "reasonZh": "公有领域",
+       "originalWidth": 3724
+      }
+     ]
+    },
+    "bethlehem_shepherds_field": {
+     "nameZh": "伯利恒东坡牧羊草场与大卫井牧区",
+     "nameEn": "Shepherds' Field (Beit Sahour)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Beit-Sahour-Shepherds-Orthodox-40984.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Beit-Sahour-Shepherds-Orthodox-40984.jpg/960px-Beit-Sahour-Shepherds-Orthodox-40984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beit-Sahour-Shepherds-Orthodox-40984.jpg",
+       "author": "Bukvoed",
+       "license": "CC BY 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+       "captionZh": "牧羊人田野",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3648
+      },
+      {
+       "fileName": "Shepherds' Fields Church, Greek Orthodox.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Shepherds%27_Fields_Church%2C_Greek_Orthodox.jpg/960px-Shepherds%27_Fields_Church%2C_Greek_Orthodox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shepherds%27_Fields_Church,_Greek_Orthodox.jpg",
+       "author": "Mahmood moutan",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "牧羊人田野教堂",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 7180
+      }
+     ]
+    },
+    "bethlehem_herodium_backdrop": {
+     "nameZh": "希律堡（Herodium）锥形要塞宫殿",
+     "nameEn": "Herodium Fortress Palace",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Herodium from above 2.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Herodium_from_above_2.jpg/960px-Herodium_from_above_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herodium_from_above_2.jpg",
+       "author": "Asaf T.",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "希律堡俯视",
+       "role": "recommended",
+       "reasonZh": "公有领域，锥形轮廓",
+       "originalWidth": 2272
+      },
+      {
+       "fileName": "Herodium-348.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Herodium-348.jpg/960px-Herodium-348.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herodium-348.jpg",
+       "author": "Bukvoed",
+       "license": "CC BY 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+       "captionZh": "希律堡",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2906
+      }
+     ]
+    },
+    "nazareth_first_century_house": {
+     "nameZh": "拿撒勒一世纪石洞农宅遗址（2009 IAA 发掘）",
+     "nameEn": "Nazareth 1st-Century Stone House",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Nazareth Village Museum 0691 (513685761).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Nazareth_Village_Museum_0691_%28513685761%29.jpg/960px-Nazareth_Village_Museum_0691_%28513685761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nazareth_Village_Museum_0691_(513685761).jpg",
+       "author": "James Emery from Douglasville, United States",
+       "license": "CC BY 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+       "captionZh": "拿撒勒村重建的一世纪民居",
+       "role": "recommended",
+       "reasonZh": "是复原景点，不是 2009 IAA 出土原址；无出土现场合规照片",
+       "originalWidth": 3264
+      }
+     ]
+    },
+    "nazareth_rock_winepress_cistern": {
+     "nameZh": "拿撒勒凿石葡萄榨池与地下蓄水窖",
+     "nameEn": "Nazareth Rock-Cut Cistern & Agricultural Press",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Ancient winepress near Jerusalem, Israel.jpg",
+       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ancient_winepress_near_Jerusalem%2C_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_winepress_near_Jerusalem,_Israel.jpg",
+       "author": "Tombah",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "古代凿石葡萄榨池（耶路撒冷附近，同类形制）",
+       "role": "recommended",
+       "reasonZh": "并非拿撒勒原址，仅供形制参考",
+       "originalWidth": 672
+      }
+     ]
+    },
+    "sepphoris_herodian_city": {
+     "nameZh": "塞佛瑞斯（拿撒勒北六公里加利利首府）",
+     "nameEn": "Sepphoris (Zippori)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Sepphoris ovedc 41.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sepphoris_ovedc_41.jpg/960px-Sepphoris_ovedc_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sepphoris_ovedc_41.jpg",
+       "author": "Ovedc",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "塞佛瑞斯遗址",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3648
+      },
+      {
+       "fileName": "Sepphoris ovedc 5.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sepphoris_ovedc_5.jpg/960px-Sepphoris_ovedc_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sepphoris_ovedc_5.jpg",
+       "author": "Ovedc",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "塞佛瑞斯遗址",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3648
+      }
+     ]
+    },
+    "cana_stone_water_jars": {
+     "nameZh": "加利利迦拿婚筵洁净用白石灰岩大水缸",
+     "nameEn": "Cana Limestone Ritual Purification Jars",
+     "status": "none",
+     "photos": [],
+     "noPhotoReasonZh": "检索未命中迦拿白石灰岩水缸的合规授权照片；现有命中为石棺图，不相关"
+    },
+    "jordan_bethabara_baptism": {
+     "nameZh": "约旦河外伯大尼 / 伯大巴喇施洗渡口",
+     "nameEn": "Bethany beyond the Jordan (Al-Maghtas / Qasr el-Yahud)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Qasr al-Yahud in October 2019.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Qasr_al-Yahud_in_October_2019.jpg/960px-Qasr_al-Yahud_in_October_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr_al-Yahud_in_October_2019.jpg",
+       "author": "Jakub CA",
+       "license": "CC BY 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+       "captionZh": "伯大尼约旦河渡口（Qasr al-Yahud）",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 4032
+      },
+      {
+       "fileName": "Qasr-el-Yahud-115.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Qasr-el-Yahud-115.jpg/960px-Qasr-el-Yahud-115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qasr-el-Yahud-115.jpg",
+       "author": "Bukvoed",
+       "license": "CC BY 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+       "captionZh": "渡口近景",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3072
+      }
+     ]
+    }
+   }
+  },
+  "athens_ephesus": {
+   "nameZh": "雅典与以弗所",
+   "cards": {
+    "athens_areopagus_hill": {
+     "nameZh": "雅典亚略巴古公议大理石岩丘",
+     "nameEn": "Areopagus Hill, Athens",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "View of the Areopagus from the Acropolis in Athens, 20240531 1329 9684.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/View_of_the_Areopagus_from_the_Acropolis_in_Athens%2C_20240531_1329_9684.jpg/960px-View_of_the_Areopagus_from_the_Acropolis_in_Athens%2C_20240531_1329_9684.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Areopagus_from_the_Acropolis_in_Athens,_20240531_1329_9684.jpg",
+       "author": "Jakub Hałun",
+       "license": "CC BY 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+       "captionZh": "从卫城看亚略巴古",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 4540
+      },
+      {
+       "fileName": "Plaque Areopagus Hill Preach St Paul in Athens, Greece.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Plaque_Areopagus_Hill_Preach_St_Paul_in_Athens%2C_Greece.jpg/960px-Plaque_Areopagus_Hill_Preach_St_Paul_in_Athens%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaque_Areopagus_Hill_Preach_St_Paul_in_Athens,_Greece.jpg",
+       "author": "Jebulon",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "亚略巴古保罗讲道铭牌",
+       "role": "alternate",
+       "reasonZh": "CC0",
+       "originalWidth": 3484
+      }
+     ]
+    },
+    "athens_parthenon_acropolis": {
+     "nameZh": "雅典卫城（156m 高巅）多立克帕特农神庙",
+     "nameEn": "Acropolis & Parthenon",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Parthenon from west.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Parthenon_from_west.jpg/960px-Parthenon_from_west.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parthenon_from_west.jpg",
+       "author": "User:Mountain",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "帕特农神庙西面",
+       "role": "recommended",
+       "reasonZh": "公有领域",
+       "originalWidth": 2048
+      },
+      {
+       "fileName": "Parthenon from south.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Parthenon_from_south.jpg/960px-Parthenon_from_south.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parthenon_from_south.jpg",
+       "author": "Thermos",
+       "license": "CC BY-SA 2.5",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+       "captionZh": "帕特农神庙南面",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2345
+      }
+     ]
+    },
+    "athens_agora_unknown_god": {
+     "nameZh": "雅典古市集（Agora）与「未识之神」祭坛",
+     "nameEn": "Ancient Agora & Altar to an Unknown God",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Holy Apostles church ancient agora from Acropolis Athens.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Holy_Apostles_church_ancient_agora_from_Acropolis_Athens.jpg/960px-Holy_Apostles_church_ancient_agora_from_Acropolis_Athens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Apostles_church_ancient_agora_from_Acropolis_Athens.jpg",
+       "author": "Jebulon",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "古市集遗址（含圣使徒教堂）",
+       "role": "recommended",
+       "reasonZh": "CC0，仅市集全景；「未识之神」祭坛未留存",
+       "originalWidth": 4230
+      }
+     ]
+    },
+    "corinth_bema_judgement_seat": {
+     "nameZh": "哥林多古市集公堂 Bema（方伯迦流审案处）",
+     "nameEn": "Bema (Judgement Seat) of Corinth",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Bema of Corinth, 203028.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bema_of_Corinth%2C_203028.jpg/960px-Bema_of_Corinth%2C_203028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bema_of_Corinth,_203028.jpg",
+       "author": "Zde",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "哥林多公堂 Bema",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 6048
+      },
+      {
+       "fileName": "Bema, Corinth, Kori513.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bema%2C_Corinth%2C_Kori513.jpg/960px-Bema%2C_Corinth%2C_Kori513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bema,_Corinth,_Kori513.jpg",
+       "author": "Zde",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "哥林多 Bema",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 1600
+      }
+     ]
+    },
+    "corinth_erastus_inscription": {
+     "nameZh": "哥林多「以拉都（Erastus）」铺石拉丁铭文",
+     "nameEn": "Erastus Inscription at Corinth",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Erastus Inschrift.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Erastus_Inschrift.jpg/960px-Erastus_Inschrift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erastus_Inschrift.jpg",
+       "author": "Ktiv",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "以拉都铭文铺石",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2560
+      },
+      {
+       "fileName": "Erastus stone at Theater of Corinth.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Erastus_stone_at_Theater_of_Corinth.jpg/960px-Erastus_stone_at_Theater_of_Corinth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erastus_stone_at_Theater_of_Corinth.jpg",
+       "author": "Rduncan2",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "铭文石现场",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3264
+      }
+     ]
+    },
+    "ephesus_great_theater": {
+     "nameZh": "以弗所二万四千座大理石大剧场（戏园）",
+     "nameEn": "Great Theater of Ephesus",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Great Theatre of Ephesus 2024.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Great_Theatre_of_Ephesus_2024.jpg/960px-Great_Theatre_of_Ephesus_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Theatre_of_Ephesus_2024.jpg",
+       "author": "Furkan Akkurt",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "以弗所大剧场",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 1920
+      },
+      {
+       "fileName": "Ephesus Great Theatre seats in 1992 066.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ephesus_Great_Theatre_seats_in_1992_066.jpg/960px-Ephesus_Great_Theatre_seats_in_1992_066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephesus_Great_Theatre_seats_in_1992_066.jpg",
+       "author": "Dosseman",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "剧场座席",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 6415
+      }
+     ]
+    },
+    "ephesus_artemision_temple": {
+     "nameZh": "以弗所亚底米神庙（古代世界七大奇观）",
+     "nameEn": "Temple of Artemis at Ephesus",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "TR.IZ.Selcuk Ephesus 2011-10-04 Temple-of-Artemis 07 3x2-R 5K.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/TR.IZ.Selcuk_Ephesus_2011-10-04_Temple-of-Artemis_07_3x2-R_5K.jpg/960px-TR.IZ.Selcuk_Ephesus_2011-10-04_Temple-of-Artemis_07_3x2-R_5K.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:TR.IZ.Selcuk_Ephesus_2011-10-04_Temple-of-Artemis_07_3x2-R_5K.jpg",
+       "author": "Roy Egloff",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "亚底米神庙遗址（仅剩一根复建柱）",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 5010
+      },
+      {
+       "fileName": "Temple of Ephesian Artemis (69868).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Temple_of_Ephesian_Artemis_%2869868%29.jpg/960px-Temple_of_Ephesian_Artemis_%2869868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Ephesian_Artemis_(69868).jpg",
+       "author": "Satirdan kahraman",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "亚底米神庙遗址",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 5328
+      }
+     ]
+    },
+    "ephesus_curetes_agora_hall": {
+     "nameZh": "以弗所商业市集与推喇奴学房讲堂背景",
+     "nameEn": "Ephesus Agora & Hall of Tyrannus Context",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Commercial Agora 10.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Commercial_Agora_10.jpg/960px-Commercial_Agora_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commercial_Agora_10.jpg",
+       "author": "Satirdan kahraman",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "以弗所商业市集",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3072
+      },
+      {
+       "fileName": "The Commercial Agora (13975446283).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_Commercial_Agora_%2813975446283%29.jpg/960px-The_Commercial_Agora_%2813975446283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Commercial_Agora_(13975446283).jpg",
+       "author": "Erik Cleves Kristensen",
+       "license": "CC BY 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+       "captionZh": "商业市集",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 4000
+      }
+     ]
+    }
+   }
+  },
+  "rome_patmos": {
+   "nameZh": "罗马与拔摩岛",
+   "cards": {
+    "rome_appian_way_gates": {
+     "nameZh": "亚壁古道（Via Appia）与三馆迎候路",
+     "nameEn": "Via Appia Antica & Forum Appii",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Via appia.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Via_appia.jpg/960px-Via_appia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_appia.jpg",
+       "author": "Kleuske at Dutch Wikipedia",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "亚壁古道",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 1704
+      },
+      {
+       "fileName": "Via Appia antica - empedrado.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Via_Appia_antica_-_empedrado.jpg/960px-Via_Appia_antica_-_empedrado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Appia_antica_-_empedrado.jpg",
+       "author": "Fernando de Gorocica",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "古道石板路面",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2848
+      }
+     ]
+    },
+    "rome_forum_caesar_court": {
+     "nameZh": "罗马广场（Forum Romanum）与近卫军租居背景",
+     "nameEn": "Forum Romanum & Palatine Court",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Forum Romanum (14).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Forum_Romanum_%2814%29.jpg/960px-Forum_Romanum_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Romanum_(14).jpg",
+       "author": "Krzysztof Golik",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "罗马广场",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 13068
+      },
+      {
+       "fileName": "Foro Romano visto dal Vittoriano Roma.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Foro_Romano_visto_dal_Vittoriano_Roma.jpg/960px-Foro_Romano_visto_dal_Vittoriano_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foro_Romano_visto_dal_Vittoriano_Roma.jpg",
+       "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but ple",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "广场全景",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 11183
+      }
+     ]
+    },
+    "rome_mamertine_tradition": {
+     "nameZh": "玛麦尔丁地下石牢（Carcer Tullianum）传统考",
+     "nameEn": "Mamertine Prison (Tullianum)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Mamertine Prison.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Mamertine_Prison.jpg/960px-Mamertine_Prison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mamertine_Prison.jpg",
+       "author": "Chris 73",
+       "license": "CC BY-SA 3.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+       "captionZh": "玛麦尔丁监狱",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3655
+      },
+      {
+       "fileName": "Italy-0567 - Mamertine Prison (5173509800).jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Italy-0567_-_Mamertine_Prison_%285173509800%29.jpg/960px-Italy-0567_-_Mamertine_Prison_%285173509800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italy-0567_-_Mamertine_Prison_(5173509800).jpg",
+       "author": "Dennis G. Jarvis",
+       "license": "CC BY-SA 2.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+       "captionZh": "玛麦尔丁监狱",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2962
+      }
+     ]
+    },
+    "rome_flavian_amphitheater": {
+     "nameZh": "弗拉维大斗兽场时代隔离考（保罗之后）",
+     "nameEn": "Flavian Amphitheater / Colosseum (Chronological Guardrail)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Colosseum of Rome, Italy.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Colosseum_of_Rome%2C_Italy.jpg/960px-Colosseum_of_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg",
+       "author": "Wilfredo Rodríguez (Wilfredor)",
+       "license": "CC0",
+       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "captionZh": "罗马斗兽场",
+       "role": "recommended",
+       "reasonZh": "CC0",
+       "originalWidth": 8200
+      }
+     ]
+    },
+    "malta_alexandrian_grain_ship": {
+     "nameZh": "亚历山大远洋运粮帆船与四尾锚泊制",
+     "nameEn": "Alexandrian Grain Ship & Four-Anchor Rig (Malta)",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Haifa-maritime-museum-Roman-merchant-ship-1.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Haifa-maritime-museum-Roman-merchant-ship-1.jpg/960px-Haifa-maritime-museum-Roman-merchant-ship-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Roman-merchant-ship-1.jpg",
+       "author": "Bukvoed",
+       "license": "CC BY 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+       "captionZh": "罗马商船复原模型（海法海事博物馆）",
+       "role": "recommended",
+       "reasonZh": "不是亚历山大运粮船，是同类商船模型",
+       "originalWidth": 2592
+      }
+     ]
+    },
+    "patmos_apocalypse_grotto": {
+     "nameZh": "拔摩岛火山岩崖洞与启示录羊皮卷",
+     "nameEn": "Cave of the Apocalypse, Patmos",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Cave of the Apocalypse.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cave_of_the_Apocalypse.jpg/960px-Cave_of_the_Apocalypse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_of_the_Apocalypse.jpg",
+       "author": "Vladimir Boskovic at English Wikipedia",
+       "license": "Public domain",
+       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+       "captionZh": "启示录洞",
+       "role": "recommended",
+       "reasonZh": "公有领域",
+       "originalWidth": 2576
+      },
+      {
+       "fileName": "Cave of the apocalypse.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Cave_of_the_apocalypse.jpg/960px-Cave_of_the_apocalypse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_of_the_apocalypse.jpg",
+       "author": "PLBechly",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "启示录洞",
+       "role": "alternate",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 3091
+      }
+     ]
+    },
+    "patmos_skala_aegean_exile": {
+     "nameZh": "拔摩岛 Skala 古海港与爱琴海流放制度",
+     "nameEn": "Patmos Skala Harbor & Relegatio in Insulam",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Patmos, veduta di skala dai mulini della chora, 02.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Patmos%2C_veduta_di_skala_dai_mulini_della_chora%2C_02.jpg/960px-Patmos%2C_veduta_di_skala_dai_mulini_della_chora%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patmos,_veduta_di_skala_dai_mulini_della_chora,_02.jpg",
+       "author": "Francesco Bini",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "斯卡拉港全景",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 6720
+      }
+     ]
+    },
+    "laodicea_smyrna_epistles": {
+     "nameZh": "老底嘉水垢管道与亚细亚七教会驿道",
+     "nameEn": "Laodicea Aqueducts & Seven Churches Circuit",
+     "status": "found",
+     "photos": [
+      {
+       "fileName": "Laodicea Aqueduct tower.jpg",
+       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Laodicea_Aqueduct_tower.jpg/960px-Laodicea_Aqueduct_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laodicea_Aqueduct_tower.jpg",
+       "author": "Rjdeadly",
+       "license": "CC BY-SA 4.0",
+       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "captionZh": "老底嘉水塔/水道遗存",
+       "role": "recommended",
+       "reasonZh": "拍摄清楚、授权合规",
+       "originalWidth": 2816
+      }
+     ]
+    }
+   }
+  }
+ }
+}

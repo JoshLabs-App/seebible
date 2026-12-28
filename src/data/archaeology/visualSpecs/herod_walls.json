@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0",
+  "id": "herod_walls",
+  "nameZh": "耶稣时代城墙（第一、第二城墙与圣殿山围墙）",
+  "cityId": "jerusalem",
+  "cardId": "herod_temple_platform_and_stoa",
+  "era": "herod",
+  "decisionRef": "D-377",
+  "notes": "3D 城墙的唯一标准（四步法第二处，D-370 模板）。尺寸以约瑟夫《犹太战记》卷五为准（原文摘录冻结在 docs/sources-frozen/jerusalem/josephus-war-5-walls-antonia.md），古籍没写的外观以以色列博物馆 1:50 模型照片为准。改这里，3D 跟着变，门禁跟着查。",
+  "cubitM": 0.525,
+  "wall": {
+    "zh": "城墙墙身",
+    "bodyCubits": 20,
+    "thicknessCubits": 10,
+    "source": "约瑟夫《犹太战记》5.155–156：墙厚 10 肘、墙身高 20 肘，另有垛口 2 肘、角楼 3 肘，合 25 肘",
+    "certainty": "主流拟定",
+    "certaintyNote": "约瑟夫只给了第三城墙的数字，并说其塔楼与圣殿石工同等；第一、二城墙未给数字，按同一规格（以色列博物馆模型亦如此）"
+  },
+  "components": [
+    {
+      "id": "merlons",
+      "zh": "墙头垛口",
+      "heightCubits": 2,
+      "widthM": 1.15,
+      "source": "约瑟夫 5.156：垛口高 2 肘；宽度按以色列博物馆模型照片"
+    },
+    {
+      "id": "towers",
+      "zh": "城墙方塔",
+      "sizeCubits": 20,
+      "riseAboveWallCubits": 10,
+      "countTotal": 74,
+      "countBreakdown": {
+        "firstWall": 60,
+        "secondWall": 14
+      },
+      "toleranceRatio": 0.12,
+      "source": "约瑟夫 5.157–158：塔 20 肘见方、实心 20 肘（与墙身齐），其上有房间与上层房间；旧墙（第一城墙）60 座、中墙（第二城墙）14 座（Niese 读法，Whiston 本作 40）。塔高出墙头一层（约 10 肘）按博物馆模型照片"
+    },
+    {
+      "id": "gatehouses",
+      "zh": "城门双塔门楼",
+      "towerSizeCubits": 20,
+      "riseAboveWallCubits": 12,
+      "towersPerGate": 2,
+      "source": "以色列博物馆 1:50 模型照片：城门两侧各一座方塔、比一般塔略高"
+    },
+    {
+      "id": "temple_mount_plain_wall",
+      "zh": "圣殿山围墙是平墙",
+      "towers": 0,
+      "merlons": 0,
+      "gatehouses": 0,
+      "withinM": 8,
+      "source": "以色列博物馆模型照片：圣殿山四面墙头是柱廊屋顶，没有城楼式方塔与垛口；户勒大双门、三门（B. Mazar 南墙发掘）与巴克莱门、华伦门都是平墙上的门洞"
+    },
+    {
+      "id": "herod_towers",
+      "zh": "希律三塔",
+      "items": [
+        {
+          "monumentId": "her-hippicus",
+          "zh": "希皮库塔",
+          "sizeCubits": 25,
+          "heightCubits": 80
+        },
+        {
+          "monumentId": "her-phasael",
+          "zh": "法撒勒塔",
+          "sizeCubits": 40,
+          "heightCubits": 90
+        },
+        {
+          "monumentId": "her-mariamne",
+          "zh": "玛利安塔",
+          "sizeCubits": 20,
+          "heightCubits": 50
+        }
+      ],
+      "source": "约瑟夫 5.161–171"
+    }
+  ],
+  "colorRef": {
+    "spec": "herod_temple",
+    "key": "limestone",
+    "note": "城墙与圣殿同一张按参考照片取色的凿石贴图（约瑟夫 5.174：三塔为白色石料）；颜色只在 herod_temple.json 记一份"
+  },
+  "referencePhotos": [
+    "/museum-refs/jerusalem/herod_temple_platform_and_stoa-1.webp",
+    "/museum-refs/jerusalem/herod_temple_platform_and_stoa-2.webp",
+    "/museum-refs/jerusalem/herod_temple_platform_and_stoa-5.webp",
+    "/museum-refs/jerusalem/antonia_fortress-2.webp"
+  ],
+  "cameras": [
+    {
+      "id": "west_jaffa",
+      "zh": "西墙希律三塔（今雅法门一带）",
+      "lat": 31.7762,
+      "lon": 35.2262,
+      "zoom": 17.3,
+      "pitch": 62,
+      "bearing": 80,
+      "book": "john",
+      "chapter": 19
+    },
+    {
+      "id": "south_zion",
+      "zh": "锡安山南墙与艾赛尼门",
+      "lat": 31.7713,
+      "lon": 35.2308,
+      "zoom": 17.8,
+      "pitch": 60,
+      "bearing": 10,
+      "book": "john",
+      "chapter": 19
+    }
+  ]
+}

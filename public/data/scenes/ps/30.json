@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 30,
+  "status": "reviewed",
+  "description": "大卫在献殿之时作诗尊崇耶和华，感恩神曾医治呼求的他、把他的灵魂从阴间救上来不致下坑；劝勉圣民歌颂圣名，因神怒气不过转眼之间、恩典乃是一生之久；感谢神将他的哀哭变为跳舞、脱去麻衣披上喜乐，誓言称谢直到永远。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷献殿处",
+    "ref": "诗 30:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 30:5",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 30:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "献殿时感恩医治与哀哭变跳舞",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除跨时代所罗门廊（大卫献殿在所罗门建殿之前）"
+    ]
+  }
+}

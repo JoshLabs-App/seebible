@@ -1,0 +1,40 @@
+{
+  "cityId": "bethlehem_nazareth",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_bethlehem_nazareth_openbible_geo",
+      "title": "OpenBible.info 伯利恒、希律堡、拿撒勒与迦拿地理基准",
+      "authority": "OpenBible.info + Israel Antiquities Authority (IAA)",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "openbible-geo.json",
+      "sha256": "ee4c62a3a79989d4ff3de2fdad2573bf39f3902bf20179c5b934e92bbe567216"
+    },
+    {
+      "id": "src_bethlehem_nazareth_primary_texts",
+      "title": "主降生与隐居早年一手原典（太 2 / 路 2 / 约 1–2 / 游斯丁）",
+      "authority": "圣经和合本 + Justin Martyr Dialogue 78",
+      "referenceUrls": [
+        "https://www.newadvent.org/fathers/01286.htm"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "primary-texts.md",
+      "sha256": "82b0f0a992bbfea0fd6c50125998ce0c62150667db4bfb15ae2940341d6dcce2"
+    },
+    {
+      "id": "src_bethlehem_nazareth_arch_benchmarks",
+      "title": "伯利恒岩洞马槽、拿撒勒 2009 一世纪民居与洁净石缸基准",
+      "authority": "Y. Alexandre IAA Report + Ehud Netzer Herodium",
+      "referenceUrls": [
+        "https://www.antiquities.org.il/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "57b1be5adf661e5738c9bf128d40da73e3f1112a2d177b0fb8b7c7b041246b5b"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "exo",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "耶和华在西奈山云中晓谕摩西收纳甘心礼物建造圣所，并指示法柜施恩座、陈设饼桌与精金七盏灯台的样式。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山顶",
+  "ref": "出 25:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 25:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-40",
+   "id": "sinai_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.9
+   ],
+   "action": "西奈山顶笼罩摩西的耶和华荣光云彩",
+   "ref": "出 25:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-40",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "在西奈山顶云中领受圣所样式指示",
+   "ref": "出 25:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-40",
+   "title": "献礼建圣所与约柜灯台之制",
+   "focus": [
+    "sinai_cloud",
+    "moses"
+   ]
+  }
+ ]
+}

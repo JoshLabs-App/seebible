@@ -1,0 +1,246 @@
+{
+ "book": "ruth",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "拿俄米教路得沐浴抹膏换上衣服，夜下波阿斯簸大麦的禾场，等他吃喝睡卧麦堆旁时掀开脚上被躺卧。夜半波阿斯惊醒，听路得求他用衣襟遮盖，称赞她贤德并起誓明早若更近亲属不肯赎必尽本分；天快亮时波阿斯撮六簸箕大麦放入路得外衣扛上肩，路得进城回到婆婆那里报知，拿俄米嘱她安坐等候。",
+ "place": {
+  "id": "gp_bethlehem",
+  "zh": "伯利恒禾场 · 城内",
+  "ref": "得 3:2, 15"
+ },
+ "time": {
+  "zh": "夜半至天快亮",
+  "ref": "得 3:8",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "house_naomi_start",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.4
+   ],
+   "action": "拿俄米嘱咐路得准备下禾场的城内之家",
+   "ref": "得 3:1",
+   "verses": "1-5",
+   "registered": true
+  },
+  {
+   "id": "naomi_home",
+   "asset": "person.naomi.elder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.5
+   ],
+   "action": "教导路得沐浴抹膏换衣下到禾场",
+   "ref": "得 3:3",
+   "verses": "1-5",
+   "registered": true,
+   "label": "拿俄米"
+  },
+  {
+   "id": "ruth_home",
+   "asset": "person.ruth_prime_bethlehem_mother",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    -0.4
+   ],
+   "action": "应允婆婆「凡你所吩咐的，我必遵行」",
+   "ref": "得 3:5",
+   "verses": "1-5",
+   "registered": true,
+   "label": "路得"
+  },
+  {
+   "id": "threshing_floor",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -1.3
+   ],
+   "action": "波阿斯今夜在场上簸大麦的禾场",
+   "ref": "得 3:6",
+   "verses": "6-15",
+   "registered": true
+  },
+  {
+   "id": "barley_heap",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.8
+   ],
+   "action": "波阿斯睡卧其旁的麦堆",
+   "ref": "得 3:7",
+   "verses": "7-14",
+   "registered": true
+  },
+  {
+   "id": "barley_measures",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.8
+   ],
+   "count": 6,
+   "action": "波阿斯撮了六簸箕大麦放入路得外衣",
+   "ref": "得 3:15",
+   "verses": "15",
+   "registered": true
+  },
+  {
+   "id": "boaz",
+   "asset": "person.boaz.prime",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.2
+   ],
+   "action": "吃喝完了睡卧麦堆旁，夜半惊醒起誓尽本分，黎明赠六簸箕大麦",
+   "ref": "得 3:7",
+   "verses": "6-15",
+   "registered": true,
+   "label": "波阿斯"
+  },
+  {
+   "id": "ruth_floor",
+   "asset": "person.ruth_prime_bethlehem_mother",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.5
+   ],
+   "action": "夜下禾场掀脚被躺卧，求衣襟遮盖，天快亮扛麦进城",
+   "ref": "得 3:6",
+   "verses": "6-15",
+   "registered": true,
+   "label": "路得",
+   "enterFrom": "ruth_home",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      0.6,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "house_naomi",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.4
+   ],
+   "action": "路得进城回到婆婆那里",
+   "ref": "得 3:16",
+   "verses": "16-18",
+   "registered": true
+  },
+  {
+   "id": "barley_gift",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    -0.3
+   ],
+   "count": 6,
+   "action": "波阿斯所赠六簸箕大麦，不可空手见婆婆",
+   "ref": "得 3:17",
+   "verses": "16-18",
+   "registered": true
+  },
+  {
+   "id": "ruth",
+   "asset": "person.ruth_prime_bethlehem_mother",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.4
+   ],
+   "action": "回到婆婆那里述说波阿斯所行并呈上六簸箕大麦",
+   "ref": "得 3:16",
+   "verses": "16-18",
+   "registered": true,
+   "label": "路得",
+   "enterFrom": "ruth_floor"
+  },
+  {
+   "id": "naomi",
+   "asset": "person.naomi.elder",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    -0.5
+   ],
+   "action": "听后安抚路得安坐等候，深信波阿斯今日必办成此事",
+   "ref": "得 3:18",
+   "verses": "16-18",
+   "registered": true,
+   "label": "拿俄米",
+   "enterFrom": "naomi_home"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "拿俄米嘱咐路得夜下禾场",
+   "focus": [
+    "naomi_home",
+    "ruth_home",
+    "house_naomi_start"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-13",
+   "title": "夜下禾场 · 求波阿斯衣襟遮盖",
+   "focus": [
+    "ruth_floor",
+    "boaz",
+    "threshing_floor",
+    "barley_heap"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "14-15",
+   "title": "黎明前赠六簸箕大麦",
+   "focus": [
+    "boaz",
+    "ruth_floor",
+    "threshing_floor",
+    "barley_measures"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "16-18",
+   "title": "进城归报婆婆 · 安坐等候",
+   "focus": [
+    "ruth",
+    "naomi",
+    "barley_gift",
+    "house_naomi"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写：替换未登记的 prop.threshing_floor 与 prop.barley_measures 为已登记资产（prop.field_machpelah、prop.prop_grain_sack_hd），全元素补齐 verses/at/label/registered。",
+   "按得 3:6-7, 16 走位：路得从家下到禾场、悄悄走到波阿斯麦堆脚下，黎明后扛大麦进城返家（enterFrom/walk）。"
+  ]
+ }
+}

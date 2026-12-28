@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "论埃及的默示：主乘快云临埃及，偶像战兢、内乱自相攻打，尼罗河干涸变臭、渔夫麻工忧伤，琐安与挪弗愚昧首领使埃及走错惊恐。；预言那日埃及五城说迦南语并立坛立柱归主，挨打后求告得救主医治；从埃及通亚述必有大道，埃及、亚述、以色列三国同敬拜神得福。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（论埃及默示）",
+  "ref": "赛 19:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 19:1",
+   "verses": "1-25",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 19:1",
+   "verses": "1-25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "论埃及默示偶像战兢与尼罗河干",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-25",
+   "title": "埃及筑坛与三国同蒙福",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

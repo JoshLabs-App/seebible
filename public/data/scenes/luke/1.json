@@ -1,0 +1,267 @@
+{
+ "book": "luke",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "路加向提阿非罗大人说明按次序写书缘起。亚比雅班祭司撒迦利亚掣签进主殿烧香时，预言妻子以利沙伯将生子约翰，因不信暂成哑吧；期满回家后以利沙伯怀了孕。第六个月加利利拿撒勒童女马利亚受报信将从圣灵怀孕生子耶稣，谦卑顺服；遂急往犹大山地进撒迦利亚家问以利沙伯安，以利沙伯被圣灵充满称颂，马利亚高唱尊主为大之歌。产期到生子，第八日撒迦利亚在写字板上写下「约翰」，口舌立时舒展预言颂赞。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷圣殿 · 拿撒勒 · 犹大山地",
+  "ref": "路 1:9"
+ },
+ "time": {
+  "zh": "烧香的时候",
+  "ref": "路 1:10",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "luke",
+   "asset": "person.luke.adult",
+   "anchor": "front-left",
+   "at": [
+    -4.2,
+    1.2
+   ],
+   "action": "详细考察起初亲眼看见的见证，按次序写给提阿非罗",
+   "ref": "路 1:3",
+   "verses": "1-4",
+   "registered": true,
+   "label": "路加"
+  },
+  {
+   "id": "scroll_preface",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "front-left",
+   "at": [
+    -3.7,
+    1.6
+   ],
+   "action": "路加提笔按次序所写之书卷",
+   "ref": "路 1:3",
+   "verses": "1-4",
+   "registered": true
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.5
+   ],
+   "action": "耶路撒冷主殿，撒迦利亚按班次掣签进殿烧香",
+   "ref": "路 1:9",
+   "verses": "5-23",
+   "registered": true
+  },
+  {
+   "id": "incense_altar",
+   "asset": "prop.golden_incense_altar",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.0
+   ],
+   "action": "主殿内烧香的金香坛",
+   "ref": "路 1:11",
+   "verses": "8-22",
+   "registered": true
+  },
+  {
+   "id": "censer",
+   "asset": "prop.golden_censer",
+   "anchor": "center",
+   "at": [
+    0.35,
+    -0.8
+   ],
+   "action": "撒迦利亚进主殿烧香所用金香炉",
+   "ref": "路 1:9",
+   "verses": "8-11",
+   "registered": true
+  },
+  {
+   "id": "zechariah_temple",
+   "asset": "person.zechariah_priest.elder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.7
+   ],
+   "action": "入殿烧香暂成哑吧，出来向等候百姓打手式后回家",
+   "ref": "路 1:9",
+   "verses": "5-23",
+   "registered": true,
+   "label": "撒迦利亚",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      -0.8,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_temple",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.8,
+    0.8
+   ],
+   "action": "烧香时在殿外祷告等候撒迦利亚出来",
+   "ref": "路 1:10",
+   "verses": "10-22",
+   "registered": true,
+   "label": "众百姓"
+  },
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -1.8
+   ],
+   "action": "犹大山地一座城里撒迦利亚的家",
+   "ref": "路 1:40",
+   "verses": "24-79",
+   "registered": true
+  },
+  {
+   "id": "mary",
+   "asset": "person.mary.adult",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.5
+   ],
+   "action": "在拿撒勒闻报信顺服，急忙往犹大山地撒迦利亚家问安并唱颂歌",
+   "ref": "路 1:27",
+   "verses": "26-56",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 39,
+     "at": [
+      2.4,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elizabeth",
+   "asset": "person.elizabeth.elder",
+   "anchor": "right",
+   "at": [
+    3.3,
+    -0.4
+   ],
+   "action": "年老怀胎隐藏五个月，听马利亚问安称颂主，产期到生子起名约翰",
+   "ref": "路 1:24",
+   "verses": "24-79",
+   "registered": true,
+   "label": "以利沙伯"
+  },
+  {
+   "id": "zechariah_home",
+   "asset": "person.zechariah_priest.elder",
+   "anchor": "right",
+   "at": [
+    4.2,
+    -0.3
+   ],
+   "action": "在写字板上写下约翰之名，口立时开了称颂神并预言",
+   "ref": "路 1:63",
+   "verses": "57-79",
+   "registered": true,
+   "label": "撒迦利亚",
+   "enterFrom": "zechariah_temple"
+  },
+  {
+   "id": "writing_tablet",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "right",
+   "at": [
+    3.8,
+    0.2
+   ],
+   "action": "撒迦利亚所用的写字板，写上「他的名字是约翰」",
+   "ref": "路 1:63",
+   "verses": "63-64",
+   "registered": true
+  },
+  {
+   "id": "neighbors",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    2.2,
+    0.4
+   ],
+   "action": "邻里亲族闻主大施怜悯同乐，第八日来行割礼见神迹都希奇",
+   "ref": "路 1:58",
+   "verses": "58-66",
+   "registered": true,
+   "label": "邻里亲族"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "路加致提阿非罗序言",
+   "focus": [
+    "luke",
+    "scroll_preface"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-25",
+   "title": "撒迦利亚圣殿烧香",
+   "focus": [
+    "temple",
+    "incense_altar",
+    "censer",
+    "zechariah_temple",
+    "crowd_temple",
+    "elizabeth"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "26-38",
+   "title": "拿撒勒报喜",
+   "focus": [
+    "mary"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "39-56",
+   "title": "犹大山地访以利沙伯",
+   "focus": [
+    "house",
+    "mary",
+    "elizabeth"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "57-80",
+   "title": "施洗约翰出生与命名",
+   "focus": [
+    "house",
+    "elizabeth",
+    "zechariah_home",
+    "writing_tablet",
+    "neighbors"
+   ]
+  }
+ ]
+}

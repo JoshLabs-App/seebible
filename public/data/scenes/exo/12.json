@@ -1,0 +1,189 @@
+{
+ "book": "exo",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "耶和华命摩西、亚伦定正月为一年之首并立逾越节：各家黄昏宰无残疾羊羔，用牛膝草蘸血涂在门框门楣上，腰间束带、脚穿鞋、手拿杖吃烤羊羔与无酵饼苦菜。半夜耶和华击杀埃及一切长子，法老夜间急召摩西、亚伦催促离开；六十万步行的男丁连妇孺牲畜从兰塞起行往疏割。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及与兰塞至疏割",
+  "ref": "出 12:37"
+ },
+ "time": {
+  "zh": "黄昏宰羊羔、半夜击杀长子与夜间起行",
+  "ref": "出 12:29",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-28",
+   "id": "passover_meal",
+   "asset": "prop.prop_passover_bread_cup_hd",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "逾越节无酵饼与苦菜",
+   "ref": "出 12:8",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-28",
+   "id": "hyssop",
+   "asset": "flora.hyssop_sprig",
+   "at": [
+    -2.3,
+    -0.3
+   ],
+   "action": "蘸羊羔血打在门楣与左右门框上的牛膝草",
+   "ref": "出 12:22",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-21",
+   "id": "lamb",
+   "asset": "fauna.ram",
+   "at": [
+    -2.8,
+    0.8
+   ],
+   "action": "各家预备无残疾一岁公羊羔",
+   "ref": "出 12:5",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "action": "召长老晓谕逾越节，夜间见法老并率众起行",
+   "ref": "出 12:21",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "from": 37,
+     "at": [
+      2.2,
+      0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "aaron",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    0.3,
+    0.5
+   ],
+   "action": "同摩西领受逾越节定例并夜间受法老催促",
+   "ref": "出 12:1",
+   "label": "亚伦",
+   "walk": [
+    {
+     "from": 31,
+     "at": [
+      1.3,
+      0.2
+     ]
+    },
+    {
+     "from": 37,
+     "at": [
+      2.9,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "29-33",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_exodus.prime",
+   "at": [
+    1.8,
+    -0.6
+   ],
+   "action": "半夜见全埃及哀号急召摩西亚伦催逼起行",
+   "ref": "出 12:31",
+   "label": "法老",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-51",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    -0.5,
+    2
+   ],
+   "action": "以色列众长老与百姓遵行逾越节并从兰塞起行往疏割",
+   "ref": "出 12:37",
+   "label": "以色列众",
+   "walk": [
+    {
+     "from": 37,
+     "at": [
+      2,
+      1.8
+     ]
+    }
+   ],
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-28",
+   "title": "立逾越节牛膝草涂血门框",
+   "focus": [
+    "moses",
+    "aaron",
+    "passover_meal",
+    "hyssop",
+    "lamb",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "29-36",
+   "title": "半夜击杀长子与法老急催离境",
+   "focus": [
+    "pharaoh",
+    "moses",
+    "aaron"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "37-51",
+   "title": "从兰塞起行往疏割与定例",
+   "focus": [
+    "moses",
+    "aaron",
+    "israelites"
+   ]
+  }
+ ]
+}

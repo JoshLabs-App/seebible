@@ -1,0 +1,66 @@
+{
+ "book": "jer",
+ "chapter": 34,
+ "status": "reviewed",
+ "description": "巴比伦王攻打耶路撒冷只剩拉吉与亚西加两座坚固城时，耶利米向西底家宣告城必被焚、王必被掳巴比伦；其后西底家与众民立约释放希伯来奴仆却又反悔强留，神宣告必使刀剑瘟疫饥荒自由临到他们。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "耶 34:2"
+ },
+ "time": {
+  "zh": "围城时期",
+  "ref": "耶 34:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "向西底家与众民传城破与背约受罚之谕",
+   "ref": "耶 34:2",
+   "verses": "1-22",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "zedekiah",
+   "asset": "person.zedekiah.king",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.1
+   ],
+   "action": "犹大王西底家立约释奴复反悔",
+   "ref": "耶 34:2",
+   "verses": "1-22",
+   "registered": true,
+   "label": "西底家"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "拉吉亚西加危急时向王宣城破",
+   "focus": [
+    "jeremiah",
+    "zedekiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-22",
+   "title": "责君民劈牛立约释奴复反悔",
+   "focus": [
+    "jeremiah",
+    "zedekiah"
+   ]
+  }
+ ]
+}

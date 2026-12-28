@@ -1,0 +1,229 @@
+{
+ "book": "matt",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "从耶路撒冷来的法利赛人和文士责门徒吃饭不洗手，耶稣指斥他们借遗传废神的诫命，向众人与彼得阐明入口的不污秽人、惟独从心里发出的才污秽人。随后退到推罗、西顿境内，有迦南妇人为被鬼附的女儿苦求，主赞她信心大就治好了她女儿。耶稣回到靠近加利利的海边上山坐下，治好各样残疾病人，并用七个饼和几条小鱼叫四千人吃饱，余碎装满七筐，随即上船来到马加丹境界。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "迦百农、推罗西顿与加利利东岸",
+  "ref": "太 15:1,21,29"
+ },
+ "time": {
+  "zh": "同在山上三天",
+  "ref": "太 15:32",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.7
+   ],
+   "action": "驳斥遗传，往推罗西顿应允迦南妇人，在加利利海边山上医病并祝谢七饼数鱼饱四千人",
+   "ref": "太 15:3",
+   "verses": "1-39",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      -2.2,
+      -0.6
+     ]
+    },
+    {
+     "from": 29,
+     "at": [
+      1.8,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharisees_scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    0.6,
+    -0.6
+   ],
+   "count": 1,
+   "action": "从耶路撒冷来质问门徒吃饭不洗手，听主言而不服",
+   "ref": "太 15:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    -0.3
+   ],
+   "action": "请耶稣将出口污秽人的比喻讲给门徒听",
+   "ref": "太 15:15",
+   "verses": "15-20",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.3,
+    -1.0
+   ],
+   "count": 1,
+   "action": "告知法利赛人不服，求打发迦南妇人，后递七饼数鱼给众人",
+   "ref": "太 15:12",
+   "verses": "12-39",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      -2.9,
+      -0.9
+     ]
+    },
+    {
+     "from": 32,
+     "at": [
+      1.1,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_s1",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    0.5,
+    0.2
+   ],
+   "count": 1,
+   "action": "听耶稣教训入口不污秽人、出口才污秽人",
+   "ref": "太 15:10",
+   "verses": "10-20",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "canaanite_woman",
+   "asset": "person.canaanite_woman.prime",
+   "anchor": "front-left",
+   "at": [
+    -1.4,
+    -0.2
+   ],
+   "action": "从推罗西顿出来拜求主医治被鬼附的女儿",
+   "ref": "太 15:22",
+   "verses": "22-28",
+   "registered": true,
+   "label": "迦南妇人"
+  },
+  {
+   "id": "sick_crowd",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "right",
+   "at": [
+    2.6,
+    -0.3
+   ],
+   "action": "带着瘸子瞎子哑吧残疾人在主脚前得医治",
+   "ref": "太 15:30",
+   "verses": "30-31",
+   "registered": true,
+   "label": "病人"
+  },
+  {
+   "id": "crowd_four_thousand",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    3.2,
+    -0.8
+   ],
+   "action": "随行三天坐在地上吃七饼数鱼饱足的四千人",
+   "ref": "太 15:37",
+   "verses": "30-38",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "bread_fish",
+   "asset": "prop.bread_wine",
+   "anchor": "left",
+   "at": [
+    2.1,
+    -0.2
+   ],
+   "action": "七个饼和几条小鱼",
+   "ref": "太 15:34",
+   "verses": "34-37",
+   "registered": true
+  },
+  {
+   "id": "boat",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "right",
+   "at": [
+    2.4,
+    1.8
+   ],
+   "scale": 1.7,
+   "action": "众人散去后耶稣上船来到马加丹的境界",
+   "ref": "太 15:39",
+   "verses": "39",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "驳遗传规矩论人心里污秽",
+   "focus": [
+    "jesus",
+    "pharisees_scribes",
+    "peter",
+    "disciples",
+    "crowd_s1"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-28",
+   "title": "推罗西顿嘉许迦南妇人信心",
+   "focus": [
+    "jesus",
+    "disciples",
+    "canaanite_woman"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "29-39",
+   "title": "海边医治众人七饼饱四千人",
+   "focus": [
+    "jesus",
+    "disciples",
+    "sick_crowd",
+    "crowd_four_thousand",
+    "bread_fish",
+    "boat"
+   ]
+  }
+ ]
+}

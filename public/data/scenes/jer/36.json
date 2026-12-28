@@ -1,0 +1,203 @@
+{
+ "book": "jer",
+ "chapter": 36,
+ "status": "reviewed",
+ "description": "约雅敬四年，耶利米口述、巴录执笔将神的话写在书卷上；五年九月禁食日巴录在圣殿上院念给众民听，又在王宫文士屋念给众首领听，首领劝二人藏匿；犹底在过冬房屋念给约雅敬王听，王割破书卷扔进火盆烧毁，神命耶利米与巴录另取书卷重录。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "圣殿上院与王宫过冬房屋",
+  "ref": "耶 36:10"
+ },
+ "time": {
+  "zh": "约雅敬五年九月冬日",
+  "ref": "耶 36:9",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.5
+   ],
+   "action": "约雅敬王宫文士屋与过冬房屋",
+   "ref": "耶 36:22",
+   "verses": "11-32",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "jeremiah_dictate",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.2
+   ],
+   "action": "耶利米口述神的话命巴录书于卷中",
+   "ref": "耶 36:4",
+   "verses": "1-8",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "baruch_read",
+   "asset": "person.baruch.scribe",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.2
+   ],
+   "action": "巴录录卷并于圣殿上院及文士屋宣读",
+   "ref": "耶 36:4",
+   "verses": "4-19",
+   "registered": true,
+   "label": "巴录",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      1.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.7
+   ],
+   "action": "耶利米口述巴录书写并被焚后重录的书卷",
+   "ref": "耶 36:4",
+   "verses": "2-32",
+   "registered": true
+  },
+  {
+   "id": "micaiah",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.3
+   ],
+   "action": "听闻书卷话语往王宫报告众首领的米该亚",
+   "ref": "耶 36:11",
+   "verses": "11-19",
+   "registered": true,
+   "label": "米该亚"
+  },
+  {
+   "id": "jehudi",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.4
+   ],
+   "action": "奉差召巴录并向约雅敬王宣读书卷的犹底",
+   "ref": "耶 36:14",
+   "verses": "14-25",
+   "registered": true,
+   "label": "犹底"
+  },
+  {
+   "id": "jehoiakim",
+   "asset": "person.jehoiakim.king",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.0
+   ],
+   "action": "约雅敬王在过冬房屋割破书卷扔入火盆焚烧",
+   "ref": "耶 36:22",
+   "verses": "20-26",
+   "registered": true,
+   "label": "约雅敬"
+  },
+  {
+   "id": "brazier",
+   "asset": "prop.charcoal_fire",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.3
+   ],
+   "action": "过冬房屋中焚烧书卷的炭火盆",
+   "ref": "耶 36:22",
+   "verses": "22-25",
+   "registered": true
+  },
+  {
+   "id": "jeremiah_rewrite",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.3
+   ],
+   "action": "隐匿中再口述神谕并增添许多相仿的话",
+   "ref": "耶 36:27",
+   "verses": "27-32",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "baruch_rewrite",
+   "asset": "person.baruch.scribe",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.3
+   ],
+   "action": "巴录另取一卷重录全部神谕",
+   "ref": "耶 36:32",
+   "verses": "27-32",
+   "registered": true,
+   "label": "巴录"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "巴录录卷并于禁食日殿中宣读",
+   "focus": [
+    "jeremiah_dictate",
+    "baruch_read",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-19",
+   "title": "首领召巴录念卷后劝藏匿",
+   "focus": [
+    "palace",
+    "baruch_read",
+    "micaiah",
+    "jehudi",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-32",
+   "title": "约雅敬焚卷耶利米巴录重录",
+   "focus": [
+    "palace",
+    "jehoiakim",
+    "jehudi",
+    "brazier",
+    "scroll",
+    "jeremiah_rewrite",
+    "baruch_rewrite"
+   ]
+  }
+ ]
+}

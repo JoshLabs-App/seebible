@@ -1,0 +1,31 @@
+{
+  "_说明": "博物馆首页三排货架先摆哪些（D-524）。people 是 museumPeople.json 的人物 id，cards 是展品 id，scenes 是地标 id（图在 public/banners/landmarks）。sceneTitles 给有具体事件的画改名；sceneExcluded 写画面有问题、暂时不摆的图（现在是空的：以马忤斯、推罗西顿、拿因、波斯波利斯四张已在 2026-12-19 重画，D-553）。",
+  "people": ["hezekiah", "david", "nebuchadnezzar", "paul", "pilate", "esther", "jehu", "moses", "peter", "abraham", "isaiah", "cyrus"],
+  "cards": ["tel_dan_stele", "hezekiah_bulla", "black_obelisk", "great_isaiah_scroll", "pilate_stone", "siloam_inscription", "bab_cyrus_cylinder", "mesha_stele", "caiaphas_ossuary", "ketef_hinnom_scrolls", "rekhmire_brickmakers", "taylor_prism"],
+  "scenes": ["ex_red_sea", "ap_athens", "ap_patmos", "ex_jericho", "ap_damascus", "ke_jerusalem_temple", "gp_capernaum", "gen_babel", "ex_sinai", "gp_bethlehem", "ke_babylon", "ap_malta"],
+  "portraits": {
+    "david": "/sprites/persons/david/prime_king_stand.webp", "moses": "/sprites/persons/moses/elder_sinai_stand.webp"
+  },
+  "sceneTitles": {
+    "ex_red_sea": "过红海",
+    "ap_athens": "保罗在雅典",
+    "ap_patmos": "约翰在拔摩",
+    "ap_damascus": "大马士革路上",
+    "ap_malta": "在马耳他上岸"
+  },
+  "sceneExcluded": [],
+  "cardNotes": {
+    "tel_dan_stele": "碑上写着「大卫家」",
+    "hezekiah_bulla": "印上有他的名字",
+    "black_obelisk": "耶户向亚述王进贡",
+    "great_isaiah_scroll": "死海古卷里的以赛亚书",
+    "pilate_stone": "刻着彼拉多的名字",
+    "siloam_inscription": "记下水道怎样凿通",
+    "bab_cyrus_cylinder": "古列王的诏令",
+    "mesha_stele": "摩押王米沙自己立的碑",
+    "caiaphas_ossuary": "刻着该亚法家的名字",
+    "ketef_hinnom_scrolls": "银片上的祭司祝福",
+    "rekhmire_brickmakers": "埃及壁画里的做砖",
+    "taylor_prism": "西拿基立写到希西家"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "book": "acts",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "奉割礼门徒责难彼得入外邦人家同吃，彼得挨次讲解异象与圣灵降临经过；众人听毕静默归荣耀与神，承认神赐恩外邦人。四散门徒抵安提阿向希利尼人传主，耶路撒冷差巴拿巴前往坚固众人，他又往大数找来扫罗同聚一年教训人，首称「基督徒」。先知亚迦布从耶路撒冷下安提阿，借圣灵指明天下将有大饥荒；门徒定意照力捐钱，托巴拿巴和扫罗送到犹太众长老那里。",
+  "place": {
+    "id": "ap_antioch_syria",
+    "zh": "耶路撒冷与叙利亚安提阿",
+    "ref": "徒 11:2,19"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "antioch_street",
+      "asset": "building.antioch_colonnade_street",
+      "anchor": "center",
+      "at": [
+        1.3,
+        -2.1
+      ],
+      "action": "叙利亚安提阿城，门徒称为基督徒由此起首",
+      "ref": "徒 11:19",
+      "verses": "19-30",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        -0.3
+      ],
+      "action": "彼得上耶路撒冷按次序述说神赐外邦人悔改得生命之恩",
+      "ref": "徒 11:2",
+      "verses": "1-18",
+      "registered": true,
+      "label": "彼得"
+    },
+    {
+      "id": "barnabas",
+      "asset": "person.barnabas.apostle",
+      "anchor": "center",
+      "at": [
+        0.3,
+        -0.3
+      ],
+      "action": "巴拿巴奉差往安提阿劝勉众人并往大数寻扫罗同工",
+      "ref": "徒 11:22",
+      "verses": "22-30",
+      "registered": true,
+      "label": "巴拿巴"
+    },
+    {
+      "id": "saul",
+      "asset": "person.saul_tarsus.youth",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.2
+      ],
+      "action": "扫罗随巴拿巴在安提阿足足一年教训许多人",
+      "ref": "徒 11:25",
+      "verses": "25-30",
+      "registered": true,
+      "label": "扫罗",
+      "walk": [
+        {
+          "from": 26,
+          "at": [
+            0.9,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agabus",
+      "asset": "person.agabus.prophet",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.3
+      ],
+      "action": "先知亚迦布借圣灵指明天下将有大饥荒",
+      "ref": "徒 11:28",
+      "verses": "27-30",
+      "registered": true,
+      "label": "亚迦布"
+    },
+    {
+      "id": "believers",
+      "asset": "person.group_early_church_believers",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.9
+      ],
+      "action": "安提阿众门徒定意照各人力量捐钱供给犹太弟兄",
+      "ref": "徒 11:26",
+      "verses": "19-30",
+      "registered": true,
+      "label": "众门徒"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "彼得在耶路撒冷分诉神赐恩外邦",
+      "focus": [
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "19-26",
+      "title": "安提阿教会兴起与首称基督徒",
+      "focus": [
+        "antioch_street",
+        "barnabas",
+        "saul",
+        "believers"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "27-30",
+      "title": "亚迦布预言饥荒安提阿捐资",
+      "focus": [
+        "antioch_street",
+        "barnabas",
+        "saul",
+        "agabus",
+        "believers"
+      ]
+    }
+  ]
+}

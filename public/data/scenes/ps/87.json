@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 87,
+  "status": "reviewed",
+  "description": "可拉后裔歌颂耶和华在圣山所立的根基，因神爱锡安的门胜于雅各一切住处；宣告拉哈伯、巴比伦、非利士、推罗与古实人都要点出必生在锡安，歌唱和跳舞的都宣告自己的泉源都在神里面。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 87:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 87:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 87:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "可拉后裔"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "锡安圣山被列作万民出生之城",
+      "focus": [
+        "korah_sons"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

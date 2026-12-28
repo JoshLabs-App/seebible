@@ -1,0 +1,65 @@
+{
+  "book": "1john",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "劝不可信一切的灵而当试验，认耶稣基督成肉身而来的乃出于神，不认者为敌基督之灵；勉小子胜过假先知因里面比世界更大。宣告神就是爱，神差独生子作挽回祭显明大爱；指爱里没有惧怕，不爱所看见的弟兄便不能爱未见之神，爱神也当爱弟兄。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所一带（拟）",
+    "ref": "约一 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "约一 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "约一 4:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "约翰安静书写书信劝勉众圣徒",
+      "ref": "约一 4:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "试验诸灵认道成肉身乃出于神",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-21",
+      "title": "神就是爱因神先爱当彼此相爱",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    }
+  ]
+}

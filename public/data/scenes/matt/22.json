@@ -1,0 +1,198 @@
+{
+ "book": "matt",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "耶稣在殿里继续用比喻讲天国好比王为儿子摆设娶亲筵席，被召者不肯来反杀仆人，王遂差仆人往岔路口不论善恶都召来坐满筵席，并赶出不穿礼服之人。随后法利赛人打发门徒同希律党人以纳税给该撒试探，撒都该人以七兄弟之妻设问复活，内中一个律法师问律法上最大诫命；耶稣以该撒的物当归给该撒、神乃是活人的神及爱神爱人回应，又以大卫称基督为主反问法利赛人，使众人希奇且无人能答。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷圣殿",
+  "ref": "太 21:23, 22:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 22:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "scale": 1.45,
+   "action": "耶路撒冷圣殿（承 21:23 主仍在殿中教训人）",
+   "ref": "太 22:1",
+   "verses": "1-46",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.3
+   ],
+   "action": "设娶亲筵席比喻，巧答各方试探并反问大卫子孙",
+   "ref": "太 22:1",
+   "verses": "1-46",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.5,
+    -0.2
+   ],
+   "count": 1,
+   "action": "聚集商议陷害耶稣，后被问及大卫子孙而无言以对",
+   "ref": "太 22:15",
+   "verses": "1-46",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "pharisee_disciples",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    0.7,
+    0.5
+   ],
+   "action": "受法利赛人打发同希律党人来问纳税给该撒",
+   "ref": "太 22:16",
+   "verses": "16-22",
+   "registered": true,
+   "label": "法利门徒",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      3.2,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "herodians",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    1.4,
+    0.7
+   ],
+   "action": "同法利赛门徒以纳税给该撒试探耶稣，听见就希奇离开",
+   "ref": "太 22:16",
+   "verses": "16-22",
+   "registered": true,
+   "label": "希律党人",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      3.6,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sadducees",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-left",
+   "at": [
+    -1.7,
+    0.2
+   ],
+   "count": 1,
+   "action": "撒都该人以七兄弟娶妻之难问试探复活的事",
+   "ref": "太 22:23",
+   "verses": "23-33",
+   "registered": true,
+   "label": "撒都该人"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -2.4,
+    -0.5
+   ],
+   "action": "听见耶稣答复撒都该人的教训就甚希奇",
+   "ref": "太 22:33",
+   "verses": "1-46",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "lawyer",
+   "asset": "person.prophet.placeholder",
+   "anchor": "front-right",
+   "at": [
+    0.7,
+    0.4
+   ],
+   "action": "法利赛人中一个律法师试探耶稣问律法上哪一条诫命最大",
+   "ref": "太 22:35",
+   "verses": "35-40",
+   "registered": true,
+   "label": "律法师"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "讲论王子娶亲筵席的比喻",
+   "focus": [
+    "temple",
+    "jesus",
+    "pharisees",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-22",
+   "title": "巧答纳税给该撒之问",
+   "focus": [
+    "temple",
+    "jesus",
+    "pharisees",
+    "pharisee_disciples",
+    "herodians"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "23-33",
+   "title": "驳倒撒都该人论复活",
+   "focus": [
+    "temple",
+    "jesus",
+    "sadducees",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "34-46",
+   "title": "论最大诫命与大卫子孙",
+   "focus": [
+    "temple",
+    "jesus",
+    "pharisees",
+    "lawyer",
+    "crowd"
+   ]
+  }
+ ]
+}

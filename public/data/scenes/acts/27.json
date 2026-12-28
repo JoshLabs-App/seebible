@@ -1,0 +1,258 @@
+{
+  "book": "acts",
+  "chapter": 27,
+  "status": "reviewed",
+  "description": "百夫长犹流押保罗与众囚登亚大米田船，路加与亚里达古同行；经西顿蒙朋友照应，绕居比路背风岸驶过亚西亚海抵达吕家的每拉。百夫长在每拉换乘往义大利的亚力山太船，逆风慢行来到革尼土对面，后贴着革哩底背风岸沿岸行驶，仅仅来到佳澳海口。已过禁食节期行船危险，保罗劝众勿离开免遭伤损性命，但百夫长信从船主与掌船人，众人趁微起南风起锚欲往非尼基过冬。狂风扑下经高大岛收起小船、抛货弃具，日月不显指望断绝；保罗出立见证神使者昨夜应许全船人命赐他、必撞一岛而船失。第十四夜水手探浅抛四锚欲乘小船逃走，兵丁听保罗砍断小船；天亮前保罗祝谢擘饼劝全船二百七十六人吃饭，随即抛麦入海。天亮见海湾遂斩锚拢岸，船头胶于两水夹流浅滩被浪冲坏；百夫长阻兵丁杀囚，众或洑水或抱木板零碎物件全数安全登岸。",
+  "place": {
+    "id": "ap_fair_havens",
+    "zh": "克里特佳澳 · 亚底亚海与米利大浅滩",
+    "ref": "徒 27:8,39"
+  },
+  "time": {
+    "zh": "第十四天夜间至天亮上岸",
+    "ref": "徒 27:27",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "grain_ship",
+      "asset": "prop.roman_grain_ship",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        1.7
+      ],
+      "action": "往意大利去的亚历山大运粮大船（紧贴岸边，照约 21 样板）",
+      "ref": "徒 27:6",
+      "verses": "1-44",
+      "registered": true,
+      "scale": 1.8
+    },
+    {
+      "id": "small_boat",
+      "asset": "prop.fishing_boat",
+      "anchor": "center",
+      "at": [
+        0.8,
+        1.5
+      ],
+      "action": "大船所带小船，后被兵丁砍断绳子任其飘去",
+      "ref": "徒 27:16",
+      "verses": "16-32",
+      "registered": true,
+      "scale": 1.1
+    },
+    {
+      "id": "bread",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.5
+      ],
+      "action": "天渐亮时保罗劝众人吃饭，祝谢擘饼吃了",
+      "ref": "徒 27:35",
+      "verses": "33-36",
+      "registered": true
+    },
+    {
+      "id": "wheat",
+      "asset": "prop.prop_grain_sack_hd",
+      "anchor": "center",
+      "at": [
+        1.5,
+        0.6
+      ],
+      "action": "众人吃饱把船上的麦子抛在海里叫船轻一点",
+      "ref": "徒 27:38",
+      "verses": "38",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        -0.4
+      ],
+      "action": "保罗劝勉众人在狂风中放心并祝谢擘饼，终安全登岸",
+      "ref": "徒 27:1",
+      "verses": "1-44",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 39,
+          "at": [
+            -0.8,
+            -0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke",
+      "asset": "person.luke.adult",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.5
+      ],
+      "action": "路加同行记录航海风浪与全船脱险",
+      "ref": "徒 27:1",
+      "verses": "1-44",
+      "registered": true,
+      "label": "路加",
+      "walk": [
+        {
+          "from": 39,
+          "at": [
+            0,
+            -1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "julius",
+      "asset": "person.julius.centurion",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -0.5
+      ],
+      "action": "御营百夫长犹流宽待保罗并拦阻兵丁杀囚犯",
+      "ref": "徒 27:1",
+      "verses": "1-44",
+      "registered": true,
+      "label": "犹流",
+      "walk": [
+        {
+          "from": 39,
+          "at": [
+            0.9,
+            -0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aristarchus",
+      "asset": "person.aristarchus.adult",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "马其顿的帖撒罗尼迦人亚里达古同船同行",
+      "ref": "徒 27:2",
+      "verses": "1-44",
+      "registered": true,
+      "label": "亚里达古",
+      "walk": [
+        {
+          "from": 39,
+          "at": [
+            1.7,
+            -0.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soldiers",
+      "asset": "person.group_roman_soldiers_cohort",
+      "anchor": "center",
+      "at": [
+        2,
+        -0.5
+      ],
+      "action": "押送囚犯的罗马兵丁与船上众人（群像代表）",
+      "ref": "徒 27:31",
+      "verses": "31-44",
+      "registered": true,
+      "label": "罗马兵丁"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "百夫长押保罗乘船经西顿至每拉",
+      "focus": [
+        "grain_ship",
+        "paul",
+        "luke",
+        "julius",
+        "aristarchus"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-8",
+      "title": "每拉换亚力山太船慢行抵佳澳",
+      "focus": [
+        "grain_ship",
+        "paul",
+        "luke",
+        "julius",
+        "aristarchus"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "9-13",
+      "title": "佳澳力劝停冬未果趁南风离港",
+      "focus": [
+        "grain_ship",
+        "paul",
+        "luke",
+        "julius",
+        "aristarchus"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "14-26",
+      "title": "狂风友拉革罗袭船神使者夜安慰",
+      "focus": [
+        "grain_ship",
+        "small_boat",
+        "paul",
+        "luke",
+        "julius",
+        "aristarchus"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "27-38",
+      "title": "亚底亚海十四夜砍小船擘饼用饭",
+      "focus": [
+        "grain_ship",
+        "small_boat",
+        "bread",
+        "wheat",
+        "paul",
+        "luke",
+        "julius",
+        "aristarchus",
+        "soldiers"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "39-44",
+      "title": "船搁两水夹流浅滩全船安全上岸",
+      "focus": [
+        "grain_ship",
+        "paul",
+        "luke",
+        "julius",
+        "aristarchus",
+        "soldiers"
+      ]
+    }
+  ]
+}

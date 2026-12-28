@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 41,
+  "status": "reviewed",
+  "description": "大卫颂赞眷顾贫穷者遭难必蒙神搭救、病重在榻必蒙神扶持；追述自己病中认罪求医治，而仇敌交头接耳咒他死去，连吃过他饭的知己朋友也用脚踢他；呼求耶和华怜恤使他起来，坚信神因他纯正必扶持他永远站在面前。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 41:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 41:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 41:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "眷顾贫穷者遭病与背叛求扶起",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

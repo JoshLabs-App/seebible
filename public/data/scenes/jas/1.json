@@ -1,0 +1,74 @@
+{
+  "book": "jas",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "雅各问候散住十二个支派之人；勉人在试炼中以为大喜乐以生忍耐，一点不疑惑向厚赐众人的神求智慧，并论卑微升高与富足降卑。指人被试探乃被私欲牵引非神试探，各样美善恩赐从众光之父降下；劝各人快快听、慢慢说、慢慢动怒，温柔领受栽种的道。戒单单听道不行道如对镜看貌随即忘去，当常察全备使人自由之律法而行出，指真虔诚在勒住舌头、看顾孤儿寡妇且不沾世俗。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷（拟）",
+    "ref": "雅 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "雅 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "雅 1:1",
+      "verses": "1-27",
+      "registered": true
+    },
+    {
+      "id": "james",
+      "asset": "person.james_brother.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "雅各安静书写书信劝勉众圣徒",
+      "ref": "雅 1:1",
+      "verses": "1-27",
+      "registered": true,
+      "label": "雅各"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "百般试炼生忍耐并求智慧",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-21",
+      "title": "私欲生罪而美善恩赐自上头",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "22-27",
+      "title": "要行道并看顾孤儿寡妇",
+      "focus": [
+        "epistle_scroll",
+        "james"
+      ]
+    }
+  ]
+}

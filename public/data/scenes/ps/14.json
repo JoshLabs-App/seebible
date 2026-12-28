@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 14,
+  "status": "reviewed",
+  "description": "大卫哀叹愚顽人心里说没有神、世人都偏离正路无一人行善，作孽者吞吃神百姓如同吃饭；耶和华从天上垂看世人，并在义人的族类中作困苦人的避难所；诗人期盼以色列的救恩从锡安而出，神救回被掳的子民使雅各以色列欢喜。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 14:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 14:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 14:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "世人偏离行恶与盼锡安救恩",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

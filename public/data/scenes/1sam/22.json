@@ -1,0 +1,323 @@
+{
+ "book": "1sam",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "大卫逃入亚杜兰洞，父母弟兄和约四百受窘迫欠债苦恼的人来聚。大卫将父母托付摩押王，听从先知迦得往犹大哈列树林。扫罗在基比亚拉玛垂丝柳树下拿枪责问臣仆，以东人多益告发挪伯祭司，扫罗命人并多益杀祭司八十五人及挪伯城民牲畜；唯有亚希米勒之子亚比亚他逃到大卫那里报信。",
+ "place": {
+  "id": "ke_adullam",
+  "zh": "亚杜兰洞",
+  "ref": "撒上 22:1"
+ },
+ "time": {
+  "zh": "避居亚杜兰洞与那日屠城",
+  "ref": "撒上 22:18",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "cave_adullam",
+   "asset": "building.cave_adullam",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -3.2
+   ],
+   "action": "亚杜兰洞，大卫与全家及四百人聚集之处",
+   "ref": "撒上 22:1",
+   "verses": "1-5",
+   "registered": true
+  },
+  {
+   "id": "david_cave",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    -0.6
+   ],
+   "action": "避难亚杜兰洞作头目，托父母给摩押王后入哈列树林",
+   "ref": "撒上 22:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      -4.4,
+      0.6
+     ]
+    },
+    {
+     "from": 5,
+     "at": [
+      -2.8,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesse_parents",
+   "asset": "person.jesse.elder",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -0.2
+   ],
+   "action": "大卫的父母下到洞中，后暂居摩押王那里",
+   "ref": "撒上 22:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "大卫父母",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      -5.0,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_brothers",
+   "asset": "person.eliab.adult",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    -0.1
+   ],
+   "action": "大卫的弟兄和父家听见后下到他那里",
+   "ref": "撒上 22:1",
+   "verses": "1",
+   "registered": true,
+   "label": "大卫弟兄"
+  },
+  {
+   "id": "distressed_men",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.9
+   ],
+   "action": "受窘迫、欠债、心里苦恼来归附大卫的众人",
+   "ref": "撒上 22:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "窘迫众人"
+  },
+  {
+   "id": "moab_king",
+   "asset": "person.abimelech_gerar.king",
+   "anchor": "center",
+   "at": [
+    -5.8,
+    0.2
+   ],
+   "action": "摩押的米斯巴王，收留大卫父母暂住",
+   "ref": "撒上 22:3",
+   "verses": "3-4",
+   "registered": true,
+   "label": "摩押王"
+  },
+  {
+   "id": "gad",
+   "asset": "person.gad.seer",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    1.2
+   ],
+   "action": "先知迦得指示大卫离开山寨往犹大地去",
+   "ref": "撒上 22:5",
+   "verses": "5",
+   "registered": true,
+   "label": "迦得"
+  },
+  {
+   "id": "tamarisk_tree",
+   "asset": "flora.willow_of_babylon",
+   "anchor": "center",
+   "at": [
+    3.0,
+    -3.0
+   ],
+   "action": "基比亚的拉玛山坡垂丝柳树",
+   "ref": "撒上 22:6",
+   "verses": "6",
+   "registered": true
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    3.0,
+    -1.2
+   ],
+   "action": "坐在垂丝柳树下手里拿枪责问臣仆，下令屠杀挪伯祭司",
+   "ref": "撒上 22:6",
+   "verses": "6-19",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "saul_spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.7
+   ],
+   "action": "扫罗坐在树下手里所拿的枪",
+   "ref": "撒上 22:6",
+   "verses": "6",
+   "registered": true
+  },
+  {
+   "id": "saul_servants",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    4.2,
+    -1.0
+   ],
+   "action": "侍立左右却不肯伸手杀祭司的扫罗臣仆",
+   "ref": "撒上 22:6",
+   "verses": "6-17",
+   "registered": true,
+   "label": "扫罗臣仆"
+  },
+  {
+   "id": "doeg",
+   "asset": "person.doeg.idumean",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.8
+   ],
+   "action": "以东人多益告发亚希米勒并奉命击杀挪伯祭司",
+   "ref": "撒上 22:9",
+   "verses": "9-19",
+   "registered": true,
+   "label": "多益",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      2.2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahimelech",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.6
+   ],
+   "action": "被召到扫罗面前申辩忠心并同族殉难",
+   "ref": "撒上 22:11",
+   "verses": "11-18",
+   "registered": true,
+   "label": "亚希米勒"
+  },
+  {
+   "id": "nob_priests",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.8
+   ],
+   "action": "穿细麻布以弗得的挪伯众祭司",
+   "ref": "撒上 22:18",
+   "verses": "11-19",
+   "registered": true,
+   "label": "挪伯祭司"
+  },
+  {
+   "id": "david_forest",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    1.4
+   ],
+   "action": "在哈列树林接纳逃来的亚比亚他并起誓保全他",
+   "ref": "撒上 22:22",
+   "verses": "20-23",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_cave"
+  },
+  {
+   "id": "abiathar",
+   "asset": "person.abiathar.young",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.8
+   ],
+   "action": "亚希米勒之子独自逃出挪伯投奔大卫报信",
+   "ref": "撒上 22:20",
+   "verses": "20-23",
+   "registered": true,
+   "label": "亚比亚他",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      -1.5,
+      1.4
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "亚杜兰洞聚集 · 托亲入犹大林",
+   "focus": [
+    "cave_adullam",
+    "david_cave",
+    "jesse_parents",
+    "david_brothers",
+    "distressed_men",
+    "moab_king",
+    "gad"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-19",
+   "title": "拉玛树下审问 · 多益屠杀祭司",
+   "focus": [
+    "tamarisk_tree",
+    "saul",
+    "saul_spear",
+    "saul_servants",
+    "doeg",
+    "ahimelech",
+    "nob_priests"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-23",
+   "title": "亚比亚他独自逃出投奔大卫",
+   "focus": [
+    "david_forest",
+    "abiathar",
+    "distressed_men"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "book": "1sam",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "便雅悯人基士丢了驴，打发儿子扫罗带仆人往以法莲山地等四地寻找未见；到了苏弗地，仆人提议持四分之一舍客勒银子去问城里的先见。二人上坡时遇打水女子指点，在城门迎见前一日已得耶和华指示的撒母耳。撒母耳领扫罗和仆人上邱坛进入客堂，使坐约三十位客的首位并留祭肉腿给他；众人下城后在房顶谈话，次日黎明撒母耳送扫罗下到城角。",
+ "place": {
+  "id": "ex_ramah",
+  "zh": "拉玛（苏弗地）· 邱坛与城角",
+  "ref": "撒上 9:18"
+ },
+ "time": {
+  "zh": "上坡入城至次日黎明",
+  "ref": "撒上 9:26",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "kish",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    0.3
+   ],
+   "action": "便雅悯人，因丢了驴打发儿子扫罗带仆人去寻找",
+   "ref": "撒上 9:3",
+   "verses": "1-3",
+   "registered": true,
+   "label": "基士"
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul_youth_anointed",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    0.2
+   ],
+   "action": "奉父命寻驴走过以法莲等四地，到了苏弗地决定上坡求问神人",
+   "ref": "撒上 9:2",
+   "verses": "2-14",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -1.6,
+      0.4
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      -0.8,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "servant",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    0.6
+   ],
+   "action": "随扫罗寻驴，提议拿银子去问城里的先见",
+   "ref": "撒上 9:5",
+   "verses": "3-14",
+   "registered": true,
+   "label": "扫罗仆人",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -2,
+      0.7
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      -1.2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water_well",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.7
+   ],
+   "action": "城外坡上打水之处",
+   "ref": "撒上 9:11",
+   "verses": "11-13",
+   "registered": true
+  },
+  {
+   "id": "maidens",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.5
+   ],
+   "action": "出城打水的少年女子，指明先见今日正要上邱坛祝祭",
+   "ref": "撒上 9:11",
+   "verses": "11-13",
+   "registered": true,
+   "label": "打水女子"
+  },
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.6
+   ],
+   "action": "撒母耳迎见扫罗的城门",
+   "ref": "撒上 9:18",
+   "verses": "14-18",
+   "registered": true
+  },
+  {
+   "id": "samuel",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.2
+   ],
+   "action": "在城门迎见扫罗，领他上邱坛客堂坐首位，又在房顶说话并清晨送至城角",
+   "ref": "撒上 9:14",
+   "verses": "14-27",
+   "registered": true,
+   "label": "撒母耳",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      1.4,
+      -0.5
+     ]
+    },
+    {
+     "from": 25,
+     "at": [
+      2.2,
+      -0.2
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      2.8,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saul_feast",
+   "asset": "person.saul_youth_anointed",
+   "anchor": "center",
+   "at": [
+    0,
+    0
+   ],
+   "action": "随撒母耳上邱坛同席领受祭肉腿，次日清晨同下到城角",
+   "ref": "撒上 9:18",
+   "verses": "15-27",
+   "registered": true,
+   "label": "扫罗",
+   "enterFrom": "saul",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      1,
+      -0.3
+     ]
+    },
+    {
+     "from": 25,
+     "at": [
+      1.8,
+      0
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      2.4,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "high_place_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -1.5
+   ],
+   "action": "城中百姓献祭祝祭的邱坛",
+   "ref": "撒上 9:19",
+   "verses": "12-24",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.2
+   ],
+   "action": "客堂里摆上祭肉腿与扫罗同席之处",
+   "ref": "撒上 9:22",
+   "verses": "22-24",
+   "registered": true
+  },
+  {
+   "id": "guests",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.5
+   ],
+   "action": "邱坛客堂中同席受邀的约三十位客人",
+   "ref": "撒上 9:22",
+   "verses": "22-24",
+   "registered": true,
+   "label": "同席客众"
+  },
+  {
+   "id": "cook",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1,
+    0.5
+   ],
+   "action": "把所存留的祭肉腿拿来摆在扫罗面前的厨役",
+   "ref": "撒上 9:23",
+   "verses": "23-24",
+   "registered": true,
+   "label": "厨役"
+  },
+  {
+   "id": "rooftop_house",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.3
+   ],
+   "action": "撒母耳和扫罗晚间说话及次日清晨起身的房顶",
+   "ref": "撒上 9:25",
+   "verses": "25-26",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "寻驴至苏弗 · 上坡遇女问先见",
+   "focus": [
+    "kish",
+    "saul",
+    "servant",
+    "water_well",
+    "maidens",
+    "city_gate"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-27",
+   "title": "城门相迎 · 邱坛同席与清晨送别",
+   "focus": [
+    "city_gate",
+    "samuel",
+    "saul_feast",
+    "high_place_altar",
+    "dining_table",
+    "guests",
+    "cook",
+    "rooftop_house"
+   ]
+  }
+ ]
+}

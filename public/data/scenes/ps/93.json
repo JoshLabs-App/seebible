@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 93,
+  "status": "reviewed",
+  "description": "诗人欢呼耶和华以威严和能力作王，使世界坚定不得动摇；赞美神从太初立定的宝座大有能力，胜过诸水澎湃与洋海大浪的响声，其法度最的确、殿宇永称为圣。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 93:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 93:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 93:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "耶和华以威严作王宝座亘古立定",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

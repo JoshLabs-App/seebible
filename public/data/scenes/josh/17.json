@@ -1,0 +1,134 @@
+{
+ "book": "josh",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "记述玛拿西半支派拈阄分地，西罗非哈的五个女儿玛拉、挪阿、曷拉、密迦、得撒来到祭司以利亚撒和约书亚面前，照神借摩西所吩咐在伯叔中分得产业。随后记玛拿西地界及未赶出伯善、米吉多等城居民；约瑟子孙嫌地窄且平原敌军有铁车，约书亚勉励他们砍伐山地树林并把迦南人赶出去。",
+ "place": {
+  "id": "ex_shechem_ebal",
+  "zh": "玛拿西地与会众前",
+  "ref": "书 17:4"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 17:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    -0.4
+   ],
+   "action": "在众首领前聆听西罗非哈五个女儿陈情分业",
+   "ref": "书 17:4",
+   "verses": "1-6",
+   "registered": true,
+   "label": "以利亚撒"
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.4
+   ],
+   "action": "在伯叔中分产业给西罗非哈女儿，后勉励约瑟子孙开荒赶敌",
+   "ref": "书 17:4",
+   "verses": "1-18",
+   "registered": true,
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -0.8,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leaders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    0.1
+   ],
+   "action": "与以利亚撒、约书亚同听西罗非哈女儿陈情的众首领",
+   "ref": "书 17:4",
+   "verses": "1-6",
+   "registered": true,
+   "label": "众首领"
+  },
+  {
+   "id": "zelophehad_daughters",
+   "asset": "person.group_zelophehad_daughters",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.1
+   ],
+   "action": "西罗非哈五个女儿（玛拉、挪阿、曷拉、密迦、得撒）求得产业",
+   "ref": "书 17:3",
+   "verses": "3-6",
+   "registered": true,
+   "label": "五位女儿"
+  },
+  {
+   "id": "manasseh_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "玛拿西支派按宗族拈阄分地与四围地界名录",
+   "ref": "书 17:1",
+   "verses": "1-18",
+   "registered": true
+  },
+  {
+   "id": "joseph_house",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.2
+   ],
+   "action": "向约书亚诉说族大人多、嫌地窄并提平原迦南人有铁车",
+   "ref": "书 17:14",
+   "verses": "14-18",
+   "registered": true,
+   "label": "约瑟子孙"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "玛拿西分地与西罗非哈女儿得业",
+   "focus": [
+    "eleazar",
+    "joshua",
+    "leaders",
+    "zelophehad_daughters",
+    "manasseh_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-18",
+   "title": "玛拿西地界与约书亚勉励开荒",
+   "focus": [
+    "joshua",
+    "joseph_house",
+    "manasseh_scroll"
+   ]
+  }
+ ]
+}

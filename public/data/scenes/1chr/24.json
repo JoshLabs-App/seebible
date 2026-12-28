@@ -1,0 +1,101 @@
+{
+ "book": "1chr",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "记亚伦子孙拿答、亚比户死后，以利亚撒和以他玛供祭司职分，大卫与撒督、亚希米勒将他们分成班次；书记示玛雅在王、首领和祭司面前记录，二十四班掣签定次序。末段列利未其余子孙的族长，也按班次在王和祭司面前掣签。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代上 24:6"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 24:6",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "roll_24",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "记亚伦子孙班次的册",
+   "ref": "代上 24:6",
+   "verses": "1-31",
+   "registered": true
+  },
+  {
+   "id": "shemaiah",
+   "asset": "person.shaphan.prime",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.5
+   ],
+   "action": "在王和首领面前记录班次的书记示玛雅",
+   "ref": "代上 24:6",
+   "verses": "6-31",
+   "registered": true,
+   "label": "示玛雅"
+  },
+  {
+   "id": "david_24",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "与首领一同在场、看着掣签的大卫王",
+   "ref": "代上 24:31",
+   "verses": "6-31",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "zadok_24",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.3
+   ],
+   "action": "同大卫将族弟兄分成班次的撒督",
+   "ref": "代上 24:3",
+   "verses": "3-31",
+   "registered": true,
+   "label": "撒督"
+  },
+  {
+   "id": "ahimelech_24",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "亚比亚他的儿子亚希米勒",
+   "ref": "代上 24:6",
+   "verses": "3-31",
+   "registered": true,
+   "label": "亚希米勒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "祭司与利未人班次掣签",
+   "focus": [
+    "roll_24",
+    "shemaiah",
+    "david_24",
+    "zadok_24",
+    "ahimelech_24"
+   ]
+  }
+ ]
+}

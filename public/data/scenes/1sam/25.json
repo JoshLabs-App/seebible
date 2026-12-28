@@ -1,0 +1,316 @@
+{
+ "book": "1sam",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "撒母耳死后葬于拉玛，大卫下到巴兰旷野。玛云富户拿八在迦密剪三千绵羊一千山羊的毛，辱骂大卫派去问安求食的十个仆人；大卫怒带四百人束刀而上。拿八之妻亚比该得知后急忙备二百饼、两皮袋酒、羊与穗子饼等礼物驮在驴上，下山坡迎劝大卫免犯流血罪。次晨拿八听闻此事惊僵，十天后去世，大卫派人娶亚比该为妻。",
+ "place": {
+  "id": "sam_ziph",
+  "zh": "玛云与迦密",
+  "ref": "撒上 25:2"
+ },
+ "time": {
+  "zh": "剪羊毛吉日，次日早晨拿八僵卧",
+  "ref": "撒上 25:37",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "carmel_estate",
+   "asset": "building.carmel_estate",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -2.8
+   ],
+   "action": "玛云富户拿八在迦密的产业庄院",
+   "ref": "撒上 25:2",
+   "verses": "2-42",
+   "registered": true
+  },
+  {
+   "id": "nabal",
+   "asset": "person.nabal.rich",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.0
+   ],
+   "action": "在迦密剪羊毛并设筵大醉，次晨听闻实情后惊僵身亡",
+   "ref": "撒上 25:3",
+   "verses": "2-38",
+   "registered": true,
+   "label": "拿八"
+  },
+  {
+   "id": "sheep_flock",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    4.2,
+    -1.6
+   ],
+   "action": "拿八在迦密剪毛的绵羊群",
+   "ref": "撒上 25:2",
+   "verses": "2-11",
+   "registered": true,
+   "count": 6,
+   "spread": 0.7
+  },
+  {
+   "id": "goat_flock",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "at": [
+    4.7,
+    -0.4
+   ],
+   "action": "拿八在迦密所牧的山羊群",
+   "ref": "撒上 25:2",
+   "verses": "2",
+   "registered": true,
+   "count": 4,
+   "spread": 0.6
+  },
+  {
+   "id": "david_messengers",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.6
+   ],
+   "action": "大卫打发往迦密向拿八问安遭辱回禀的十个仆人",
+   "ref": "撒上 25:5",
+   "verses": "5-12",
+   "registered": true,
+   "label": "大卫仆人",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      1.4,
+      -0.9
+     ]
+    },
+    {
+     "from": 12,
+     "at": [
+      -2.8,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nabal_servant",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -0.1
+   ],
+   "action": "向亚比该禀报大卫众人待他们甚好并筹划避祸的仆人",
+   "ref": "撒上 25:14",
+   "verses": "14-17",
+   "registered": true,
+   "label": "拿八仆人"
+  },
+  {
+   "id": "david",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    0.4
+   ],
+   "action": "在巴兰旷野闻拿八辱骂带刀率众上迦密，听亚比该劝止后娶她",
+   "ref": "撒上 25:13",
+   "verses": "1-43",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -1.2,
+      0.5
+     ]
+    },
+    {
+     "from": 20,
+     "at": [
+      -0.4,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -4.4,
+    0.8
+   ],
+   "action": "各人带上刀随大卫上去的四百人",
+   "ref": "撒上 25:13",
+   "verses": "13-35",
+   "registered": true,
+   "label": "带刀勇士",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      -1.8,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abigail",
+   "asset": "person.abigail.intelligent",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.6
+   ],
+   "action": "急备礼物下山坡伏地劝阻大卫流血，拿八死后骑驴归从大卫",
+   "ref": "撒上 25:18",
+   "verses": "3-42",
+   "registered": true,
+   "label": "亚比该",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.4,
+      0.5
+     ]
+    },
+    {
+     "from": 36,
+     "at": [
+      2.2,
+      -0.2
+     ]
+    },
+    {
+     "from": 42,
+     "at": [
+      -0.8,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    1.2,
+    1.2
+   ],
+   "action": "驮着礼物并供亚比该骑乘下山坡的驴",
+   "ref": "撒上 25:18",
+   "verses": "18-27",
+   "registered": true,
+   "count": 3,
+   "spread": 0.5,
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.2,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bread_wine",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    0.6,
+    1.1
+   ],
+   "action": "二百饼、两皮袋酒、五只羊、五细亚烘穗子与葡萄无花果饼",
+   "ref": "撒上 25:18",
+   "verses": "18-27",
+   "registered": true
+  },
+  {
+   "id": "david_envoys",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -0.4
+   ],
+   "action": "大卫打发往迦密向亚比该提亲的使者",
+   "ref": "撒上 25:40",
+   "verses": "39-42",
+   "registered": true,
+   "label": "大卫使者"
+  },
+  {
+   "id": "abigail_maids",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    0.8,
+    1.4
+   ],
+   "action": "随亚比该起身去见大卫的五个使女",
+   "ref": "撒上 25:42",
+   "verses": "42",
+   "registered": true,
+   "label": "五个使女"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "巴兰旷野与迦密 · 拿八辱使",
+   "focus": [
+    "carmel_estate",
+    "nabal",
+    "sheep_flock",
+    "goat_flock",
+    "david_messengers",
+    "david",
+    "david_warriors"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-35",
+   "title": "亚比该备礼下坡 · 迎劝止流血",
+   "focus": [
+    "nabal_servant",
+    "abigail",
+    "donkeys",
+    "bread_wine",
+    "david",
+    "david_warriors"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "36-44",
+   "title": "拿八惊毙 · 亚比该归从大卫",
+   "focus": [
+    "carmel_estate",
+    "nabal",
+    "abigail",
+    "david_envoys",
+    "abigail_maids",
+    "david"
+   ]
+  }
+ ]
+}

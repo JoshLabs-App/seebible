@@ -1,0 +1,12 @@
+{
+  "cityId": "sinai_tabernacle",
+  "sourceName": "OpenBible.info Bible Geocoding (CC-BY) & Exodus Tabernacle Spec",
+  "sourceUrl": "https://www.openbible.info/geo/",
+  "frozenDate": "2026-12-09",
+  "notes": "南西奈花岗岩山区（传统西奈山 Jebel Musa 锚点）、芦苇海两说候选区域与出埃及记 25–40 章旷野会幕详尽尺度。",
+  "locations": [
+    { "id": "mount_sinai_jebel_musa", "nameZh": "西奈山 / 何烈山（传统点 Jebel Musa）", "nameEn": "Mount Sinai / Horeb", "lat": 28.539200, "lon": 33.975000, "elevationM": 2285, "certainty": "两说并陈", "note": "南西奈红褐花岗岩断崖，拜占庭以来基督教传统认定点；学界另有北西奈与西北阿拉伯等多处候选山" },
+    { "id": "plain_er_raha_camp", "nameZh": "拉哈平原会幕营地谷地", "nameEn": "Plain of Er-Raha", "lat": 28.562000, "lon": 33.961000, "elevationM": 1570, "certainty": "两说并陈", "note": "Jebel Musa 北侧开阔沙砾谷地，常作传统西奈立约札营场景参照" },
+    { "id": "yam_suph_bitter_lakes", "nameZh": "芦苇海 / 红海渡口参照点", "nameEn": "Yam Suph / Red Sea Crossing", "lat": 30.265000, "lon": 32.435000, "elevationM": 0, "certainty": "两说并陈", "note": "希伯来文 Yam Suph（芦苇之海）；学界在大苦湖/廷萨湖、巴拉湖及亚喀巴湾之间各有主张" }
+  ]
+}

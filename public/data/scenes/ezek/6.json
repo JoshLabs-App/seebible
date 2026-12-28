@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "神命以西结面向以色列大山小冈水沟山谷发预言，宣告刀剑临到、邱坛祭坛日像尽毁、百姓倒在偶像前，惟余民散居列国时必追念厌恶己恶而认识神。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 6:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 6:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 6:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 6:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "向以色列众山预言毁邱坛偶像",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

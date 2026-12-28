@@ -1,0 +1,125 @@
+{
+ "book": "josh",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "以色列全会众聚集在示罗设立会幕；因尚有七个支派未分地业，约书亚责备众人耽延，命每支派选三人走遍全地划明地势写成册子回来，在示罗耶和华面前为他们拈阄分作七分。后记便雅悯支派按宗族在犹大、约瑟之间所得地界，包括耶利哥、伯特利、基遍、拉玛、米斯巴、耶布斯等共二十六城。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "示罗会幕",
+  "ref": "书 18:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 18:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "shiloh_tabernacle",
+   "asset": "building.shiloh_tabernacle_court",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "全会众聚集示罗设立的耶和华会幕",
+   "ref": "书 18:1",
+   "verses": "1-28",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.3
+   ],
+   "action": "在示罗遣人勘地写册，并在耶和华面前为七支派拈阄分地",
+   "ref": "书 18:3",
+   "verses": "1-10",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "surveyors",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.1
+   ],
+   "action": "每支派所选三人，走遍那地划明地势写在册子上回示罗",
+   "ref": "书 18:4",
+   "verses": "4-9",
+   "registered": true,
+   "label": "勘地代表"
+  },
+  {
+   "id": "israelites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    0.3
+   ],
+   "action": "聚集在示罗设立会幕的以色列全会众",
+   "ref": "书 18:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "全会众"
+  },
+  {
+   "id": "land_survey_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.5
+   ],
+   "action": "划明七分地势的册子与便雅悯支派疆界城邑名录",
+   "ref": "书 18:9",
+   "verses": "4-28",
+   "registered": true
+  },
+  {
+   "id": "benjamin_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0
+   ],
+   "action": "按宗族拈阄得犹大与约瑟子孙之间地业的便雅悯支派",
+   "ref": "书 18:11",
+   "verses": "11-28",
+   "registered": true,
+   "label": "便雅悯族"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "示罗立会幕遣人勘地拈阄",
+   "focus": [
+    "shiloh_tabernacle",
+    "joshua",
+    "surveyors",
+    "israelites",
+    "land_survey_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-28",
+   "title": "便雅悯支派疆界与二十六城",
+   "focus": [
+    "shiloh_tabernacle",
+    "benjamin_elders",
+    "land_survey_scroll"
+   ]
+  }
+ ]
+}

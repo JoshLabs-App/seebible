@@ -1,0 +1,127 @@
+{
+ "book": "matt",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "耶稣在殿里对众人和门徒讲论，指出文士和法利赛人坐在摩西的位上却能说不能行，一切所作的都是要叫人看见，嘱门徒不要受拉比、父和师尊的称呼，因只有一位夫子就是基督，谁为大就要作众人的用人。主连续七次宣告假冒为善的文士和法利赛人有祸了，揭露他们关天国门、轻重倒置、外面好看里面装满假善，最后为耶路撒冷常杀害先知而哀哭，指明他们的家要成为荒场。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷圣殿",
+  "ref": "太 23:1,21,37"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 23:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "scale": 1.45,
+   "action": "耶路撒冷圣殿",
+   "ref": "太 23:21",
+   "verses": "1-39",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.3
+   ],
+   "action": "对众人和门徒讲论，斥责文士法利赛人七祸并为耶路撒冷哀哭",
+   "ref": "太 23:1",
+   "verses": "1-39",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.6,
+    0.3
+   ],
+   "count": 1,
+   "action": "领受主嘱咐不要受拉比、父和师尊称呼",
+   "ref": "太 23:1",
+   "verses": "1-39",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "在殿里听耶稣讲论的众人",
+   "ref": "太 23:1",
+   "verses": "1-39",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "pharisees_scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.5,
+    0.0
+   ],
+   "count": 1,
+   "action": "文士和法利赛人被主当面责备七祸",
+   "ref": "太 23:13",
+   "verses": "2-36",
+   "registered": true,
+   "label": "法利赛人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "嘱众人和门徒勿效法假善",
+   "focus": [
+    "temple",
+    "jesus",
+    "disciples",
+    "crowd",
+    "pharisees_scribes"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-36",
+   "title": "痛斥文士法利赛人七祸",
+   "focus": [
+    "temple",
+    "jesus",
+    "disciples",
+    "crowd",
+    "pharisees_scribes"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "37-39",
+   "title": "为耶路撒冷哀哭叹息",
+   "focus": [
+    "temple",
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  }
+ ]
+}

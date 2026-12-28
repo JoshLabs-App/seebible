@@ -1,0 +1,80 @@
+{
+ "book": "jer",
+ "chapter": 51,
+ "status": "reviewed",
+ "description": "前五十八节宣告巴比伦必倾覆、神为锡安伸冤（非叙事神谕）；西底家第四年，耶利米将论巴比伦的书卷托付同王往巴比伦的管账官西莱雅，命他到巴比伦宣读后拴上石头沉入伯拉河中，宣告巴比伦必如此沉下去不再兴起。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "耶路撒冷与巴比伦伯拉河",
+  "ref": "耶 51:61"
+ },
+ "time": {
+  "zh": "西底家王第四年",
+  "ref": "耶 51:59",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "耶利米宣讲论巴比伦神谕并将书卷交托西莱雅",
+   "ref": "耶 51:1",
+   "verses": "1-64",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.3
+   ],
+   "action": "记着临到巴比伦一切灾祸的书卷",
+   "ref": "耶 51:60",
+   "verses": "1-64",
+   "registered": true
+  },
+  {
+   "id": "seraiah",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.2
+   ],
+   "action": "玛西雅的孙子西莱雅携卷至巴比伦宣读后拴石沉河",
+   "ref": "耶 51:59",
+   "verses": "59-64",
+   "registered": true,
+   "label": "西莱雅"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-58",
+   "title": "续论玛代王毁灭巴比伦城墙",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "59-64",
+   "title": "西莱雅携书往巴比伦宣读沉河",
+   "focus": [
+    "jeremiah",
+    "scroll",
+    "seraiah"
+   ]
+  }
+ ]
+}

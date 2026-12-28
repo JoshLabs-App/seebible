@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 54,
+  "status": "reviewed",
+  "description": "西弗人向扫罗报信说大卫藏身在他们那里。大卫向神呼求以大能伸冤搭救，脱离外人与强暴人的寻索，深信神扶持他的性命，并许愿将甘心祭献给耶和华。",
+  "place": {
+    "id": "sam_ziph",
+    "zh": "西弗旷野",
+    "ref": "诗 54:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 54:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 54:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 54:1",
+      "verses": "1-7",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "西弗人报信时大卫求神搭救",
+      "focus": [
+        "david",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

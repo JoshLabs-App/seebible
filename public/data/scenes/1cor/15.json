@@ -1,0 +1,65 @@
+{
+  "book": "1cor",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "重申基督按圣经受死埋葬第三天复活并显现给矶法、十二使徒、五百多弟兄、雅各及保罗之见证；驳斥死人不复活谬论，指明基督是初熟果子、败坏末敌死。以麦粒种下生出形体喻血气身体复活成为荣耀不朽灵性身体；启示号筒末次吹响时死人复活活着人改变，欢呼主赐得胜并勉励竭力多作主工。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 15:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林前 15:1",
+      "verses": "1-58",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 15:1",
+      "verses": "1-58",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-34",
+      "title": "基督复活见证与死人复活",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "35-58",
+      "title": "麦粒喻灵体与号筒响得胜",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

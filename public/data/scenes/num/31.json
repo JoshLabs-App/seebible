@@ -1,0 +1,219 @@
+{
+ "book": "num",
+ "chapter": 31,
+ "status": "reviewed",
+ "description": "耶和华命摩西向米甸人报仇，每支派出一千人共一万二千军兵，由非尼哈持圣器号筒同行，杀米甸五王与巴兰凯旋而归。摩西与祭司以利亚撒出营外迎接，行洁净礼后按神命平分人口牲畜并献贡物；千夫长百夫长献上金器，摩西与以利亚撒带进会幕作纪念。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原营外与会幕",
+  "ref": "民 31:12"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 31:12",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-54",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    -2.6,
+    -2
+   ],
+   "action": "收存金器作为纪念的会幕",
+   "ref": "民 31:54",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-54",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.3
+   ],
+   "action": "差兵出征、出营迎接并同以利亚撒核分战利品",
+   "ref": "民 31:3",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      0.2,
+      0.4
+     ]
+    },
+    {
+     "from": 54,
+     "at": [
+      -1.8,
+      -1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-54",
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "at": [
+    0.3,
+    0.3
+   ],
+   "action": "同摩西出营迎接、申明洁净例并收金器入会幕",
+   "ref": "民 31:13",
+   "label": "以利亚撒",
+   "walk": [
+    {
+     "from": 54,
+     "at": [
+      -1,
+      -1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-12",
+   "id": "phinehas",
+   "asset": "person.phinehas.prime",
+   "at": [
+    1.6,
+    0.6
+   ],
+   "action": "持圣器与大声号筒随军出征米甸",
+   "ref": "民 31:6",
+   "label": "非尼哈",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      3.4,
+      -0.4
+     ]
+    },
+    {
+     "from": 12,
+     "at": [
+      1.6,
+      0.6
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-12",
+   "id": "trumpets",
+   "asset": "prop.silver_trumpets_pair",
+   "at": [
+    2.2,
+    0.2
+   ],
+   "action": "非尼哈手里所拿吹大声的号筒",
+   "ref": "民 31:6",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-54",
+   "id": "soldiers",
+   "asset": "person.soldier.israelite",
+   "at": [
+    2.6,
+    1.3
+   ],
+   "action": "一万二千出征军兵与千夫长百夫长凯旋",
+   "ref": "民 31:5",
+   "label": "军兵军长",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-47",
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "at": [
+    3.4,
+    0.2
+   ],
+   "count": 2,
+   "spread": 0.6,
+   "action": "所夺羊群（按例分归神与军民）",
+   "ref": "民 31:32",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-47",
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "at": [
+    3.6,
+    1
+   ],
+   "action": "所夺牛群",
+   "ref": "民 31:33",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-47",
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "at": [
+    2.8,
+    2
+   ],
+   "action": "所夺驴群",
+   "ref": "民 31:34",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "非尼哈持号随军凯旋回营",
+   "focus": [
+    "moses",
+    "phinehas",
+    "trumpets",
+    "soldiers"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-47",
+   "title": "出营迎接洁净并核分战利品",
+   "focus": [
+    "moses",
+    "eleazar",
+    "soldiers",
+    "sheep",
+    "cattle",
+    "donkeys"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "48-54",
+   "title": "军长献金器带进会幕纪念",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "eleazar",
+    "soldiers"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 35,
+ "status": "reviewed",
+ "description": "预言旷野沙漠欢喜开花如利巴嫩沙仑，呼吁坚壮软弱手膝；瞎眼开、聋耳通、瘸子跳跃、沙漠涌泉，必有猛兽不登的圣路领赎民歌唱归锡安。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 35:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 35:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 35:1",
+   "verses": "1-10",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "旷野开花圣路开通赎民歌归锡安",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

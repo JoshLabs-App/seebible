@@ -1,0 +1,65 @@
+{
+  "book": "eph",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "追述昔日死在过犯中随从今世风俗，神因大爱叫人与基督一同活过来并坐在天上；阐明得救本乎恩也因着信非出于行为，乃是神在基督里所造为要行善。提醒外邦信徒从前远离神，如今靠基督宝血亲近；基督以自己身体废掉律法冤仇使两下合而为一，在使徒先知根基上以基督为房角石渐成神借圣灵居住的圣殿。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中（致以弗所教会）",
+    "ref": "弗 2:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "弗 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "弗 2:1",
+      "verses": "1-22",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "弗 2:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "本乎恩因信得救同坐天上",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-22",
+      "title": "废掉冤仇同建为神的居所",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

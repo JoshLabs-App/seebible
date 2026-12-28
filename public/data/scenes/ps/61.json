@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 61,
+  "status": "reviewed",
+  "description": "大卫心里发昏时从地极向神呼求，祈求领他到那比他更高的磐石，永远住在神的帐幕与翅膀荫下，求神加添王的寿数并天天还所许的愿歌颂神名。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 61:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 61:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 61:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 61:1",
+      "verses": "1-8",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "从地极求告并求领上更高磐石",
+      "focus": [
+        "david",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

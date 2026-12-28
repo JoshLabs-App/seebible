@@ -1,0 +1,60 @@
+{
+  "book": "prov",
+  "chapter": 28,
+  "status": "reviewed",
+  "description": "对比无人追赶也逃跑的恶人与胆壮如狮的义人，谴责暴虐君王如吼狮觅食之熊；指明诱惑正直人者必坠己坑，遮掩罪过必不亨通而承认离弃必蒙怜恤，周济贫穷的必不致缺乏。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 25:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 28:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "所罗门的箴言（希西家的人誊录）",
+      "ref": "箴 28:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.5,
+        0.6
+      ],
+      "action": "希西家的人所誊录的箴言书卷",
+      "ref": "箴 25:1",
+      "verses": "1-28",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-28",
+      "title": "义人胆壮如狮与守律蒙恩福",
+      "focus": [
+        "solomon",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

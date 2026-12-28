@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "教导回答柔和使怒消退、温良的舌是生命树，吃素菜彼此相爱胜过吃肥牛彼此相恨；宣告耶和华眼目无处不在鉴察善恶，恶人献祭为他憎恶而正直人祈祷蒙悦纳，尊荣以前必有谦卑。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 15:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 15:1",
+      "verses": "1-33",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-33",
+      "title": "回答柔和消怒与神眼察看善恶",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

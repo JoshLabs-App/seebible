@@ -1,0 +1,86 @@
+{
+  "book": "1thess",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "追述昔日在腓立比被害受辱后仍放胆到帖撒罗尼迦传神福音，不用谄媚不求荣耀而温柔如乳母、劝勉如父亲并昼夜亲手作工免累着人；夸赞教会抵受本地人苦害乃使徒的冠冕喜乐。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致帖撒罗尼迦教会）",
+    "ref": "帖前 2:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "帖前 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "帖前 2:1",
+      "verses": "1-20",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "保罗同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 2:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.5
+      ],
+      "action": "西拉同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 2:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "西拉"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "提摩太同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 2:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "提摩太"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "忆腓立比受辱后放胆牧养",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    }
+  ]
+}

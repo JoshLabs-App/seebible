@@ -1,0 +1,56 @@
+{
+  "book": "2cor",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "回忆先前流泪写信试验顺服，现劝教会赦免安慰受责罚者免被撒但趁虚而入；述说在特罗亚虽得福音开门却因不见提多而心里不安便往马其顿去，感恩在基督里夸胜。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）",
+    "ref": "林后 2:13"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "林后 2:3",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林后 2:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "劝赦免犯错者并赴马其顿",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

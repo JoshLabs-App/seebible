@@ -1,0 +1,56 @@
+{
+ "book": "exo",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "耶和华在西奈山晓谕摩西皂荚木包铜燔祭坛、院子帷幔铜柱带卯座，以及吩咐以色列人拿捣成清橄榄油常点会幕灯的定例。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山顶",
+  "ref": "出 27:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 27:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-21",
+   "id": "sinai_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.9
+   ],
+   "action": "西奈山顶笼罩摩西的耶和华荣光云彩",
+   "ref": "出 27:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-21",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "在西奈山顶云中领受圣所样式指示",
+   "ref": "出 27:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "铜祭坛、外院与点灯之油",
+   "focus": [
+    "sinai_cloud",
+    "moses"
+   ]
+  }
+ ]
+}

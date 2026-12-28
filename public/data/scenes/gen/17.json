@@ -1,0 +1,113 @@
+{
+  "book": "gen",
+  "chapter": 17,
+  "status": "reviewed",
+  "description": "亚伯兰九十九岁时耶和华向他显现，与他立约，改名亚伯拉罕，立割礼为约的证据，又应许撒莱改名撒拉、明年必生以撒；亚伯拉罕俯伏在地喜笑，求以实玛利活在神面前。神说完话上升去，正当那日，亚伯拉罕遵命给儿子以实玛利和家里的一切男子行了割礼。",
+  "place": {
+    "id": "gen_hebron",
+    "zh": "希伯仑（承上文）",
+    "ref": "创 14:13"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 17:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-4",
+      "id": "abram",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "九十九岁时耶和华向他显现，他俯伏在地听神的话",
+      "ref": "创 17:1",
+      "label": "亚伯兰",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-27",
+      "id": "abraham",
+      "asset": "person.abraham.prime",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "改名亚伯拉罕，俯伏喜笑，求以实玛利活在神面前；当日给儿子和家里的男子行割礼",
+      "ref": "创 17:5",
+      "label": "亚伯拉罕",
+      "enterFrom": "abram",
+      "walk": [
+        {
+          "from": 23,
+          "at": [
+            -1.2,
+            0.7
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "23-26",
+      "id": "ishmael",
+      "asset": "person.ishmael.teen",
+      "at": [
+        1.0,
+        0.9
+      ],
+      "action": "亚伯拉罕的儿子，十三岁，当日同受割礼",
+      "ref": "创 17:23",
+      "label": "以实玛利",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "23-27",
+      "id": "household",
+      "asset": "person.nations.placeholder",
+      "at": [
+        2.6,
+        0.6
+      ],
+      "action": "家里生的和用银子买的男子，一同受了割礼",
+      "ref": "创 17:23",
+      "label": "家里人",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "改名与割礼之约",
+      "focus": [
+        "abram",
+        "abraham"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "15-22",
+      "title": "应许撒拉生以撒",
+      "focus": [
+        "abraham"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "23-27",
+      "title": "当日行割礼",
+      "focus": [
+        "abraham",
+        "ishmael",
+        "household"
+      ]
+    }
+  ]
+}

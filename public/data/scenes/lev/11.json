@@ -1,0 +1,71 @@
+{
+ "book": "lev",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "耶和华在西奈山会幕对摩西、亚伦晓谕洁净与不洁净活物的条例，分别地上走兽、水中活物、空中飞鸟与地上爬物，吩咐以色列人自洁归圣。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 11:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 11:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 11:1",
+   "verses": "1-47",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 11:1",
+   "verses": "1-47",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "同摩西领受洁净与不洁净活物之条例",
+   "ref": "利 11:1",
+   "verses": "1-47",
+   "label": "亚伦",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-47",
+   "title": "洁净与不洁净的活物",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "book": "neh",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "大祭司以利亚实和众祭司率先修筑羊门、安立门扇并筑墙到哈米亚楼与哈楠业楼，分别为圣；此后耶利哥人、提哥亚人、各城镇首领百姓、银匠、作香者、沙龙和他的女儿们齐心分段修造鱼门、古门、谷门、粪厂门、泉门、水门、马门、东门、哈米弗甲门及城墙楼宇。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷城墙各门",
+  "ref": "尼 3:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "尼 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "city_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -2
+   ],
+   "action": "众人分段修造连贯的耶路撒冷城墙与城楼",
+   "ref": "尼 3:1",
+   "verses": "1-32",
+   "registered": true,
+   "scale": 1.35
+  },
+  {
+   "id": "sheep_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -1.4
+   ],
+   "action": "率先建立并分别为圣的羊门及各城门",
+   "ref": "尼 3:1",
+   "verses": "1-32",
+   "registered": true
+  },
+  {
+   "id": "eliashib",
+   "asset": "person.eliashib.priest",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.5
+   ],
+   "action": "大祭司以利亚实率先带领众祭司建立羊门并分别为圣",
+   "ref": "尼 3:1",
+   "verses": "1-32",
+   "registered": true,
+   "label": "以利亚实"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-32",
+   "title": "众人分段修造耶路撒冷城门城墙",
+   "focus": [
+    "city_wall",
+    "sheep_gate",
+    "eliashib"
+   ]
+  }
+ ]
+}

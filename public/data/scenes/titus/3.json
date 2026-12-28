@@ -1,0 +1,56 @@
+{
+  "book": "titus",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "嘱咐提醒众人顺服官长掌权、和平温柔行善，追述昔日无知悖逆时神因大爱借重生的洗和圣灵更新救了人；吩咐远避家谱争辩并弃绝经一两次警戒仍分门结党者，嘱派人后赶赴尼哥波立过冬相会。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "希腊一带（拟）",
+    "ref": "多 1:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "多 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "多 3:1",
+      "verses": "1-15",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "多 3:1",
+      "verses": "1-15",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-15",
+      "title": "顺服掌权与圣灵重生的洗",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

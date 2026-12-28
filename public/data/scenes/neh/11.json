@@ -1,0 +1,109 @@
+{
+ "book": "neh",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "百姓的首领住在耶路撒冷，其余百姓每十人掣签一人迁入圣城居住，其余九人住别的城邑，凡甘心乐意住耶路撒冷的百姓都为他们祝福；详录住在圣城的犹大人、便雅悯人、殿里供职的祭司、利未人、守门者，以及分居犹大与便雅悯各城邑乡村的居民名录。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷与犹大便雅悯诸城",
+  "ref": "尼 11:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "尼 11:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "city_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -2.2
+   ],
+   "action": "首领与掣签迁入者所居住的圣城耶路撒冷",
+   "ref": "尼 11:1",
+   "verses": "1-36",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -2.2
+   ],
+   "action": "祭司、利未人与歌唱者供职管理之神的殿",
+   "ref": "尼 11:11",
+   "verses": "1-24",
+   "registered": true,
+   "scale": 1.25
+  },
+  {
+   "id": "register_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.2
+   ],
+   "action": "记录住在圣城及犹大便雅悯各城邑的居民名录",
+   "ref": "尼 11:3",
+   "verses": "1-36",
+   "registered": true
+  },
+  {
+   "id": "leaders",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.5
+   ],
+   "action": "住在圣城耶路撒冷的百姓首领",
+   "ref": "尼 11:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "圣城首领"
+  },
+  {
+   "id": "judah_villages",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.2
+   ],
+   "action": "耶路撒冷以外犹大与便雅悯各城邑庄村",
+   "ref": "尼 11:25",
+   "verses": "25-36",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "掣签定居圣城耶路撒冷各族名录",
+   "focus": [
+    "city_wall",
+    "temple",
+    "register_scroll",
+    "leaders"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "25-36",
+   "title": "分居犹大与便雅悯各城名录",
+   "focus": [
+    "city_wall",
+    "register_scroll",
+    "judah_villages"
+   ]
+  }
+ ]
+}

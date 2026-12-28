@@ -1,0 +1,100 @@
+{
+ "book": "num",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "出埃及第二年二月初一日，耶和华在西奈旷野会幕中晓谕摩西与亚伦并十二支派族长，数点二十岁以外能出去打仗的以色列男丁共六十万零三千五百五十名；惟独利未支派照命不数点，专责看守法柜帐幕。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野会幕",
+  "ref": "民 1:1"
+ },
+ "time": {
+  "zh": "出埃及第二年二月初一日",
+  "ref": "民 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-54",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "民 1:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-54",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.3
+   ],
+   "action": "遵命数点以色列各支派男丁",
+   "ref": "民 1:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-54",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "action": "同摩西与十二族长数点会众",
+   "ref": "民 1:3",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-54",
+   "id": "tribal_chiefs",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    1.9
+   ],
+   "action": "十二支派族长协助数点各宗族男丁",
+   "ref": "民 1:4",
+   "label": "众族长",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-54",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3,
+    -0.5
+   ],
+   "action": "各支派按纛扎营的帐棚",
+   "ref": "民 1:52",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-54",
+   "title": "西奈旷野首次数点男丁",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "tribal_chiefs",
+    "camp_tent"
+   ]
+  }
+ ]
+}

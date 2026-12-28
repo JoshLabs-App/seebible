@@ -1,0 +1,164 @@
+{
+ "book": "dan",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "伯沙撒王大摆筵席，吩咐取耶路撒冷圣殿所掠金银器皿饮酒赞美偶像；忽有人指头在灯台对面王宫粉墙上写字，王惊恐失色。太后举荐但以理入宫，但以理指斥王傲慢并讲解「弥尼、弥尼、提客勒、乌法珥新」，当夜伯沙撒被杀，玛代人大利乌取了迦勒底国。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦王宫宴殿",
+  "ref": "但 5:1"
+ },
+ "time": {
+  "zh": "当夜大宴至王被杀",
+  "ref": "但 5:30",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.6
+   ],
+   "action": "巴比伦王宫大宴殿",
+   "ref": "但 5:5",
+   "verses": "1-31",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "feast_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.6
+   ],
+   "action": "伯沙撒为千名大臣设摆的大筵席",
+   "ref": "但 5:1",
+   "verses": "1-29",
+   "registered": true
+  },
+  {
+   "id": "lampstand",
+   "asset": "prop.lampstand_gold",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.5
+   ],
+   "action": "宴殿灯台与自圣殿所掠金器",
+   "ref": "但 5:5",
+   "verses": "1-29",
+   "registered": true
+  },
+  {
+   "id": "wall_writing",
+   "asset": "prop.handwriting_on_wall",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.4
+   ],
+   "action": "王宫粉墙上显现的文字「弥尼、弥尼、提客勒、乌法珥新」",
+   "ref": "但 5:5",
+   "verses": "5-31",
+   "registered": true,
+   "scale": 1.4
+  },
+  {
+   "id": "belshazzar",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.2
+   ],
+   "action": "伯沙撒王大宴亵渎圣器见字变色，当夜被杀",
+   "ref": "但 5:1",
+   "verses": "1-30",
+   "registered": true,
+   "label": "伯沙撒"
+  },
+  {
+   "id": "queen_mother",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.4
+   ],
+   "action": "太后进宴宫向王举荐但以理",
+   "ref": "但 5:10",
+   "verses": "10-12",
+   "registered": true,
+   "label": "太后"
+  },
+  {
+   "id": "daniel",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "action": "但以理入宫指斥王傲慢并讲解粉墙文字",
+   "ref": "但 5:13",
+   "verses": "13-30",
+   "registered": true,
+   "label": "但以理"
+  },
+  {
+   "id": "darius",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.1
+   ],
+   "action": "玛代人大利乌当夜取了迦勒底国",
+   "ref": "但 5:31",
+   "verses": "31-31",
+   "registered": true,
+   "label": "大利乌"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "大宴用圣殿器忽见指头写字",
+   "focus": [
+    "palace",
+    "feast_table",
+    "lampstand",
+    "wall_writing",
+    "belshazzar"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-16",
+   "title": "太后举荐但以理入宫",
+   "focus": [
+    "wall_writing",
+    "belshazzar",
+    "queen_mother",
+    "daniel"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-31",
+   "title": "解壁书当夜伯沙撒被杀亡国",
+   "focus": [
+    "wall_writing",
+    "daniel",
+    "belshazzar",
+    "darius"
+   ]
+  }
+ ]
+}

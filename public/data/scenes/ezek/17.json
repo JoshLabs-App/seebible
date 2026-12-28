@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "设大鹰拧去利巴嫩香柏树梢栽在贸易城、又栽葡萄树却转向另一大鹰之谜语，责斥犹大王背弃向巴比伦王所立之约转向埃及必被网住死在巴比伦；末后应许神亲栽香柏嫩枝。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 17:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 17:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 17:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 17:1",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "二鹰与香柏树喻责背约求埃及",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

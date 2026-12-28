@@ -1,0 +1,276 @@
+{
+ "book": "2sam",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "大卫在玛哈念点兵分三队交约押、亚比筛与以太，听从军士留守城内并在城门旁嘱咐众将宽待押沙龙。两军在以法莲树林交战，押沙龙骑骡经大橡树密枝底下头发被绕住悬空，约押拿三杆短枪刺透其心，后吹角收兵将尸丢入林中大坑堆石。古示人与亚希玛斯先后跑向玛哈念城门报捷与死讯，大卫上城门楼痛哭押沙龙。",
+ "place": {
+  "id": "ke_mahanaim",
+  "zh": "玛哈念城门 · 以法莲树林",
+  "ref": "撒下 18:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 18:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.7
+   ],
+   "action": "玛哈念城门与城门楼",
+   "ref": "撒下 18:4",
+   "verses": "1-33",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.5
+   ],
+   "action": "城门旁阅兵嘱咐宽待押沙龙，后坐城瓮闻丧上城门楼痛哭",
+   "ref": "撒下 18:4",
+   "verses": "1-33",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.7
+   ],
+   "action": "领一队出征以法莲树林，拿三杆短枪刺押沙龙后吹角收兵",
+   "ref": "撒下 18:14",
+   "verses": "2-23",
+   "registered": true,
+   "label": "约押",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      2.2,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "在玛哈念城门旁领第二队兵听王嘱咐出征",
+   "ref": "撒下 18:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "亚比筛"
+  },
+  {
+   "id": "ittai",
+   "asset": "person.ittai.gathite",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.7
+   ],
+   "action": "迦特人以太领第三队兵听王嘱咐出征",
+   "ref": "撒下 18:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "以太"
+  },
+  {
+   "id": "ephraim_oak",
+   "asset": "flora.oak_of_mamre",
+   "anchor": "center",
+   "at": [
+    2.7,
+    -1.6
+   ],
+   "action": "以法莲树林中的大橡树，密枝缠住押沙龙头发",
+   "ref": "撒下 18:9",
+   "verses": "6-17",
+   "registered": true
+  },
+  {
+   "id": "absalom",
+   "asset": "person.absalom.prince",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.9
+   ],
+   "action": "骑骡经大橡树下头发被密枝绕住悬空，后在树林遇害",
+   "ref": "撒下 18:9",
+   "verses": "9-17",
+   "registered": true,
+   "label": "押沙龙"
+  },
+  {
+   "id": "absalom_mule",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -0.3
+   ],
+   "action": "押沙龙所骑的骡子，从他身下离去",
+   "ref": "撒下 18:9",
+   "verses": "9",
+   "registered": true
+  },
+  {
+   "id": "three_spears",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "count": 3,
+   "at": [
+    1.8,
+    -0.3
+   ],
+   "action": "约押手拿的三杆短枪",
+   "ref": "撒下 18:14",
+   "verses": "14",
+   "registered": true
+  },
+  {
+   "id": "shofar",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.4
+   ],
+   "action": "约押吹角拦阻众人不再追赶以色列人",
+   "ref": "撒下 18:16",
+   "verses": "16",
+   "registered": true
+  },
+  {
+   "id": "stone_cairn",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.9
+   ],
+   "action": "林中大坑上堆起的一大堆石头",
+   "ref": "撒下 18:17",
+   "verses": "17",
+   "registered": true
+  },
+  {
+   "id": "cushite_runner",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.5
+   ],
+   "action": "奉约押差遣向玛哈念城门奔跑报信",
+   "ref": "撒下 18:21",
+   "verses": "21-32",
+   "registered": true,
+   "label": "古示人",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      -0.8,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahimaaz",
+   "asset": "person.ahimaaz.runner",
+   "anchor": "center",
+   "at": [
+    1.8,
+    1.1
+   ],
+   "action": "从平原跑过古示人，先抵玛哈念城门向大卫俯伏报捷",
+   "ref": "撒下 18:23",
+   "verses": "19-30",
+   "registered": true,
+   "label": "亚希玛斯",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      -1.4,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "watchman",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.8
+   ],
+   "action": "上玛哈念城门楼顶上举目观看报信人跑来",
+   "ref": "撒下 18:24",
+   "verses": "24-27",
+   "registered": true,
+   "label": "守望人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "玛哈念阅兵嘱咐宽待押沙龙",
+   "focus": [
+    "city_gate",
+    "david",
+    "joab",
+    "abishai",
+    "ittai"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-18",
+   "title": "以法莲树林交战押沙龙被杀",
+   "focus": [
+    "ephraim_oak",
+    "absalom",
+    "absalom_mule",
+    "joab",
+    "three_spears",
+    "shofar",
+    "stone_cairn"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-33",
+   "title": "玛哈念城门闻丧大卫恸哭",
+   "focus": [
+    "city_gate",
+    "watchman",
+    "david",
+    "ahimaaz",
+    "cushite_runner"
+   ]
+  }
+ ]
+}

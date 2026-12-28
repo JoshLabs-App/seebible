@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 94,
+  "status": "reviewed",
+  "description": "诗人呼求伸冤的神挺身审判骄傲人，因恶人强压百姓、杀害寡妇寄居的与孤儿却妄言神不看见；质问造耳造眼的主岂不察听看见，深信恶人必陷自己所挖的坑中，唯耶和华作高台磐石。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 94:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 94:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 94:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-23",
+      "title": "呼求伸冤之神审判强横骄傲人",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

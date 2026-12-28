@@ -1,0 +1,57 @@
+{
+  "book": "heb",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "界定信是所望之事的实底；述亚伯献祭、以诺被接、挪亚造方舟、亚伯拉罕与撒拉客居羡慕天上更美家乡，俱存着信心而死。记亚伯拉罕信神复活而献以撒、以撒雅各约瑟临终祝福遗命、摩西弃埃及财守逾越节过红海，及围绕耶利哥城与喇合接待探子。历数基甸、巴拉、参孙、耶弗他、大卫、撒母耳与众先知制伏敌国、忍受严刑锯杀流离，俱因信得美证而待与我们同得成全。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 11:1",
+      "verses": "1-40",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "从亚伯到族长因信得明证",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "17-31",
+      "title": "献以撒与出埃及过红海",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "32-40",
+      "title": "众先知忍受磨炼同得成全",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

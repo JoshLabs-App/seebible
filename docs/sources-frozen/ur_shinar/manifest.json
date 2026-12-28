@@ -1,0 +1,40 @@
+{
+  "cityId": "ur_shinar",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_ur_shinar_openbible_geo",
+      "title": "OpenBible.info 吾珥与美索不达米亚地理基准",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY) + Woolley Survey",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "openbible-geo.json",
+      "sha256": "dd142af65877c21e3c5cb9caf90a35ce4c2e06c5056d578983653a53c586d842"
+    },
+    {
+      "id": "src_ur_shinar_primary_texts",
+      "title": "吾珥与示拿一手原典摘要（创世记 6–24 / 乌尔报告）",
+      "authority": "圣经和合本 + British Museum Ur Excavations",
+      "referenceUrls": [
+        "https://www.britishmuseum.org/collection/object/W_1928-1010-3"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "primary-texts.md",
+      "sha256": "841798977012ecffe3fa81ad317ac14d8ca48114c18e8adf96a5cb18ab892df0"
+    },
+    {
+      "id": "src_ur_shinar_arch_benchmarks",
+      "title": "吾珥塔庙、王陵、合院民居与方舟尺规基准",
+      "authority": "Leonard Woolley (1922-1934) + Penn Museum",
+      "referenceUrls": [
+        "https://www.penn.museum/sites/iraq/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "73f1cdf6139253ac158793f6ac0da34fb14654d4b539081f7a647f84d76b03b6"
+    }
+  ]
+}

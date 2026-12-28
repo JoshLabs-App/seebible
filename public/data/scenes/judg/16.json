@@ -1,0 +1,325 @@
+{
+ "book": "judg",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "参孙在迦萨被终夜埋伏城门，半夜拆下门扇、门框与门闩扛上希伯仑前山顶。后他在梭烈谷喜爱大利拉，非利士众首领各许银子贿赂她；三次被哄后参孙吐露拿细耳人不可剃发之秘，睡梦中被剃七发绺力气离开，被剜双眼带下迦萨用铜链拘索在监推磨。头发渐长后，非利士首领与三千男女聚大衮庙献祭戏耍参孙，他抱住托房两柱祷告屈身拉倒大殿同死，归葬父墓。",
+ "place": {
+  "id": "ex_ashdod",
+  "zh": "迦萨、梭烈谷与希伯仑前山顶",
+  "ref": "士 16:23"
+ },
+ "time": {
+  "zh": "半夜（第一幕）",
+  "ref": "士 16:3",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "samson_gaza",
+   "asset": "person.samson.prime",
+   "anchor": "center",
+   "at": [
+    -1,
+    0.2
+   ],
+   "action": "半夜起来拆下迦萨城门扇门框门闩，扛在肩上走上希伯仑前山顶",
+   "ref": "士 16:3",
+   "verses": "1-3",
+   "registered": true,
+   "label": "参孙",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      2.5,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gaza_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.4
+   ],
+   "action": "被参孙拆下门扇门框门闩的迦萨城门",
+   "ref": "士 16:3",
+   "verses": "2-3",
+   "registered": true
+  },
+  {
+   "id": "gaza_ambush",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "终夜在城门悄悄埋伏的迦萨人（以一人代表）",
+   "ref": "士 16:2",
+   "verses": "2",
+   "registered": true,
+   "label": "埋伏者"
+  },
+  {
+   "id": "samson_sorek",
+   "asset": "person.samson.prime",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.1
+   ],
+   "action": "在梭烈谷三次挣断绳与纬线，后泄密被剃发剜眼、铜链拘索在迦萨监推磨",
+   "ref": "士 16:17",
+   "verses": "4-21",
+   "registered": true,
+   "label": "参孙",
+   "enterFrom": "samson_gaza",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      2.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delilah",
+   "asset": "person.delilah.prime",
+   "anchor": "center",
+   "at": [
+    0.7,
+    0.2
+   ],
+   "action": "受非利士首领重金贿赂，探出秘辛后使人剃去参孙七发绺",
+   "ref": "士 16:4",
+   "verses": "4-20",
+   "registered": true,
+   "label": "大利拉"
+  },
+  {
+   "id": "philistine_lords",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -2,
+    -0.2
+   ],
+   "action": "各许一千一百舍客勒银子贿赂大利拉的非利士众首领（以一人代表）",
+   "ref": "士 16:5",
+   "verses": "5-21",
+   "registered": true,
+   "label": "非利士首"
+  },
+  {
+   "id": "delilah_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.7
+   ],
+   "action": "梭烈谷大利拉的内室房屋",
+   "ref": "士 16:9",
+   "verses": "9-20",
+   "registered": true
+  },
+  {
+   "id": "silver_bribe",
+   "asset": "prop.thirty_silver_coins",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.6
+   ],
+   "action": "非利士众首领手里拿着的银子（各一千一百舍客勒）",
+   "ref": "士 16:5",
+   "verses": "5-18",
+   "registered": true
+  },
+  {
+   "id": "prison_chains",
+   "asset": "prop.prison_chains",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0
+   ],
+   "action": "非利士人在迦萨拘索参孙的铜链",
+   "ref": "士 16:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "millstone",
+   "asset": "prop.millstone",
+   "anchor": "center",
+   "at": [
+    3.6,
+    0.4
+   ],
+   "action": "参孙在迦萨监里所推的磨",
+   "ref": "士 16:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "samson_temple",
+   "asset": "person.samson.prime",
+   "anchor": "center",
+   "at": [
+    0,
+    0.1
+   ],
+   "action": "在大衮庙站在两柱中间，祷告后左右手抱柱屈身拉倒大殿与仇敌同死",
+   "ref": "士 16:29",
+   "verses": "22-30",
+   "registered": true,
+   "label": "参孙",
+   "enterFrom": "samson_sorek"
+  },
+  {
+   "id": "attendant_boy",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.4
+   ],
+   "action": "拉参孙手领他摸着托房柱子的童子",
+   "ref": "士 16:26",
+   "verses": "26",
+   "registered": true,
+   "label": "童子"
+  },
+  {
+   "id": "lords_feast",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.1
+   ],
+   "action": "聚集大衮庙献大祭宴乐的非利士众首领（以一人代表）",
+   "ref": "士 16:23",
+   "verses": "23-30",
+   "registered": true,
+   "label": "众首领"
+  },
+  {
+   "id": "philistine_crowd",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.2
+   ],
+   "action": "房内与平顶上约三千观看戏耍的非利士男女",
+   "ref": "士 16:27",
+   "verses": "24-30",
+   "registered": true,
+   "label": "非利士众"
+  },
+  {
+   "id": "dagon_hall",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "迦萨大衮庙平顶大殿（非建殿后圣殿，暂以平顶殿舍示意）",
+   "ref": "士 16:27",
+   "verses": "23-30",
+   "registered": true
+  },
+  {
+   "id": "pillars",
+   "asset": "prop.stone_pillar",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.9
+   ],
+   "count": 2,
+   "spread": 0.9,
+   "action": "托房的那两根柱子",
+   "ref": "士 16:29",
+   "verses": "25-29",
+   "registered": true
+  },
+  {
+   "id": "family_mourners",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -3,
+    -0.4
+   ],
+   "action": "参孙的弟兄和他父的全家下去取尸首归葬",
+   "ref": "士 16:31",
+   "verses": "31",
+   "registered": true,
+   "label": "父家弟兄"
+  },
+  {
+   "id": "manoah_tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -1.6
+   ],
+   "action": "琐拉和以实陶中间其父玛挪亚的坟墓",
+   "ref": "士 16:31",
+   "verses": "31",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "夜拆迦萨城门扛上希伯仑山顶",
+   "focus": [
+    "samson_gaza",
+    "gaza_gate",
+    "gaza_ambush"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-21",
+   "title": "梭烈谷大利拉剃发 · 迦萨铜链推磨",
+   "focus": [
+    "samson_sorek",
+    "delilah",
+    "philistine_lords",
+    "delilah_house",
+    "silver_bribe",
+    "prison_chains",
+    "millstone"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-31",
+   "title": "大衮庙抱柱倾倒 · 归葬玛挪亚墓",
+   "focus": [
+    "samson_temple",
+    "attendant_boy",
+    "lords_feast",
+    "philistine_crowd",
+    "dagon_hall",
+    "pillars",
+    "family_mourners",
+    "manoah_tomb"
+   ]
+  }
+ ]
+}

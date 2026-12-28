@@ -1,0 +1,100 @@
+{
+ "book": "num",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "巴兰面向旷野举目望见以色列人按支派安营居住，神的灵临到他，第三次为以色列祝福；巴勒大怒拍手赶他，巴兰再发第四次预言宣告有星出于雅各、有杖兴于以色列，随后二人各自回去。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "毗珥山顶",
+  "ref": "民 24:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 24:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "israel_tents",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    -1.6
+   ],
+   "count": 2,
+   "spread": 0.8,
+   "action": "山下旷野以色列各支派的帐棚营地",
+   "ref": "民 24:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "balaam",
+   "asset": "person.balaam.seer",
+   "at": [
+    -0.6,
+    0.4
+   ],
+   "action": "面向旷野受灵感祝福并宣告雅各之星预言，后回本地（缺专属像，暂用先知通用像）",
+   "ref": "民 24:1",
+   "label": "巴兰",
+   "walk": [
+    {
+     "from": 25,
+     "at": [
+      -3.2,
+      1.6
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "balak",
+   "asset": "person.king_eglon.prime",
+   "at": [
+    1.1,
+    0.4
+   ],
+   "action": "巴勒生气拍手赶走巴兰，后也回去（缺专属像，暂用摩押王像）",
+   "ref": "民 24:10",
+   "label": "巴勒",
+   "walk": [
+    {
+     "from": 25,
+     "at": [
+      3.4,
+      1.4
+     ]
+    }
+   ],
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "望见以色列营帐第三次祝福",
+   "focus": [
+    "israel_tents",
+    "balaam"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-25",
+   "title": "巴勒怒逐与雅各之星预言",
+   "focus": [
+    "balaam",
+    "balak",
+    "israel_tents"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "book": "luke",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "耶稣在一处祷告完毕，应门徒请求教导主祷文，并设半夜叩门求饼与天父赐圣灵之喻。随后赶出叫人哑吧的鬼，驳斥靠鬼王别西卜赶鬼的毁谤，回应众人中妇人的称赞，指出这世代除约拿神迹外再无神迹，并论眼睛是身上的灯。最后应法利赛人邀进屋坐席吃饭，因饭前未洗手遭诧异，遂严责法利赛人与律法师六祸；出来后文士和法利赛人极力催逼窥听，要拿他的话柄。",
+ "place": {
+  "id": "gp_bethany_jordan",
+  "zh": "往耶路撒冷途中 · 祷告处与法利赛人之家",
+  "ref": "路 11:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 11:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.5
+   ],
+   "action": "教导主祷文、赶哑吧鬼讲道、法利赛人席上责备六祸后出来",
+   "ref": "路 11:1",
+   "verses": "1-54",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      0.0,
+      -0.3
+     ]
+    },
+    {
+     "from": 37,
+     "at": [
+      1.35,
+      -0.45
+     ]
+    },
+    {
+     "from": 53,
+     "at": [
+      0.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciple_asker",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-left",
+   "at": [
+    -1.2,
+    -0.1
+   ],
+   "action": "求主教导我们祷告，像约翰教导他的门徒",
+   "ref": "路 11:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -2.1,
+    -0.5
+   ],
+   "count": 1,
+   "action": "聆听主祷文与祈求寻找叩门之教训",
+   "ref": "路 11:2",
+   "verses": "1-13",
+   "registered": true,
+   "label": "众门徒"
+  },
+  {
+   "id": "dumb_man",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-right",
+   "at": [
+    0.95,
+    0.1
+   ],
+   "action": "哑吧鬼被赶出去后说出话来",
+   "ref": "路 11:14",
+   "verses": "14-26",
+   "registered": true,
+   "label": "哑吧"
+  },
+  {
+   "id": "woman_crowd",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.95,
+    0.35
+   ],
+   "action": "在众人中间大声称赞怀你胎的和乳养你的有福",
+   "ref": "路 11:27",
+   "verses": "27-36",
+   "registered": true,
+   "label": "妇人"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    -1.95,
+    0.45
+   ],
+   "count": 1,
+   "action": "众人聚集希奇、有人议论别西卜并求神迹",
+   "ref": "路 11:29",
+   "verses": "14-36",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "right",
+   "at": [
+    2.35,
+    -1.75
+   ],
+   "action": "请耶稣吃饭的法利赛人之家",
+   "ref": "路 11:37",
+   "verses": "37-54",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "right",
+   "at": [
+    2.25,
+    -0.55
+   ],
+   "action": "法利赛人家里吃饭坐席的餐桌",
+   "ref": "路 11:37",
+   "verses": "37-52",
+   "registered": true
+  },
+  {
+   "id": "pharisees_scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    3.15,
+    -0.25
+   ],
+   "count": 1,
+   "action": "请吃饭并诧异不洗手，主出来后极力催逼窥听话柄",
+   "ref": "路 11:37",
+   "verses": "37-54",
+   "registered": true,
+   "label": "法利赛人",
+   "walk": [
+    {
+     "from": 53,
+     "at": [
+      1.1,
+      0.65
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lawyer",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    2.2,
+    0.35
+   ],
+   "action": "律法师席上回答说夫子这样说也把我们糟蹋了",
+   "ref": "路 11:45",
+   "verses": "45-54",
+   "registered": true,
+   "label": "律法师"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "教导主祷文与祈求的比喻",
+   "focus": [
+    "jesus",
+    "disciple_asker",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-36",
+   "title": "赶哑吧鬼论神迹与身上的灯",
+   "focus": [
+    "jesus",
+    "dumb_man",
+    "woman_crowd",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "37-54",
+   "title": "法利赛人席上责备六祸",
+   "focus": [
+    "house",
+    "dining_table",
+    "jesus",
+    "pharisees_scribes",
+    "lawyer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "bookId": "phlm",
+  "people": {
+    "paul": {
+      "zh": "保罗",
+      "figureId": "paul"
+    },
+    "timothy": {
+      "zh": "提摩太",
+      "figureId": "提摩太"
+    },
+    "onesimus": {
+      "zh": "阿尼西母",
+      "figureId": "阿尼西母"
+    },
+    "epaphras": {
+      "zh": "以巴弗"
+    },
+    "mark": {
+      "zh": "马可"
+    },
+    "aristarchus": {
+      "zh": "亚里达古"
+    },
+    "demas": {
+      "zh": "底马"
+    },
+    "luke": {
+      "zh": "路加"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "保罗提摩太问安腓利门",
+        "event": "为基督耶稣被囚的保罗同兄弟提摩太写信给同工腓利门、妹子亚腓亚、同当兵的亚基布及其家中的教会，为腓利门向主耶稣的信与向众圣徒的爱心感恩并大得安慰。",
+        "placeId": "ap_rome",
+        "placeLabel": "罗马（致歌罗西（临近老底嘉））",
+        "placeRef": "门 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "paul",
+          "timothy"
+        ],
+        "toPlaceId": "ap_laodicea",
+        "placeNote": "经文记保罗为基督耶稣被囚并与以巴弗等同工在旁（门 1:1,23-24），主流拟定写于罗马软禁寓所。"
+      },
+      {
+        "from": 8,
+        "to": 21,
+        "title": "为捆锁所生阿尼西母恳求",
+        "event": "宁可凭爱心求腓利门接纳从前无益如今有益的阿尼西母，亲自打发他回去，恳求不再当作奴仆乃高过奴仆作亲爱弟兄；保罗亲笔立约若有亏负欠债都归在自己账上必偿还。",
+        "placeId": "ap_rome",
+        "placeLabel": "罗马监中（致歌罗西腓利门）",
+        "placeRef": "门 1:9",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "paul",
+          "onesimus"
+        ],
+        "placeNote": "经文记保罗为基督耶稣被囚并与以巴弗等同工在旁（门 1:1,23-24），主流拟定写于罗马软禁寓所。"
+      },
+      {
+        "from": 22,
+        "to": 25,
+        "title": "请备住处与同坐监者问安",
+        "event": "盼望借众人祷告获释前往，请预备住处；代同坐监的以巴弗及同工马可、亚里达古、底马、路加问腓利门安，祝愿主耶稣基督的恩常在他心里。",
+        "placeId": "ap_rome",
+        "placeLabel": "罗马（致歌罗西（临近老底嘉））",
+        "placeRef": "门 1:23",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "paul",
+          "epaphras",
+          "mark",
+          "aristarchus",
+          "demas",
+          "luke"
+        ],
+        "toPlaceId": "ap_laodicea",
+        "placeNote": "经文记保罗为基督耶稣被囚并与以巴弗等同工在旁（门 1:1,23-24），主流拟定写于罗马软禁寓所。"
+      }
+    ]
+  }
+}

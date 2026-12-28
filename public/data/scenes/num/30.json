@@ -1,0 +1,71 @@
+{
+ "book": "num",
+ "chapter": 30,
+ "status": "reviewed",
+ "description": "摩西晓谕以色列各支派首领关于男子许愿必照口所出而行，以及女子在父家或出嫁后许愿由父或夫承应或废去之律例。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "民 30:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 30:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3,
+    -1.5
+   ],
+   "action": "摩押平原营地",
+   "ref": "民 30:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "向各支派首领晓谕许愿律例",
+   "ref": "民 30:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "tribal_chiefs",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    1.8
+   ],
+   "action": "以色列各支派首领听受许愿条例",
+   "ref": "民 30:1",
+   "label": "众首领",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "男许愿必行与女许愿父夫废立例",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "tribal_chiefs"
+   ]
+  }
+ ]
+}

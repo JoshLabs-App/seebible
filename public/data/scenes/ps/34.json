@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 34,
+  "status": "reviewed",
+  "description": "大卫在亚比米勒面前装疯被赶出去后作诗，时时称颂救他脱离一切恐惧患难的耶和华；见证少壮狮子还缺食忍饿，但敬畏耶和华的圣民一无所缺；教导众弟子禁止舌头不出恶言、离恶行善，深信神靠近伤心的人，保全义人一身的骨头连一根也不折断。",
+  "place": {
+    "id": "ke_gath",
+    "zh": "非利士迦特（亚比米勒前）",
+    "ref": "诗 34:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 34:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 34:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "在亚比米勒前装疯脱险后的赞美",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

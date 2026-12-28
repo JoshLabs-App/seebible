@@ -1,0 +1,245 @@
+{
+ "book": "neh",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "百姓与妻子因饥荒纳税典田卖儿女而呼号，尼希米听闻大怒，招聚大会斥责贵胄官长向弟兄取利，劝其归还田地、葡萄园、橄榄园、房屋并免去利息，抖襟警诫，众人起誓应允；尼希米任省长十二年间因敬畏神未支俸禄，每日以一公牛、六肥羊与飞禽设席款待一百五十人。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷大会与省长席",
+  "ref": "尼 5:7"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "尼 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "assembly_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "耶路撒冷大会与省长待客居所",
+   "ref": "尼 5:7",
+   "verses": "1-19",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "nehemiah",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    0.4
+   ],
+   "action": "招聚大会斥责贵胄、抖襟警诫，并十二年不支俸禄设席款待众人",
+   "ref": "尼 5:7",
+   "verses": "1-19",
+   "registered": true,
+   "label": "尼希米",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -0.4,
+      0.6
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      -1.3,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "people_crying",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    0.9
+   ],
+   "action": "因典田卖儿女度命向犹大弟兄大大呼号的百姓",
+   "ref": "尼 5:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "呼号百姓"
+  },
+  {
+   "id": "wives",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    -3.7,
+    0.7
+   ],
+   "action": "同丈夫一道呼号抱怨的百姓妻子",
+   "ref": "尼 5:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "百姓妻子"
+  },
+  {
+   "id": "nobles",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.5
+   ],
+   "action": "受斥责后静默无言并起誓归还田产免息的贵胄官长",
+   "ref": "尼 5:7",
+   "verses": "7-13",
+   "registered": true,
+   "label": "贵胄官长"
+  },
+  {
+   "id": "priests",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    2.7,
+    0.3
+   ],
+   "action": "被召来监督贵胄起誓的祭司",
+   "ref": "尼 5:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "servants",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "与尼希米一同不索要银钱并聚集作工的仆人",
+   "ref": "尼 5:16",
+   "verses": "16-19",
+   "registered": true,
+   "label": "省长仆人"
+  },
+  {
+   "id": "table_guests",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.7,
+    0.5
+   ],
+   "action": "在尼希米席上吃饭的犹大平民和官长一百五十人",
+   "ref": "尼 5:17",
+   "verses": "17-19",
+   "registered": true,
+   "label": "百官平民"
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "省长款待平民与官长的席桌",
+   "ref": "尼 5:17",
+   "verses": "17-19",
+   "registered": true
+  },
+  {
+   "id": "bull",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.8
+   ],
+   "count": 1,
+   "action": "省长席上每日预备的一只公牛",
+   "ref": "尼 5:18",
+   "verses": "18-19",
+   "registered": true
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    2.1,
+    -0.8
+   ],
+   "count": 6,
+   "spread": 0.65,
+   "action": "省长席上每日预备的六只肥羊",
+   "ref": "尼 5:18",
+   "verses": "18-19",
+   "registered": true
+  },
+  {
+   "id": "fowl",
+   "asset": "fauna.bird",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0
+   ],
+   "action": "省长席上每日预备的飞禽",
+   "ref": "尼 5:18",
+   "verses": "18-19",
+   "registered": true
+  },
+  {
+   "id": "wine_skins",
+   "asset": "prop.skin_bottle",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.8
+   ],
+   "action": "每十日一次多预备的各样的酒",
+   "ref": "尼 5:18",
+   "verses": "18-19",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "百姓呼号尼希米斥贵胄免息归田",
+   "focus": [
+    "assembly_house",
+    "nehemiah",
+    "people_crying",
+    "wives",
+    "nobles",
+    "priests"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-19",
+   "title": "任省长十二年不支俸禄并设席",
+   "focus": [
+    "assembly_house",
+    "nehemiah",
+    "servants",
+    "table_guests",
+    "dining_table",
+    "bull",
+    "sheep",
+    "fowl",
+    "wine_skins"
+   ]
+  }
+ ]
+}

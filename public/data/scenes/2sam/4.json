@@ -1,0 +1,210 @@
+{
+ "book": "2sam",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "伊施波设闻押尼珥死而手软。约在午热时分，军长利甲与巴拿潜入玛哈念伊施波设的卧房，假作取麦子刺杀睡午觉的伊施波设并割其首级，在亚拉巴走了一夜带往希伯仑见大卫。大卫斥责恶人杀义人于床上，命少年人杀死二人并将伊施波设首级葬在押尼珥坟墓里。",
+ "place": {
+  "id": "ke_mahanaim",
+  "zh": "玛哈念 · 希伯仑",
+  "ref": "撒下 4:5"
+ },
+ "time": {
+  "zh": "约在午热的时候",
+  "ref": "撒下 4:5",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "house_ishbosheth",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.6
+   ],
+   "action": "玛哈念伊施波设的房屋与卧房",
+   "ref": "撒下 4:5",
+   "verses": "1-7",
+   "registered": true
+  },
+  {
+   "id": "ishbosheth",
+   "asset": "person.ishbosheth.young",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.5
+   ],
+   "action": "闻押尼珥死而手软，午热时躺在卧房床上睡午觉被害",
+   "ref": "撒下 4:5",
+   "verses": "1-7",
+   "registered": true,
+   "label": "伊施波设"
+  },
+  {
+   "id": "rechab",
+   "asset": "person.rechab.military",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.7
+   ],
+   "action": "比录人临门之子军长利甲，潜入卧房刺杀伊施波设并逃走",
+   "ref": "撒下 4:6",
+   "verses": "2-7",
+   "registered": true,
+   "label": "利甲",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -0.4,
+      0.2
+     ]
+    },
+    {
+     "from": 7,
+     "at": [
+      3.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baanah",
+   "asset": "person.baanah.military",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.9
+   ],
+   "action": "军长巴拿同入卧房行凶，连夜经亚拉巴赶往希伯仑",
+   "ref": "撒下 4:6",
+   "verses": "2-7",
+   "registered": true,
+   "label": "巴拿",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.8,
+      0.3
+     ]
+    },
+    {
+     "from": 7,
+     "at": [
+      3.6,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    -0.4
+   ],
+   "action": "在希伯仑斥责利甲巴拿杀义人于床上，命少年人处死二凶手",
+   "ref": "撒下 4:9",
+   "verses": "8-12",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "rechab_hebron",
+   "asset": "person.rechab.military",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "献首级邀功反被大卫定罪处决",
+   "ref": "撒下 4:8",
+   "verses": "8-12",
+   "registered": true,
+   "label": "利甲",
+   "enterFrom": "rechab"
+  },
+  {
+   "id": "baanah_hebron",
+   "asset": "person.baanah.military",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "与利甲一同被杀并断手脚挂在希伯仑池旁",
+   "ref": "撒下 4:8",
+   "verses": "8-12",
+   "registered": true,
+   "label": "巴拿",
+   "enterFrom": "baanah"
+  },
+  {
+   "id": "young_executioners",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.5
+   ],
+   "action": "大卫吩咐的少年人上前杀死利甲和巴拿",
+   "ref": "撒下 4:12",
+   "verses": "12",
+   "registered": true,
+   "label": "少年人",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      0.3,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tomb_abner",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.3
+   ],
+   "action": "希伯仑押尼珥的坟墓，众人将伊施波设的首级葬于其中",
+   "ref": "撒下 4:12",
+   "verses": "12",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "午热潜入卧房 · 刺杀伊施波设",
+   "focus": [
+    "house_ishbosheth",
+    "ishbosheth",
+    "rechab",
+    "baanah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-12",
+   "title": "希伯仑处死凶手 · 葬首级于押尼珥墓",
+   "focus": [
+    "david",
+    "rechab_hebron",
+    "baanah_hebron",
+    "young_executioners",
+    "tomb_abner"
+   ]
+  }
+ ]
+}

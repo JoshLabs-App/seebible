@@ -1,0 +1,136 @@
+{
+ "book": "jonah",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "耶和华的话二次临到约拿，他照命往尼尼微大城进城走了一日，宣告再等四十日尼尼微必倾覆。尼尼微人信服神，从大到小禁食披麻；尼尼微王下宝座脱朝服披麻坐灰中，通令全城人与牲畜牛羊皆禁食披麻离开恶道，神察看便后悔不降灾。",
+ "place": {
+  "id": "ke_nineveh",
+  "zh": "尼尼微城",
+  "ref": "拿 3:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "拿 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "nineveh_city",
+   "asset": "building.nineveh_great_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.6
+   ],
+   "action": "有三日路程的尼尼微大城",
+   "ref": "拿 3:3",
+   "verses": "1-10",
+   "registered": true,
+   "scale": 1.5
+  },
+  {
+   "id": "jonah",
+   "asset": "person.jonah_prime_nineveh_herald",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.6
+   ],
+   "action": "进城走了一日宣告四十日倾覆",
+   "ref": "拿 3:3",
+   "verses": "1-4",
+   "registered": true,
+   "label": "约拿",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -0.3,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "penitents",
+   "asset": "person.group_niniveh_penitents",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.9
+   ],
+   "action": "尼尼微人从大到小信服神禁食披麻",
+   "ref": "拿 3:5",
+   "verses": "5-10",
+   "registered": true,
+   "label": "尼尼微人"
+  },
+  {
+   "id": "nineveh_king",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.1,
+    -0.2
+   ],
+   "action": "下宝座脱朝服披麻坐灰中通令悔改",
+   "ref": "拿 3:6",
+   "verses": "6-10",
+   "registered": true,
+   "label": "尼尼微王"
+  },
+  {
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    2.5,
+    0.8
+   ],
+   "action": "王令牛羊不可吃草喝水并披麻",
+   "ref": "拿 3:7",
+   "verses": "7-10",
+   "registered": true,
+   "count": 2,
+   "spread": 0.6
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    3.6,
+    0.3
+   ],
+   "action": "随城中百姓一同禁食披麻的羊群",
+   "ref": "拿 3:7",
+   "verses": "7-10",
+   "registered": true,
+   "count": 3,
+   "spread": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "约拿进尼尼微宣告四十日倾覆",
+   "focus": [
+    "nineveh_city",
+    "jonah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-10",
+   "title": "尼尼微王与通城披麻悔改蒙怜",
+   "focus": [
+    "nineveh_city",
+    "penitents",
+    "nineveh_king",
+    "cattle",
+    "sheep"
+   ]
+  }
+ ]
+}

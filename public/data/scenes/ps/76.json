@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 76,
+  "status": "reviewed",
+  "description": "亚萨赞美神在犹大与以色列显名为大，在撒冷立帐幕、锡安立居所，斥责一发便折断弓箭、盾牌、刀剑并使坐车骑马的沉睡，呼召四面的人拿贡物献给可畏的主。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 76:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 76:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 76:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "亚萨"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 76:1",
+      "verses": "1-12",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "神在撒冷与锡安折断兵器",
+      "focus": [
+        "asaph",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

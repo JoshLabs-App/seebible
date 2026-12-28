@@ -1,0 +1,771 @@
+{
+  "id": "exo-redsea",
+  "bookId": "exo",
+  "chapter": 14,
+  "chapterLabel": "出埃及记 14 章",
+  "title": "以色列人过红海",
+  "subtitle": "无边大海阻隔 · 云火柱隔营 · 伸杖劈海十里长道 · 百万军民穿水墙",
+  "era": "stage3b_exodus_bronze",
+  "icon": "sparkles",
+  "audioUrl": "https://media.fhl.net/unvdavid/2/2_014.mp3",
+  "terrainProfile": "redsea_gulf",
+  "scaleRules": {
+    "waterBody": "ocean",
+    "minCrowdInstances": 1000
+  },
+  "millionCrowdRiver": {
+    "clusterSources": [
+      "/sprites/crowd/wilderness_man.webp",
+      "/sprites/crowd/wilderness_woman.webp",
+      "/sprites/crowd/wilderness_elder.webp",
+      "/sprites/crowd/wilderness_child.webp",
+      "/sprites/sheep.webp",
+      "/sprites/cattle.webp",
+      "/sprites/camel.webp"
+    ],
+    "animatedClusterSheets": [
+      "/sprites/crowd/ot_man_1_8dir.webp",
+      "/sprites/crowd/ot_woman_1_8dir.webp",
+      "/sprites/crowd/ot_elder_8dir.webp",
+      "/sprites/crowd/shepherd_8dir.webp",
+      "/sprites/crowd/camel_8dir.webp"
+    ],
+    "pursuerSources": [
+      "/sprites/crowd/egypt_guard_8dir.webp"
+    ],
+    "pursuerClusterCount": 320,
+    "clusterCount": 640,
+    "acts": {
+      "0": { "visible": true, "mode": "shore", "minX": -143, "maxX": -111, "centerZ": -2, "halfWidthZ": 32, "flowSpeed": 0.55, "density": 0.85, "torchIntensity": 0, "dustIntensity": 0.14 },
+      "1": { "visible": true, "mode": "shore", "minX": -138, "maxX": -111, "centerZ": -2, "halfWidthZ": 34, "flowSpeed": 0.62, "density": 0.90, "torchIntensity": 0.95, "dustIntensity": 0.16 },
+      "2": { "visible": true, "mode": "shore", "minX": -146, "maxX": -112, "centerZ": 0, "halfWidthZ": 32, "flowSpeed": 0.85, "density": 0.88, "torchIntensity": 0.88, "dustIntensity": 0.22 },
+      "3": { "visible": true, "mode": "crossing", "minX": -152, "maxX": 296, "centerZ": 0, "halfWidthZ": 15.6, "flowSpeed": 2.6, "density": 1.0, "torchIntensity": 1.0, "dustIntensity": 0.78 },
+      "4": { "visible": true, "mode": "shore", "minX": 265, "maxX": 332, "centerZ": 0, "halfWidthZ": 34, "flowSpeed": 0.45, "density": 0.85, "torchIntensity": 0.12, "dustIntensity": 0.12 },
+      "5": { "visible": true, "mode": "shore", "minX": 266, "maxX": 346, "centerZ": 0, "halfWidthZ": 38, "flowSpeed": 0.40, "density": 0.95, "torchIntensity": 0, "dustIntensity": 0.14 }
+    },
+    "pursuerActs": {
+      "0": { "visible": true, "mode": "shore", "minX": -246, "maxX": -155, "centerZ": 0, "halfWidthZ": 24, "flowSpeed": 2.2, "density": 0.92, "torchIntensity": 0, "dustIntensity": 0.85 },
+      "1": { "visible": true, "mode": "shore", "minX": -246, "maxX": -154, "centerZ": 0, "halfWidthZ": 24, "flowSpeed": 1.4, "density": 0.95, "torchIntensity": 0, "dustIntensity": 0.55 },
+      "2": { "visible": false, "mode": "shore", "minX": -220, "maxX": -160, "centerZ": 0, "halfWidthZ": 20, "flowSpeed": 0, "density": 0, "torchIntensity": 0, "dustIntensity": 0 },
+      "3": { "visible": true, "mode": "shore", "minX": -198, "maxX": -148, "centerZ": 0, "halfWidthZ": 20, "flowSpeed": 1.8, "density": 0.78, "torchIntensity": 0.25, "dustIntensity": 0.55 },
+      "4": { "visible": true, "mode": "crossing", "minX": -56, "maxX": 128, "centerZ": 0, "halfWidthZ": 15.0, "flowSpeed": 2.8, "density": 1.0, "torchIntensity": 0, "dustIntensity": 0.82 },
+      "5": { "visible": false, "mode": "shore", "minX": 0, "maxX": 10, "centerZ": 0, "halfWidthZ": 10, "flowSpeed": 0, "density": 0, "torchIntensity": 0, "dustIntensity": 0 }
+    }
+  },
+  "pillarAnchor": [-146, 0, 0],
+  "actPillarAnchors": {
+    "0": [-106, 0, 2.5],
+    "1": [-142, 0, 0.0],
+    "2": [-113, 0, 5.5],
+    "3": [40, 0, 9.5],
+    "4": [264, 0, -6.5],
+    "5": [266, 0, -6.0]
+  },
+  "models": [
+    {
+      "id": "israel_camp",
+      "url": "/models/canaan-tent-camp.glb",
+      "label": "以色列核心营盘",
+      "placement": "ground",
+      "scale": 0.78,
+      "position": [-119, 0, -8.5],
+      "rotationY": 0.35,
+      "visibleInActs": [0, 1]
+    },
+    {
+      "id": "chariot_lead",
+      "url": "/models/egyptian-chariot.glb",
+      "label": "法老前锋战车",
+      "placement": "ground",
+      "scale": 1.05,
+      "localForward": [1, 0, 0],
+      "autoAlignHeading": true,
+      "attachHorses": true,
+      "position": [-120, 0, 11.5],
+      "rotationY": 0.0,
+      "actPositions": {
+        "0": { "position": [-152, 0, 2.8], "chaseFrom": [-198, 0, 3.6], "chaseSpeed": 0.14, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "1": { "position": [-154, 0, 2.8], "chaseFrom": [-198, 0, 3.6], "chaseSpeed": 0.08, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "4": { "position": [118.0, 0, 2.2], "chaseFrom": [48.0, 0, 2.4], "chaseSpeed": 0.16, "dustTrail": true, "rotationY": 0.04, "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    },
+    {
+      "id": "chariot_wing",
+      "url": "/models/egyptian-chariot.glb",
+      "label": "法老右翼战车",
+      "placement": "ground",
+      "scale": 1.05,
+      "localForward": [1, 0, 0],
+      "autoAlignHeading": true,
+      "attachHorses": true,
+      "position": [-124.5, 0, 16.0],
+      "rotationY": 0.0,
+      "actPositions": {
+        "0": { "position": [-158, 0, -3.8], "chaseFrom": [-204, 0, -4.4], "chaseSpeed": 0.14, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "1": { "position": [-160, 0, -3.8], "chaseFrom": [-204, 0, -4.4], "chaseSpeed": 0.08, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "4": { "position": [108.0, 0, -3.8], "chaseFrom": [38.0, 0, -3.6], "chaseSpeed": 0.16, "dustTrail": true, "rotationY": -0.04, "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    },
+    {
+      "id": "chariot_rank_2a",
+      "url": "/models/egyptian-chariot.glb",
+      "label": "埃及战车中队",
+      "placement": "ground",
+      "scale": 1.0,
+      "localForward": [1, 0, 0],
+      "autoAlignHeading": true,
+      "attachHorses": true,
+      "position": [-129, 0, 12.5],
+      "rotationY": 0.0,
+      "actPositions": {
+        "0": { "position": [-164, 0, 5.8], "chaseFrom": [-210, 0, 6.4], "chaseSpeed": 0.14, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "1": { "position": [-166, 0, 5.8], "chaseFrom": [-210, 0, 6.6], "chaseSpeed": 0.08, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "4": { "position": [98.0, 0, 4.6], "chaseFrom": [28.0, 0, 4.4], "chaseSpeed": 0.16, "dustTrail": true, "rotationY": 0.03, "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    },
+    {
+      "id": "chariot_rank_2b",
+      "url": "/models/egyptian-chariot.glb",
+      "label": "埃及战车后队",
+      "placement": "ground",
+      "scale": 1.0,
+      "localForward": [1, 0, 0],
+      "autoAlignHeading": true,
+      "attachHorses": true,
+      "position": [-132, 0, 18.2],
+      "rotationY": 0.0,
+      "actPositions": {
+        "0": { "position": [-168, 0, -6.2], "chaseFrom": [-214, 0, -7.0], "chaseSpeed": 0.14, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "1": { "position": [-170, 0, -6.4], "chaseFrom": [-214, 0, -7.0], "chaseSpeed": 0.08, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "4": { "position": [88.0, 0, -2.2], "chaseFrom": [18.0, 0, -2.0], "chaseSpeed": 0.16, "dustTrail": true, "rotationY": -0.04, "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    },
+    {
+      "id": "chariot_rank_3a",
+      "url": "/models/egyptian-chariot.glb",
+      "label": "埃及战车左纵队",
+      "placement": "ground",
+      "scale": 1.0,
+      "localForward": [1, 0, 0],
+      "autoAlignHeading": true,
+      "attachHorses": true,
+      "position": [-174, 0, 1.4],
+      "rotationY": 0.0,
+      "actPositions": {
+        "0": { "position": [-174, 0, 1.4], "chaseFrom": [-220, 0, 1.6], "chaseSpeed": 0.14, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "1": { "position": [-176, 0, 1.4], "chaseFrom": [-220, 0, 1.6], "chaseSpeed": 0.08, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "4": { "position": [76.0, 0, 3.2], "chaseFrom": [6.0, 0, 3.4], "chaseSpeed": 0.16, "dustTrail": true, "rotationY": 0.02, "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    },
+    {
+      "id": "chariot_rank_3b",
+      "url": "/models/egyptian-chariot.glb",
+      "label": "埃及战车右纵队",
+      "placement": "ground",
+      "scale": 1.0,
+      "localForward": [1, 0, 0],
+      "autoAlignHeading": true,
+      "attachHorses": true,
+      "position": [-179, 0, -2.6],
+      "rotationY": 0.0,
+      "actPositions": {
+        "0": { "position": [-179, 0, -2.6], "chaseFrom": [-225, 0, -2.8], "chaseSpeed": 0.14, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "1": { "position": [-181, 0, -2.6], "chaseFrom": [-225, 0, -2.8], "chaseSpeed": 0.08, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "4": { "position": [68.0, 0, -5.2], "chaseFrom": [-2.0, 0, -5.0], "chaseSpeed": 0.16, "dustTrail": true, "rotationY": -0.02, "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    },
+    {
+      "id": "chariot_flank_n",
+      "url": "/models/egyptian-chariot.glb",
+      "label": "埃及战车北翼",
+      "placement": "ground",
+      "scale": 1.0,
+      "localForward": [1, 0, 0],
+      "autoAlignHeading": true,
+      "attachHorses": true,
+      "position": [-163, 0, -9.8],
+      "rotationY": 0.0,
+      "actPositions": {
+        "0": { "position": [-163, 0, -9.8], "chaseFrom": [-209, 0, -10.5], "chaseSpeed": 0.14, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "1": { "position": [-165, 0, -9.8], "chaseFrom": [-209, 0, -10.5], "chaseSpeed": 0.08, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "4": { "position": [112.0, 0, -9.6], "chaseFrom": [42.0, 0, -9.2], "chaseSpeed": 0.16, "dustTrail": true, "rotationY": -0.03, "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    },
+    {
+      "id": "chariot_flank_s",
+      "url": "/models/egyptian-chariot.glb",
+      "label": "埃及战车南翼",
+      "placement": "ground",
+      "scale": 1.0,
+      "localForward": [1, 0, 0],
+      "autoAlignHeading": true,
+      "attachHorses": true,
+      "position": [-162, 0, 9.6],
+      "rotationY": 0.0,
+      "actPositions": {
+        "0": { "position": [-162, 0, 9.6], "chaseFrom": [-208, 0, 10.4], "chaseSpeed": 0.14, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "1": { "position": [-164, 0, 9.6], "chaseFrom": [-208, 0, 10.4], "chaseSpeed": 0.08, "dustTrail": true, "rotationY": 0.0, "visible": true },
+        "4": { "position": [104.0, 0, 9.4], "chaseFrom": [34.0, 0, 9.0], "chaseSpeed": 0.16, "dustTrail": true, "rotationY": 0.03, "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    }
+  ],
+  "sprites": [
+    {
+      "id": "moses",
+      "url": "/sprites/persons/moses/elder_midian_shepherd_stand.webp",
+      "label": "摩西",
+      "height": 2.35,
+      "placement": "ground",
+      "position": [-111.5, 0, 1.2],
+      "actPositions": {
+        "0": { "position": [-111.5, 0, 1.2], "visible": true },
+        "1": { "position": [-112.5, 0, 1.2], "visible": true },
+        "2": { "position": [-110.0, 0, 0.8], "visible": true },
+        "3": { "position": [92.5, 0, 2.2], "visible": true },
+        "4": { "position": [266.0, 0, 0.5], "visible": true },
+        "5": { "position": [264.5, 0, 1.0], "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "id": "aaron",
+      "url": "/sprites/persons/aaron/elder_stand.webp",
+      "label": "亚伦",
+      "height": 2.25,
+      "placement": "ground",
+      "position": [-114.5, 0, -2.2],
+      "actPositions": {
+        "0": { "position": [-114.5, 0, -2.2], "visible": true },
+        "1": { "position": [-115.5, 0, -2.0], "visible": true },
+        "2": { "position": [-112.8, 0, -2.5], "visible": true },
+        "3": { "position": [89.0, 0, -2.8], "visible": true },
+        "5": { "position": [267.2, 0, -2.4], "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 5]
+    },
+    {
+      "id": "pharaoh",
+      "url": "/sprites/persons/pharaoh_exodus/prime_stand.webp",
+      "label": "法老",
+      "height": 2.25,
+      "placement": "ground",
+      "position": [-116.5, 0, 7.2],
+      "actPositions": {
+        "0": { "position": [-156, 0, -0.4], "chaseFrom": [-202, 0, -0.4], "chaseSpeed": 0.14, "visible": true },
+        "1": { "position": [-158, 0, -0.4], "chaseFrom": [-202, 0, -0.4], "chaseSpeed": 0.08, "visible": true }
+      },
+      "visibleInActs": [0, 1]
+    }
+  ],
+  "crowds": [
+    {
+      "id": "israel_tents_sea",
+      "url": "/sprites/bedouin_tent.webp",
+      "label": "连绵十里帐棚海",
+      "count": 110,
+      "height": 2.4,
+      "placement": "ground",
+      "center": [-134, 0, -10],
+      "spreadX": 18.0,
+      "spreadZ": 16.0,
+      "formation": "encampment",
+      "torchGlow": true,
+      "actCenters": {
+        "0": { "center": [-127, 0, -5.5], "spreadX": 8.0, "spreadZ": 13.0, "formation": "encampment", "visible": true },
+        "1": { "center": [-127, 0, -5.5], "spreadX": 8.0, "spreadZ": 13.0, "formation": "encampment", "torchGlow": true, "visible": true }
+      },
+      "visibleInActs": [0, 1]
+    },
+    {
+      "id": "israelites_men",
+      "url": "/sprites/crowd/wilderness_man.webp",
+      "directionalSheet": {
+        "url": "/sprites/crowd/ot_man_1_8dir.webp",
+        "cols": 5,
+        "rows": 4,
+        "strideRate": 5.6
+      },
+      "label": "六十万步行男丁洪流",
+      "count": 280,
+      "height": 1.95,
+      "placement": "ground",
+      "center": [-126, 0, -4],
+      "spreadX": 14.0,
+      "spreadZ": 11.0,
+      "formation": "scatter",
+      "torchGlow": true,
+      "actCenters": {
+        "0": { "center": [-124, 0, -1], "spreadX": 9.0, "spreadZ": 10.5, "formation": "scatter", "visible": true },
+        "1": { "center": [-124, 0, -1], "spreadX": 9.0, "spreadZ": 10.0, "formation": "scatter", "torchGlow": true, "visible": true },
+        "2": { "center": [-123, 0, 0], "spreadX": 11.0, "spreadZ": 10.0, "formation": "scatter", "torchGlow": true, "visible": true },
+        "3": { "center": [76, 0, 0], "spreadX": 58.0, "spreadZ": 14.8, "formation": "column", "flowSpeed": 2.4, "torchGlow": true, "visible": true },
+        "4": { "center": [278, 0, 0], "spreadX": 14.0, "spreadZ": 12.0, "formation": "scatter", "visible": true },
+        "5": { "center": [280, 0, 0], "spreadX": 16.0, "spreadZ": 15.0, "formation": "scatter", "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "id": "israelites_women",
+      "url": "/sprites/crowd/wilderness_woman.webp",
+      "directionalSheet": {
+        "url": "/sprites/crowd/ot_woman_1_8dir.webp",
+        "cols": 5,
+        "rows": 4,
+        "strideRate": 5.2
+      },
+      "label": "以色列妇孺大队",
+      "count": 240,
+      "height": 1.85,
+      "placement": "ground",
+      "center": [-128, 0, -2],
+      "spreadX": 13.5,
+      "spreadZ": 10.5,
+      "formation": "scatter",
+      "torchGlow": true,
+      "actCenters": {
+        "0": { "center": [-128, 0, -2], "spreadX": 13.5, "spreadZ": 10.5, "formation": "scatter", "visible": true },
+        "1": { "center": [-128, 0, -2], "spreadX": 13.5, "spreadZ": 10.0, "formation": "scatter", "torchGlow": true, "visible": true },
+        "2": { "center": [-125, 0, 0.5], "spreadX": 10.5, "spreadZ": 9.5, "formation": "scatter", "torchGlow": true, "visible": true },
+        "3": { "center": [72, 0, 0.8], "spreadX": 56.0, "spreadZ": 14.4, "formation": "column", "flowSpeed": 2.25, "torchGlow": true, "visible": true },
+        "4": { "center": [280, 0, -1], "spreadX": 13.5, "spreadZ": 11.0, "formation": "scatter", "visible": true },
+        "5": { "center": [282, 0, -2], "spreadX": 15.5, "spreadZ": 14.0, "formation": "scatter", "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "id": "israelites_elders",
+      "url": "/sprites/crowd/wilderness_elder.webp",
+      "directionalSheet": {
+        "url": "/sprites/crowd/ot_elder_8dir.webp",
+        "cols": 5,
+        "rows": 4,
+        "strideRate": 4.4
+      },
+      "label": "各支派长老扶老同行",
+      "count": 130,
+      "height": 1.90,
+      "placement": "ground",
+      "center": [-125, 0, -3],
+      "spreadX": 12.0,
+      "spreadZ": 9.5,
+      "formation": "scatter",
+      "actCenters": {
+        "0": { "center": [-125, 0, -3], "spreadX": 12.0, "spreadZ": 9.5, "visible": true },
+        "1": { "center": [-125, 0, -3], "spreadX": 12.0, "spreadZ": 9.0, "visible": true },
+        "2": { "center": [-122, 0, -0.5], "spreadX": 9.5, "spreadZ": 8.5, "visible": true },
+        "3": { "center": [78, 0, -0.8], "spreadX": 54.0, "spreadZ": 13.8, "formation": "column", "flowSpeed": 2.05, "visible": true },
+        "5": { "center": [279, 0, 2.0], "spreadX": 13.0, "spreadZ": 12.0, "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 5]
+    },
+    {
+      "id": "israelites_children",
+      "url": "/sprites/crowd/wilderness_child.webp",
+      "label": "以色列孩童",
+      "count": 140,
+      "height": 1.18,
+      "placement": "ground",
+      "center": [-127, 0, -2.5],
+      "spreadX": 12.5,
+      "spreadZ": 9.5,
+      "formation": "scatter",
+      "actCenters": {
+        "0": { "center": [-127, 0, -2.5], "spreadX": 12.5, "spreadZ": 9.5, "visible": true },
+        "1": { "center": [-127, 0, -2.5], "spreadX": 12.5, "spreadZ": 9.0, "visible": true },
+        "3": { "center": [74, 0, 0.5], "spreadX": 54.0, "spreadZ": 13.6, "formation": "column", "flowSpeed": 2.05, "visible": true },
+        "5": { "center": [281, 0, 1.5], "spreadX": 13.5, "spreadZ": 12.5, "visible": true }
+      },
+      "visibleInActs": [0, 1, 3, 5]
+    },
+    {
+      "id": "israelites_sheep",
+      "url": "/sprites/sheep.webp",
+      "label": "随行羊群",
+      "count": 110,
+      "height": 0.95,
+      "placement": "ground",
+      "center": [-131, 0, -5],
+      "spreadX": 13.0,
+      "spreadZ": 10.0,
+      "formation": "scatter",
+      "actCenters": {
+        "0": { "center": [-131, 0, -5], "spreadX": 13.0, "spreadZ": 10.0, "visible": true },
+        "1": { "center": [-131, 0, -5], "spreadX": 13.0, "spreadZ": 9.5, "visible": true },
+        "3": { "center": [71, 0, -1.2], "spreadX": 54.0, "spreadZ": 14.0, "formation": "column", "flowSpeed": 1.95, "visible": true },
+        "5": { "center": [284, 0, -3.5], "spreadX": 14.0, "spreadZ": 13.0, "visible": true }
+      },
+      "visibleInActs": [0, 1, 3, 5]
+    },
+    {
+      "id": "israelites_cattle",
+      "url": "/sprites/cattle.webp",
+      "label": "随行牛群",
+      "count": 65,
+      "height": 1.35,
+      "placement": "ground",
+      "center": [-133, 0, -6],
+      "spreadX": 12.5,
+      "spreadZ": 9.5,
+      "formation": "scatter",
+      "actCenters": {
+        "0": { "center": [-133, 0, -6], "spreadX": 12.5, "spreadZ": 9.5, "visible": true },
+        "3": { "center": [70, 0, 1.2], "spreadX": 52.0, "spreadZ": 13.2, "formation": "column", "flowSpeed": 1.90, "visible": true },
+        "5": { "center": [286, 0, 3.0], "spreadX": 13.0, "spreadZ": 12.0, "visible": true }
+      },
+      "visibleInActs": [0, 3, 5]
+    },
+    {
+      "id": "israelites_camels",
+      "url": "/sprites/camel.webp",
+      "directionalSheet": {
+        "url": "/sprites/crowd/camel_8dir.webp",
+        "cols": 5,
+        "rows": 4,
+        "strideRate": 4.6
+      },
+      "label": "驮载辎重驼队",
+      "count": 55,
+      "height": 2.25,
+      "placement": "ground",
+      "center": [-134, 0, -4],
+      "spreadX": 12.0,
+      "spreadZ": 9.0,
+      "formation": "scatter",
+      "actCenters": {
+        "0": { "center": [-134, 0, -4], "spreadX": 12.0, "spreadZ": 9.0, "visible": true },
+        "3": { "center": [70, 0, -1.2], "spreadX": 52.0, "spreadZ": 13.0, "formation": "column", "flowSpeed": 2.05, "visible": true },
+        "5": { "center": [287, 0, -1.5], "spreadX": 12.0, "spreadZ": 11.0, "visible": true }
+      },
+      "visibleInActs": [0, 3, 5]
+    },
+    {
+      "id": "egypt_army",
+      "url": "/sprites/crowd/egypt_guard.webp",
+      "directionalSheet": {
+        "url": "/sprites/crowd/egypt_guard_8dir.webp",
+        "cols": 5,
+        "rows": 4,
+        "strideRate": 6.4
+      },
+      "label": "法老追兵前锋军阵",
+      "count": 380,
+      "height": 2.05,
+      "placement": "ground",
+      "center": [-128, 0, 17.5],
+      "spreadX": 11.0,
+      "spreadZ": 8.0,
+      "formation": "phalanx",
+      "actCenters": {
+        "0": { "center": [-172, 0, 0.2], "chaseFrom": [-218, 0, 0.2], "chaseSpeed": 0.14, "dustTrail": true, "spreadX": 12.0, "spreadZ": 11.0, "formation": "phalanx", "visible": true },
+        "1": { "center": [-174, 0, 0.2], "chaseFrom": [-218, 0, 0.2], "chaseSpeed": 0.08, "dustTrail": true, "spreadX": 12.0, "spreadZ": 11.0, "formation": "phalanx", "visible": true },
+        "4": { "center": [98.0, 0, 0], "chaseFrom": [26.0, 0, 0], "chaseSpeed": 0.16, "dustTrail": true, "spreadX": 22.0, "spreadZ": 10.5, "formation": "phalanx", "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    },
+    {
+      "id": "egypt_army_flank",
+      "url": "/sprites/crowd/egypt_guard.webp",
+      "directionalSheet": {
+        "url": "/sprites/crowd/egypt_guard_8dir.webp",
+        "cols": 5,
+        "rows": 4,
+        "strideRate": 6.2
+      },
+      "label": "法老千军后卫大阵",
+      "count": 280,
+      "height": 2.02,
+      "placement": "ground",
+      "center": [-198, 0, 0],
+      "spreadX": 16.0,
+      "spreadZ": 14.0,
+      "formation": "phalanx",
+      "actCenters": {
+        "0": { "center": [-196, 0, 0.0], "chaseFrom": [-240, 0, 0.0], "chaseSpeed": 0.14, "dustTrail": true, "spreadX": 16.0, "spreadZ": 14.0, "formation": "phalanx", "visible": true },
+        "1": { "center": [-198, 0, 0.0], "chaseFrom": [-240, 0, 0.0], "chaseSpeed": 0.08, "dustTrail": true, "spreadX": 16.0, "spreadZ": 14.0, "formation": "phalanx", "visible": true },
+        "4": { "center": [56.0, 0, 0.0], "chaseFrom": [-14.0, 0, 0.0], "chaseSpeed": 0.16, "dustTrail": true, "spreadX": 24.0, "spreadZ": 12.0, "formation": "phalanx", "visible": true }
+      },
+      "visibleInActs": [0, 1, 4]
+    }
+  ],
+  "acts": [
+    {
+      "index": 0,
+      "id": "encamp_by_sea",
+      "phase": "setting",
+      "phaseLabel": "定场 · 困海",
+      "shortLabel": "一 · 临海",
+      "title": "前临浩瀚红海 · 后有追兵",
+      "fromVerse": 1,
+      "toVerse": 14,
+      "verseLabel": "出 14:1–14",
+      "mood": "wilderness_ochre",
+      "decreeQuote": "不要惧怕，只管站住！看耶和华今天向你们所要施行的救恩。（出 14:13）",
+      "captionSummary": "后方沙丘高坡埃及战车大军滚滚扬尘俯冲追来，前方百万以色列会众背靠无边红海退无可退。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "察看后方追兵与前海危局",
+      "gestureHint": "下方高坡上是扬尘追来的埃及战车大军，前方是海畔以色列营与无边红海",
+      "absenceGuard": ["dry_path", "water_walls", "deity_portrait"],
+      "visualAssertions": ["前景后方高坡埃及战车大军正扬尘俯冲追来，与中景海畔以色列大营拉开 35m+ 戈壁空隙", "前方海天一线无对岸"],
+      "focusTargets": ["moses", "israel_camp", "chariot_lead"],
+      "world": {
+        "celestialHour": 15.8,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.14,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.14,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.85,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.0
+      },
+      "camera": {
+        "azimuth": -1.42,
+        "elevation": 0.40,
+        "distance": 66,
+        "target": [-144, 3.0, 0.5]
+      }
+    },
+    {
+      "index": 1,
+      "id": "pillar_of_fire",
+      "phase": "omen",
+      "phaseLabel": "先兆 · 隔营",
+      "shortLabel": "二 · 火柱",
+      "title": "云柱移后 · 夜化火柱隔开",
+      "fromVerse": 19,
+      "toVerse": 20,
+      "verseLabel": "出 14:19–20",
+      "mood": "exodus_amber_night",
+      "decreeQuote": "在埃及营和以色列营中间有云柱，一边黑暗，一边发光，终夜两下不得相近。（出 14:20）",
+      "captionSummary": "入夜神圣火柱正正降临于后方埃及追兵与前方以色列营之间，一边黑暗不得相近，一边火把通明。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "凝视火柱隔开追兵",
+      "gestureHint": "琥珀火柱立于两军隔离带正中，死死阻住后方追击的埃及战车",
+      "absenceGuard": ["dry_path", "water_walls", "deity_portrait"],
+      "visualAssertions": ["火柱立于追兵与以色列大营正中间，将前方光明火把营地与后方黑暗追兵明显隔开"],
+      "focusTargets": ["moses", "israel_camp"],
+      "focusPoints": [{ "id": "pillar_anchor", "position": [-142, 5.0, 0.0], "radius": 4.5 }],
+      "world": {
+        "celestialHour": 21.5,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.16,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.16,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.3,
+        "firePillar": 1.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.85
+      },
+      "camera": {
+        "azimuth": -1.36,
+        "elevation": 0.40,
+        "distance": 66,
+        "target": [-145, 3.2, 0.5]
+      }
+    },
+    {
+      "index": 2,
+      "id": "part_the_sea",
+      "phase": "miracle",
+      "phaseLabel": "奇观 · 分海",
+      "shortLabel": "三 · 分海",
+      "title": "伸杖吹大东风 · 劈海直通天际",
+      "fromVerse": 21,
+      "toVerse": 21,
+      "verseLabel": "出 14:21",
+      "mood": "exodus_amber_night",
+      "decreeQuote": "摩西向海伸杖，耶和华便用大东风，使海水一夜退去，水便分开，海就成了干地。（出 14:21）",
+      "captionSummary": "整夜大东风横扫无边红海，海面劈开三十六米宽干地大道，二十一米青蓝水墙直通海天尽头。",
+      "gestureKind": "part_sea",
+      "gestureLabel": "横划推开左右海墙",
+      "gestureHint": "点击或划动画面，看脚下大海劈开一条直通远海天际的干地大道",
+      "interactiveDelta": {
+        "seaParting": 1.0,
+        "stormIntensity": 0.42,
+        "holyBeam": 0.55
+      },
+      "absenceGuard": ["deity_portrait"],
+      "visualAssertions": ["顺海大道直望海天消失点，完全看不见对岸", "触发后二十一米高青蓝水墙如海崖般夹道绵延至天际"],
+      "focusTargets": ["moses"],
+      "focusPoints": [{ "id": "sea_corridor", "position": [-90, 2.5, 0], "radius": 4.5 }],
+      "world": {
+        "celestialHour": 22.8,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.24,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.12,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.2,
+        "firePillar": 0.85,
+        "holyBeam": 0.2,
+        "starsVisibility": 0.75
+      },
+      "camera": {
+        "azimuth": -1.48,
+        "elevation": 0.22,
+        "distance": 36,
+        "target": [-103, 2.8, 0]
+      }
+    },
+    {
+      "index": 3,
+      "id": "walk_dry_ground",
+      "phase": "passage",
+      "phaseLabel": "穿越 · 海心",
+      "shortLabel": "四 · 走干地",
+      "title": "置身大海深处 · 百万长河穿水墙",
+      "fromVerse": 22,
+      "toVerse": 22,
+      "verseLabel": "出 14:22",
+      "mood": "galilee_mist",
+      "decreeQuote": "以色列人下海中走干地，水在他们的左右作了墙垣。（出 14:22）",
+      "captionSummary": "置身百米外大海深处，四顾唯见二十一米青蓝水墙夹道绵延，万千集群与火把长河奔涌穿行。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "置身海中看百万长河",
+      "gestureHint": "环绕感受两岸皆在百米之外的无边大海压迫感，人群绵延至天际",
+      "absenceGuard": ["deity_portrait"],
+      "visualAssertions": ["镜头置身海心，画面中绝无西岸或东岸土坡出现", "左右二十一米高青蓝水墙绵延直抵远海雾霭，百万大军与火把星河贯通大道"],
+      "focusTargets": ["moses", "aaron"],
+      "focusPoints": [{ "id": "sea_corridor", "position": [76, 2.2, 0], "radius": 4.5 }],
+      "world": {
+        "celestialHour": 5.2,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.30,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 1.0,
+        "mistDensity": 0.12,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.3,
+        "firePillar": 0.75,
+        "holyBeam": 0.65,
+        "starsVisibility": 0.45
+      },
+      "camera": {
+        "azimuth": 1.44,
+        "elevation": 0.25,
+        "distance": 45,
+        "target": [86, 2.8, 0]
+      }
+    },
+    {
+      "index": 4,
+      "id": "chariots_trapped",
+      "phase": "passage",
+      "phaseLabel": "穿越 · 追击",
+      "shortLabel": "五 · 追兵轮脱",
+      "title": "晨更全军战车困于大海深处",
+      "fromVerse": 23,
+      "toVerse": 25,
+      "verseLabel": "出 14:23–25",
+      "mood": "carmel_ember",
+      "decreeQuote": "又使他们的车轮脱落，难以行走，以致埃及人说：「我们从以色列人面前逃跑吧！因耶和华为他们攻击我们了。」（出 14:25）",
+      "captionSummary": "晨更拂晓，法老战车群与大军深陷大海中央三十六米干道，二十一米高水墙肃立两侧，行将合拢。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "俯瞰追兵困于大海中央",
+      "gestureHint": "四顾皆是绵延二十一米高水墙与远海，战车大军退无可退",
+      "absenceGuard": ["deity_portrait"],
+      "visualAssertions": ["多辆战车与大军深陷海中干道中央，不见岸边", "两侧高耸水墙与晨光形成强烈危机张力"],
+      "focusTargets": ["chariot_lead", "chariot_wing"],
+      "world": {
+        "celestialHour": 6.2,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.42,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.94,
+        "mistDensity": 0.16,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.35,
+        "firePillar": 0.55,
+        "holyBeam": 0.3,
+        "starsVisibility": 0.1
+      },
+      "camera": {
+        "azimuth": 1.38,
+        "elevation": 0.25,
+        "distance": 44,
+        "target": [86.0, 2.5, 0]
+      }
+    },
+    {
+      "index": 5,
+      "id": "waters_return_dawn",
+      "phase": "aftermath",
+      "phaseLabel": "回望 · 得救",
+      "shortLabel": "六 · 复原晨曦",
+      "title": "天亮大海复原 · 东岸敬畏",
+      "fromVerse": 26,
+      "toVerse": 31,
+      "verseLabel": "出 14:26–31",
+      "mood": "patmos_gold",
+      "decreeQuote": "摩西就向海伸杖，到了天一亮，海水仍旧复原……以色列人看见耶和华向埃及人所行的大事，就敬畏耶和华，又信服他和他的仆人摩西。（出 14:27, 31）",
+      "captionSummary": "晨曦破晓，浩瀚红海复原如初；得救的百万以色列会众立于东岸极目回望无边大海。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "极目回望复原的红海",
+      "gestureHint": "海平线一望无际不见西岸，百万百姓立于东岸敬畏仰望",
+      "absenceGuard": ["dry_path", "water_walls", "chariots_in_sea", "deity_portrait"],
+      "visualAssertions": ["大海复原一望无际不见西岸，追兵战车全数退场", "东岸摩西、亚伦与百万百姓牛羊密集清晰"],
+      "focusTargets": ["moses", "aaron"],
+      "world": {
+        "celestialHour": 7.6,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.10,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.14,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.65,
+        "firePillar": 0.0,
+        "holyBeam": 0.55,
+        "starsVisibility": 0.0
+      },
+      "camera": {
+        "azimuth": 0.72,
+        "elevation": 0.23,
+        "distance": 40,
+        "target": [266.0, 2.2, -1.5]
+      }
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "million-exodus",
+      "certainty": "经文直读",
+      "title": "步行男丁六十万 + 妇孺老幼与牛羊：百万级别迁徙",
+      "body": "出埃及记 12:37–38 记载步行男丁约六十万，加上妇人孩子、许多闲杂人以及极多牛羊牲畜，过红海是一场浩浩荡荡的百万大迁徙，因此本幕以四层 GPU 百万大军长河（近景千余高清个体 + 640 组万余中景集群卡 + 远景流动人海带与十里火把星河）还原其行军长河。",
+      "scriptureRef": "出 12:37–38 · 出 14:22"
+    },
+    {
+      "id": "vast-sea-scale",
+      "certainty": "经文直读",
+      "title": "是浩瀚「红海」，绝非小河沟",
+      "body": "舞台将红海海面延展至 640m 无边天际线，两岸相距超过 216m、海底干地宽 36m、两侧青蓝水墙高耸达 21m；当镜头置身海心时四顾唯见水墙直通天际，真实呈现「海」而非「河」的敬畏尺度。",
+      "scriptureRef": "出 14:21–22"
+    },
+    {
+      "id": "aaron-garb",
+      "certainty": "神学结构",
+      "title": "过红海时的亚伦尚无大祭司袍",
+      "body": "以弗得与十二宝石胸牌是在出 28 章西奈山才颁布制作的；故本章亚伦严格选用长老常服立牌，也不超前引入出 15:20 的米利暗手鼓。",
+      "scriptureRef": "出 14 / 出 28"
+    }
+  ]
+}

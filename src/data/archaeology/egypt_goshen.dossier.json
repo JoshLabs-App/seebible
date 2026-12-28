@@ -1,0 +1,546 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "egypt_goshen",
+  "tier": "A",
+  "exhibitsOnly": true,
+  "nameZh": "埃及与歌珊",
+  "nameEn": "Egypt & Goshen",
+  "decisionRef": "D-521",
+  "anchor": {
+    "lat": 30.787,
+    "lon": 31.821,
+    "elevationM": 5,
+    "climateZone": "尼罗河三角洲东部冲积平原，东接图米拉特河谷与西奈旷野"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/egypt_goshen/manifest.json",
+  "museumProfile": {
+    "summaryZh": "约瑟、摩西、示撒和逃难的犹大人都到过埃及。这里收了 10 件与这些经文有关的遗址、壁画和文书，写明哪些是直接证据，哪些只是同时代的旁证。",
+    "historicalArcSummary": "出埃及的年代主要有前 15 世纪和前 13 世纪两种算法，圣经没有写出那位法老的名字，埃及文献里也还没有找到直接记录这件事的文字。这里把两种看法都列出来，不替读者下定论。",
+    "eraOverviews": {
+      "e_sojourn": {
+        "titleZh": "列祖下埃及",
+        "periodLabel": "约前 26–前 16 世纪",
+        "summaryZh": "金字塔早已立在那里；亚洲来的牧人和商人进出埃及，有的在三角洲东部定居。",
+        "keyScriptures": [
+          "创 12:10",
+          "创 41:45",
+          "创 47:6"
+        ],
+        "certainty": "考古确凿"
+      },
+      "e_exodus": {
+        "titleZh": "为奴与出埃及前后",
+        "periodLabel": "约前 15–前 13 世纪",
+        "summaryZh": "积货城、造砖壁画，以及埃及档案里的迦南。年代有两种算法，两说并陈。",
+        "keyScriptures": [
+          "出 1:11",
+          "出 1:13–14",
+          "出 12:37"
+        ],
+        "certainty": "两说并陈"
+      },
+      "e_kingdom": {
+        "titleZh": "列王与被掳以后",
+        "periodLabel": "约前 10–前 5 世纪",
+        "summaryZh": "示撒上来攻打犹大；犹大亡国后有人逃往埃及。",
+        "keyScriptures": [
+          "王上 14:25–26",
+          "耶 43:7"
+        ],
+        "certainty": "考古确凿"
+      }
+    },
+    "cards": [
+      {
+        "id": "avaris_goshen",
+        "nameZh": "阿瓦利斯与歌珊地（达巴土丘）",
+        "nameEn": "Avaris, Tell el-Dab‘a",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "גֹּשֶׁן",
+          "transliteration": "Goshen",
+          "meaningZh": "歌珊"
+        },
+        "category": "site_outside",
+        "eraPhases": [
+          "e_sojourn"
+        ],
+        "dimensions": {
+          "approxMeters": "遗址约 2 平方公里"
+        },
+        "scriptureRefs": [
+          "创 46:34",
+          "创 47:6",
+          "创 47:11"
+        ],
+        "ancientTextRefs": [
+          "曼涅托著作残篇（约瑟夫《驳阿比安》引）"
+        ],
+        "keyVerse": {
+          "ref": "创 46:34",
+          "textZh": "你们要说：『你的仆人从幼年直到如今，都以养牲畜为业，连我们的祖宗也都以此为业。』这样，你们可以住在歌珊地，因为凡牧羊的都被埃及人所厌恶。」"
+        },
+        "archaeologySummary": "尼罗河三角洲东部的古城，前 2 千纪上半住着大量从迦南、叙利亚一带来的移民，后来成为喜克索斯人的都城。",
+        "discovery": "1885 年首次发掘；1966 年起由奥地利考古队长期发掘。",
+        "nowAt": "埃及东三角洲，原地",
+        "scriptureLink": "创世记记雅各一家住在歌珊地，位置正在三角洲东部。出土的房屋、墓葬和陶器说明，当时确有许多亚洲来的牧人和商人在那里定居。",
+        "debate": "遗址里没有写明“以色列”的文字。那里的某座房子或墓是否与约瑟有关，是个别学者的推想，没有得到普遍接受。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 30.787,
+          "lon": 31.821
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 47,
+          "eraLabel": "歌珊地阿瓦利斯"
+        },
+        "sourceIds": [
+          "src_eg_avaris_goshen",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "pi_rameses",
+        "nameZh": "兰塞城（坎提尔）",
+        "nameEn": "Pi-Ramesses, Qantir",
+        "originalTerm": {
+          "lang": "egyptian",
+          "script": "pr-rꜥ-ms-sw",
+          "transliteration": "Per-Ramessu",
+          "meaningZh": "兰塞的家"
+        },
+        "category": "palace_quarter",
+        "eraPhases": [
+          "e_exodus"
+        ],
+        "dimensions": {
+          "approxMeters": "与阿瓦利斯相连，有宫殿、马厩和作坊"
+        },
+        "scriptureRefs": [
+          "出 1:11",
+          "出 12:37",
+          "民 33:3"
+        ],
+        "ancientTextRefs": [
+          "埃及新王国时期兰塞城颂文"
+        ],
+        "keyVerse": {
+          "ref": "出 1:11",
+          "textZh": "于是埃及人派督工的辖制他们，加重担苦害他们。他们为法老建造两座积货城，就是比东和兰塞。"
+        },
+        "archaeologySummary": "法老兰塞二世（前 1279–前 1213 年在位）在阿瓦利斯旁边修建的都城。",
+        "discovery": "早年以为在塔尼斯；1928–1930 年哈姆扎（M. Hamza）已提出坎提尔，20 世纪 60 年代起比塔克（Manfred Bietak）查明河道变迁后才确定。",
+        "nowAt": "埃及坎提尔，原地；大量石料古时已搬到塔尼斯",
+        "scriptureLink": "出埃及记 1:11 记以色列人为法老建造两座积货城，其中一座叫兰塞，通常认为就是这里。",
+        "debate": "主张出埃及在前 13 世纪的人以此城为据。主张在前 15 世纪的人（按王上 6:1 推算）认为“兰塞”是后来通行的地名。圣经没有写出那位法老的名字。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 30.8,
+          "lon": 31.836
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "exod",
+          "chapter": 1,
+          "eraLabel": "兰塞城坎提尔"
+        },
+        "sourceIds": [
+          "src_eg_pi_rameses",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "pithom_store_city",
+        "nameZh": "比东：两处候选遗址",
+        "nameEn": "Pithom: Tell el-Maskhuta / Tell el-Retabeh",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "פִּתֹם",
+          "transliteration": "Pitom",
+          "meaningZh": "比东，埃及文意为“亚图姆神之家”"
+        },
+        "category": "palace_quarter",
+        "eraPhases": [
+          "e_exodus"
+        ],
+        "dimensions": {
+          "approxMeters": "两处遗址相距约 13 公里，都在图米拉特河谷"
+        },
+        "scriptureRefs": [
+          "出 1:11"
+        ],
+        "ancientTextRefs": [
+          "希罗多德《历史》2.158"
+        ],
+        "keyVerse": {
+          "ref": "出 1:11",
+          "textZh": "于是埃及人派督工的辖制他们，加重担苦害他们。他们为法老建造两座积货城，就是比东和兰塞。"
+        },
+        "archaeologySummary": "出埃及记里积货城比东的位置，学者在马斯胡塔土丘和雷塔巴土丘之间有不同意见。",
+        "discovery": "1883 年纳维尔（É. Naville）发掘马斯胡塔，把那里的砖砌房间认作以色列人造的仓库；1906 年皮特里发掘雷塔巴，当时把它认作兰塞，后来才有学者主张雷塔巴是比东。",
+        "nowAt": "埃及图米拉特河谷，原地",
+        "scriptureLink": "两处都在三角洲通往西奈的路上，合乎出埃及记 1 章的地理。",
+        "debate": "后来的发掘显示，马斯胡塔在兰塞时代没有住人，那批砖仓年代晚得多；雷塔巴在那个时期确有城堡，所以现在较多人倾向雷塔巴。老照片上“以色列人砌的砖仓”是当年的说法。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 30.552,
+          "lon": 32.098
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "exod",
+          "chapter": 1,
+          "eraLabel": "图米拉特河谷"
+        },
+        "sourceIds": [
+          "src_eg_pithom_store_city",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "rekhmire_brickmakers",
+        "nameZh": "雷克密尔墓的造砖壁画",
+        "nameEn": "Brickmakers, Tomb of Rekhmire (TT100)",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "לְבֵנִים",
+          "transliteration": "levenim",
+          "meaningZh": "砖（出 5:7）"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "e_exodus"
+        ],
+        "dimensions": {
+          "approxMeters": "墓室壁画中的一段"
+        },
+        "scriptureRefs": [
+          "出 1:13–14",
+          "出 5:7–8"
+        ],
+        "ancientTextRefs": [
+          "雷克密尔墓壁画题记"
+        ],
+        "keyVerse": {
+          "ref": "出 1:13–14",
+          "textZh": "埃及人严严地使以色列人作工，使他们因人作苦工觉得命苦；无论是和泥，是做砖，是作田间各样的工，在一切的工上都严严地待他们。"
+        },
+        "archaeologySummary": "埃及宰相雷克密尔（约前 15 世纪中叶）墓里的壁画，画着外邦战俘打水、和泥、用木模脱坯、运砖，旁边有监工拿着棍子。",
+        "discovery": "墓在埃及底比斯西岸，19 世纪起被记录临摹。图中是戴维斯（Nina Davies）的摹本。",
+        "nowAt": "埃及底比斯西岸，原地；摹本在美国大都会博物馆",
+        "scriptureLink": "出埃及记说以色列人做苦工，和泥、做砖，又有督工催逼。壁画让人看到那时埃及造砖的实际做法。",
+        "debate": "画里的工人题作努比亚人和叙利亚一带的人，没有写以色列人。它是同类劳役的旁证，不是以色列人的画像。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 25.732,
+          "lon": 32.608
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "exod",
+          "chapter": 5,
+          "eraLabel": "底比斯雷克密尔墓"
+        },
+        "sourceIds": [
+          "src_eg_rekhmire_brickmakers",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "beni_hasan_asiatics",
+        "nameZh": "贝尼哈桑壁画：来埃及的亚洲人",
+        "nameEn": "Procession of the Aamu, Beni Hasan",
+        "originalTerm": {
+          "lang": "egyptian",
+          "script": "ꜥꜣmw",
+          "transliteration": "Aamu",
+          "meaningZh": "埃及人对亚洲人的称呼"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "e_sojourn"
+        ],
+        "dimensions": {
+          "approxMeters": "墓室北墙壁画中的一段"
+        },
+        "scriptureRefs": [
+          "创 12:10",
+          "创 37:3",
+          "创 42:5"
+        ],
+        "ancientTextRefs": [
+          "克努姆霍特普二世墓壁画题记"
+        ],
+        "keyVerse": {
+          "ref": "创 12:10",
+          "textZh": "那地遭遇饥荒。因饥荒甚大，亚伯兰就下埃及去，要在那里暂居。"
+        },
+        "archaeologySummary": "埃及地方长官克努姆霍特普二世墓里的壁画，约前 1890 年，画一队亚洲人带着家眷、驴和货物来到埃及，首领叫亚比沙。",
+        "discovery": "在埃及中部贝尼哈桑三号墓，19 世纪起被临摹发表。",
+        "nowAt": "埃及贝尼哈桑，原地",
+        "scriptureLink": "亚伯拉罕和雅各的儿子都曾下到埃及。壁画显示那一带的人来往埃及是常事，也让人看到他们的彩色衣服、驴和乐器。",
+        "debate": "有人说画的就是雅各一家，没有根据：题记写的是另一群人，共 37 人，为眼影颜料而来。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 27.93,
+          "lon": 30.876
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 42,
+          "eraLabel": "贝尼哈桑三号墓"
+        },
+        "sourceIds": [
+          "src_eg_beni_hasan_asiatics",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "amarna_jerusalem_letters",
+        "nameZh": "耶路撒冷王的亚马拿书信",
+        "nameEn": "Amarna Letters of Abdi-Heba of Jerusalem",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Ú-ru-sa-lim",
+          "transliteration": "Urusalim",
+          "meaningZh": "耶路撒冷"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "e_exodus"
+        ],
+        "dimensions": {
+          "approxMeters": "巴掌大到约 20 厘米高的泥板"
+        },
+        "scriptureRefs": [
+          "书 10:1",
+          "书 10:5",
+          "士 1:21"
+        ],
+        "ancientTextRefs": [
+          "亚马拿书信 EA 285–290"
+        ],
+        "keyVerse": {
+          "ref": "书 10:1",
+          "textZh": "耶路撒冷王亚多尼洗德听见约书亚夺了艾城，尽行毁灭，怎样待耶利哥和耶利哥的王，也照样待艾城和艾城的王，又听见基遍的居民与以色列人立了和约，住在他们中间，"
+        },
+        "archaeologySummary": "前 14 世纪迦南各城首领写给法老的信，其中六封来自耶路撒冷首领亚伯底希巴，求法老派兵。",
+        "discovery": "1887 年前后当地村民在埃及亚马拿的旧都发现一批泥板。",
+        "nowAt": "德国柏林近东博物馆等处",
+        "scriptureLink": "信里的迦南分成许多小城邦，各有首领，又互相争战，和约书亚记所写的局面相近；耶路撒冷的名字也已经出现。",
+        "debate": "信中抱怨的“哈比鲁人”是当时对流动人群的通称，和“希伯来人”是否有关，争论很久，多数学者不把两者直接等同。写信的亚伯底希巴和约书亚记 10:1 的耶路撒冷王亚多尼洗德是两个不同的名字。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 27.645,
+          "lon": 30.9
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "josh",
+          "chapter": 10,
+          "eraLabel": "亚马拿档案库"
+        },
+        "sourceIds": [
+          "src_eg_amarna_jerusalem_letters",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "shishak_karnak_relief",
+        "nameZh": "示撒远征浮雕（卡纳克）",
+        "nameEn": "Shoshenq I Relief, Bubastite Portal",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "שִׁישַׁק",
+          "transliteration": "Shishaq",
+          "meaningZh": "示撒，通常认作法老舍顺克一世"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "e_kingdom"
+        ],
+        "dimensions": {
+          "approxMeters": "神庙外墙大幅浮雕，刻一百多个地名"
+        },
+        "scriptureRefs": [
+          "王上 14:25–26",
+          "代下 12:2–4",
+          "代下 12:9"
+        ],
+        "ancientTextRefs": [
+          "舍顺克一世卡纳克铭文"
+        ],
+        "keyVerse": {
+          "ref": "王上 14:25–26",
+          "textZh": "罗波安王第五年，埃及王示撒上来攻取耶路撒冷，夺了耶和华殿和王宫里的宝物，尽都带走，又夺去所罗门制造的金盾牌。"
+        },
+        "archaeologySummary": "法老舍顺克一世约前 925 年在巴勒斯坦作战后刻的凯旋浮雕，每个被掳的人像代表一处地方。",
+        "discovery": "在卡纳克神庙南面外墙，1828 年商博良（Champollion）最早释读并联系到圣经。",
+        "nowAt": "埃及卢克索卡纳克神庙，原地",
+        "scriptureLink": "列王纪上记罗波安第五年埃及王示撒上来攻取耶路撒冷，夺去殿里和王宫的宝物。",
+        "debate": "现存地名多在北国和南地，没有读到耶路撒冷。有人认为那一段已残缺，也有人认为是罗波安纳贡保了城。商博良当年把一个地名读成“犹大王国”，现在一般不这样读。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 25.718,
+          "lon": 32.657
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1kgs",
+          "chapter": 14,
+          "eraLabel": "卡纳克神庙南墙"
+        },
+        "sourceIds": [
+          "src_eg_shishak_karnak_relief",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "elephantine_papyri",
+        "nameZh": "象岛犹太人文书",
+        "nameEn": "Elephantine Papyri",
+        "originalTerm": {
+          "lang": "aramaic",
+          "script": "יהו",
+          "transliteration": "Yahu",
+          "meaningZh": "耶和华的名在象岛文书里的写法"
+        },
+        "category": "manuscript",
+        "eraPhases": [
+          "e_kingdom"
+        ],
+        "dimensions": {
+          "approxMeters": "几百件纸草和陶片，前 5 世纪"
+        },
+        "scriptureRefs": [
+          "耶 43:7",
+          "耶 44:1",
+          "拉 4:17"
+        ],
+        "ancientTextRefs": [
+          "致巴哥希请愿书（前 407 年）"
+        ],
+        "keyVerse": {
+          "ref": "耶 43:7",
+          "textZh": "都带入埃及地，到了答比匿。这是因他们不听从耶和华的话。"
+        },
+        "archaeologySummary": "波斯时代驻守埃及南疆象岛的犹太士兵家庭留下的亚兰文书信、婚约和房契，当地还有一座耶和华的殿。",
+        "discovery": "19 世纪末起流入古物市场，1904–1908 年间又有发掘出土。",
+        "nowAt": "柏林、开罗、纽约布鲁克林博物馆、牛津等处",
+        "scriptureLink": "耶利米书 43–44 章记犹大亡国后有人逃往埃及定居。象岛文书让人看到后来埃及犹太人的实际生活，公文用的亚兰文也和以斯拉记里的官方文书相近。前 407 年的一封信还提到撒玛利亚省长参巴拉和他的两个儿子。一般认为，这位省长就是尼希米记里的参巴拉。",
+        "debate": "这群犹太人什么时候到象岛，没有定论，可能早于亡国。前 419 年的一封信常叫“逾越节信”，现存部分写的是除酵节，没有出现“逾越节”一词。文书里除了耶和华，也出现亚拿-伯特利等神名，有学者看作混杂敬拜，也有人解作对耶和华的别称；申命记 12:13–14 只许在耶和华所选择的地方献燔祭，耶利米书 44 章也责备在埃及的犹大人向别神烧香。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 24.085,
+          "lon": 32.886
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "jer",
+          "chapter": 44,
+          "eraLabel": "象岛"
+        },
+        "sourceIds": [
+          "src_eg_elephantine_papyri",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "heliopolis_obelisk",
+        "nameZh": "安城方尖碑（赫利奥波利斯）",
+        "nameEn": "Obelisk of Senusret I, Heliopolis",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "אֹן",
+          "transliteration": "On",
+          "meaningZh": "安城"
+        },
+        "category": "temple",
+        "eraPhases": [
+          "e_sojourn"
+        ],
+        "dimensions": {
+          "approxMeters": "高约 21 米，重约 120 吨，红色花岗岩"
+        },
+        "scriptureRefs": [
+          "创 41:45",
+          "创 41:50",
+          "创 46:20"
+        ],
+        "ancientTextRefs": [
+          "辛努塞尔特一世方尖碑铭文"
+        ],
+        "keyVerse": {
+          "ref": "创 41:45",
+          "textZh": "法老赐名给约瑟，叫撒发那忒巴内亚，又将安城的祭司波提非拉的女儿亚西纳给他为妻。约瑟就出去巡行埃及地。"
+        },
+        "archaeologySummary": "安城太阳神庙留下的方尖碑，法老辛努塞尔特一世（约前 20 世纪）所立，是仍在原处的最古老的大型方尖碑。",
+        "discovery": "一直立在原地，周围的神庙早已无存。",
+        "nowAt": "埃及开罗东北马塔里亚，原地",
+        "scriptureLink": "创世记记法老把安城祭司波提非拉的女儿亚西纳给约瑟为妻。安城就是希腊人说的赫利奥波利斯，“太阳城”。",
+        "debate": "按多数的列祖年代推算，约瑟在埃及时这座碑已经立在那里；约瑟的确切年代仍有不同算法。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 30.1292,
+          "lon": 31.3075
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 41,
+          "eraLabel": "安城方尖碑"
+        },
+        "sourceIds": [
+          "src_eg_heliopolis_obelisk",
+          "src_eg_primary_texts"
+        ]
+      },
+      {
+        "id": "giza_pyramids",
+        "nameZh": "吉萨金字塔：不是以色列人造的",
+        "nameEn": "Giza Pyramids",
+        "category": "site_outside",
+        "eraPhases": [
+          "e_sojourn"
+        ],
+        "dimensions": {
+          "approxMeters": "最大的胡夫金字塔原高约 146 米"
+        },
+        "scriptureRefs": [
+          "创 12:10",
+          "出 1:11"
+        ],
+        "ancientTextRefs": [
+          "希罗多德《历史》2.124–125"
+        ],
+        "keyVerse": {
+          "ref": "创 12:10",
+          "textZh": "那地遭遇饥荒。因饥荒甚大，亚伯兰就下埃及去，要在那里暂居。"
+        },
+        "archaeologySummary": "埃及第四王朝法老的陵墓，约前 2600–前 2500 年建成，比亚伯拉罕还早几百年。",
+        "discovery": "一直矗立在原地；附近发掘出造塔工人的村庄、面包房和墓地。",
+        "nowAt": "埃及吉萨，原地",
+        "scriptureLink": "亚伯拉罕和约瑟到埃及时，金字塔早已立在那里。出埃及记说以色列人造的是积货城比东和兰塞，用的是泥砖，没有提到金字塔。",
+        "debate": "“金字塔是以色列奴隶造的”是流传很广的误会。工人村和工人墓说明造塔的主要是埃及本地人。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 29.9775,
+          "lon": 31.1325
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 12,
+          "eraLabel": "吉萨高原"
+        },
+        "sourceIds": [
+          "src_eg_giza_pyramids",
+          "src_eg_primary_texts"
+        ]
+      }
+    ]
+  }
+}

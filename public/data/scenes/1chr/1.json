@@ -1,0 +1,41 @@
+{
+ "book": "1chr",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "本章是家谱：自亚当至挪亚，挪亚三子的后裔，闪至亚伯拉罕，亚伯拉罕的儿子以实玛利、基土拉与以撒，以扫、西珥的后裔，以及以东诸王与族长。按非叙事章处理，不摆人物小人，只用一卷谱系名录示意。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "未明示",
+  "ref": "代上 1:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "记录自亚当起诸人谱系的名录",
+   "ref": "代上 1:1:1",
+   "verses": "1-54",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-54",
+   "title": "自亚当至亚伯拉罕与以东诸王谱系",
+   "focus": [
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+  "book": "gen",
+  "chapter": 46,
+  "status": "reviewed",
+  "description": "以色列带着一切所有的起身，来到别是巴，献祭给他父亲以撒的神；夜间神在异象中对他说不要怕下埃及去，不画神。雅各起行，儿子们用法老送来的车载着父亲、孩子和妻子，带着牲畜财物去埃及。名单记下来到埃及的雅各家共七十人。雅各打发犹大先去见约瑟，约瑟套车往歌珊迎接父亲，一见面就伏在父亲颈项上哭了许久，雅各说：我既看见你的面，就是死我也甘心。",
+  "place": {
+    "id": "gen_beersheba",
+    "zh": "别是巴",
+    "ref": "创 46:1"
+  },
+  "time": {
+    "zh": "夜间神在异象中说话",
+    "ref": "创 46:2",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-4",
+      "id": "jacob_a",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.4,
+        0.1
+      ],
+      "action": "带着一切所有的来到别是巴，献祭给他父亲以撒的神",
+      "ref": "创 46:1",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-4",
+      "id": "altar",
+      "asset": "building.altar_stone",
+      "at": [
+        1.3,
+        -0.7
+      ],
+      "action": "雅各献祭给以撒的神所用的祭坛",
+      "ref": "创 46:1",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-7",
+      "id": "jacob_b",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.4,
+        0.1
+      ],
+      "action": "从别是巴起身，坐儿子们载他的车",
+      "ref": "创 46:5",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-7",
+      "id": "sons",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -1.9,
+        0.9
+      ],
+      "action": "雅各的儿子们，用车载着父亲、孩子和妻子",
+      "ref": "创 46:5",
+      "label": "众子",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-7",
+      "id": "little_ones",
+      "asset": "person.child.placeholder",
+      "at": [
+        1.0,
+        0.9
+      ],
+      "action": "同车去埃及的孩子",
+      "ref": "创 46:5",
+      "label": "孩子",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-7",
+      "id": "wagon",
+      "asset": "prop.wagon_egyptian",
+      "at": [
+        1.7,
+        -0.6
+      ],
+      "action": "法老为雅各送行所打发来的车",
+      "ref": "创 46:5",
+      "scale": 1.1,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-7",
+      "id": "sheep",
+      "asset": "fauna.sheep",
+      "at": [
+        -3.0,
+        0.2
+      ],
+      "action": "带去的牲畜",
+      "ref": "创 46:6",
+      "count": 3,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-7",
+      "id": "cattle",
+      "asset": "fauna.calf",
+      "at": [
+        -2.6,
+        -0.5
+      ],
+      "action": "带去的牲畜",
+      "ref": "创 46:6",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "28-34",
+      "id": "jacob_c",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.8,
+        0.1
+      ],
+      "action": "来到歌珊，见约瑟，说：就是死我也甘心",
+      "ref": "创 46:30",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "28-29",
+      "id": "judah",
+      "asset": "person.judah.prime",
+      "at": [
+        -1.9,
+        0.8
+      ],
+      "action": "雅各打发他先往约瑟那里去，请他引路往歌珊",
+      "ref": "创 46:28",
+      "label": "犹大",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "29-34",
+      "id": "joseph",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.0,
+        -0.1
+      ],
+      "action": "套车往歌珊迎接父亲，伏在父亲颈项上哭了许久",
+      "ref": "创 46:29",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "29-34",
+      "id": "chariot",
+      "asset": "prop.egypt_chariot",
+      "at": [
+        2.5,
+        -0.9
+      ],
+      "action": "约瑟套的车",
+      "ref": "创 46:29",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "31-34",
+      "id": "brothers",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        1.9,
+        0.9
+      ],
+      "action": "约瑟对弟兄和父的全家说：我要上去告诉法老",
+      "ref": "创 46:31",
+      "label": "众兄",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "别是巴献祭，夜间异象",
+      "focus": [
+        "jacob_a",
+        "altar"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-7",
+      "title": "起行下埃及",
+      "focus": [
+        "jacob_b",
+        "sons",
+        "little_ones",
+        "wagon",
+        "sheep",
+        "cattle"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "8-27",
+      "title": "下埃及的家眷名单",
+      "focus": []
+    },
+    {
+      "id": "s4",
+      "verses": "28-34",
+      "title": "歌珊重逢",
+      "focus": [
+        "jacob_c",
+        "judah",
+        "joseph",
+        "chariot",
+        "brothers"
+      ]
+    }
+  ]
+}

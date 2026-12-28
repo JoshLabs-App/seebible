@@ -1,0 +1,80 @@
+{
+  "book": "rev",
+  "chapter": 21,
+  "status": "reviewed",
+  "description": "见新天新地与从天而降如新妇妆饰的新耶路撒冷，天声宣告神帐幕在人间同住、擦去眼泪无死亡悲哀，坐宝座者称更新一切赐生命泉水。约翰被圣灵感动随天使登高山观圣城荣耀：十二珍珠门写十二支派名、十二宝石根基刻十二使徒名，天使用金苇子量四千里方城，主与羔羊为殿发光。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 21:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-27",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰奉命将所看见听见的写在书上所用的书卷与苇笔",
+      "ref": "启 21:5",
+      "verses": "1-27",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛领受并忠实记录所见的异象（异象意象不画成实物）",
+      "ref": "启 21:1",
+      "verses": "1-27",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "见新天新地神帐幕在人间同住",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-27",
+      "title": "登高山观并量度圣城新耶路撒冷",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

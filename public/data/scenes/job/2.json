@@ -1,0 +1,149 @@
+{
+  "book": "job",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "天上朝会再启，撒但获准击打约伯肉身而存留其性命。约伯从脚掌到头顶长毒疮，坐在炉灰中拿瓦片刮身体；妻子劝他弃神而死，约伯斥之并持守不以口犯罪。三友提幔人以利法、书亚人比勒达、拿玛人琐法远道约会同来，远远举目认不出他，放声大哭、撕袍撒尘，同坐地上静默七天七夜。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地炉灰中",
+    "ref": "伯 2:8"
+  },
+  "time": {
+    "zh": "七日七夜",
+    "ref": "伯 2:13",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -0.4
+      ],
+      "action": "浑身毒疮坐在炉灰中，拿瓦片刮身体",
+      "ref": "伯 2:8",
+      "verses": "7-13",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "job_wife",
+      "asset": "person.job_wife.prime",
+      "anchor": "left",
+      "at": [
+        -1.7,
+        -0.2
+      ],
+      "action": "对约伯说弃掉神死了吧，遭约伯温和责备",
+      "ref": "伯 2:9",
+      "verses": "9-10",
+      "registered": true,
+      "label": "约伯妻"
+    },
+    {
+      "id": "eliphaz",
+      "asset": "person.eliphaz.elder",
+      "anchor": "right",
+      "at": [
+        3.2,
+        0.6
+      ],
+      "walk": [
+        {
+          "from": 13,
+          "at": [
+            1.2,
+            0.2
+          ]
+        }
+      ],
+      "action": "提幔人以利法远来大哭，与约伯同坐七昼夜",
+      "ref": "伯 2:11",
+      "verses": "11-13",
+      "registered": true,
+      "label": "以利法"
+    },
+    {
+      "id": "bildad",
+      "asset": "person.bildad.elder",
+      "anchor": "right",
+      "at": [
+        3.7,
+        0
+      ],
+      "walk": [
+        {
+          "from": 13,
+          "at": [
+            2.1,
+            -0.3
+          ]
+        }
+      ],
+      "action": "书亚人比勒达远来大哭，与约伯同坐七昼夜",
+      "ref": "伯 2:11",
+      "verses": "11-13",
+      "registered": true,
+      "label": "比勒达"
+    },
+    {
+      "id": "zophar",
+      "asset": "person.zophar.elder",
+      "anchor": "right",
+      "at": [
+        3.4,
+        -0.7
+      ],
+      "walk": [
+        {
+          "from": 13,
+          "at": [
+            1.5,
+            -1
+          ]
+        }
+      ],
+      "action": "拿玛人琐法远来大哭，与约伯同坐七昼夜",
+      "ref": "伯 2:11",
+      "verses": "11-13",
+      "registered": true,
+      "label": "琐法"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "天上朝会：撒但再获准击打肉身",
+      "focus": []
+    },
+    {
+      "id": "s2",
+      "verses": "7-10",
+      "title": "坐炉灰中拒绝妻子弃神",
+      "focus": [
+        "job",
+        "job_wife"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "11-13",
+      "title": "三友远来大哭并静坐七日",
+      "focus": [
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "天上朝会静幕 s1.focus 改为空数组，避免指向 7-13 节才上台的地面人物"
+    ]
+  }
+}

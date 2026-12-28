@@ -1,0 +1,110 @@
+{
+ "book": "1sam",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "年老发白的撒母耳在吉甲以色列众人和受膏者扫罗面前自证清白，众人齐声作证他从未贪贿欺压；撒母耳追述神从出埃及到士师时代的拯救，指明求立王虽在神前犯大罪，惟愿君民同心敬畏顺从。正值割麦子的时候，撒母耳求告神当场打雷降雨，众民甚惧怕认罪，撒母耳应许断不停止为他们祷告指教。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "吉甲",
+  "ref": "撒上 12:1"
+ },
+ "time": {
+  "zh": "割麦子的时候",
+  "ref": "撒上 12:17",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "samuel",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.5
+   ],
+   "action": "年老发白在吉甲自证清白，追述救恩史并求告打雷降雨警戒百姓",
+   "ref": "撒上 12:1",
+   "verses": "1-25",
+   "registered": true,
+   "label": "撒母耳"
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -0.3
+   ],
+   "action": "耶和华的受膏者，站在撒母耳与以色列众人面前",
+   "ref": "撒上 12:2",
+   "verses": "1-15",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "samuel_sons",
+   "asset": "person.joel.adult",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.3
+   ],
+   "action": "在会众中同在的撒母耳众子",
+   "ref": "撒上 12:2",
+   "verses": "2",
+   "registered": true,
+   "label": "撒母耳子"
+  },
+  {
+   "id": "israel_assembly",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    0.6
+   ],
+   "action": "齐声为撒母耳清白作证、又因雷雨大惧认罪的以色列众人",
+   "ref": "撒上 12:4",
+   "verses": "1-25",
+   "registered": true,
+   "label": "以色列众"
+  },
+  {
+   "id": "wheat_harvest",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.2
+   ],
+   "action": "吉甲周边正值割麦子时候的麦田",
+   "ref": "撒上 12:17",
+   "verses": "16-18",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "吉甲临别 · 撒母耳自证清白",
+   "focus": [
+    "samuel",
+    "saul",
+    "samuel_sons",
+    "israel_assembly"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-25",
+   "title": "割麦时节 · 求告雷雨警戒百姓",
+   "focus": [
+    "samuel",
+    "israel_assembly",
+    "wheat_harvest"
+   ]
+  }
+ ]
+}

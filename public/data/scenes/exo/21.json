@@ -1,0 +1,56 @@
+{
+ "book": "exo",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "耶和华在西奈山向摩西颁布约书典章：论希伯来奴仆七年释放、误杀设逃处、打骂父母、斗殴伤损、牛触人及挖井陷阱赔偿之例。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山",
+  "ref": "出 21:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 21:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-36",
+   "id": "sinai_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.8
+   ],
+   "action": "西奈山上神同在之云彩",
+   "ref": "出 21:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-36",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.4
+   ],
+   "action": "在西奈山领受耶和华典章",
+   "ref": "出 21:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-36",
+   "title": "奴仆与人命伤损条例",
+   "focus": [
+    "sinai_cloud",
+    "moses"
+   ]
+  }
+ ]
+}

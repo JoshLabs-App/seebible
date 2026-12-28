@@ -1,0 +1,65 @@
+{
+  "book": "1john",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "见证从起初原有、曾亲耳听见、亲眼看过、亲手摸过的生命之道已经显现，传扬与父并他儿子耶稣基督相交之道使喜乐充足。宣告神就是光毫无黑暗，人在光明中行便彼此相交且蒙耶稣血洗净一切罪；若自欺无罪便以神为说谎，认罪神必信实公义赦免。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所一带（拟）",
+    "ref": "约一 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "约一 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "约一 1:4",
+      "verses": "1-10",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "约翰安静书写书信劝勉众圣徒",
+      "ref": "约一 1:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "见证亲眼看过亲手摸过生命道",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-10",
+      "title": "神就是光认罪必蒙赦免洗净",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    }
+  ]
+}

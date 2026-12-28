@@ -1,0 +1,225 @@
+{
+  "book": "gen",
+  "chapter": 47,
+  "status": "reviewed",
+  "description": "约瑟告诉法老，父亲和弟兄们带着羊群牛群已在歌珊地；他从弟兄中挑出五个人，又领父亲雅各进到法老面前，雅各给法老祝福，说自己寄居的年日是一百三十岁。法老把埃及最好的地、拉美西地给他们居住。饥荒甚大，埃及人先用银子、再用牲畜、后用田地向约瑟换粮，约瑟为法老买了全埃及的地，只有祭司的地没有买，又定下收成五分之一归法老的常例。以色列人住在歌珊地，生育甚多；雅各活到一百四十七岁，叫约瑟手放在他大腿底下起誓，不将他葬在埃及，约瑟应许，雅各在床头上敬拜。",
+  "place": {
+    "id": "gen_memphis_on",
+    "zh": "埃及 · 法老面前",
+    "ref": "创 47:2"
+  },
+  "time": {
+    "zh": "约瑟引弟兄和父亲见法老，后来荒年",
+    "ref": "创 47:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-12",
+      "id": "joseph_a",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.4,
+        -0.2
+      ],
+      "action": "告诉法老他父亲和弟兄们来了，引五个弟兄和父亲见法老，供给他们粮食",
+      "ref": "创 47:1",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-10",
+      "id": "pharaoh",
+      "asset": "person.pharaoh_joseph",
+      "at": [
+        -1.7,
+        -0.5
+      ],
+      "action": "问他们的职业，把歌珊地给他们居住；听雅各给他祝福",
+      "ref": "创 47:3",
+      "label": "法老",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "2-6",
+      "id": "five_brothers",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -0.3,
+        0.9
+      ],
+      "action": "约瑟从弟兄中挑出的五个人，对法老说自己是牧羊的",
+      "ref": "创 47:2",
+      "label": "五兄弟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7-12",
+      "id": "jacob_a",
+      "asset": "person.jacob.adult",
+      "at": [
+        0.5,
+        0.7
+      ],
+      "action": "约瑟领他进到法老面前，给法老祝福，说：我寄居的年日是一百三十岁",
+      "ref": "创 47:7",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "13-26",
+      "id": "joseph_b",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.3,
+        -0.2
+      ],
+      "action": "收聚埃及和迦南地的银子，换出粮食，又为法老买了埃及所有的地",
+      "ref": "创 47:14",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "13-26",
+      "id": "egyptians",
+      "asset": "person.egyptian.placeholder",
+      "at": [
+        -1.4,
+        0.8
+      ],
+      "action": "埃及人来求粮，先交银子，再交牲畜，后交田地",
+      "ref": "创 47:15",
+      "label": "埃及人",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-17",
+      "id": "horses",
+      "asset": "fauna.horse.chariot",
+      "at": [
+        -2.8,
+        -0.5
+      ],
+      "action": "埃及人拿马匹换粮",
+      "ref": "创 47:17",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-17",
+      "id": "flocks",
+      "asset": "fauna.sheep",
+      "at": [
+        -3.1,
+        0.4
+      ],
+      "action": "埃及人拿羊群换粮",
+      "ref": "创 47:17",
+      "count": 3,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-17",
+      "id": "herds",
+      "asset": "fauna.calf",
+      "at": [
+        -2.5,
+        0.2
+      ],
+      "action": "埃及人拿牛群换粮",
+      "ref": "创 47:17",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-17",
+      "id": "donkeys",
+      "asset": "fauna.donkey",
+      "at": [
+        -3.0,
+        -0.2
+      ],
+      "action": "埃及人拿驴换粮",
+      "ref": "创 47:17",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-31",
+      "id": "jacob_b",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.7,
+        0.0
+      ],
+      "action": "叫约瑟来，使他手放在大腿底下起誓，不将他葬在埃及；在床头上敬拜",
+      "ref": "创 47:29",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "29-31",
+      "id": "joseph_c",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.1,
+        -0.1
+      ],
+      "action": "向父亲起誓，不将他葬在埃及",
+      "ref": "创 47:31",
+      "label": "约瑟",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "朝见法老",
+      "focus": [
+        "pharaoh",
+        "joseph_a",
+        "five_brothers",
+        "jacob_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-26",
+      "title": "荒年的治理",
+      "focus": [
+        "joseph_b",
+        "egyptians",
+        "horses",
+        "flocks",
+        "herds",
+        "donkeys"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "27-31",
+      "title": "雅各嘱咐后事",
+      "focus": [
+        "jacob_b",
+        "joseph_c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+ "book": "1sam",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "大卫率六百人及两妻亚希暖、亚比该投奔迦特王亚吉，扫罗不再寻索。大卫求得京外洗革拉居住一年零四个月，出击基述、基色和亚玛力人之地，夺获牛、羊、骆驼、驴并衣服回来见亚吉，却称是侵夺犹大与基尼南方，亚吉信而重用大卫。",
+ "place": {
+  "id": "ke_ziklag",
+  "zh": "迦特与洗革拉",
+  "ref": "撒上 27:6"
+ },
+ "time": {
+  "zh": "寄居非利士地一年零四个月",
+  "ref": "撒上 27:7",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "gath_palace",
+   "asset": "building.palace.gerarian",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -2.8
+   ],
+   "action": "迦特王亚吉所居的京都",
+   "ref": "撒上 27:2",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "achish",
+   "asset": "person.achish.king",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    -0.8
+   ],
+   "action": "迦特王亚吉收留大卫并将洗革拉赐给他",
+   "ref": "撒上 27:2",
+   "verses": "2-12",
+   "registered": true,
+   "label": "亚吉"
+  },
+  {
+   "id": "david_gath",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    -0.3
+   ],
+   "action": "投奔迦特王亚吉，求在京外城邑得洗革拉居住",
+   "ref": "撒上 27:2",
+   "verses": "1-6",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      1.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_wives",
+   "asset": "person.abigail.intelligent",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "大卫的妻迦密人亚比该随同住迦特",
+   "ref": "撒上 27:3",
+   "verses": "3",
+   "registered": true,
+   "label": "亚比该"
+  },
+  {
+   "id": "ahinoam",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    0.7
+   ],
+   "action": "大卫的妻耶斯列人亚希暖随同住迦特",
+   "ref": "撒上 27:3",
+   "verses": "3",
+   "registered": true,
+   "label": "亚希暖"
+  },
+  {
+   "id": "david_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.7
+   ],
+   "action": "随大卫投奔迦特并住洗革拉出击的六百人",
+   "ref": "撒上 27:2",
+   "verses": "2-12",
+   "registered": true,
+   "label": "六百勇士",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      2.2,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ziklag_town",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -2.6
+   ],
+   "action": "亚吉赐给大卫居住的洗革拉城邑",
+   "ref": "撒上 27:6",
+   "verses": "6-12",
+   "registered": true
+  },
+  {
+   "id": "david_ziklag",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.0
+   ],
+   "action": "住洗革拉一年零四个月，出击南地各族后回来见亚吉",
+   "ref": "撒上 27:8",
+   "verses": "7-12",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_gath",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      4.6,
+      0.8
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      -1.8,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    3.8,
+    -0.6
+   ],
+   "action": "从基述、基色与亚玛力地夺获的牛群",
+   "ref": "撒上 27:9",
+   "verses": "9",
+   "registered": true,
+   "count": 4,
+   "spread": 0.6
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    4.6,
+    -0.4
+   ],
+   "action": "从南方各族夺获的羊群",
+   "ref": "撒上 27:9",
+   "verses": "9",
+   "registered": true,
+   "count": 5,
+   "spread": 0.6
+  },
+  {
+   "id": "camels",
+   "asset": "fauna.camel",
+   "anchor": "center",
+   "at": [
+    4.2,
+    0.4
+   ],
+   "action": "大卫夺获带回的骆驼",
+   "ref": "撒上 27:9",
+   "verses": "9",
+   "registered": true,
+   "count": 3,
+   "spread": 0.6
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.4
+   ],
+   "action": "大卫夺获带回的驴",
+   "ref": "撒上 27:9",
+   "verses": "9",
+   "registered": true,
+   "count": 3,
+   "spread": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "投奔迦特 · 扫罗绝望止追",
+   "focus": [
+    "gath_palace",
+    "achish",
+    "david_gath",
+    "david_wives",
+    "ahinoam",
+    "david_men"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-12",
+   "title": "获赐洗革拉 · 出击各族报亚吉",
+   "focus": [
+    "ziklag_town",
+    "david_ziklag",
+    "david_men",
+    "cattle",
+    "sheep",
+    "camels",
+    "donkeys",
+    "achish"
+   ]
+  }
+ ]
+}

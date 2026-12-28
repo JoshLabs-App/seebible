@@ -1,0 +1,470 @@
+{
+  "cityId": "near_east_records",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-23",
+  "sources": [
+    {
+      "id": "src_ne_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "referenceUrls": [
+        "https://xd.askbible.me/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "primary-texts.md",
+      "sha256": "4ebe8cc8d080d2229528a29bda616651f0667c8831d4718dbf3237c20d1e0969"
+    },
+    {
+      "id": "src_ne_findspots",
+      "title": "出土地与现址坐标",
+      "authority": "各遗址与馆藏地公开坐标",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "findspots.json",
+      "sha256": "cd10a48a8ad7f2d4d16b732a0c940245141ae71932331f8ac9d8080e56b1abf2"
+    },
+    {
+      "id": "src_ne_photo_licenses",
+      "title": "照片作者与授权清单",
+      "authority": "Wikimedia Commons 文件页",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "photo-licenses.json",
+      "sha256": "9e28390e5884cf6ebf328b09924d16dbde20030705854bc160f3a938a7824281"
+    },
+    {
+      "id": "src_ne_code_of_hammurabi",
+      "title": "汉谟拉比法典石碑：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_gilgamesh_flood_tablet",
+      "title": "吉尔伽美什史诗洪水泥版（第十一块）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_baal_thunderbolt_stele",
+      "title": "手持雷霆的巴力石碑（乌加列）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Baal_with_Thunderbolt",
+        "https://en.wikipedia.org/wiki/Ugarit"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_ugaritic_baal_tablet",
+      "title": "乌加列文巴力神话泥版：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Baal_Cycle",
+        "https://en.wikipedia.org/wiki/Ugarit"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_ekron_inscription",
+      "title": "以革伦王室奉献铭文：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ekron",
+        "https://en.wikipedia.org/wiki/Ekron_inscription"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_zakkur_stele",
+      "title": "撒迦石碑（哈马王撒迦的亚兰文碑）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Stele_of_Zakkur"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_tiglath_pileser_iii_relief",
+      "title": "提革拉毗列色三世浮雕（尼姆鲁德）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tiglath-Pileser_III"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_taharqa_menat",
+      "title": "塔哈尔卡的门那特护符（特哈加）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Taharqa"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_babylonian_world_map",
+      "title": "巴比伦世界地图泥版：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_nabonidus_chronicle",
+      "title": "拿波尼度编年史泥版（居鲁士攻取巴比伦）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Nabonidus_Chronicle"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_gezer_calendar",
+      "title": "基色历法石片：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Gezer_calendar"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_kadesh_treaty",
+      "title": "埃及—赫梯和约（卡迭石条约）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_famine_stela",
+      "title": "七年饥荒石刻（塞赫勒岛）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Famine_Stela"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_amenemope_ostracon",
+      "title": "阿门尼莫普智慧书（石灰岩片抄本）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Instruction_of_Amenemope"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_aten_hymn_tomb_ay",
+      "title": "阿吞大颂诗（阿玛尔纳亚伊墓）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Great_Hymn_to_the_Aten"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_behistun_inscription",
+      "title": "贝希斯敦铭文（大流士一世）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Behistun_Inscription"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_mari_zimri_lim_tablet",
+      "title": "马里王兹姆利利姆的泥板：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Mari,_Syria",
+        "https://en.wikipedia.org/wiki/Zimri-Lim"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_hyksos_scarabs",
+      "title": "喜克索斯王的圣甲虫印章（哈扬与舍西）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Hyksos"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_nebuchadnezzar_brick",
+      "title": "尼布甲尼撒二世的刻字砖：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Nebuchadnezzar_II"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_taharqa_sphinx",
+      "title": "塔哈尔卡王的狮身人面像（卡瓦神庙）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Taharqa"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_ashurbanipal_lion_hunt_return",
+      "title": "亚述巴尼拔狩猎归来浮雕（尼尼微北宫）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ashurbanipal",
+        "https://en.wikipedia.org/wiki/Nineveh"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_woman_at_window_ivory",
+      "title": "“窗边妇人”象牙板（亚述帝国时期）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/324695",
+        "https://en.wikipedia.org/wiki/Nimrud_ivories"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_atrahasis_tablet",
+      "title": "阿特拉哈西斯洪水泥版残块（新巴比伦或波斯时期抄本）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/321999",
+        "https://en.wikipedia.org/wiki/Atra-Hasis"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_lamassu_nimrud",
+      "title": "尼姆鲁德的人面有翼公牛（亚述纳西尔帕二世王宫）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/322608",
+        "https://en.wikipedia.org/wiki/Lamassu"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_esarhaddon_prism",
+      "title": "以撒哈顿重建巴比伦的泥棱柱残块：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/321907",
+        "https://en.wikipedia.org/wiki/Esarhaddon"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_necho_ii_objects",
+      "title": "法老尼哥二世名字的小器物（护身符与小狮）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/553016",
+        "https://www.metmuseum.org/art/collection/search/828678",
+        "https://en.wikipedia.org/wiki/Necho_II"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_persian_guard_head",
+      "title": "波斯卫兵头像（薛西斯一世时期的王宫浮雕）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/324433",
+        "https://en.wikipedia.org/wiki/Xerxes_I"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_babylon_lion_panel",
+      "title": "巴比伦游行大道的釉砖狮子（尼布甲尼撒二世时期）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/322585",
+        "https://en.wikipedia.org/wiki/Ishtar_Gate"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_egyptian_stamped_brick",
+      "title": "盖着王名的埃及泥砖（阿蒙霍特普三世时期）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/551233",
+        "https://en.wikipedia.org/wiki/Mudbrick"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_apis_bull_ivory",
+      "title": "阿庇斯公牛象牙小像（埃及晚期）：参考条目",
+      "authority": "大都会博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/545261",
+        "https://en.wikipedia.org/wiki/Apis_(deity)"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_cleveland_shedsunefertem_stele",
+      "title": "孟斐斯大祭司谢德孙内菲尔泰姆石碑（克利夫兰）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://clevelandart.org/art/1914.669",
+        "https://en.wikipedia.org/wiki/Shoshenq_I"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_cleveland_nimrud_phoenician_ivories",
+      "title": "尼姆鲁德出土的腓尼基风格象牙板（克利夫兰）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://clevelandart.org/art/1968.47",
+        "https://en.wikipedia.org/wiki/Nimrud_ivories"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_cleveland_nimrud_protective_spirit",
+      "title": "尼姆鲁德西北宫“致敬的守护神”浮雕（克利夫兰）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://clevelandart.org/art/1943.246",
+        "https://en.wikipedia.org/wiki/Nimrud"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_cleveland_xerxes_guardsman",
+      "title": "薛西斯宫殿“卫兵”浮雕残块（克利夫兰）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://clevelandart.org/art/1943.279",
+        "https://en.wikipedia.org/wiki/Xerxes_I"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_walters_phoenician_bowl",
+      "title": "腓尼基狩猎纹镀金银碗（沃尔特斯）：参考条目",
+      "authority": "沃尔特斯艺术博物馆（馆方藏品页与经维基共享资源页面的图片说明）与维基百科（英文）",
+      "referenceUrls": [
+        "https://art.thewalters.org/detail/32063",
+        "https://commons.wikimedia.org/wiki/File:Phoenician_-_Bowl_with_Hunting_Scene_-_Walters_57705.jpg",
+        "https://en.wikipedia.org/wiki/Phoenicia"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_met_assyrian_siege_relief",
+      "title": "亚述军攻城浮雕（大都会）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/324434",
+        "https://en.wikipedia.org/wiki/Sennacherib"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    },
+    {
+      "id": "src_ne_met_canaanite_enthroned_deity",
+      "title": "迦南“坐像神”铜像（大都会）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.metmuseum.org/art/collection/search/322889",
+        "https://en.wikipedia.org/wiki/El_(deity)"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "12de124f207b842c63556c17f7f35b96d23ec2fb94606bd48aea4566f7cf9c91"
+    }
+  ]
+}

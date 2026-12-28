@@ -1,0 +1,250 @@
+{
+ "book": "1chr",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "大卫与众首领商议，召集以色列人从基列耶琳运神的约柜；约柜放在新车上，乌撒和亚希约赶车，大卫和以色列人作乐跳舞。到基顿的禾场，牛失前蹄，乌撒伸手扶住约柜，被耶和华击杀；大卫惧怕，将约柜运到迦特人俄别以东的家中，三个月间耶和华赐福给他的家。",
+ "place": {
+  "id": "ex_kiriath_jearim",
+  "zh": "基列耶琳",
+  "ref": "代上 13:6"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 13:7",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_a",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.4
+   ],
+   "action": "与千夫长、百夫长商议、向全会众提议运约柜的大卫",
+   "ref": "代上 13:2",
+   "verses": "1-6",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "leaders_a",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.4
+   ],
+   "action": "与大卫商议的千夫长、百夫长等首领",
+   "ref": "代上 13:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "首领",
+   "count": 3,
+   "spread": 0.7
+  },
+  {
+   "id": "assembly_a",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.4
+   ],
+   "action": "说「可以如此行」的以色列全会众",
+   "ref": "代上 13:4",
+   "verses": "2-6",
+   "registered": true,
+   "label": "会众",
+   "count": 5,
+   "spread": 0.9
+  },
+  {
+   "id": "david_b",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.7
+   ],
+   "action": "在神前用琴极力跳舞歌唱的大卫",
+   "ref": "代上 13:8",
+   "verses": "7-12",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "ark_cart",
+   "asset": "prop.ox_cart_ark",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.0
+   ],
+   "action": "从亚比拿达家抬出、放在新车上的神的约柜",
+   "ref": "代上 13:7",
+   "verses": "7-10",
+   "registered": true
+  },
+  {
+   "id": "cart_oxen",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -0.1
+   ],
+   "action": "拉车的牛，在基顿禾场失前蹄",
+   "ref": "代上 13:9",
+   "verses": "7-10",
+   "registered": true,
+   "count": 2,
+   "spread": 0.6
+  },
+  {
+   "id": "uzzah",
+   "asset": "person.uzzah",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.8
+   ],
+   "action": "赶车、伸手扶住约柜而死的乌撒",
+   "ref": "代上 13:9",
+   "verses": "7-10",
+   "registered": true,
+   "label": "乌撒"
+  },
+  {
+   "id": "ahio",
+   "asset": "person.ahio",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.8
+   ],
+   "action": "与乌撒一同赶车的亚希约",
+   "ref": "代上 13:7",
+   "verses": "7-10",
+   "registered": true,
+   "label": "亚希约"
+  },
+  {
+   "id": "abinadab_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -0.9
+   ],
+   "action": "约柜原先所在的亚比拿达的家",
+   "ref": "代上 13:7",
+   "verses": "7",
+   "registered": true
+  },
+  {
+   "id": "music_b",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    0.9
+   ],
+   "action": "大卫和以色列人在神前所奏的琴",
+   "ref": "代上 13:8",
+   "verses": "8",
+   "registered": true
+  },
+  {
+   "id": "dancers_b",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    0.3
+   ],
+   "action": "在神前作乐、跳舞歌唱的以色列众人",
+   "ref": "代上 13:8",
+   "verses": "8",
+   "registered": true,
+   "label": "跳舞人",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "obed_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.8
+   ],
+   "action": "迦特人俄别以东的家",
+   "ref": "代上 13:13",
+   "verses": "13-14",
+   "registered": true
+  },
+  {
+   "id": "obed_edom",
+   "asset": "person.ittai.gathite",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.7
+   ],
+   "action": "接纳神的约柜、全家蒙福的迦特人俄别以东",
+   "ref": "代上 13:13",
+   "verses": "13-14",
+   "registered": true,
+   "label": "俄别以东"
+  },
+  {
+   "id": "ark_obed",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.3
+   ],
+   "action": "放在俄别以东家中三个月的神的约柜",
+   "ref": "代上 13:14",
+   "verses": "13-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "商议运约柜",
+   "focus": [
+    "david_a",
+    "leaders_a",
+    "assembly_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-12",
+   "title": "新车运约柜，乌撒之死",
+   "focus": [
+    "ark_cart",
+    "uzzah",
+    "ahio",
+    "david_b",
+    "cart_oxen"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-14",
+   "title": "约柜在俄别以东家",
+   "focus": [
+    "obed_edom",
+    "ark_obed",
+    "obed_house"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+  "book": "gen",
+  "chapter": 49,
+  "status": "reviewed",
+  "description": "雅各叫儿子们来，说要把他们日后必遇的事告诉他们，依次为十二个儿子祝福。祝福里的猛狮、驴、橄榄树和葡萄树之类是诗歌里的比喻，不摆成实物。雅各嘱咐儿子们把他葬在迦南地幔利前、麦比拉田间的洞里，那里是亚伯拉罕、撒拉、以撒、利百加和利亚所葬之地；说完就把脚收在床上，气绝而死。",
+  "place": {
+    "id": "gen_goshen",
+    "zh": "歌珊地（承上文）",
+    "ref": "创 47:27"
+  },
+  "time": {
+    "zh": "雅各临终",
+    "ref": "创 49:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "jacob",
+      "asset": "person.jacob.adult",
+      "at": [
+        -0.2,
+        -0.5
+      ],
+      "action": "叫儿子们来，为他们祝福，嘱咐后事，把脚收在床上气绝",
+      "ref": "创 49:1",
+      "label": "雅各",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "reuben",
+      "asset": "person.reuben.adult",
+      "at": [
+        -2.4,
+        1.0
+      ],
+      "action": "长子，雅各说他放纵如水，不得居首",
+      "ref": "创 49:3",
+      "label": "流便",
+      "walk": [
+        {
+          "from": 3,
+          "at": [
+            -2.0,
+            0.4
+          ]
+        },
+        {
+          "from": 5,
+          "at": [
+            -2.4,
+            1.0
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "simeon",
+      "asset": "person.simeon.prime",
+      "at": [
+        -1.6,
+        1.05
+      ],
+      "action": "雅各说他与利未是弟兄，刀剑是残忍的器具",
+      "ref": "创 49:5",
+      "label": "西缅",
+      "walk": [
+        {
+          "from": 5,
+          "at": [
+            -1.4,
+            0.4
+          ]
+        },
+        {
+          "from": 8,
+          "at": [
+            -1.6,
+            1.05
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "levi",
+      "asset": "person.levi.prime",
+      "at": [
+        -0.8,
+        1.1
+      ],
+      "action": "雅各说他与西缅是弟兄，怒气暴烈",
+      "ref": "创 49:5",
+      "label": "利未",
+      "walk": [
+        {
+          "from": 5,
+          "at": [
+            -0.8,
+            0.4
+          ]
+        },
+        {
+          "from": 8,
+          "at": [
+            -0.8,
+            1.1
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "judah",
+      "asset": "person.judah.prime",
+      "at": [
+        0.0,
+        1.15
+      ],
+      "action": "雅各说他的弟兄必赞美他，圭必不离犹大",
+      "ref": "创 49:8",
+      "label": "犹大",
+      "walk": [
+        {
+          "from": 8,
+          "at": [
+            0.0,
+            0.4
+          ]
+        },
+        {
+          "from": 13,
+          "at": [
+            0.0,
+            1.15
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "other_sons",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        3.0,
+        0.9
+      ],
+      "action": "西布伦、以萨迦、但、迦得、亚设、拿弗他利六个儿子，经文各有一句祝福",
+      "ref": "创 49:13",
+      "label": "余六子",
+      "walk": [
+        {
+          "from": 13,
+          "at": [
+            2.4,
+            0.5
+          ]
+        },
+        {
+          "from": 22,
+          "at": [
+            3.0,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "joseph",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.0,
+        1.1
+      ],
+      "action": "雅各说他是多结果子的树枝，蒙神与全能者的赐福",
+      "ref": "创 49:22",
+      "label": "约瑟",
+      "walk": [
+        {
+          "from": 22,
+          "at": [
+            0.9,
+            0.4
+          ]
+        },
+        {
+          "from": 27,
+          "at": [
+            1.0,
+            1.1
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-33",
+      "id": "benjamin",
+      "asset": "person.benjamin.young",
+      "at": [
+        1.9,
+        1.05
+      ],
+      "action": "雅各说他是撕掠的狼",
+      "ref": "创 49:27",
+      "label": "便雅悯",
+      "walk": [
+        {
+          "from": 27,
+          "at": [
+            1.7,
+            0.4
+          ]
+        },
+        {
+          "from": 28,
+          "at": [
+            1.9,
+            1.05
+          ]
+        }
+      ],
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-2",
+      "title": "雅各叫儿子们来",
+      "focus": [
+        "jacob"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "3-7",
+      "title": "流便、西缅与利未",
+      "focus": [
+        "reuben",
+        "simeon",
+        "levi"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "8-12",
+      "title": "犹大",
+      "focus": [
+        "judah"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "13-21",
+      "title": "西布伦至拿弗他利",
+      "focus": [
+        "other_sons"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "22-27",
+      "title": "约瑟与便雅悯",
+      "focus": [
+        "joseph",
+        "benjamin"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "28-33",
+      "title": "雅各嘱咐后事，气绝而死",
+      "focus": [
+        "jacob"
+      ]
+    }
+  ]
+}

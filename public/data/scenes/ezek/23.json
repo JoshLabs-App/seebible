@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "以同母姊妹阿荷拉（撒玛利亚）和阿荷利巴（耶路撒冷）喻两国自幼在埃及行淫，后又贪恋华美骑马的亚述与巴比伦人，终必被昔日所恋之情人围攻剥衣刀杀。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 23:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 23:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 23:1",
+   "verses": "1-49",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 23:1",
+   "verses": "1-49",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-49",
+   "title": "阿荷拉与阿荷利巴喻二城淫乱",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

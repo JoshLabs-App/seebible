@@ -1,0 +1,72 @@
+{
+ "book": "jer",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "神命耶利米做绳索与轭加在自己颈项上，借来见犹大王西底家的列国使臣转告以东、摩押、亚扪、推罗、西顿诸王及西底家与祭司众民，当服事巴比伦王免遭灭亡，莫信假先知之言。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "耶 27:3"
+ },
+ "time": {
+  "zh": "西底家年间",
+  "ref": "耶 27:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "颈戴绳索木轭向西底家与列国使臣传神谕",
+   "ref": "耶 27:2",
+   "verses": "1-22",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "zedekiah",
+   "asset": "person.zedekiah.king",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.1
+   ],
+   "action": "犹大王西底家听先知劝降巴比伦之言",
+   "ref": "耶 27:12",
+   "verses": "12-22",
+   "registered": true,
+   "label": "西底家"
+  },
+  {
+   "id": "envoys",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.4
+   ],
+   "action": "来耶路撒冷见西底家的列国使臣",
+   "ref": "耶 27:3",
+   "verses": "3-11",
+   "registered": true,
+   "label": "列国使臣"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-22",
+   "title": "颈戴木轭向西底家列国劝降",
+   "focus": [
+    "jeremiah",
+    "zedekiah",
+    "envoys"
+   ]
+  }
+ ]
+}

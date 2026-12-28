@@ -1,0 +1,169 @@
+{
+ "book": "1sam",
+ "chapter": 29,
+ "status": "reviewed",
+ "description": "非利士人聚集到亚弗，以色列人在耶斯列泉旁安营。非利士各首领率百千军旅前进，见大卫随亚吉在后便发怒，恐他在阵上倒戈复和，催促叫他回原安置之地。亚吉虽信大卫正直，仍顺众首领之意，嘱咐大卫和跟随的人次日早晨天亮回去；大卫起身回非利士地，非利士人上耶斯列去。",
+ "place": {
+  "id": "sam_aphek",
+  "zh": "亚弗",
+  "ref": "撒上 29:1"
+ },
+ "time": {
+  "zh": "次日早晨等到天亮回去",
+  "ref": "撒上 29:10",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "philistine_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    -3.0
+   ],
+   "action": "非利士人聚集安营的亚弗阵地",
+   "ref": "撒上 29:1",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "israel_spring_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    4.6,
+    -3.2
+   ],
+   "action": "以色列人在耶斯列泉旁安的营",
+   "ref": "撒上 29:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "philistine_army",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    -1.2
+   ],
+   "action": "在亚弗挨次前进后上耶斯列去的非利士大军",
+   "ref": "撒上 29:1",
+   "verses": "1-11",
+   "registered": true,
+   "label": "非利士军",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -5.4,
+      -2.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "philistine_lords",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.5
+   ],
+   "action": "各率百千前进的非利士首领，发怒质疑大卫不可同出战",
+   "ref": "撒上 29:2",
+   "verses": "2-7",
+   "registered": true,
+   "label": "非利士首"
+  },
+  {
+   "id": "achish",
+   "asset": "person.achish.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "维护大卫却顺众首领之意辞退大卫回营的亚吉王",
+   "ref": "撒上 29:2",
+   "verses": "2-10",
+   "registered": true,
+   "label": "亚吉"
+  },
+  {
+   "id": "david",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.2
+   ],
+   "action": "随亚吉在后队列阵，听从吩咐天亮起行回非利士地",
+   "ref": "撒上 29:2",
+   "verses": "2-11",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      4.2,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.7
+   ],
+   "action": "随大卫跟在亚吉后边，次日早晨一同回营的人",
+   "ref": "撒上 29:2",
+   "verses": "2-11",
+   "registered": true,
+   "label": "跟随的人",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      5.0,
+      1.8
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "亚弗集结 · 首领发怒质疑大卫",
+   "focus": [
+    "philistine_camp",
+    "israel_spring_camp",
+    "philistine_army",
+    "philistine_lords",
+    "achish",
+    "david",
+    "david_men"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-11",
+   "title": "亚吉辞退 · 天亮回往非利士地",
+   "focus": [
+    "achish",
+    "david",
+    "david_men",
+    "philistine_army",
+    "philistine_lords"
+   ]
+  }
+ ]
+}

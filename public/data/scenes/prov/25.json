@@ -1,0 +1,62 @@
+{
+  "book": "prov",
+  "chapter": 25,
+  "status": "reviewed",
+  "description": "犹大王希西家的人所誊录的所罗门箴言开篇：教导在王前勿妄自尊大、合宜之言如金苹果在银网子；嘱咐仇敌饥渴当给饮食犹如把炭火堆在其头，宁居房顶角上免争吵，不制伏心如无墙毁城。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 25:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 25:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "所罗门的箴言（希西家的人誊录）",
+      "ref": "箴 25:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.5,
+        0.6
+      ],
+      "action": "希西家的人所誊录的箴言书卷",
+      "ref": "箴 25:1",
+      "verses": "1-28",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-28",
+      "title": "希西家朝所录所罗门箴言",
+      "focus": [
+        "solomon",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "箴25:1为「希西家的人所誊录」，移除非在场人物希西家"
+    ]
+  }
+}

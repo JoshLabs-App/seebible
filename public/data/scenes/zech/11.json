@@ -1,0 +1,42 @@
+{
+ "book": "zech",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "神命撒迦利亚作牧养将宰群羊的象征行动：持「荣美」「联索」两杖后相继折断，取三十块钱工价在耶和华殿中丢给窑户，并预言无用牧人之祸。（不将开篇诗歌比喻的香柏树狮子画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "亚 11:13"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "亚 11:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "先知撒迦利亚奉命行折杖与弃三十块钱之象征行动",
+   "ref": "亚 11:4",
+   "verses": "1-17",
+   "registered": true,
+   "label": "撒迦利亚"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "折二杖在殿中丢三十块钱",
+   "focus": [
+    "zechariah"
+   ]
+  }
+ ]
+}

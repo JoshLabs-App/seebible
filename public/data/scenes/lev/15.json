@@ -1,0 +1,71 @@
+{
+ "book": "lev",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "耶和华对摩西、亚伦晓谕男女漏症与污秽洁净的条例，使以色列人与污秽隔绝，免得玷污住在他们中间的帐幕。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 15:14"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 15:14",
+   "verses": "1-33",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 15:1",
+   "verses": "1-33",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "同摩西领受洁净条例",
+   "ref": "利 15:1",
+   "verses": "1-33",
+   "label": "亚伦",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-33",
+   "title": "漏症与男女不洁条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron"
+   ]
+  }
+ ]
+}

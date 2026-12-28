@@ -1,0 +1,320 @@
+{
+ "book": "2sam",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "以色列众支派与长老到希伯仑与大卫立约并膏他作以色列王。大卫攻取耶布斯人的锡安保障命名为大卫城并周围筑墙；推罗王希兰运香柏木并派木匠石匠建宫殿。非利士人两次布散在利乏音谷，大卫两次求问耶和华，先在巴力毗拉心击破敌军，再绕行桑林对面听树梢脚步声大败敌军直到基色。",
+ "place": {
+  "id": "ke_tekoa",
+  "zh": "希伯仑 · 耶路撒冷大卫城 · 利乏音谷",
+  "ref": "撒下 5:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.4
+   ],
+   "action": "在希伯仑与以色列众长老立约，受膏作以色列王",
+   "ref": "撒下 5:3",
+   "verses": "1-5",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "israel_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.2
+   ],
+   "action": "以色列众支派与长老齐聚希伯仑拥戴立约",
+   "ref": "撒下 5:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "众长老"
+  },
+  {
+   "id": "oil_horn",
+   "asset": "prop.anointing_oil_horn",
+   "anchor": "center",
+   "at": [
+    0.1,
+    -0.1
+   ],
+   "action": "膏立大卫作以色列王的角油",
+   "ref": "撒下 5:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "city_of_david",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.0
+   ],
+   "action": "锡安保障即大卫城，大卫从米罗以里周围筑墙",
+   "ref": "撒下 5:7",
+   "verses": "6-16",
+   "registered": true
+  },
+  {
+   "id": "jerusalem_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "大卫从米罗以里周围修筑的城墙",
+   "ref": "撒下 5:9",
+   "verses": "9-16",
+   "registered": true
+  },
+  {
+   "id": "palace_david",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -1.5
+   ],
+   "action": "推罗王希兰派匠人用香柏木为大卫建造的宫殿",
+   "ref": "撒下 5:11",
+   "verses": "11-16",
+   "registered": true
+  },
+  {
+   "id": "cedar",
+   "asset": "flora.cedar",
+   "anchor": "center",
+   "at": [
+    3.6,
+    -0.6
+   ],
+   "action": "推罗王希兰运到大卫那里的香柏木",
+   "ref": "撒下 5:11",
+   "verses": "11",
+   "registered": true
+  },
+  {
+   "id": "david_zion",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.3
+   ],
+   "action": "率众攻取锡安保障住在城中，宫殿建成后益发强盛",
+   "ref": "撒下 5:7",
+   "verses": "6-16",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      0.5,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.5
+   ],
+   "action": "随大卫上水沟攻打耶布斯人的勇士",
+   "ref": "撒下 5:8",
+   "verses": "6-9",
+   "registered": true,
+   "label": "大卫军兵"
+  },
+  {
+   "id": "hiram",
+   "asset": "person.hiram.king",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.6
+   ],
+   "action": "推罗王希兰遣使运香柏木并差派匠人为大卫建宫",
+   "ref": "撒下 5:11",
+   "verses": "11",
+   "registered": true,
+   "label": "希兰"
+  },
+  {
+   "id": "tyre_craftsmen",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.7
+   ],
+   "action": "推罗王希兰差遣的使者与木匠石匠",
+   "ref": "撒下 5:11",
+   "verses": "11",
+   "registered": true,
+   "label": "推罗匠人"
+  },
+  {
+   "id": "david_battle",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.0
+   ],
+   "action": "两次求问耶和华，先击破巴力毗拉心，再绕桑林对面追击直到基色",
+   "ref": "撒下 5:19",
+   "verses": "17-25",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_zion",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.0,
+      -0.2
+     ]
+    },
+    {
+     "from": 25,
+     "at": [
+      1.6,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.7
+   ],
+   "action": "随大卫在利乏音谷两度迎击并追杀非利士人的军兵",
+   "ref": "撒下 5:21",
+   "verses": "17-25",
+   "registered": true,
+   "label": "以色列军",
+   "enterFrom": "israel_warriors",
+   "walk": [
+    {
+     "from": 25,
+     "at": [
+      0.8,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "philistines",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "两次布散在利乏音谷的非利士军队，败逃至基色",
+   "ref": "撒下 5:18",
+   "verses": "17-25",
+   "registered": true,
+   "label": "非利士军",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      3.4,
+      0.5
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      2.1,
+      0.2
+     ]
+    },
+    {
+     "from": 25,
+     "at": [
+      4.2,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mulberry_grove",
+   "asset": "flora.sycamore_fig_zacchaeus",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -1.2
+   ],
+   "action": "桑林对面树丛，听见树梢脚步声即急速出击",
+   "ref": "撒下 5:23",
+   "verses": "23-25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "以色列众支派 · 在希伯仑膏大卫",
+   "focus": [
+    "david",
+    "israel_elders",
+    "oil_horn"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-16",
+   "title": "攻取锡安保障 · 建大卫城与宫殿",
+   "focus": [
+    "city_of_david",
+    "jerusalem_wall",
+    "palace_david",
+    "cedar",
+    "david_zion",
+    "israel_warriors",
+    "hiram",
+    "tyre_craftsmen"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-25",
+   "title": "利乏音谷 · 两败非利士人至基色",
+   "focus": [
+    "david_battle",
+    "israel_army",
+    "philistines",
+    "mulberry_grove"
+   ]
+  }
+ ]
+}

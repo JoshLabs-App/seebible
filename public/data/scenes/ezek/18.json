@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "驳斥以色列人所传父亲吃酸葡萄儿子牙酸倒的俗语，阐明唯有犯罪的灵魂必死，儿子不担当父亲罪孽，义人恶人三代各自承担己行，劝民造新心新灵回头而存活。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 18:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 18:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 18:1",
+   "verses": "1-32",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 18:1",
+   "verses": "1-32",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-32",
+   "title": "废酸葡萄俗语按己行决定生死",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

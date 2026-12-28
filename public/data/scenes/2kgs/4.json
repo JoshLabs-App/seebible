@@ -1,0 +1,593 @@
+{
+  "book": "2kgs",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "先知门徒的遗孀因债主要取两个儿子作奴仆求以利沙，家中只有一瓶油；以利沙吩咐向邻舍借空器皿，关门倒油，器皿都满了，油就止住，叫她卖油还债。以利沙经过书念，大户妇人强留他吃饭，又在墙上为他盖小楼，安放床榻、桌子、灯台；以利沙应许她明年抱子，果然生了儿子。孩子长大后到收割的人那里头痛，晌午死在母亲膝上，母亲将他放在神人的床上，骑驴往迦密山见以利沙；以利沙差基哈西先去将杖放在孩子脸上没有动静，自己来到关门祷告，伏在孩子身上，孩子打了七个喷嚏睁开眼睛，母亲俯伏后抱起儿子。以利沙又来到吉甲，饥荒中先知门徒煮汤，因锅中有毒不能吃，他撒面在锅中就没有毒；又有人从巴力沙利沙送来二十个大麦饼，吩咐摆给众人吃，吃了还剩下。",
+  "place": {
+    "id": "ke_jezreel",
+    "zh": "书念 · 迦密山 · 吉甲",
+    "ref": "王下 4:8"
+  },
+  "time": {
+    "zh": "以利沙事迹数则（经文未记具体日期）",
+    "ref": "王下 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "elisha1",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.2
+      ],
+      "action": "哀求者向他求助，吩咐她借空器皿倒油",
+      "ref": "王下 4:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "widow",
+      "asset": "person.abram_wife",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.1
+      ],
+      "action": "先知门徒的遗孀，家中只有一瓶油",
+      "ref": "王下 4:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "寡妇"
+    },
+    {
+      "id": "sons",
+      "asset": "person.child.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.3
+      ],
+      "action": "债主要取作奴仆的两个儿子",
+      "ref": "王下 4:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "二子",
+      "count": 2,
+      "spread": 0.6
+    },
+    {
+      "id": "house1",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.4
+      ],
+      "action": "回到家里关上门，在里面倒油",
+      "ref": "王下 4:4",
+      "verses": "4-6",
+      "registered": true
+    },
+    {
+      "id": "jars",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        0.1,
+        -0.8
+      ],
+      "action": "向邻舍借来的空器皿，油倒满了",
+      "ref": "王下 4:4",
+      "verses": "3-6",
+      "registered": true,
+      "count": 6,
+      "spread": 0.9
+    },
+    {
+      "id": "shu_house",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "大户妇人在墙上盖的小楼",
+      "ref": "王下 4:10",
+      "verses": "8-17",
+      "registered": true
+    },
+    {
+      "id": "bed",
+      "asset": "prop.bed_mat_paralytic",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -0.6
+      ],
+      "action": "小楼里安放的床榻，以利沙进楼躺卧",
+      "ref": "王下 4:10",
+      "verses": "10-11",
+      "registered": true
+    },
+    {
+      "id": "table",
+      "asset": "prop.dining_table",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.7
+      ],
+      "action": "小楼里安放的桌子",
+      "ref": "王下 4:10",
+      "verses": "10-11",
+      "registered": true
+    },
+    {
+      "id": "lamp",
+      "asset": "prop.oil_lamp",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -0.6
+      ],
+      "action": "小楼里安放的灯台",
+      "ref": "王下 4:10",
+      "verses": "10-11",
+      "registered": true
+    },
+    {
+      "id": "shun1",
+      "asset": "person.shunammite_woman.prime",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "强留以利沙吃饭，站在门口听应许",
+      "ref": "王下 4:8",
+      "verses": "8-17",
+      "registered": true,
+      "label": "书念妇"
+    },
+    {
+      "id": "elisha2",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.0
+      ],
+      "action": "每经过书念就进去吃饭，应许她明年抱子",
+      "ref": "王下 4:8",
+      "verses": "8-17",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "gehazi1",
+      "asset": "person.gehazi.prime",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "以利沙的仆人，被吩咐叫妇人来",
+      "ref": "王下 4:12",
+      "verses": "12-16",
+      "registered": true,
+      "label": "基哈西"
+    },
+    {
+      "id": "shun2",
+      "asset": "person.shunammite_woman.prime",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.0
+      ],
+      "action": "孩子坐在母亲膝上晌午死了，她吩咐备驴",
+      "ref": "王下 4:20",
+      "verses": "18-24",
+      "registered": true,
+      "label": "书念妇"
+    },
+    {
+      "id": "boy",
+      "asset": "person.child.placeholder",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.1
+      ],
+      "action": "渐渐长大的孩子，头痛后死在母亲膝上",
+      "ref": "王下 4:20",
+      "verses": "18-21",
+      "registered": true,
+      "label": "孩子"
+    },
+    {
+      "id": "father",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.4
+      ],
+      "action": "孩子的父亲，吩咐仆人抱孩子给母亲",
+      "ref": "王下 4:18",
+      "verses": "18-23",
+      "registered": true,
+      "label": "丈夫"
+    },
+    {
+      "id": "reapers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.5
+      ],
+      "action": "收割的人",
+      "ref": "王下 4:18",
+      "verses": "18",
+      "registered": true,
+      "label": "收割人",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "donkey",
+      "asset": "fauna.donkey",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.4
+      ],
+      "action": "备上驴，妇人往迦密山去见神人",
+      "ref": "王下 4:24",
+      "verses": "22-24",
+      "registered": true
+    },
+    {
+      "id": "carmel",
+      "asset": "building.mount_carmel_summit",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.5
+      ],
+      "action": "妇人往迦密山去见神人",
+      "ref": "王下 4:25",
+      "verses": "25-31",
+      "registered": true
+    },
+    {
+      "id": "elisha3",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.2
+      ],
+      "action": "在迦密山远远看见妇人来了",
+      "ref": "王下 4:25",
+      "verses": "25-31",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "gehazi2",
+      "asset": "person.gehazi.prime",
+      "anchor": "center",
+      "at": [
+        0.5,
+        0.1
+      ],
+      "action": "奉命迎接妇人，又拿杖前去",
+      "ref": "王下 4:25",
+      "verses": "25-31",
+      "registered": true,
+      "label": "基哈西"
+    },
+    {
+      "id": "shun3",
+      "asset": "person.shunammite_woman.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "上山抱住神人的脚，起誓不离开",
+      "ref": "王下 4:27",
+      "verses": "25-31",
+      "registered": true,
+      "label": "书念妇"
+    },
+    {
+      "id": "house2",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "以利沙进了屋子，将门关上",
+      "ref": "王下 4:32",
+      "verses": "32-37",
+      "registered": true
+    },
+    {
+      "id": "bed2",
+      "asset": "prop.bed_mat_paralytic",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        -0.6
+      ],
+      "action": "孩子被放在以利沙的床上",
+      "ref": "王下 4:32",
+      "verses": "32-35",
+      "registered": true
+    },
+    {
+      "id": "boy2",
+      "asset": "person.child.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        -0.4
+      ],
+      "action": "死了的孩子被放在床上，后来打喷嚏睁开眼睛",
+      "ref": "王下 4:32",
+      "verses": "32-37",
+      "registered": true,
+      "label": "孩子"
+    },
+    {
+      "id": "elisha4",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.0
+      ],
+      "action": "关上门祷告，伏在孩子身上",
+      "ref": "王下 4:33",
+      "verses": "32-37",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "shun4",
+      "asset": "person.shunammite_woman.prime",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.2
+      ],
+      "action": "被叫来，俯伏在以利沙脚前，抱起儿子",
+      "ref": "王下 4:36",
+      "verses": "36-37",
+      "registered": true,
+      "label": "书念妇"
+    },
+    {
+      "id": "gehazi3",
+      "asset": "person.gehazi.prime",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "奉命叫书念妇人来",
+      "ref": "王下 4:36",
+      "verses": "36",
+      "registered": true,
+      "label": "基哈西"
+    },
+    {
+      "id": "elisha5",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.2
+      ],
+      "action": "来到吉甲，吩咐将大锅放在火上熬汤，撒面在锅中",
+      "ref": "王下 4:38",
+      "verses": "38-41",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "fire",
+      "asset": "prop.charcoal_fire",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -0.3
+      ],
+      "action": "大锅放在火上熬汤",
+      "ref": "王下 4:38",
+      "verses": "38-41",
+      "registered": true
+    },
+    {
+      "id": "pot",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -0.5
+      ],
+      "action": "熬汤的大锅（以陶罐示意）",
+      "ref": "王下 4:38",
+      "verses": "38-41",
+      "registered": true
+    },
+    {
+      "id": "sons_gilgal",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.2
+      ],
+      "action": "坐在以利沙面前的先知门徒",
+      "ref": "王下 4:38",
+      "verses": "38-41",
+      "registered": true,
+      "label": "门徒",
+      "count": 5,
+      "spread": 0.7
+    },
+    {
+      "id": "elisha6",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.2
+      ],
+      "action": "吩咐把饼给众人吃",
+      "ref": "王下 4:42",
+      "verses": "42-44",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "bringer",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "从巴力沙利沙带来大麦饼送给神人的人",
+      "ref": "王下 4:42",
+      "verses": "42-44",
+      "registered": true,
+      "label": "送饼人"
+    },
+    {
+      "id": "loaves",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.0
+      ],
+      "action": "初熟大麦作的饼二十个",
+      "ref": "王下 4:42",
+      "verses": "42-44",
+      "registered": true,
+      "count": 20,
+      "spread": 0.8
+    },
+    {
+      "id": "disciples",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.4
+      ],
+      "action": "摆在面前吃饭的众人（小群示意）",
+      "ref": "王下 4:43",
+      "verses": "43-44",
+      "registered": true,
+      "label": "门徒",
+      "count": 15,
+      "spread": 0.8
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "寡妇的油倒满器皿",
+      "focus": [
+        "elisha1",
+        "widow",
+        "sons",
+        "house1",
+        "jars"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-17",
+      "title": "书念妇人款待以利沙得子",
+      "focus": [
+        "shu_house",
+        "bed",
+        "table",
+        "lamp",
+        "shun1",
+        "elisha2",
+        "gehazi1"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "18-24",
+      "title": "孩子在母亲膝上死去",
+      "focus": [
+        "shun2",
+        "boy",
+        "father",
+        "reapers",
+        "donkey"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "25-31",
+      "title": "妇人往迦密山见以利沙",
+      "focus": [
+        "carmel",
+        "elisha3",
+        "gehazi2",
+        "shun3"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "32-37",
+      "title": "以利沙使孩子复活",
+      "focus": [
+        "house2",
+        "bed2",
+        "boy2",
+        "elisha4",
+        "shun4",
+        "gehazi3"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "38-41",
+      "title": "以利沙治好锅中的汤",
+      "focus": [
+        "elisha5",
+        "fire",
+        "pot",
+        "sons_gilgal"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "42-44",
+      "title": "二十个大麦饼给一百人吃",
+      "focus": [
+        "elisha6",
+        "bringer",
+        "loaves",
+        "disciples"
+      ]
+    }
+  ]
+}

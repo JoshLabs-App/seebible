@@ -1,0 +1,189 @@
+{
+ "book": "2sam",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "大卫不顾约押劝阻，差派约押和众军长从但到别是巴走遍全境数点百姓，历九月二十日回耶路撒冷呈报人数。大卫心中自责祷告认罪；先见迦得传神谕令三灾择一，大卫愿落神手，民间死七万人后耶和华在亚劳拿禾场止住瘟疫。迦得嘱大卫上亚劳拿禾场筑坛，亚劳拿俯伏迎王愿奉牛与打粮器具，大卫执意用五十舍客勒银子买下禾场与牛，筑坛献祭使瘟疫止住。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 亚劳拿禾场",
+  "ref": "撒下 24:18"
+ },
+ "time": {
+  "zh": "早晨",
+  "ref": "撒下 24:11",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "david",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.3
+   ],
+   "action": "差约押数点百姓，后心中自责祷告并在迦得指引下上亚劳拿禾场买地筑坛献祭",
+   "ref": "撒下 24:19",
+   "verses": "1-25",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      0.6,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    0.2
+   ],
+   "action": "劝阻未果后走遍以色列全地数点百姓，历九月二十日回耶路撒冷呈报",
+   "ref": "撒下 24:4",
+   "verses": "2-9",
+   "registered": true,
+   "label": "约押",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -2.8,
+      0.6
+     ]
+    },
+    {
+     "from": 8,
+     "at": [
+      -0.9,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gad",
+   "asset": "person.gad.seer",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.8
+   ],
+   "action": "奉神谕令大卫三灾择一，当日又嘱大卫上亚劳拿禾场筑坛",
+   "ref": "撒下 24:18",
+   "verses": "11-19",
+   "registered": true,
+   "label": "先知迦得"
+  },
+  {
+   "id": "araunah",
+   "asset": "person.araunah",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.5
+   ],
+   "action": "见王前来迎出俯伏下拜，愿奉上禾场、牛与打粮器具",
+   "ref": "撒下 24:20",
+   "verses": "18-24",
+   "registered": true,
+   "label": "亚劳拿",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1.4,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oxen_yoke",
+   "asset": "fauna.plow_oxen_pair",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    2.8,
+    0.3
+   ],
+   "action": "亚劳拿禾场上可作燔祭的牛与套牛的轭（含打粮器具）",
+   "ref": "撒下 24:22",
+   "verses": "22-24",
+   "registered": true
+  },
+  {
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -1.5
+   ],
+   "action": "大卫按价买下禾场与牛后为耶和华所筑的坛",
+   "ref": "撒下 24:25",
+   "verses": "25",
+   "registered": true
+  },
+  {
+   "id": "threshing_floor",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    1.0,
+    -0.9
+   ],
+   "action": "耶布斯人亚劳拿的禾场",
+   "ref": "撒下 24:16",
+   "verses": "16-25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "大卫命约押走遍以色列数点人数",
+   "focus": [
+    "david",
+    "joab"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-9",
+   "title": "约押走遍以色列数点人数呈报",
+   "focus": [
+    "joab"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "10-17",
+   "title": "大卫选三日瘟疫亚劳拿禾场止灾",
+   "focus": [
+    "david",
+    "gad",
+    "threshing_floor"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "18-25",
+   "title": "按价买亚劳拿禾场与牛筑坛献祭",
+   "focus": [
+    "david",
+    "gad",
+    "araunah",
+    "oxen_yoke",
+    "altar"
+   ]
+  }
+ ]
+}

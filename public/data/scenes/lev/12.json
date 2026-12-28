@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "耶和华在西奈山会幕对摩西晓谕妇人产后洁净的日子与满期后到会幕门口献燔祭、赎罪祭的条例。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 12:6"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 12:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 12:6",
+   "verses": "1-8",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 12:1",
+   "verses": "1-8",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "会幕门口献洁净祭的坛",
+   "ref": "利 12:6",
+   "verses": "1-8",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "妇人产后洁净条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "altar_burnt"
+   ]
+  }
+ ]
+}

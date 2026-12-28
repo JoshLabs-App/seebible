@@ -1,0 +1,320 @@
+{
+  "book": "2kgs",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "耶户第七年约阿施登基，在耶路撒冷作王四十年，在祭司耶何耶大教训他的时候行正；邱坛还没有废去。约阿施吩咐祭司收银子修理殿的破坏之处，到他二十三年祭司仍未修理，王召耶何耶大与众祭司，吩咐不要再收银子；耶何耶大取一个柜子，在盖上钻窟窿，放在坛旁、进殿右边，守门的祭司将银子投在柜里；银子多了，书记和大祭司来数算包起，交给督工的转给木匠、工人、瓦匠、石匠，买木料和凿成的石头修殿，不与办事诚实的人算账。亚兰王哈薛攻取迦特后定意上来攻耶路撒冷，约阿施将列祖和自己分别为圣的物与府库的金子都送给哈薛，哈薛就不上来。约阿施的臣仆起来背叛，在米罗宫那里将他杀了，杀他的是约撒甲和约萨拔，葬在大卫城，儿子亚玛谢接续作王。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷 · 耶和华的殿",
+    "ref": "王下 12:1"
+  },
+  "time": {
+    "zh": "耶户第七年起，约阿施作王四十年",
+    "ref": "王下 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.7
+      ],
+      "action": "耶和华的殿，需要修理破坏之处",
+      "ref": "王下 12:4",
+      "verses": "2-16",
+      "registered": true
+    },
+    {
+      "id": "joash1",
+      "asset": "person.joash_judah.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.2
+      ],
+      "action": "在耶路撒冷作王四十年，吩咐祭司收银修殿",
+      "ref": "王下 12:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "约阿施"
+    },
+    {
+      "id": "jehoiada1",
+      "asset": "person.jehoiada.priest",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.2
+      ],
+      "action": "教训约阿施的祭司，后来取柜子放在坛旁",
+      "ref": "王下 12:2",
+      "verses": "2-10",
+      "registered": true,
+      "label": "耶何耶大"
+    },
+    {
+      "id": "priests",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.4
+      ],
+      "action": "约阿施吩咐收银修殿的众祭司",
+      "ref": "王下 12:5",
+      "verses": "4-8",
+      "registered": true,
+      "label": "祭司",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "altar",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.8
+      ],
+      "action": "柜子放在坛旁，在进耶和华殿的右边",
+      "ref": "王下 12:9",
+      "verses": "9",
+      "registered": true
+    },
+    {
+      "id": "silver",
+      "asset": "prop.thirty_silver_coins",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.3
+      ],
+      "action": "投在柜子里的银子（经文所写的柜子无对应资产，以银子示意）",
+      "ref": "王下 12:9",
+      "verses": "9-10",
+      "registered": true
+    },
+    {
+      "id": "gatekeeper",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.4
+      ],
+      "action": "守门的祭司，将银子投在柜里",
+      "ref": "王下 12:9",
+      "verses": "9",
+      "registered": true,
+      "label": "守门人"
+    },
+    {
+      "id": "scribe",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "王的书记，同大祭司上来数算银子",
+      "ref": "王下 12:10",
+      "verses": "10",
+      "registered": true,
+      "label": "书记"
+    },
+    {
+      "id": "overseers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.5
+      ],
+      "action": "督工的人，接银子转交作工的人",
+      "ref": "王下 12:11",
+      "verses": "11-15",
+      "registered": true,
+      "label": "督工",
+      "count": 2,
+      "spread": 0.5
+    },
+    {
+      "id": "workers",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        2.1,
+        0.2
+      ],
+      "action": "修理殿的木匠、工人、瓦匠、石匠（小群示意）",
+      "ref": "王下 12:11",
+      "verses": "11-12",
+      "registered": true,
+      "label": "工匠",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.5
+      ],
+      "action": "买来凿成的石头",
+      "ref": "王下 12:12",
+      "verses": "12",
+      "registered": true
+    },
+    {
+      "id": "joash2",
+      "asset": "person.joash_judah.king",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        0.2
+      ],
+      "action": "将分别为圣的物和金子送给哈薛",
+      "ref": "王下 12:18",
+      "verses": "17-18",
+      "registered": true,
+      "label": "约阿施"
+    },
+    {
+      "id": "treasure",
+      "asset": "prop.thirty_silver_coins",
+      "anchor": "center",
+      "at": [
+        0.5,
+        0.3
+      ],
+      "action": "府库里所有的金子和分别为圣的物（示意）",
+      "ref": "王下 12:18",
+      "verses": "18",
+      "registered": true
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.5
+      ],
+      "action": "下悉拉的米罗宫，约阿施在这里被杀",
+      "ref": "王下 12:20",
+      "verses": "20",
+      "registered": true
+    },
+    {
+      "id": "joash3",
+      "asset": "person.joash_judah.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.4
+      ],
+      "action": "被臣仆背叛杀害",
+      "ref": "王下 12:20",
+      "verses": "20-21",
+      "registered": true,
+      "label": "约阿施"
+    },
+    {
+      "id": "jozacar",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.2
+      ],
+      "action": "示米押的儿子，杀约阿施的臣仆",
+      "ref": "王下 12:21",
+      "verses": "20-21",
+      "registered": true,
+      "label": "约撒甲"
+    },
+    {
+      "id": "jozabad",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "朔默的儿子，杀约阿施的臣仆",
+      "ref": "王下 12:21",
+      "verses": "20-21",
+      "registered": true,
+      "label": "约萨拔"
+    },
+    {
+      "id": "tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -1.2
+      ],
+      "action": "葬在大卫城列祖的坟地里",
+      "ref": "王下 12:21",
+      "verses": "21",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "约阿施登基行正",
+      "focus": [
+        "temple",
+        "joash1",
+        "jehoiada1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "4-16",
+      "title": "约阿施吩咐修殿并设柜收银",
+      "focus": [
+        "temple",
+        "joash1",
+        "jehoiada1",
+        "priests",
+        "altar",
+        "silver",
+        "gatekeeper",
+        "scribe",
+        "overseers",
+        "workers",
+        "stones"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "17-18",
+      "title": "哈薛攻迦特约阿施送圣物",
+      "focus": [
+        "joash2",
+        "treasure"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "19-21",
+      "title": "约阿施被臣仆杀害",
+      "focus": [
+        "palace",
+        "joash3",
+        "jozacar",
+        "jozabad",
+        "tomb"
+      ]
+    }
+  ]
+}

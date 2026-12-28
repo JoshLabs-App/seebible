@@ -1,0 +1,160 @@
+{
+ "book": "1chr",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "推罗王希兰将香柏木运到大卫那里，差石匠、木匠为他建造宫殿；大卫在耶路撒冷立后妃，生儿女。非利士人听见大卫作王，上来布散在利乏音谷，大卫求问神，在巴力毗拉心杀败他们，火焚他们撇下的神像；非利士人再来，大卫遵神吩咐转到他们后头攻打，名传扬到列国。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷与利乏音谷",
+  "ref": "代上 14:1"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 14:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "envoys",
+   "asset": "person.huram_tyre",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.4
+   ],
+   "action": "奉推罗王希兰差遣、运香柏木并来为大卫造宫殿的石匠、木匠",
+   "ref": "代上 14:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "推罗人"
+  },
+  {
+   "id": "david_a",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.4
+   ],
+   "action": "知道耶和华坚立他作以色列王的大卫",
+   "ref": "代上 14:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "cedar_a",
+   "asset": "flora.cedar",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.5
+   ],
+   "action": "推罗王希兰运到大卫那里的香柏木",
+   "ref": "代上 14:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "palace_a",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    1.9,
+    -0.9
+   ],
+   "action": "推罗人为大卫建造的宫殿",
+   "ref": "代上 14:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "david_b",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "出去迎敌、大卫求问神后攻打非利士人的大卫",
+   "ref": "代上 14:8",
+   "verses": "8-17",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      1.2,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "philistines_b1",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.0
+   ],
+   "action": "布散在利乏音谷、来到巴力毗拉心的非利士人",
+   "ref": "代上 14:9",
+   "verses": "8-13",
+   "registered": true,
+   "label": "非利士人"
+  },
+  {
+   "id": "idol_fire",
+   "asset": "prop.torch_fire",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.9
+   ],
+   "action": "焚烧非利士人撇下的神像所用的火",
+   "ref": "代上 14:12",
+   "verses": "12",
+   "registered": true
+  },
+  {
+   "id": "philistines_b2",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.4
+   ],
+   "action": "再次布散在利乏音谷的非利士人",
+   "ref": "代上 14:13",
+   "verses": "13-16",
+   "registered": true,
+   "label": "非利士人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "希兰送香柏木",
+   "focus": [
+    "envoys",
+    "david_a",
+    "cedar_a",
+    "palace_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-17",
+   "title": "利乏音谷战败非利士人",
+   "focus": [
+    "david_b",
+    "philistines_b1",
+    "idol_fire",
+    "philistines_b2"
+   ]
+  }
+ ]
+}

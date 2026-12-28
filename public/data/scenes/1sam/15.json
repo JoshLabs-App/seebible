@@ -1,0 +1,234 @@
+{
+ "book": "1sam",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "撒母耳奉命差扫罗灭尽亚玛力人一切所有。扫罗在提拉因点兵二十一万击破敌军，却怜惜亚甲王并爱惜上好牛羊未灭。撒母耳终夜哀求后清早到吉甲，听闻牛羊叫声便责问扫罗，宣告「听命胜于献祭」，神已厌弃他作王；扫罗扯断撒母耳外袍衣襟，撒母耳遂在吉甲杀亚甲，回拉玛后至死不再见扫罗。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "亚玛力战地 · 吉甲 · 拉玛",
+  "ref": "撒上 15:12"
+ },
+ "time": {
+  "zh": "撒母耳终夜哀求至清早见扫罗",
+  "ref": "撒上 15:12",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "samuel_send",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -0.4
+   ],
+   "action": "传耶和华命令差扫罗去灭尽亚玛力人一切所有",
+   "ref": "撒上 15:1",
+   "verses": "1-3",
+   "registered": true,
+   "label": "撒母耳"
+  },
+  {
+   "id": "saul_war",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.2
+   ],
+   "action": "在提拉因点兵伏击亚玛力京城，却生擒亚甲并爱惜上好牛羊",
+   "ref": "撒上 15:4",
+   "verses": "1-9",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -1.4,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2,
+    0.5
+   ],
+   "action": "随扫罗出征从哈腓拉击打至书珥的以色列兵与犹大人",
+   "ref": "撒上 15:4",
+   "verses": "4-9",
+   "registered": true,
+   "label": "以色列军"
+  },
+  {
+   "id": "amalek_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -1,
+    -1.6
+   ],
+   "action": "扫罗在谷中设下埋伏攻打的亚玛力京城",
+   "ref": "撒上 15:5",
+   "verses": "5-8",
+   "registered": true
+  },
+  {
+   "id": "agag",
+   "asset": "person.agag.king",
+   "anchor": "center",
+   "at": [
+    -1,
+    0.1
+   ],
+   "action": "被扫罗生擒带来吉甲，终在耶和华面前被撒母耳杀死的亚玛力王",
+   "ref": "撒上 15:8",
+   "verses": "8-33",
+   "registered": true,
+   "label": "亚甲",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      1.6,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spared_cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "count": 4,
+   "spread": 0.6,
+   "at": [
+    0.2,
+    0.9
+   ],
+   "action": "扫罗和百姓所爱惜未灭的上好牛群与牛犊",
+   "ref": "撒上 15:9",
+   "verses": "9-21",
+   "registered": true
+  },
+  {
+   "id": "spared_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "count": 6,
+   "spread": 0.6,
+   "at": [
+    1.2,
+    1.1
+   ],
+   "action": "在吉甲发出叫声被撒母耳听见的上好羊群与羊羔",
+   "ref": "撒上 15:9",
+   "verses": "9-21",
+   "registered": true
+  },
+  {
+   "id": "gilgal_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -1.6
+   ],
+   "action": "扫罗转身下来与撒母耳相会的吉甲营地",
+   "ref": "撒上 15:12",
+   "verses": "12-33",
+   "registered": true
+  },
+  {
+   "id": "samuel_gilgal",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.3
+   ],
+   "action": "斥责违命宣告听命胜于献祭，杀死亚甲后回拉玛至死不见扫罗",
+   "ref": "撒上 15:13",
+   "verses": "10-35",
+   "registered": true,
+   "label": "撒母耳",
+   "enterFrom": "samuel_send",
+   "walk": [
+    {
+     "from": 34,
+     "at": [
+      2.8,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saul_gilgal",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    1,
+    -0.2
+   ],
+   "action": "扯断撒母耳外袍衣襟哀求敬拜，后上基比亚回自己家",
+   "ref": "撒上 15:13",
+   "verses": "12-35",
+   "registered": true,
+   "label": "扫罗",
+   "enterFrom": "saul_war",
+   "walk": [
+    {
+     "from": 34,
+     "at": [
+      3.2,
+      0.4
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "伐亚玛力 · 违命留亚甲与美物",
+   "focus": [
+    "samuel_send",
+    "saul_war",
+    "israel_army",
+    "amalek_city",
+    "agag",
+    "spared_cattle",
+    "spared_sheep"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-33",
+   "title": "吉甲斥责 · 听命胜祭与杀亚甲",
+   "focus": [
+    "gilgal_camp",
+    "samuel_gilgal",
+    "saul_gilgal",
+    "agag",
+    "spared_cattle",
+    "spared_sheep"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "34-35",
+   "title": "回拉玛与基比亚 · 至死不再见",
+   "focus": [
+    "samuel_gilgal",
+    "saul_gilgal"
+   ]
+  }
+ ]
+}

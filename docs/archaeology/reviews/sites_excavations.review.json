@@ -1,0 +1,14 @@
+{
+  "cityId": "sites_excavations",
+  "decisionRef": "D-558",
+  "reviewDate": "2026-12-27",
+  "reviewerRole": "收集工人自审（逐件核对，不是独立审稿人；待独立复审，见 HANDOFF）",
+  "verdict": "PASS",
+  "bundleSha256": "885df55398dcdd4ad57d4aad3da4244e9c84aa2d2be8e73bdd2aac8aae07d48f",
+  "perFileSha256": {
+    "src/data/archaeology/sites_excavations.dossier.json": "560d6aab46bf0488fa96dc84fdd05b4f78191b06320d33fde5f14260e49618ff",
+    "docs/sources-frozen/sites_excavations/manifest.json": "3d01d07370868140eb61b673490ec2b0b035609315a36edbf06210aad3ea6a19"
+  },
+  "summary": "2026-12-27 别是巴四角坛 dimensions 补硬尺寸（约1.6m见方、高约1.6m，馆藏说明核对）供3D生成核对，自审重签；其余卡未动",
+  "checklist": []
+}

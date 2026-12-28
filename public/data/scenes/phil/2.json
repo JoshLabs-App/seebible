@@ -1,0 +1,95 @@
+{
+  "book": "phil",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "劝勉意念爱心相同、凡事不可结党或贪图虚浮荣耀；颂述基督本有神形像却反倒虚己取奴仆样式顺服至死于十架，神将他升为至高；勉励无怨言在世如明光照耀。指望快打发同心同劳如儿子的提摩太往腓立比探望；因腓立比所差供需的以巴弗提患病几乎至死而蒙神怜恤，遂急速打发他回去叫教会欢喜并尊重这样不顾性命作主工的人。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中（致腓立比教会）",
+    "ref": "腓 2:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "腓 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "腓 2:1",
+      "verses": "1-30",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "保罗写信劝勉腓立比教会以基督耶稣的心为心",
+      "ref": "腓 2:1",
+      "verses": "1-30",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.5
+      ],
+      "action": "保罗指望快打发提摩太前往腓立比",
+      "ref": "腓 2:19",
+      "verses": "19-24",
+      "registered": true,
+      "label": "提摩太"
+    },
+    {
+      "id": "epaphroditus",
+      "asset": "person.epaphroditus.companion",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "保罗打发病愈的同工以巴弗提带信回腓立比",
+      "ref": "腓 2:25",
+      "verses": "25-30",
+      "registered": true,
+      "label": "以巴弗提"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "以基督心为心：虚己顺服",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "19-30",
+      "title": "欲派提摩太先送以巴弗提",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "timothy",
+        "epaphroditus"
+      ]
+    }
+  ]
+}

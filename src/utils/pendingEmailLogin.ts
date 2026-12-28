@@ -1,5 +1,5 @@
 /**
- * 等待邮件确认的登录：由页面级守护者轮询，不依赖登录抽屉是否还开着（D-525）。
+ * 等待邮件确认的登录：由页面级守望者轮询，不依赖登录抽屉是否还开着（D-525）。
  * 等待逻辑是全系列共用的 shared/email-login（正本在寻到仓），这里只接看到的会话与界面事件。
  */
 
@@ -19,7 +19,7 @@ export function savePendingEmailLogin(p: Omit<PendingEmailLogin, 'expiresAt'>): 
   window.dispatchEvent(new Event(PENDING_EVENT));
 }
 
-/** 开始守护；返回停止函数 */
+/** 开始守望；返回停止函数 */
 export function watchPendingEmailLogin(
   onSession: (session: AskBibleAccountSession) => void,
   poll: (pendingId: string) => Promise<EmailLinkPollResult> = pollAskBibleEmailLink,

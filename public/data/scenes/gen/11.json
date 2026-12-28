@@ -1,0 +1,238 @@
+{
+  "book": "gen",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "天下人口音言语一样，往东迁移在示拿地遇见平原，彼此商量作砖建城造塔，耶和华变乱口音使众人分散，那城名叫巴别。随后记闪的后代直到他拉；他拉带着亚伯兰、罗得和撒莱出迦勒底的吾珥，往迦南地去，走到哈兰就住下。",
+  "place": {
+    "id": "gen_babel",
+    "zh": "示拿地 · 巴别",
+    "ref": "创 11:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "4-9",
+      "id": "tower",
+      "asset": "building.babel_city",
+      "at": [
+        0.6,
+        -1.5
+      ],
+      "action": "众人要建造的城和塔，塔顶通天；耶和华变乱口音后他们停工不造那城了",
+      "ref": "创 11:4",
+      "scale": 1.4,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "2-9",
+      "id": "crowd_a",
+      "asset": "person.nations.placeholder",
+      "at": [
+        -2.4,
+        0.8
+      ],
+      "action": "往东边迁移，在示拿地平原住下，同心作砖建城造塔，口音变乱后分散",
+      "ref": "创 11:2",
+      "label": "众人甲",
+      "walk": [
+        {
+          "from": 8,
+          "at": [
+            -6.4,
+            1.4
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "2-9",
+      "id": "crowd_b",
+      "asset": "person.prophet.placeholder",
+      "at": [
+        -0.8,
+        1.4
+      ],
+      "action": "同住示拿平原的众人，彼此商量作砖建塔，后来分散在全地上",
+      "ref": "创 11:2",
+      "label": "众人乙",
+      "walk": [
+        {
+          "from": 8,
+          "at": [
+            -4.4,
+            2.0
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "2-9",
+      "id": "crowd_c",
+      "asset": "person.egyptian.placeholder",
+      "at": [
+        1.6,
+        1.1
+      ],
+      "action": "同住示拿平原的众人，彼此商量作砖建塔，后来分散在全地上",
+      "ref": "创 11:2",
+      "label": "众人丙",
+      "walk": [
+        {
+          "from": 8,
+          "at": [
+            6.4,
+            1.6
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "28-31",
+      "id": "ur_city",
+      "asset": "building.akkad_city",
+      "at": [
+        -3.8,
+        -1.6
+      ],
+      "action": "迦勒底的吾珥，哈兰死在这本地，他拉一家从这里出去",
+      "ref": "创 11:28",
+      "scale": 1.2,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-32",
+      "id": "terah",
+      "asset": "person.terah.prime",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "带着儿子亚伯兰、孙子罗得和儿妇撒莱出吾珥，往迦南地去，走到哈兰就住在那里",
+      "ref": "创 11:31",
+      "label": "他拉",
+      "walk": [
+        {
+          "from": 31,
+          "at": [
+            1.0,
+            0.3
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-32",
+      "id": "lot",
+      "asset": "person.lot.young",
+      "at": [
+        -2.2,
+        0.9
+      ],
+      "action": "哈兰的儿子，随祖父他拉出吾珥",
+      "ref": "创 11:31",
+      "label": "罗得",
+      "walk": [
+        {
+          "from": 31,
+          "at": [
+            2.0,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-32",
+      "id": "abram",
+      "asset": "person.abram.prime",
+      "at": [
+        0.2,
+        0.6
+      ],
+      "action": "他拉的儿子，随父出吾珥",
+      "ref": "创 11:31",
+      "label": "亚伯兰",
+      "walk": [
+        {
+          "from": 31,
+          "at": [
+            3.0,
+            0.4
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "27-32",
+      "id": "sarai",
+      "asset": "person.sarah_prime_haran",
+      "at": [
+        1.3,
+        0.2
+      ],
+      "action": "亚伯兰的妻子，不生育，随翁出吾珥",
+      "ref": "创 11:31",
+      "label": "撒莱",
+      "walk": [
+        {
+          "from": 31,
+          "at": [
+            4.0,
+            0.8
+          ]
+        }
+      ],
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "巴别塔与口音变乱",
+      "focus": [
+        "tower",
+        "crowd_a",
+        "crowd_b",
+        "crowd_c"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-26",
+      "title": "闪到他拉的家谱",
+      "focus": []
+    },
+    {
+      "id": "s3",
+      "verses": "27-32",
+      "title": "他拉一家出吾珥",
+      "focus": [
+        "terah",
+        "abram",
+        "sarai",
+        "lot",
+        "ur_city"
+      ]
+    }
+  ]
+}

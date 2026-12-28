@@ -1,0 +1,208 @@
+{
+  "book": "job",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "乌斯地的约伯完全正直、敬畏神，有七子三女与七千羊、三千骆驼、五百对牛、五百母驴，常清晨为儿女献燔祭。天上朝会中撒但获准试炼其家产；一日之内四个报信人接连来报牛驴被示巴人掳去、群羊遭天火烧灭、骆驼被迦勒底人三队掳去、狂风吹塌长兄房屋致十名儿女尽亡。约伯撕裂外袍、剃头伏地下拜，称颂耶和华的名。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地（约伯家）",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "清早与一日之内",
+    "ref": "伯 1:5",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "乌斯地完全正直的约伯，清晨献祭，闻噩耗伏地下拜",
+      "ref": "伯 1:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "job_house",
+      "asset": "building.house_nomad",
+      "anchor": "left",
+      "at": [
+        -2.8,
+        -1.6
+      ],
+      "action": "乌斯地约伯与儿女的房屋",
+      "ref": "伯 1:4",
+      "verses": "1-19",
+      "registered": true
+    },
+    {
+      "id": "altar",
+      "asset": "prop.altar_burnt",
+      "anchor": "back-left",
+      "at": [
+        -1.4,
+        -0.7
+      ],
+      "action": "约伯清早按儿女数目献燔祭",
+      "ref": "伯 1:5",
+      "verses": "1-5",
+      "registered": true
+    },
+    {
+      "id": "sheep",
+      "asset": "fauna.sheep",
+      "anchor": "far",
+      "count": 5,
+      "spread": 0.7,
+      "action": "约伯原有的群羊（经文记七千羊）",
+      "ref": "伯 1:3",
+      "verses": "1-16",
+      "registered": true
+    },
+    {
+      "id": "camels",
+      "asset": "fauna.camel",
+      "anchor": "far",
+      "count": 3,
+      "spread": 0.8,
+      "action": "约伯原有的骆驼（经文记三千骆驼）",
+      "ref": "伯 1:3",
+      "verses": "1-17",
+      "registered": true
+    },
+    {
+      "id": "oxen",
+      "asset": "fauna.calf",
+      "anchor": "far",
+      "count": 3,
+      "spread": 0.8,
+      "action": "约伯原有的耕牛（经文记五百对牛）",
+      "ref": "伯 1:3",
+      "verses": "1-15",
+      "registered": true
+    },
+    {
+      "id": "donkeys",
+      "asset": "fauna.donkey",
+      "anchor": "far",
+      "count": 2,
+      "spread": 0.8,
+      "action": "约伯原有的母驴（经文记五百母驴）",
+      "ref": "伯 1:3",
+      "verses": "1-15",
+      "registered": true
+    },
+    {
+      "id": "messenger_1",
+      "asset": "person.ziba.servant",
+      "anchor": "front-right",
+      "at": [
+        1.8,
+        0.3
+      ],
+      "action": "第一名报信仆人报牛驴被示巴人掳去",
+      "ref": "伯 1:14",
+      "verses": "14-15",
+      "registered": true,
+      "label": "报信仆人"
+    },
+    {
+      "id": "messenger_2",
+      "asset": "person.nations.placeholder",
+      "anchor": "front-right",
+      "at": [
+        2.2,
+        -0.1
+      ],
+      "action": "第二名报信仆人报神降火烧灭群羊",
+      "ref": "伯 1:16",
+      "verses": "16-16",
+      "registered": true,
+      "label": "报信仆人"
+    },
+    {
+      "id": "messenger_3",
+      "asset": "person.warrior.placeholder",
+      "anchor": "front-right",
+      "at": [
+        1.9,
+        -0.5
+      ],
+      "action": "第三名报信仆人报迦勒底人掳走骆驼",
+      "ref": "伯 1:17",
+      "verses": "17-17",
+      "registered": true,
+      "label": "报信仆人"
+    },
+    {
+      "id": "messenger_4",
+      "asset": "person.egyptian.placeholder",
+      "anchor": "front-right",
+      "at": [
+        1.5,
+        0.5
+      ],
+      "action": "第四名报信仆人报狂风塌屋儿女丧亡",
+      "ref": "伯 1:18",
+      "verses": "18-19",
+      "registered": true,
+      "label": "报信仆人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "乌斯地约伯敬畏神且家道丰盛",
+      "focus": [
+        "job",
+        "job_house",
+        "altar",
+        "sheep",
+        "camels",
+        "oxen",
+        "donkeys"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-12",
+      "title": "天上朝会：撒但获准试炼家产",
+      "focus": [
+        "job",
+        "job_house"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "13-19",
+      "title": "四仆接连报丧：家产儿女尽失",
+      "focus": [
+        "job",
+        "job_house",
+        "messenger_1",
+        "messenger_2",
+        "messenger_3",
+        "messenger_4"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "20-22",
+      "title": "约伯撕袍剃头伏地称颂耶和华",
+      "focus": [
+        "job"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

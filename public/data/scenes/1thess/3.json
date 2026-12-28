@@ -1,0 +1,71 @@
+{
+  "book": "1thess",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "述说不能再忍遂独自留雅典而差派提摩太前往坚固劝慰；喜见提摩太刚回来报明他们信心爱心与思念之情，令保罗在困苦中得安慰，言他们靠主站稳自己就活了，祈愿主领再见并使爱心增长到主来。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致帖撒罗尼迦教会）",
+    "ref": "帖前 3:6"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "帖前 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "帖前 3:1",
+      "verses": "1-13",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.4
+      ],
+      "action": "保罗在哥林多听闻提摩太回返所报好消息并致信",
+      "ref": "帖前 3:6",
+      "verses": "1-13",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        0.7,
+        -0.5
+      ],
+      "action": "提摩太刚从帖撒罗尼迦回返报好消息",
+      "ref": "帖前 3:6",
+      "verses": "6-13",
+      "registered": true,
+      "label": "提摩太"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "差提摩太往坚固闻信安慰",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "timothy"
+      ]
+    }
+  ]
+}

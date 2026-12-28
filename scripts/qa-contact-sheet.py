@@ -45,7 +45,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw-dir", default="assets-source/sprint-raw")
     ap.add_argument("--out-dir", default="assets-source/sprint-raw/_qa")
-    ap.add_argument("--copy-dir", default="/Users/you/.gemini/antigravity/brain/8beb025e-b357-49a1-a1ff-aeb140af02be/qa-sheets")
+    ap.add_argument("--copy-dir", default="/Users/joshua/.gemini/antigravity/brain/8beb025e-b357-49a1-a1ff-aeb140af02be/qa-sheets")
     args = ap.parse_args()
 
     buckets = ["props", "sacred", "buildings", "persons", "fauna", "flora", "covers"]

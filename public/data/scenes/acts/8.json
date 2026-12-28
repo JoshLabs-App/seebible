@@ -1,0 +1,208 @@
+{
+  "book": "acts",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "这日起耶路撒冷教会大遭逼迫，除使徒外门徒分散犹太和撒玛利亚各处传道；虔诚人埋葬司提反，扫罗进各家拉男女下监。腓利下撒玛利亚城宣讲基督、逐污鬼治瘫瘸，众人同心听从并男女受洗；连素来行邪术自夸的西门也信了并受洗常随腓利。耶路撒冷使徒打发彼得约翰来为撒玛利亚信徒按手受圣灵；行邪术的西门拿钱欲买按手赐圣灵的权柄，遭彼得严厉斥责。彼得约翰既证明主道而且传讲，就回耶路撒冷去，一路在撒玛利亚好些村庄传扬福音。腓利照主使者指引贴近埃提阿伯太监的车，借以赛亚书对其传讲耶稣，在有水处同下水施洗，随后主的灵把腓利提去。后来有人在亚锁都遇见腓利；他走遍那地方，在各城宣传福音，直到该撒利亚。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷 · 撒玛利亚与迦萨旷野路",
+    "ref": "徒 8:1,5,26"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "chariot",
+      "asset": "prop.egypt_chariot",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -1.3
+      ],
+      "action": "埃提阿伯太监所坐的车",
+      "ref": "徒 8:28",
+      "verses": "27-39",
+      "registered": true
+    },
+    {
+      "id": "isaiah_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0.5,
+        0.7
+      ],
+      "action": "太监在车上念先知以赛亚的书",
+      "ref": "徒 8:28",
+      "verses": "28-35",
+      "registered": true
+    },
+    {
+      "id": "saul",
+      "asset": "person.saul_tarsus.youth",
+      "anchor": "center",
+      "at": [
+        -2,
+        -0.4
+      ],
+      "action": "扫罗残害教会拉男女下在监里",
+      "ref": "徒 8:3",
+      "verses": "1-4",
+      "registered": true,
+      "label": "扫罗"
+    },
+    {
+      "id": "philip_sam",
+      "asset": "person.philip_evangelist.adult",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.2
+      ],
+      "action": "腓利下撒玛利亚城宣讲基督并施行神迹",
+      "ref": "徒 8:5",
+      "verses": "5-13",
+      "registered": true,
+      "label": "腓利"
+    },
+    {
+      "id": "philip_road",
+      "asset": "person.philip_evangelist.adult",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -0.2
+      ],
+      "action": "腓利在迦萨旷野路贴近太监车旁解经施洗，后往该撒利亚",
+      "ref": "徒 8:26",
+      "verses": "26-40",
+      "registered": true,
+      "label": "腓利",
+      "walk": [
+        {
+          "from": 29,
+          "at": [
+            0.4,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simon_magus",
+      "asset": "person.simon_magus.adult",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.4
+      ],
+      "action": "撒玛利亚行邪术的西门见神迹受洗后受彼得责备",
+      "ref": "徒 8:9",
+      "verses": "9-24",
+      "registered": true,
+      "label": "行邪术者"
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.3
+      ],
+      "action": "彼得从耶路撒冷下撒玛利亚为信徒按手祷告",
+      "ref": "徒 8:14",
+      "verses": "14-25",
+      "registered": true,
+      "label": "彼得"
+    },
+    {
+      "id": "john",
+      "asset": "person.john.apostle",
+      "anchor": "center",
+      "at": [
+        -2.3,
+        0.4
+      ],
+      "action": "约翰同彼得往撒玛利亚按手祷告",
+      "ref": "徒 8:14",
+      "verses": "14-25",
+      "registered": true,
+      "label": "约翰"
+    },
+    {
+      "id": "eunuch",
+      "asset": "person.ethiopian_eunuch.adult",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.2
+      ],
+      "action": "埃提阿伯有大权的太监从耶路撒冷礼拜归来受洗欢喜走路",
+      "ref": "徒 8:27",
+      "verses": "27-39",
+      "registered": true,
+      "label": "太监"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "耶路撒冷教会大遭逼迫门徒四散",
+      "focus": [
+        "saul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-13",
+      "title": "腓利在撒玛利亚传道与西门受洗",
+      "focus": [
+        "philip_sam",
+        "simon_magus"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "14-24",
+      "title": "彼得约翰按手与西门欲用钱买权",
+      "focus": [
+        "simon_magus",
+        "peter",
+        "john"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "25",
+      "title": "使徒沿撒玛利亚村庄传道回圣城",
+      "focus": [
+        "peter",
+        "john"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "26-39",
+      "title": "旷野路上向埃提阿伯太监施洗",
+      "focus": [
+        "chariot",
+        "isaiah_scroll",
+        "philip_road",
+        "eunuch"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "40",
+      "title": "腓利在亚锁都现身传至该撒利亚",
+      "focus": [
+        "philip_road"
+      ]
+    }
+  ]
+}

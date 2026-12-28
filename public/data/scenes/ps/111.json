@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 111,
+  "status": "reviewed",
+  "description": "诗人立志在正直人的大会与公会中一心称谢耶和华，考察他尊荣威严的大作为，颂赞神赐粮食、守永约、把外邦地赐百姓为业并行救赎，结语敬畏耶和华是智慧的开端。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 111:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 111:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 111:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "在正直人大会中考察神大作为",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

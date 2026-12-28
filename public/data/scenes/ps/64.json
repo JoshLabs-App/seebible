@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 64,
+  "status": "reviewed",
+  "description": "大卫在哀叹中求神保护脱离恶人暗谋，仇敌磨舌如刀、比准了箭要在暗地射完全人并暗设网罗；但神要亲自用箭射伤恶人使之绊跌，令众人敬畏传扬神的作为、义人因耶和华欢喜。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 64:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 64:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 64:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "求神保护脱离恶人暗箭诡谋",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

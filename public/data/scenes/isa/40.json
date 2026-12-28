@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 40,
+ "status": "reviewed",
+ "description": "宣告安慰百姓、耶路撒冷争战已满罪孽赦免；人声呼喊在旷野沙漠修平神道，万物如草花枯凋唯神话立定，主必如牧人怀抱羊羔领群羊。；赞叹手心量诸水天平称山岭的独一真神，斥人造金银木偶像与虚无列国君王；安慰怀疑冤屈被隐的雅各家，等候耶和华的必如鹰展翅上腾。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 40:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 40:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 40:1",
+   "verses": "1-31",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "安慰百姓呼声与旷野修平神道",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-31",
+   "title": "造物主大能胜偶像赐新力",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

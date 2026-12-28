@@ -1,0 +1,386 @@
+{
+ "book": "2sam",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "亚扪王哈嫩误信首领谗言，剃去大卫慰问使臣一半胡须、割断下半截衣服打发回去，大卫命使臣暂住耶利哥。亚扪人招募亚兰联军前后摆阵，约押与亚比筛分兵迎敌合击破阵。亚兰人复调大河那边援军至希兰，大卫亲率以色列众人过约旦河在希兰大败亚兰全军，诸王归服。",
+ "place": {
+  "id": "sam_rabbah",
+  "zh": "拉巴 · 米底巴郊野 · 希兰战地",
+  "ref": "撒下 10:8"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "rabbah_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.8
+   ],
+   "action": "亚扪王城拉巴",
+   "ref": "撒下 10:3",
+   "verses": "1-5",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.3
+   ],
+   "action": "差遣臣仆慰问哈嫩，后命受辱使臣暂住耶利哥",
+   "ref": "撒下 10:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "hanun",
+   "asset": "person.hanun.king",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.4
+   ],
+   "action": "听信首领谗言，剃去大卫使臣半须割衣打发回去",
+   "ref": "撒下 10:4",
+   "verses": "1-4",
+   "registered": true,
+   "label": "哈嫩"
+  },
+  {
+   "id": "ammon_princes",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.2
+   ],
+   "action": "进言诬指大卫使臣来详察窥探的亚扪首领",
+   "ref": "撒下 10:3",
+   "verses": "3",
+   "registered": true,
+   "label": "亚扪首领"
+  },
+  {
+   "id": "envoys",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.4
+   ],
+   "action": "奉大卫差遣慰问哈嫩的使臣，受辱后暂住耶利哥",
+   "ref": "撒下 10:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "大卫使臣",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      0.8,
+      0.2
+     ]
+    },
+    {
+     "from": 5,
+     "at": [
+      -1.6,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ammon_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.6
+   ],
+   "action": "亚扪人出阵摆列的城门",
+   "ref": "撒下 10:8",
+   "verses": "6-14",
+   "registered": true
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.3
+   ],
+   "action": "挑选精兵迎战亚兰人，前进攻破敌军后回耶路撒冷",
+   "ref": "撒下 10:9",
+   "verses": "7-14",
+   "registered": true,
+   "label": "约押",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      1.0,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.7
+   ],
+   "action": "约押兄弟亚比筛领兵迎战亚扪人，合击破敌",
+   "ref": "撒下 10:10",
+   "verses": "10-14",
+   "registered": true,
+   "label": "亚比筛",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      1.1,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.2
+   ],
+   "action": "随约押与亚比筛分兵迎战的以色列军兵",
+   "ref": "撒下 10:7",
+   "verses": "7-14",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      0.1,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aramean_army",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.6
+   ],
+   "action": "亚扪人招募在郊野摆阵的伯利合与琐巴亚兰兵等联军",
+   "ref": "撒下 10:8",
+   "verses": "6-14",
+   "registered": true,
+   "label": "亚兰联军",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      3.4,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ammon_army",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.8
+   ],
+   "action": "在城门前摆阵、后逃跑进城的亚扪军兵",
+   "ref": "撒下 10:8",
+   "verses": "6-14",
+   "registered": true,
+   "label": "亚扪军",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      3.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jordan_crossing",
+   "asset": "building.jordan_river_bank",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.4
+   ],
+   "action": "大卫率以色列众人渡过的约旦河渡口",
+   "ref": "撒下 10:17",
+   "verses": "17-19",
+   "registered": true
+  },
+  {
+   "id": "david_helam",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.2
+   ],
+   "action": "亲率以色列众人过约旦河至希兰，大败亚兰全军令诸王归服",
+   "ref": "撒下 10:17",
+   "verses": "17-19",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      0.4,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_helam",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.6
+   ],
+   "action": "随大卫渡河迎战并击溃亚兰车马的以色列众军",
+   "ref": "撒下 10:17",
+   "verses": "17-19",
+   "registered": true,
+   "label": "以色列军",
+   "enterFrom": "israel_army",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      0.0,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aramean_helam",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.1
+   ],
+   "action": "将军朔法率大河那边援军在希兰迎战大卫而败逃",
+   "ref": "撒下 10:16",
+   "verses": "15-19",
+   "registered": true,
+   "label": "亚兰全军",
+   "enterFrom": "aramean_army",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      3.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aramean_chariots",
+   "asset": "prop.canaan_iron_chariot",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.0
+   ],
+   "action": "希兰战阵中被大卫击败的亚兰战车（摆列代表）",
+   "ref": "撒下 10:18",
+   "verses": "15-19",
+   "registered": true,
+   "count": 6,
+   "spread": 0.7
+  },
+  {
+   "id": "aramean_horses",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.8
+   ],
+   "action": "亚兰马兵战马（摆列代表）",
+   "ref": "撒下 10:18",
+   "verses": "15-19",
+   "registered": true,
+   "count": 6,
+   "spread": 0.7
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "哈嫩羞辱使臣 · 暂住耶利哥",
+   "focus": [
+    "rabbah_city",
+    "david",
+    "hanun",
+    "ammon_princes",
+    "envoys"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-14",
+   "title": "约押亚比筛分兵 · 合破亚兰亚扪联军",
+   "focus": [
+    "ammon_gate",
+    "joab",
+    "abishai",
+    "israel_army",
+    "aramean_army",
+    "ammon_army"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-19",
+   "title": "大卫渡河至希兰 · 大败亚兰全军",
+   "focus": [
+    "jordan_crossing",
+    "david_helam",
+    "israel_helam",
+    "aramean_helam",
+    "aramean_chariots",
+    "aramean_horses"
+   ]
+  }
+ ]
+}

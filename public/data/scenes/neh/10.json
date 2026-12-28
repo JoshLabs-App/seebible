@@ -1,0 +1,110 @@
+{
+ "book": "neh",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "省长尼希米与祭司、利未人及民中首领在约书上签名；其余的民、祭司、利未人、守门、歌唱、尼提宁和离绝邻邦者并妻子儿女发咒起誓，遵行摩西律法，不与外邦通婚、谨守安息日与安息年，并定例捐献与奉十一供应圣殿，永不离弃神的殿。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷神的殿",
+  "ref": "尼 10:32"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "尼 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "众人定例奉献供应并誓不离弃的神的殿",
+   "ref": "尼 10:32",
+   "verses": "1-39",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "covenant_scroll",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.3
+   ],
+   "action": "省长尼希米与祭司、利未人及民中首领签名的约书",
+   "ref": "尼 10:1",
+   "verses": "1-39",
+   "registered": true
+  },
+  {
+   "id": "nehemiah",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.4
+   ],
+   "action": "首名在约书上签名的省长尼希米",
+   "ref": "尼 10:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "尼希米"
+  },
+  {
+   "id": "signers",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.5
+   ],
+   "action": "在约书上签名的祭司、利未人与民中首领",
+   "ref": "尼 10:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "立约首领"
+  },
+  {
+   "id": "assembly",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.8
+   ],
+   "action": "发咒起誓遵行律法并定例供应圣殿的众民、祭司与利未人",
+   "ref": "尼 10:28",
+   "verses": "28-39",
+   "registered": true,
+   "label": "起誓众民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-27",
+   "title": "签名立约之省长祭司利未首领",
+   "focus": [
+    "temple",
+    "covenant_scroll",
+    "nehemiah",
+    "signers"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "28-39",
+   "title": "众人起誓守律法并供应圣殿",
+   "focus": [
+    "temple",
+    "covenant_scroll",
+    "assembly"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+  "book": "col",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "吩咐主人公公平平待仆人，劝勉恒切祷告警醒感恩，也为被捆锁的保罗祈求开传道门发明基督奥秘；教导爱惜光阴用智慧与外人交往，言语带和气如盐调和。打发推基古与阿尼西母前去报信；代同坐监亚里达古、马可、耶数（犹士都）、竭力祷告的以巴弗、医生路加与底马问安；嘱问老底嘉宁法安、彼此交换宣读书信并勉亚基布尽职。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中（致歌罗西教会）",
+    "ref": "西 4:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "西 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "rome_house_arrest",
+      "asset": "building.rome_house_arrest",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "罗马监禁寓所（非叙事书信写作现场）",
+      "ref": "西 4:3",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "西 4:16",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "prison_chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        1.75,
+        0.55
+      ],
+      "action": "保罗为基督的奥秘被捆锁（西 4:3,18）",
+      "ref": "西 4:3",
+      "verses": "3-18",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -0.25
+      ],
+      "action": "保罗亲笔问安并请记念他的捆锁",
+      "ref": "西 4:18",
+      "verses": "1-18",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "tychicus",
+      "asset": "person.tychicus.adult",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.25
+      ],
+      "action": "保罗打发推基古将光景报与歌罗西教会",
+      "ref": "西 4:7",
+      "verses": "7-18",
+      "registered": true,
+      "label": "推基古"
+    },
+    {
+      "id": "onesimus",
+      "asset": "person.onesimus.companion",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.25
+      ],
+      "action": "忠心的兄弟阿尼西母同推基古被差往歌罗西",
+      "ref": "西 4:9",
+      "verses": "9-18",
+      "registered": true,
+      "label": "阿尼西母"
+    },
+    {
+      "id": "aristarchus",
+      "asset": "person.aristarchus.adult",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.25
+      ],
+      "action": "同坐监的亚里达古向歌罗西教会问安",
+      "ref": "西 4:10",
+      "verses": "10-18",
+      "registered": true,
+      "label": "亚里达古"
+    },
+    {
+      "id": "mark",
+      "asset": "person.john_mark.young",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.25
+      ],
+      "action": "巴拿巴的表弟马可问安",
+      "ref": "西 4:10",
+      "verses": "10-18",
+      "registered": true,
+      "label": "马可"
+    },
+    {
+      "id": "jesus_justus",
+      "asset": "person.jesus_justus.prime",
+      "anchor": "center",
+      "at": [
+        -1.42,
+        -1.15
+      ],
+      "action": "耶数又称为犹士都同工问安",
+      "ref": "西 4:11",
+      "verses": "11-18",
+      "registered": true,
+      "label": "犹士都"
+    },
+    {
+      "id": "epaphras",
+      "asset": "person.epaphras.companion",
+      "anchor": "center",
+      "at": [
+        -0.47,
+        -1.15
+      ],
+      "action": "以巴弗竭力为歌罗西教会祈求并问安",
+      "ref": "西 4:12",
+      "verses": "12-18",
+      "registered": true,
+      "label": "以巴弗"
+    },
+    {
+      "id": "luke",
+      "asset": "person.luke.adult",
+      "anchor": "center",
+      "at": [
+        0.48,
+        -1.15
+      ],
+      "action": "所亲爱的医生路加问安",
+      "ref": "西 4:14",
+      "verses": "14-18",
+      "registered": true,
+      "label": "路加"
+    },
+    {
+      "id": "demas",
+      "asset": "person.demas.prime",
+      "anchor": "center",
+      "at": [
+        1.42,
+        -1.15
+      ],
+      "action": "底马同在场问安",
+      "ref": "西 4:14",
+      "verses": "14-18",
+      "registered": true,
+      "label": "底马"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "主人公平并恒切祷告智慧",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-18",
+      "title": "差推基古阿尼西母并问安",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul",
+        "tychicus",
+        "onesimus",
+        "aristarchus",
+        "mark",
+        "jesus_justus",
+        "epaphras",
+        "luke",
+        "demas"
+      ]
+    }
+  ]
+}

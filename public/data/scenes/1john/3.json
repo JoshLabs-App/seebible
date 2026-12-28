@@ -1,0 +1,65 @@
+{
+  "book": "1john",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "感叹父赐何等慈爱使人称神儿女，待主显现必像他；指神的儿子显现为除灭魔鬼作为，凡从神生的必行义且爱弟兄。举该隐杀弟为戒，明言爱弟兄是出死入生明证，主既舍命当效法；劝相爱勿只用言语而当顾念穷乏弟兄，心不责备则坦然向神。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所一带（拟）",
+    "ref": "约一 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "约一 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "约一 3:1",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "约翰安静书写书信劝勉众圣徒",
+      "ref": "约一 3:1",
+      "verses": "1-24",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "父赐慈爱得称儿女行义不犯罪",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-24",
+      "title": "在行为和诚实上彼此相爱",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    }
+  ]
+}

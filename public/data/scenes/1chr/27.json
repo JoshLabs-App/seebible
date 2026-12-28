@@ -1,0 +1,83 @@
+{
+ "book": "1chr",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "记每月轮班供职的十二班班长，管理以色列各支派的首领，约押数点百姓未完而遭烈怒，并列出管理王的产业的人员及谋士。按名录章处理，只用名册示意。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代上 27:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 27:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "roll_27a",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.3
+   ],
+   "action": "记每月轮班的班长与军长的册",
+   "ref": "代上 27:1",
+   "verses": "1-15",
+   "registered": true
+  },
+  {
+   "id": "roll_27b",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "记以色列众支派首领的册",
+   "ref": "代上 27:16",
+   "verses": "16-24",
+   "registered": true
+  },
+  {
+   "id": "roll_27c",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.3
+   ],
+   "action": "记王府库、产业管理人与谋士的册",
+   "ref": "代上 27:25",
+   "verses": "25-34",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "每月班长",
+   "focus": [
+    "roll_27a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-24",
+   "title": "众支派首领",
+   "focus": [
+    "roll_27b"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "25-34",
+   "title": "产业官员与谋士",
+   "focus": [
+    "roll_27c"
+   ]
+  }
+ ]
+}

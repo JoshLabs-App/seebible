@@ -1,0 +1,198 @@
+{
+  "book": "acts",
+  "chapter": 14,
+  "status": "reviewed",
+  "description": "二人在以哥念会堂放胆讲道行神迹使多人信主，城中分党；外邦人与犹太人同官长欲用石头打他们，二人逃往吕高尼路司得、特庇。保罗见生来瘸腿者有信心呼他站直行走，众人遂称巴拿巴为丢斯、保罗为希耳米并由祭司牵牛献祭；二使徒撕衣急喊拦住众人。安提阿和以哥念来的犹太人挑唆众人用石头打保罗，以为死了拖出城外；门徒围着时他起来进城，次日同巴拿巴往特庇去。二人在特庇传福音使好些人作门徒，随后回路司得、以哥念、安提阿坚固门徒心，并在各教会选立长老禁食祷告交托主。二人经过彼西底到旁非利亚，在别加讲道后下亚大利坐船回叙利亚安提阿，聚众述说神借他们所行并向外邦人开信道之门。",
+  "place": {
+    "id": "ap_lystra",
+    "zh": "以哥念 · 路司得与特庇",
+    "ref": "徒 14:1,6,20"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 14:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "synagogue",
+      "asset": "building.synagogue",
+      "anchor": "center",
+      "at": [
+        -2,
+        -2.1
+      ],
+      "action": "以哥念犹太人的会堂",
+      "ref": "徒 14:1",
+      "verses": "1-6",
+      "registered": true
+    },
+    {
+      "id": "gate_city",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -2.1
+      ],
+      "action": "路司得城门与城外",
+      "ref": "徒 14:13",
+      "verses": "8-20",
+      "registered": true
+    },
+    {
+      "id": "oxen",
+      "asset": "fauna.calf",
+      "anchor": "center",
+      "at": [
+        2.1,
+        0.4
+      ],
+      "action": "宙斯庙祭司牵着牛拿着花圈来到门前要献祭",
+      "ref": "徒 14:13",
+      "verses": "13-18",
+      "registered": true
+    },
+    {
+      "id": "stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        1.3,
+        0.9
+      ],
+      "action": "众人用石头打保罗拖到城外",
+      "ref": "徒 14:19",
+      "verses": "19-20",
+      "registered": true
+    },
+    {
+      "id": "ship",
+      "asset": "prop.roman_grain_ship",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        1.5
+      ],
+      "action": "从亚大利坐船回叙利亚安提阿（船贴岸）",
+      "ref": "徒 14:26",
+      "verses": "24-28",
+      "registered": true,
+      "scale": 1.5
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -0.2
+      ],
+      "action": "医治路司得生来瘸腿的，拦阻献祭，遭石击后起身再入城",
+      "ref": "徒 14:9",
+      "verses": "1-28",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 19,
+          "at": [
+            0.5,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barnabas",
+      "asset": "person.barnabas.apostle",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        -0.3
+      ],
+      "action": "巴拿巴同保罗放胆传道、撕开衣裳拦阻众人献祭",
+      "ref": "徒 14:12",
+      "verses": "1-28",
+      "registered": true,
+      "label": "巴拿巴"
+    },
+    {
+      "id": "lame_man",
+      "asset": "person.lame_man_lystra.adult",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.2
+      ],
+      "action": "两脚无力生来瘸腿的人听见保罗的话跳起来行走",
+      "ref": "徒 14:8",
+      "verses": "8-18",
+      "registered": true,
+      "label": "瘸腿者",
+      "walk": [
+        {
+          "from": 10,
+          "at": [
+            1.1,
+            -0.1
+          ]
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "以哥念传道避石头逃往路司得",
+      "focus": [
+        "synagogue",
+        "paul",
+        "barnabas"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-18",
+      "title": "路司得医瘸腿拦阻众人献祭",
+      "focus": [
+        "gate_city",
+        "oxen",
+        "paul",
+        "barnabas",
+        "lame_man"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "19-20",
+      "title": "保罗遭石头打昏后复起前往特庇",
+      "focus": [
+        "gate_city",
+        "stones",
+        "paul",
+        "barnabas"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "21-23",
+      "title": "特庇传福音并回坚各城选立长老",
+      "focus": [
+        "paul",
+        "barnabas"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "24-28",
+      "title": "经别加亚大利乘船回安提阿",
+      "focus": [
+        "ship",
+        "paul",
+        "barnabas"
+      ]
+    }
+  ]
+}

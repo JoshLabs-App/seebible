@@ -1,0 +1,679 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "capernaum",
+  "cityNameZh": "迦百农",
+  "cityNameEn": "Capernaum",
+  "tier": "S",
+  "decisionRef": "D-361",
+  "centerLatLon": [
+    32.8803,
+    35.5753
+  ],
+  "elevationM": -212,
+  "climateZone": "加利利海西北岸约旦裂谷火山玄武岩低谷（海拔约 -212 m，亚热带湿热湖盆，民居与一世纪会堂清一色以黑色火山玄武岩建造）",
+  "heroImageUrl": "/sprites/scenes/capernaum_basalt.webp",
+  "heroImageCaption": "一世纪迦百农黑玄武岩渔村风貌示意",
+  "heroImageSource": {
+    "creditZh": "示意图 · 来源未记录",
+    "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。"
+  },
+  "summaryZh": "迦百农（希伯来文意「那鸿之村」）坐落于海拔约 -212 米的加利利海西北岸火山玄武岩岸边，北接通往大马士革的沿海大道支线。四福音书称其为耶稣在加利利「自己的城」，在此传道、呼召彼得与税吏马太、医治百夫长仆人并教训「生命之粮」。方济各会发掘揭示：一世纪村落全部筑以沉厚黑玄武岩，与 4 世纪后期才兴建的白石灰岩大礼堂截然分期。",
+  "historicalArcSummary": "历经三座清晰考古地层：希腊化至哈斯摩尼时期沿岸渔村兴起 → 公元 1 世纪黑玄武岩福音书小镇（黑玄武岩会堂、彼得之家家庭聚会所、8.2 米雪松橡木渔船与沿海大道税关）→ 公元 4–5 世纪拜占庭白石灰岩大礼堂会堂与彼得之家八角纪念堂。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-09",
+    "reviewerRole": "巴比伦与迦百农独立盲审官（物理隔离只读子代理二轮复审 PASS + D-361 联合校验）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）；D-545 底稿同步与迦百农尺寸独立盲审：未参与改动的独立只读会话（task_aa38288a3290）",
+    "bundleSha256Short": "986e5e0f1f6a"
+  },
+  "sources": [
+    {
+      "id": "src_capernaum_openbible_geo",
+      "title": "OpenBible.info 迦百农圣经地理与加利利海裂谷玄武岩锚点",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY) + Franciscan Custody",
+      "url": "https://www.openbible.info/geo/",
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "9f0fbd8dc3c4"
+    },
+    {
+      "id": "src_capernaum_primary_texts",
+      "title": "迦百农一手原典史料摘要（四福音书 / 约瑟夫斯《犹太战史》 / 圣地朝圣记）",
+      "authority": "圣经和合本 + Flavius Josephus BJ 3.10.8 + Itinerarium Egeriae",
+      "url": "https://www.custodia.org/en/sanctuaries/capernaum",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "795155f889a9"
+    },
+    {
+      "id": "src_capernaum_arch_benchmarks",
+      "title": "迦百农考古地层与复原基准（Corbo & Loffreda / 1986 基诺萨尔古渔船）",
+      "authority": "Franciscan Archaeological Institute + Yigal Allon Museum",
+      "url": "https://www.custodia.org/en/sanctuaries/capernaum",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "3c3437449be9"
+    }
+  ],
+  "eras": [
+    {
+      "id": "hellenistic_hasmonean",
+      "titleZh": "希腊化与哈斯摩尼渔村兴起",
+      "periodLabel": "前 2–前 1 世纪（晚希腊化至早罗马初期）",
+      "summaryZh": "加利利湖北岸出现未设城墙的玄武岩滨湖渔农聚落，经济倚赖浅水渔业与玄武岩谷物磨盘加工，尚未见后世宏伟纪念性白石建筑。",
+      "keyScriptures": [
+        "太 4:13"
+      ],
+      "certainty": "考古确凿"
+    },
+    {
+      "id": "gospel_first_century",
+      "titleZh": "一世纪福音书黑玄武岩迦百农",
+      "periodLabel": "公元 1 世纪（早期罗马加利利行省）",
+      "summaryZh": "耶稣以此为传道中心。全村皆为未琢黑玄武岩平顶合院民居（芦苇泥土屋顶可拆下缒病人）；22×16.5 米公用会堂为黑玄武岩砌成；湖面航行约 8.2×2.3 米雪松橡木渔船。今天遗址上的白石灰岩大礼堂与八角教堂是 4–5 世纪才建的，耶稣的时代还没有。",
+      "keyScriptures": [
+        "太 4:13",
+        "太 8:5–15",
+        "太 9:9",
+        "可 1:21–33",
+        "可 2:1–14",
+        "可 4:35–41",
+        "路 7:5",
+        "约 6:59"
+      ],
+      "certainty": "考古确凿"
+    },
+    {
+      "id": "byzantine_memorial",
+      "titleZh": "拜占庭白石灰岩会堂与八角教堂",
+      "periodLabel": "公元 4–5 世纪（拜占庭朝圣时期）",
+      "summaryZh": "在一世纪黑玄武岩会堂正上方以精美外运白石灰岩建成 24.2×18.5 米大礼堂会堂；会堂南侧约 30 米彼得之家圣宅区之上改建同心八角纪念教堂，迎接艾杰里亚等早期基督徒朝圣。",
+      "keyScriptures": [
+        "可 1:29",
+        "可 1:21"
+      ],
+      "certainty": "考古确凿"
+    }
+  ],
+  "cards": [
+    {
+      "id": "cap_first_century_basalt_synagogue",
+      "nameZh": "一世纪黑玄武岩会堂地层",
+      "nameEn": "1st-Century Black Basalt Synagogue Stratum",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "ἡ συναγωγὴ Καφαρναούμ",
+        "transliteration": "he synagoge Kapharnaoum",
+        "meaningZh": "迦百农的会堂——耶稣宣讲「生命之粮」及百夫长资助建造之处"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "gospel_first_century"
+      ],
+      "dimensions": {
+        "approxMeters": "长约 22 m × 宽约 16.5 m，墙基厚约 1.2 m，严密叠压于 4 世纪白石灰岩主殿地基正下方",
+        "note": "未琢黑玄武岩块泥浆砌筑、内抹灰泥铺石板；发掘者据钱币与陶片把这一层定在公元 1 世纪"
+      },
+      "scriptureRefs": [
+        "可 1:21",
+        "路 7:5",
+        "约 6:59"
+      ],
+      "ancientTextRefs": [
+        "Virgilio Corbo & Stanislao Loffreda 方济各会发掘报告（1968–1986）"
+      ],
+      "archaeologySummary": "四世纪白石灰岩会堂铺面下方发掘出公元 1 世纪黑色玄武岩大型公共建筑地基与铺面。其物理地层真实存在属于「考古确凿」，将其对应福音书百夫长所建会堂（路 7:5）为「主流拟定」；地面上的白石大殿晚了三百多年，不是耶稣时代的会堂。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 32.8811,
+        "lon": 35.5753
+      },
+      "sourceIds": [
+        "src_capernaum_openbible_geo",
+        "src_capernaum_primary_texts",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/scenes/capernaum_basalt.webp",
+      "imageCaption": "一世纪黑玄武岩迦百农村落与会堂地层风貌",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。"
+      }
+    },
+    {
+      "id": "cap_fourth_century_limestone_synagogue",
+      "nameZh": "四世纪白石灰岩大礼堂会堂",
+      "nameEn": "4th-Century White Limestone Synagogue",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "בֵּית הַכְּנֶסֶת בִּכְפַר נָחוּם",
+        "transliteration": "Beit haKnesset biKfar Nachum",
+        "meaningZh": "拜占庭早期迦百农白石灰岩柱廊会堂（叠建于 1 世纪旧基之上）"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "byzantine_memorial"
+      ],
+      "dimensions": {
+        "approxMeters": "主礼拜厅约 24.2 m × 18.5 m，加东侧庭院总面阔约 33 m；双层哥林多白石灰岩立柱",
+        "note": "今遗址地上耸立之名胜皆属此公元 4–5 世纪建造层，含约柜车与梅诺拉门楣浮雕"
+      },
+      "scriptureRefs": [
+        "可 1:21（叠建原址之历史渊源）"
+      ],
+      "ancientTextRefs": [
+        "Corbo & Loffreda 钱币断代报告（4–5 世纪数万枚铜币出土）"
+      ],
+      "archaeologySummary": "采用外运白色石灰岩精美雕琢并严密干缝砌成，与本地黑色玄武岩村屋形成鲜明色彩对比。该建筑实测年代确凿落于公元 4–5 世纪（拜占庭时期），不属于 1 世纪福音书的时代。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.8811,
+        "lon": 35.5753
+      },
+      "sourceIds": [
+        "src_capernaum_openbible_geo",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/scenes/capernaum_synagogue_clean.webp",
+      "imageCaption": "四世纪拜占庭白石灰岩大礼堂会堂复原示意",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/capernaum/cap_fourth_century_limestone_synagogue-1.webp",
+          "captionZh": "迦百农白石灰岩会堂遗址",
+          "author": "שלמה רודד",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:106090_the_ancient_synagogue_in_capernaum_PikiWiki_Israel.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cap_house_of_peter_insula",
+      "nameZh": "彼得之家与圣宅区（Insula Sacra）",
+      "nameEn": "House of Peter & Insula Sacra",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "ἡ οἰκία Σίμωνος / domus ecclesiae",
+        "transliteration": "he oikia Simonos / domus ecclesiae",
+        "meaningZh": "西门彼得之家与 1 世纪后期改造的基督徒家庭聚会室"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "gospel_first_century",
+        "byzantine_memorial"
+      ],
+      "dimensions": {
+        "approxMeters": "位于会堂以南约 30 m；核心方室内部约 5.8 m × 6.45 m，4 世纪末加筑周长约 112 m 的圣区围墙",
+        "note": "1 世纪下半叶起不再有日常炊具，地面反复抹白灰；墙上的祷词刻文年代在 3–5 世纪"
+      },
+      "scriptureRefs": [
+        "可 1:29–33",
+        "太 8:14–15",
+        "可 2:1–12"
+      ],
+      "ancientTextRefs": [
+        "艾杰里亚《圣地朝圣记》（约公元 381–384 年）",
+        "Loffreda 铭文研究"
+      ],
+      "archaeologySummary": "距离会堂仅约 30 米的第 I 坊合院中，一间内部约 5.8×6.45 米的房间自公元 1 世纪下半叶起脱离普通炊居用途、地面反复抹白灰，3–5 世纪朝圣者又在墙上刻下祷词和基督的名字；发掘者据此认为它很早就成了基督徒聚会的地方，学界主流拟定此即西门彼得在迦百农的家宅。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 32.8803,
+        "lon": 35.5754
+      },
+      "sourceIds": [
+        "src_capernaum_openbible_geo",
+        "src_capernaum_primary_texts",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/judean_courtyard_villa.webp",
+      "imageCaption": "一世纪合院民居与早期聚会圣室院落示意",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-07。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/capernaum/cap_house_of_peter_insula-1.webp",
+          "captionZh": "圣彼得教堂下的彼得之家遗址",
+          "author": "Fallaner",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0456_Capernaum_ruins_of_Saint_Peters_House_under_Saint_Peter_Church.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cap_octagonal_memorial_church",
+      "nameZh": "五世纪拜占庭八角纪念教堂",
+      "nameEn": "5th-Century Octagonal Memorial Church",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Μαρτύριον ὀκτάγωνον",
+        "transliteration": "Martyrion Oktagonon",
+        "meaningZh": "正覆于彼得之家那间方室之上的拜占庭八角圣堂"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "byzantine_memorial"
+      ],
+      "dimensions": {
+        "approxMeters": "内外两重同心八边形，中央八角的墙基正压在下层那间方室的墙上，地面铺孔雀马赛克，东侧后来加建半圆形后殿（内设洗礼池）",
+        "note": "公元 5 世纪中后期修建，今现代凌空玻璃纪念堂即按此八角平面建于遗址之上"
+      },
+      "scriptureRefs": [
+        "可 1:29（后期纪念建筑脉络）"
+      ],
+      "ancientTextRefs": [
+        "皮亚琴察朝圣者（约公元 570 年）",
+        "Corbo 1968 年发掘平面"
+      ],
+      "archaeologySummary": "公元 5 世纪中后期兴建的八角形朝圣教堂，其中心正对着下层那间一世纪抹过灰的方室，可见当时的基督徒一直记念这间屋子。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.8803,
+        "lon": 35.5754
+      },
+      "sourceIds": [
+        "src_capernaum_primary_texts",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/capernaum/cap_octagonal_memorial_church-1.webp",
+      "imageCaption": "彼得纪念教堂（现代教堂覆盖八角遗址）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/capernaum/cap_octagonal_memorial_church-1.webp",
+          "captionZh": "彼得纪念教堂（现代教堂覆盖八角遗址）",
+          "author": "Fallaner",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0452_Capernaum_Saint_Peter_Church.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cap_galilee_fishing_boat",
+      "nameZh": "一世纪加利利海木质渔船",
+      "nameEn": "1st-Century Sea of Galilee Boat (Ginosar)",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "πλοῖον",
+        "transliteration": "ploion",
+        "meaningZh": "四福音书多次记载耶稣与门徒乘渡加利利海的平底木帆渔舟"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "hellenistic_hasmonean",
+        "gospel_first_century"
+      ],
+      "dimensions": {
+        "approxMeters": "实测保存船长 8.2 m（27 ft）× 宽 2.3 m（7.5 ft）× 船壳残高 1.3 m（4.3 ft）",
+        "note": "雪松船板配橡木肋骨榫卯接缝，单桅方帆配双侧四桨与船尾软垫舱空间，约可容 15 人"
+      },
+      "scriptureRefs": [
+        "可 4:35–41",
+        "路 5:1–11",
+        "太 14:22–34"
+      ],
+      "ancientTextRefs": [
+        "1986 年基诺萨尔沉船遗址报告（Yigal Allon Museum）"
+      ],
+      "archaeologySummary": "1986 年加利利海大旱在迦百农西南湖滨基诺萨尔退水淤泥中发掘，碳-14 与古钱定年为公元前 1 世纪至公元 1 世纪。船尾留有高架平台空间可置枕垫（呼应可 4:38），吃水浅适合近岸拖网与满载渔获。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.8453,
+        "lon": 35.5256
+      },
+      "sourceIds": [
+        "src_capernaum_openbible_geo",
+        "src_capernaum_primary_texts",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/scenes/galilee_boat.webp",
+      "imageCaption": "1986 基诺萨尔出土一世纪木帆渔船形制示意",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-03。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/capernaum/cap_galilee_fishing_boat-1.webp",
+          "captionZh": "吉诺萨出土一世纪加利利渔船",
+          "author": "Ywpark2003 Prof. Yong Woo Park",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg"
+        },
+        {
+          "url": "/museum-refs/capernaum/cap_galilee_fishing_boat-2.webp",
+          "captionZh": "渔船另一角度",
+          "author": "Gerd Eichmann",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginosar-Yigal_Allon_Museum-08-Boot-2010-gje.jpg"
+        },
+        {
+          "url": "/museum-refs/capernaum/cap_galilee_fishing_boat-3.webp",
+          "captionZh": "渔船结构图",
+          "author": "Gerd Eichmann",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginosar-Yigal_Allon_Museum-10-Boot-Zeichnung-2010-gje.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cap_basalt_insula_houses",
+      "nameZh": "黑玄武岩合院民居与芦苇泥顶",
+      "nameEn": "Black Basalt Insulae Courtyard Houses",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "בָּתֵּי בַּזֶּלֶת",
+        "transliteration": "Batei Bazelet",
+        "meaningZh": "本地多孔火山黑玄武岩干砌平顶合院民宅（含可 2:4 可拆泥苇平屋顶）"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "hellenistic_hasmonean",
+        "gospel_first_century"
+      ],
+      "dimensions": {
+        "approxMeters": "多间单层石室环绕约 20–30 m 见方社区合院；屋高仅约 2.5–3.0 m，外附石梯直登平顶",
+        "note": "无昂贵灰泥大理石，木椽架芦苇枝盖夯泥屋面，正合可 2:4「拆通房顶」物理现实"
+      },
+      "scriptureRefs": [
+        "可 2:1–5",
+        "太 4:13"
+      ],
+      "ancientTextRefs": [
+        "Corbo & Loffreda Insulae II–V 民居发掘报告"
+      ],
+      "archaeologySummary": "迦百农的民居几乎都用约旦裂谷岸边现成的黑色玄武岩块建造，多代同族围绕共享露天庭院聚居。其轻质椽木加苇草泥土的平屋顶解释了「四人抬瘫子在屋顶撬开洞口缒下床褥」（可 2:4）而无须破坏承重石墙。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.8805,
+        "lon": 35.575
+      },
+      "sourceIds": [
+        "src_capernaum_openbible_geo",
+        "src_capernaum_primary_texts",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/cana_stone_house.webp",
+      "imageCaption": "加利利单层平顶石砌民居与外置石阶示意",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「迦拿石屋」和经文出处（约2:1-6）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/capernaum/cap_basalt_insula_houses-1.webp",
+          "captionZh": "迦百农黑玄武岩民居遗址",
+          "author": "David Shankbone",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capernaum_ruins_by_David_Shankbone.jpg"
+        },
+        {
+          "url": "/museum-refs/capernaum/cap_basalt_insula_houses-2.webp",
+          "captionZh": "迦百农拜占庭时期民居的玄武岩外楼梯",
+          "author": "Ian Scott",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basalt_stairs_from_a_Byzantine_house_at_Capernaum_(5825977993).jpg"
+        }
+      ]
+    },
+    {
+      "id": "cap_basalt_millstones_presses",
+      "nameZh": "火山玄武岩驴拉大磨石与榨油装置",
+      "nameEn": "Basalt Millstones & Olive Presses",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "μύλος ὀνικός",
+        "transliteration": "mylos onikos",
+        "meaningZh": "需驴子牵拉推动的重型火山玄武岩双层大磨石（太 18:6）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "hellenistic_hasmonean",
+        "gospel_first_century",
+        "byzantine_memorial"
+      ],
+      "dimensions": {
+        "approxMeters": "重型驴磨盘高约 0.8–1.0 m、重逾 150 kg；家用手磨盘径约 0.35–0.45 m",
+        "note": "加利利东岸高兰—迦百农火山岩质地坚硬多气孔，自古向全以色列出口玄武岩磨具"
+      },
+      "scriptureRefs": [
+        "太 18:6",
+        "可 9:42",
+        "路 17:2"
+      ],
+      "ancientTextRefs": [
+        "迦百农遗址室外露天农具陈列发掘"
+      ],
+      "archaeologySummary": "迦百农发掘出大量黑玄武岩橄榄压榨槽与重型磨盘，既说明加利利农渔结合的日常生计，也让人明白「拴大磨石沉深海」（太 18:6）说的是当地人常见的东西。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.8808,
+        "lon": 35.5756
+      },
+      "sourceIds": [
+        "src_capernaum_primary_texts",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/props-ext/prop_millstone.webp",
+      "imageCaption": "加利利火山玄武岩重型磨石器物参照",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按器物名称和经文出处（太24:41）出图；提示词没有保存，也没有记录参考图，不是实物照片。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/capernaum/cap_basalt_millstones_presses-1.webp",
+          "captionZh": "迦百农玄武岩磨石",
+          "author": "Ian Scott",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lower_mill-stone_at_Capernaum_(5830976474).jpg"
+        },
+        {
+          "url": "/museum-refs/capernaum/cap_basalt_millstones_presses-2.webp",
+          "captionZh": "迦百农榨油装置",
+          "author": "Ian Scott",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olive_processing_installation_at_Capernaum_(5825768989).jpg"
+        }
+      ]
+    },
+    {
+      "id": "cap_via_maris_customs",
+      "nameZh": "沿海大道 Via Maris 与马太税关",
+      "nameEn": "Via Maris & Capernaum Customs Post",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "τελώνιον",
+        "transliteration": "telonion",
+        "meaningZh": "水陆边境征税亭 / 关税站（太 9:9；可 2:14）"
+      },
+      "category": "wall_gate",
+      "eraPhases": [
+        "gospel_first_century"
+      ],
+      "dimensions": {
+        "approxMeters": "紧邻加利利海北岸约旦河入口西侧 4 km 边境区，连接叙利亚—大马士革商道",
+        "note": "无高大城防围墙，属开放渔镇配沿海干道税卡与地方百夫长小队驻所"
+      },
+      "scriptureRefs": [
+        "太 9:9",
+        "可 2:14",
+        "太 8:5–10"
+      ],
+      "ancientTextRefs": [
+        "加利利北部罗马帝国道路网与疆界研究"
+      ],
+      "archaeologySummary": "迦百农地处希律安提帕（加利利）与希律腓力（巴珊/高兰）辖区水陆交界，往来鱼货、谷物与商旅均需纳税，合理说明微末渔村为何既有常驻百夫长（路 7:2）又有马太（利未）坐守税关。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 32.8835,
+        "lon": 35.573
+      },
+      "sourceIds": [
+        "src_capernaum_openbible_geo",
+        "src_capernaum_primary_texts",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/capernaum/cap_via_maris_customs-1.webp",
+      "imageCaption": "沿海大道（Via Maris）路段",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/capernaum/cap_via_maris_customs-1.webp",
+          "captionZh": "沿海大道（Via Maris）路段",
+          "author": "James Emery from Douglasville, United States",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Maris_0672_(520285798).jpg"
+        }
+      ]
+    },
+    {
+      "id": "cap_spring_gennesaret",
+      "nameZh": "约瑟夫斯所记「迦百农泉」确址考",
+      "nameEn": "Spring of Capharnaum (Tabgha vs Village Spring)",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "πηγὴ Καφαρναούμ",
+        "transliteration": "pege Kapharnaoum",
+        "meaningZh": "约瑟夫斯记述灌溉革尼撒勒肥沃平原的迦百农泉"
+      },
+      "category": "water",
+      "eraPhases": [
+        "hellenistic_hasmonean",
+        "gospel_first_century",
+        "byzantine_memorial"
+      ],
+      "dimensions": {
+        "approxMeters": "主流指距遗址西南约 2.5 km 的塔布加七泉区（Tabgha / Heptapegon）高架水道起点",
+        "note": "冬春温水泉流吸引大量加利利罗非鱼（St. Peter's Fish）群集，使北岸成为好渔场"
+      },
+      "scriptureRefs": [
+        "可 6:53",
+        "太 14:34"
+      ],
+      "ancientTextRefs": [
+        "约瑟夫斯《犹太战史》3.10.8"
+      ],
+      "archaeologySummary": "约瑟夫斯称迦百农泉孕育出产尼罗河同类鱼种且丰饶革尼撒勒平原；究竟指古人统称为迦百农地区的塔布加七泉，还是当年遗址近旁未存今貌的浅泉，学界两种解释并存，诚实标为「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 32.8732,
+        "lon": 35.5498
+      },
+      "sourceIds": [
+        "src_capernaum_openbible_geo",
+        "src_capernaum_primary_texts",
+        "src_capernaum_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/jordan_river_bank.webp",
+      "imageCaption": "加利利海北岸淡水涌泉与湖滨水系示意",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「约旦河渡口」和经文出处（书3:15; 太3:13）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/capernaum/cap_spring_gennesaret-1.webp",
+          "captionZh": "塔布加泉（Ain Tabgha）旧照",
+          "author": "Matson Collection",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_views._Ain_Tabgha._Copious_spring_LOC_matpc.15349.jpg"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/capernaum/cap_basalt_insula_houses-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/capernaum/cap_basalt_insula_houses-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/capernaum/cap_basalt_millstones_presses-1.webp": [
+      557,
+      418
+    ],
+    "/museum-refs/capernaum/cap_basalt_millstones_presses-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/capernaum/cap_fourth_century_limestone_synagogue-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/capernaum/cap_galilee_fishing_boat-1.webp": [
+      720,
+      495
+    ],
+    "/museum-refs/capernaum/cap_galilee_fishing_boat-2.webp": [
+      720,
+      461
+    ],
+    "/museum-refs/capernaum/cap_galilee_fishing_boat-3.webp": [
+      720,
+      368
+    ],
+    "/museum-refs/capernaum/cap_house_of_peter_insula-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/capernaum/cap_octagonal_memorial_church-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/capernaum/cap_spring_gennesaret-1.webp": [
+      720,
+      553
+    ],
+    "/museum-refs/capernaum/cap_via_maris_customs-1.webp": [
+      720,
+      540
+    ],
+    "/sprites/buildings/cana_stone_house.webp": [
+      688,
+      768
+    ],
+    "/sprites/buildings/jordan_river_bank.webp": [
+      648,
+      768
+    ],
+    "/sprites/buildings/judean_courtyard_villa.webp": [
+      512,
+      512
+    ],
+    "/sprites/props-ext/prop_millstone.webp": [
+      760,
+      736
+    ],
+    "/sprites/scenes/capernaum_basalt.webp": [
+      512,
+      512
+    ],
+    "/sprites/scenes/capernaum_synagogue_clean.webp": [
+      512,
+      512
+    ],
+    "/sprites/scenes/galilee_boat.webp": [
+      512,
+      512
+    ]
+  }
+}

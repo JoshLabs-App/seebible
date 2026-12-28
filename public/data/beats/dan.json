@@ -1,0 +1,843 @@
+{
+ "version": 1,
+ "bookId": "dan",
+ "people": {
+  "daniel": {
+   "zh": "但以理",
+   "figureId": "daniel"
+  },
+  "hananiah": {
+   "zh": "哈拿尼雅（沙得拉）"
+  },
+  "mishael": {
+   "zh": "米沙利（米煞）"
+  },
+  "azariah": {
+   "zh": "亚撒利雅（亚伯尼歌）"
+  },
+  "nebuchadnezzar": {
+   "zh": "尼布甲尼撒",
+   "figureId": "nebuchadnezzar"
+  },
+  "jehoiakim": {
+   "zh": "约雅敬"
+  },
+  "ashpenaz": {
+   "zh": "亚施毗拿"
+  },
+  "arioch": {
+   "zh": "亚略"
+  },
+  "belshazzar": {
+   "zh": "伯沙撒",
+   "figureId": "belshazzar"
+  },
+  "queen_mother": {
+   "zh": "太后"
+  },
+  "darius": {
+   "zh": "大利乌"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 2,
+    "title": "巴比伦王围圣城掠圣殿器皿",
+    "event": "约雅敬在位第三年，巴比伦王尼布甲尼撒围困耶路撒冷，神将约雅敬与殿中几分器皿交付他手，带往示拿地神庙库中。",
+    "placeId": "ke_jerusalem_temple",
+    "toPlaceId": "ke_babylon",
+    "placeLabel": "耶路撒冷至示拿地",
+    "placeRef": "但 1:1",
+    "cast": [
+     "nebuchadnezzar",
+     "jehoiakim"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "但 1:2"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷废墟",
+     "clearKm": 2
+    },
+    "approx": true,
+    "placeNote": "台口落于「耶路撒冷废墟」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 3,
+    "to": 7,
+    "title": "太监长选犹大四少年入宫受训",
+    "event": "王命太监长亚施毗拿从以色列宗室贵胄中选俊美聪慧少年习迦勒底学问，赐王膳养三年；太监长给但以理等四人另起迦勒底名。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫",
+    "placeRef": "但 1:4",
+    "approx": true,
+    "cast": [
+     "ashpenaz",
+     "daniel",
+     "hananiah",
+     "mishael",
+     "azariah"
+    ],
+    "scene": [
+     {
+      "kind": "palace",
+      "ref": "但 1:4"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 8,
+    "to": 16,
+    "title": "但以理立志吃素十日面貌更俊美",
+    "event": "但以理立志不以王膳酒玷污自己，求委办试吃素菜喝白水十天；十日后四人面貌比用王膳的少年人更加俊美肥胖，委办遂撤王膳。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫",
+    "placeRef": "但 1:8",
+    "approx": true,
+    "cast": [
+     "daniel",
+     "hananiah",
+     "mishael",
+     "azariah",
+     "ashpenaz"
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 17,
+    "to": 21,
+    "title": "四少年智慧超术士十倍侍立王前",
+    "event": "神赐四少年文字学问聪明知识，但以理又明白异象梦兆；期满见王，王考问见四人智慧胜通国术士十倍，留他们在前侍立直到古列元年。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫",
+    "placeRef": "但 1:18",
+    "approx": true,
+    "cast": [
+     "nebuchadnezzar",
+     "ashpenaz",
+     "daniel",
+     "hananiah",
+     "mishael",
+     "azariah"
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "王作梦难解下令灭巴比伦哲士",
+    "event": "尼布甲尼撒在位第二年作梦心烦，召术士与迦勒底人既说出梦又讲解；众人称世上无人能解，王大怒下令灭绝巴比伦一切哲士并搜寻但以理。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫",
+    "placeRef": "但 2:1",
+    "approx": true,
+    "cast": [
+     "nebuchadnezzar"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "但 2:5"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 14,
+    "to": 23,
+    "title": "求宽限并与三友同祷蒙显明奥秘",
+    "event": "但以理婉言问护卫长亚略并入宫求王宽限，回居所约哈拿尼雅等三友同求天上神施怜悯；夜间异象显明奥秘，但以理作诗赞美神。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦但以理居所",
+    "placeRef": "但 2:17",
+    "approx": true,
+    "cast": [
+     "daniel",
+     "arioch",
+     "nebuchadnezzar",
+     "hananiah",
+     "mishael",
+     "azariah"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "但 2:17"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 24,
+    "to": 45,
+    "title": "但以理述巨像之梦并解四国兴替",
+    "event": "亚略急领但以理见王；但以理归荣耀与神，述说王梦见金头银胸铜腹铁腿半铁半泥脚大像被非人手凿石击碎成大山，讲解列国兴替与神永存之国。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫",
+    "placeRef": "但 2:24",
+    "approx": true,
+    "cast": [
+     "daniel",
+     "arioch",
+     "nebuchadnezzar"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 46,
+    "to": 49,
+    "title": "王下拜高升但以理与三友治省",
+    "event": "尼布甲尼撒俯伏向但以理下拜，承认以色列神为万神之神万王之主，立但以理掌管巴比伦全哲士并依其所求派沙得拉等三人治理省务。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦朝廷",
+    "placeRef": "但 2:48",
+    "approx": true,
+    "cast": [
+     "nebuchadnezzar",
+     "daniel",
+     "hananiah",
+     "mishael",
+     "azariah"
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "杜拉平原立金像召众官俯伏敬拜",
+    "event": "尼布甲尼撒造高六十肘宽六肘金像立在巴比伦省杜拉平原，召各国各省官员齐集开光，传令一听各样乐器声即须俯伏敬拜否则扔入烈火窑。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦省杜拉平原",
+    "placeRef": "但 3:1",
+    "cast": [
+     "nebuchadnezzar"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "但 3:3"
+     }
+    ],
+    "stage": {
+     "lat": 32.47,
+     "lon": 44.45,
+     "label": "巴比伦杜拉平原",
+     "clearKm": 5
+    },
+    "approx": true,
+    "placeNote": "经文记尼布甲尼撒在巴比伦省杜拉平原立金像并设烈火窑，台口取巴比伦城南平原示意。"
+   },
+   {
+    "from": 8,
+    "to": 18,
+    "title": "三友被控不拜金像在王前坚拒",
+    "event": "迦勒底人控告沙得拉、米煞、亚伯尼歌不拜金像；王震怒再予机会，三友当面坚定回答神必拯救，即或不然也决不事奉别神与金像。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦杜拉平原",
+    "placeRef": "但 3:13",
+    "cast": [
+     "nebuchadnezzar",
+     "hananiah",
+     "mishael",
+     "azariah"
+    ],
+    "stage": {
+     "lat": 32.47,
+     "lon": 44.45,
+     "label": "巴比伦杜拉平原",
+     "clearKm": 5
+    },
+    "approx": true,
+    "placeNote": "经文记尼布甲尼撒在巴比伦省杜拉平原立金像并设烈火窑，台口取巴比伦城南平原示意。"
+   },
+   {
+    "from": 19,
+    "to": 25,
+    "title": "火窑烧热七倍三友被扔见第四人",
+    "event": "王令将窑烧热七倍，壮士捆绑三友扔入火中反被烈焰烧死；尼布甲尼撒却惊见四人在火中游行毫发无伤，第四个相貌好像神子。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦杜拉平原火窑",
+    "placeRef": "但 3:20",
+    "cast": [
+     "nebuchadnezzar",
+     "hananiah",
+     "mishael",
+     "azariah"
+    ],
+    "stage": {
+     "lat": 32.47,
+     "lon": 44.45,
+     "label": "巴比伦杜拉平原",
+     "clearKm": 5
+    },
+    "approx": true,
+    "placeNote": "经文记尼布甲尼撒在巴比伦省杜拉平原立金像并设烈火窑，台口取巴比伦城南平原示意。"
+   },
+   {
+    "from": 26,
+    "to": 30,
+    "title": "三友无伤出火窑王下旨禁谤神",
+    "event": "三友从烈火窑出来，众人察看其身体头发衣裳全无火燎痕迹；王称颂神差遣使者救仆人，降旨严禁各国谤渎他们的神并高升三人。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦省",
+    "placeRef": "但 3:30",
+    "cast": [
+     "nebuchadnezzar",
+     "hananiah",
+     "mishael",
+     "azariah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "但 3:27"
+     },
+     {
+      "kind": "house",
+      "ref": "但 3:29"
+     }
+    ],
+    "stage": {
+     "lat": 32.47,
+     "lon": 44.45,
+     "label": "巴比伦杜拉平原",
+     "clearKm": 5
+    },
+    "approx": true,
+    "placeNote": "经文记尼布甲尼撒在巴比伦省杜拉平原立金像并设烈火窑，台口取巴比伦城南平原示意。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 18,
+    "title": "王晓谕万民述大树被伐七期之梦",
+    "event": "尼布甲尼撒传旨万民宣述自己安居宫中梦见顶天大树荫庇众生却被守望圣者下令伐倒、留树不并赐兽心经七期，诸哲士不能解乃召伯提沙撒。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫",
+    "placeRef": "但 4:4",
+    "quiet": true,
+    "cast": [
+     "nebuchadnezzar",
+     "daniel"
+    ],
+    "scene": [
+     {
+      "kind": "palace",
+      "ref": "但 4:4"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "approx": true,
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 19,
+    "to": 27,
+    "title": "但以理解大树梦并劝王行义",
+    "event": "但以理惊讶片时后解明大树即威势及天的王，王必被赶出吃草如牛经七期方知至高者掌权然后复国；末了劝王行公义怜悯穷人以延长平安。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫",
+    "placeRef": "但 4:18",
+    "approx": true,
+    "cast": [
+     "daniel",
+     "nebuchadnezzar"
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "scene": [],
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 28,
+    "to": 37,
+    "title": "王夸大巴比伦失位吃草七期满",
+    "event": "十二个月后王游行宫中夸耀大巴比伦自建京都，话未毕天声降临革其王位；王被赶出吃草如牛直待七期满举目望天聪明复归，称颂至高天上之王。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦王宫与野地",
+    "placeRef": "但 4:29",
+    "cast": [
+     "nebuchadnezzar"
+    ],
+    "scene": [
+     {
+      "kind": "palace",
+      "ref": "但 4:29"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "approx": true,
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "伯沙撒大宴用圣殿器见指写字",
+    "event": "伯沙撒王宴请一千大臣，命取尼布甲尼撒从耶路撒冷殿中掠来的金银器皿饮酒赞美偶像；忽见人指头在粉墙写字，王惊恐失色双膝相碰。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦宴宫",
+    "placeRef": "但 5:1",
+    "approx": true,
+    "cast": [
+     "belshazzar"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "count": 1000,
+      "ref": "但 5:1"
+     },
+     {
+      "kind": "palace",
+      "ref": "但 5:5"
+     },
+     {
+      "kind": "menorah",
+      "ref": "但 5:5"
+     },
+     {
+      "kind": "temple",
+      "ref": "但 5:3"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 10,
+    "to": 16,
+    "title": "太后举荐但以理王许以紫袍金链",
+    "event": "巴比伦诸哲士皆不能读墙上文字，太后入宴宫举荐先王所立领袖但以理善释谜语；王召但以理入内，许诺若能读解必穿紫袍戴金链位列第三。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦宴宫",
+    "placeRef": "但 5:10",
+    "approx": true,
+    "cast": [
+     "queen_mother",
+     "belshazzar",
+     "daniel"
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 17,
+    "to": 31,
+    "title": "解壁书当夜伯沙撒被杀亡国",
+    "event": "但以理辞谢赏赐并责王不鉴尼布甲尼撒教训竟以圣殿器皿自高，讲解壁书乃神数算年日、称在天平显出亏欠、国归玛代波斯；当夜王被杀，大利乌取国。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦",
+    "placeRef": "但 5:30",
+    "approx": true,
+    "cast": [
+     "daniel",
+     "belshazzar",
+     "darius"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "群臣嫉妒请王立三十日禁祷令",
+    "event": "大利乌立一百二十总督及三总长，欲立忠心超群的但以理治国；总长总督找不着过失，遂谋诱王加盖玉玺立三十日内向王以外神人求告即扔狮子坑之禁令。",
+    "placeId": "ke_babylon",
+    "placeLabel": "玛代波斯朝廷",
+    "placeRef": "但 6:1",
+    "approx": true,
+    "cast": [
+     "darius",
+     "daniel"
+    ],
+    "scene": [
+     {
+      "kind": "palace",
+      "ref": "但 6:3"
+     },
+     {
+      "kind": "lion",
+      "ref": "但 6:7"
+     },
+     {
+      "kind": "pit",
+      "ref": "但 6:7"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 10,
+    "to": 17,
+    "title": "但以理开窗祷告被控扔狮子坑",
+    "event": "但以理知禁令已盖玺仍回家开向耶路撒冷之窗一日三次跪祷；仇敌抓住告发，王虽终日设法营救仍受定例所迫，忍痛下令将但以理扔入狮子坑并封石盖印。",
+    "placeId": "ke_babylon",
+    "placeLabel": "但以理家与狮子坑",
+    "placeRef": "但 6:10",
+    "approx": true,
+    "cast": [
+     "daniel",
+     "darius"
+    ],
+    "scene": [
+     {
+      "kind": "house",
+      "ref": "但 6:10"
+     },
+     {
+      "kind": "lion",
+      "ref": "但 6:16"
+     },
+     {
+      "kind": "pit",
+      "ref": "但 6:12"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 18,
+    "to": 28,
+    "title": "神封狮口出坑谗臣反受其害",
+    "event": "王终夜禁食难眠，黎明奔赴坑边哀呼；但以理答神差使者封住狮口毫发无伤；王欢喜救他上来，反将诬告者连家眷扔入坑中，又传旨万民敬畏活神。",
+    "placeId": "ke_babylon",
+    "placeLabel": "狮子坑与王宫",
+    "placeRef": "但 6:19",
+    "approx": true,
+    "cast": [
+     "darius",
+     "daniel"
+    ],
+    "scene": [
+     {
+      "kind": "lion",
+      "ref": "但 6:22"
+     },
+     {
+      "kind": "pit",
+      "ref": "但 6:23"
+     }
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "伯沙撒元年见四兽与人子驾云",
+    "event": "巴比伦王伯沙撒元年但以理夜见四风刮大海，狮熊豹及十角带小角的四兽相继上岸，又见亘古常在者坐烈火宝座审判展开案卷，人子驾天云而来得永存国度。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦",
+    "placeRef": "但 7:1",
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "approx": true,
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 15,
+    "to": 28,
+    "title": "侍立者解四兽四国圣民得国象",
+    "event": "但以理惊惶求问侍立者，得知四兽乃世上将兴之四王，十角后兴起的小角必折磨至高者圣民一载二载半载，然而审判者必夺其权柄使圣民永远得国。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦",
+    "placeRef": "但 7:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "scene": [],
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "8": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "乌莱河边见绵羊山羊与洁圣所",
+    "event": "伯沙撒三年但以理在异象中见自己身处以拦省书珊城乌莱河边，双角公绵羊正强盛时从西而来的独角公山羊直闯折断其角，大角折后生四角及践踏圣所的小角。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城乌莱河边（异象）",
+    "placeRef": "但 8:2",
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "approx": true,
+    "placeNote": "异象中以为在书珊城乌莱河边，肉身所在未明记",
+    "scene": [],
+    "stage": {
+     "lat": 32.189,
+     "lon": 48.248,
+     "label": "书珊城乌莱河边",
+     "clearKm": 4
+    }
+   },
+   {
+    "from": 15,
+    "to": 27,
+    "title": "加百列解玛代波斯希腊与末王",
+    "event": "但以理俯伏沉睡蒙加百列扶起讲解，指明双角绵羊为玛代波斯王、公山羊为希腊王，四角四国末时兴起面貌凶恶行毁灭之王非因人手灭亡；但以理病数日后复职。",
+    "placeId": "ke_susa",
+    "placeLabel": "书珊城乌莱河边（异象）",
+    "placeRef": "但 8:16",
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "approx": true,
+    "placeNote": "异象中以为在书珊城乌莱河边，肉身所在未明记",
+    "scene": [],
+    "stage": {
+     "lat": 32.189,
+     "lon": 48.248,
+     "label": "书珊城乌莱河边",
+     "clearKm": 4
+    }
+   }
+  ],
+  "9": [
+   {
+    "from": 1,
+    "to": 19,
+    "title": "查考七十年预言披麻为圣城祷",
+    "event": "玛代族大利乌元年，但以理从书上得知耶利米所记耶路撒冷荒凉七十年之数，遂禁食披麻蒙灰向神祷告认罪，恳求神转离烈怒眷顾荒凉圣所与称为神名下的城。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦（承上）",
+    "placeRef": "但 9:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "scene": [],
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 20,
+    "to": 27,
+    "title": "献晚祭时加百列指示七十个七",
+    "event": "但以理正祷告认罪，加百列于献晚祭时迅速飞来指教，宣告为本国圣城已定七十个七，包含重建城濠、受膏君被剪除、圣城再遭毁灭及行毁坏者结局。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦（承上）",
+    "placeRef": "但 9:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 32.542,
+     "lon": 44.421,
+     "label": "巴比伦王宫",
+     "clearKm": 3
+    },
+    "placeNote": "台口落于「巴比伦王宫」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "10": [
+   {
+    "from": 1,
+    "to": 21,
+    "title": "希底结河边悲伤见荣光使者",
+    "event": "古列第三年但以理禁戒美味悲伤三七日，正月二十四日在希底结大河边独见身穿细麻衣、腰束精金带、面如闪电的荣光异象而仆倒，蒙一像人者抚摸扶起赐力。",
+    "placeId": "ke_babylon",
+    "placeLabel": "希底结大河边（底格里斯河）",
+    "placeRef": "但 10:4",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 33.1,
+     "lon": 44.58,
+     "label": "希底结大河边",
+     "clearKm": 5
+    },
+    "placeNote": "经文记但以理在希底结大河（底格里斯河）边见异象，台口取巴比伦东北底格里斯河岸示意。"
+   }
+  ],
+  "11": [
+   {
+    "from": 1,
+    "to": 45,
+    "title": "指示波斯希腊与南北王历代争战",
+    "event": "站在希底结河边的使者续向但以理指示真确书所录之事：波斯四王兴起、勇敢王之国破裂为四、南方北方诸王连年结盟交锋、亵渎圣地以及末了自大之王的结局。",
+    "placeId": "ke_babylon",
+    "placeLabel": "希底结大河边（承上）",
+    "placeRef": "但 10:4",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 33.1,
+     "lon": 44.58,
+     "label": "希底结大河边",
+     "clearKm": 5
+    },
+    "placeNote": "经文记但以理在希底结大河（底格里斯河）边见异象，台口取巴比伦东北底格里斯河岸示意。"
+   }
+  ],
+  "12": [
+   {
+    "from": 1,
+    "to": 13,
+    "title": "宣末时复活与河上起誓封书",
+    "event": "指示末时大艰难、睡在尘埃中者复醒与智慧人发光如星；但以理又见河水以上穿细麻衣者起誓要到一载二载半载应验，并受命隐藏封住这书等候末期福分。",
+    "placeId": "ke_babylon",
+    "placeLabel": "希底结大河边（承上）",
+    "placeRef": "但 12:5",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "daniel"
+    ],
+    "stage": {
+     "lat": 33.1,
+     "lon": 44.58,
+     "label": "希底结大河边",
+     "clearKm": 5
+    },
+    "placeNote": "经文记但以理在希底结大河（底格里斯河）边见异象，台口取巴比伦东北底格里斯河岸示意。",
+    "scene": []
+   }
+  ]
+ }
+}

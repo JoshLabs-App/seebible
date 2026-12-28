@@ -1,0 +1,437 @@
+{
+ "book": "matt",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "耶稣和门徒将近耶路撒冷到了伯法其，打发两个门徒牵来驴和驴驹，骑上进城，众人把衣服和砍下的树枝铺在路上高呼和散那。进城后他进了神的殿，赶出买卖人，推倒兑换银钱之人的桌子和卖鸽子之人的凳子，在殿里治好瞎子瘸子，听见小孩子喊和散那。出城到伯大尼住宿，早晨回城饿了见路旁无花果树只有叶子，对树说话使它立刻枯干；回殿教训人时祭司长和长老质问权柄，主以约翰洗礼反问，并讲两个儿子与凶恶园户的比喻。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "橄榄山伯法其、伯大尼与耶路撒冷圣殿",
+  "ref": "太 21:1,12,17"
+ },
+ "time": {
+  "zh": "白昼至次日早晨",
+  "ref": "太 21:18",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "jesus_entry",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    0.2
+   ],
+   "action": "在伯法其打发门徒牵驴，骑驴驹进耶路撒冷",
+   "ref": "太 21:7",
+   "verses": "1-11",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -2.2,
+      0.0
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      -1.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciple_a_donkey",
+   "asset": "person.apostle.placeholder",
+   "anchor": "left",
+   "at": [
+    -4.3,
+    0.4
+   ],
+   "action": "奉差往对面村子牵驴和驴驹之一",
+   "ref": "太 21:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "门徒甲",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -2.8,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciple_b_donkey",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "left",
+   "at": [
+    -4.6,
+    -0.3
+   ],
+   "action": "奉差往对面村子牵驴和驴驹之二",
+   "ref": "太 21:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "门徒乙",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -2.8,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donkey_mother",
+   "asset": "fauna.donkey",
+   "anchor": "front-left",
+   "at": [
+    -3.2,
+    0.7
+   ],
+   "count": 1,
+   "action": "拴在村里的母驴，随驴驹被门徒牵来",
+   "ref": "太 21:2",
+   "verses": "2-7",
+   "registered": true,
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -2.0,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donkey_colt",
+   "asset": "fauna.donkey",
+   "anchor": "front-left",
+   "at": [
+    -3.8,
+    0.8
+   ],
+   "count": 1,
+   "action": "驴驹，门徒搭上衣服让耶稣骑着进城",
+   "ref": "太 21:7",
+   "verses": "2-9",
+   "registered": true,
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -2.1,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palm_branches",
+   "asset": "flora.palm_branch",
+   "anchor": "front-right",
+   "at": [
+    -1.4,
+    0.6
+   ],
+   "action": "众人砍下树枝铺在路上迎接",
+   "ref": "太 21:8",
+   "verses": "8-9",
+   "registered": true
+  },
+  {
+   "id": "crowd_entry",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "right",
+   "at": [
+    -0.8,
+    0.9
+   ],
+   "action": "铺衣服砍树枝高呼和散那，合城惊动答称加利利拿撒勒的先知",
+   "ref": "太 21:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "迎主众人"
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -2.0
+   ],
+   "scale": 1.4,
+   "action": "耶路撒冷圣殿",
+   "ref": "太 21:12",
+   "verses": "12-46",
+   "registered": true
+  },
+  {
+   "id": "jesus_temple",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -0.2
+   ],
+   "action": "进殿赶出买卖人、医好瞎子瘸子，后出城到伯大尼住宿",
+   "ref": "太 21:12",
+   "verses": "12-17",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_entry",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      4.0,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "money_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.3
+   ],
+   "action": "兑换银钱之人的桌子被推倒",
+   "ref": "太 21:12",
+   "verses": "12-13",
+   "registered": true
+  },
+  {
+   "id": "doves",
+   "asset": "fauna.turtledove_pair",
+   "anchor": "right",
+   "at": [
+    2.6,
+    0.6
+   ],
+   "action": "殿里卖鸽子之人的鸽子",
+   "ref": "太 21:12",
+   "verses": "12-13",
+   "registered": true
+  },
+  {
+   "id": "blind_lame_temple",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-left",
+   "at": [
+    0.5,
+    0.5
+   ],
+   "action": "殿里的瞎子瘸子到耶稣跟前得医治",
+   "ref": "太 21:14",
+   "verses": "14",
+   "registered": true,
+   "label": "瞎子瘸子"
+  },
+  {
+   "id": "children_temple",
+   "asset": "person.child.placeholder",
+   "anchor": "front-left",
+   "at": [
+    1.6,
+    0.8
+   ],
+   "action": "小孩子在殿里喊着说和散那归于大卫的子孙",
+   "ref": "太 21:15",
+   "verses": "15-16",
+   "registered": true,
+   "label": "小孩子"
+  },
+  {
+   "id": "chief_priests_s2",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    2.9,
+    -0.3
+   ],
+   "count": 1,
+   "action": "祭司长和文士见奇事及小孩子呼喊就甚恼怒",
+   "ref": "太 21:15",
+   "verses": "15-16",
+   "registered": true,
+   "label": "祭司长"
+  },
+  {
+   "id": "jesus_fig",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    4.5,
+    0.2
+   ],
+   "action": "早晨回城饿了，对路旁有叶无果的无花果树说话",
+   "ref": "太 21:18",
+   "verses": "18-22",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_temple",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      5.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_fig",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    3.8,
+    0.8
+   ],
+   "count": 1,
+   "action": "见无花果树立刻枯干便希奇询问",
+   "ref": "太 21:20",
+   "verses": "18-22",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "fig_tree",
+   "asset": "flora.withered_fig_tree",
+   "anchor": "right",
+   "at": [
+    5.7,
+    0.0
+   ],
+   "action": "路旁一棵有叶无果的无花果树立刻枯干",
+   "ref": "太 21:19",
+   "verses": "19-21",
+   "registered": true
+  },
+  {
+   "id": "jesus_debate",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.3
+   ],
+   "action": "回殿教训人，以约翰洗礼反问并设两个儿子与凶恶园户之喻",
+   "ref": "太 21:23",
+   "verses": "23-46",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_fig"
+  },
+  {
+   "id": "elders_priests",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-right",
+   "at": [
+    2.4,
+    -0.1
+   ],
+   "count": 1,
+   "action": "祭司长和民间长老质问耶稣仗着什么权柄",
+   "ref": "太 21:23",
+   "verses": "23-46",
+   "registered": true,
+   "label": "祭司长老"
+  },
+  {
+   "id": "pharisees_s4",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    3.1,
+    0.3
+   ],
+   "count": 1,
+   "action": "听出比喻是指着自己说的，想要捉拿他却怕众人",
+   "ref": "太 21:45",
+   "verses": "45-46",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "crowd_s4",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "action": "在殿里听训的百姓，都以约翰和耶稣为先知",
+   "ref": "太 21:26",
+   "verses": "26-46",
+   "registered": true,
+   "label": "百姓众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "牵驴驹在欢呼中荣入圣城",
+   "focus": [
+    "jesus_entry",
+    "disciple_a_donkey",
+    "disciple_b_donkey",
+    "donkey_mother",
+    "donkey_colt",
+    "palm_branches",
+    "crowd_entry"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-17",
+   "title": "洁净圣殿医病与出城宿伯大尼",
+   "focus": [
+    "temple",
+    "jesus_temple",
+    "money_table",
+    "doves",
+    "blind_lame_temple",
+    "children_temple",
+    "chief_priests_s2"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-22",
+   "title": "晨归咒诅路旁无花果树",
+   "focus": [
+    "jesus_fig",
+    "disciples_fig",
+    "fig_tree"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "23-46",
+   "title": "殿里论权柄与凶恶园户比喻",
+   "focus": [
+    "temple",
+    "jesus_debate",
+    "elders_priests",
+    "pharisees_s4",
+    "crowd_s4"
+   ]
+  }
+ ]
+}

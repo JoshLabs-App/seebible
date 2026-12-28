@@ -1,0 +1,60 @@
+{
+  "book": "prov",
+  "chapter": 22,
+  "status": "reviewed",
+  "description": "教导美名胜过大财、教养孩童走当行之道，戒挪移先祖地界并借荆棘网罗、街上狮子与深坑警世；自十七节起劝人侧耳听智慧人言语，不可在城门口欺压困苦人，专心倚靠耶和华。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 22:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 22:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "智慧人的言语书卷",
+      "ref": "箴 22:17",
+      "verses": "17-29",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-29",
+      "title": "美名胜大财与听从智慧言语",
+      "focus": [
+        "solomon",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+ "_说明": "2026-12-19 重画的 4 张地点横幅图的出图存档（D-553）。prompt 是发给模型的全文，referenceImagesInput 是一并输入模型的参考图文件名（出处见各图 banner.references）。原图与参考图在本机 assets-source/sprint-raw/landmarks-16x9/ 和 landmark-banner-refs/，不进库。",
+ "count": 4,
+ "items": [
+  {
+   "id": "ke_persepolis",
+   "file": "public/banners/landmarks/ke_persepolis.webp",
+   "model": "qwen_image_2.1_int8_convrot",
+   "workflow": "本机 ComfyUI，TextEncodeQwenImage21，euler/simple，25 步，CFG 3，1344×768，压成 1280×720 WebP",
+   "savedAt": "2026-12-19T14:37:03-0500",
+   "seed": 12,
+   "referenceImagesInput": [
+    "persepolis_chipiez_panorama.jpg",
+    "persepolis_chipiez_birdseye.jpg"
+   ],
+   "prompt": "Widescreen 16:9 historical reconstruction oil painting, classical landscape painting with visible fine brushwork, warm golden Levantine sunlight, soft sky with a few clouds, authentic ancient stonework and natural terrain, wide vista, borderless painting filling the whole frame. A quiet, still, uninhabited view of the place and its buildings only. Subject: the royal terrace of Persepolis around 470 BC in the reign of Xerxes, complete, newly built and in use, seen from the plain to the west, as in the reference reconstruction drawings by Charles Chipiez. A huge rectangular platform of large fitted grey limestone blocks, about fourteen metres high, stands against the bare rocky slope of a mountain rising directly behind it. Near the left end of the platform front a broad double staircase of two mirrored flights of shallow steps climbs to the top, leading to a square gatehouse of mud brick guarded by a pair of colossal winged human-headed bull statues. To the right, at the front edge of the terrace, stands the great Achaemenid Persian audience hall: an enormous square building with thick plastered mud-brick walls painted in bands of blue, red and gold glazed brick, four massive square corner towers, a flat timber roof with a parapet of stepped crenellations, and between the towers a deep shaded portico of two rows of six extremely tall, thin, fluted columns with bell-shaped bases and capitals of paired kneeling bulls carrying painted cedar beams. Behind it a second vast flat-roofed hall and several smaller flat-roofed Persian palaces with the same stepped parapets, doorways with Egyptian-style cavetto cornices, rows of cypress trees and palms in walled gardens between them. Everything whole, roofed, coloured and freshly maintained. Green irrigated fields and a dirt road on the plain in the foreground. Take the architecture, colours and decoration of the buildings from the first reference image and the layout of the terrace from the second, but paint the scene as a realistic sunlit oil landscape.",
+   "negativePrompt": "people, person, human figures, tiny figures, crowd, procession, travellers, soldiers, riders, faces, portrait, Jesus, halo, animals, camels, horses, text, letters, numbers, labels, signature, watermark, frame, border, ruins, broken columns, fallen stones, roofless buildings, excavation site, tourists, domes, minarets, church, cross, medieval castle, crusader fortress, modern buildings, asphalt road, power lines, cars, photograph, Greek temple, pediment, triangular gable, Doric columns, Ionic columns, Corinthian columns, marble entablature, Parthenon, monochrome stone buildings",
+   "replaces": "2026-12-07 的 gemini-nano-banana-2.1 版（记录见 landmark-banners-wave2.json）",
+   "replacedBecause": "画成了后来的残柱，不是当时的样子，本馆首页不摆这张。"
+  },
+  {
+   "id": "gp_nain",
+   "file": "public/banners/landmarks/gp_nain.webp",
+   "model": "qwen_image_2.1_int8_convrot",
+   "workflow": "本机 ComfyUI，TextEncodeQwenImage21，euler/simple，25 步，CFG 3，1344×768，压成 1280×720 WebP",
+   "savedAt": "2026-12-19T14:28:12-0500",
+   "seed": 41,
+   "referenceImagesInput": [
+    "nain_kfarnin.jpg"
+   ],
+   "prompt": "Widescreen 16:9 historical reconstruction oil painting, classical landscape painting with visible fine brushwork, warm golden Levantine sunlight, soft sky with a few clouds, authentic ancient stonework and natural terrain, wide vista, borderless painting filling the whole frame. A quiet, still, uninhabited view of the place and its buildings only. Subject: the small first-century village of Nain in Lower Galilee, seen from the edge of the Jezreel plain looking up at it. A cluster of low flat-roofed houses of rough dark fieldstone and pale limestone sits on the lower northern slope of a broad, rounded, scrub-covered hill. A single narrow dirt road climbs from ripe wheat fields in the foreground up to a plain stone gateway in the low wall at the edge of the village. Beside the road outside the village, a pale limestone outcrop has a few small square rock-cut tomb doorways. Olive trees, dry-stone terraces and thorny shrubs on the slope, morning light, the road empty. Use the reference photograph only for the shape of the rounded hill and the position of the village on its lower slope; replace every modern element with first-century buildings and a dirt road.",
+   "negativePrompt": "people, person, human figures, tiny figures, crowd, procession, travellers, soldiers, riders, faces, portrait, Jesus, halo, animals, camels, horses, text, letters, numbers, labels, signature, watermark, frame, border, ruins, broken columns, fallen stones, roofless buildings, excavation site, tourists, domes, minarets, church, cross, medieval castle, crusader fortress, modern buildings, asphalt road, power lines, cars, photograph",
+   "replaces": "2026-12-07 的 gemini-nano-banana-2.1 版（记录见 landmark-banners-wave2.json）",
+   "replacedBecause": "画面里画了耶稣正脸，本馆首页不摆这张。"
+  },
+  {
+   "id": "gp_tyre_sidon",
+   "file": "public/banners/landmarks/gp_tyre_sidon.webp",
+   "model": "qwen_image_2.1_int8_convrot",
+   "workflow": "本机 ComfyUI，TextEncodeQwenImage21，euler/simple，25 步，CFG 3，1344×768，压成 1280×720 WebP",
+   "savedAt": "2026-12-19T13:58:39-0500",
+   "seed": 21,
+   "referenceImagesInput": [],
+   "prompt": "Widescreen 16:9 historical reconstruction oil painting, classical landscape painting with visible fine brushwork, warm golden Levantine sunlight, soft sky with a few clouds, authentic ancient stonework and natural terrain, wide vista, borderless painting filling the whole frame. A quiet, still, uninhabited view of the place and its buildings only. Subject: the Phoenician port city of Tyre in the early first century AD, seen from the low coastal hills of the mainland looking west toward the sea. A rocky former island crowded with tall, tightly packed flat-roofed stone houses of several storeys lies offshore, joined to the mainland by a broad low sandy isthmus. On the north side of the city a sheltered harbour is enclosed by stone breakwaters, with wooden merchant ships with single square sails moored inside, and a second open anchorage lies on the south side. The Mediterranean coast curves away in sandy bays to left and right, blue sea to the horizon, late afternoon light. Olive trees and limestone rocks on the hillside in the foreground.",
+   "negativePrompt": "people, person, human figures, tiny figures, crowd, procession, travellers, soldiers, riders, faces, portrait, Jesus, halo, animals, camels, horses, text, letters, numbers, labels, signature, watermark, frame, border, ruins, broken columns, fallen stones, roofless buildings, excavation site, tourists, domes, minarets, church, cross, medieval castle, crusader fortress, modern buildings, asphalt road, power lines, cars, photograph",
+   "replaces": "2026-12-07 的 gemini-nano-banana-2.1 版（记录见 landmark-banners-wave2.json）",
+   "replacedBecause": "画面里画了耶稣正脸，本馆首页不摆这张。"
+  },
+  {
+   "id": "gp_emmaus",
+   "file": "public/banners/landmarks/gp_emmaus.webp",
+   "model": "qwen_image_2.1_int8_convrot",
+   "workflow": "本机 ComfyUI，TextEncodeQwenImage21，euler/simple，25 步，CFG 3，1344×768，压成 1280×720 WebP",
+   "savedAt": "2026-12-19T14:09:10-0500",
+   "seed": 31,
+   "referenceImagesInput": [],
+   "prompt": "Widescreen 16:9 historical reconstruction oil painting, classical landscape painting with visible fine brushwork, warm golden Levantine sunlight, soft sky with a few clouds, authentic ancient stonework and natural terrain, wide vista, borderless painting filling the whole frame. A quiet, still, uninhabited view of the place and its buildings only. Subject: a country road of the first century AD in the hills west of Jerusalem in early evening. A narrow unpaved road edged with rough kerb stones, with a few shallow rock-cut steps, winds downhill across terraced limestone hills planted with olive trees and vines toward a small village of low flat-roofed stone houses on a spur in the middle distance. Beyond, the hills fall away westward to a hazy lowland plain under a low golden sun, long shadows, the road empty.",
+   "negativePrompt": "people, person, human figures, tiny figures, crowd, procession, travellers, soldiers, riders, faces, portrait, Jesus, halo, animals, camels, horses, text, letters, numbers, labels, signature, watermark, frame, border, ruins, broken columns, fallen stones, roofless buildings, excavation site, tourists, domes, minarets, church, cross, medieval castle, crusader fortress, modern buildings, asphalt road, power lines, cars, photograph",
+   "replaces": "2026-12-07 的 gemini-nano-banana-2.1 版（记录见 landmark-banners-wave2.json）",
+   "replacedBecause": "画面里画了耶稣正脸，本馆首页不摆这张。"
+  }
+ ]
+}

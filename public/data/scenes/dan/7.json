@@ -1,0 +1,65 @@
+{
+ "book": "dan",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "巴比伦王伯沙撒元年，但以理在床上做梦看见四兽从海而出、亘古常在者坐宝座审判与人子驾云降临的异象，随后将梦的大略记录下来。（异象章不将四兽与天上异象画为实物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦（但以理居所）",
+  "ref": "但 7:1"
+ },
+ "time": {
+  "zh": "伯沙撒元年夜间",
+  "ref": "但 7:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "daniel",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "但以理夜间得异象并将梦的大略记录下来",
+   "ref": "但 7:1",
+   "verses": "1-28",
+   "registered": true,
+   "label": "但以理"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录夜间四兽与国度异象的书卷",
+   "ref": "但 7:1",
+   "verses": "1-28",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "夜间见四兽与人子得国异象",
+   "focus": [
+    "daniel",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-28",
+   "title": "领受异象讲解记念在心",
+   "focus": [
+    "daniel",
+    "scroll"
+   ]
+  }
+ ]
+}

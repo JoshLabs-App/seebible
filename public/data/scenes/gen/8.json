@@ -1,0 +1,232 @@
+{
+ "book": "gen",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "神记念挪亚和方舟里的一切走兽牲畜，叫风吹地，水势渐落，大渊的泉源和天上的窗户都闭塞了。七月十七日，方舟停在亚拉腊山上。四十天后挪亚开了方舟的窗户，放出一只乌鸦，又放出一只鸽子；鸽子晚上回到他那里，嘴里叼着一个新拧下来的橄榄叶子，他就知道地上的水退了。后来挪亚吩咐出方舟，他和妻子、儿子、儿妇并一切活物都出来了。挪亚为耶和华筑了一座坛，拿各类洁净的牲畜、飞鸟献在坛上为燔祭。",
+ "place": {
+  "id": "gen_ararat",
+  "zh": "亚拉腊山",
+  "ref": "创 8:4"
+ },
+ "time": {
+  "zh": "七月十七日起，未明示",
+  "ref": "创 8:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "4-22",
+   "id": "mountain",
+   "asset": "building.mountain_ararat",
+   "at": [
+    0.0,
+    -1.4
+   ],
+   "action": "方舟停在亚拉腊山上",
+   "ref": "创 8:4",
+   "scale": 1.4,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-22",
+   "id": "ark",
+   "asset": "building.ark_frame",
+   "at": [
+    0.6,
+    -0.6
+   ],
+   "action": "停在亚拉腊山上的方舟",
+   "ref": "创 8:4",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-22",
+   "id": "noah",
+   "asset": "person.noah.prime",
+   "at": [
+    -1.4,
+    0.6
+   ],
+   "action": "开了方舟的窗户，放出乌鸦和鸽子，后来筑坛献祭",
+   "ref": "创 8:6",
+   "label": "挪亚",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      2.0,
+      0.9
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7",
+   "id": "raven",
+   "asset": "fauna.raven",
+   "at": [
+    -2.8,
+    -0.3
+   ],
+   "action": "挪亚放出乌鸦，飞来飞去，直到地上的水都干了",
+   "ref": "创 8:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-11",
+   "id": "dove",
+   "asset": "fauna.bird",
+   "at": [
+    1.9,
+    0.2
+   ],
+   "action": "挪亚放出的鸽子，傍晚回到他那里",
+   "ref": "创 8:8",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11",
+   "id": "olive_leaf",
+   "asset": "flora.olive_leaf",
+   "at": [
+    1.6,
+    0.35
+   ],
+   "action": "鸽子嘴里叼着新拧下来的橄榄叶子",
+   "ref": "创 8:11",
+   "scale": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-22",
+   "id": "shem",
+   "asset": "person.shem.prime",
+   "at": [
+    -0.4,
+    0.9
+   ],
+   "action": "挪亚的儿子闪，出了方舟",
+   "ref": "创 8:18",
+   "label": "闪",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-22",
+   "id": "ham",
+   "asset": "person.ham.prime",
+   "at": [
+    0.6,
+    0.9
+   ],
+   "action": "挪亚的儿子含，出了方舟",
+   "ref": "创 8:18",
+   "label": "含",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-22",
+   "id": "japheth",
+   "asset": "person.japheth.prime",
+   "at": [
+    1.4,
+    0.9
+   ],
+   "action": "挪亚的儿子雅弗，出了方舟",
+   "ref": "创 8:18",
+   "label": "雅弗",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-19",
+   "id": "beasts_out",
+   "asset": "fauna.sheep",
+   "at": [
+    -2.6,
+    0.8
+   ],
+   "action": "一切走兽牲畜各从其类，都出了方舟",
+   "ref": "创 8:19",
+   "count": 2,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-19",
+   "id": "birds_out",
+   "asset": "fauna.bird",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "一切飞鸟各从其类，都出了方舟",
+   "ref": "创 8:19",
+   "count": 2,
+   "spread": 0.7,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-22",
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "at": [
+    2.8,
+    0.5
+   ],
+   "action": "挪亚为耶和华筑的坛，献上燔祭",
+   "ref": "创 8:20",
+   "scale": 0.9,
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "方舟停在亚拉腊山",
+   "focus": [
+    "ark",
+    "mountain"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-14",
+   "title": "乌鸦与鸽子",
+   "focus": [
+    "noah",
+    "raven",
+    "dove",
+    "olive_leaf",
+    "ark"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-22",
+   "title": "出方舟筑坛献祭",
+   "focus": [
+    "noah",
+    "shem",
+    "ham",
+    "japheth",
+    "beasts_out",
+    "birds_out",
+    "altar"
+   ]
+  }
+ ]
+}

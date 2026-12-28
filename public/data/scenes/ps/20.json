@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 20,
+  "status": "reviewed",
+  "description": "大卫写诗为遭难之王代求，愿耶和华从圣所与锡安救助坚固王，记念一切供献并悦纳燔祭；会众奉神的名竖立旌旗夸胜，宣告有人靠车、有人靠马，但百姓唯独提到耶和华神的名而立得正直。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 20:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 20:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 20:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "出战前在锡安为王代求得胜",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

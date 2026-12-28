@@ -1,0 +1,301 @@
+{
+ "book": "mark",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "耶稣又进了迦百农，在房子里讲道，人多挤满门前；四个人拆通房顶，把瘫子连所躺卧的褥子缒下来，耶稣见他们的信心宣告赦罪并命瘫子拿褥子行走。后出到海边教训众人，经过税关呼召亚勒腓的儿子利未跟从，并在利未家里与税吏罪人及门徒坐席，回应文士与约翰门徒关于罪人同席和禁食之问。当安息日从麦地经过，门徒掐麦穗吃，耶稣以大卫吃陈设饼之事阐明安息日是为人设立的，人子也是安息日的主。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "迦百农房子、海边与加利利麦地",
+  "ref": "可 2:1"
+ },
+ "time": {
+  "zh": "过了些日子至安息日",
+  "ref": "可 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "house",
+   "asset": "building.cana_stone_house",
+   "anchor": "back-left",
+   "at": [
+    -0.8,
+    -2.3
+   ],
+   "action": "耶稣在迦百农讲道、被人拆通房顶的房子",
+   "ref": "可 2:1",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "bed_mat",
+   "asset": "prop.bed_mat_paralytic",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -1.0
+   ],
+   "action": "缒下瘫子的褥子，后由瘫子拿着回家",
+   "ref": "可 2:4",
+   "verses": "4-12",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.6
+   ],
+   "action": "在迦百农治瘫子、呼召利未、利未家坐席并论禁食与安息日",
+   "ref": "可 2:5",
+   "verses": "1-28",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      0.5,
+      -0.5
+     ]
+    },
+    {
+     "from": 23,
+     "at": [
+      -0.3,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paralytic",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.8,
+    -0.5
+   ],
+   "action": "被拆通房顶缒下得赦罪并起来拿褥子出走的瘫子",
+   "ref": "可 2:3",
+   "verses": "3-12",
+   "registered": true,
+   "label": "瘫子",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -2.2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "four_bearers",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -1.8,
+    -1.1
+   ],
+   "count": 1,
+   "action": "抬瘫子来见耶稣并拆通房顶的四个人",
+   "ref": "可 2:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "抬褥四人"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    -2.9,
+    0.6
+   ],
+   "count": 1,
+   "action": "挤满门前及海边就了耶稣来听道的众人",
+   "ref": "可 2:2",
+   "verses": "2-13",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    0.0
+   ],
+   "count": 1,
+   "action": "心里议论赦罪权柄并质问耶稣同税吏罪人吃饭的文士",
+   "ref": "可 2:6",
+   "verses": "6-16",
+   "registered": true,
+   "label": "文士"
+  },
+  {
+   "id": "levi_house",
+   "asset": "building.cana_stone_house",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -2.2
+   ],
+   "action": "利未家里坐席之处",
+   "ref": "可 2:15",
+   "verses": "15-22",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -1.0
+   ],
+   "action": "利未家里耶稣、门徒与税吏罪人同坐的席桌",
+   "ref": "可 2:15",
+   "verses": "15-17",
+   "registered": true
+  },
+  {
+   "id": "levi",
+   "asset": "person.matthew.apostle",
+   "anchor": "front-right",
+   "at": [
+    1.5,
+    -0.7
+   ],
+   "action": "在税关蒙召起来跟从，并在家里设席的亚勒腓之子利未",
+   "ref": "可 2:14",
+   "verses": "14-17",
+   "registered": true,
+   "label": "利未",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      1.6,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tax_collectors",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    2.9,
+    -0.7
+   ],
+   "action": "在利未家里与耶稣并门徒一同坐席的税吏和罪人",
+   "ref": "可 2:15",
+   "verses": "15-17",
+   "registered": true,
+   "label": "税吏罪人"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -1.4,
+    -0.4
+   ],
+   "count": 1,
+   "action": "在利未家同席并在安息日经麦地掐麦穗的门徒",
+   "ref": "可 2:15",
+   "verses": "15-28",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "john_disciples",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-left",
+   "at": [
+    0.2,
+    0.5
+   ],
+   "action": "同法利赛人来问耶稣门徒为何不禁食的约翰门徒",
+   "ref": "可 2:18",
+   "verses": "18-22",
+   "registered": true,
+   "label": "约翰门徒"
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "count": 1,
+   "action": "问禁食并责问门徒安息日掐麦穗的法利赛人",
+   "ref": "可 2:18",
+   "verses": "18-28",
+   "registered": true,
+   "label": "法利赛人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "迦百农拆房顶缒下瘫子",
+   "focus": [
+    "house",
+    "bed_mat",
+    "jesus",
+    "paralytic",
+    "four_bearers",
+    "scribes",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-17",
+   "title": "海边召税吏利未坐席",
+   "focus": [
+    "jesus",
+    "levi",
+    "levi_house",
+    "dining_table",
+    "tax_collectors",
+    "disciples",
+    "scribes"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-22",
+   "title": "论禁食与新郎同在",
+   "focus": [
+    "jesus",
+    "levi_house",
+    "john_disciples",
+    "pharisees",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "23-28",
+   "title": "安息日掐麦穗论安息日之主",
+   "focus": [
+    "jesus",
+    "disciples",
+    "pharisees"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "book": "1sam",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "撒母耳年纪老迈，立长子约珥、次子亚比亚在别是巴作士师；二人贪图财利、收受贿赂、屈枉正直。以色列众长老聚集来到拉玛见撒母耳求立王；撒母耳不喜悦而祷告神，神命他依从并警戒百姓那王必征用儿女田产牛羊，百姓仍定意要王。",
+ "place": {
+  "id": "ex_ramah",
+  "zh": "别是巴 · 拉玛",
+  "ref": "撒上 8:4"
+ },
+ "time": {
+  "zh": "白昼长老求立王议事",
+  "ref": "撒上 8:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "samuel",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.4
+   ],
+   "action": "年纪老迈在拉玛接见众长老，祷告神并传讲警戒",
+   "ref": "撒上 8:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "撒母耳"
+  },
+  {
+   "id": "joel",
+   "asset": "person.joel.adult",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.3
+   ],
+   "action": "撒母耳长子，在别是巴作士师却贪利屈枉正直",
+   "ref": "撒上 8:2",
+   "verses": "1-3",
+   "registered": true,
+   "label": "约珥"
+  },
+  {
+   "id": "abiah",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2,
+    0.5
+   ],
+   "action": "撒母耳次子，在别是巴作士师却受贿屈枉正直",
+   "ref": "撒上 8:2",
+   "verses": "1-3",
+   "registered": true,
+   "label": "亚比亚"
+  },
+  {
+   "id": "ramah_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.8
+   ],
+   "action": "撒母耳在拉玛的居所",
+   "ref": "撒上 8:4",
+   "verses": "4-22",
+   "registered": true
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "聚到拉玛向撒母耳坚决求立王，后各自回城",
+   "ref": "撒上 8:4",
+   "verses": "4-22",
+   "registered": true,
+   "label": "众长老",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      -3.2,
+      0.7
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "别是巴 · 撒母耳二子屈枉正直",
+   "focus": [
+    "joel",
+    "abiah",
+    "samuel"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-22",
+   "title": "聚集拉玛 · 长老执意求立王",
+   "focus": [
+    "ramah_house",
+    "samuel",
+    "elders"
+   ]
+  }
+ ]
+}

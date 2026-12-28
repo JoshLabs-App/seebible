@@ -1,0 +1,56 @@
+{
+  "book": "2cor",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "劝不可徒受神恩，细数鞭打监禁劳苦与廉洁忍耐中显为神的用人；敞开心肠呼吁哥林多人报以宽宏之心，警告不可与不信者同负一轭并当从不洁中分别归主。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）",
+    "ref": "林后 7:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林后 6:1",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林后 6:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "忍耐患难与勿同负不信轭",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

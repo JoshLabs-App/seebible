@@ -1,0 +1,14 @@
+{
+  "cityId": "jericho_shiloh",
+  "sourceName": "OpenBible.info Bible Geocoding (CC-BY) & Kenyon / Finkelstein / Zertal Surveys",
+  "sourceUrl": "https://www.openbible.info/geo/",
+  "frozenDate": "2026-12-09",
+  "notes": "约旦河谷青铜/铁器初期遗址：耶利哥（Tell es-Sultan, -220 m）、吉甲地区、示罗（Khirbet Seilun）、以巴路山与示剑。",
+  "locations": [
+    { "id": "jericho_tell_sultan", "nameZh": "耶利哥古城（Tell es-Sultan）", "nameEn": "Jericho (Tell es-Sultan)", "lat": 31.870000, "lon": 35.443500, "elevationM": -220, "certainty": "考古确凿", "note": "世界最古有城垣遗址之一，含斜坡土垣石护墙、泥砖城墙与长流泉" },
+    { "id": "gilgal_jordan_valley", "nameZh": "吉甲地区（约旦河西近耶利哥）", "nameEn": "Gilgal", "lat": 31.855000, "lon": 35.475000, "elevationM": -265, "certainty": "两说并陈", "note": "约书亚记渡约旦河首营地，今址在 Khirbet el-Mafjar / Jiljuliyeh 及亚当·泽塔尔所发现的脚印形围石之间并存多说" },
+    { "id": "tel_shiloh", "nameZh": "示罗（Tel Shiloh / Khirbet Seilun）", "nameEn": "Shiloh", "lat": 32.055800, "lon": 35.289500, "elevationM": 695, "certainty": "考古确凿", "note": "以法莲山地中心，士师至撒母耳幼年时期会幕长期安放之古城址" },
+    { "id": "mount_ebal_altar", "nameZh": "以巴路山（El-Burnat 遗址点）", "nameEn": "Mount Ebal (El-Burnat)", "lat": 32.233000, "lon": 35.272000, "elevationM": 870, "certainty": "两说并陈", "note": "Adam Zertal 1982–1989 发掘出铁器时代 I 矩形石坛结构；关于是约书亚记祭坛还是瞭望哨所两说并陈" },
+    { "id": "shechem_tell_balata", "nameZh": "示剑古城（Tell Balata）", "nameEn": "Shechem", "lat": 32.213000, "lon": 35.282000, "elevationM": 510, "certainty": "考古确凿", "note": "以巴路山与基利心山之间隘口咽喉古城，存石筑斜坡土垣、东门与 Migdal 神庙基址" }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "book": "rom",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "述说因信称义借主耶稣基督得与神相和、进入恩典并欢喜盼望神荣耀；神借基督在人还作罪人时舍命显明大爱，使人免去忿怒得与神和好。对比罪与死借亚当一人入了世界，而神的恩典与赏赐借耶稣基督一人的顺从更临到众人；罪在那里显多，恩典就更显多并借义作王直到永生。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "罗 5:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 5:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "因信称义借基督得与神和好",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-21",
+      "title": "亚当一人犯罪与基督恩典作王",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

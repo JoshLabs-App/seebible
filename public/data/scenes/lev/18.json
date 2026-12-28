@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "耶和华在西奈山对摩西晓谕以色列人：不可效法埃及地和迦南地的恶俗，严禁骨肉乱伦与可憎淫行，总要谨守耶和华的律例典章。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山营地",
+  "ref": "利 18:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 18:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 18:1",
+   "verses": "1-30",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 18:1",
+   "verses": "1-30",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.5
+   ],
+   "action": "西奈山下以色列营帐",
+   "ref": "利 18:2",
+   "verses": "1-30",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-30",
+   "title": "不可效法外邦恶俗与乱伦",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "camp_tent"
+   ]
+  }
+ ]
+}

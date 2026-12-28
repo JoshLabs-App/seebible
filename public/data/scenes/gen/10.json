@@ -1,0 +1,159 @@
+{
+ "book": "gen",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "挪亚的儿子闪、含、雅弗的后代记在下面，洪水以后他们都生了儿子。雅弗的后代分开居住海岛，各随各的方言、宗族立国。含的儿子有古实、麦西、弗、迦南；古实生宁录，他是世上英雄之首，在耶和华面前是个英勇的猎户，他国的起头是巴别、以力、亚甲、甲尼，都在示拿地；他又从那地出来往亚述去，建造尼尼微。闪的后代各随他们的宗族、方言，所住的地土、邦国。洪水以后，他们在地上分为邦国。",
+ "place": {
+  "id": "gen_babel",
+  "zh": "巴别 · 示拿地",
+  "ref": "创 10:10"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-5",
+   "id": "japheth",
+   "asset": "person.japheth.prime",
+   "at": [
+    -1.8,
+    0.6
+   ],
+   "action": "挪亚的儿子雅弗，后代分开居住海岛",
+   "ref": "创 10:1",
+   "label": "雅弗",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-7",
+   "id": "ham",
+   "asset": "person.ham.prime",
+   "at": [
+    -1.8,
+    0.6
+   ],
+   "action": "挪亚的儿子含，生古实、麦西、弗、迦南",
+   "ref": "创 10:6",
+   "label": "含",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-12",
+   "id": "nimrod",
+   "asset": "person.nimrod.prime",
+   "at": [
+    -0.2,
+    0.6
+   ],
+   "action": "古实生宁录，他是世上英雄之首，在耶和华面前是个英勇的猎户",
+   "ref": "创 10:8",
+   "label": "宁录",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-12",
+   "id": "babel",
+   "asset": "building.babel_city",
+   "at": [
+    1.6,
+    -0.9
+   ],
+   "action": "宁录的国起头是巴别，在示拿地",
+   "ref": "创 10:10",
+   "scale": 0.9,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-12",
+   "id": "akkad",
+   "asset": "building.akkad_city",
+   "at": [
+    3.2,
+    -0.6
+   ],
+   "action": "宁录的国还有以力、亚甲、甲尼，都在示拿地",
+   "ref": "创 10:10",
+   "scale": 0.9,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-12",
+   "id": "nineveh",
+   "asset": "building.nineveh_great_city",
+   "at": [
+    -2.6,
+    -0.8
+   ],
+   "action": "宁录往亚述去，建造尼尼微",
+   "ref": "创 10:11",
+   "scale": 0.9,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-32",
+   "id": "shem",
+   "asset": "person.shem.prime",
+   "at": [
+    -1.0,
+    0.6
+   ],
+   "action": "闪是雅弗的哥哥，是希伯来全族之祖，后代各随宗族、方言分为邦国",
+   "ref": "创 10:21",
+   "label": "闪",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "雅弗的后代分散列国",
+   "focus": [
+    "japheth"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-7",
+   "title": "含的儿子",
+   "focus": [
+    "ham"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "8-12",
+   "title": "宁录建国示拿",
+   "focus": [
+    "nimrod",
+    "babel",
+    "akkad",
+    "nineveh"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "13-20",
+   "title": "含的后代各立邦国",
+   "focus": []
+  },
+  {
+   "id": "s5",
+   "verses": "21-32",
+   "title": "闪的后代各随宗族分邦",
+   "focus": [
+    "shem"
+   ]
+  }
+ ]
+}

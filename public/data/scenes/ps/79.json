@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 79,
+  "status": "reviewed",
+  "description": "亚萨哀哭外邦人进入神产业污秽圣殿、使耶路撒冷变成荒堆，仆人尸首竟成天空飞鸟与地上野兽的食物；恳求神赦免先祖与己罪伸流血之冤，让神草场的羊永远称谢赞美。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 79:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 79:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 79:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "哀悼圣殿被污耶路撒冷成荒堆",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

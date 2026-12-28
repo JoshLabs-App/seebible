@@ -1,0 +1,273 @@
+{
+ "book": "mark",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "耶稣在圣殿设凶恶园户杀害园主仆人与爱子的比喻，祭司长等人看出是指着自己说的却因惧怕百姓离开。随后法利赛人与希律党问纳税给该撒可以不可以，主看银钱答「该撒的物当归给该撒，神的物当归给神」；撒都该人以七兄弟娶妻设问复活，主引摩西书明神乃是活人的神；一文士问最大诫命，主以爱神爱人作答并赞他离神的国不远。主在殿里教训大卫称基督为主，警诫防备好穿长衣游行的文士；最后对银库坐着，见财主多投而穷寡妇投两个小钱，称赞她把自己一切养生的都投上了。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷圣殿与银库",
+  "ref": "可 12:1,35,41"
+ },
+ "time": {
+  "zh": "在殿里教训人时",
+  "ref": "可 12:35",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.6
+   ],
+   "scale": 1.45,
+   "action": "耶路撒冷希律圣殿及殿内银库所在处",
+   "ref": "可 12:35",
+   "verses": "1-44",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.4
+   ],
+   "action": "设园户喻、答各方试探辩论、殿里教训并坐对银库称赞穷寡妇",
+   "ref": "可 12:1",
+   "verses": "1-44",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 41,
+     "at": [
+      1.1,
+      -0.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leaders_parable",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    1.1,
+    -0.5
+   ],
+   "count": 1,
+   "action": "听出园户比喻是指着他们说的想捉拿他，怕百姓于是离开走了",
+   "ref": "可 12:12",
+   "verses": "1-12",
+   "registered": true,
+   "label": "祭司长等",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      2.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_parable",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -1.15,
+    -0.15
+   ],
+   "action": "在圣殿周围听耶稣设喻的百姓",
+   "ref": "可 12:12",
+   "verses": "1-12",
+   "registered": true,
+   "label": "百姓"
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    0.85,
+    0.2
+   ],
+   "count": 1,
+   "action": "同希律党被打发来，拿纳税给该撒的话陷害试探耶稣",
+   "ref": "可 12:13",
+   "verses": "13-17",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "herodians",
+   "asset": "person.royal_official.adult",
+   "anchor": "right",
+   "at": [
+    1.65,
+    -0.2
+   ],
+   "action": "同法利赛人拿银钱问纳税给该撒可否，听答后甚希奇",
+   "ref": "可 12:13",
+   "verses": "13-17",
+   "registered": true,
+   "label": "希律党"
+  },
+  {
+   "id": "sadducees",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    0.15
+   ],
+   "action": "常说没有复活的事，以七弟兄娶妻设问复活",
+   "ref": "可 12:18",
+   "verses": "18-27",
+   "registered": true,
+   "label": "撒都该人"
+  },
+  {
+   "id": "scribe",
+   "asset": "person.royal_official.adult",
+   "anchor": "left",
+   "at": [
+    -0.85,
+    -0.35
+   ],
+   "action": "听见辩论晓得答得好，问哪是第一要紧的诫命，蒙赞离神国不远",
+   "ref": "可 12:28",
+   "verses": "28-34",
+   "registered": true,
+   "label": "文士"
+  },
+  {
+   "id": "crowd_teaching",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -1.25,
+    -0.3
+   ],
+   "action": "在殿里喜欢听耶稣教训大卫称基督为主，并投钱入库的众人",
+   "ref": "可 12:37",
+   "verses": "35-44",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "rich_donors",
+   "asset": "person.royal_official.adult",
+   "anchor": "right",
+   "at": [
+    2.1,
+    -0.35
+   ],
+   "action": "往圣殿银库里投了若干钱的财主",
+   "ref": "可 12:41",
+   "verses": "41-44",
+   "registered": true,
+   "label": "财主"
+  },
+  {
+   "id": "widow",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    0.35,
+    -0.3
+   ],
+   "action": "来到圣殿银库前投入两个小钱，把一切养生的都投上了",
+   "ref": "可 12:42",
+   "verses": "42-44",
+   "registered": true,
+   "label": "穷寡妇",
+   "walk": [
+    {
+     "from": 42,
+     "at": [
+      0.75,
+      -1.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "back-left",
+   "at": [
+    1.85,
+    -1.1
+   ],
+   "count": 1,
+   "action": "听耶稣叫来称赞穷寡妇所投比众人更多",
+   "ref": "可 12:43",
+   "verses": "43-44",
+   "registered": true,
+   "label": "门徒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "设凶恶园户杀害爱子的比喻",
+   "focus": [
+    "temple",
+    "jesus",
+    "leaders_parable",
+    "crowd_parable"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-17",
+   "title": "答法利赛人与希律党纳税银钱",
+   "focus": [
+    "temple",
+    "jesus",
+    "pharisees",
+    "herodians"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-27",
+   "title": "驳撒都该人明神乃活人的神",
+   "focus": [
+    "temple",
+    "jesus",
+    "sadducees"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "28-34",
+   "title": "答文士最大诫命赞其近神国",
+   "focus": [
+    "temple",
+    "jesus",
+    "scribe"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "35-44",
+   "title": "殿里论大卫之主并赞穷寡妇两钱",
+   "focus": [
+    "temple",
+    "jesus",
+    "crowd_teaching",
+    "rich_donors",
+    "widow",
+    "disciples"
+   ]
+  }
+ ]
+}

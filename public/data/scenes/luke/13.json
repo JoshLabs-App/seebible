@@ -1,0 +1,192 @@
+{
+ "book": "luke",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "有人报彼拉多使加利利人血搀杂在祭物中，耶稣连同西罗亚楼倒塌事件警诫众若不悔改都要如此灭亡，并设无花果树三年不结果之喻。安息日在会堂教训人时，按手医好病了十八年弯腰的女人，反驳气忿的管会堂的，并设芥菜种与面酵之喻。往耶路撒冷经过各城各乡劝努力进窄门；几个法利赛人来告希律想杀他，主称先知必在耶路撒冷丧命，并为耶路撒冷哀哭。",
+ "place": {
+  "id": "gp_bethany_jordan",
+  "zh": "往耶路撒冷途中 · 会堂与各城各乡",
+  "ref": "路 13:10"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "synagogue",
+   "asset": "building.synagogue",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.0
+   ],
+   "action": "安息日耶稣在其中教训人并医治驼背女人的会堂",
+   "ref": "路 13:10",
+   "verses": "10-21",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    -0.5
+   ],
+   "action": "劝悔改、会堂按手医治驼背女人、往耶路撒冷沿途教训",
+   "ref": "路 13:2",
+   "verses": "1-35",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.0,
+      -0.6
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      1.5,
+      -0.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bent_woman",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.85,
+    -0.05
+   ],
+   "action": "病了十八年驼背，蒙耶稣叫过来按手立刻直起腰归荣耀与神",
+   "ref": "路 13:11",
+   "verses": "11-17",
+   "registered": true,
+   "label": "驼背妇人",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -0.55,
+      -0.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synagogue_ruler",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    -0.25
+   ],
+   "action": "管会堂的气忿反对安息日治病，遭主反驳后敌人惭愧",
+   "ref": "路 13:14",
+   "verses": "14-17",
+   "registered": true,
+   "label": "管会堂的"
+  },
+  {
+   "id": "questioner",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-left",
+   "at": [
+    0.85,
+    0.45
+   ],
+   "action": "往耶路撒冷途中问主得救的人少吗",
+   "ref": "路 13:23",
+   "verses": "23-30",
+   "registered": true,
+   "label": "问主者"
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    2.45,
+    -0.1
+   ],
+   "count": 1,
+   "action": "几个法利赛人来对耶稣说希律想要杀你",
+   "ref": "路 13:31",
+   "verses": "31-35",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    -2.5,
+    0.2
+   ],
+   "count": 1,
+   "action": "报彼拉多杀加利利人之事、会堂因荣耀作为欢喜、沿途听教",
+   "ref": "路 13:1",
+   "verses": "1-35",
+   "registered": true,
+   "label": "众人",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      -1.55,
+      0.3
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      0.15,
+      0.65
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "论加利利人被害与悔改",
+   "focus": [
+    "jesus",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-21",
+   "title": "安息日会堂医驼背妇人",
+   "focus": [
+    "synagogue",
+    "jesus",
+    "bent_woman",
+    "synagogue_ruler",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-35",
+   "title": "劝进窄门与哀叹耶路撒冷",
+   "focus": [
+    "jesus",
+    "questioner",
+    "pharisees",
+    "crowd"
+   ]
+  }
+ ]
+}

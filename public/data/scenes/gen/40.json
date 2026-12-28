@@ -1,0 +1,202 @@
+{
+ "book": "gen",
+ "chapter": 40,
+ "status": "reviewed",
+ "description": "埃及王的酒政和膳长得罪了他们的主，被下在护卫长府内约瑟被囚的监里；护卫长派约瑟伺候他们，二人同夜各作一梦。约瑟见他们面带愁容，说：解梦不是出于神吗？酒政述说自己的梦，约瑟讲解说三天之内酒政必官复原职，求他在法老面前提说自己；膳长见解得吉利，也述说自己的梦，约瑟说三天之内法老必提出他的头，把他挂在木头上。到了第三天是法老的生日，他为众臣仆设摆筵席，把酒政和膳长从臣仆中提出来；酒政官复原职，把杯递在法老手中，膳长被挂起来，事情正如约瑟所解的话。酒政却不记念约瑟，竟忘了他。",
+ "place": {
+  "id": "gen_memphis_on",
+  "zh": "埃及 · 王的监与法老的宫",
+  "ref": "创 40:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 40:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "joseph",
+   "asset": "person.joseph_prime_prison_interpreter",
+   "at": [
+    -1.2,
+    0.8
+   ],
+   "action": "护卫长派他伺候同监的酒政和膳长；询问二人愁容，为他们讲解梦",
+   "ref": "创 40:4",
+   "label": "约瑟",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "cupbearer",
+   "asset": "person.cupbearer.egyptian",
+   "at": [
+    0.3,
+    0.9
+   ],
+   "action": "得罪王被下在监里的酒政，述说所作的梦",
+   "ref": "创 40:1",
+   "label": "酒政",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "baker",
+   "asset": "person.baker.egyptian",
+   "at": [
+    1.7,
+    0.9
+   ],
+   "action": "得罪王被下在监里的膳长，听了解梦后也述说所作的梦",
+   "ref": "创 40:1",
+   "label": "膳长",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "prison",
+   "asset": "building.prison_egyptian_hd",
+   "at": [
+    0.2,
+    -1.0
+   ],
+   "action": "护卫长府内约瑟被囚的监",
+   "ref": "创 40:3",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-23",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_joseph",
+   "at": [
+    -0.2,
+    0.8
+   ],
+   "action": "在自己的生日为众臣仆设摆筵席，提出酒政和膳长",
+   "ref": "创 40:20",
+   "label": "法老",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-23",
+   "id": "cupbearer_court",
+   "asset": "person.cupbearer.egyptian",
+   "at": [
+    1.4,
+    0.9
+   ],
+   "action": "官复原职，把杯递在法老手中，却忘了约瑟",
+   "ref": "创 40:21",
+   "label": "酒政",
+   "enterFrom": "cupbearer",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-21",
+   "id": "baker_court",
+   "asset": "person.baker.egyptian",
+   "at": [
+    2.8,
+    0.9
+   ],
+   "action": "与酒政一同被提出",
+   "ref": "创 40:20",
+   "label": "膳长",
+   "enterFrom": "baker",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-22",
+   "id": "servants",
+   "asset": "person.egyptian.placeholder",
+   "at": [
+    -2.4,
+    1.0
+   ],
+   "action": "法老生日筵席上的众臣仆",
+   "ref": "创 40:20",
+   "count": 2,
+   "spread": 0.6,
+   "label": "臣仆",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-22",
+   "id": "feast_table",
+   "asset": "prop.dining_table",
+   "at": [
+    0.2,
+    -0.8
+   ],
+   "action": "法老为众臣仆设摆的筵席",
+   "ref": "创 40:20",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21",
+   "id": "cup",
+   "asset": "prop.silver_cup",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "酒政递在法老手中的杯",
+   "ref": "创 40:21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "酒政与膳长下监",
+   "focus": [
+    "joseph",
+    "cupbearer",
+    "baker",
+    "prison"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-15",
+   "title": "解酒政的梦",
+   "focus": [
+    "joseph",
+    "cupbearer"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-19",
+   "title": "解膳长的梦",
+   "focus": [
+    "joseph",
+    "baker"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "20-23",
+   "title": "法老的生日",
+   "focus": [
+    "pharaoh",
+    "cupbearer_court",
+    "baker_court",
+    "feast_table"
+   ]
+  }
+ ]
+}

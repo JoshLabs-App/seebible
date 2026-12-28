@@ -1,0 +1,86 @@
+{
+  "book": "2thess",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "保罗、西拉、提摩太再致信帖撒罗尼迦教会，为他们在逼迫患难中信心格外增长、彼此相爱充足感恩夸口；阐明神公义审判必在主耶稣同大能天使从天显现时使受苦者得平安。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致帖撒罗尼迦）",
+    "ref": "帖后 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "帖后 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "帖后 1:1",
+      "verses": "1-12",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "保罗与同工在哥林多致信帖撒罗尼迦教会",
+      "ref": "帖后 1:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.5
+      ],
+      "action": "西拉同保罗具名致信",
+      "ref": "帖后 1:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "西拉"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "提摩太同保罗具名致信",
+      "ref": "帖后 1:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "提摩太"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "赞逼迫中忍耐与主来报应",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    }
+  ]
+}

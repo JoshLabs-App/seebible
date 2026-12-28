@@ -1,0 +1,256 @@
+{
+  "book": "1kgs",
+  "chapter": 13,
+  "status": "reviewed",
+  "description": "一个神人奉耶和华的命从犹大来到伯特利，向耶罗波安所站的坛呼叫，预言大卫家必生约西亚；耶罗波安伸手要拿住他，手就枯干，坛破裂，灰倾撒，神人祈祷后王的手复原；神人拒绝王的邀请，从别的路回去。伯特利的老先知骑驴追上他，诓哄他回家吃饭，神人违背耶和华的命，在路上被狮子咬死，驴和狮子站在尸身旁，老先知把他驮回自己的城里葬在自己的坟墓里。",
+  "place": {
+    "id": "ke_gibeah",
+    "zh": "伯特利",
+    "ref": "王上 13:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 13:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.5
+      ],
+      "action": "耶罗波安站在旁边烧香的伯特利的坛",
+      "ref": "王上 13:1",
+      "verses": "1-5",
+      "registered": true
+    },
+    {
+      "id": "altar_broken",
+      "asset": "building.ruins",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.4
+      ],
+      "action": "破裂的坛，灰倾撒在地",
+      "ref": "王上 13:5",
+      "verses": "5-10",
+      "registered": true
+    },
+    {
+      "id": "jeroboam",
+      "asset": "person.jeroboam.prime",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "站在坛旁烧香，伸手要拿住神人，手枯干后又复原",
+      "ref": "王上 13:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "耶罗波安"
+    },
+    {
+      "id": "man_of_god_a",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.5
+      ],
+      "action": "奉耶和华的命从犹大来的神人，向坛呼叫",
+      "ref": "王上 13:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "神人",
+      "walk": [
+        {
+          "from": 10,
+          "at": [
+            3.4,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oak",
+      "asset": "flora.oak.mamre",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.9
+      ],
+      "action": "神人坐在其下的橡树",
+      "ref": "王上 13:14",
+      "verses": "14-18",
+      "registered": true
+    },
+    {
+      "id": "man_of_god_b",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "action": "坐在橡树底下，被老先知诓哄回去吃饭",
+      "ref": "王上 13:14",
+      "verses": "14-22",
+      "registered": true,
+      "label": "神人",
+      "enterFrom": "man_of_god_a"
+    },
+    {
+      "id": "old_prophet_a",
+      "asset": "person.gad.seer",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.5
+      ],
+      "action": "住在伯特利的老先知，骑驴追赶神人，诓哄他回去吃饭",
+      "ref": "王上 13:13",
+      "verses": "11-22",
+      "registered": true,
+      "label": "老先知"
+    },
+    {
+      "id": "prophet_sons",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.7
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "将神人所行的事告诉父亲、并备驴的儿子们",
+      "ref": "王上 13:11",
+      "verses": "11-13",
+      "registered": true,
+      "label": "老先知子"
+    },
+    {
+      "id": "old_prophet_donkey",
+      "asset": "fauna.donkey",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.8
+      ],
+      "action": "儿子们为老先知备好的驴",
+      "ref": "王上 13:13",
+      "verses": "13-22",
+      "registered": true
+    },
+    {
+      "id": "meal",
+      "asset": "prop.dining_table",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.4
+      ],
+      "action": "神人与老先知坐席吃喝的桌子",
+      "ref": "王上 13:19",
+      "verses": "19-22",
+      "registered": true
+    },
+    {
+      "id": "lion",
+      "asset": "fauna.lion",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.4
+      ],
+      "action": "在路上遇见神人将他咬死、站在尸身旁边的狮子",
+      "ref": "王上 13:24",
+      "verses": "24-28",
+      "registered": true
+    },
+    {
+      "id": "donkey_road",
+      "asset": "fauna.donkey",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.5
+      ],
+      "action": "站在尸身旁边的驴",
+      "ref": "王上 13:24",
+      "verses": "24-28",
+      "registered": true
+    },
+    {
+      "id": "old_prophet_b",
+      "asset": "person.gad.seer",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.5
+      ],
+      "action": "备驴去看见神人尸身，驮回自己的城葬在自己的坟墓里",
+      "ref": "王上 13:27",
+      "verses": "27-33",
+      "registered": true,
+      "label": "老先知",
+      "enterFrom": "old_prophet_a"
+    },
+    {
+      "id": "grave",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        2.0,
+        -0.6
+      ],
+      "action": "老先知把神人葬在其中的自己的坟墓",
+      "ref": "王上 13:30",
+      "verses": "29-32",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "神人向伯特利的坛呼叫",
+      "focus": [
+        "altar",
+        "altar_broken",
+        "jeroboam",
+        "man_of_god_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-22",
+      "title": "老先知诓哄神人回家吃饭",
+      "focus": [
+        "oak",
+        "man_of_god_b",
+        "old_prophet_a",
+        "prophet_sons",
+        "old_prophet_donkey",
+        "meal"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "23-34",
+      "title": "神人被狮子咬死老先知葬他",
+      "focus": [
+        "lion",
+        "donkey_road",
+        "old_prophet_b",
+        "grave"
+      ]
+    }
+  ]
+}

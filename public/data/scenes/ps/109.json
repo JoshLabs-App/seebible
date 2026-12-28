@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 109,
+  "status": "reviewed",
+  "description": "大卫遭恶人用撒谎舌头怨恨控告、以恶报善围绕攻打，自己唯专心祈祷；恳求公义之神照恶人逼迫困苦穷乏人的行径报应之，并坚信耶和华必站在穷乏人右边施行拯救，自己在众人中间极力称谢。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 109:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 109:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 109:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-31",
+      "title": "遭诡诈恶人控告求神为穷乏伸冤",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

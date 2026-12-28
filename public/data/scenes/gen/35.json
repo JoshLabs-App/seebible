@@ -1,0 +1,290 @@
+{
+ "book": "gen",
+ "chapter": 35,
+ "status": "reviewed",
+ "description": "神吩咐雅各上伯特利去筑坛，雅各叫家中的人除掉外邦神，把神像和耳环藏在示剑的橡树底下，就起行；到了伯特利，他在那里筑了一座坛。利百加的奶母底波拉死了，葬在伯特利下边橡树底下；神又向雅各显现赐福，改名以色列，雅各在神与他说话的地方立了一统石柱。他们从伯特利起行，离以法他还有一段路程，拉结临产艰难，生了便雅悯就死了，葬在以法他的路旁，雅各在她的坟上立了一统碑。以色列在以得台那边支搭帐棚；流便去与他父亲的妾辟拉同寝。雅各来到幔利，他父亲以撒活了一百八十岁，死了，以扫和雅各把他埋葬了。",
+ "place": {
+  "id": "gen_bethel",
+  "zh": "示剑 · 伯特利 · 以法他路旁 · 幔利",
+  "ref": "创 35:6"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 35:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "jacob",
+   "asset": "person.jacob.adult",
+   "at": [
+    -1.0,
+    0.7
+   ],
+   "action": "奉神命上伯特利去，除掉外邦神，筑坛，立柱，后往幔利见父亲",
+   "ref": "创 35:1",
+   "label": "雅各",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-7",
+   "id": "household",
+   "asset": "person.nations.placeholder",
+   "at": [
+    2.3,
+    0.9
+   ],
+   "action": "交出外邦神和耳环、随雅各上伯特利的家中人",
+   "ref": "创 35:2",
+   "count": 2,
+   "spread": 0.6,
+   "label": "家人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-5",
+   "id": "oak_shechem",
+   "asset": "flora.oak.mamre",
+   "at": [
+    -2.9,
+    -0.5
+   ],
+   "action": "雅各埋藏外邦神的示剑橡树",
+   "ref": "创 35:4",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7",
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "at": [
+    2.0,
+    -0.6
+   ],
+   "action": "雅各在伯特利筑的坛，起名伊勒伯特利",
+   "ref": "创 35:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8",
+   "id": "deborah",
+   "asset": "person.deborah_nurse.elder",
+   "at": [
+    1.4,
+    0.8
+   ],
+   "action": "利百加的奶母，死后葬在伯特利下边橡树底下",
+   "ref": "创 35:8",
+   "label": "底波拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8",
+   "id": "oak_bethel",
+   "asset": "flora.oak.mamre",
+   "at": [
+    -2.9,
+    -0.5
+   ],
+   "action": "葬底波拉的橡树，名亚伦巴古",
+   "ref": "创 35:8",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "14-15",
+   "id": "pillar_bethel",
+   "asset": "building.bethel_stone_altar",
+   "at": [
+    0.9,
+    -0.7
+   ],
+   "action": "雅各在神与他说话的地方立的石柱，浇奠祭和油",
+   "ref": "创 35:14",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "16-19",
+   "id": "rachel",
+   "asset": "person.rachel.young",
+   "at": [
+    0.4,
+    1.0
+   ],
+   "action": "在往以法他路上临产艰难，生了便雅悯就死了",
+   "ref": "创 35:16",
+   "label": "拉结",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-20",
+   "id": "benjamin",
+   "asset": "person.benjamin.infant",
+   "at": [
+    1.6,
+    1.3
+   ],
+   "action": "拉结所生的儿子，父亲给他起名便雅悯",
+   "ref": "创 35:18",
+   "label": "便雅悯",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20",
+   "id": "pillar_rachel",
+   "asset": "prop.salt_pillar",
+   "at": [
+    -2.4,
+    -0.7
+   ],
+   "action": "雅各在拉结坟上立的碑",
+   "ref": "创 35:20",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-26",
+   "id": "tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    2.2,
+    -0.7
+   ],
+   "action": "以色列在以得台那边支搭的帐棚",
+   "ref": "创 35:21",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22",
+   "id": "reuben",
+   "asset": "person.reuben.adult",
+   "at": [
+    0.7,
+    0.9
+   ],
+   "action": "去与父亲的妾辟拉同寝，以色列也听见了",
+   "ref": "创 35:22",
+   "label": "流便",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22",
+   "id": "bilhah",
+   "asset": "person.bilhah.maidservant",
+   "at": [
+    2.0,
+    0.9
+   ],
+   "action": "雅各的妾，流便与她同寝",
+   "ref": "创 35:22",
+   "label": "辟拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "27-28",
+   "id": "isaac",
+   "asset": "person.isaac.elder",
+   "at": [
+    0.8,
+    0.8
+   ],
+   "action": "在幔利的父亲，共活了一百八十岁",
+   "ref": "创 35:27",
+   "label": "以撒",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "29",
+   "id": "esau",
+   "asset": "person.esau.adult",
+   "at": [
+    2.4,
+    0.8
+   ],
+   "action": "与雅各一同埋葬父亲以撒",
+   "ref": "创 35:29",
+   "label": "以扫",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "除掉外邦神",
+   "focus": [
+    "jacob",
+    "household",
+    "oak_shechem"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-7",
+   "title": "伯特利筑坛",
+   "focus": [
+    "jacob",
+    "household",
+    "altar"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "8-15",
+   "title": "底波拉与改名以色列",
+   "focus": [
+    "jacob",
+    "deborah",
+    "oak_bethel",
+    "pillar_bethel"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "16-20",
+   "title": "拉结生便雅悯而死",
+   "focus": [
+    "rachel",
+    "benjamin",
+    "jacob",
+    "pillar_rachel"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "21-26",
+   "title": "以得台与十二子",
+   "focus": [
+    "jacob",
+    "reuben",
+    "bilhah",
+    "tent"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "27-29",
+   "title": "以撒去世",
+   "focus": [
+    "jacob",
+    "isaac",
+    "esau"
+   ]
+  }
+ ]
+}

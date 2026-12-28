@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 89,
+  "status": "reviewed",
+  "description": "以斯拉人以探先赞颂耶和华的慈爱信实、创造南北及他泊黑门山并向仆人大卫起誓立永远宝座之约；转而哀叹受膏者如今冠冕被践踏、篱笆拆毁、保障成荒场并遭仇敌羞辱，恳求神记念古约与仆人所受羞辱。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 89:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 89:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "ethan",
+      "asset": "person.ethan.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "以斯拉人以探颂赞神向大卫所立之约",
+      "ref": "诗 89:1",
+      "verses": "1-52",
+      "registered": true,
+      "label": "以探"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-52",
+      "title": "颂神向大卫立约哀今王位蒙羞",
+      "focus": [
+        "ethan"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

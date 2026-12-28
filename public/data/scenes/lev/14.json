@@ -1,0 +1,94 @@
+{
+ "book": "lev",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西大麻风得洁净在营外与会幕门口行洁净礼之条例，又晓谕摩西、亚伦日后进迦南地察验房屋灾病之例。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 14:11"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 14:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 14:11",
+   "verses": "1-57",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 14:1",
+   "verses": "1-57",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "同摩西领受房屋灾病条例",
+   "ref": "利 14:33",
+   "verses": "33-57",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "会幕门口行洁净献祭的坛",
+   "ref": "利 14:20",
+   "verses": "1-57",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-32",
+   "title": "大麻风得洁净之礼",
+   "focus": [
+    "tabernacle",
+    "altar_burnt",
+    "moses"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "33-57",
+   "title": "察验房屋灾病之例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron"
+   ]
+  }
+ ]
+}

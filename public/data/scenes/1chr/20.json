@@ -1,0 +1,184 @@
+{
+ "book": "1chr",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "过了一年，约押率军毁坏亚扪人的地，围攻拉巴并将城倾覆；大卫夺了亚扪王的金冠冕，戴在头上，又夺了许多财物，将城里的人拉出来使他们作工，之后回耶路撒冷。后来以色列人在基色与迦特和非利士人打仗，西比该、伊勒哈难与大卫的侄子约拿单各杀了迦特伟人的儿子。",
+ "place": {
+  "id": "sam_rabbah",
+  "zh": "拉巴与迦特",
+  "ref": "代上 20:1"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "joab_a",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.4
+   ],
+   "action": "率领军兵毁坏亚扪人的地、围攻拉巴的约押",
+   "ref": "代上 20:1",
+   "verses": "1-3",
+   "registered": true,
+   "label": "约押"
+  },
+  {
+   "id": "rabbah_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    1.7,
+    -0.8
+   ],
+   "action": "被围攻倾覆的亚扪人的拉巴城",
+   "ref": "代上 20:1",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "david_a",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.5
+   ],
+   "action": "头上被戴上亚扪王金冠冕的大卫",
+   "ref": "代上 20:2",
+   "verses": "2-3",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "crown_a",
+   "asset": "prop.crown_nezer",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.4
+   ],
+   "action": "从亚扪人之王头上夺来的金冠冕",
+   "ref": "代上 20:2",
+   "verses": "2",
+   "registered": true
+  },
+  {
+   "id": "ammon_a",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.0
+   ],
+   "action": "被大卫从城里拉出来的亚扪各城居民",
+   "ref": "代上 20:3",
+   "verses": "3",
+   "registered": true,
+   "label": "亚扪居民",
+   "count": 3,
+   "spread": 0.7
+  },
+  {
+   "id": "philistines_b",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.1
+   ],
+   "action": "在基色与以色列人、在迦特打仗的非利士人",
+   "ref": "代上 20:4",
+   "verses": "4-8",
+   "registered": true,
+   "label": "非利士人"
+  },
+  {
+   "id": "sibbecai",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.3
+   ],
+   "action": "杀了伟人之子细派的户沙人西比该",
+   "ref": "代上 20:4",
+   "verses": "4",
+   "registered": true,
+   "label": "西比该"
+  },
+  {
+   "id": "elhanan",
+   "asset": "person.baanah.military",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.5
+   ],
+   "action": "杀了迦特人歌利亚之兄弟拉哈米的伊勒哈难",
+   "ref": "代上 20:5",
+   "verses": "5",
+   "registered": true,
+   "label": "伊勒哈难"
+  },
+  {
+   "id": "giant_b",
+   "asset": "person.rephite.giant",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.0
+   ],
+   "action": "手脚都是六指、向以色列人骂阵的迦特伟人之子",
+   "ref": "代上 20:6",
+   "verses": "6-7",
+   "registered": true,
+   "label": "迦特巨人"
+  },
+  {
+   "id": "jonathan_nephew",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.8
+   ],
+   "action": "杀了骂阵者的大卫的侄子示米亚之子约拿单",
+   "ref": "代上 20:7",
+   "verses": "7",
+   "registered": true,
+   "label": "约拿单"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "约押攻取拉巴，大卫得冠冕",
+   "focus": [
+    "joab_a",
+    "rabbah_city",
+    "david_a",
+    "crown_a",
+    "ammon_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-8",
+   "title": "击杀迦特伟人之子",
+   "focus": [
+    "sibbecai",
+    "elhanan",
+    "giant_b",
+    "jonathan_nephew",
+    "philistines_b"
+   ]
+  }
+ ]
+}

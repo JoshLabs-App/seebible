@@ -1,0 +1,303 @@
+{
+ "book": "2chr",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "约阿施七岁登基，祭司耶何耶大在世的时候行耶和华眼中看为正的事。他有意重修耶和华的殿，吩咐祭司利未人收银子，利未人不急速办理，王就下令作了一柜放在殿门外，众首领和百姓欢喜把银子投入柜中；银子交给督工的，雇工匠重修，殿修成后与从前一样坚固，其余的银子用来制造殿里的器皿。耶何耶大年纪老迈而死，葬在大卫城列王的坟墓里。他死后犹大众首领朝拜王，王听从他们，离弃耶和华去事奉偶像；耶何耶大的儿子撒迦利亚劝戒，被众民在殿院里用石头打死。满了一年亚兰的军兵来攻击，约阿施患重病，被臣仆杀在床上，葬在大卫城，不在列王的坟墓里。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "代下 24:4-14"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 24:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "joash",
+   "asset": "person.joash_judah.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "七岁登基、重修耶和华殿的约阿施",
+   "ref": "代下 24:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "约阿施"
+  },
+  {
+   "id": "jehoiada",
+   "asset": "person.jehoiada.priest",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "约阿施依靠他行正事的祭司耶何耶大",
+   "ref": "代下 24:2",
+   "verses": "2-14",
+   "registered": true,
+   "label": "耶何耶大"
+  },
+  {
+   "id": "temple",
+   "asset": "building.jachin_boaz_bronze_pillars",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约阿施有意重修的耶和华的殿",
+   "ref": "代下 24:4",
+   "verses": "4-14",
+   "registered": true
+  },
+  {
+   "id": "levites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被吩咐往犹大各城收银子、抬柜的祭司利未人",
+   "ref": "代下 24:5",
+   "verses": "5-11",
+   "registered": true,
+   "label": "利未人",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "chest",
+   "asset": "prop.caravan_packs",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "放在耶和华殿门外收银子的柜",
+   "ref": "代下 24:8",
+   "verses": "8-11",
+   "registered": true
+  },
+  {
+   "id": "scribe",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "来将柜倒空的王的书记",
+   "ref": "代下 24:11",
+   "verses": "11",
+   "registered": true,
+   "label": "王的书记"
+  },
+  {
+   "id": "craftsmen",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被雇来重修殿的石匠、木匠、铁匠、铜匠",
+   "ref": "代下 24:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "工匠",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "silver_vessels",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "用剩余银子制造的金银器皿",
+   "ref": "代下 24:14",
+   "verses": "14",
+   "registered": true
+  },
+  {
+   "id": "burnt_altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.85
+   ],
+   "action": "耶何耶大在世时常献燔祭的坛",
+   "ref": "代下 24:14",
+   "verses": "14",
+   "registered": true
+  },
+  {
+   "id": "tomb_jehoiada",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "耶何耶大被葬的大卫城列王的坟墓",
+   "ref": "代下 24:16",
+   "verses": "15-16",
+   "registered": true
+  },
+  {
+   "id": "leaders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "来朝拜王、王听从他们的犹大众首领",
+   "ref": "代下 24:17",
+   "verses": "17-18",
+   "registered": true,
+   "label": "众首领"
+  },
+  {
+   "id": "zechariah",
+   "asset": "person.zechariah_son.prime",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被神的灵感动、站在上面对民说话的耶何耶大之子撒迦利亚",
+   "ref": "代下 24:20",
+   "verses": "20-22",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "众民在殿院里用来打死撒迦利亚的石头",
+   "ref": "代下 24:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "aram_troops",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "来攻击犹大和耶路撒冷的亚兰军兵",
+   "ref": "代下 24:23",
+   "verses": "23-24",
+   "registered": true,
+   "label": "亚兰兵",
+   "count": 5,
+   "spread": 0.8
+  },
+  {
+   "id": "sickbed",
+   "asset": "prop.bed_mat_paralytic",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约阿施被杀在其上的床",
+   "ref": "代下 24:25",
+   "verses": "25",
+   "registered": true
+  },
+  {
+   "id": "zabad",
+   "asset": "person.eliab.adult",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "背叛约阿施的亚扪妇人示米押的儿子撒拔",
+   "ref": "代下 24:26",
+   "verses": "25-26",
+   "registered": true,
+   "label": "撒拔"
+  },
+  {
+   "id": "jehozabad",
+   "asset": "person.joel.adult",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "背叛约阿施的摩押妇人示米利的儿子约萨拔",
+   "ref": "代下 24:26",
+   "verses": "25-26",
+   "registered": true,
+   "label": "约萨拔"
+  },
+  {
+   "id": "tomb_joash",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "约阿施被葬的大卫城",
+   "ref": "代下 24:25",
+   "verses": "25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "约阿施重修殿，耶何耶大逝世",
+   "focus": [
+    "joash",
+    "jehoiada",
+    "temple",
+    "levites",
+    "chest",
+    "scribe",
+    "craftsmen",
+    "silver_vessels",
+    "burnt_altar",
+    "tomb_jehoiada"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-27",
+   "title": "撒迦利亚被害，约阿施被杀",
+   "focus": [
+    "joash",
+    "leaders",
+    "zechariah",
+    "stones",
+    "aram_troops",
+    "sickbed",
+    "zabad",
+    "jehozabad",
+    "tomb_joash"
+   ]
+  }
+ ]
+}

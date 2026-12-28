@@ -1,0 +1,135 @@
+{
+ "book": "1chr",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "大卫住在宫中，对拿单说自己住香柏木的宫，约柜反在幔子里；拿单先说可以照心意行，当夜神的话临到拿单，说大卫不可建殿，却要为他建立家室，后裔必为神建殿。大卫进去坐在耶和华面前，感谢神的恩典，求神坚定所应许的话。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "大卫的宫",
+  "ref": "代上 17:1"
+ },
+ "time": {
+  "zh": "白日与夜间",
+  "ref": "代上 17:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_a",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "住在香柏木宫中、对拿单说话的大卫",
+   "ref": "代上 17:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "nathan_a",
+   "asset": "person.nathan.prophet",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.4
+   ],
+   "action": "先对大卫说「照你的心意而行」、当夜领受神的话、又转告大卫的先知拿单",
+   "ref": "代上 17:2",
+   "verses": "1-15",
+   "registered": true,
+   "label": "拿单"
+  },
+  {
+   "id": "palace_a",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -0.9
+   ],
+   "action": "大卫住的香柏木的宫",
+   "ref": "代上 17:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "tent_a",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.8
+   ],
+   "action": "安放约柜的帐幕（幔子里）",
+   "ref": "代上 17:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "ark_a",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.0
+   ],
+   "action": "在幔子里的耶和华的约柜",
+   "ref": "代上 17:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "david_b",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.4
+   ],
+   "action": "进去坐在耶和华面前祷告的大卫",
+   "ref": "代上 17:16",
+   "verses": "16-27",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "tent_b",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.7
+   ],
+   "action": "大卫进去坐在耶和华面前的地方",
+   "ref": "代上 17:16",
+   "verses": "16-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "拿单转告神的话",
+   "focus": [
+    "david_a",
+    "nathan_a",
+    "palace_a",
+    "tent_a",
+    "ark_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-27",
+   "title": "大卫坐在耶和华面前祷告",
+   "focus": [
+    "david_b",
+    "tent_b"
+   ]
+  }
+ ]
+}

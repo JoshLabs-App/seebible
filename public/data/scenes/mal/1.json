@@ -1,0 +1,65 @@
+{
+ "book": "mal",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "耶和华借玛拉基传给以色列的默示：先明证神爱雅各恶以扫，再责备藐视神名的祭司将瞎眼、瘸腿、有病的污秽祭物献在耶和华的坛上。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "玛 1:10"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "玛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "malachi",
+   "asset": "person.malachi.prime",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.3
+   ],
+   "action": "先知玛拉基传默示责备祭司轻慢主名",
+   "ref": "玛 1:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "玛拉基"
+  },
+  {
+   "id": "priest",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "action": "受责备藐视主名的圣殿祭司",
+   "ref": "玛 1:6",
+   "verses": "6-14",
+   "registered": true,
+   "label": "祭司"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "明证神爱雅各恶以扫",
+   "focus": [
+    "malachi"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-14",
+   "title": "责祭司献残疾祭物轻慢主名",
+   "focus": [
+    "malachi",
+    "priest"
+   ]
+  }
+ ]
+}

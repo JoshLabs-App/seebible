@@ -1,0 +1,172 @@
+{
+ "book": "num",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "耶和华命摩西锤造两枝银号用以招聚会众和起行。第二年二月二十日云彩上升，以色列人初次拔营离开西奈旷野往巴兰旷野进发，约柜在前行三日路程寻找安营之地；摩西挽留米甸人何巴同行作旷野眼目。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野",
+  "ref": "民 10:12"
+ },
+ "time": {
+  "zh": "第二年二月二十日",
+  "ref": "民 10:11",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-21",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.4
+   ],
+   "action": "云彩上升、拆卸随行之帐幕",
+   "ref": "民 10:11",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-34",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.6
+   ],
+   "action": "云彩从法柜帐幕收上去引领起行",
+   "ref": "民 10:11",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-10",
+   "id": "silver_trumpets",
+   "asset": "prop.silver_trumpets_pair",
+   "at": [
+    -2.1,
+    -0.3
+   ],
+   "action": "锤造的两枝银号",
+   "ref": "民 10:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-36",
+   "id": "ark_covenant",
+   "asset": "prop.ark_covenant",
+   "at": [
+    2.3,
+    -0.3
+   ],
+   "action": "耶和华的约柜在前头行三日路程",
+   "ref": "民 10:33",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-36",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "action": "领命造银号、率众起行、恳留何巴并在约柜前祷告",
+   "ref": "民 10:1",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "from": 29,
+     "at": [
+      1.3,
+      0.6
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "29-32",
+   "id": "hobab",
+   "asset": "person.jethro.elder",
+   "at": [
+    2.4,
+    0.9
+   ],
+   "action": "摩西内兄米甸人何巴（暂用米甸长者像）",
+   "ref": "民 10:29",
+   "label": "何巴",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-36",
+   "id": "camp_march",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    -1.4,
+    2
+   ],
+   "action": "以色列众营按纛拔营往前行",
+   "ref": "民 10:14",
+   "label": "众营",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      0.8,
+      1.8
+     ]
+    }
+   ],
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "锤造两枝银号招聚起行",
+   "focus": [
+    "tabernacle",
+    "silver_trumpets",
+    "moses"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-28",
+   "title": "云彩上升按营离开西奈",
+   "focus": [
+    "pillar_cloud",
+    "ark_covenant",
+    "moses",
+    "camp_march"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "29-36",
+   "title": "挽留何巴与约柜起行祷词",
+   "focus": [
+    "ark_covenant",
+    "moses",
+    "hobab",
+    "pillar_cloud"
+   ]
+  }
+ ]
+}

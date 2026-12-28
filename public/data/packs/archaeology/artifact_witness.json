@@ -1,0 +1,2331 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "artifact_witness",
+  "cityNameZh": "文物印证圣经",
+  "cityNameEn": "Artifacts and the Bible",
+  "kind": "theme",
+  "tier": "A",
+  "decisionRef": "D-521",
+  "centerLatLon": [
+    31.7767,
+    35.2345
+  ],
+  "elevationM": 0,
+  "climateZone": "出土地遍及以色列、约旦、伊拉克、埃及、希腊与意大利",
+  "heroImageUrl": "/museum-refs/artifact_witness/tel_dan_stele-1.webp",
+  "heroImageCaption": "但丘石碑残块，以色列博物馆藏",
+  "summaryZh": "从石碑、泥板、印章到古抄本，27 件真实出土或存世的文物，上面写着圣经提到的人名、地名、官名或经文。每件写明怎么发现、现藏哪里、对应哪段经文，也写明学者还在争论什么。",
+  "historicalArcSummary": "文物能证实圣经提到的某些人、地、事确实存在，也能让人看到当时的写法和制度；它不能代替经文，也证明不了每一个细节。证据不足的地方，这里照实写不确定。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-16",
+    "reviewerRole": "独立史实审稿人（只读子代理，两轮）",
+    "bundleSha256Short": "95b0d667c40d"
+  },
+  "sources": [
+    {
+      "id": "src_aw_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "url": "https://xd.askbible.me/",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "0407cede7b83"
+    },
+    {
+      "id": "src_aw_findspots",
+      "title": "出土地坐标",
+      "authority": "OpenBible.info 与各遗址公开坐标",
+      "url": "https://www.openbible.info/geo/",
+      "file": "findspots.json",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "e714dcc35ad7"
+    },
+    {
+      "id": "src_aw_merneptah_stele",
+      "title": "梅伦普塔石碑（以色列石碑）：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Merneptah_Stele",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_tel_dan_stele",
+      "title": "但丘石碑（“大卫家”石碑）：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Tel_Dan_stele",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_mesha_stele",
+      "title": "卢浮宫藏品库 AO 5066",
+      "authority": "卢浮宫",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010120339",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_kurkh_monolith",
+      "title": "库尔克石碑（提到亚哈王）：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Kurkh_Monoliths",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_black_obelisk",
+      "title": "黑方尖碑（耶户进贡）：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_samaria_ivories",
+      "title": "撒玛利亚象牙：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Samaria_(ancient_city)",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_sargon_relief",
+      "title": "撒珥根二世王宫浮雕：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Dur-Sharrukin",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_siloam_inscription",
+      "title": "西罗亚铭文：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Siloam_inscription",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_hezekiah_bulla",
+      "title": "希西家王印泥印：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/King_Hezekiah_bulla",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_shebna_lintel",
+      "title": "“家宰”墓门楣铭文：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Shebna_inscription",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_taylor_prism",
+      "title": "泰勒棱柱（西拿基立年代记）：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Sennacherib%27s_Annals",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_lachish_letters",
+      "title": "拉吉书信：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Lachish_letters",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_ketef_hinnom_scrolls",
+      "title": "欣嫩子肩膀银卷：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Ketef_Hinnom_scrolls",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_nebuchadnezzar_chronicle",
+      "title": "巴比伦编年史第五号（耶路撒冷编年史）译文",
+      "authority": "Livius 古代史资料库",
+      "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_nebo_sarsekim_tablet",
+      "title": "撒西金泥板：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Nebo-Sarsekim_Tablet",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_nabonidus_cylinder",
+      "title": "拿波尼度吾珥圆柱译文",
+      "authority": "Livius 古代史资料库",
+      "url": "https://www.livius.org/sources/content/nabonidus-cylinder-from-ur/",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_great_isaiah_scroll",
+      "title": "大以赛亚书卷数字版",
+      "authority": "以色列博物馆",
+      "url": "http://dss.collections.imj.org.il/isaiah",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_pilate_stone",
+      "title": "彼拉多石碑：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Pilate_stone",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_caiaphas_ossuary",
+      "title": "该亚法骨匣：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_temple_warning",
+      "title": "圣殿警告石碑：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Temple_Warning_inscription",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_theodotos_inscription",
+      "title": "狄奥多图斯会堂铭文：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Theodotos_inscription",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_gallio_inscription",
+      "title": "迦流铭文（德尔斐）：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Delphi_Inscription",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_politarch_inscription",
+      "title": "帖撒罗尼迦“地方官”铭文：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Politarch",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_crucified_heel_bone",
+      "title": "钉着铁钉的脚跟骨：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Jehohanan",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_arch_of_titus_relief",
+      "title": "提多拱门圣殿器皿浮雕：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Arch_of_Titus",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_rylands_p52",
+      "title": "约翰福音残片 P52：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    },
+    {
+      "id": "src_aw_tiberius_denarius",
+      "title": "提庇留银币（“纳税的银钱”）：参考条目",
+      "authority": "维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Tribute_penny",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-16",
+      "sha256Short": "5a136ad252db"
+    }
+  ],
+  "eras": [
+    {
+      "id": "w_early",
+      "titleZh": "早期以色列与列王",
+      "periodLabel": "约前 13–前 8 世纪",
+      "summaryZh": "从圣经以外最早提到“以色列”的石碑，到亚述铭文里的亚哈、耶户和撒珥根。",
+      "keyScriptures": [
+        "士 2:16",
+        "王上 16:29",
+        "王下 10:31–33",
+        "赛 20:1"
+      ],
+      "certainty": "考古确凿"
+    },
+    {
+      "id": "w_judah",
+      "titleZh": "希西家到被掳",
+      "periodLabel": "约前 8–前 6 世纪",
+      "summaryZh": "希西家的水道和印章、西拿基立的年代记、亡国前夕的书信，以及巴比伦记下的耶路撒冷陷落。",
+      "keyScriptures": [
+        "王下 18:13–16",
+        "王下 24:10–17",
+        "耶 39:3",
+        "但 5:1"
+      ],
+      "certainty": "考古确凿"
+    },
+    {
+      "id": "w_gospel",
+      "titleZh": "古卷与福音书时代",
+      "periodLabel": "约前 2 世纪–公元 1 世纪",
+      "summaryZh": "死海古卷，以及彼拉多、该亚法、十字架刑和纳税银钱的实物。",
+      "keyScriptures": [
+        "路 3:1",
+        "约 18:13–14",
+        "太 22:19–21"
+      ],
+      "certainty": "考古确凿"
+    },
+    {
+      "id": "w_acts",
+      "titleZh": "使徒与初代教会",
+      "periodLabel": "约公元 1–2 世纪",
+      "summaryZh": "圣殿警告碑、会堂铭文、方伯迦流和帖撒罗尼迦地方官的石刻，到现存最早的新约抄本残片。",
+      "keyScriptures": [
+        "徒 17:6",
+        "徒 18:12–17",
+        "徒 21:28–29"
+      ],
+      "certainty": "考古确凿"
+    }
+  ],
+  "cards": [
+    {
+      "id": "merneptah_stele",
+      "nameZh": "梅伦普塔石碑（以色列石碑）",
+      "nameEn": "Merneptah Stele",
+      "originalTerm": {
+        "lang": "egyptian",
+        "script": "ysrỉꜣr",
+        "transliteration": "Ysriar",
+        "meaningZh": "埃及文写的“以色列”，后面的符号表示一群人，不是一座城"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_early"
+      ],
+      "dimensions": {
+        "approxMeters": "花岗岩石碑，正文 28 行"
+      },
+      "scriptureRefs": [
+        "士 2:16",
+        "士 5:8"
+      ],
+      "ancientTextRefs": [
+        "梅伦普塔石碑第 27 行"
+      ],
+      "keyVerse": {
+        "ref": "士 2:16",
+        "textZh": "耶和华兴起士师，士师就拯救他们脱离抢夺他们人的手。"
+      },
+      "archaeologySummary": "埃及法老梅伦普塔（约前 1213–前 1203 年在位）的凯旋碑，约前 1208 年。主要写打败利比亚人，末尾三行写迦南之战，其中提到“以色列”。",
+      "discovery": "1896 年英国考古学家皮特里（Flinders Petrie）在埃及底比斯发现。",
+      "nowAt": "埃及开罗博物馆",
+      "scriptureLink": "这是圣经以外现存最早提到“以色列”的文字，说明前 13 世纪末迦南地已经有以色列人。",
+      "debate": "少数学者对这个词的读法有不同意见，多数读作“以色列”。碑文没有说以色列人从哪里来，不能单凭它断定出埃及的年代。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 25.7203,
+        "lon": 32.6006
+      },
+      "mapFocus": {
+        "eraId": "exodus_conquest",
+        "bookId": "judg",
+        "chapter": 5,
+        "eraLabel": "底比斯梅伦普塔石碑出土地"
+      },
+      "sourceIds": [
+        "src_aw_merneptah_stele",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/merneptah_stele-1.webp",
+      "imageCaption": "开罗埃及博物馆里的梅伦普塔石碑",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/merneptah_stele-1.webp",
+          "captionZh": "开罗埃及博物馆里的梅伦普塔石碑",
+          "author": "Alyssa Bivins",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merenptah_stele.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/merneptah_stele-2.webp",
+          "captionZh": "石碑第 27 行写“以色列”的几个字",
+          "author": "Darer101",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_the_Merenptah_Stele,_mentioning_ysr%E1%BB%89%EA%9C%A3r_(%22Israel%22).jpg"
+        }
+      ]
+    },
+    {
+      "id": "tel_dan_stele",
+      "nameZh": "但丘石碑（“大卫家”石碑）",
+      "nameEn": "Tel Dan Stele",
+      "originalTerm": {
+        "lang": "aramaic",
+        "script": "ביתדוד",
+        "transliteration": "bytdwd",
+        "meaningZh": "大卫家"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_early"
+      ],
+      "dimensions": {
+        "approxMeters": "玄武岩残块三片"
+      },
+      "scriptureRefs": [
+        "王下 8:28–29",
+        "王下 9:14–29",
+        "撒下 7:16"
+      ],
+      "ancientTextRefs": [
+        "但丘石碑亚兰文铭文"
+      ],
+      "keyVerse": {
+        "ref": "王下 8:28–29",
+        "textZh": "他与亚哈的儿子约兰同往基列的拉末去，与亚兰王哈薛争战。亚兰人打伤了约兰，约兰王回到耶斯列，医治在拉末与亚兰王哈薛打仗的时候所受的伤。犹大王约兰的儿子亚哈谢因为亚哈的儿子约兰病了，就下到耶斯列看望他。"
+      },
+      "archaeologySummary": "一位亚兰王夸胜的石碑，约前 9 世纪后半，文中并提“以色列王”和“大卫家”的王。",
+      "discovery": "1993 年比兰（Avraham Biran）的考古队在以色列北部但丘一道墙的碎石中发现第一片，1994 年又找到两片。",
+      "nowAt": "以色列博物馆（耶路撒冷）",
+      "scriptureLink": "这是圣经以外最早得到普遍承认的大卫之名，犹大王室被称为“大卫家”，与撒母耳记、列王纪的说法相合。",
+      "debate": "多数学者认为立碑的是大马色王哈薛。碑文残缺，两位被杀之王的名字是补读的；碑上说是亚兰王所杀，王下 9 章记的是耶户所杀，两者怎样对应有不同解释。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 33.249,
+        "lon": 35.652
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "2kgs",
+        "chapter": 9,
+        "eraLabel": "但丘石碑出土地"
+      },
+      "sourceIds": [
+        "src_aw_tel_dan_stele",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/tel_dan_stele-1.webp",
+      "imageCaption": "以色列博物馆里的但丘石碑残块，涂白的几个字母是“大卫家”",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/tel_dan_stele-1.webp",
+          "captionZh": "以色列博物馆里的但丘石碑残块，涂白的几个字母是“大卫家”",
+          "author": "Oren Rozen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRSLM_300116_Tel_Dan_Stele_01.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/tel_dan_stele-2.webp",
+          "captionZh": "但丘石碑铭文线描图",
+          "author": "Schreiber",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_dan_inscription.png"
+        }
+      ]
+    },
+    {
+      "id": "mesha_stele",
+      "nameZh": "米沙石碑（摩押石碑）",
+      "nameEn": "Mesha Stele",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מֵישַׁע",
+        "transliteration": "Mesha",
+        "meaningZh": "摩押王米沙，王下 3:4 提到的同一个名字"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_early"
+      ],
+      "dimensions": {
+        "approxMeters": "高约 1.15 米，宽约 0.6 米，玄武岩"
+      },
+      "scriptureRefs": [
+        "王下 3:4–5",
+        "王下 3:26–27"
+      ],
+      "ancientTextRefs": [
+        "米沙石碑摩押文铭文"
+      ],
+      "keyVerse": {
+        "ref": "王下 3:4–5",
+        "textZh": "摩押王米沙牧养许多羊，每年将十万羊羔的毛和十万公绵羊的毛给以色列王进贡。亚哈死后，摩押王背叛以色列王。"
+      },
+      "archaeologySummary": "摩押王米沙约前 840 年立的碑，写摩押曾受以色列王暗利压制，后来他摆脱以色列并重修城邑。",
+      "discovery": "1868 年宣教士克莱因（F. A. Klein）在约旦底本见到完整石碑；次年碑被当地部族打碎，靠先前做的纸拓本拼回。",
+      "nowAt": "法国卢浮宫（AO 5066）",
+      "scriptureLink": "王下 3 章也记摩押王米沙向以色列进贡，后来背叛。碑上还写有以色列、暗利和耶和华的名。",
+      "debate": "同一场冲突，碑文从摩押一方讲，列王纪从以色列一方讲，所记的经过和年数不完全一样。碑上是否也写有“大卫家”，学者仍在讨论。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.5017,
+        "lon": 35.7767
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "2kgs",
+        "chapter": 3,
+        "eraLabel": "底本米沙石碑出土地"
+      },
+      "sourceIds": [
+        "src_aw_mesha_stele",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/mesha_stele-1.webp",
+      "imageCaption": "卢浮宫里的米沙石碑，深色是原石，浅色是按拓本补的",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/mesha_stele-1.webp",
+          "captionZh": "卢浮宫里的米沙石碑，深色是原石，浅色是按拓本补的",
+          "author": "Mbzt",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:P1120870_Louvre_st%C3%A8le_de_M%C3%A9sha_AO5066_rwk.JPG"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/mesha_stele-2.webp",
+          "captionZh": "米沙石碑铭文细部",
+          "author": "Mbzt",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:P1120871_Louvre_st%C3%A8le_de_M%C3%A9sha_AO5066_d%C3%A9tail_rwk.JPG"
+        }
+      ]
+    },
+    {
+      "id": "kurkh_monolith",
+      "nameZh": "库尔克石碑（提到亚哈王）",
+      "nameEn": "Kurkh Monolith of Shalmaneser III",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "A-ḫa-ab-bu Sir-ʾi-la-a-a",
+        "transliteration": "Ahabbu Sir’ilaya",
+        "meaningZh": "以色列人亚哈"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_early"
+      ],
+      "dimensions": {
+        "approxMeters": "高 2.21 米，宽 0.87 米，石灰岩"
+      },
+      "scriptureRefs": [
+        "王上 16:29",
+        "王上 20:34",
+        "王上 22:1"
+      ],
+      "ancientTextRefs": [
+        "撒缦以色三世库尔克石碑"
+      ],
+      "keyVerse": {
+        "ref": "王上 16:29",
+        "textZh": "犹大王亚撒三十八年，暗利的儿子亚哈登基作了以色列王。暗利的儿子亚哈在撒玛利亚作以色列王二十二年。"
+      },
+      "archaeologySummary": "亚述王撒缦以色三世的石碑，约前 852 年，记前 853 年夸夸之战。对方联军名单里有“以色列人亚哈”。",
+      "discovery": "1861 年英国领事泰勒（J. G. Taylor）在今土耳其迪亚巴克尔附近发现。",
+      "nowAt": "大英博物馆（ME 118884）",
+      "scriptureLink": "碑上的亚哈就是列王纪上的以色列王亚哈，这也让他的在位年代有了可对照的定点。",
+      "debate": "碑文说亚哈出战车两千辆，不少学者认为数字偏大或抄写有误。少数人质疑那个词是否指以色列，因为亚述文献通常称北国为“暗利家”。列王纪没有提到这场战役。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 37.825,
+        "lon": 40.54
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "1kgs",
+        "chapter": 22,
+        "eraLabel": "库尔克石碑出土地"
+      },
+      "sourceIds": [
+        "src_aw_kurkh_monolith",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/kurkh_monolith-1.webp",
+      "imageCaption": "大英博物馆里的库尔克石碑，撒缦以色三世像",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/kurkh_monolith-1.webp",
+          "captionZh": "大英博物馆里的库尔克石碑，撒缦以色三世像",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurkh_stele_of_Shalmaneser_III._From_Diyarbak%C4%B1r,_southern_Turkey._British_Museum.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/kurkh_monolith-2.webp",
+          "captionZh": "1870 年刊印的库尔克石碑铭文抄本",
+          "author": "Rawlinson, H.C.",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurkh_Shalmaneser_III_Inscription.jpg"
+        }
+      ]
+    },
+    {
+      "id": "black_obelisk",
+      "nameZh": "黑方尖碑（耶户进贡）",
+      "nameEn": "Black Obelisk of Shalmaneser III",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Ia-ú-a mār Ḫu-um-ri-i",
+        "transliteration": "Iaua mar Humri",
+        "meaningZh": "暗利之子耶户；亚述人习惯把北国称作“暗利家”"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_early"
+      ],
+      "dimensions": {
+        "approxMeters": "高约 1.98 米，四面浮雕共 20 幅，黑色石灰岩"
+      },
+      "scriptureRefs": [
+        "王下 9:1–6",
+        "王下 10:31–33"
+      ],
+      "ancientTextRefs": [
+        "撒缦以色三世黑方尖碑题记"
+      ],
+      "keyVerse": {
+        "ref": "王下 9:1–2",
+        "textZh": "先知以利沙叫了一个先知门徒来，吩咐他说：「你束上腰，手拿这瓶膏油往基列的拉末去。到了那里，要寻找宁示的孙子、约沙法的儿子耶户，使他从同僚中起来，带他进严密的屋子，"
+      },
+      "archaeologySummary": "亚述王撒缦以色三世的纪功碑，约前 825 年。第二排浮雕题记写收了“暗利之子耶户”的贡物，事在约前 841 年。",
+      "discovery": "1846 年英国人莱亚德（A. H. Layard）在伊拉克尼姆鲁德发现。",
+      "nowAt": "大英博物馆（ME 118885）",
+      "scriptureLink": "列王纪下记耶户作以色列王。这幅浮雕常被认为是现存最早的圣经人物图像。",
+      "debate": "跪着的人是耶户本人还是他的使臣，没有定论。少数学者认为题记指的是另一位王约兰。耶户不是暗利的后代，“暗利之子”是亚述人对以色列王的惯称。列王纪没有记这次进贡。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 36.0992,
+        "lon": 43.3275
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "2kgs",
+        "chapter": 10,
+        "eraLabel": "尼姆鲁德黑方尖碑出土地"
+      },
+      "sourceIds": [
+        "src_aw_black_obelisk",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/black_obelisk-1.webp",
+      "imageCaption": "大英博物馆里的黑方尖碑",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/black_obelisk-1.webp",
+          "captionZh": "大英博物馆里的黑方尖碑",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Black_Obelisk_of_Shalmaneser_III,_9th_century_BC,_from_Nimrud,_Iraq._The_British_Museum.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/black_obelisk-2.webp",
+          "captionZh": "第二排浮雕：“暗利之子耶户”一栏，进贡者俯伏在亚述王面前",
+          "author": "Steven G. Johnson",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Obelisk_Yehu_in_front_of_Shalmaneser_III.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/black_obelisk-3.webp",
+          "captionZh": "同一栏的以色列进贡队伍",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Obelisk_side_4_Jewish_delegation.jpg"
+        }
+      ]
+    },
+    {
+      "id": "samaria_ivories",
+      "nameZh": "撒玛利亚象牙",
+      "nameEn": "Samaria Ivories",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "בֵּית הַשֵּׁן",
+        "transliteration": "bet ha-shen",
+        "meaningZh": "象牙宫（王上 22:39）"
+      },
+      "category": "small_find",
+      "eraPhases": [
+        "w_early"
+      ],
+      "dimensions": {
+        "approxMeters": "多是几厘米大小的家具嵌片"
+      },
+      "scriptureRefs": [
+        "王上 22:39",
+        "摩 3:15",
+        "摩 6:4"
+      ],
+      "ancientTextRefs": [
+        "撒玛利亚王宫区发掘报告"
+      ],
+      "keyVerse": {
+        "ref": "王上 22:39",
+        "textZh": "亚哈其余的事，凡他所行的和他所修造的象牙宫，并所建筑的一切城邑，都写在以色列诸王记上。"
+      },
+      "archaeologySummary": "以色列北国都城撒玛利亚王宫一带出土的象牙雕片，原来镶在床榻和家具上，约前 9 至前 8 世纪。",
+      "discovery": "1908–1910 年和 1931–1935 年两次发掘撒玛利亚时陆续出土。",
+      "nowAt": "以色列博物馆、洛克菲勒博物馆等处",
+      "scriptureLink": "列王纪提到亚哈修造“象牙宫”，阿摩司责备撒玛利亚人躺卧在象牙床上，出土物让人看到当时宫中确有这样的奢华。",
+      "debate": "出土层位较乱，多数象牙是亚哈时代的，还是更晚的前 8 世纪，学者看法不一。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.2764,
+        "lon": 35.1906
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "amos",
+        "chapter": 6,
+        "eraLabel": "撒玛利亚王宫遗址"
+      },
+      "sourceIds": [
+        "src_aw_samaria_ivories",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/samaria_ivories-1.webp",
+      "imageCaption": "撒玛利亚象牙嵌板",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/samaria_ivories-1.webp",
+          "captionZh": "撒玛利亚象牙嵌板",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furniture_Inlays,_Samaria,_9th-8th_Century_BC_(43218962441).jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/samaria_ivories-2.webp",
+          "captionZh": "撒玛利亚王宫出土的象牙家具嵌板",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furniture_Inlays,_Samaria,_9th_Century_BC_(28349116227).jpg"
+        }
+      ]
+    },
+    {
+      "id": "sargon_relief",
+      "nameZh": "撒珥根二世王宫浮雕",
+      "nameEn": "Sargon II Reliefs from Khorsabad",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "סַרְגוֹן",
+        "transliteration": "Sargon",
+        "meaningZh": "亚述王撒珥根，全本圣经只在赛 20:1 提名"
+      },
+      "category": "relief",
+      "eraPhases": [
+        "w_early"
+      ],
+      "dimensions": {
+        "approxMeters": "王宫石膏石浮雕板，人像接近或超过真人大小"
+      },
+      "scriptureRefs": [
+        "赛 20:1",
+        "王下 17:6"
+      ],
+      "ancientTextRefs": [
+        "撒珥根二世年代记"
+      ],
+      "keyVerse": {
+        "ref": "赛 20:1",
+        "textZh": "亚述王撒珥根打发他珥探到亚实突的那年，他珥探就攻打亚实突，将城攻取。"
+      },
+      "archaeologySummary": "亚述王撒珥根二世（前 722–前 705 年在位）在豪尔萨巴德新都的王宫浮雕。",
+      "discovery": "1843 年法国领事博塔（P.-É. Botta）开始发掘豪尔萨巴德。",
+      "nowAt": "大英博物馆、卢浮宫、伊拉克博物馆等处",
+      "scriptureLink": "在这座王宫出土以前，古典史书里几乎找不到撒珥根，只有以赛亚书 20:1 提过他攻取亚实突；出土铭文证实了这位王和亚实突之战。",
+      "debate": "撒玛利亚究竟陷落在撒缦以色五世手里还是撒珥根手里，两人的记录都有提及，学者有不同排法。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 36.5094,
+        "lon": 43.2294
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "isa",
+        "chapter": 20,
+        "eraLabel": "豪尔萨巴德撒珥根王宫"
+      },
+      "sourceIds": [
+        "src_aw_sargon_relief",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/sargon_relief-1.webp",
+      "imageCaption": "大英博物馆藏豪尔萨巴德浮雕：撒珥根二世与王储",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/sargon_relief-1.webp",
+          "captionZh": "大英博物馆藏豪尔萨巴德浮雕：撒珥根二世与王储",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sargon_II_and_a_crown_prince,_possibly_Sennacherib,_from_Khorsabad,_Iraq._The_British_Museum.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/sargon_relief-2.webp",
+          "captionZh": "伊拉克博物馆藏浮雕：撒珥根二世乘车观看攻城",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sargon_II,_Iraq_Museum.jpg"
+        }
+      ]
+    },
+    {
+      "id": "siloam_inscription",
+      "nameZh": "西罗亚铭文",
+      "nameEn": "Siloam Inscription",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "נקבה",
+        "transliteration": "nqbh",
+        "meaningZh": "凿通、隧道"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "刻在水道石壁上，共 6 行"
+      },
+      "scriptureRefs": [
+        "王下 20:20",
+        "代下 32:30"
+      ],
+      "ancientTextRefs": [
+        "西罗亚铭文"
+      ],
+      "keyVerse": {
+        "ref": "王下 20:20",
+        "textZh": "希西家其余的事和他的勇力，他怎样挖池、挖沟、引水入城，都写在犹大列王记上。"
+      },
+      "archaeologySummary": "刻在耶路撒冷西罗亚水道里的古希伯来文，记两队工人从两头对凿、最后碰头的经过，约前 8 世纪末。",
+      "discovery": "1880 年一个少年在水道里发现；1890 年被人凿下时碎裂，后来由奥斯曼政府收存。",
+      "nowAt": "伊斯坦布尔考古博物馆",
+      "scriptureLink": "列王纪和历代志都记希西家挖沟引水入城，这条水道和铭文通常被看作那项工程。",
+      "debate": "铭文没有写王的名字。多数学者按字体和水道年代定在希西家时代，少数人主张稍早或稍晚。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.7707,
+        "lon": 35.235
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "2kgs",
+        "chapter": 20,
+        "eraLabel": "西罗亚水道出口"
+      },
+      "sourceIds": [
+        "src_aw_siloam_inscription",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/siloam_inscription-1.webp",
+      "imageCaption": "西罗亚铭文",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/siloam_inscription-1.webp",
+          "captionZh": "西罗亚铭文",
+          "author": "oncenawhile",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siloam_inscription.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/siloam_inscription-2.webp",
+          "captionZh": "铭文复制件的细部",
+          "author": "Temerarius",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siloamsqueeze.png"
+        }
+      ]
+    },
+    {
+      "id": "hezekiah_bulla",
+      "nameZh": "希西家王印泥印",
+      "nameEn": "Hezekiah Bulla",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "לחזקיהו אחז מלך יהדה",
+        "transliteration": "lḥzqyhw ʾḥz mlk yhdh",
+        "meaningZh": "属于犹大王亚哈斯（之子）希西家"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "约 1.3 厘米见方，厚 3 毫米"
+      },
+      "scriptureRefs": [
+        "王下 18:1–2",
+        "王下 20:20"
+      ],
+      "ancientTextRefs": [
+        "俄斐勒泥印希伯来文印文"
+      ],
+      "keyVerse": {
+        "ref": "王下 18:1–2",
+        "textZh": "以色列王以拉的儿子何细亚第三年，犹大王亚哈斯的儿子希西家登基。他登基的时候年二十五岁，在耶路撒冷作王二十九年。他母亲名叫亚比，是撒迦利雅的女儿。"
+      },
+      "archaeologySummary": "封文书用的小泥团，上面压着犹大王希西家的印，约前 8 世纪末。",
+      "discovery": "2009 年马扎尔（Eilat Mazar）的考古队在圣殿山南边的俄斐勒一处古代垃圾层里挖到，2015 年认读后公布。",
+      "nowAt": "耶路撒冷希伯来大学收藏，曾在以色列博物馆展出",
+      "scriptureLink": "这是首枚在正式考古发掘中出土的犹大王印泥印，王名和父名与列王纪下 18:1 相符。",
+      "debate": "此前古物市场上已有带希西家名字的泥印，但来历不明。印上有带翅膀的日头图案，这个图案在当时表示什么，说法不一。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.7755,
+        "lon": 35.2365
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "2kgs",
+        "chapter": 18,
+        "eraLabel": "俄斐勒泥印出土地"
+      },
+      "sourceIds": [
+        "src_aw_hezekiah_bulla",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/hezekiah_bulla-1.webp",
+      "imageCaption": "希西家王印的泥印，以色列博物馆展出",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/hezekiah_bulla-1.webp",
+          "captionZh": "希西家王印的泥印，以色列博物馆展出",
+          "author": "Tamir Zegman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D7%98%D7%91%D7%99%D7%A2%D7%AA_%D7%97%D7%95%D7%AA%D7%9D_%D7%94%D7%9E%D7%9C%D7%9A_%D7%97%D7%96%D7%A7%D7%99%D7%94%D7%95.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shebna_lintel",
+      "nameZh": "“家宰”墓门楣铭文",
+      "nameEn": "Royal Steward Inscription",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "אשר על הבית",
+        "transliteration": "ʾšr ʿl hbyt",
+        "meaningZh": "管理王宫的人，即“家宰”"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "墓门上方的石灰岩门楣"
+      },
+      "scriptureRefs": [
+        "赛 22:15–16"
+      ],
+      "ancientTextRefs": [
+        "西尔万王室家宰铭文"
+      ],
+      "keyVerse": {
+        "ref": "赛 22:15–16",
+        "textZh": "主万军之耶和华这样说：「你去见掌银库的，就是家宰舍伯那，对他说：『你在这里作甚么呢？有甚么人竟在这里凿坟墓，就是在高处为自己凿坟墓，在磐石中为自己凿出安身之所？"
+      },
+      "archaeologySummary": "耶路撒冷城东西尔万一座岩凿墓的门楣，铭文说墓主是“家宰”，里面没有金银，只有他和他使女的骸骨，并咒诅打开坟墓的人，约前 7 世纪前后。",
+      "discovery": "1870 年法国学者克莱蒙-加诺（C. Clermont-Ganneau）发现，1871 年归大英博物馆。",
+      "nowAt": "大英博物馆（WA 125205）",
+      "scriptureLink": "以赛亚书 22 章责备家宰舍伯那在高处为自己凿坟墓。这座墓的地点、官职和年代都与那段经文接近。",
+      "debate": "墓主的名字正好残缺，只剩常见的结尾“-雅胡”。以赛亚书里的“舍伯那”也没有这个长写的结尾。认作舍伯那是学者的推想，不是铭文直接写明的。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 31.7722,
+        "lon": 35.2378
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "isa",
+        "chapter": 22,
+        "eraLabel": "西尔万岩墓"
+      },
+      "sourceIds": [
+        "src_aw_shebna_lintel",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/shebna_lintel-1.webp",
+      "imageCaption": "西尔万村“家宰”墓的门楣铭文，大英博物馆藏",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/shebna_lintel-1.webp",
+          "captionZh": "西尔万村“家宰”墓的门楣铭文，大英博物馆藏",
+          "author": "Mustafaa at English Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silwan-inscr.jpg"
+        }
+      ]
+    },
+    {
+      "id": "taylor_prism",
+      "nameZh": "泰勒棱柱（西拿基立年代记）",
+      "nameEn": "Taylor Prism",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Ḫa-za-qi-a-ú Ia-ú-da-a-a",
+        "transliteration": "Hazaqiau Iaudaya",
+        "meaningZh": "犹大人希西家"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "高 38 厘米，宽 14 厘米，六面泥棱柱"
+      },
+      "scriptureRefs": [
+        "王下 18:13–16",
+        "王下 19:35–36",
+        "赛 36:1"
+      ],
+      "ancientTextRefs": [
+        "西拿基立年代记"
+      ],
+      "keyVerse": {
+        "ref": "王下 18:13–14",
+        "textZh": "希西家王十四年，亚述王西拿基立上来攻击犹大的一切坚固城，将城攻取。犹大王希西家差人往拉吉去见亚述王，说：「我有罪了，求你离开我；凡你罚我的，我必承当。」于是亚述王罚犹大王希西家银子三百他连得，金子三十他连得。"
+      },
+      "archaeologySummary": "亚述王西拿基立的战功记录，前 691 年，写他攻取犹大 46 座坚固城，把希西家困在耶路撒冷，“像笼中的鸟”。",
+      "discovery": "据说 1830 年由泰勒（R. Taylor）在尼尼微得到。另有内容大致相同的两件在芝加哥和耶路撒冷。",
+      "nowAt": "大英博物馆（ME 91032）",
+      "scriptureLink": "两边都记西拿基立攻取犹大诸城、希西家进贡；棱柱没有说攻下耶路撒冷，列王纪下 19:35–36 记耶和华的使者在亚述营中杀了十八万五千人，西拿基立就拔营回去。",
+      "debate": "亚述一方只夸战果，没有提到撤兵的原因。进贡银子的数目两边也不同：圣经记三百他连得，亚述记八百。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 36.359,
+        "lon": 43.153
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "2kgs",
+        "chapter": 19,
+        "eraLabel": "尼尼微王宫"
+      },
+      "sourceIds": [
+        "src_aw_taylor_prism",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/taylor_prism-1.webp",
+      "imageCaption": "大英博物馆里的泰勒棱柱",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/taylor_prism-1.webp",
+          "captionZh": "大英博物馆里的泰勒棱柱",
+          "author": "David Castor",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taylor_Prism-1.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/taylor_prism-2.webp",
+          "captionZh": "以色列博物馆里内容相近的西拿基立棱柱",
+          "author": "Hanay",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sennacherib%27s_Prism_in_the_Israel_Museum_(2).JPG"
+        }
+      ]
+    },
+    {
+      "id": "lachish_letters",
+      "nameZh": "拉吉书信",
+      "nameEn": "Lachish Letters",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "לכש",
+        "transliteration": "lkš",
+        "meaningZh": "拉吉"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "写在碎陶片上的墨书，约 20 片"
+      },
+      "scriptureRefs": [
+        "耶 34:6–7"
+      ],
+      "ancientTextRefs": [
+        "拉吉书信第三封、第四封"
+      ],
+      "keyVerse": {
+        "ref": "耶 34:6–7",
+        "textZh": "于是，先知耶利米在耶路撒冷将这一切话告诉犹大王西底家。那时，巴比伦王的军队正攻打耶路撒冷，又攻打犹大所剩下的城邑，就是拉吉和亚西加。原来犹大的坚固城只剩下这两座。"
+      },
+      "archaeologySummary": "犹大亡国前夕军官写给拉吉守将的短信，约前 588 年。第四封说在看拉吉的烽火记号，已看不见亚西加。",
+      "discovery": "1935 年英国考古学家斯塔基（J. L. Starkey）在拉吉城门旁的房间里发现大部分，1938 年又出土几片。",
+      "nowAt": "多数在大英博物馆，几片在耶路撒冷",
+      "scriptureLink": "耶利米书 34:7 说那时犹大的坚固城只剩拉吉和亚西加，书信正出自同一时局。",
+      "debate": "“看不见亚西加”是说亚西加已经陷落，还是只因地势或天气看不见烽火，有两种理解。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.565,
+        "lon": 34.849
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "jer",
+        "chapter": 34,
+        "eraLabel": "拉吉城门"
+      },
+      "sourceIds": [
+        "src_aw_lachish_letters",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/lachish_letters-1.webp",
+      "imageCaption": "拉吉书信第三封，1930 年代照片",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/lachish_letters-1.webp",
+          "captionZh": "拉吉书信第三封，1930 年代照片",
+          "author": "Matson Collection",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lachish_letter_No._3_LOC_matpc.00257.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/lachish_letters-2.webp",
+          "captionZh": "拉吉书信第四封，提到拉吉和亚西加的烽火",
+          "author": "Wellcome Collection",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lachish,Tell_ed_Duweir,_Letter_4_Wellcome_L0005980.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ketef_hinnom_scrolls",
+      "nameZh": "欣嫩子肩膀银卷",
+      "nameEn": "Ketef Hinnom Silver Scrolls",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "יברכך",
+        "transliteration": "ybrkk",
+        "meaningZh": "愿他赐福给你"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "两卷薄银片，展开后长约 9.7 厘米和 3.9 厘米"
+      },
+      "scriptureRefs": [
+        "民 6:24–26"
+      ],
+      "ancientTextRefs": [
+        "欣嫩子肩膀银卷铭文"
+      ],
+      "keyVerse": {
+        "ref": "民 6:24–25",
+        "textZh": "『愿耶和华赐福给你，保护你。愿耶和华使他的脸光照你，赐恩给你。"
+      },
+      "archaeologySummary": "卷起来随身佩带的小银片，刻着与祭司祝福几乎相同的话，约前 600 年。",
+      "discovery": "1979 年巴尔凯（Gabriel Barkay）的考古队在耶路撒冷老城西南的墓穴里发现。",
+      "nowAt": "以色列博物馆",
+      "scriptureLink": "上面的字句与民数记 6:24–26 相合，一般认为是现存最早的、与圣经经文平行的文字，比死海古卷早几百年。",
+      "debate": "两卷都是缩短的写法，不是逐字抄录。它说明这段祝福当时已在使用，不能直接证明整卷民数记当时的样子。年代也有争论：有学者主张晚到被掳以后，甚至前 3–前 2 世纪；2004 年巴尔凯团队用高清影像重新研究，维持被掳以前的年代。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.7678,
+        "lon": 35.2253
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "num",
+        "chapter": 6,
+        "eraLabel": "欣嫩子肩膀墓穴"
+      },
+      "sourceIds": [
+        "src_aw_ketef_hinnom_scrolls",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/ketef_hinnom_scrolls-1.webp",
+      "imageCaption": "欣嫩子肩膀银卷第二卷展开后",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/ketef_hinnom_scrolls-1.webp",
+          "captionZh": "欣嫩子肩膀银卷第二卷展开后",
+          "author": "维基共享资源，作者未列明",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketef_Hinnom_KH2_Scroll.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/ketef_hinnom_scrolls-2.webp",
+          "captionZh": "以色列博物馆复原的欣嫩子肩膀墓室",
+          "author": "Chamberi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burial_cave._Ketef_Hinnom._Israel_Museum,_Jerusalem.JPG"
+        }
+      ]
+    },
+    {
+      "id": "nebuchadnezzar_chronicle",
+      "nameZh": "尼布甲尼撒编年史泥板",
+      "nameEn": "Nebuchadnezzar Chronicle (ABC 5)",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "āl Ia-a-ḫu-du",
+        "transliteration": "al Yahudu",
+        "meaningZh": "犹大城，即耶路撒冷"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "手掌大小的泥板"
+      },
+      "scriptureRefs": [
+        "王下 24:10–17",
+        "代下 36:9–10"
+      ],
+      "ancientTextRefs": [
+        "巴比伦编年史第五号（BM 21946）"
+      ],
+      "keyVerse": {
+        "ref": "王下 24:10–11",
+        "textZh": "那时，巴比伦王尼布甲尼撒的军兵上到耶路撒冷，围困城。当他军兵围困城的时候，巴比伦王尼布甲尼撒就亲自来了。"
+      },
+      "archaeologySummary": "巴比伦的逐年记事，写尼布甲尼撒第七年攻取“犹大城”，捉了王，另立一王，收了重贡。换算是前 597 年 3 月。",
+      "discovery": "1896 年大英博物馆从古物商手里购得，出土地不详；1956 年怀斯曼（D. J. Wiseman）发表译文。",
+      "nowAt": "大英博物馆（BM 21946）",
+      "scriptureLink": "列王纪下 24 章记约雅斤王被掳、玛探雅（改名西底家）被立为王，两边的顺序相同。",
+      "debate": "泥板没有写两位犹大王的名字。现存部分只到第十一年，没有记前 586 年圣殿被毁。",
+      "certainty": "考古确凿",
+      "sourceIds": [
+        "src_aw_nebuchadnezzar_chronicle",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/nebuchadnezzar_chronicle-1.webp",
+      "imageCaption": "大英博物馆藏尼布甲尼撒编年史泥板",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/nebuchadnezzar_chronicle-1.webp",
+          "captionZh": "大英博物馆藏尼布甲尼撒编年史泥板",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_cuneiform_inscription_highlights_the_conquest_of_Jerusalem_and_the_surrender_of_Jehoiakim,_king_of_Judah,_in_597_BCE._From_Babylon,_Iraq.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nebo_sarsekim_tablet",
+      "nameZh": "撒西金泥板",
+      "nameEn": "Nebo-Sarsekim Tablet",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Nabû-šarrūssu-ukīn",
+        "transliteration": "Nabu-sharrussu-ukin",
+        "meaningZh": "巴比伦官员名，职衔是“太监长”（rab ša-rēši）"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "长约 5.5 厘米，宽约 3.5 厘米"
+      },
+      "scriptureRefs": [
+        "耶 39:3"
+      ],
+      "ancientTextRefs": [
+        "西巴尔神庙账目泥板（BM 114789）"
+      ],
+      "keyVerse": {
+        "ref": "耶 39:3",
+        "textZh": "耶路撒冷被攻取的时候，巴比伦王的首领尼甲沙利薛、三甲尼波、撒西金、拉撒力、尼甲沙利薛、拉墨，并巴比伦王其余的一切首领都来坐在中门。"
+      },
+      "archaeologySummary": "一张神庙收据，前 595 年，记一位名叫拿布-沙鲁苏-乌金的高官献金子。",
+      "discovery": "19 世纪 70 年代出自西巴尔，1920 年入大英博物馆；2007 年尤尔萨（Michael Jursa）在库房里认出这个名字。",
+      "nowAt": "大英博物馆（BM 114789）",
+      "scriptureLink": "耶利米书 39:3 列出攻陷耶路撒冷时坐在中门的巴比伦首领，其中的撒西金与这个名字和职衔很接近，年代只差八年左右。",
+      "debate": "希伯来文这一节的人名该怎样断开有不同读法，所以中文译本的写法和泥板上的全名看起来不一样。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 33.0586,
+        "lon": 44.2522
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "jer",
+        "chapter": 39,
+        "eraLabel": "西巴尔神庙"
+      },
+      "sourceIds": [
+        "src_aw_nebo_sarsekim_tablet",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/nebo_sarsekim_tablet-1.webp",
+      "imageCaption": "大英博物馆藏“尼波撒西金”泥板",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/nebo_sarsekim_tablet-1.webp",
+          "captionZh": "大英博物馆藏“尼波撒西金”泥板",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_chief_eunuch,_Nabu-sharussu-ukin_(Nebuchadnezzar_II%27s_right-hand_man),_%22rab_sha-reshi%22,_donated_gold_to_the_god_Marduk_temple_at_Babylon._His_name_and_title_occur_as_Nebo-Sarsekim,%22rab-saris%22,_in_Hebrew_in_the_Book_of_Jeremiah.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nabonidus_cylinder",
+      "nameZh": "拿波尼度圆柱（提到伯沙撒）",
+      "nameEn": "Nabonidus Cylinder from Ur",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Bēl-šar-uṣur",
+        "transliteration": "Bel-shar-usur",
+        "meaningZh": "伯沙撒"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_judah"
+      ],
+      "dimensions": {
+        "approxMeters": "手掌长的泥圆柱"
+      },
+      "scriptureRefs": [
+        "但 5:1",
+        "但 5:7",
+        "但 5:29–30"
+      ],
+      "ancientTextRefs": [
+        "拿波尼度吾珥圆柱"
+      ],
+      "keyVerse": {
+        "ref": "但 5:1",
+        "textZh": "伯沙撒王为他的一千大臣设摆盛筵，与这一千人对面饮酒。"
+      },
+      "archaeologySummary": "巴比伦末代王拿波尼度修吾珥神塔时埋下的奠基文，前 6 世纪中叶，为“长子伯沙撒”祈求。",
+      "discovery": "1854 年泰勒（J. G. Taylor）在吾珥神塔的角落挖到四个。",
+      "nowAt": "大英博物馆（BM 91128）",
+      "scriptureLink": "伯沙撒的名字曾长期只见于但以理书和沿用它的犹太著作。泥圆柱证实他确有其人，是末代王的长子；但以理书 5 章里他只能赏人“位列第三”，与他父亲仍是王相合。",
+      "debate": "巴比伦文献没有称伯沙撒为“王”，只说他代父掌权。但以理书称尼布甲尼撒是他的“父”，多数解作先祖或前任。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 30.9627,
+        "lon": 46.1031
+      },
+      "mapFocus": {
+        "eraId": "kingdom_exile",
+        "bookId": "dan",
+        "chapter": 5,
+        "eraLabel": "吾珥神塔"
+      },
+      "sourceIds": [
+        "src_aw_nabonidus_cylinder",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/nabonidus_cylinder-1.webp",
+      "imageCaption": "吾珥出土的拿波尼度圆柱，大英博物馆藏",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/nabonidus_cylinder-1.webp",
+          "captionZh": "吾珥出土的拿波尼度圆柱，大英博物馆藏",
+          "author": "维基共享资源，作者未列明",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cylinder_Nabonidus_BM_WA91128.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/nabonidus_cylinder-2.webp",
+          "captionZh": "另一个角度的拿波尼度圆柱",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cylinder_of_Nabonidus_from_the_temple_of_God_Sin_at_UR,_Mesopotamia._..JPG"
+        }
+      ]
+    },
+    {
+      "id": "great_isaiah_scroll",
+      "nameZh": "大以赛亚书卷（死海古卷）",
+      "nameEn": "Great Isaiah Scroll (1QIsaᵃ)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "יְשַׁעְיָהוּ",
+        "transliteration": "Yeshayahu",
+        "meaningZh": "以赛亚"
+      },
+      "category": "manuscript",
+      "eraPhases": [
+        "w_gospel"
+      ],
+      "dimensions": {
+        "approxMeters": "长约 7.34 米，高约 26 厘米，17 张皮，54 栏"
+      },
+      "scriptureRefs": [
+        "赛 40:3–8",
+        "赛 53:5",
+        "路 4:17–21"
+      ],
+      "ancientTextRefs": [
+        "死海古卷 1QIsaᵃ"
+      ],
+      "keyVerse": {
+        "ref": "赛 40:3–4",
+        "textZh": "有人声喊着说：在旷野预备耶和华的路〔或作：在旷野，有人声喊着说：当预备耶和华的路〕，在沙漠地修平我们神的道。一切山洼都要填满，大小山冈都要削平；高高低低的要改为平坦，崎崎岖岖的必成为平原。"
+      },
+      "archaeologySummary": "几乎完整的希伯来文以赛亚书抄本，约前 125 年，是昆兰保存最完整的一卷。",
+      "discovery": "1947 年贝都因牧人在死海西北岸昆兰第一洞发现首批七卷，这是其中一卷。",
+      "nowAt": "以色列博物馆圣书之龛",
+      "scriptureLink": "它比原先所知的希伯来文以赛亚书抄本早约一千年，内容大体一致，让人看到经文怎样被代代抄传。",
+      "debate": "与后来的通行本相比有许多拼写差异，也有少数字句不同，学者据此研究抄传的过程。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.7411,
+        "lon": 35.4594
+      },
+      "mapFocus": {
+        "eraId": "gospels",
+        "bookId": "isa",
+        "chapter": 40,
+        "eraLabel": "昆兰第一洞一带"
+      },
+      "sourceIds": [
+        "src_aw_great_isaiah_scroll",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/great_isaiah_scroll-1.webp",
+      "imageCaption": "大以赛亚书卷，从上到下是同一卷的三段",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/great_isaiah_scroll-1.webp",
+          "captionZh": "大以赛亚书卷，从上到下是同一卷的三段",
+          "author": "Photographs by Ardon Bar Hama, author of original document is unknown.",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/great_isaiah_scroll-2.webp",
+          "captionZh": "昆兰的洞穴，书卷就藏在这一带",
+          "author": "Effi Schweizer",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qumran.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "pilate_stone",
+      "nameZh": "彼拉多石碑",
+      "nameEn": "Pilate Stone",
+      "originalTerm": {
+        "lang": "latin",
+        "script": "[PON]TIVS PILATVS [PRAEF]ECTVS IVDA[EA]E",
+        "transliteration": "Pontius Pilatus, praefectus Iudaeae",
+        "meaningZh": "本丢·彼拉多，犹太长官（和合本作巡抚）"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_gospel"
+      ],
+      "dimensions": {
+        "approxMeters": "高 82 厘米，宽 65 厘米，石灰岩"
+      },
+      "scriptureRefs": [
+        "路 3:1",
+        "太 27:2",
+        "约 19:19"
+      ],
+      "ancientTextRefs": [
+        "凯撒利亚彼拉多拉丁铭文"
+      ],
+      "keyVerse": {
+        "ref": "路 3:1",
+        "textZh": "该撒提庇留在位第十五年，本丢彼拉多作犹太巡抚，希律作加利利分封的王，他兄弟腓力作以土利亚和特拉可尼地方分封的王，吕撒聂作亚比利尼分封的王，"
+      },
+      "archaeologySummary": "一座献给提庇留该撒的建筑上的题字，写有彼拉多的名字和官衔，约公元 26–36 年。",
+      "discovery": "1961 年意大利考古队在凯撒利亚剧场发现，石头后来被改用作台阶。",
+      "nowAt": "以色列博物馆（凯撒利亚现场放的是复制品）",
+      "scriptureLink": "这是彼拉多在世时留下的石刻实物，名字和任职地与福音书相符。",
+      "debate": "石块左边残缺，有几个字是补读的；他的官衔写作“长官”（praefectus），后来的罗马史家用了另一个称呼。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.4958,
+        "lon": 34.8911
+      },
+      "mapFocus": {
+        "eraId": "gospels",
+        "bookId": "john",
+        "chapter": 19,
+        "eraLabel": "凯撒利亚剧场"
+      },
+      "sourceIds": [
+        "src_aw_pilate_stone",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/pilate_stone-1.webp",
+      "imageCaption": "彼拉多石碑，以色列博物馆藏",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/pilate_stone-1.webp",
+          "captionZh": "彼拉多石碑，以色列博物馆藏",
+          "author": "BRBurton",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/pilate_stone-2.webp",
+          "captionZh": "凯撒利亚现场摆放的复制品",
+          "author": "Marion Doss",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pilate_Inscription.JPG"
+        }
+      ]
+    },
+    {
+      "id": "caiaphas_ossuary",
+      "nameZh": "该亚法骨匣",
+      "nameEn": "Caiaphas Ossuary",
+      "originalTerm": {
+        "lang": "aramaic",
+        "script": "יהוסף בר קיפא",
+        "transliteration": "Yehosef bar Qayyafa",
+        "meaningZh": "该亚法家的约瑟"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_gospel"
+      ],
+      "dimensions": {
+        "approxMeters": "高约 37 厘米，长约 75 厘米，石灰岩"
+      },
+      "scriptureRefs": [
+        "太 26:3",
+        "约 11:49–50",
+        "约 18:13–14"
+      ],
+      "ancientTextRefs": [
+        "约瑟夫《犹太古史》18.35"
+      ],
+      "keyVerse": {
+        "ref": "太 26:3",
+        "textZh": "那时，祭司长和民间的长老聚集在大祭司称为该亚法的院里。"
+      },
+      "archaeologySummary": "装骸骨用的雕花石匣，两处刻着“约瑟，该亚法之子”，1 世纪。",
+      "discovery": "1990 年耶路撒冷南边修路时推土机碰开一座家族墓，里面有 12 个骨匣。",
+      "nowAt": "以色列博物馆",
+      "scriptureLink": "约瑟夫记载那位大祭司名叫“约瑟，又称该亚法”，与匣上的名字相合，多数学者认为就是他的骨匣。",
+      "debate": "匣上没有写“大祭司”，那个姓的读法也有人质疑，所以有些学者不认为一定是他。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 31.7519,
+        "lon": 35.2375
+      },
+      "mapFocus": {
+        "eraId": "gospels",
+        "bookId": "john",
+        "chapter": 18,
+        "eraLabel": "北塔皮奥特墓穴"
+      },
+      "sourceIds": [
+        "src_aw_caiaphas_ossuary",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/caiaphas_ossuary-1.webp",
+      "imageCaption": "该亚法骨匣，以色列博物馆",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/caiaphas_ossuary-1.webp",
+          "captionZh": "该亚法骨匣，以色列博物馆",
+          "author": "deror_avi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ossuary_of_the_high_priest_Joseph_Caiaphas_P1180839.JPG"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/caiaphas_ossuary-2.webp",
+          "captionZh": "该亚法骨匣的雕花",
+          "author": "deror_avi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ossuary_of_the_high_priest_Caiaphas_P1180853.jpg"
+        }
+      ]
+    },
+    {
+      "id": "temple_warning",
+      "nameZh": "圣殿警告石碑",
+      "nameEn": "Temple Warning Inscription",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "ΜΗΘΕΝΑ ΑΛΛΟΓΕΝΗ",
+        "transliteration": "mēthena allogenē",
+        "meaningZh": "外邦人一概不可"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_acts"
+      ],
+      "dimensions": {
+        "approxMeters": "希腊文 7 行，石灰岩"
+      },
+      "scriptureRefs": [
+        "徒 21:28–29",
+        "弗 2:14"
+      ],
+      "ancientTextRefs": [
+        "约瑟夫《犹太战记》5.193–194"
+      ],
+      "keyVerse": {
+        "ref": "徒 21:28–29",
+        "textZh": "喊叫说：「以色列人来帮助，这就是在各处教训众人糟践我们百姓和律法，并这地方的。他又带着希利尼人进殿，污秽了这圣地。」（这话是因他们曾看见以弗所人特罗非摩同保罗在城里，以为保罗带他进了殿。）"
+      },
+      "archaeologySummary": "立在圣殿内院矮墙上的告示，警告外邦人不可越过，被捉的要自负死罪。圣殿被毁（公元 70 年）以前所立。",
+      "discovery": "1871 年克莱蒙-加诺在圣殿山门外发现完整的一块，1936 年又出土一块残片。",
+      "nowAt": "伊斯坦布尔考古博物馆；残片在以色列博物馆",
+      "scriptureLink": "使徒行传 21 章记犹太人控告保罗带希腊人进殿、污秽圣地，全城震动，正与这条禁令有关。以弗所书 2:14 说基督拆毁了“中间隔断的墙”，常有人联想到这道矮墙。",
+      "debate": "以弗所书说的墙是否就是指这道矮墙，解经家看法不一。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.7795,
+        "lon": 35.2353
+      },
+      "mapFocus": {
+        "eraId": "acts_paul",
+        "bookId": "acts",
+        "chapter": 21,
+        "eraLabel": "圣殿山警告碑发现地"
+      },
+      "sourceIds": [
+        "src_aw_temple_warning",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/temple_warning-1.webp",
+      "imageCaption": "圣殿禁止外邦人入内的警告石碑",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/temple_warning-1.webp",
+          "captionZh": "圣殿禁止外邦人入内的警告石碑",
+          "author": "oncenawhile",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Warning_Inscription.jpg"
+        }
+      ]
+    },
+    {
+      "id": "theodotos_inscription",
+      "nameZh": "狄奥多图斯会堂铭文",
+      "nameEn": "Theodotos Inscription",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "ἀρχισυνάγωγος",
+        "transliteration": "archisynagōgos",
+        "meaningZh": "管会堂的"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_acts"
+      ],
+      "dimensions": {
+        "approxMeters": "希腊文 10 行，石灰岩"
+      },
+      "scriptureRefs": [
+        "徒 6:9",
+        "可 5:22",
+        "路 4:16"
+      ],
+      "ancientTextRefs": [
+        "狄奥多图斯希腊文铭文"
+      ],
+      "keyVerse": {
+        "ref": "徒 6:9",
+        "textZh": "当时有称利百地拿会堂的几个人，并有古利奈、亚力山大、基利家、亚西亚、各处会堂的几个人，都起来和司提反辩论。"
+      },
+      "archaeologySummary": "耶路撒冷一座会堂的建堂碑，写明会堂用来宣读律法、教导诫命，并接待远方来的客人。多定在公元 70 年以前。",
+      "discovery": "1913 年底法国考古学家韦伊（R. Weill）在大卫城的蓄水池里发现。",
+      "nowAt": "以色列博物馆展出（原藏洛克菲勒博物馆）",
+      "scriptureLink": "新约多次提到会堂里宣读律法和先知书、有“管会堂的”，碑文说的正是这样的会堂和职分。",
+      "debate": "有人把它和使徒行传 6:9“利百地拿会堂”联系起来，只是推测。碑文年代也有人主张更晚。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.7727,
+        "lon": 35.2356
+      },
+      "mapFocus": {
+        "eraId": "acts_paul",
+        "bookId": "acts",
+        "chapter": 6,
+        "eraLabel": "大卫城会堂铭文出土地"
+      },
+      "sourceIds": [
+        "src_aw_theodotos_inscription",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/theodotos_inscription-1.webp",
+      "imageCaption": "狄奥多图斯会堂铭文，以色列博物馆",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/theodotos_inscription-1.webp",
+          "captionZh": "狄奥多图斯会堂铭文，以色列博物馆",
+          "author": "Andrey Zeigarnik from Raanana, Israel",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8V2A3067_(47715698331).jpg"
+        }
+      ]
+    },
+    {
+      "id": "gallio_inscription",
+      "nameZh": "迦流铭文（德尔斐）",
+      "nameEn": "Gallio Inscription, Delphi",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "Γαλλίων",
+        "transliteration": "Galliōn",
+        "meaningZh": "迦流"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_acts"
+      ],
+      "dimensions": {
+        "approxMeters": "石刻残块 9 片"
+      },
+      "scriptureRefs": [
+        "徒 18:12–17"
+      ],
+      "ancientTextRefs": [
+        "革老丢致德尔斐书信铭文"
+      ],
+      "keyVerse": {
+        "ref": "徒 18:12–13",
+        "textZh": "到迦流作亚该亚方伯的时候，犹太人同心起来攻击保罗，拉他到公堂，说：「这个人劝人不按着律法敬拜神。」"
+      },
+      "archaeologySummary": "罗马皇帝革老丢写给德尔斐的信，约公元 52 年，提到“我的朋友、方伯迦流”。",
+      "discovery": "20 世纪初在希腊德尔斐阿波罗神庙一带陆续出土。",
+      "nowAt": "德尔斐考古博物馆",
+      "scriptureLink": "使徒行传 18:12 记迦流作亚该亚方伯时保罗在哥林多受审。方伯任期通常一年，所以这块铭文是推算保罗行程年代的重要定点。",
+      "debate": "迦流上任是公元 51 年还是 52 年，推算相差约一年。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 38.4824,
+        "lon": 22.501
+      },
+      "mapFocus": {
+        "eraId": "acts_paul",
+        "bookId": "acts",
+        "chapter": 18,
+        "eraLabel": "德尔斐阿波罗神庙"
+      },
+      "sourceIds": [
+        "src_aw_gallio_inscription",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/gallio_inscription-1.webp",
+      "imageCaption": "德尔斐出土的迦流铭文残块",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/gallio_inscription-1.webp",
+          "captionZh": "德尔斐出土的迦流铭文残块",
+          "author": "Gérard",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delphes_Gallion.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/gallio_inscription-2.webp",
+          "captionZh": "铭文的出土地德尔斐",
+          "author": "Joyofmuseums",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_Site_of_Delphi_by_Joy_of_Museums.jpg"
+        }
+      ]
+    },
+    {
+      "id": "politarch_inscription",
+      "nameZh": "帖撒罗尼迦“地方官”铭文",
+      "nameEn": "Politarch Inscription, Thessalonica",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "πολιτάρχης",
+        "transliteration": "politarchēs",
+        "meaningZh": "地方官"
+      },
+      "category": "inscription",
+      "eraPhases": [
+        "w_acts"
+      ],
+      "dimensions": {
+        "approxMeters": "原嵌在城西金门（瓦尔达尔门）上"
+      },
+      "scriptureRefs": [
+        "徒 17:6",
+        "徒 17:8"
+      ],
+      "ancientTextRefs": [
+        "帖撒罗尼迦金门希腊文铭文"
+      ],
+      "keyVerse": {
+        "ref": "徒 17:6",
+        "textZh": "找不着他们，就把耶孙和几个弟兄拉到地方官那里，喊叫说：「那搅乱天下的也到这里来了，"
+      },
+      "archaeologySummary": "帖撒罗尼迦城门上的希腊文石刻，开头列出几位“地方官”（politarch）的名字，约公元 2 世纪。",
+      "discovery": "城门在 19 世纪 70 年代拆除（多作 1876 年），石刻随后运往英国。",
+      "nowAt": "大英博物馆",
+      "scriptureLink": "使徒行传 17 章用这个少见的官名称呼帖撒罗尼迦的官员。现存希腊古典著作里几乎看不到这个词，石刻证明它是马其顿城市的真实官衔。",
+      "debate": "这块石刻比保罗的时代稍晚；同一官名在更早的马其顿铭文里也有。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 40.638,
+        "lon": 22.936
+      },
+      "mapFocus": {
+        "eraId": "acts_paul",
+        "bookId": "acts",
+        "chapter": 17,
+        "eraLabel": "帖撒罗尼迦金门旧址"
+      },
+      "sourceIds": [
+        "src_aw_politarch_inscription",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/politarch_inscription-1.webp",
+      "imageCaption": "帖撒罗尼迦金门铭文，城门拆除以前在现场拍的照片",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/politarch_inscription-1.webp",
+          "captionZh": "帖撒罗尼迦金门铭文，城门拆除以前在现场拍的照片",
+          "author": "Richard Wilkison",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Politarch_inscription,_Golden_Gate_Thessaloniki,_before_1874.png"
+        }
+      ]
+    },
+    {
+      "id": "crucified_heel_bone",
+      "nameZh": "钉着铁钉的脚跟骨",
+      "nameEn": "Heel Bone of Yehohanan",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "יהוחנן",
+        "transliteration": "Yehohanan",
+        "meaningZh": "约哈难，骨匣上刻的死者名字"
+      },
+      "category": "small_find",
+      "eraPhases": [
+        "w_gospel"
+      ],
+      "dimensions": {
+        "approxMeters": "铁钉长约 11.5 厘米"
+      },
+      "scriptureRefs": [
+        "约 19:18",
+        "约 20:25",
+        "路 23:33"
+      ],
+      "ancientTextRefs": [
+        "吉瓦特哈米夫塔骨匣铭文"
+      ],
+      "keyVerse": {
+        "ref": "约 19:18",
+        "textZh": "他们就在那里钉他在十字架上，还有两个人和他一同钉着，一边一个，耶稣在中间。"
+      },
+      "archaeologySummary": "一个 1 世纪犹太人的右脚跟骨，铁钉横穿而过，钉头还带着木屑。他是受十字架刑死的。",
+      "discovery": "1968 年耶路撒冷北边施工时碰开一座墓，在名为约哈难的骨匣里发现。",
+      "nowAt": "以色列博物馆",
+      "scriptureLink": "福音书记耶稣被钉十字架。这件遗骨让人看到当时犹太地确实用铁钉钉人，死者也可以由家人收殓安葬。",
+      "debate": "他不是耶稣，也没有证据和福音书人物有关。双脚怎样钉、手臂是钉是绑，1970 年和 1985 年两次研究的结论不同。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.803,
+        "lon": 35.234
+      },
+      "mapFocus": {
+        "eraId": "gospels",
+        "bookId": "john",
+        "chapter": 19,
+        "eraLabel": "吉瓦特哈米夫塔墓穴"
+      },
+      "sourceIds": [
+        "src_aw_crucified_heel_bone",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/crucified_heel_bone-1.webp",
+      "imageCaption": "钉着铁钉的脚跟骨，以色列博物馆",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/crucified_heel_bone-1.webp",
+          "captionZh": "钉着铁钉的脚跟骨，以色列博物馆",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nail_%26_Heel_Bone_Only_Known_Evidence_of_Crucifixion,_Jerusalem,_1st_C._AD_(29347803498).jpg"
+        }
+      ]
+    },
+    {
+      "id": "arch_of_titus_relief",
+      "nameZh": "提多拱门圣殿器皿浮雕",
+      "nameEn": "Arch of Titus, Spoils of Jerusalem",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מְנוֹרָה",
+        "transliteration": "menorah",
+        "meaningZh": "灯台"
+      },
+      "category": "relief",
+      "eraPhases": [
+        "w_acts"
+      ],
+      "dimensions": {
+        "approxMeters": "拱门内侧大理石浮雕"
+      },
+      "scriptureRefs": [
+        "路 21:5–6",
+        "路 21:20–24",
+        "出 25:31–32"
+      ],
+      "ancientTextRefs": [
+        "约瑟夫《犹太战记》7.148–150"
+      ],
+      "keyVerse": {
+        "ref": "路 21:5–6",
+        "textZh": "有人谈论圣殿是用美石和供物妆饰的；耶稣就说：「论到你们所看见的这一切，将来日子到了，在这里没有一块石头留在石头上，不被拆毁了。」"
+      },
+      "archaeologySummary": "罗马城里的凯旋门，约公元 81 年建，浮雕刻着罗马兵抬着圣殿的金灯台、陈设饼桌和银号游行。",
+      "discovery": "拱门一直立在罗马广场旁，19 世纪初作过大修。",
+      "nowAt": "意大利罗马，原地",
+      "scriptureLink": "耶稣预言圣殿要被拆毁，耶路撒冷要被外邦人践踏。公元 70 年圣殿被毁，这幅浮雕是罗马人自己留下的记录。",
+      "debate": "浮雕里灯台的底座是多层六角形，和犹太传统说的三脚底座不同，是写实还是工匠改动，说法不一。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 41.8907,
+        "lon": 12.4886
+      },
+      "mapFocus": {
+        "eraId": "acts_paul",
+        "bookId": "luke",
+        "chapter": 21,
+        "eraLabel": "罗马提多拱门"
+      },
+      "sourceIds": [
+        "src_aw_arch_of_titus_relief",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/arch_of_titus_relief-1.webp",
+      "imageCaption": "提多拱门内侧浮雕：罗马兵抬着圣殿的金灯台游行",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/arch_of_titus_relief-1.webp",
+          "captionZh": "提多拱门内侧浮雕：罗马兵抬着圣殿的金灯台游行",
+          "author": "Anthony M. from Rome, Italy",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_of_titus_relief_2.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/arch_of_titus_relief-2.webp",
+          "captionZh": "罗马广场旁的提多拱门",
+          "author": "Jebulon",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_Titus,_Forum_Romanum,_Rome,_Italy.jpg"
+        }
+      ]
+    },
+    {
+      "id": "rylands_p52",
+      "nameZh": "约翰福音残片 P52",
+      "nameEn": "Rylands Papyrus P52",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "κατὰ Ἰωάννην",
+        "transliteration": "kata Iōannēn",
+        "meaningZh": "约翰福音（书卷名，残片上没有保存这几个字）"
+      },
+      "category": "manuscript",
+      "eraPhases": [
+        "w_acts"
+      ],
+      "dimensions": {
+        "approxMeters": "高约 8.9 厘米，宽约 6.4 厘米"
+      },
+      "scriptureRefs": [
+        "约 18:31–33",
+        "约 18:37–38"
+      ],
+      "ancientTextRefs": [
+        "赖兰兹希腊文纸草 457"
+      ],
+      "keyVerse": {
+        "ref": "约 18:31–32",
+        "textZh": "彼拉多说：「你们自己带他去，按着你们的律法审问他吧。」犹太人说：「我们没有杀人的权柄。」这要应验耶稣所说自己将要怎样死的话了。"
+      },
+      "archaeologySummary": "一小片希腊文纸草，两面都写字，正面是约 18:31–33，背面是约 18:37–38，内容是耶稣在彼拉多面前受审。",
+      "discovery": "1920 年格伦费尔（B. P. Grenfell）在埃及购得，出土地不详；1935 年罗伯茨（C. H. Roberts）认出并发表。",
+      "nowAt": "英国曼彻斯特约翰·赖兰兹图书馆",
+      "scriptureLink": "一般认为它是现存最早的新约抄本残片，说明约翰福音很早就已传到埃及。",
+      "debate": "年代按字体推断，原来定在公元 100–150 年，近年有学者定在 125–175 年，也有人认为可能更晚。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_aw_rylands_p52",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/rylands_p52-1.webp",
+      "imageCaption": "P52 正面，写的是约 18:31–33",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/rylands_p52-1.webp",
+          "captionZh": "P52 正面，写的是约 18:31–33",
+          "author": "维基共享资源，作者未列明",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:P52_recto.jpg"
+        },
+        {
+          "url": "/museum-refs/artifact_witness/rylands_p52-2.webp",
+          "captionZh": "P52 在曼彻斯特赖兰兹图书馆的展柜里",
+          "author": "Raxom",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rylands_papyrus.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tiberius_denarius",
+      "nameZh": "提庇留银币（“纳税的银钱”）",
+      "nameEn": "Tiberius Denarius",
+      "originalTerm": {
+        "lang": "greek",
+        "script": "δηνάριον",
+        "transliteration": "dēnarion",
+        "meaningZh": "银钱（太 22:19）"
+      },
+      "category": "small_find",
+      "eraPhases": [
+        "w_gospel"
+      ],
+      "dimensions": {
+        "approxMeters": "直径约 1.8 厘米，重约 3.8 克"
+      },
+      "scriptureRefs": [
+        "太 22:19–21",
+        "可 12:15–17",
+        "路 20:24–25"
+      ],
+      "ancientTextRefs": [
+        "提庇留银币拉丁文币文"
+      ],
+      "keyVerse": {
+        "ref": "太 22:19–20",
+        "textZh": "拿一个上税的钱给我看！」他们就拿一个银钱来给他。耶稣说：「这像和这号是谁的？」"
+      },
+      "archaeologySummary": "罗马皇帝提庇留（公元 14–37 年在位）发行的银币，正面是他的头像和名号，币文称他是“神圣奥古斯都的儿子”。",
+      "discovery": "这种银币存世很多，各地都有出土，图中这枚的出土地不详。",
+      "nowAt": "世界多家博物馆都有收藏",
+      "scriptureLink": "耶稣问“这像和这号是谁的”，他们说“是该撒的”。当时在位的该撒是提庇留，所以通常认为拿来的就是这种银币。",
+      "debate": "福音书没有描写银币的细节。有学者指出当时犹太地这种银币不算常见，也可能是奥古斯都时期的旧币。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_aw_tiberius_denarius",
+        "src_aw_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/artifact_witness/tiberius_denarius-1.webp",
+      "imageCaption": "提庇留银币，正面是该撒的像和名号",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/artifact_witness/tiberius_denarius-1.webp",
+          "captionZh": "提庇留银币，正面是该撒的像和名号",
+          "author": "DrusMAX",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Tiberius_Denarius_-_Tribute_Penny.jpg"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/artifact_witness/arch_of_titus_relief-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/artifact_witness/arch_of_titus_relief-2.webp": [
+      720,
+      668
+    ],
+    "/museum-refs/artifact_witness/black_obelisk-1.webp": [
+      638,
+      960
+    ],
+    "/museum-refs/artifact_witness/black_obelisk-2.webp": [
+      720,
+      335
+    ],
+    "/museum-refs/artifact_witness/black_obelisk-3.webp": [
+      720,
+      478
+    ],
+    "/museum-refs/artifact_witness/caiaphas_ossuary-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/artifact_witness/caiaphas_ossuary-2.webp": [
+      720,
+      960
+    ],
+    "/museum-refs/artifact_witness/crucified_heel_bone-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/artifact_witness/gallio_inscription-1.webp": [
+      720,
+      761
+    ],
+    "/museum-refs/artifact_witness/gallio_inscription-2.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/artifact_witness/great_isaiah_scroll-1.webp": [
+      720,
+      227
+    ],
+    "/museum-refs/artifact_witness/great_isaiah_scroll-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/artifact_witness/hezekiah_bulla-1.webp": [
+      720,
+      516
+    ],
+    "/museum-refs/artifact_witness/ketef_hinnom_scrolls-1.webp": [
+      720,
+      1080
+    ],
+    "/museum-refs/artifact_witness/ketef_hinnom_scrolls-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/artifact_witness/kurkh_monolith-1.webp": [
+      588,
+      960
+    ],
+    "/museum-refs/artifact_witness/kurkh_monolith-2.webp": [
+      541,
+      840
+    ],
+    "/museum-refs/artifact_witness/lachish_letters-1.webp": [
+      717,
+      1100
+    ],
+    "/museum-refs/artifact_witness/lachish_letters-2.webp": [
+      560,
+      753
+    ],
+    "/museum-refs/artifact_witness/merneptah_stele-1.webp": [
+      720,
+      969
+    ],
+    "/museum-refs/artifact_witness/merneptah_stele-2.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/artifact_witness/mesha_stele-1.webp": [
+      622,
+      960
+    ],
+    "/museum-refs/artifact_witness/mesha_stele-2.webp": [
+      720,
+      478
+    ],
+    "/museum-refs/artifact_witness/nabonidus_cylinder-1.webp": [
+      720,
+      399
+    ],
+    "/museum-refs/artifact_witness/nabonidus_cylinder-2.webp": [
+      720,
+      479
+    ],
+    "/museum-refs/artifact_witness/nebo_sarsekim_tablet-1.webp": [
+      720,
+      597
+    ],
+    "/museum-refs/artifact_witness/nebuchadnezzar_chronicle-1.webp": [
+      720,
+      809
+    ],
+    "/museum-refs/artifact_witness/pilate_stone-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/artifact_witness/pilate_stone-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/artifact_witness/politarch_inscription-1.webp": [
+      720,
+      509
+    ],
+    "/museum-refs/artifact_witness/rylands_p52-1.webp": [
+      349,
+      549
+    ],
+    "/museum-refs/artifact_witness/rylands_p52-2.webp": [
+      720,
+      683
+    ],
+    "/museum-refs/artifact_witness/samaria_ivories-1.webp": [
+      720,
+      441
+    ],
+    "/museum-refs/artifact_witness/samaria_ivories-2.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/artifact_witness/sargon_relief-1.webp": [
+      720,
+      931
+    ],
+    "/museum-refs/artifact_witness/sargon_relief-2.webp": [
+      720,
+      469
+    ],
+    "/museum-refs/artifact_witness/shebna_lintel-1.webp": [
+      720,
+      216
+    ],
+    "/museum-refs/artifact_witness/siloam_inscription-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/artifact_witness/siloam_inscription-2.webp": [
+      720,
+      633
+    ],
+    "/museum-refs/artifact_witness/taylor_prism-1.webp": [
+      528,
+      1100
+    ],
+    "/museum-refs/artifact_witness/taylor_prism-2.webp": [
+      615,
+      1100
+    ],
+    "/museum-refs/artifact_witness/tel_dan_stele-1.webp": [
+      720,
+      697
+    ],
+    "/museum-refs/artifact_witness/tel_dan_stele-2.webp": [
+      720,
+      563
+    ],
+    "/museum-refs/artifact_witness/temple_warning-1.webp": [
+      720,
+      485
+    ],
+    "/museum-refs/artifact_witness/theodotos_inscription-1.webp": [
+      720,
+      476
+    ],
+    "/museum-refs/artifact_witness/tiberius_denarius-1.webp": [
+      600,
+      295
+    ]
+  }
+}

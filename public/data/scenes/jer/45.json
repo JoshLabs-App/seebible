@@ -1,0 +1,71 @@
+{
+ "book": "jer",
+ "chapter": 45,
+ "status": "reviewed",
+ "description": "追记约雅敬第四年巴录将耶利米口述的话写在书上之后悲叹劳苦无安息；神借耶利米慰勉巴录不可为自己图谋大事，应许无论往哪里去必以他的命为掠物保全他。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "耶 45:1"
+ },
+ "time": {
+  "zh": "约雅敬王第四年",
+  "ref": "耶 45:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "耶利米向叹息中的巴录传达神保全性命的应许",
+   "ref": "耶 45:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "baruch",
+   "asset": "person.baruch.scribe",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "刚录完书卷叹息劳苦的文士巴录",
+   "ref": "耶 45:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "巴录"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.6
+   ],
+   "action": "巴录所写的耶利米神谕书卷",
+   "ref": "耶 45:1",
+   "verses": "1-5",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "勉巴录勿图大事神必保全其命",
+   "focus": [
+    "jeremiah",
+    "baruch",
+    "scroll"
+   ]
+  }
+ ]
+}

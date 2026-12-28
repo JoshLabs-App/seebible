@@ -1,0 +1,126 @@
+{
+ "book": "exo",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "摩西八十岁、亚伦八十三岁同见法老，亚伦丢杖变蛇吞了埃及术士的蛇，法老心里刚硬。次日早晨在河边，亚伦伸杖击打河水，埃及诸水尽变为血、鱼死河臭七天，法老仍不肯容百姓去。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及王宫与尼罗河边",
+  "ref": "出 7:15"
+ },
+ "time": {
+  "zh": "早晨法老出来往水边去",
+  "ref": "出 7:15",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "throne",
+   "asset": "prop.throne_egyptian",
+   "at": [
+    2.4,
+    -1.3
+   ],
+   "action": "法老王宫",
+   "ref": "出 7:10",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_exodus.prime",
+   "at": [
+    1.4,
+    -0.2
+   ],
+   "action": "见杖变蛇与河水变血仍心里刚硬的法老",
+   "ref": "出 7:10",
+   "label": "法老",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.2,
+    0.3
+   ],
+   "action": "率亚伦见法老并在河边宣告第一灾",
+   "ref": "出 7:7",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "aaron",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    -0.2,
+    0.3
+   ],
+   "action": "丢杖变蛇，后在河边举杖击打河水变血",
+   "ref": "出 7:10",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-20",
+   "id": "serpent_staff",
+   "asset": "prop.aaron_serpent_staff",
+   "at": [
+    0.6,
+    0.7
+   ],
+   "action": "亚伦变作蛇并吞下术士之杖的杖",
+   "ref": "出 7:10",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-22",
+   "id": "magician",
+   "asset": "person.egyptian.placeholder",
+   "at": [
+    2.2,
+    0.7
+   ],
+   "action": "用邪术照样行法的埃及术士",
+   "ref": "出 7:11",
+   "label": "埃及术士",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "亚伦的杖变蛇吞术士之杖",
+   "focus": [
+    "throne",
+    "pharaoh",
+    "moses",
+    "aaron",
+    "serpent_staff",
+    "magician"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-25",
+   "title": "早晨河边击水变血第一灾",
+   "focus": [
+    "pharaoh",
+    "moses",
+    "aaron",
+    "serpent_staff"
+   ]
+  }
+ ]
+}

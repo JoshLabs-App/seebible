@@ -1,0 +1,113 @@
+{
+ "book": "ezek",
+ "chapter": 33,
+ "status": "reviewed",
+ "description": "神重申守望人的责任并宣告恶人转离恶行必存活；十二年十月初五日，从耶路撒冷逃脱的人来到提勒亚毕报信说「城已攻破」，以西结遂开口不再哑口，并责备前来听讲却不遵行的百姓。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "提勒亚毕住处",
+  "ref": "结 33:21"
+ },
+ "time": {
+  "zh": "被掳第十二年十月初五",
+  "ref": "结 33:21",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "提勒亚毕住处",
+   "ref": "结 33:21",
+   "verses": "1-33",
+   "registered": true
+  },
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "听闻城破之信开口说话并向百姓传讲神谕",
+   "ref": "结 33:1",
+   "verses": "1-33",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "fugitive",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.3
+   ],
+   "action": "从耶路撒冷逃脱前来报「城已攻破」的信使",
+   "ref": "结 33:21",
+   "verses": "21-22",
+   "registered": true,
+   "label": "逃难者",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      0.5,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listeners",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.7
+   ],
+   "action": "来坐在以西结面前听话却不肯遵行的百姓",
+   "ref": "结 33:31",
+   "verses": "23-33",
+   "registered": true,
+   "label": "听道百姓"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "重申守望人责与恶人转回必活",
+   "focus": [
+    "house",
+    "ezekiel"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-22",
+   "title": "逃难者报城破以西结开口说话",
+   "focus": [
+    "house",
+    "ezekiel",
+    "fugitive"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "23-33",
+   "title": "责留民爱听雅歌却不肯遵行",
+   "focus": [
+    "house",
+    "ezekiel",
+    "listeners"
+   ]
+  }
+ ]
+}

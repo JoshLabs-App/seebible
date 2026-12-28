@@ -1,0 +1,80 @@
+{
+  "note": "出土地坐标（WGS84，定位到遗址或现址，不是发掘坑位）",
+  "spots": {
+    "tel_dan_gate": {
+      "nameZh": "但丘遗址",
+      "lat": 33.2488,
+      "lon": 35.6519
+    },
+    "gezer_water_system": {
+      "nameZh": "基色（Tel Gezer）遗址",
+      "lat": 31.8586,
+      "lon": 34.9217
+    },
+    "beit_shean_governor_house": {
+      "nameZh": "伯珊土丘",
+      "lat": 32.5042,
+      "lon": 35.5065
+    },
+    "tel_arad_fortress": {
+      "nameZh": "亚拉得土丘",
+      "lat": 31.2833,
+      "lon": 35.1267
+    },
+    "tel_es_safi_gath": {
+      "nameZh": "特尔沙菲土丘",
+      "lat": 31.7019,
+      "lon": 34.8479
+    },
+    "bethsaida_et_tell": {
+      "nameZh": "埃特泰尔土丘",
+      "lat": 32.9111,
+      "lon": 35.6306
+    },
+    "samaria_omri_acropolis": {
+      "nameZh": "撒玛利亚（塞巴斯蒂亚）遗址",
+      "lat": 32.2764,
+      "lon": 35.1906
+    },
+    "megiddo_stables": {
+      "nameZh": "米吉多山丘",
+      "lat": 32.5847,
+      "lon": 35.1847
+    },
+    "qumran_cave_4": {
+      "nameZh": "昆兰洞穴",
+      "lat": 31.7417,
+      "lon": 35.459
+    },
+    "qeiyafa_two_gates": {
+      "nameZh": "以拉谷基尔贝特·盖法",
+      "lat": 31.6969,
+      "lon": 34.9617
+    },
+    "ashkelon_canaanite_gate": {
+      "nameZh": "亚实基伦国家公园",
+      "lat": 31.6667,
+      "lon": 34.55
+    },
+    "jacobs_well_sychar": {
+      "nameZh": "纳布卢斯（古示剑）雅各井",
+      "lat": 32.2131,
+      "lon": 35.2815
+    },
+    "hazor_royal_gate_fragment": {
+      "nameZh": "夏琐遗址",
+      "lat": 33.0169,
+      "lon": 35.5686
+    },
+    "beersheba_horned_altar": {
+      "nameZh": "别是巴遗址",
+      "lat": 31.2433,
+      "lon": 34.8431
+    },
+    "caesarea_herod_aqueduct": {
+      "nameZh": "凯撒利亚古城",
+      "lat": 32.5036,
+      "lon": 34.8903
+    }
+  }
+}

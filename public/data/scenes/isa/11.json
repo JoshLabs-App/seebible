@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "预言耶西的本必发一枝、七重圣灵同在，以公义公平审判世界；豺狼与羊羔同居、狮子吃草，认识耶和华的知识充满遍地，立作万民大旗。；宣告主必二次伸手从亚述、埃及、示拿、众海岛招回以色列和犹大余民，消散以法莲与犹大嫉妒，并使大河分为七条成归回大道。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 11:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 11:1",
+   "verses": "1-16",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 11:1",
+   "verses": "1-16",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "耶西的本发枝与和平安息国度",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-16",
+   "title": "二次伸手招回列国散民的大道",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

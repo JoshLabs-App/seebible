@@ -1,0 +1,352 @@
+{
+ "book": "2sam",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "押沙龙预备车马与五十人前导，早起站耶路撒冷城门道旁笼络诉讼百姓，后托言还愿往希伯仑吹角称王并请来亚希多弗。大卫闻报急携全家出逃，过汲沦溪，迦特人以太誓死相随；大卫命撒督与亚比亚他将约柜抬回城，自己蒙头赤脚哭上橄榄山，途中派朋友户筛回城破坏亚希多弗之计。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 汲沦溪 · 橄榄山",
+  "ref": "撒下 15:23"
+ },
+ "time": {
+  "zh": "早晨（押沙龙早起站城门道旁）",
+  "ref": "撒下 15:2",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.7
+   ],
+   "action": "耶路撒冷城门道旁，押沙龙早晨拦截求判断的百姓",
+   "ref": "撒下 15:2",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "absalom_gate",
+   "asset": "person.absalom.prince",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    -0.5
+   ],
+   "action": "在城门道旁拉手亲嘴暗得民心，后往希伯仑吹角谋反作王",
+   "ref": "撒下 15:2",
+   "verses": "1-12",
+   "registered": true,
+   "label": "押沙龙",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      2.4,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chariot_horses",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    -0.4
+   ],
+   "action": "押沙龙为自己预备的车马",
+   "ref": "撒下 15:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "forerunners",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -3.1,
+    0.5
+   ],
+   "action": "派在押沙龙前头奔走的五十人",
+   "ref": "撒下 15:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "前导侍卫"
+  },
+  {
+   "id": "litigants",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.3
+   ],
+   "action": "来见王求判断而被押沙龙笼络的以色列百姓",
+   "ref": "撒下 15:2",
+   "verses": "2-6",
+   "registered": true,
+   "label": "诉讼百姓"
+  },
+  {
+   "id": "ahithophel",
+   "asset": "person.ahithophel.elder",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.1
+   ],
+   "action": "大卫的谋士亚希多弗从基罗前来助押沙龙",
+   "ref": "撒下 15:12",
+   "verses": "12",
+   "registered": true,
+   "label": "亚希多弗"
+  },
+  {
+   "id": "kidron_brook",
+   "asset": "building.brook_kidron",
+   "anchor": "center",
+   "at": [
+    0,
+    -1.6
+   ],
+   "action": "耶路撒冷东外汲沦溪，王与众民痛哭渡过往旷野去",
+   "ref": "撒下 15:23",
+   "verses": "23-29",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.4
+   ],
+   "action": "携全家出逃过汲沦溪，命撒督抬回约柜后蒙头赤脚哭上橄榄山",
+   "ref": "撒下 15:30",
+   "verses": "13-37",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      0.2,
+      0.1
+     ]
+    },
+    {
+     "from": 30,
+     "at": [
+      2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ittai",
+   "asset": "person.ittai.gathite",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.7
+   ],
+   "action": "迦特人以太起誓无论生死必跟随王，率众过汲沦溪",
+   "ref": "撒下 15:22",
+   "verses": "19-23",
+   "registered": true,
+   "label": "以太",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      0.7,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gittite_troops",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    1.3
+   ],
+   "action": "随从王过河的基利提人、比利提人与六百迦特人",
+   "ref": "撒下 15:18",
+   "verses": "18-23",
+   "registered": true,
+   "label": "跟随军民",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      1.3,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zadok",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.6
+   ],
+   "action": "随大卫抬出约柜，后奉王命抬回耶路撒冷城",
+   "ref": "撒下 15:24",
+   "verses": "24-29",
+   "registered": true,
+   "label": "撒督",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      -2.2,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abiathar",
+   "asset": "person.abiathar.young",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.9
+   ],
+   "action": "与撒督一同上来看守百姓出城，并抬约柜回耶路撒冷",
+   "ref": "撒下 15:24",
+   "verses": "24-29",
+   "registered": true,
+   "label": "亚比亚他",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      -2.6,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    -0.3,
+    -0.2
+   ],
+   "action": "神的约柜，由撒督、亚比亚他与利未人抬出又奉命抬回城",
+   "ref": "撒下 15:24",
+   "verses": "24-29",
+   "registered": true,
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      -2.4,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hushai",
+   "asset": "person.hushai.adviser",
+   "anchor": "center",
+   "at": [
+    2.7,
+    0.5
+   ],
+   "action": "撕衣蒙灰在橄榄山顶迎见大卫，受命回城破坏亚希多弗计谋",
+   "ref": "撒下 15:32",
+   "verses": "32-37",
+   "registered": true,
+   "label": "户筛",
+   "walk": [
+    {
+     "from": 37,
+     "at": [
+      -1.8,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "absalom_return",
+   "asset": "person.absalom.prince",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.2
+   ],
+   "action": "在户筛进城同日进入耶路撒冷",
+   "ref": "撒下 15:37",
+   "verses": "37",
+   "registered": true,
+   "label": "押沙龙",
+   "enterFrom": "absalom_gate"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "押沙龙在城门道旁笼络民心",
+   "focus": [
+    "city_gate",
+    "absalom_gate",
+    "chariot_horses",
+    "forerunners",
+    "litigants"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-12",
+   "title": "押沙龙往希伯仑吹角谋反作王",
+   "focus": [
+    "absalom_gate",
+    "ahithophel"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-29",
+   "title": "大卫过汲沦溪命将约柜抬回城",
+   "focus": [
+    "kidron_brook",
+    "david",
+    "ittai",
+    "gittite_troops",
+    "zadok",
+    "abiathar",
+    "ark"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "30-37",
+   "title": "大卫赤脚上橄榄山派户筛入城",
+   "focus": [
+    "david",
+    "hushai",
+    "absalom_return"
+   ]
+  }
+ ]
+}

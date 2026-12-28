@@ -1,0 +1,409 @@
+{
+  "book": "2kgs",
+  "chapter": 19,
+  "status": "reviewed",
+  "description": "希西家王听见拉伯沙基的话，撕裂衣服，披上麻布，进了耶和华的殿，又使家宰以利亚敬、书记舍伯那和祭司中的长老披上麻布去见先知以赛亚，以赛亚回话要他们不要惧怕。拉伯沙基回去，遇见亚述王攻打立拿，亚述王又打发使者带书信去见希西家；希西家接过书信，上耶和华的殿，将书信在耶和华面前展开祷告。以赛亚打发人去见希西家，传达耶和华论亚述王的话。当夜耶和华的使者出去，在亚述营中杀了十八万五千人，清早有人起来一看都是死尸；亚述王西拿基立就拔营回去，住在尼尼微，一日在他的神尼斯洛庙里叩拜，被他儿子亚得米勒和沙利色用刀杀了，二人逃到亚拉腊地，他儿子以撒哈顿接续作王。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷、立拿与尼尼微",
+    "ref": "王下 19:1"
+  },
+  "time": {
+    "zh": "围城期间至西拿基立被杀（含夜间一幕）",
+    "ref": "王下 19:35",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple_jer",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -1.7
+      ],
+      "action": "希西家披上麻布进去的耶和华的殿",
+      "ref": "王下 19:1",
+      "verses": "1",
+      "registered": true
+    },
+    {
+      "id": "hezekiah",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "撕裂衣服，披上麻布，进了耶和华的殿",
+      "ref": "王下 19:1",
+      "verses": "1",
+      "registered": true,
+      "label": "希西家"
+    },
+    {
+      "id": "isaiah",
+      "asset": "person.isaiah.prophet",
+      "anchor": "center",
+      "at": [
+        2.0,
+        0.2
+      ],
+      "action": "亚摩斯的儿子先知，回话叫他们不要惧怕",
+      "ref": "王下 19:2",
+      "verses": "2-7",
+      "registered": true,
+      "label": "以赛亚"
+    },
+    {
+      "id": "eliakim",
+      "asset": "person.eliakim.prime",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.5
+      ],
+      "action": "披上麻布去见以赛亚的家宰",
+      "ref": "王下 19:2",
+      "verses": "2-7",
+      "registered": true,
+      "label": "以利亚敬"
+    },
+    {
+      "id": "shebna",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.8
+      ],
+      "action": "披上麻布去见以赛亚的书记",
+      "ref": "王下 19:2",
+      "verses": "2-7",
+      "registered": true,
+      "label": "舍伯那"
+    },
+    {
+      "id": "elders",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.9
+      ],
+      "action": "披上麻布去见以赛亚的祭司中的长老（小群示意）",
+      "ref": "王下 19:2",
+      "verses": "2-7",
+      "registered": true,
+      "label": "祭司长老",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "sennacherib",
+      "asset": "person.sennacherib.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "攻打立拿的亚述王，又打发使者去见希西家",
+      "ref": "王下 19:8",
+      "verses": "8-13",
+      "registered": true,
+      "label": "西拿基立"
+    },
+    {
+      "id": "rabshakeh",
+      "asset": "person.rabshakeh.prime",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "回去遇见亚述王攻打立拿",
+      "ref": "王下 19:8",
+      "verses": "8",
+      "registered": true,
+      "label": "拉伯沙基"
+    },
+    {
+      "id": "envoys",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.7
+      ],
+      "action": "亚述王又打发去见希西家的使者",
+      "ref": "王下 19:9",
+      "verses": "9-13",
+      "registered": true,
+      "label": "使者",
+      "count": 2,
+      "spread": 0.5
+    },
+    {
+      "id": "temple_pray",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.7
+      ],
+      "action": "希西家上去的耶和华的殿",
+      "ref": "王下 19:14",
+      "verses": "14-19",
+      "registered": true
+    },
+    {
+      "id": "hezekiah_pray",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "接过书信，上耶和华的殿，将书信展开，向耶和华祷告",
+      "ref": "王下 19:14",
+      "verses": "14-19",
+      "registered": true,
+      "label": "希西家"
+    },
+    {
+      "id": "letter",
+      "asset": "prop.sealed_scroll",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.9
+      ],
+      "action": "亚述王使者送来、希西家在耶和华面前展开的书信",
+      "ref": "王下 19:14",
+      "verses": "14-19",
+      "registered": true
+    },
+    {
+      "id": "letter_envoy",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.6
+      ],
+      "action": "把书信交给希西家的使者",
+      "ref": "王下 19:14",
+      "verses": "14",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "isaiah_msg",
+      "asset": "person.isaiah.prophet",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "打发人去见希西家，转述耶和华的话",
+      "ref": "王下 19:20",
+      "verses": "20-34",
+      "registered": true,
+      "label": "以赛亚"
+    },
+    {
+      "id": "isaiah_envoy",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.6
+      ],
+      "action": "以赛亚打发去见希西家的人",
+      "ref": "王下 19:20",
+      "verses": "20",
+      "registered": true,
+      "label": "传话人"
+    },
+    {
+      "id": "hezekiah_hear",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.3
+      ],
+      "action": "听见以赛亚所传耶和华的话",
+      "ref": "王下 19:20",
+      "verses": "20-34",
+      "registered": true,
+      "label": "希西家"
+    },
+    {
+      "id": "assyrian_camp",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -1.0
+      ],
+      "action": "亚述营的帐幕，当夜营中被杀了十八万五千人",
+      "ref": "王下 19:35",
+      "verses": "35",
+      "registered": true,
+      "count": 5,
+      "spread": 1.0
+    },
+    {
+      "id": "camp_men",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.4
+      ],
+      "action": "清早起来一看，营中的人都是死尸了（小群示意）",
+      "ref": "王下 19:35",
+      "verses": "35",
+      "registered": true,
+      "label": "亚述兵",
+      "count": 10,
+      "spread": 1.0
+    },
+    {
+      "id": "nisroch_temple",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.7
+      ],
+      "action": "西拿基立的神尼斯洛的庙",
+      "ref": "王下 19:37",
+      "verses": "37",
+      "registered": true
+    },
+    {
+      "id": "sennacherib_nin",
+      "asset": "person.sennacherib.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "回去住在尼尼微，在尼斯洛庙里叩拜时被杀",
+      "ref": "王下 19:36",
+      "verses": "36-37",
+      "registered": true,
+      "label": "西拿基立"
+    },
+    {
+      "id": "adrammelech",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.4
+      ],
+      "action": "用刀杀了他的儿子亚得米勒",
+      "ref": "王下 19:37",
+      "verses": "37",
+      "registered": true,
+      "label": "亚得米勒"
+    },
+    {
+      "id": "sharezer",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.8
+      ],
+      "action": "用刀杀了他的儿子沙利色",
+      "ref": "王下 19:37",
+      "verses": "37",
+      "registered": true,
+      "label": "沙利色"
+    },
+    {
+      "id": "sword",
+      "asset": "prop.sword_bronze",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.9
+      ],
+      "action": "二子杀西拿基立所用的刀",
+      "ref": "王下 19:37",
+      "verses": "37",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "希西家披麻布求问以赛亚",
+      "focus": [
+        "temple_jer",
+        "hezekiah",
+        "isaiah",
+        "eliakim",
+        "shebna",
+        "elders"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-13",
+      "title": "亚述王在立拿再差使者",
+      "focus": [
+        "sennacherib",
+        "rabshakeh",
+        "envoys"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "14-19",
+      "title": "希西家在殿中展开书信祷告",
+      "focus": [
+        "temple_pray",
+        "hezekiah_pray",
+        "letter",
+        "letter_envoy"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "20-34",
+      "title": "以赛亚传耶和华论亚述王的话",
+      "focus": [
+        "isaiah_msg",
+        "isaiah_envoy",
+        "hezekiah_hear"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "35",
+      "title": "亚述营中十八万五千人倒毙",
+      "focus": [
+        "assyrian_camp",
+        "camp_men"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "36-37",
+      "title": "西拿基立回尼尼微被杀",
+      "focus": [
+        "nisroch_temple",
+        "sennacherib_nin",
+        "adrammelech",
+        "sharezer",
+        "sword"
+      ]
+    }
+  ]
+}

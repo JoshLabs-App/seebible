@@ -1,0 +1,65 @@
+{
+  "book": "1pet",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "劝以基督受苦心志为兵器离弃往日邪淫醉酒；因万物结局近而警醒祷告、切实相爱款待不发怨言，各按所得恩赐服事叫神得荣耀。劝遇火炼试验反当欢喜因与基督同苦，不可因作恶受苦，若为作基督徒受苦却当归荣耀给神，一心为善将灵魂交与信实的造化之主。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "巴比伦（多指罗马）",
+    "ref": "彼前 5:13"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "彼前 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "彼前 4:1",
+      "verses": "1-19",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "彼得安静书写书信劝勉众圣徒",
+      "ref": "彼前 4:1",
+      "verses": "1-19",
+      "registered": true,
+      "label": "彼得"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "警醒祷告切实相爱作好管家",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-19",
+      "title": "遭遇火炼试验当欢喜交托主",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    }
+  ]
+}

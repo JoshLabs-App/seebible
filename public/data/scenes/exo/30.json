@@ -1,0 +1,56 @@
+{
+ "book": "exo",
+ "chapter": 30,
+ "status": "reviewed",
+ "description": "耶和华在西奈山晓谕摩西造包金烧香坛、数点民数每人纳半舍客勒赎银、造铜洗濯盆以及配制圣膏油与圣香之规。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山顶",
+  "ref": "出 30:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 30:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-38",
+   "id": "sinai_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.9
+   ],
+   "action": "西奈山顶笼罩摩西的耶和华荣光云彩",
+   "ref": "出 30:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-38",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "在西奈山顶云中领受圣所样式指示",
+   "ref": "出 30:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-38",
+   "title": "金香坛、铜洗濯盆与圣膏油",
+   "focus": [
+    "sinai_cloud",
+    "moses"
+   ]
+  }
+ ]
+}

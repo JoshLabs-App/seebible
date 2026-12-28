@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 48,
+ "status": "reviewed",
+ "description": "细数尼波、希实本等摩押诸城倾覆，责摩押自幼安逸如未曾倒换容器的清酒、倚仗势力狂傲自夸又嗤笑以色列；基抹与祭司被掳，惧怕陷坑网罗接踵而至，惟末后仍使摩押归回。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（论摩押预言）",
+  "ref": "耶 48:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 48:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 48:1",
+   "verses": "1-47",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 48:1",
+   "verses": "1-47",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-47",
+   "title": "论摩押安逸必倾覆及末后归回",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

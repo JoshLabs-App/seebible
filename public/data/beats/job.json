@@ -1,0 +1,1381 @@
+{
+  "version": 1,
+  "bookId": "job",
+  "people": {
+    "job": {
+      "zh": "约伯",
+      "figureId": "job"
+    },
+    "job_wife": {
+      "zh": "约伯的妻子"
+    },
+    "eliphaz": {
+      "zh": "以利法"
+    },
+    "bildad": {
+      "zh": "比勒达"
+    },
+    "zophar": {
+      "zh": "琐法"
+    },
+    "elihu": {
+      "zh": "以利户"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "乌斯地约伯敬畏神且家道丰盛",
+        "event": "乌斯地完全正直的约伯有七子三女，家产七千羊、三千骆驼、五百对牛、五百母驴，且常清早为筵宴后的儿女献燔祭求洁。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "cast": [
+          "job"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "伯 1:4"
+          },
+          {
+            "kind": "altar",
+            "ref": "伯 1:5"
+          },
+          {
+            "kind": "sheep",
+            "count": 7000,
+            "ref": "伯 1:3"
+          },
+          {
+            "kind": "camels",
+            "count": 3000,
+            "ref": "伯 1:3"
+          },
+          {
+            "kind": "cattle",
+            "count": 1000,
+            "ref": "伯 1:3"
+          },
+          {
+            "kind": "donkeys",
+            "count": 500,
+            "ref": "伯 1:3"
+          }
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      },
+      {
+        "from": 6,
+        "to": 12,
+        "title": "撒但在神前获准试炼约伯家产",
+        "event": "神的众子侍立耶和华前，撒但亦来在其中，质疑约伯敬畏神只因蒙护赐福；耶和华准撒但毁他一切所有，惟不可加害其身。",
+        "placeId": null,
+        "placeLabel": "天上朝会",
+        "placeRef": "伯 1:6",
+        "placeNote": "经文记天上耶和华与撒但问答，地上约伯仍在乌斯地",
+        "quiet": true,
+        "cast": []
+      },
+      {
+        "from": 13,
+        "to": 19,
+        "title": "一天之间丧尽家产与十名儿女",
+        "event": "四名报信者接连赶来：示巴人掳牛驴杀仆，天降火烧灭群羊与仆人，迦勒底人三队掳走骆驼，狂风吹倒长兄房屋压死儿女。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地约伯家",
+        "placeRef": "伯 1:13",
+        "approx": true,
+        "cast": [
+          "job"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "伯 1:13"
+          }
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      },
+      {
+        "from": 20,
+        "to": 22,
+        "title": "约伯撕袍剃头伏地称颂耶和华",
+        "event": "约伯起来撕裂外袍、剃了头，伏在地上下拜，宣告赏赐的是耶和华，收取的也是耶和华，在这一切事上并不犯罪妄评神。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "cast": [
+          "job"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "撒但再获准击打约伯肉身",
+        "event": "撒但再次在耶和华前控告人愿舍一切保命，若伤约伯骨肉必弃神；耶和华准许撒但伤害他，只命存留其性命。",
+        "placeId": null,
+        "placeLabel": "天上朝会",
+        "placeRef": "伯 2:1",
+        "placeNote": "经文记天上耶和华与撒但再次对话，地上约伯仍在乌斯地",
+        "quiet": true,
+        "cast": []
+      },
+      {
+        "from": 7,
+        "to": 10,
+        "title": "全身毒疮坐炉灰中拒绝妻子弃神",
+        "event": "撒但击打约伯使他从脚掌到头顶长毒疮，约伯坐炉灰中拿瓦片刮身；妻子劝他弃神而死，约伯反问岂可只受福不受祸。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地炉灰中",
+        "placeRef": "伯 2:8",
+        "approx": true,
+        "cast": [
+          "job",
+          "job_wife"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      },
+      {
+        "from": 11,
+        "to": 13,
+        "title": "三友远来大哭并静坐七日",
+        "event": "提幔人以利法、书亚人比勒达、拿玛人琐法约会同来安慰约伯；远远认不出他便放声大哭，扬尘撕袍，同坐地上静默七昼夜。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 2:11",
+        "approx": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 26,
+        "title": "约伯开口哀叹咒诅自己的生日",
+        "event": "约伯在七日静默后开口咒诅自己的生日与怀胎之夜，慨叹为何不死在母腹得安息，如今恐惧战兢，不得安逸平静而有患难来到。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "以利法初答：无辜者何尝灭亡",
+        "event": "提幔人以利法开口责问曾坚固人的约伯怎会惊惶，指出耕罪孽收毒害的常理，又述说夜间异象之声：必死的人岂能比神公义。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "eliphaz",
+          "job",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "以利法劝约伯仰望神并受管教",
+        "event": "以利法继续论述愚妄人扎根终必遭咒诅，祸患不出于土而人如火星必生苦难，劝约伯将事托付行奇事的神，轻看惩罚反为有福。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "eliphaz",
+          "job",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 30,
+        "title": "约伯答以利法并责友如干涸溪流",
+        "event": "约伯称自己灾害重过海沙故言语急躁，求神照他所愿压碎他；责备弟兄如融冰后即干涸使提玛示巴客商失望的溪流，未指明何处有错。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "约伯叹人生苦役并向神倾诉哀情",
+        "event": "约伯叹世人在世如雇工与奴仆期盼安息，夜间惊梦不得眠，向神质问人算什么竟日夜鉴察试验，祈求赦免过犯因他快归尘土。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "比勒达初答：神不偏公义",
+        "event": "书亚人比勒达斥约伯言语如狂风，坚称神必不偏离公义；引古人教训以蒲草离开水必枯干比喻忘神者，应许纯正人终必满口欢呼。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "bildad",
+          "job",
+          "eliphaz",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "约伯叹神前无中保可争辩",
+        "event": "约伯承认人不能在神前为义，赞神移山铺海造众星的大能；然人无力与神争辩，叹息彼此之间没有听讼人可按手在两造身上。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "约伯追问神为何造己又苦待",
+        "event": "约伯因心苦倾吐哀情，质问神既如捏泥般造他且赐生命慈爱，为何仍严察罪过、以他为有罪并使他面对死荫幽暗混沌之地。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 20,
+        "title": "琐法初答：劝约伯除恶仰望",
+        "event": "拿玛人琐法责约伯多嘴夸大，言神追讨其实低于应得之罪，人之智慧怎能测度深奥的神；劝他除掉手中罪孽，必能稳妥仰望安卧。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "zophar",
+          "job",
+          "eliphaz",
+          "bildad"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 25,
+        "title": "约伯讽三友自诩并论神掌管万象",
+        "event": "约伯讽刺三友以为智慧随己而存，指出走兽飞鸟皆知强盗帐棚反得兴旺；唯有在神有智慧能力，能废谋士、倾覆君王与邦国。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "约伯斥友并求直接向神辩明",
+        "event": "约伯责备三友以谎言作盾牌偏袒神反必受责，宣告「他必杀我，我虽无指望，然而我在他面前还要辩明我所行的」，求神示明其罪。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "约伯叹人生短促望藏身阴间",
+        "event": "约伯叹人为妇人所生日子短少如花影，树砍下尚可发芽，人死却不再复醒；盼神将他藏于阴间等候怒气过去并念及他。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "以利法再答：指约伯废敬畏",
+        "event": "以利法责约伯以虚空言语反抗神、废弃敬畏之心；引列祖所传之理，言明恶人一生惊惶，居荒凉之城终必怀毒害而生罪孽。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "eliphaz",
+          "job",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "约伯叹友愁烦并求天上见证",
+        "event": "约伯指三友的安慰反叫人愁烦，诉说神如勇士向他冲撞、交与恶人；然而宣告在天上有见证人，愿为他在神与人之间辩明。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "约伯盼神作保并叹指望将归尘土",
+        "event": "约伯诉说心灵消耗、被众人戏笑，祈求主亲自为他作保；虽信义人仍必持守所行，自己却觉指望将随他同归尘土与阴间门闩。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "比勒达再答：细数恶人网罗",
+        "event": "比勒达不满被约伯看作愚蠢畜生，重申恶人灯必熄灭、脚步必入网罗羁绊，四面惊吓追赶，最终在世上无子无孙且无名号。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "bildad",
+          "job",
+          "eliphaz",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "约伯宣告救赎主活着必见神",
+        "event": "约伯责三友十次羞辱，叹亲友使女皆当他为外人，盼言语刻在磐石上；终宣告「我知道我的救赎主活着」，在肉体之外必得见神。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "琐法再答：恶人必吐出财宝",
+        "event": "琐法称因受羞辱而急切作答，言恶人夸胜不过片时，虽觉罪恶甘甜藏于舌下，神必使他吐出所吞财宝，烈怒与天火归他为业。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "zophar",
+          "job",
+          "eliphaz",
+          "bildad"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 34,
+        "title": "约伯反驳恶人反享长寿富足",
+        "event": "约伯请三友静听，指出恶人往往享寿富足、儿女坚立而毫无灾殃，义人恶人同归尘土，反诘三友所言报应皆属错谬虚妄。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 30,
+        "title": "以利法三答：指控约伯欺贫",
+        "event": "以利法指控约伯必因罪恶甚大、剥夺穷人与孤寡才遭网罗惊恐；劝他与全能者认识和好，丢弃黄金于尘土，神必重新应允搭救。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "eliphaz",
+          "job",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "约伯盼寻神座深信试炼如金",
+        "event": "约伯恨不得知道哪里可以寻见神并到他台前陈明，虽东西南北寻不着，仍信神知道他所行的路，试炼之后他必如精金。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 25,
+        "title": "约伯问神为何迟不罚强暴恶",
+        "event": "约伯质问全能者既定期罚恶为何不显明，列举挪移地界、强夺孤寡牛驴、杀人奸淫偷盗者仍安稳度日，仿佛神不立即追讨。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "比勒达三答：神威严人如虫",
+        "event": "比勒达简短发言称神有治理之权与威严，在他眼前月亮无光、星宿不洁，何况妇人所生如虫如蛆的世人，怎能称义洁净呢。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "bildad",
+          "job",
+          "eliphaz",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "约伯赞神大能所显仅是些微",
+        "event": "约伯反讽比勒达无助于事，转而颂赞神将大地悬在虚空、将水包在密云中、打碎拉哈伯；所见不过神工作的些微，雷声谁能明透。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "约伯起誓持守纯正不认友义",
+        "event": "约伯指着永生神起誓嘴唇决不说非义话，至死也不丢弃自己的纯正，绝不以三友为义；继而述说不敬虔人虚空盼望与恶人最终遭殃。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "28": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "论真智慧：敬畏主便是聪明",
+        "event": "约伯借采矿炼金银铁铜之工对比，指出无人知晓智慧居处，深渊大水与精金宝石皆不可换；惟神知其道，敬畏主、远离恶便是智慧聪明。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "29": [
+      {
+        "from": 1,
+        "to": 25,
+        "title": "约伯追忆往昔蒙保与尊荣",
+        "event": "约伯追念昔日神保守他的月份，他在城门口坐首位、少年人回避、长老肃立；因他搭救困苦孤儿与盲跛，众人仰望他如等春雨。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "30": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "约伯叹如今遭戏笑身受剧痛",
+        "event": "约伯对比今昔：当年他曾藐视之人的子孙如今戏笑他、向他吐唾沫；神松开他的绳索苦待他，骨头夜间疼痛，琴音变为悲哀哭声。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "31": [
+      {
+        "from": 1,
+        "to": 40,
+        "title": "约伯末次自辩立誓而后缄默",
+        "event": "约伯逐一立誓自己未曾淫邪、诡诈、轻看仆婢或欺孤寡，未倚靠黄金拜日月或幸灾乐祸；巴不得对头写出状词与他签名，言毕止住。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "32": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "三友停辩以利户向双方发怒",
+        "event": "三友见约伯自以为义不再回答；旁听的布西人以利户发怒，既怒约伯自以为义不以神为义，又怒三友无词驳倒却仍定约伯有罪。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "elihu",
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      },
+      {
+        "from": 6,
+        "to": 22,
+        "title": "以利户因年少忍耐终要陈言",
+        "event": "以利户说明因己年少故先退让候长者，然得聪明在于全能者的气，三友既无人折服约伯，他腹中如盛新酒不得不吐露且不奉承人。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "elihu",
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "33": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "以利户：神借梦与病痛挽回",
+        "event": "以利户呼唤约伯留心听他诚实之言，反驳约伯称神找碴无理，阐明神借夜间异象梦境或床上疼痛管教，差赎价使人脱离深坑见生命之光。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "elihu",
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "34": [
+      {
+        "from": 1,
+        "to": 37,
+        "title": "以利户：全能者断不作恶",
+        "event": "以利户请智慧人同来分辨，驳斥约伯说敬畏神无益之语，宣告神绝不作恶偏断、不徇王子情面且统管万有，责备约伯在罪上加增悖逆。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "elihu",
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "35": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "以利户：善恶无损益于至高",
+        "event": "以利户问约伯岂可自以为公义胜过神，指出人之善恶只影响同类而不加损益于高天之神；受压者呼求不见应允常因心怀骄傲妄求。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "elihu",
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "36": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "以利户：神借困苦显雷雨威",
+        "event": "以利户续为神辩护，言神大有能力不藐视人，借锁链困苦教训人远离罪孽得生；继而转向自然奇观，赞颂神聚水成云、发雷声与电光。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "elihu",
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "37": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "以利户赞冰雪雷霆劝敬畏神",
+        "event": "以利户因神轰轰雷声心惊，述说神发雪降暴雨、封住人手、使百兽进洞并从北方显出金光，宣告全能者大有能力公义，人当敬畏他。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "elihu",
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "38": [
+      {
+        "from": 1,
+        "to": 41,
+        "title": "耶和华旋风中问天地海造化",
+        "event": "耶和华从旋风中命约伯如勇士束腰回答：立大地根基、定海界限、掌管晨光、出入深渊雪雹库房、引导众星并赐雨露食物给乌鸦幼雏者是谁。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "39": [
+      {
+        "from": 1,
+        "to": 30,
+        "title": "耶和华续问野兽骏马与鹰雕",
+        "event": "耶和华继续诘问约伯是否察定野山羊母鹿产期、释放野驴、使野牛服事、赐鸵鸟与战马勇气、或吩咐鹰雕在高处搭窝寻食。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "40": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "耶和华问强辩者可敢争论",
+        "event": "耶和华又对约伯发问，问强辩的岂可与全能者争论，与神辩驳的可以回答前面所问的一切。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      },
+      {
+        "from": 3,
+        "to": 5,
+        "title": "约伯自认卑贱用手捂口不再作声",
+        "event": "约伯回答耶和华说自己卑贱无词可答，只好用手捂口；既说了一次两次，就不再说话。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      },
+      {
+        "from": 6,
+        "to": 24,
+        "title": "耶和华论公义并指河马之能",
+        "event": "耶和华再次从旋风中问约伯岂可显己为义而定神有罪，问他能否披上威严降服骄傲人；继而指出所造河马筋骨如铜铁，谁能捉拿穿鼻。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "41": [
+      {
+        "from": 1,
+        "to": 34,
+        "title": "耶和华论鳄鱼威严无人能制",
+        "event": "耶和华以鳄鱼之不可钓取驯服为问，详述其鳞甲紧密、口喷火焰与威严，人连见之尚且丧胆，天下万物无一可比，以此显明造物主不可抗拒。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "quiet": true,
+        "cast": [
+          "job"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ],
+    "42": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "约伯亲眼见神在尘土炉灰中懊悔",
+        "event": "约伯回答耶和华，承认神万事都能、旨意不能拦阻；自己从前风闻有神，现在亲眼看见，因此在尘土和炉灰中懊悔所说无知言语。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地炉灰中",
+        "placeRef": "伯 42:6",
+        "approx": true,
+        "cast": [
+          "job"
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      },
+      {
+        "from": 7,
+        "to": 9,
+        "title": "神责备三友并命约伯为他们祈祷",
+        "event": "耶和华责备提幔人以利法与另二友议论神不如约伯说的是，命他们带七公牛七公羊到约伯那里献燔祭并请约伯代祷；三人照行，神悦纳约伯。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地",
+        "placeRef": "伯 1:1",
+        "approx": true,
+        "cast": [
+          "job",
+          "eliphaz",
+          "bildad",
+          "zophar"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "伯 42:8"
+          },
+          {
+            "kind": "cattle",
+            "count": 7,
+            "ref": "伯 42:8"
+          },
+          {
+            "kind": "sheep",
+            "count": 7,
+            "ref": "伯 42:8"
+          }
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      },
+      {
+        "from": 10,
+        "to": 17,
+        "title": "耶和华加倍赐福约伯且享寿四代",
+        "event": "约伯为友祈祷后神使他从苦境转回并加倍赐福；亲友来家共餐赠银金，他得羊一万四千、骆驼六千、牛千对、驴千匹与七子三女，再活百四十年而终。",
+        "placeId": "gen_seir",
+        "placeLabel": "乌斯地约伯家",
+        "placeRef": "伯 42:11",
+        "approx": true,
+        "cast": [
+          "job"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "伯 42:11"
+          },
+          {
+            "kind": "men",
+            "ref": "伯 42:11"
+          },
+          {
+            "kind": "sheep",
+            "count": 14000,
+            "ref": "伯 42:12"
+          },
+          {
+            "kind": "camels",
+            "count": 6000,
+            "ref": "伯 42:12"
+          },
+          {
+            "kind": "cattle",
+            "count": 2000,
+            "ref": "伯 42:12"
+          },
+          {
+            "kind": "donkeys",
+            "count": 1000,
+            "ref": "伯 42:12"
+          }
+        ],
+        "stage": {
+          "lat": 30.34,
+          "lon": 35.46,
+          "label": "乌斯地",
+          "clearKm": 5
+        },
+        "placeNote": "经文记事在乌斯地，学界对其确切位置两说并陈（以东附近或亚兰东北），台口取西珥近旁旷野空地（30.34, 35.46）作示意。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>圣经世界 · 资产浏览台</title>
+  <style>
+    :root {
+      --bg-canvas: #f3ede2;
+      --bg-sheet: #fbf8f3;
+      --bg-card: #ffffff;
+      --bg-card-subtle: #f5efe4;
+      --bg-checker-a: #f3f0e8;
+      --bg-checker-b: #e6e0d4;
+      --bg-scrim: rgba(24, 19, 14, 0.72);
+
+      --text-primary: #221c15;
+      --text-secondary: #5c5042;
+      --text-muted: #8a7b69;
+      --text-on-accent: #fdfaf5;
+
+      --accent-ochre: #9c5a25;
+      --accent-ochre-soft: rgba(156, 90, 37, 0.12);
+      --accent-river: #2d6f73;
+      --accent-river-soft: rgba(45, 111, 115, 0.12);
+
+      --status-reviewed-fg: #2f6142;
+      --status-reviewed-bg: rgba(47, 97, 66, 0.12);
+      --status-draft-fg: #8c5423;
+      --status-draft-bg: rgba(140, 84, 35, 0.12);
+      --status-hold-fg: #5d5375;
+      --status-hold-bg: rgba(93, 83, 117, 0.14);
+
+      --border-subtle: rgba(68, 53, 36, 0.12);
+      --border-strong: rgba(68, 53, 36, 0.24);
+      --shadow-card: 0 6px 18px rgba(31, 26, 20, 0.08);
+      --shadow-modal: 0 20px 48px rgba(18, 14, 10, 0.28);
+
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.85;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .icon-sm { width: 14px; height: 14px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg-sheet);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 14px 20px;
+      /* 刘海/灵动岛安全区（与 viewport-fit=cover 成对） */
+      padding-top: calc(14px + var(--native-safe-top, env(safe-area-inset-top, 0px)));
+    }
+
+    .header-wrap {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-md);
+      background: var(--accent-ochre-soft);
+      color: var(--accent-ochre);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 1px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      flex: 1 1 320px;
+      justify-content: flex-end;
+      min-width: 0;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 240px;
+      max-width: 420px;
+      min-width: 0;
+    }
+
+    .search-box .icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 8px 12px 8px 32px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-family: inherit;
+      outline: none;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent-ochre);
+    }
+
+    .book-select-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 0 10px;
+      color: var(--text-secondary);
+      max-width: 100%;
+    }
+
+    .book-select-wrap select {
+      border: none;
+      background: transparent;
+      color: var(--text-primary);
+      font-size: 13px;
+      font-family: inherit;
+      padding: 8px 4px;
+      outline: none;
+      max-width: 210px;
+      cursor: pointer;
+    }
+
+    .filters-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 16px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-right: 2px;
+    }
+
+    .pill {
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+
+    .pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .pill.active {
+      background: var(--accent-ochre);
+      border-color: var(--accent-ochre);
+      color: var(--text-on-accent);
+    }
+
+    .pill-reset {
+      border: 1px dashed var(--border-strong);
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .pill-reset:hover {
+      color: var(--accent-ochre);
+      border-color: var(--accent-ochre);
+    }
+
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding: 8px 12px;
+      background: var(--bg-card-subtle);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .stats-items {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+    }
+
+    .stat-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot-reviewed { background: var(--status-reviewed-fg); }
+    .dot-draft { background: var(--status-draft-fg); }
+    .dot-hold { background: var(--status-hold-fg); }
+
+    main {
+      max-width: 1440px;
+      margin: 18px auto 48px;
+      padding: 0 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      transition: transform 0.12s, box-shadow 0.12s, border-color 0.12s;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+      border-color: var(--border-strong);
+    }
+
+    .thumb {
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      background-color: var(--bg-checker-a);
+      background-image:
+        linear-gradient(45deg, var(--bg-checker-b) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--bg-checker-b) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--bg-checker-b) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--bg-checker-b) 75%);
+      background-size: 16px 16px;
+      background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+    }
+
+    .thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .meta {
+      padding: 10px 12px 12px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-id {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .badge {
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .badge-kind {
+      background: var(--accent-ochre-soft);
+      color: var(--accent-ochre);
+    }
+
+    .badge-reviewed {
+      background: var(--status-reviewed-bg);
+      color: var(--status-reviewed-fg);
+    }
+
+    .badge-draft {
+      background: var(--status-draft-bg);
+      color: var(--status-draft-fg);
+    }
+
+    .badge-hold {
+      background: var(--status-hold-bg);
+      color: var(--status-hold-fg);
+    }
+
+    .tiers-mini {
+      font-size: 11px;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 16px;
+      background: var(--bg-sheet);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: var(--bg-scrim);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal.open { display: flex; }
+
+    .modal-box {
+      background: var(--bg-sheet);
+      border-radius: var(--radius-lg);
+      max-width: 820px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-modal);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+
+    .modal-title-wrap {
+      min-width: 0;
+    }
+
+    .modal-title {
+      font-size: 17px;
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    .modal-id-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 3px;
+    }
+
+    .modal-id {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      word-break: break-all;
+    }
+
+    .btn-action {
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card-subtle);
+      color: var(--text-primary);
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .btn-action:hover {
+      border-color: var(--accent-ochre);
+      color: var(--accent-ochre);
+    }
+
+    .btn-action.copied {
+      background: var(--status-reviewed-bg);
+      border-color: var(--status-reviewed-fg);
+      color: var(--status-reviewed-fg);
+    }
+
+    .modal-body {
+      padding: 18px;
+      display: grid;
+      grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
+      gap: 18px;
+    }
+
+    .modal-img {
+      aspect-ratio: 1 / 1;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background-color: var(--bg-checker-a);
+      background-image:
+        linear-gradient(45deg, var(--bg-checker-b) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--bg-checker-b) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--bg-checker-b) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--bg-checker-b) 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+    }
+
+    .modal-img img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .detail-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .detail-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+    }
+
+    .detail-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .detail-text {
+      font-size: 13px;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg-card-subtle);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      word-break: break-all;
+    }
+
+    .chip-mono {
+      font-family: var(--font-mono);
+      font-size: 11px;
+    }
+
+    .tier-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+      font-family: var(--font-mono);
+    }
+
+    .tier-table th, .tier-table td {
+      text-align: left;
+      padding: 5px 6px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .tier-table th {
+      color: var(--text-muted);
+      font-weight: 600;
+      font-family: var(--font-sans);
+    }
+
+    .tier-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    @media (max-width: 720px) {
+      header { padding: 12px 14px; }
+      main { padding: 0 14px; margin-top: 14px; }
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .modal-body {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .modal-img {
+        max-height: 260px;
+      }
+      .book-select-wrap select {
+        max-width: 165px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-wrap">
+      <div class="top-bar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M12 3 3 7.5l9 4.5 9-4.5L12 3z" />
+              <path d="M3 12l9 4.5 9-4.5" />
+              <path d="M3 16.5l9 4.5 9-4.5" />
+            </svg>
+          </div>
+          <div>
+            <h1>圣经世界 · 资产浏览台</h1>
+            <div class="sub" id="scopeNote">正在加载资产目录...</div>
+          </div>
+        </div>
+        <div class="toolbar">
+          <div class="search-box">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+            <input type="search" id="search" placeholder="搜索编号、中文名、别名、经文、考据..." aria-label="搜索资产" />
+          </div>
+          <label class="book-select-wrap" title="切换全部资产库或按书卷分片加载">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <select id="bookSelect" aria-label="按书卷筛选">
+              <option value="all">全部资产库</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="filters-row">
+        <div class="filter-group" id="kindFilters" role="group" aria-label="类别筛选"></div>
+        <div class="filter-group" id="statusFilters" role="group" aria-label="审核状态筛选"></div>
+        <button type="button" class="pill-reset" id="resetBtn" hidden>
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+          <span>重置筛选</span>
+        </button>
+      </div>
+
+      <div class="stats-bar" id="statsBar">
+        <div class="stats-items" id="statsLeft">正在读取索引...</div>
+        <div class="stats-items" id="statsRight"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div class="modal-title-wrap">
+          <div class="modal-title" id="modalTitle"></div>
+          <div class="modal-id-row">
+            <span class="modal-id" id="modalId"></span>
+            <button type="button" class="btn-action" id="copyIdBtn">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span id="copyIdLabel">复制编号</span>
+            </button>
+          </div>
+        </div>
+        <button type="button" class="btn-action" id="closeModal" aria-label="关闭弹窗">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+          <span>关闭</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-img"><img id="modalImg" src="" alt="" /></div>
+        <div class="detail-col" id="modalDetails"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const KIND_OPTIONS = [
+      { id: 'all', label: '全部类别' },
+      { id: 'person', label: '人物' },
+      { id: 'building', label: '建筑' },
+      { id: 'fauna', label: '动物' },
+      { id: 'flora', label: '植物' },
+      { id: 'prop', label: '道具' },
+    ];
+    const KIND_LABEL = {
+      person: '人物',
+      building: '建筑',
+      fauna: '动物',
+      flora: '植物',
+      prop: '道具',
+    };
+    const STATUS_OPTIONS = [
+      { id: 'all', label: '全部状态' },
+      { id: 'reviewed', label: '已审' },
+      { id: 'draft', label: '草稿' },
+      { id: 'hold', label: '暂缓' },
+    ];
+    const STATUS_LABEL = {
+      reviewed: '已审',
+      draft: '草稿',
+      hold: '暂缓',
+    };
+    const BOOK_NAMES = {
+      gen: '创世记', exo: '出埃及记', exod: '出埃及记', lev: '利未记', num: '民数记',
+      deu: '申命记', deut: '申命记', josh: '约书亚记', judg: '士师记', ruth: '路得记',
+      '1sam': '撒母耳记上', '2sam': '撒母耳记下', '1kgs': '列王纪上', '2kgs': '列王纪下',
+      '1chr': '历代志上', '2chr': '历代志下', ezra: '以斯拉记', neh: '尼希米记', esth: '以斯帖记',
+      job: '约伯记', ps: '诗篇', prov: '箴言', eccl: '传道书', song: '雅歌',
+      isa: '以赛亚书', jer: '耶利米书', lam: '耶利米哀歌', ezek: '以西结书', dan: '但以理书',
+      hos: '何西阿书', joel: '约珥书', amos: '阿摩司书', obad: '俄巴底亚书', jonah: '约拿书',
+      mic: '弥迦书', nah: '那鸿书', hab: '哈巴谷书', zeph: '西番雅书', hag: '哈该书',
+      zech: '撒迦利亚书', mal: '玛拉基书', matt: '马太福音', mark: '马可福音', luke: '路加福音',
+      john: '约翰福音', acts: '使徒行传', rom: '罗马书', '1cor': '哥林多前书', '2cor': '哥林多后书',
+      gal: '加拉太书', eph: '以弗所书', phil: '腓立比书', col: '歌罗西书',
+      '1thess': '帖撒罗尼迦前书', '2thess': '帖撒罗尼迦后书', '1tim': '提摩太前书', '2tim': '提摩太后书',
+      titus: '提多书', phlm: '腓利门书', heb: '希伯来书', jas: '雅各书',
+      '1pet': '彼得前书', '2pet': '彼得后书', '1john': '约翰一书', '2john': '约翰二书',
+      '3john': '约翰三书', jude: '犹大书', rev: '启示录',
+    };
+
+    const state = {
+      indexData: null,
+      cache: new Map(),
+      book: 'all',
+      kind: 'all',
+      status: 'all',
+      query: '',
+      items: [],
+      selected: null,
+    };
+
+    const scopeNoteEl = document.getElementById('scopeNote');
+    const searchEl = document.getElementById('search');
+    const bookSelectEl = document.getElementById('bookSelect');
+    const kindFiltersEl = document.getElementById('kindFilters');
+    const statusFiltersEl = document.getElementById('statusFilters');
+    const resetBtnEl = document.getElementById('resetBtn');
+    const statsLeftEl = document.getElementById('statsLeft');
+    const statsRightEl = document.getElementById('statsRight');
+    const gridEl = document.getElementById('grid');
+    const modalEl = document.getElementById('modal');
+    const modalTitleEl = document.getElementById('modalTitle');
+    const modalIdEl = document.getElementById('modalId');
+    const modalImgEl = document.getElementById('modalImg');
+    const modalDetailsEl = document.getElementById('modalDetails');
+    const copyIdBtnEl = document.getElementById('copyIdBtn');
+    const copyIdLabelEl = document.getElementById('copyIdLabel');
+
+    function esc(v) {
+      return String(v ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function fmtBytes(bytes) {
+      const n = Number(bytes) || 0;
+      if (n < 1024) return `${n} B`;
+      if (n < 1024 * 1024) return `${(n / 1024).toFixed(1)} KB`;
+      return `${(n / (1024 * 1024)).toFixed(2)} MB`;
+    }
+
+    function sumAssetBytes(a) {
+      const t = a.tiers || {};
+      const k = a.ktx2 || {};
+      return (t.far?.bytes || 0) + (t.mid?.bytes || 0) + (t.near?.bytes || 0)
+        + (k.mid?.bytes || 0) + (k.near?.bytes || 0);
+    }
+
+    function parseCatalog(data) {
+      const aliasesByTarget = new Map();
+      for (const [aliasId, targetId] of Object.entries(data.aliases || {})) {
+        if (!aliasesByTarget.has(targetId)) aliasesByTarget.set(targetId, []);
+        aliasesByTarget.get(targetId).push(aliasId);
+      }
+      return Object.entries(data.assets || {}).map(([id, raw]) => {
+        const ev = raw.evidence || {};
+        const scripture = Array.isArray(ev.scripture) ? ev.scripture : [];
+        const archaeology = String(ev.archaeology || '');
+        const status = ev.status || 'draft';
+        const aliases = (aliasesByTarget.get(id) || []).slice().sort();
+        const totalBytes = sumAssetBytes(raw);
+        const searchText = [
+          id,
+          raw.zh || '',
+          aliases.join(' '),
+          scripture.join(' '),
+          archaeology,
+        ].join('\n').toLowerCase();
+        return {
+          id,
+          kind: raw.kind || 'prop',
+          zh: raw.zh || id,
+          sizeM: raw.sizeM ?? 1,
+          aspect: raw.aspect ?? 1,
+          hash: raw.hash || '',
+          status,
+          scripture,
+          archaeology,
+          aliases,
+          tiers: raw.tiers || {},
+          ktx2: raw.ktx2 || {},
+          totalBytes,
+          searchText,
+        };
+      });
+    }
+
+    async function fetchJson(url) {
+      if (state.cache.has(url)) return state.cache.get(url);
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`请求失败 (${res.status}): ${url}`);
+      const json = await res.json();
+      state.cache.set(url, json);
+      return json;
+    }
+
+    async function loadBookScope(bookKey) {
+      state.book = bookKey;
+      const books = state.indexData?.books || {};
+      const url = bookKey === 'all'
+        ? (state.indexData?.fallbackUrl || '/assetlib/catalog.json')
+        : books[bookKey]?.url;
+      if (!url) return;
+      scopeNoteEl.textContent = bookKey === 'all'
+        ? '正在加载全部资产库...'
+        : `正在加载「${BOOK_NAMES[bookKey] || bookKey}」分卷资产...`;
+      try {
+        const data = await fetchJson(url);
+        state.items = parseCatalog(data);
+        const label = bookKey === 'all'
+          ? `全部资产库 · 共 ${state.items.length} 项标准资产`
+          : `书卷「${BOOK_NAMES[bookKey] || bookKey} (${bookKey})」· ${state.items.length} 项使用资产`;
+        scopeNoteEl.textContent = label;
+        render();
+      } catch (err) {
+        scopeNoteEl.textContent = `加载失败：${err.message}`;
+        gridEl.innerHTML = `<div class="empty-state">无法加载资产目录（${esc(err.message)}）</div>`;
+      }
+    }
+
+    function getFiltered() {
+      const q = state.query.trim().toLowerCase();
+      return state.items.filter((item) => {
+        if (state.kind !== 'all' && item.kind !== state.kind) return false;
+        if (state.status !== 'all' && item.status !== state.status) return false;
+        if (q && !item.searchText.includes(q)) return false;
+        return true;
+      });
+    }
+
+    function renderFilterPills() {
+      const kindCounts = { all: state.items.length };
+      const statusCounts = { all: state.items.length, reviewed: 0, draft: 0, hold: 0 };
+      for (const it of state.items) {
+        kindCounts[it.kind] = (kindCounts[it.kind] || 0) + 1;
+        statusCounts[it.status] = (statusCounts[it.status] || 0) + 1;
+      }
+
+      kindFiltersEl.innerHTML = '<span class="filter-label">类别</span>' + KIND_OPTIONS.map((opt) => {
+        const cnt = kindCounts[opt.id] || 0;
+        const active = state.kind === opt.id ? ' active' : '';
+        return `<button type="button" class="pill${active}" data-kind="${opt.id}">${opt.label} (${cnt})</button>`;
+      }).join('');
+
+      statusFiltersEl.innerHTML = '<span class="filter-label">状态</span>' + STATUS_OPTIONS.map((opt) => {
+        const cnt = statusCounts[opt.id] || 0;
+        const active = state.status === opt.id ? ' active' : '';
+        return `<button type="button" class="pill${active}" data-status="${opt.id}">${opt.label} (${cnt})</button>`;
+      }).join('');
+
+      const hasFilter = state.book !== 'all' || state.kind !== 'all' || state.status !== 'all' || state.query.trim() !== '';
+      resetBtnEl.hidden = !hasFilter;
+    }
+
+    function renderStats(filtered) {
+      let reviewed = 0;
+      let draft = 0;
+      let hold = 0;
+      let bytes = 0;
+      for (const it of filtered) {
+        if (it.status === 'reviewed') reviewed += 1;
+        else if (it.status === 'hold') hold += 1;
+        else draft += 1;
+        bytes += it.totalBytes;
+      }
+      statsLeftEl.innerHTML = `
+        <span>命中 <strong>${filtered.length}</strong> / ${state.items.length} 项</span>
+        <span class="stat-chip"><span class="dot dot-reviewed"></span>已审 ${reviewed}</span>
+        <span class="stat-chip"><span class="dot dot-draft"></span>草稿 ${draft}</span>
+        <span class="stat-chip"><span class="dot dot-hold"></span>暂缓 ${hold}</span>
+      `;
+      statsRightEl.innerHTML = `<span>WebP+KTX2 总体积 <strong>${fmtBytes(bytes)}</strong></span>`;
+    }
+
+    function renderGrid(filtered) {
+      if (!filtered.length) {
+        gridEl.innerHTML = '<div class="empty-state">没有匹配的资产，请调整搜索关键词或三维筛选条件。</div>';
+        return;
+      }
+      gridEl.innerHTML = filtered.map((it) => {
+        const midUrl = it.tiers.mid?.url || it.tiers.far?.url || '';
+        const farB = fmtBytes(it.tiers.far?.bytes || 0);
+        const midB = fmtBytes(it.tiers.mid?.bytes || 0);
+        const nearB = fmtBytes(it.tiers.near?.bytes || 0);
+        const statusCls = `badge-${it.status in STATUS_LABEL ? it.status : 'draft'}`;
+        return `
+          <article class="card" data-id="${esc(it.id)}">
+            <div class="thumb">
+              <img loading="lazy" src="${esc(midUrl)}" alt="${esc(it.zh)}" />
+            </div>
+            <div class="meta">
+              <div class="card-title" title="${esc(it.zh)}">${esc(it.zh)}</div>
+              <div class="card-id" title="${esc(it.id)}">${esc(it.id)}</div>
+              <div class="badges-row">
+                <span class="badge badge-kind">${esc(KIND_LABEL[it.kind] || it.kind)}</span>
+                <span class="badge ${statusCls}">${esc(STATUS_LABEL[it.status] || it.status)}</span>
+              </div>
+              <div class="tiers-mini" title="far / mid / near">F ${farB} · M ${midB} · N ${nearB}</div>
+              <div class="card-foot">
+                <span>尺寸 ${esc(it.sizeM)}m</span>
+                <span>别名 ${it.aliases.length}</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function render() {
+      renderFilterPills();
+      const filtered = getFiltered();
+      renderStats(filtered);
+      renderGrid(filtered);
+    }
+
+    function openModal(assetId) {
+      const it = state.items.find((x) => x.id === assetId);
+      if (!it) return;
+      state.selected = it;
+      modalTitleEl.textContent = it.zh;
+      modalIdEl.textContent = it.id;
+      copyIdBtnEl.classList.remove('copied');
+      copyIdLabelEl.textContent = '复制编号';
+      modalImgEl.src = it.tiers.near?.url || it.tiers.mid?.url || '';
+      modalImgEl.alt = it.zh;
+
+      const statusCls = `badge-${it.status in STATUS_LABEL ? it.status : 'draft'}`;
+      const scriptureHtml = it.scripture.length
+        ? it.scripture.map((s) => `<span class="chip">${esc(s)}</span>`).join('')
+        : '<span class="detail-text">暂无经文出处</span>';
+      const aliasHtml = it.aliases.length
+        ? it.aliases.map((al) => `<span class="chip chip-mono">${esc(al)}</span>`).join('')
+        : '<span class="detail-text">无别名映射</span>';
+
+      const tierRows = [
+        ['WebP · 远 (far)', it.tiers.far],
+        ['WebP · 中 (mid)', it.tiers.mid],
+        ['WebP · 近 (near)', it.tiers.near],
+        ['KTX2 · 中 (mid)', it.ktx2.mid],
+        ['KTX2 · 近 (near)', it.ktx2.near],
+      ].filter(([, v]) => v).map(([label, v]) => `
+        <tr>
+          <td>${esc(label)}</td>
+          <td>${esc(v.w)}×${esc(v.h)}</td>
+          <td>${fmtBytes(v.bytes)} (${v.bytes} B)</td>
+        </tr>
+      `).join('');
+
+      modalDetailsEl.innerHTML = `
+        <div class="detail-section">
+          <div class="detail-label">基础属性</div>
+          <div class="badges-row">
+            <span class="badge badge-kind">${esc(KIND_LABEL[it.kind] || it.kind)}</span>
+            <span class="badge ${statusCls}">${esc(STATUS_LABEL[it.status] || it.status)}</span>
+            <span class="chip">标准身高 ${esc(it.sizeM)}m</span>
+            <span class="chip">长宽比 ${esc(it.aspect)}</span>
+            <span class="chip chip-mono">#${esc(it.hash)}</span>
+          </div>
+        </div>
+        <div class="detail-section">
+          <div class="detail-label">经文出处 (${it.scripture.length})</div>
+          <div class="chip-list">${scriptureHtml}</div>
+        </div>
+        <div class="detail-section">
+          <div class="detail-label">考古考据与备注</div>
+          <div class="detail-text">${esc(it.archaeology || '暂无考据说明')}</div>
+        </div>
+        <div class="detail-section">
+          <div class="detail-label">别名映射 (${it.aliases.length})</div>
+          <div class="chip-list">${aliasHtml}</div>
+        </div>
+        <div class="detail-section">
+          <div class="detail-label">WebP / KTX2 各档分辨率与体积（合计 ${fmtBytes(it.totalBytes)}）</div>
+          <table class="tier-table">
+            <thead><tr><th>档位</th><th>分辨率</th><th>体积</th></tr></thead>
+            <tbody>${tierRows}</tbody>
+          </table>
+        </div>
+      `;
+      modalEl.classList.add('open');
+    }
+
+    async function copySelectedId() {
+      if (!state.selected) return;
+      const text = state.selected.id;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      copyIdBtnEl.classList.add('copied');
+      copyIdLabelEl.textContent = '已复制';
+      setTimeout(() => {
+        copyIdBtnEl.classList.remove('copied');
+        copyIdLabelEl.textContent = '复制编号';
+      }, 1500);
+    }
+
+    kindFiltersEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-kind]');
+      if (!btn) return;
+      state.kind = btn.dataset.kind;
+      render();
+    });
+
+    statusFiltersEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-status]');
+      if (!btn) return;
+      state.status = btn.dataset.status;
+      render();
+    });
+
+    searchEl.addEventListener('input', (e) => {
+      state.query = e.target.value;
+      render();
+    });
+
+    bookSelectEl.addEventListener('change', (e) => {
+      loadBookScope(e.target.value);
+    });
+
+    resetBtnEl.addEventListener('click', () => {
+      state.kind = 'all';
+      state.status = 'all';
+      state.query = '';
+      searchEl.value = '';
+      if (state.book !== 'all') {
+        bookSelectEl.value = 'all';
+        loadBookScope('all');
+      } else {
+        render();
+      }
+    });
+
+    gridEl.addEventListener('click', (e) => {
+      const card = e.target.closest('.card[data-id]');
+      if (card) openModal(card.dataset.id);
+    });
+
+    copyIdBtnEl.addEventListener('click', copySelectedId);
+    document.getElementById('closeModal').addEventListener('click', () => modalEl.classList.remove('open'));
+    modalEl.addEventListener('click', (e) => { if (e.target === modalEl) modalEl.classList.remove('open'); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modalEl.classList.remove('open'); });
+
+    async function init() {
+      try {
+        const [indexData] = await Promise.all([
+          fetchJson('/assetlib/catalog-index.json'),
+          fetchJson('/assetlib/catalog.json'),
+        ]);
+        state.indexData = indexData;
+        const entries = Object.entries(indexData.books || {});
+        for (const [bookKey, info] of entries) {
+          const opt = document.createElement('option');
+          opt.value = bookKey;
+          opt.textContent = `${BOOK_NAMES[bookKey] || bookKey} (${bookKey} · ${info.assetCount})`;
+          bookSelectEl.appendChild(opt);
+        }
+        await loadBookScope('all');
+      } catch (err) {
+        scopeNoteEl.textContent = `初始化失败：${err.message}`;
+        gridEl.innerHTML = `<div class="empty-state">无法读取资产索引 /assetlib/catalog-index.json（${esc(err.message)}）</div>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

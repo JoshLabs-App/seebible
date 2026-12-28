@@ -1,0 +1,273 @@
+{
+ "book": "ezra",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "以斯拉俯伏殿前哭泣祷告时，以色列男女孩童聚成大会痛哭；示迦尼倡议与神立约离绝外邦妻室，以斯拉使众人起誓并在约哈难屋里禁食悲伤。三日后九月二十日众人坐于大雨中的殿前宽阔处战兢认罪，派族长查办至正月一日查清，娶外邦女子的祭司应许休妻并献一只公绵羊赎罪。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷神殿前宽阔处",
+  "ref": "拉 10:9"
+ },
+ "time": {
+  "zh": "九月二十日至正月一日（时辰未明示）",
+  "ref": "拉 10:9",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.3
+   ],
+   "action": "以斯拉俯伏哭泣祷告与百姓聚集之神殿前宽阔处",
+   "ref": "拉 10:1",
+   "verses": "1-17",
+   "registered": true
+  },
+  {
+   "id": "chamber",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -1.4
+   ],
+   "action": "以利亚实的儿子约哈难的屋子（以斯拉在内禁食悲伤）",
+   "ref": "拉 10:6",
+   "verses": "6-8",
+   "registered": true
+  },
+  {
+   "id": "ezra",
+   "asset": "person.ezra.scribe",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.6
+   ],
+   "action": "俯伏殿前哭泣祷告、使众起誓并站起责备会众认罪",
+   "ref": "拉 10:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "以斯拉",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      -2,
+      -0.8
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      -0.3,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shecaniah",
+   "asset": "person.shecaniah.adult",
+   "anchor": "center",
+   "at": [
+    0.7,
+    -0.5
+   ],
+   "action": "耶歇的儿子示迦尼倡议与神立约并勉励以斯拉",
+   "ref": "拉 10:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "示迦尼"
+  },
+  {
+   "id": "assembly_men",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    0.6
+   ],
+   "action": "聚集在神殿前哭泣立约起誓的以色列大会",
+   "ref": "拉 10:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "以色列众"
+  },
+  {
+   "id": "assembly_women",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.7
+   ],
+   "action": "随以色列大会聚集殿前痛哭的女子",
+   "ref": "拉 10:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "女子会众"
+  },
+  {
+   "id": "children",
+   "asset": "person.child.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.7
+   ],
+   "action": "随父母聚集在神殿前痛哭的孩童",
+   "ref": "拉 10:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "孩童"
+  },
+  {
+   "id": "assembly_plaza",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.7
+   ],
+   "action": "九月二十日三日内聚集坐于大雨中殿前宽阔处的犹大便雅悯众人",
+   "ref": "拉 10:9",
+   "verses": "9-17",
+   "registered": true,
+   "label": "殿前会众",
+   "enterFrom": "assembly_men"
+  },
+  {
+   "id": "clan_investigators",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    1.7,
+    0.1
+   ],
+   "action": "十月初一日同在座查办此案的族长与首领",
+   "ref": "拉 10:16",
+   "verses": "14-17",
+   "registered": true,
+   "label": "查办族长"
+  },
+  {
+   "id": "temple_list",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.3
+   ],
+   "action": "耶路撒冷神殿前查出娶外邦女子者名录所在圣地",
+   "ref": "拉 10:18",
+   "verses": "18-44",
+   "registered": true
+  },
+  {
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -1
+   ],
+   "action": "祭司献公绵羊赎罪之坛",
+   "ref": "拉 10:19",
+   "verses": "19-44",
+   "registered": true
+  },
+  {
+   "id": "priest_guilty",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.2
+   ],
+   "action": "耶书亚子孙等应许休妻并献公绵羊赎罪的祭司代表",
+   "ref": "拉 10:19",
+   "verses": "18-19",
+   "registered": true,
+   "label": "认罪祭司"
+  },
+  {
+   "id": "offenders_list",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "查出娶外邦女子之祭司、利未人与以色列民丁名录",
+   "ref": "拉 10:18",
+   "verses": "18-44",
+   "registered": true
+  },
+  {
+   "id": "ram",
+   "asset": "fauna.ram",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0
+   ],
+   "count": 1,
+   "action": "娶外邦女子的祭司献群中一只公绵羊赎罪",
+   "ref": "拉 10:19",
+   "verses": "19-44",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "会众痛哭立约通告三日内聚集",
+   "focus": [
+    "temple",
+    "chamber",
+    "ezra",
+    "shecaniah",
+    "assembly_men",
+    "assembly_women",
+    "children"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-17",
+   "title": "雨中聚集殿前认罪并派宗族查办",
+   "focus": [
+    "temple",
+    "ezra",
+    "assembly_plaza",
+    "clan_investigators"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-44",
+   "title": "查出娶外邦女子者祭司民丁名录",
+   "focus": [
+    "temple_list",
+    "altar",
+    "priest_guilty",
+    "offenders_list",
+    "ram"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "第 1 节「男女孩童聚集」细分为以色列众(person.group_israel_tribes_elders)、女子会众(person.abram_wife)、孩童(person.child.placeholder)，避免人物共用同一资产",
+   "第 6 节以斯拉进约哈难屋、第 10 节回殿前责备采用 walk 走位；第 9 节众人聚至殿前宽阔处采用 enterFrom 衔接",
+   "第 18-44 节名录按 D-7 非叙事规则只摆圣殿、祭坛、名录书卷、认罪祭司代表与一只赎罪公绵羊"
+  ]
+ }
+}

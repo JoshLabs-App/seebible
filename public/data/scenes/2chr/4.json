@@ -1,0 +1,231 @@
+{
+ "book": "2chr",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "所罗门制造铜坛、铸一个铜海并十二只铜牛驮海、十个盆，又造十个金灯台、十张桌子和一百个金碗，建立祭司院和大院。巧匠户兰为所罗门造了柱子、柱顶、网子、石榴、盆座、盆、铲子等一切器皿，是在约但平原疏割和撒利但中间借胶泥铸成的。所罗门又造神殿里的金坛、陈设饼的桌子与精金的灯台灯盏。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "代下 4:1"
+ },
+ "time": {
+  "zh": "所罗门造殿内外器物",
+  "ref": "代下 4:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "bronze_altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.3
+   ],
+   "action": "所罗门制造的铜坛，长二十肘、宽二十肘、高十肘",
+   "ref": "代下 4:1",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "bronze_sea",
+   "asset": "prop.bronze_sea_oxen",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.2
+   ],
+   "action": "铸成的铜海，圆形，海下有十二只铜牛驮着，安在殿门右边的南边",
+   "ref": "代下 4:2",
+   "verses": "2-10",
+   "registered": true,
+   "scale": 1.0
+  },
+  {
+   "id": "basins",
+   "asset": "prop.bronze_laver",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.8
+   ],
+   "action": "十个盆，五个放在右边，五个放在左边，洗燔祭所用之物",
+   "ref": "代下 4:6",
+   "verses": "6-10",
+   "registered": true,
+   "count": 10
+  },
+  {
+   "id": "temple_house",
+   "asset": "building.temple",
+   "anchor": "center",
+   "at": [
+    1.0,
+    -1.3
+   ],
+   "action": "所罗门造的神殿，有祭司院、大院和包铜的院门",
+   "ref": "代下 4:9",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "lampstands_s1",
+   "asset": "prop.lampstand_gold",
+   "anchor": "center",
+   "at": [
+    2.7,
+    -0.2
+   ],
+   "action": "殿里的十个金灯台，五个在右边，五个在左边",
+   "ref": "代下 4:7",
+   "verses": "7-10",
+   "registered": true,
+   "count": 10
+  },
+  {
+   "id": "huram_abi",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.5
+   ],
+   "action": "巧匠户兰为所罗门王造成殿的工并铸造一切器皿",
+   "ref": "代下 4:11",
+   "verses": "11-18",
+   "registered": true,
+   "label": "户兰"
+  },
+  {
+   "id": "pillars",
+   "asset": "building.jachin_boaz_bronze_pillars",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.6
+   ],
+   "action": "户兰所造的两根柱子和柱顶的网子",
+   "ref": "代下 4:12",
+   "verses": "11-16",
+   "registered": true
+  },
+  {
+   "id": "pomegranates",
+   "asset": "flora.pomegranate",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.4
+   ],
+   "action": "安在两个网子上的石榴（以小群代表四百石榴）",
+   "ref": "代下 4:13",
+   "verses": "11-16",
+   "registered": true,
+   "count": 6
+  },
+  {
+   "id": "bronze_sea_cast",
+   "asset": "prop.bronze_sea_oxen",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.3
+   ],
+   "action": "户兰用光亮的铜造成的海与海下的十二只牛",
+   "ref": "代下 4:15",
+   "verses": "11-18",
+   "registered": true,
+   "scale": 0.8
+  },
+  {
+   "id": "golden_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.2
+   ],
+   "action": "神殿里的金坛",
+   "ref": "代下 4:19",
+   "verses": "19-22",
+   "registered": true
+  },
+  {
+   "id": "showbread_tables",
+   "asset": "prop.showbread",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.4
+   ],
+   "action": "陈设饼的桌子",
+   "ref": "代下 4:19",
+   "verses": "19-22",
+   "registered": true
+  },
+  {
+   "id": "lampstands_s4",
+   "asset": "prop.lampstand_gold",
+   "anchor": "center",
+   "at": [
+    2.0,
+    -0.6
+   ],
+   "action": "精金的灯台和灯盏，可以照例点在内殿前",
+   "ref": "代下 4:20",
+   "verses": "19-22",
+   "registered": true,
+   "count": 5
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "铜坛铜海与十个盆",
+   "focus": [
+    "bronze_altar",
+    "bronze_sea",
+    "basins",
+    "temple_house",
+    "lampstands_s1"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-16",
+   "title": "户兰造成殿内一切器皿",
+   "focus": [
+    "huram_abi",
+    "pillars",
+    "pomegranates",
+    "bronze_sea_cast"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-18",
+   "title": "约但平原借胶泥铸造",
+   "focus": [
+    "huram_abi",
+    "bronze_sea_cast"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "19-22",
+   "title": "金坛陈设饼桌与精金灯台",
+   "focus": [
+    "golden_altar",
+    "showbread_tables",
+    "lampstands_s4"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 37,
+  "status": "reviewed",
+  "description": "大卫的训诲劝勉之诗，嘱咐莫为作恶者心怀不平，因恶人虽曾弓上弦刀出鞘、兴旺如本土生发的青翠树，却如草快枯、如羊羔脂油消逝；惟有等候倚靠耶和华、行善施舍的谦卑义人必承受地土，脚步被神立定，永蒙保佑。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 37:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 37:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 37:1",
+      "verses": "1-40",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-40",
+      "title": "莫为恶人怀不平当默然倚靠",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

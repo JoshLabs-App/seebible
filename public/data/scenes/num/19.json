@@ -1,0 +1,71 @@
+{
+ "book": "num",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西、亚伦除污秽之水的条例：在营外由祭司以利亚撒宰杀焚烧纯红未负轭的母牛，收灰存营外洁净处调活水，用以洁净摸死尸或入死人帐棚者的不洁。",
+ "place": {
+  "id": "ex_kadesh",
+  "zh": "旷野营地会幕",
+  "ref": "民 19:4"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 19:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-22",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "西奈后旷野会幕",
+   "ref": "民 19:4",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-22",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "同亚伦领受红母牛除污秽条例",
+   "ref": "民 19:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-22",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "同摩西领受红母牛除污秽条例",
+   "ref": "民 19:1",
+   "label": "亚伦",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-22",
+   "title": "红母牛灰除污秽之水的条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "追述父亲以智慧教训自己，劝众子高举智慧必得华冠荣冕；警戒不可走恶人以奸恶吃饼、强暴喝酒之暗道，义人之路如黎明的光越照越明，叮嘱保守己心胜过保守一切。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 4:1",
+      "verses": "1-27",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-27",
+      "title": "高举智慧并保守心胜过保守一切",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,175 @@
+{
+ "book": "exo",
+ "chapter": 40,
+ "status": "reviewed",
+ "description": "出埃及第二年正月初一日，摩西照耶和华吩咐立起帐幕，将法柜、陈设饼桌、金灯台、金香坛、燔祭坛与洗濯盆逐一安设就位，挂起院帷门帘；摩西、亚伦和儿子在洗濯盆洗手洗脚。完工之际云彩遮盖会幕，耶和华荣光充满帐幕，摩西不能进入，此后日云夜火常在帐幕以上引领行程。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "出 40:17"
+ },
+ "time": {
+  "zh": "第二年正月初一日（日间云彩夜间云中有火）",
+  "ref": "出 40:17",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-38",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.5
+   ],
+   "action": "第二年正月初一日立起的会幕帐幕",
+   "ref": "出 40:17",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "34-38",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    -0.7,
+    -1.7
+   ],
+   "action": "遮盖会幕充满荣光、日间在帐幕以上的云彩",
+   "ref": "出 40:34",
+   "scale": 1.3,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "38-38",
+   "id": "pillar_fire",
+   "asset": "prop.pillar_of_fire",
+   "at": [
+    0.8,
+    -1.7
+   ],
+   "action": "夜间云中有火在以色列全家眼前显现",
+   "ref": "出 40:38",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-38",
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "at": [
+    -2.6,
+    -1.1
+   ],
+   "action": "安放至圣所幔子内的法柜",
+   "ref": "出 40:21",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "24-38",
+   "id": "lampstand",
+   "asset": "prop.lampstand_gold",
+   "at": [
+    2.6,
+    -1.1
+   ],
+   "action": "安设会幕内南边并点亮的精金灯台",
+   "ref": "出 40:24",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "29-38",
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "at": [
+    -2.5,
+    0.3
+   ],
+   "action": "安设在帐幕门前献燔祭素祭的燔祭坛",
+   "ref": "出 40:29",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "30-38",
+   "id": "laver",
+   "asset": "prop.bronze_laver",
+   "at": [
+    2.5,
+    0.3
+   ],
+   "action": "安设在会幕与坛中间盛水的洗濯盆",
+   "ref": "出 40:30",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-38",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.7,
+    0.5
+   ],
+   "action": "立起帐幕安设圣具，荣光充满时站立幕外",
+   "ref": "出 40:17",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 34,
+     "at": [
+      -0.7,
+      1.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "31-33",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.8,
+    0.5
+   ],
+   "action": "同摩西与儿子在洗濯盆洗手洗脚",
+   "ref": "出 40:31",
+   "label": "亚伦",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-33",
+   "title": "正月初一日立起帐幕安设圣具",
+   "focus": [
+    "tabernacle",
+    "ark",
+    "lampstand",
+    "altar_burnt",
+    "laver",
+    "moses",
+    "aaron"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "34-38",
+   "title": "云彩遮盖荣光充满与日云夜火",
+   "focus": [
+    "tabernacle",
+    "pillar_cloud",
+    "pillar_fire",
+    "moses"
+   ]
+  }
+ ]
+}

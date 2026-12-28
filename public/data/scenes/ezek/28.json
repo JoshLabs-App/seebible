@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 28,
+ "status": "reviewed",
+ "description": "斥推罗君王心高自比坐海中神位，再作哀歌追述其曾如伊甸满戴宝石却因贸易强暴被逐出圣山焚烧；继向西顿发审判预言，并应许从万民招聚以色列在本地安居。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 28:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 28:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 28:1",
+   "verses": "1-26",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 28:1",
+   "verses": "1-26",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-26",
+   "title": "责推罗王自比神与言西顿安居",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

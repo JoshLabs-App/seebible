@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 44,
+ "status": "reviewed",
+ "description": "见圣地朝东外门因神已入而永远关闭，唯独王可坐门廊吃饼；禁止未受割礼外邦人入殿，斥责曾随偶像的利未人，专立忠心撒督子孙近前供职并详定祭司衣食婚丧圣例。（新圣殿与新地异象章，按规则不将异象圣殿画为实物，呈现以西结持苇领受并记录异象的安静背景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 44:1"
+ },
+ "time": {
+  "zh": "被掳第二十五年年初",
+  "ref": "结 44:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 44:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 44:1",
+   "verses": "1-31",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "异象封东外门定撒督祭司之例",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

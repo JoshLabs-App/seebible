@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 77,
+  "status": "reviewed",
+  "description": "亚萨在患难之日夜间不住举手祷告、烦躁不安，随后追念古时之日与至高者的奇事，颂赞神曾用大能使深渊战抖，借摩西和亚伦的手引导以色列百姓如羊群一般穿过深水。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 77:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 77:2",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 77:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "患难夜思念古时红海大能奇迹",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

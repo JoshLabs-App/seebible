@@ -1,0 +1,71 @@
+{
+ "book": "deu",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "摩西在伯毗珥对面谷中向以色列众人追述在以得来胜巴珊王噩、将河东之地分给流便、迦得与玛拿西半支派，并述神不许他过约旦河而命他勉励约书亚。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "伯毗珥对面谷中",
+  "ref": "申 3:29"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "申 3:29",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "摩押平原以色列营帐",
+   "ref": "申 3:29",
+   "verses": "1-29",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.3
+   ],
+   "action": "面向以色列众人宣讲律法与圣约",
+   "ref": "申 3:29",
+   "verses": "1-29",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "elders_people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    1.5
+   ],
+   "action": "以色列众长老与百姓静听摩西晓谕",
+   "ref": "申 3:29",
+   "verses": "1-29",
+   "label": "长老众民",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-29",
+   "title": "追述胜巴珊王噩与河东分地",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "elders_people"
+   ]
+  }
+ ]
+}

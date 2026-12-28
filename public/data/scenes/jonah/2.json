@@ -1,0 +1,65 @@
+{
+ "book": "jonah",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "约拿在鱼腹中祷告耶和华他的神，从患难与深渊中呼求仰望圣殿，许愿以感谢的声音献祭，宣告救恩出于耶和华；耶和华吩咐鱼，鱼就把约拿吐在旱地上。",
+ "place": {
+  "id": "ke_joppa",
+  "zh": "地中海东岸旱地（示意）",
+  "ref": "拿 2:10"
+ },
+ "time": {
+  "zh": "鱼腹三日三夜之后",
+  "ref": "拿 2:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "great_fish",
+   "asset": "fauna.jonah_great_fish",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.5
+   ],
+   "action": "约拿在鱼腹中祷告，神吩咐鱼将他吐在旱地上",
+   "ref": "拿 2:1",
+   "verses": "1-10",
+   "registered": true,
+   "scale": 1.5
+  },
+  {
+   "id": "jonah",
+   "asset": "person.jonah_prime_nineveh_herald",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -0.2
+   ],
+   "action": "被鱼吐在东岸旱地上得以获救",
+   "ref": "拿 2:10",
+   "verses": "10-10",
+   "registered": true,
+   "label": "约拿"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "约拿在鱼腹中祷告称谢神",
+   "focus": [
+    "great_fish"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-10",
+   "title": "神吩咐鱼把约拿吐在旱地上",
+   "focus": [
+    "great_fish",
+    "jonah"
+   ]
+  }
+ ]
+}

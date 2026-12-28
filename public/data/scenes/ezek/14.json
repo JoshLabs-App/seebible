@@ -1,0 +1,57 @@
+{
+ "book": "ezek",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "几个以色列长老来到以西结家中坐在他面前求问耶和华；神指示这些长老将假神接到心里，又论及即使挪亚、但以理、约伯在其中也只能救自己，并宣告四样大灾。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦提勒亚毕家中",
+  "ref": "结 14:1"
+ },
+ "time": {
+  "zh": "被掳年月",
+  "ref": "结 14:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "以西结坐在家中向长老传讲神的话",
+   "ref": "结 14:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.3
+   ],
+   "action": "坐在以西结面前求问的被掳众长老",
+   "ref": "结 14:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "众长老"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-23",
+   "title": "长老怀偶像求问遭拒论四灾",
+   "focus": [
+    "ezekiel",
+    "elders"
+   ]
+  }
+ ]
+}

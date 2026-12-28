@@ -1,0 +1,55 @@
+{
+  "note": "出土地坐标（WGS84，定位到遗址，不是发掘坑位）",
+  "spots": {
+    "avaris_goshen": {
+      "nameZh": "歌珊地阿瓦利斯",
+      "lat": 30.787,
+      "lon": 31.821
+    },
+    "pi_rameses": {
+      "nameZh": "兰塞城坎提尔",
+      "lat": 30.8,
+      "lon": 31.836
+    },
+    "pithom_store_city": {
+      "nameZh": "图米拉特河谷",
+      "lat": 30.552,
+      "lon": 32.098
+    },
+    "rekhmire_brickmakers": {
+      "nameZh": "底比斯雷克密尔墓",
+      "lat": 25.732,
+      "lon": 32.608
+    },
+    "beni_hasan_asiatics": {
+      "nameZh": "贝尼哈桑三号墓",
+      "lat": 27.93,
+      "lon": 30.876
+    },
+    "amarna_jerusalem_letters": {
+      "nameZh": "亚马拿档案库",
+      "lat": 27.645,
+      "lon": 30.9
+    },
+    "shishak_karnak_relief": {
+      "nameZh": "卡纳克神庙南墙",
+      "lat": 25.718,
+      "lon": 32.657
+    },
+    "elephantine_papyri": {
+      "nameZh": "象岛",
+      "lat": 24.085,
+      "lon": 32.886
+    },
+    "heliopolis_obelisk": {
+      "nameZh": "安城方尖碑",
+      "lat": 30.1292,
+      "lon": 31.3075
+    },
+    "giza_pyramids": {
+      "nameZh": "吉萨高原",
+      "lat": 29.9775,
+      "lon": 31.1325
+    }
+  }
+}

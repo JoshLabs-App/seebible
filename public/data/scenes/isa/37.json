@@ -1,0 +1,253 @@
+{
+ "book": "isa",
+ "chapter": 37,
+ "status": "reviewed",
+ "description": "希西家听报撕衣披麻进殿，差以利亚敬、舍伯那与长老祭司见以赛亚；西拿基立在立拿再遣书信恐吓，希西家进殿在耶和华面前展开书信恳切祈祷。以赛亚传神谕应许保护圣城；当夜亚述营十八万五千人毙命，西拿基立返尼尼微被二子所杀。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿与亚述营",
+  "ref": "赛 37:14"
+ },
+ "time": {
+  "zh": "希西家十四年夜间蒙救",
+  "ref": "赛 37:36",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "hezekiah",
+   "asset": "person.hezekiah.king",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "希西家披麻差人求问以赛亚并在殿中展开书信祷告",
+   "ref": "赛 37:1",
+   "verses": "1-35",
+   "registered": true,
+   "label": "希西家",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      -0.3,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.1
+   ],
+   "action": "以赛亚慰勉希西家并宣告神必保护圣城",
+   "ref": "赛 37:2",
+   "verses": "1-35",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "eliakim",
+   "asset": "person.eliakim.prime",
+   "anchor": "center",
+   "at": [
+    0.1,
+    0.5
+   ],
+   "action": "披麻奉差往见以赛亚的家宰以利亚敬",
+   "ref": "赛 37:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "以利亚敬"
+  },
+  {
+   "id": "shebna",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.5
+   ],
+   "action": "披麻同往见以赛亚的书记舍伯那",
+   "ref": "赛 37:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "舍伯那"
+  },
+  {
+   "id": "sennacherib_libnah",
+   "asset": "person.sennacherib.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "攻打立拿并再差使者送恐吓书信的西拿基立",
+   "ref": "赛 37:8",
+   "verses": "8-13",
+   "registered": true,
+   "label": "西拿基立"
+  },
+  {
+   "id": "rabshakeh_libnah",
+   "asset": "person.rabshakeh.prime",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "回报立拿的拉伯沙基",
+   "ref": "赛 37:8",
+   "verses": "8-13",
+   "registered": true,
+   "label": "拉伯沙基"
+  },
+  {
+   "id": "letter",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.4
+   ],
+   "action": "希西家在耶和华殿前展开的亚述王恐吓书信",
+   "ref": "赛 37:14",
+   "verses": "14-20",
+   "registered": true
+  },
+  {
+   "id": "assyrian_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.6
+   ],
+   "action": "耶路撒冷城外一夜受击溃散的亚述大营",
+   "ref": "赛 37:36",
+   "verses": "36-36",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "sennacherib_nineveh",
+   "asset": "person.sennacherib.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "拔营返尼尼微在尼斯洛庙中被二子所杀的西拿基立",
+   "ref": "赛 37:37",
+   "verses": "37-38",
+   "registered": true,
+   "label": "西拿基立"
+  },
+  {
+   "id": "adrammelech",
+   "asset": "person.adrammelech.prime",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "在庙中弑父后逃往亚拉腊地的亚得米勒",
+   "ref": "赛 37:38",
+   "verses": "37-38",
+   "registered": true,
+   "label": "亚得米勒"
+  },
+  {
+   "id": "sharezer",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.7,
+    0.4
+   ],
+   "action": "同谋弑父的沙利色",
+   "ref": "赛 37:38",
+   "verses": "37-38",
+   "registered": true,
+   "label": "沙利色"
+  },
+  {
+   "id": "esarhaddon",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.2
+   ],
+   "action": "接续西拿基立作亚述王的以撒哈顿",
+   "ref": "赛 37:38",
+   "verses": "38-38",
+   "registered": true,
+   "label": "以撒哈顿"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "希西家披麻差人问以赛亚",
+   "focus": [
+    "hezekiah",
+    "eliakim",
+    "shebna",
+    "isaiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-13",
+   "title": "西拿基立攻立拿并再差使者致信",
+   "focus": [
+    "sennacherib_libnah",
+    "rabshakeh_libnah"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "14-20",
+   "title": "希西家在殿展开书信向神祷告",
+   "focus": [
+    "hezekiah",
+    "letter"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "21-35",
+   "title": "以赛亚传谕斥西拿基立必护此城",
+   "focus": [
+    "hezekiah",
+    "isaiah"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "36-36",
+   "title": "亚述营一夜十八万五千人毙命",
+   "focus": [
+    "assyrian_camp"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "37-38",
+   "title": "西拿基立返尼尼微被子杀",
+   "focus": [
+    "sennacherib_nineveh",
+    "adrammelech",
+    "sharezer",
+    "esarhaddon"
+   ]
+  }
+ ]
+}

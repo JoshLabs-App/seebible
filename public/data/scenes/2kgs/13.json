@@ -1,0 +1,356 @@
+{
+  "book": "2kgs",
+  "chapter": 13,
+  "status": "reviewed",
+  "description": "耶户子约哈斯在撒玛利亚作以色列王，耶和华的怒气发作，将以色列人屡次交在亚兰王哈薛手里；约哈斯恳求耶和华，神赐拯救者使以色列人安居，亚兰王只给约哈斯留下五十马兵、十辆战车、一万步兵。其子约阿施接位作王，行恶不离耶罗波安的罪，后由耶罗波安接位。以利沙得必死之病，约阿施下来伏在他脸上哭泣；以利沙命王取弓箭，按手在王手上，开朝东的窗户射箭，是耶和华的得胜箭；又命以箭打地，王只打三次便止住，神人发怒，说只能打败亚兰人三次。以利沙死后被葬埋，新年摩押人犯境，葬死人的人把死人抛在以利沙的坟墓里，死人一碰着骸骨就复活站起。约阿施三次打败哈薛的儿子便哈达，收回以色列的城邑。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "撒玛利亚与以色列地",
+    "ref": "王下 13:1"
+  },
+  "time": {
+    "zh": "约哈斯至约阿施年间，各段相隔数年",
+    "ref": "王下 13:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "jehoahaz",
+      "asset": "person.jehoahaz_israel.king",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.2
+      ],
+      "action": "在撒玛利亚作王，恳求耶和华",
+      "ref": "王下 13:4",
+      "verses": "1-9",
+      "registered": true,
+      "label": "约哈斯"
+    },
+    {
+      "id": "hazael",
+      "asset": "person.hazael.king",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.4
+      ],
+      "action": "亚兰王哈薛，屡次欺压以色列人",
+      "ref": "王下 13:3",
+      "verses": "3-7",
+      "registered": true,
+      "label": "哈薛"
+    },
+    {
+      "id": "samaria_city",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -1.8
+      ],
+      "action": "约哈斯作王的撒玛利亚",
+      "ref": "王下 13:1",
+      "verses": "1-9",
+      "registered": true
+    },
+    {
+      "id": "chariots",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        -2.7,
+        0.9
+      ],
+      "action": "亚兰王只给约哈斯留下的十辆战车",
+      "ref": "王下 13:7",
+      "verses": "7",
+      "registered": true,
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "infantry",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        0.2,
+        1.0
+      ],
+      "action": "只给约哈斯留下的步兵（小群示意）",
+      "ref": "王下 13:7",
+      "verses": "7",
+      "registered": true,
+      "label": "步兵",
+      "count": 12,
+      "spread": 0.9
+    },
+    {
+      "id": "jehoash",
+      "asset": "person.jehoash_israel.king",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.3
+      ],
+      "action": "在撒玛利亚登基作以色列王",
+      "ref": "王下 13:10",
+      "verses": "10-13",
+      "registered": true,
+      "label": "约阿施"
+    },
+    {
+      "id": "jeroboam",
+      "asset": "person.jeroboam_ii.king",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.3
+      ],
+      "action": "约阿施死后坐了他的位",
+      "ref": "王下 13:13",
+      "verses": "13",
+      "registered": true,
+      "label": "耶罗波安"
+    },
+    {
+      "id": "samaria_palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.8
+      ],
+      "action": "约阿施作王的撒玛利亚王宫",
+      "ref": "王下 13:10",
+      "verses": "10-13",
+      "registered": true
+    },
+    {
+      "id": "elisha",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.2
+      ],
+      "action": "得了必死的病，按手在王的手上，命王射箭、打地",
+      "ref": "王下 13:14",
+      "verses": "14-19",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "jehoash_visit",
+      "asset": "person.jehoash_israel.king",
+      "anchor": "center",
+      "at": [
+        0.9,
+        0.3
+      ],
+      "action": "下来看以利沙，哭泣，取弓箭射箭，又打地三次",
+      "ref": "王下 13:14",
+      "verses": "14-19",
+      "registered": true,
+      "label": "约阿施"
+    },
+    {
+      "id": "elisha_house",
+      "asset": "building.house",
+      "anchor": "center",
+      "at": [
+        0.1,
+        -1.6
+      ],
+      "action": "以利沙居住的屋子，有朝东的窗户",
+      "ref": "王下 13:17",
+      "verses": "14-19",
+      "registered": true
+    },
+    {
+      "id": "bow",
+      "asset": "prop.bow_arrows",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.9
+      ],
+      "action": "以利沙命王取来的弓箭",
+      "ref": "王下 13:15",
+      "verses": "15-19",
+      "registered": true
+    },
+    {
+      "id": "elisha_tomb",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -1.2
+      ],
+      "action": "以利沙的坟墓",
+      "ref": "王下 13:21",
+      "verses": "20-21",
+      "registered": true
+    },
+    {
+      "id": "moabites",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.3,
+        -0.4
+      ],
+      "action": "新年犯境的一群摩押人",
+      "ref": "王下 13:20",
+      "verses": "20-21",
+      "registered": true,
+      "label": "摩押人",
+      "count": 6,
+      "spread": 0.8
+    },
+    {
+      "id": "burial_men",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.3,
+        0.5
+      ],
+      "action": "正葬死人的人，看见摩押人就把死人抛在坟墓里",
+      "ref": "王下 13:21",
+      "verses": "21",
+      "registered": true,
+      "label": "葬者",
+      "count": 3,
+      "spread": 0.5
+    },
+    {
+      "id": "revived",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        0.3,
+        0.7
+      ],
+      "action": "一碰着以利沙的骸骨就复活站起来的人",
+      "ref": "王下 13:21",
+      "verses": "21",
+      "registered": true,
+      "label": "复活者"
+    },
+    {
+      "id": "hazael_late",
+      "asset": "person.hazael.king",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.2
+      ],
+      "action": "约哈斯年间屡次欺压以色列人，后来死了",
+      "ref": "王下 13:22",
+      "verses": "22-24",
+      "registered": true,
+      "label": "哈薛"
+    },
+    {
+      "id": "benhadad",
+      "asset": "person.benhadad_aram",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.0
+      ],
+      "action": "哈薛的儿子，接续作亚兰王，三次被约阿施打败",
+      "ref": "王下 13:24",
+      "verses": "24-25",
+      "registered": true,
+      "label": "便哈达"
+    },
+    {
+      "id": "jehoash_win",
+      "asset": "person.jehoash_israel.king",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.3
+      ],
+      "action": "三次打败便哈达，收回以色列的城邑",
+      "ref": "王下 13:25",
+      "verses": "25",
+      "registered": true,
+      "label": "约阿施"
+    },
+    {
+      "id": "regained_city",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.8
+      ],
+      "action": "约阿施收回的以色列城邑",
+      "ref": "王下 13:25",
+      "verses": "25",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "约哈斯受亚兰欺压求救",
+      "focus": [
+        "jehoahaz",
+        "hazael",
+        "samaria_city",
+        "chariots",
+        "infantry"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-13",
+      "title": "约阿施继位耶罗波安接位",
+      "focus": [
+        "jehoash",
+        "jeroboam",
+        "samaria_palace"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "14-19",
+      "title": "以利沙病中教约阿施射箭",
+      "focus": [
+        "elisha",
+        "jehoash_visit",
+        "elisha_house",
+        "bow"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "20-21",
+      "title": "死人触以利沙骸骨复活",
+      "focus": [
+        "elisha_tomb",
+        "moabites",
+        "burial_men",
+        "revived"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "22-25",
+      "title": "约阿施三败便哈达",
+      "focus": [
+        "hazael_late",
+        "benhadad",
+        "jehoash_win",
+        "regained_city"
+      ]
+    }
+  ]
+}

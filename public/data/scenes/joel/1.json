@@ -1,0 +1,80 @@
+{
+ "book": "joel",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "耶和华的话临到毗土珥的儿子约珥：全地遭四重蝗灾吞吃，五谷新酒断绝，素祭奠祭从耶和华殿中止息。约珥呼召祭司披麻在坛前痛哭，招聚长老和国中居民到耶和华的殿禁食哀求。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷与圣殿",
+  "ref": "珥 1:14"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "珥 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "joel",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.3
+   ],
+   "action": "先知约珥宣告蝗灾并呼召众民到殿哀求",
+   "ref": "珥 1:1",
+   "verses": "1-20",
+   "registered": true,
+   "label": "约珥"
+  },
+  {
+   "id": "priest",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.3
+   ],
+   "action": "腰束麻布在坛前痛哭的祭司",
+   "ref": "珥 1:13",
+   "verses": "13-20",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    1.2
+   ],
+   "action": "受召到殿禁食哀求的长老与居民",
+   "ref": "珥 1:14",
+   "verses": "13-20",
+   "registered": true,
+   "label": "长老百姓"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "四重蝗灾吞吃全地圣殿断祭",
+   "focus": [
+    "joel"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-20",
+   "title": "召祭司长老赴殿禁食哀求",
+   "focus": [
+    "joel",
+    "priest",
+    "elders"
+   ]
+  }
+ ]
+}

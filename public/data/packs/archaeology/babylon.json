@@ -1,0 +1,727 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "babylon",
+  "cityNameZh": "巴比伦",
+  "cityNameEn": "Babylon",
+  "tier": "S",
+  "decisionRef": "D-361",
+  "centerLatLon": [
+    32.5352,
+    44.4192
+  ],
+  "elevationM": 30,
+  "climateZone": "美索不达米亚干旱冲积平原（今伊拉克希拉 Al-Hillah 附近，海拔约 30 m，无天然石材、以泥砖窑砖沥青建筑与运河灌溉为特征）",
+  "heroImageUrl": "/sprites/world/babylon_ishtar_gate.webp",
+  "heroImageCaption": "巴比伦伊什塔尔门与游行大道复原示意",
+  "heroImageSource": {
+    "creditZh": "示意图 · 来源未记录",
+    "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+  },
+  "summaryZh": "巴比伦耸立于幼发拉底河下游美索不达米亚冲积平原之上，海拔约 30 米。由于当地匮乏采石场，城郭与圣塔皆以晒干泥砖为芯、窑烧砖护表并以天然沥青作粘合灰泥。旧约从创世记示拿巴别塔起，直至南国犹大被掳、约雅斤蒙恩出监、但以理朝中任职与波斯王古列元年下诏归回，皆以此城为关键帝国舞台。",
+  "historicalArcSummary": "历经三重历史分期：示拿早期泥砖城塔记忆（创 11）→ 尼布甲尼撒二世打造钴蓝琉璃门、双道城墙与 91 米埃特曼安吉塔庙的新巴比伦巅峰 → 公元前 539 年波斯古列占领并发布宗教回归政策（古列圆柱所记的政策与拉 1:1–4 相符）。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-09",
+    "reviewerRole": "巴比伦与迦百农独立盲审官（物理隔离只读子代理二轮复审 PASS + D-361 联合校验）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）",
+    "bundleSha256Short": "5c1360865884"
+  },
+  "sources": [
+    {
+      "id": "src_babylon_openbible_geo",
+      "title": "OpenBible.info 巴比伦地理与美索不达米亚考古平面坐标基准",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY) + Koldewey Survey",
+      "url": "https://www.openbible.info/geo/",
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "b93b80891485"
+    },
+    {
+      "id": "src_babylon_primary_texts",
+      "title": "巴比伦一手原典史料摘要（和合本 / 埃萨吉拉泥板 / 约雅斤口粮泥板 / 古列圆柱）",
+      "authority": "圣经和合本 + 佩加蒙博物馆 VAT 16288 + 大英博物馆 ME 90920 + 希罗多德",
+      "url": "https://www.britishmuseum.org/collection/object/W_1880-0617-1941",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "92707ddc4f63"
+    },
+    {
+      "id": "src_babylon_arch_benchmarks",
+      "title": "巴比伦考古测绘与复原基准（Koldewey / 佩加蒙博物馆 / 双墙塔庙水系）",
+      "authority": "Robert Koldewey (DOG 1899-1917) + Pergamonmuseum Berlin",
+      "url": "https://www.smb.museum/en/museums-institutions/pergamonmuseum/home/",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "f585e5326a0b"
+    }
+  ],
+  "eras": [
+    {
+      "id": "shinar_early",
+      "titleZh": "示拿早期与巴别塔记忆",
+      "periodLabel": "远古示拿地时期（创 11 叙事背景）",
+      "summaryZh": "冲积平原造砖烧透并以石漆（沥青）当灰泥建造城市与未建成之高塔；钴蓝琉璃的伊什塔尔门要到公元前 6 世纪尼布甲尼撒时代才有。",
+      "keyScriptures": [
+        "创 10:10",
+        "创 11:1–9"
+      ],
+      "certainty": "两说并陈"
+    },
+    {
+      "id": "neo_babylonian_empire",
+      "titleZh": "新巴比伦帝国巅峰（尼布甲尼撒二世）",
+      "periodLabel": "前 626–前 539 年（含犹大被掳关键期）",
+      "summaryZh": "建起英古尔-恩利尔与尼米特-恩利尔双道城墙、约 14–15 米高的钴蓝琉璃伊什塔尔门与游行大道、52×17 米南宫宝座厅及 91 米七层埃特曼安吉塔庙；伊什塔尔门附近南宫地窖出土写明犹大王约雅斤口粮配给的 VAT 16288 楔形泥板。",
+      "keyScriptures": [
+        "王下 24:10–16",
+        "王下 25:27–30",
+        "诗 137:1–4",
+        "耶 51:58",
+        "但 4:29–30"
+      ],
+      "certainty": "考古确凿"
+    },
+    {
+      "id": "persian_cyrus_fall",
+      "titleZh": "巴比伦沦陷与古列归回诏",
+      "periodLabel": "前 539 年后（阿契美尼德波斯时期）",
+      "summaryZh": "伯沙撒王夜宴当夜巴比伦易主（但 5 章）；古列二世入城后制作的泥质古列圆柱（刻楔形文字）记他修复诸神圣所并让被迁的各族返乡，与波斯元年下诏准犹大人回耶路撒冷重建圣殿的记载相符（圆柱本身没有提到犹大人）。",
+      "keyScriptures": [
+        "但 5:1–31",
+        "代下 36:22–23",
+        "拉 1:1–4"
+      ],
+      "certainty": "考古确凿"
+    }
+  ],
+  "cards": [
+    {
+      "id": "bab_ishtar_gate",
+      "nameZh": "伊什塔尔门与游行大道",
+      "nameEn": "Ishtar Gate & Processional Way",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Abullu Ištar",
+        "transliteration": "Abullu Ištar",
+        "meaningZh": "伊什塔尔城门（尼布甲尼撒礼仪全称亦作 Ištar-sakipat-tebiša，「伊什塔尔倾覆她的攻击者」）"
+      },
+      "category": "wall_gate",
+      "eraPhases": [
+        "neo_babylonian_empire",
+        "persian_cyrus_fall"
+      ],
+      "dimensions": {
+        "approxMeters": "复原前门地面高约 14–15 m，地下砖基深约 13–14 m；游行大道夹壁宽约 20–24 m",
+        "note": "尼布甲尼撒二世约前 575 年筑，内城第 8 门，德国东方学会 1899–1917 发掘，现复原于柏林佩加蒙博物馆"
+      },
+      "scriptureRefs": [
+        "耶 51:58",
+        "但 1:1–7"
+      ],
+      "ancientTextRefs": [
+        "科尔德韦巴比伦发掘报告（DOG 1914）",
+        "尼布甲尼撒献辞铭文"
+      ],
+      "archaeologySummary": "全门采用钴蓝色琉璃烧砖装饰，交替镶嵌黄白色马尔杜克圣龙（mušḫuššu）与阿达德公牛浮雕；城外游行大道两壁镶行走雄狮浮雕，构成犹大被掳群体及但以理世代亲眼目睹的巴比伦北大门标志建筑。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.54333,
+        "lon": 44.42222
+      },
+      "sourceIds": [
+        "src_babylon_openbible_geo",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/world/babylon_ishtar_gate.webp",
+      "imageCaption": "尼布甲尼撒钴蓝琉璃伊什塔尔门复原示意",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_ishtar_gate-1.webp",
+          "captionZh": "柏林佩加蒙博物馆复原的伊什塔尔门正面",
+          "author": "Kurt Kaiser",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishtar_Gate_in_the_Pergamon_Museum_-.jpg"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_ishtar_gate-2.webp",
+          "captionZh": "游行大道狮子釉砖浮雕",
+          "author": "Jononmac46",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon_processional_way.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bab_etemenanki_ziggurat",
+      "nameZh": "埃特曼安吉七层阶梯塔庙",
+      "nameEn": "Etemenanki Ziggurat",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "É-TEMEN-AN-KI",
+        "transliteration": "Etemenanki",
+        "meaningZh": "天地之基庙（马尔杜克主神圣塔）"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "neo_babylonian_empire",
+        "persian_cyrus_fall"
+      ],
+      "dimensions": {
+        "approxMeters": "方形底座实测约 91 m × 91 m（15 GAR），结合埃萨吉拉泥板复原七层总高约 91 m",
+        "note": "泥砖芯 + 窑烧砖护表 + 天然沥青粘合，南侧伸出长达数十米之登塔坡道与双侧梯道"
+      },
+      "scriptureRefs": [
+        "耶 50:2",
+        "耶 51:44"
+      ],
+      "ancientTextRefs": [
+        "埃萨吉拉泥板（Esagila Tablet）",
+        "希罗多德《历史》1.181"
+      ],
+      "archaeologySummary": "1913 年科尔德韦团队发掘测得其 91 米见方砖基遗址，与晚巴比伦埃萨吉拉泥板及希罗多德对八级高塔之描述相互印证，是新巴比伦城的宗教礼仪中心。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.53639,
+        "lon": 44.42083
+      },
+      "sourceIds": [
+        "src_babylon_openbible_geo",
+        "src_babylon_primary_texts",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/babylon/bab_etemenanki_ziggurat-1.webp",
+      "imageCaption": "佩加蒙博物馆埃特曼安吉塔庙复原模型",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_etemenanki_ziggurat-1.webp",
+          "captionZh": "佩加蒙博物馆埃特曼安吉塔庙复原模型",
+          "author": "Ywpark2003 Soongsil University, Prof. Yong Woo Park",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_Etemenanki_(Ziggurat_of_Babylon),_Pergamon_Museum,_Berlin_(2006).jpg"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_etemenanki_ziggurat-2.webp",
+          "captionZh": "埃特曼安吉塔基遗存",
+          "author": "Marjon Verburg",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Remains_of_the_foundations_of_the_Etemnanki_Zigurat.jpg"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_etemenanki_ziggurat-3.webp",
+          "captionZh": "埃特曼安吉模型（柏林）",
+          "author": "O.Mustafin",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Etemenanki_Berlin.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bab_tower_of_babel_link",
+      "nameZh": "示拿巴别塔与埃特曼安吉历史对应考",
+      "nameEn": "Tower of Babel & Etemenanki Identification",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מִגְדַּל בָּבֶל / חֵמָר",
+        "transliteration": "Migdal Bavel / Chemar",
+        "meaningZh": "巴别高塔；创 11:3 所用之天然沥青（石漆）灰泥"
+      },
+      "category": "site_outside",
+      "eraPhases": [
+        "shinar_early",
+        "neo_babylonian_empire"
+      ],
+      "dimensions": {
+        "approxMeters": "创 11 未载绝对米制，明确载明停工未建成；建材技术符合美索不达米亚 30–91 m 阶梯塔庙传统",
+        "note": "诚实区分「技术背景确凿」与「具体遗址单一等同未决」"
+      },
+      "scriptureRefs": [
+        "创 11:1–9",
+        "创 10:10"
+      ],
+      "ancientTextRefs": [
+        "埃萨吉拉泥板",
+        "希罗多德《历史》1.181"
+      ],
+      "archaeologySummary": "创 11:3 记载「把砖烧透、拿石漆（沥青）当灰泥」与美索不达米亚缺石冲积平原上的实际建筑做法相符；但究竟指早期示拿原址古塔庙，抑或后期重修之埃特曼安吉作历史记忆原型，学界尚存不同看法，如实列为「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 32.53639,
+        "lon": 44.42083
+      },
+      "sourceIds": [
+        "src_babylon_primary_texts",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/genesis/babel_tower.webp",
+      "imageCaption": "创 11 示拿烧砖沥青未竟高塔示意",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_tower_of_babel_link-1.webp",
+          "captionZh": "佩加蒙博物馆埃特曼安吉模型（与巴别塔对应的塔庙）",
+          "author": "Ywpark2003 Soongsil University, Prof. Yong Woo Park",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_Etemenanki_(Ziggurat_of_Babylon),_Pergamon_Museum,_Berlin_(2006).jpg"
+        }
+      ]
+    },
+    {
+      "id": "bab_southern_palace_throne",
+      "nameZh": "尼布甲尼撒二世南宫与宝座厅",
+      "nameEn": "Southern Palace & Throne Room",
+      "originalTerm": {
+        "lang": "aramaic",
+        "script": "הֵיכְלָא דִּי בָבֶל",
+        "transliteration": "Heikhla di Bavel",
+        "meaningZh": "但 4–5 章所载巴比伦王宫大殿"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "neo_babylonian_empire",
+        "persian_cyrus_fall"
+      ],
+      "dimensions": {
+        "approxMeters": "核心宝座厅实测约 52 m × 17 m，依附五重递进宫廷庭院建筑群",
+        "note": "宝座厅正立面饰钴蓝琉璃棕榈柱与狮子带纹，位于伊什塔尔门西南紧邻处"
+      },
+      "scriptureRefs": [
+        "但 4:29–30",
+        "但 5:1–5",
+        "王下 24:15"
+      ],
+      "ancientTextRefs": [
+        "科尔德韦巴比伦南宫测绘报告"
+      ],
+      "archaeologySummary": "南宫是尼布甲尼撒二世行政与宫廷仪典中枢，考古揭示其约 52×17 米宏阔宝座厅正对内庭，可为但 4:29 王宫屋顶巡行及但 5:5 伯沙撒大宴墙上指头写字提供真实空间背景。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.5425,
+        "lon": 44.4203
+      },
+      "sourceIds": [
+        "src_babylon_openbible_geo",
+        "src_babylon_primary_texts",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/babylon/bab_southern_palace_throne-1.webp",
+      "imageCaption": "巴比伦遗址宫殿区复建墙体",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_southern_palace_throne-1.webp",
+          "captionZh": "巴比伦遗址宫殿区复建墙体",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_ancient_city_of_Babylon,_Iraq.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bab_jehoiachin_rations",
+      "nameZh": "约雅斤王口粮楔形文字泥板",
+      "nameEn": "Jehoiachin's Rations Tablets (VAT 16288)",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Ya'u-kīnu šar māt Yahudu",
+        "transliteration": "Ya'u-kīnu šar māt Yahudu",
+        "meaningZh": "犹大地王约雅斤（记录于南宫仓储芝麻油配给清单）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "neo_babylonian_empire"
+      ],
+      "dimensions": {
+        "approxMeters": "泥板高约 10–15 cm 级日常王室会计档案，约前 595–570 年刻录",
+        "note": "出土于伊什塔尔门旁南宫东北十四间拱顶地窖，现藏柏林佩加蒙博物馆"
+      },
+      "scriptureRefs": [
+        "王下 25:27–30",
+        "耶 52:31–34",
+        "王下 24:12–15"
+      ],
+      "ancientTextRefs": [
+        "VAT 16288 / VAT 16289 巴比伦王室口粮泥板"
+      ],
+      "archaeologySummary": "泥板明确记录尼布甲尼撒宫廷仓房每月向被掳犹大王约雅斤及其五子配给芝麻油，是圣经以外直接写到犹大王约雅斤在巴比伦受供给的实物记录（参王下 24:15；25:27–30）。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.5428,
+        "lon": 44.4215
+      },
+      "sourceIds": [
+        "src_babylon_primary_texts",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/babylon/bab_jehoiachin_rations-1.webp",
+      "imageCaption": "约雅斤口粮泥板（佩加蒙馆）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_jehoiachin_rations-1.webp",
+          "captionZh": "约雅斤口粮泥板（佩加蒙馆）",
+          "author": "Scallaham",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jehoiachin_Ration_Tablet.JPG"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_jehoiachin_rations-2.webp",
+          "captionZh": "口粮泥板细部",
+          "author": "Scallaham",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jehoiachin_Ration_Tablet_detail.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bab_double_city_walls",
+      "nameZh": "英古尔-恩利尔双道城墙体系",
+      "nameEn": "Double Walls (Imgur-Enlil & Nimit-Enlil)",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Imgur-Enlil / Nimit-Enlil",
+        "transliteration": "Imgur-Enlil & Nimit-Enlil",
+        "meaningZh": "「恩利尔示恩（内墙）」与「恩利尔壁垒（外墙）」"
+      },
+      "category": "wall_gate",
+      "eraPhases": [
+        "neo_babylonian_empire",
+        "persian_cyrus_fall"
+      ],
+      "dimensions": {
+        "approxMeters": "内墙 Imgur-Enlil 厚约 6.5 m、外墙 Nimit-Enlil 厚约 3.7 m，夹土防线总宽超 20 m 并外绕引水护城河",
+        "note": "内城跨河呈近似矩形防线，另有东北外扩巨墙"
+      },
+      "scriptureRefs": [
+        "耶 51:58",
+        "赛 45:2"
+      ],
+      "ancientTextRefs": [
+        "希罗多德《历史》1.178–179",
+        "科尔德韦城防测绘"
+      ],
+      "archaeologySummary": "以窑烧砖与泥砖交错夯筑的双层城防系统及外接护城河，与耶利米所说巴比伦「宽阔的城墙」（耶 51:58）相符，也可同希罗多德所记城墙厚可并驾双车对照。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.539,
+        "lon": 44.424
+      },
+      "sourceIds": [
+        "src_babylon_primary_texts",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/babylon/bab_double_city_walls-1.webp",
+      "imageCaption": "巴比伦城墙砖砌遗存（美国国会图书馆旧照）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_double_city_walls-1.webp",
+          "captionZh": "巴比伦城墙砖砌遗存（美国国会图书馆旧照）",
+          "author": "Matson Collection",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraq._Babylon_%27the_great.%27_Various_views_of_the_crumbling_ruins._Brick_walls_and_towers_near_the_Ishtar_gate_LOC_matpc.16079.jpg"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_double_city_walls-2.webp",
+          "captionZh": "记录英古尔-恩利尔内城墙尺寸的泥板，大英博物馆藏",
+          "author": "SpeakingArch",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detailed_measurements_of_inner_city_wall_of_Imgur-Enlil,_605-562_BCE,_Sippar_or_Babylon_,Currently_at_the_British_Museum.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bab_cyrus_cylinder",
+      "nameZh": "古列圆柱与波斯归回诏互证",
+      "nameEn": "Cyrus Cylinder (ME 90920)",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Kuraš šar māt Anšan",
+        "transliteration": "Kuraš šar māt Anšan",
+        "meaningZh": "安善王古列（居鲁士二世，圆柱中亦自称「万国之王」šar kiššati）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "persian_cyrus_fall"
+      ],
+      "dimensions": {
+        "approxMeters": "泥制筒形印章碑长约 22.5 cm、最大径约 10 cm，刻 45 行阿卡德楔形文字",
+        "note": "1879 年出土于巴比伦马尔杜克圣庙区，现藏伦敦大英博物馆"
+      },
+      "scriptureRefs": [
+        "拉 1:1–4",
+        "代下 36:22–23",
+        "赛 45:1"
+      ],
+      "ancientTextRefs": [
+        "Cyrus Cylinder (BM ME 90920)"
+      ],
+      "archaeologySummary": "古列占领巴比伦后下令修复各地圣所、归还前朝掠夺的圣器并准许被强迁族群回归原籍。虽然圆柱本身未直接点名犹太人，但它所记归还圣器、准许被迁族群回乡的政策，与以斯拉记 1 章的诏书相符。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.5345,
+        "lon": 44.42
+      },
+      "sourceIds": [
+        "src_babylon_primary_texts",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/babylon/bab_cyrus_cylinder-1.webp",
+      "imageCaption": "大英博物馆藏古列圆柱",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_cyrus_cylinder-1.webp",
+          "captionZh": "大英博物馆藏古列圆柱",
+          "author": "Daderot",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder,_Babylon,_Iraq,_mid_500s_BC,_cuneiform_on_clay_-_British_Museum_-_DSC01316.jpg"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_cyrus_cylinder-2.webp",
+          "captionZh": "古列圆柱馆内展示",
+          "author": "Joyofmuseums",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder_-_British_Museum_-_Joy_of_Museums.jpg"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_cyrus_cylinder-3.webp",
+          "captionZh": "古列圆柱正面",
+          "author": "Prioryman",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder_front.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bab_euphrates_canals",
+      "nameZh": "幼发拉底河古道与巴比伦运河网",
+      "nameEn": "Euphrates & Babylonian Canal Network",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "עַל נַהֲרוֹת בָּבֶל",
+        "transliteration": "Al Naharot Bavel",
+        "meaningZh": "巴比伦的众河（幼发拉底干流及其分流运河网，诗 137:1）"
+      },
+      "category": "water",
+      "eraPhases": [
+        "shinar_early",
+        "neo_babylonian_empire",
+        "persian_cyrus_fall"
+      ],
+      "dimensions": {
+        "approxMeters": "幼发拉底主河道宽约 120–180 m 穿城西侧，配护城河与多条数十米宽灌溉航运运河",
+        "note": "河岸遍生幼发拉底杨/柳（Populus euphratica），即诗 137:2「柳树」"
+      },
+      "scriptureRefs": [
+        "诗 137:1–4",
+        "耶 51:13",
+        "耶 51:36"
+      ],
+      "ancientTextRefs": [
+        "希罗多德《历史》1.180, 191",
+        "巴比伦城防平面考古"
+      ],
+      "archaeologySummary": "希伯来文用复数「巴比伦的众河（naharot）」，反映出被掳犹大人沿幼发拉底河及其人工运河屯居的实况；据希罗多德记载，古列是引流降低河道水位后入城的（参耶 51:36）。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.535,
+        "lon": 44.4165
+      },
+      "sourceIds": [
+        "src_babylon_openbible_geo",
+        "src_babylon_primary_texts",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/babylon_river_willows.webp",
+      "imageCaption": "幼发拉底河古道与巴比伦运河岸畔示意",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「巴比伦河畔垂柳」和经文出处（诗137:1-2）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_euphrates_canals-1.webp",
+          "captionZh": "巴比伦遗址卫星影像（ASTER）",
+          "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babylon,_Iraq_(ASTER).jpg"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_euphrates_canals-2.webp",
+          "captionZh": "希拉附近幼发拉底河旧照",
+          "author": "Matson Collection",
+          "license": "公有领域",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraq._River_scenes_on_the_Euphrates_taken_at_Hilla._%27By_the_rivers_of_Babylon.%27_An_opalescent_river_scene_LOC_matpc.16128.tif"
+        }
+      ]
+    },
+    {
+      "id": "bab_chebar_canal",
+      "nameZh": "以西结书迦巴鲁河（大运河 Naru Kabari）",
+      "nameEn": "Chebar Canal (Naru Kabari)",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Nāru Kabari",
+        "transliteration": "Naru Kabari / Nahar Kevar",
+        "meaningZh": "大运河——以西结在被掳群体中见神异象之处"
+      },
+      "category": "water",
+      "eraPhases": [
+        "neo_babylonian_empire"
+      ],
+      "dimensions": {
+        "approxMeters": "位于巴比伦东南约 95 km 的尼普尔（Nippur）周边主干运河系统",
+        "note": "阿卡德文经济档案泥板（Murashu 等）证实犹太被掳侨民聚居此运河两岸"
+      },
+      "scriptureRefs": [
+        "结 1:1–3",
+        "结 3:15",
+        "结 10:15"
+      ],
+      "ancientTextRefs": [
+        "尼普尔阿卡德文商业档案泥板（Naru Kabari）"
+      ],
+      "archaeologySummary": "巴比伦帝国将部分被掳犹大祭司与匠人安置在皇室运河灌区垦荒定居；泥板记录的尼普尔「Naru Kabari（大运河）」在名称和犹大侨民姓名的分布上都与以西结书「迦巴鲁河」相合，但因多条支渠并存，确切河段仍列「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 32.126,
+        "lon": 45.231
+      },
+      "sourceIds": [
+        "src_babylon_openbible_geo",
+        "src_babylon_primary_texts",
+        "src_babylon_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/babylon/bab_chebar_canal-1.webp",
+      "imageCaption": "“犹大城”泥板：被掳犹大人在巴比伦乡间生活的契约文书",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/babylon/bab_chebar_canal-1.webp",
+          "captionZh": "“犹大城”泥板：被掳犹大人在巴比伦乡间生活的契约文书",
+          "author": "עמית אבידן",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Yahudu_Tablets3_(cropped).jpg"
+        },
+        {
+          "url": "/museum-refs/babylon/bab_chebar_canal-2.webp",
+          "captionZh": "1893 年的尼普尔发掘现场，迦巴鲁河就流经这一带",
+          "author": "John Henry Haynes",
+          "license": "公有领域",
+          "licenseUrl": "https://en.wikipedia.org/wiki/Public_domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Henry_Haynes._The_Nippur_temple_excavation._1893.jpg"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/babylon/bab_chebar_canal-1.webp": [
+      720,
+      713
+    ],
+    "/museum-refs/babylon/bab_chebar_canal-2.webp": [
+      720,
+      580
+    ],
+    "/museum-refs/babylon/bab_cyrus_cylinder-1.webp": [
+      720,
+      366
+    ],
+    "/museum-refs/babylon/bab_cyrus_cylinder-2.webp": [
+      720,
+      348
+    ],
+    "/museum-refs/babylon/bab_cyrus_cylinder-3.webp": [
+      720,
+      434
+    ],
+    "/museum-refs/babylon/bab_double_city_walls-1.webp": [
+      720,
+      533
+    ],
+    "/museum-refs/babylon/bab_double_city_walls-2.webp": [
+      720,
+      960
+    ],
+    "/museum-refs/babylon/bab_etemenanki_ziggurat-1.webp": [
+      720,
+      492
+    ],
+    "/museum-refs/babylon/bab_etemenanki_ziggurat-2.webp": [
+      600,
+      400
+    ],
+    "/museum-refs/babylon/bab_etemenanki_ziggurat-3.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/babylon/bab_euphrates_canals-1.webp": [
+      490,
+      544
+    ],
+    "/museum-refs/babylon/bab_euphrates_canals-2.webp": [
+      720,
+      530
+    ],
+    "/museum-refs/babylon/bab_ishtar_gate-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/babylon/bab_ishtar_gate-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/babylon/bab_jehoiachin_rations-1.webp": [
+      720,
+      530
+    ],
+    "/museum-refs/babylon/bab_jehoiachin_rations-2.webp": [
+      720,
+      644
+    ],
+    "/museum-refs/babylon/bab_southern_palace_throne-1.webp": [
+      720,
+      478
+    ],
+    "/museum-refs/babylon/bab_tower_of_babel_link-1.webp": [
+      720,
+      492
+    ],
+    "/sprites/buildings/babylon_river_willows.webp": [
+      628,
+      768
+    ],
+    "/sprites/genesis/babel_tower.webp": [
+      512,
+      512
+    ],
+    "/sprites/world/babylon_ishtar_gate.webp": [
+      512,
+      512
+    ]
+  }
+}

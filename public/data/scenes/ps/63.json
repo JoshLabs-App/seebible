@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 63,
+  "status": "reviewed",
+  "description": "大卫在犹大旷野干旱疲乏无水之地切切渴想寻求神，回想昔日在圣所瞻仰神的能力与荣耀，夜间在床上夜更思想神并欢呼颂赞，宣告寻索他命的人必被刀剑所杀被野狗所吃。",
+  "place": {
+    "id": "ke_engedi",
+    "zh": "犹大旷野（隐基底一带）",
+    "ref": "诗 63:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 63:5",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 63:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "犹大旷野干旱之地切慕神",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

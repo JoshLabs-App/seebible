@@ -1,0 +1,94 @@
+{
+ "book": "ezek",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "第九年十月初十日，神命以西结写下今日正是巴比伦王围困耶路撒冷之日，并设煮锅比喻；同日神预告将取去他眼中所喜爱的妻子却不可举哀哭泣，晚上他妻果然死了，次晨他照命静默不哀，向询问的百姓宣告圣所必被亵渎。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "提勒亚毕住处",
+  "ref": "结 24:1"
+ },
+ "time": {
+  "zh": "第九年十月初十晚至次晨",
+  "ref": "结 24:18",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "以西结在巴比伦的住处",
+   "ref": "结 24:18",
+   "verses": "1-27",
+   "registered": true
+  },
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "记下围城之日，丧妻静默不举哀向民作预兆",
+   "ref": "结 24:1",
+   "verses": "1-27",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.4
+   ],
+   "action": "记下巴比伦王围困耶路撒冷之日的书卷",
+   "ref": "结 24:2",
+   "verses": "1-14",
+   "registered": true
+  },
+  {
+   "id": "people_a",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.4
+   ],
+   "action": "前来询问「你这样行与我们有何关系」的百姓",
+   "ref": "结 24:19",
+   "verses": "15-27",
+   "registered": true,
+   "label": "百姓"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "九年十月十记围城设锈锅比喻",
+   "focus": [
+    "house",
+    "ezekiel",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-27",
+   "title": "以西结丧妻不举哀作圣殿预兆",
+   "focus": [
+    "house",
+    "ezekiel",
+    "people_a"
+   ]
+  }
+ ]
+}

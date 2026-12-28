@@ -1,0 +1,204 @@
+{
+ "book": "gen",
+ "chapter": 38,
+ "status": "reviewed",
+ "description": "那时犹大离开他弟兄下去，到亚杜兰人希拉那里，娶了迦南人书亚的女儿，生了珥、俄南和示拉；犹大为长子珥娶了他玛，珥和俄南相继死了，犹大叫儿妇他玛回父家守寡，等示拉长大。犹大的妻死后，他和朋友希拉上亭拿去剪羊毛；他玛见示拉已经长大，还没有娶她为妻，就用帕子蒙着脸，坐在伊拿印城门口，犹大以为她是妓女，留下印、带子和杖作当头。犹大托朋友送山羊羔去取回当头，找不着她。约过了三个月，犹大听说他玛有了身孕，要把她拉出来烧了；她拿出印、带子和杖，犹大承认说：她比我更有义。她生了双生子，名叫法勒斯和谢拉。",
+ "place": {
+  "id": "gen_hebron",
+  "zh": "亚杜兰 · 亭拿路上伊拿印",
+  "ref": "创 38:14"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 38:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-30",
+   "id": "judah",
+   "asset": "person.judah.prime",
+   "at": [
+    -1.2,
+    0.7
+   ],
+   "action": "离开弟兄下去，娶妻生子；上亭拿剪羊毛，在伊拿印遇见他玛；后承认她比自己更有义",
+   "ref": "创 38:1",
+   "label": "犹大",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      -3.0,
+      0.8
+     ]
+    },
+    {
+     "from": 24,
+     "at": [
+      -1.2,
+      0.7
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-2",
+   "id": "hirah",
+   "asset": "person.visitor.placeholder",
+   "at": [
+    0.6,
+    0.9
+   ],
+   "action": "犹大下去投奔的亚杜兰人",
+   "ref": "创 38:1",
+   "label": "希拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-11",
+   "id": "tamar",
+   "asset": "person.tamar.young",
+   "at": [
+    1.0,
+    0.9
+   ],
+   "action": "犹大为长子娶的儿妇，被打发回父家守寡",
+   "ref": "创 38:6",
+   "label": "他玛",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-23",
+   "id": "hirah_timnah",
+   "asset": "person.visitor.placeholder",
+   "at": [
+    -3.0,
+    0.9
+   ],
+   "action": "与犹大上亭拿的朋友亚杜兰人，奉命送山羊羔去取当头",
+   "ref": "创 38:12",
+   "label": "希拉",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1.4,
+      0.9
+     ]
+    }
+   ],
+   "enterFrom": "hirah",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-13",
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "at": [
+    -3.2,
+    -0.4
+   ],
+   "action": "犹大上亭拿要剪毛的羊",
+   "ref": "创 38:12",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "14-19",
+   "id": "tamar_gate",
+   "asset": "person.tamar.young",
+   "at": [
+    1.6,
+    0.8
+   ],
+   "action": "脱去寡妇的衣服，用帕子蒙着脸，坐在伊拿印城门口",
+   "ref": "创 38:14",
+   "label": "他玛",
+   "enterFrom": "tamar",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "14-22",
+   "id": "gate",
+   "asset": "building.gate_city",
+   "at": [
+    2.5,
+    -0.9
+   ],
+   "action": "亭拿路上的伊拿印城门口",
+   "ref": "创 38:14",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-21",
+   "id": "kid",
+   "asset": "fauna.goat",
+   "at": [
+    2.6,
+    0.6
+   ],
+   "action": "犹大托朋友送去的山羊羔",
+   "ref": "创 38:20",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "24-30",
+   "id": "tamar_later",
+   "asset": "person.tamar.young",
+   "at": [
+    1.0,
+    0.9
+   ],
+   "action": "拿出印、带子和杖，犹大说她比自己更有义",
+   "ref": "创 38:25",
+   "label": "他玛",
+   "enterFrom": "tamar_gate",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "犹大的家",
+   "focus": [
+    "judah",
+    "hirah",
+    "tamar"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-23",
+   "title": "伊拿印城门口",
+   "focus": [
+    "judah",
+    "tamar_gate",
+    "gate",
+    "hirah_timnah"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "24-30",
+   "title": "她比我更有义",
+   "focus": [
+    "judah",
+    "tamar_later"
+   ]
+  }
+ ]
+}

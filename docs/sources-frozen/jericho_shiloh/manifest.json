@@ -1,0 +1,42 @@
+{
+  "cityId": "jericho_shiloh",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_jericho_shiloh_openbible_geo",
+      "title": "OpenBible.info 耶利哥、吉甲、示罗与示剑地理基准",
+      "authority": "OpenBible.info + Tell es-Sultan & Tel Shiloh Surveys",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "openbible-geo.json",
+      "sha256": "e23708e275a1b27ded324ab9593167515f43d57dfaea5f39f4a3c093616b15db"
+    },
+    {
+      "id": "src_jericho_shiloh_primary_texts",
+      "title": "进入迦南与士师时期一手原典（约书亚记 2–24 / 撒上 1–4）",
+      "authority": "圣经和合本 + Tell es-Sultan Excavations",
+      "referenceUrls": [
+        "https://www.sefaria.org/Joshua",
+        "https://www.sefaria.org/I_Samuel",
+        "https://www.lasapienza.it/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "primary-texts.md",
+      "sha256": "46c19c0a422a1f2e9e98acba456adc00598dbd24789f4a0bbe9320df527521aa"
+    },
+    {
+      "id": "src_jericho_shiloh_arch_benchmarks",
+      "title": "耶利哥泥砖土垣争议分级、示罗与以巴路山考古基准",
+      "authority": "Kenyon / Nigro / Finkelstein / Zertal / Wright",
+      "referenceUrls": [
+        "https://www.biblicalarchaeology.org/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "85c7f62a46ecf1620d8c79957e5ec5d892443370084c81d39497ae7c70ce512b"
+    }
+  ]
+}

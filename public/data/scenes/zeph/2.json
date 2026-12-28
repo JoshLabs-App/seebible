@@ -1,0 +1,42 @@
+{
+ "book": "zeph",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "西番雅呼召世上遵守主典章的谦卑人寻求耶和华，并宣告列邦非利士、摩押、亚扪、古实与亚述尼尼微必受审判。（非叙事神谕，安静背景。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "番 2:1"
+ },
+ "time": {
+  "zh": "约西亚王年间",
+  "ref": "番 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zephaniah",
+   "asset": "person.zephaniah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知西番雅在耶路撒冷传讲神谕",
+   "ref": "番 2:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "西番雅"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "劝谦卑人寻神审判列邦",
+   "focus": [
+    "zephaniah"
+   ]
+  }
+ ]
+}

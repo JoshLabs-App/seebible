@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 26,
+  "status": "reviewed",
+  "description": "大卫求神为他伸冤、察看熬炼肺腑心肠，表明自己行事纯全、不与虚谎人和恶人同坐；要洗手表明无辜才环绕神的祭坛发称谢声音，因喜爱神所住的殿宇和显荣耀的居所，立定脚站在平坦地方在众会中称颂耶和华。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 26:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 26:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 26:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "手洁心清绕祭坛称谢",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

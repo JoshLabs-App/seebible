@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 9,
+  "status": "reviewed",
+  "description": "大卫一心称谢耶和华奇妙的作为，颂赞居锡安的神坐宝座按公义审判世界、拆毁外邦仇敌城邑，作受欺压者的高台；恶人反陷在自己所掘的坑与暗设的网罗中，困苦人终不至被忘，大卫必在锡安城的门因神救恩欢乐。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 9:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 9:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 9:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "一心称谢居锡安的公义主",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

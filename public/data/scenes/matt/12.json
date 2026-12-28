@@ -1,0 +1,225 @@
+{
+ "book": "matt",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "安息日门徒从麦地经过掐麦穗吃，法利赛人责问，耶稣引大卫吃陈设饼与祭司在殿里的事说明人子是安息日的主。随后进会堂医好枯干一只手的人，法利赛人商议除灭他。耶稣离开并治好许多有病人，又治好被鬼附又瞎又哑的人；法利赛人诬他靠鬼王赶鬼，主驳斥并警诫亵渎圣灵总不得赦免。文士和法利赛人求看神迹，主指明除了约拿的神迹再无别的。说话间他母亲和弟兄站在外边，主伸手指着门徒说凡遵行天父旨意的人就是他的亲属。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "加利利麦地与会堂",
+  "ref": "太 12:1"
+ },
+ "time": {
+  "zh": "安息日",
+  "ref": "太 12:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.5
+   ],
+   "action": "论安息日、医枯干手与瞎哑人、驳法利赛人并指门徒为亲属",
+   "ref": "太 12:8",
+   "verses": "1-50",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "wheat_field",
+   "asset": "flora.wheat_field",
+   "anchor": "back-left",
+   "at": [
+    -1.8,
+    -1.6
+   ],
+   "action": "安息日耶稣与门徒经过的麦地",
+   "ref": "太 12:1",
+   "verses": "1-8",
+   "registered": true
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    -0.2
+   ],
+   "count": 1,
+   "action": "在麦地饿了掐麦穗吃，并围绕耶稣听教训",
+   "ref": "太 12:1",
+   "verses": "1-50",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "pharisees_scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.2,
+    -0.3
+   ],
+   "count": 1,
+   "action": "控告安息日作事、诬靠鬼王赶鬼并求看神迹",
+   "ref": "太 12:2",
+   "verses": "2-45",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "synagogue",
+   "asset": "building.synagogue",
+   "anchor": "back-left",
+   "at": [
+    -2.0,
+    -1.7
+   ],
+   "action": "安息日耶稣进入并医人的会堂",
+   "ref": "太 12:9",
+   "verses": "9-14",
+   "registered": true
+  },
+  {
+   "id": "withered_man",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.5,
+    0.3
+   ],
+   "action": "枯干了一只手，伸出手来就复了原",
+   "ref": "太 12:10",
+   "verses": "10-13",
+   "registered": true,
+   "label": "枯干手人"
+  },
+  {
+   "id": "blind_mute",
+   "asset": "person.prophet.placeholder",
+   "anchor": "front-left",
+   "at": [
+    -0.4,
+    0.3
+   ],
+   "action": "被鬼附又瞎又哑，得医治能说话看见",
+   "ref": "太 12:22",
+   "verses": "22-23",
+   "registered": true,
+   "label": "瞎哑病人"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.7,
+    0.4
+   ],
+   "action": "跟随求医并惊奇听耶稣说话",
+   "ref": "太 12:15",
+   "verses": "15-50",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "mother",
+   "asset": "person.mary.adult",
+   "anchor": "front-right",
+   "at": [
+    0.6,
+    1.0
+   ],
+   "action": "耶稣母亲站在外边要与他说话",
+   "ref": "太 12:46",
+   "verses": "46-50",
+   "registered": true,
+   "label": "马利亚"
+  },
+  {
+   "id": "brothers",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    1.1
+   ],
+   "action": "耶稣的弟兄同母亲站在外边要与他说话",
+   "ref": "太 12:46",
+   "verses": "46-50",
+   "registered": true,
+   "label": "主弟兄"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "安息日麦地掐麦穗之辩",
+   "focus": [
+    "jesus",
+    "wheat_field",
+    "disciples",
+    "pharisees_scribes"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-14",
+   "title": "会堂里医好枯干一只手",
+   "focus": [
+    "jesus",
+    "synagogue",
+    "withered_man",
+    "pharisees_scribes"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-21",
+   "title": "退避医治众人应验预言",
+   "focus": [
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "22-37",
+   "title": "治瞎哑人并论亵渎圣灵",
+   "focus": [
+    "jesus",
+    "blind_mute",
+    "pharisees_scribes",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "38-45",
+   "title": "回应求神迹论约拿的神迹",
+   "focus": [
+    "jesus",
+    "pharisees_scribes",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "46-50",
+   "title": "母亲弟兄在外与真亲属之教",
+   "focus": [
+    "jesus",
+    "disciples",
+    "mother",
+    "brothers",
+    "crowd"
+   ]
+  }
+ ]
+}

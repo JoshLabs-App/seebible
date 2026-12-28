@@ -1,0 +1,315 @@
+{
+ "book": "ruth",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "路得辞别拿俄米往田间拾取麦穗，恰巧到了以利米勒亲族大财主波阿斯那块田里。波阿斯正从伯利恒来，听闻监管收割的仆人回禀路得孝敬婆婆，赞她投靠在耶和华以色列神的翅膀下，邀她同坐吃饼蘸醋、吃烘穗子，又吩咐仆人从捆里抽出大麦任她拾取。路得拾穗至晚上打了约一伊法大麦带回给拿俄米，拿俄米认出波阿斯乃至近亲属。",
+ "place": {
+  "id": "gp_bethlehem",
+  "zh": "伯利恒波阿斯麦田 · 城内",
+  "ref": "得 2:4, 18"
+ },
+ "time": {
+  "zh": "早晨至晚上",
+  "ref": "得 2:7",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "house_naomi_start",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.4
+   ],
+   "action": "拿俄米与路得同住之处",
+   "ref": "得 2:2",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "naomi_home",
+   "asset": "person.naomi.elder",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.5
+   ],
+   "action": "应允路得往田间拾取麦穗",
+   "ref": "得 2:2",
+   "verses": "1-2",
+   "registered": true,
+   "label": "拿俄米"
+  },
+  {
+   "id": "ruth_home",
+   "asset": "person.ruth_prime_bethlehem_mother",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.4
+   ],
+   "action": "向婆婆辞行往田间拾穗",
+   "ref": "得 2:2",
+   "verses": "1-2",
+   "registered": true,
+   "label": "路得"
+  },
+  {
+   "id": "barley_field",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -1.5
+   ],
+   "action": "波阿斯的大麦田",
+   "ref": "得 2:3",
+   "verses": "3-17",
+   "registered": true
+  },
+  {
+   "id": "field_booth",
+   "asset": "building.booth.field",
+   "anchor": "center",
+   "at": [
+    -2,
+    -1.4
+   ],
+   "action": "路得早晨拾穗曾坐一会儿的田间屋子",
+   "ref": "得 2:7",
+   "verses": "7-17",
+   "registered": true
+  },
+  {
+   "id": "water_jar",
+   "asset": "prop.stone_jar",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    -0.9
+   ],
+   "action": "仆人打来供渴时饮用的水器皿",
+   "ref": "得 2:9",
+   "verses": "9-17",
+   "registered": true
+  },
+  {
+   "id": "bread_vinegar",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.4
+   ],
+   "action": "吃饭时蘸醋的饼与烘了的穗子",
+   "ref": "得 2:14",
+   "verses": "14-17",
+   "registered": true
+  },
+  {
+   "id": "reapers",
+   "asset": "person.group_bethlehem_shepherds",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.8
+   ],
+   "action": "收割打捆、递烘穗子并从捆里抽留麦穗",
+   "ref": "得 2:3",
+   "verses": "3-17",
+   "registered": true,
+   "label": "收割仆人"
+  },
+  {
+   "id": "foreman",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "监管收割，向波阿斯回禀路得从早拾穗至今",
+   "ref": "得 2:5",
+   "verses": "5-7",
+   "registered": true,
+   "label": "监工"
+  },
+  {
+   "id": "ruth_field",
+   "asset": "person.ruth_prime_bethlehem_mother",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.3
+   ],
+   "action": "在收割人身后拾穗、俯伏叩拜、同坐吃饼至晚打得一伊法大麦",
+   "ref": "得 2:3",
+   "verses": "3-17",
+   "registered": true,
+   "label": "路得",
+   "enterFrom": "ruth_home",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      0.2,
+      0.1
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      0.6,
+      -0.1
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      1.4,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boaz",
+   "asset": "person.boaz.prime",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.2
+   ],
+   "action": "正从伯利恒来问安，恩待路得赐饼水并嘱仆人抽麦留穗",
+   "ref": "得 2:4",
+   "verses": "4-17",
+   "registered": true,
+   "label": "波阿斯",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -1.2,
+      0.1
+     ]
+    },
+    {
+     "from": 8,
+     "at": [
+      -0.6,
+      0
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      0,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "house_naomi",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.4
+   ],
+   "action": "伯利恒城内拿俄米与路得同住之家",
+   "ref": "得 2:18",
+   "verses": "18-23",
+   "registered": true
+  },
+  {
+   "id": "barley_brought",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "所拾取打了约有一伊法的大麦",
+   "ref": "得 2:18",
+   "verses": "18-22",
+   "registered": true
+  },
+  {
+   "id": "ruth",
+   "asset": "person.ruth_prime_bethlehem_mother",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.5
+   ],
+   "action": "带大麦和剩食进城给婆婆，述说在波阿斯田间作工",
+   "ref": "得 2:18",
+   "verses": "18-23",
+   "registered": true,
+   "label": "路得",
+   "enterFrom": "ruth_field"
+  },
+  {
+   "id": "naomi",
+   "asset": "person.naomi.elder",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    -0.5
+   ],
+   "action": "认出波阿斯乃本族至近亲属，嘱路得紧随其使女拾穗",
+   "ref": "得 2:20",
+   "verses": "18-23",
+   "registered": true,
+   "label": "拿俄米",
+   "enterFrom": "naomi_home"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "路得辞别拿俄米往田间拾穗",
+   "focus": [
+    "naomi_home",
+    "ruth_home",
+    "house_naomi_start"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-17",
+   "title": "波阿斯田间拾穗 · 赐饼蘸醋与抽留麦穗",
+   "focus": [
+    "ruth_field",
+    "boaz",
+    "foreman",
+    "reapers",
+    "barley_field",
+    "field_booth",
+    "water_jar",
+    "bread_vinegar"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-23",
+   "title": "携麦返家 · 拿俄米认出至近亲属",
+   "focus": [
+    "ruth",
+    "naomi",
+    "barley_brought",
+    "house_naomi"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写：全元素补齐 verses/at/label/registered，使用 catalog-ref 有效资产，无非 group 人物复数克隆或同场重像。",
+   "按得 2:3-4, 14, 18 走位：路得从家赴田、叩拜、同坐吃饼并进城返家（enterFrom/walk），波阿斯从伯利恒来田间问安并到饭席旁。"
+  ]
+ }
+}

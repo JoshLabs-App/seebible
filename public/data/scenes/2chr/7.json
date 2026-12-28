@@ -1,0 +1,244 @@
+{
+ "book": "2chr",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "所罗门祈祷已毕，有火从天上降下，烧尽燔祭和别的祭，耶和华的荣光充满了殿，祭司不能进殿，以色列众人在铺石地上俯伏叩拜称谢。王和众民献祭，所罗门用牛二万二千、羊十二万行奉献之礼，祭司吹号，利未人拿着大卫造的乐器；因铜坛容不下，把殿前院子当中分别为圣献祭；守节七日，又守严肃会，七月二十三日王遣散众民。夜间耶和华向所罗门显现，应许听祷告，又警戒若离弃耶和华，殿必被舍弃。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "代下 7:1"
+ },
+ "time": {
+  "zh": "献殿之时，夜间耶和华显现",
+  "ref": "代下 7:12",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -1.3
+   ],
+   "action": "耶和华的荣光充满的殿",
+   "ref": "代下 7:1",
+   "verses": "1-22",
+   "registered": true
+  },
+  {
+   "id": "altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.2
+   ],
+   "action": "燔祭的坛，火从天上降下烧尽燔祭",
+   "ref": "代下 7:1",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "fire_from_heaven",
+   "asset": "prop.carmel_fire_from_heaven",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.9
+   ],
+   "action": "从天上降下烧尽燔祭和别的祭的火",
+   "ref": "代下 7:1",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "glory_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    -0.7
+   ],
+   "action": "耶和华的荣光充满了殿",
+   "ref": "代下 7:2",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "solomon",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.3
+   ],
+   "action": "祈祷已毕，与众民献祭行奉献之礼",
+   "ref": "代下 7:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "people_prostrate",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.7
+   ],
+   "action": "以色列众人在铺石地上俯伏叩拜，称谢耶和华",
+   "ref": "代下 7:3",
+   "verses": "3-10",
+   "registered": true,
+   "label": "以色列人"
+  },
+  {
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.5
+   ],
+   "action": "所罗门献祭的牛二万二千（以小群代表）",
+   "ref": "代下 7:5",
+   "verses": "5-5",
+   "registered": true,
+   "count": 5
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    3.0,
+    1.0
+   ],
+   "action": "所罗门献祭的羊十二万（以小群代表）",
+   "ref": "代下 7:5",
+   "verses": "5-5",
+   "registered": true,
+   "count": 6
+  },
+  {
+   "id": "priests",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.8
+   ],
+   "action": "祭司侍立各供其职，在众人面前吹号",
+   "ref": "代下 7:6",
+   "verses": "6-10",
+   "registered": true,
+   "label": "祭司",
+   "count": 3
+  },
+  {
+   "id": "trumpets",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "祭司所吹的号",
+   "ref": "代下 7:6",
+   "verses": "6-10",
+   "registered": true
+  },
+  {
+   "id": "levite_harp",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.9
+   ],
+   "action": "利未人拿着大卫造的乐器颂赞耶和华",
+   "ref": "代下 7:6",
+   "verses": "6-10",
+   "registered": true
+  },
+  {
+   "id": "levites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "拿着耶和华的乐器的利未人",
+   "ref": "代下 7:6",
+   "verses": "6-10",
+   "registered": true,
+   "label": "利未人",
+   "count": 3
+  },
+  {
+   "id": "solomon_night",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.1,
+    0.4
+   ],
+   "action": "夜间耶和华向他显现，听他的话",
+   "ref": "代下 7:11",
+   "verses": "11-22",
+   "registered": true,
+   "label": "所罗门",
+   "enterFrom": "solomon"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "火从天降荣光充满殿",
+   "focus": [
+    "temple",
+    "altar",
+    "fire_from_heaven",
+    "glory_cloud",
+    "solomon",
+    "people_prostrate"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-10",
+   "title": "献祭奉献守节七日",
+   "focus": [
+    "temple",
+    "altar",
+    "solomon",
+    "people_prostrate",
+    "cattle",
+    "sheep",
+    "priests",
+    "trumpets",
+    "levite_harp",
+    "levites"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "11-22",
+   "title": "夜间耶和华向所罗门显现",
+   "focus": [
+    "temple",
+    "solomon_night"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

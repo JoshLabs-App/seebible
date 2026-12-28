@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 124,
+  "status": "reviewed",
+  "description": "大卫上行之诗邀以色列人同声宣告：若不是耶和华在人起来发怒攻击时帮助，他们早被活活吞灭、被狂傲河水淹没；今称颂神使他们如同雀鸟脱离破裂的捕鸟网罗，得帮助全在乎倚靠造天地之耶和华的名。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷朝圣路",
+    "ref": "诗 124:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 124:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 124:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "若非耶和华帮助早已灭没",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

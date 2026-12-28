@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 38,
+ "status": "reviewed",
+ "description": "向罗施米设土巴的王歌革发预言，指其末后联合波斯古实弗人等大军图谋攻击安然无城墙居住的以色列，必遭神大震动、刀剑互相击杀、暴雨冰雹硫磺火而显圣于列国。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 38:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 38:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 38:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 38:1",
+   "verses": "1-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-23",
+   "title": "向玛各王歌革言末后必遭震怒",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

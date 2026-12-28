@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 34,
+ "status": "reviewed",
+ "description": "呼召万民侧耳听主向列国全军发烈怒，天象如书卷卷起；主的刀在以东波斯拉献祭杀戮，河变石油土变硫磺，野兽鹈鹕箭猪世世代代住其间。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（论列国与以东）",
+  "ref": "赛 34:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 34:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 34:1",
+   "verses": "1-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "向万国发怒并在以东波斯拉审判",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+  "book": "gen",
+  "chapter": 27,
+  "status": "reviewed",
+  "description": "以撒年老，眼睛昏花，不能看见，就叫大儿子以扫来，打发他拿弓箭往田野打猎，照自己所爱的作成美味，好在未死之先给他祝福。利百加听见了，就叫雅各从羊群里拿两只肥山羊羔来，照他父亲所爱的作成美味，又把以扫上好的衣服给雅各穿上，用山羊羔皮包在他手上和颈项的光滑处，把美味和饼交在他手里。雅各到父亲那里，以撒摸了他，吃了喝了，就给他祝福。雅各刚出来，以扫就打猎回来，也作了美味拿来；以撒大大地战兢，以扫放声痛哭，求父亲也为他祝福。以扫因父亲给雅各祝的福就怨恨他，心里说要在为父亲居丧的日子近了，杀死雅各。有人把这话告诉利百加，她就叫雅各来，叫他逃往哈兰她哥哥拉班那里去，又对以撒说，因这些赫人的女子，她连性命都厌烦了。",
+  "place": {
+    "id": "gen_beersheba",
+    "zh": "别是巴",
+    "ref": "创 27:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 27:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-5",
+      "id": "isaac",
+      "asset": "person.isaac.elder",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "年老眼睛昏花，叫以扫去打猎作美味",
+      "ref": "创 27:1",
+      "label": "以撒",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-5",
+      "id": "esau",
+      "asset": "person.esau.adult",
+      "at": [
+        1.4,
+        0.6
+      ],
+      "action": "拿弓箭往田野去打猎",
+      "ref": "创 27:3",
+      "label": "以扫",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "3-5",
+      "id": "bow",
+      "asset": "prop.bow_arrows",
+      "at": [
+        2.4,
+        1.0
+      ],
+      "action": "以撒吩咐以扫拿的器械，箭囊和弓",
+      "ref": "创 27:3",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5-17",
+      "id": "rebekah",
+      "asset": "person.rebekah.prime",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "action": "听见以撒的话，教雅各取羊羔、穿衣、包皮，交美味",
+      "ref": "创 27:5",
+      "label": "利百加",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-29",
+      "id": "jacob",
+      "asset": "person.jacob.young",
+      "at": [
+        0.8,
+        0.7
+      ],
+      "action": "照母亲的话冒充以扫，去见父亲得祝福",
+      "ref": "创 27:6",
+      "label": "雅各",
+      "walk": [
+        {
+          "from": 18,
+          "at": [
+            0.2,
+            0.8
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "9-14",
+      "id": "goats",
+      "asset": "fauna.goat",
+      "at": [
+        3.0,
+        0.5
+      ],
+      "action": "从羊群里拿来的两只肥山羊羔",
+      "ref": "创 27:9",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "17-29",
+      "id": "food",
+      "asset": "prop.bread_wine",
+      "at": [
+        -1.8,
+        1.1
+      ],
+      "action": "作成的美味、饼和酒",
+      "ref": "创 27:17",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "18-40",
+      "id": "isaac_b",
+      "asset": "person.isaac.elder",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "摸着雅各，吃了喝了，就给他祝福；后来大大战兢",
+      "ref": "创 27:18",
+      "label": "以撒",
+      "enterFrom": "isaac",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "30-40",
+      "id": "esau_b",
+      "asset": "person.esau.adult",
+      "at": [
+        1.6,
+        0.6
+      ],
+      "action": "打猎回来作了美味拿给父亲，听见福已被雅各得去，放声痛哭",
+      "ref": "创 27:30",
+      "label": "以扫",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "42-46",
+      "id": "rebekah_b",
+      "asset": "person.rebekah.prime",
+      "at": [
+        -1.6,
+        0.6
+      ],
+      "action": "听见以扫的话，叫雅各逃往哈兰",
+      "ref": "创 27:42",
+      "label": "利百加",
+      "enterFrom": "rebekah",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "42-46",
+      "id": "jacob_b",
+      "asset": "person.jacob.young",
+      "at": [
+        0.4,
+        0.7
+      ],
+      "action": "被母亲叫来，听命逃往哈兰拉班那里",
+      "ref": "创 27:42",
+      "label": "雅各",
+      "enterFrom": "jacob",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "46",
+      "id": "isaac_c",
+      "asset": "person.isaac.elder",
+      "at": [
+        -3.0,
+        0.4
+      ],
+      "action": "利百加对以撒说厌烦赫人的女子",
+      "ref": "创 27:46",
+      "label": "以撒",
+      "enterFrom": "isaac_b",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "以撒吩咐以扫打猎",
+      "focus": [
+        "isaac",
+        "esau",
+        "bow"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-17",
+      "title": "利百加设谋，雅各穿衣包皮",
+      "focus": [
+        "rebekah",
+        "jacob",
+        "goats"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "18-29",
+      "title": "雅各得了祝福",
+      "focus": [
+        "isaac_b",
+        "jacob",
+        "food"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "30-40",
+      "title": "以扫痛哭",
+      "focus": [
+        "isaac_b",
+        "esau_b"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "41-46",
+      "title": "利百加打发雅各",
+      "focus": [
+        "rebekah_b",
+        "jacob_b",
+        "isaac_c"
+      ]
+    }
+  ]
+}

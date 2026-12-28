@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 114,
+  "status": "reviewed",
+  "description": "诗人追颂以色列离开埃及、犹大为主圣所之时，沧海看见就奔逃、约旦河倒流，大山踊跃如公羊、小山跳舞如羊羔，大地因见雅各神的面而震动，他叫磐石变为水池、坚石变为泉源。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 114:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 114:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 114:1",
+      "verses": "1-8",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "出埃及过红海与约旦河的震动歌",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

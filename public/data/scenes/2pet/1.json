@@ -1,0 +1,65 @@
+{
+  "book": "2pet",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "西门彼得问候同得宝贵信心之人，述神能赐下宝贵应许叫人脱离败坏与神性情有分，勉在信心上逐层加上德行、知识、节制至爱众人。彼得因知脱离帐棚将近而常提醒激发，见证在圣山亲耳听天上荣光发声称耶稣为爱子，重申圣经预言乃人被圣灵感动说出神的话。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马（拟）",
+    "ref": "彼后 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "彼后 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "彼后 1:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "彼得安静书写书信劝勉众圣徒",
+      "ref": "彼后 1:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "彼得"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "有了信心又要加上七样美德",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-21",
+      "title": "趁在世提醒并证圣山见威荣",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    }
+  ]
+}

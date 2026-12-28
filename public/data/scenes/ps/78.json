@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 78,
+  "status": "reviewed",
+  "description": "亚萨作训诲诗向后代述说神在埃及降苍蝇、青蛙、蝗虫、冰雹毁坏葡萄树与桑树，又在旷野分红海、磐石出水、降吗哪与飞鸟，及至百姓悖逆神离弃示罗帐幕任约柜被掳，后转而拣选锡安山并从羊圈召大卫牧养以色列。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 78:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 78:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 78:1",
+      "verses": "1-72",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-72",
+      "title": "述说神在旷野至拣选大卫之史",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

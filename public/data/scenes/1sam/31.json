@@ -1,0 +1,254 @@
+{
+ "book": "1sam",
+ "chapter": 31,
+ "status": "reviewed",
+ "description": "非利士人在基利波山与以色列人争战，杀约拿单、亚比拿达、麦基舒亚。扫罗被弓箭手射伤甚重，拿兵器人不肯刺他，扫罗就自己伏刀自尽，拿兵器人亦伏刀同死。次日非利士人剥扫罗军装、割首级报信偶像庙，将尸身钉在伯珊城墙上。基列雅比勇士走了一夜取下尸身，在雅比火烧并将骸骨葬在垂丝柳树下，禁食七日。",
+ "place": {
+  "id": "ke_gilboa",
+  "zh": "基利波山 · 伯珊 · 雅比",
+  "ref": "撒上 31:1"
+ },
+ "time": {
+  "zh": "战败次日昼间剥甲，雅比勇士走了一夜",
+  "ref": "撒上 31:12",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "saul",
+   "asset": "person.saul_elder_endor_weary",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.4
+   ],
+   "action": "在基利波被弓箭手射伤甚重，自己伏在刀上死了",
+   "ref": "撒上 31:4",
+   "verses": "1-6",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "jonathan",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.8
+   ],
+   "action": "扫罗长子约拿单在基利波山阵亡",
+   "ref": "撒上 31:2",
+   "verses": "1-2",
+   "registered": true,
+   "label": "约拿单"
+  },
+  {
+   "id": "abinadab",
+   "asset": "person.eliab.adult",
+   "anchor": "center",
+   "at": [
+    -3.3,
+    -0.4
+   ],
+   "action": "扫罗次子亚比拿达在基利波山被杀",
+   "ref": "撒上 31:2",
+   "verses": "2",
+   "registered": true,
+   "label": "亚比拿达"
+  },
+  {
+   "id": "malchishua",
+   "asset": "person.joel.adult",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    0.4
+   ],
+   "action": "扫罗三子麦基舒亚在基利波山被杀",
+   "ref": "撒上 31:2",
+   "verses": "2",
+   "registered": true,
+   "label": "麦基舒亚"
+  },
+  {
+   "id": "armor_bearer",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    0.2
+   ],
+   "action": "不肯刺杀扫罗，见扫罗死后也伏刀自尽的拿兵器人",
+   "ref": "撒上 31:4",
+   "verses": "4-6",
+   "registered": true,
+   "label": "拿兵器人"
+  },
+  {
+   "id": "saul_sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.0
+   ],
+   "action": "扫罗与拿兵器人相继伏上自尽的刀",
+   "ref": "撒上 31:4",
+   "verses": "4-5",
+   "registered": true
+  },
+  {
+   "id": "philistine_archers",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -4.2,
+    -1.4
+   ],
+   "action": "追杀扫罗众子，次日剥其军装并将尸身钉在伯珊城墙上",
+   "ref": "撒上 31:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "非利士人",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      1.8,
+      -1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "philistine_bows",
+   "asset": "prop.bow_arrows",
+   "anchor": "center",
+   "at": [
+    -3.6,
+    -1.2
+   ],
+   "action": "追上扫罗并射伤他的非利士弓箭手所用弓箭",
+   "ref": "撒上 31:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "israel_soldiers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    -1.8
+   ],
+   "action": "在基利波败逃，见王与众子死后弃城逃跑的以色列人",
+   "ref": "撒上 31:1",
+   "verses": "1-7",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -5.4,
+      -2.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bethshan_wall",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -2.8
+   ],
+   "action": "伯珊城墙，非利士人将扫罗尸身钉于其上",
+   "ref": "撒上 31:10",
+   "verses": "7-12",
+   "registered": true
+  },
+  {
+   "id": "jabesh_warriors",
+   "asset": "person.benaiah.warrior",
+   "anchor": "center",
+   "at": [
+    5.4,
+    -0.6
+   ],
+   "action": "基列雅比勇士走了一夜从伯珊墙取下尸身，焚烧后葬骸骨于雅比",
+   "ref": "撒上 31:12",
+   "verses": "11-13",
+   "registered": true,
+   "label": "雅比勇士",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      2.2,
+      -1.4
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      4.6,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jabesh_tamarisk",
+   "asset": "flora.willow_of_babylon",
+   "anchor": "center",
+   "at": [
+    5.2,
+    0.2
+   ],
+   "action": "雅比的垂丝柳树，扫罗与众子骸骨葬于其下",
+   "ref": "撒上 31:13",
+   "verses": "13",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "基利波山败亡 · 扫罗伏刀自尽",
+   "focus": [
+    "saul",
+    "jonathan",
+    "abinadab",
+    "malchishua",
+    "armor_bearer",
+    "saul_sword",
+    "philistine_archers",
+    "philistine_bows",
+    "israel_soldiers"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-10",
+   "title": "伯珊城墙 · 非利士人钉尸夸胜",
+   "focus": [
+    "bethshan_wall",
+    "philistine_archers",
+    "israel_soldiers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "11-13",
+   "title": "雅比勇士夜赴伯珊 · 柳下安葬",
+   "focus": [
+    "bethshan_wall",
+    "jabesh_warriors",
+    "jabesh_tamarisk"
+   ]
+  }
+ ]
+}

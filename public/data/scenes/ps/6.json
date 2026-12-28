@@ -1,0 +1,62 @@
+{
+  "book": "ps",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "大卫用丝弦乐器调用第八祈祷，因软弱、骨头发战与心里惊惶，求神勿在烈怒中责备惩罚，祈求因慈爱搭救医治；他每夜流泪湿透床榻，眼睛因敌人昏花，终宣告神已听恳求，仇敌必羞愧退后。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 6:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 6:6",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 6:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 6:1",
+      "verses": "1-10",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "软弱哀哭中求医治与搭救",
+      "focus": [
+        "david",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "依诗6:6「我每夜流泪」补标夜间"
+    ]
+  }
+}

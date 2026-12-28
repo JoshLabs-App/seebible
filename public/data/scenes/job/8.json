@@ -1,0 +1,91 @@
+{
+  "book": "job",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "书亚人比勒达首次发言，以狂风比约伯之言，坚称神必不偏离公平公义，劝他清白正直、寻求全能者。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.4
+      ],
+      "action": "坐在炉灰中倾听友人辩论",
+      "ref": "伯 2:8",
+      "verses": "1-22",
+      "registered": true,
+      "label": "约伯"
+    },
+    {
+      "id": "eliphaz",
+      "asset": "person.eliphaz.elder",
+      "anchor": "right",
+      "at": [
+        1,
+        0.2
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-22",
+      "registered": true,
+      "label": "以利法"
+    },
+    {
+      "id": "bildad",
+      "asset": "person.bildad.elder",
+      "anchor": "right",
+      "at": [
+        2,
+        -0.3
+      ],
+      "action": "书亚人比勒达第一次回答约伯",
+      "ref": "伯 8:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "比勒达"
+    },
+    {
+      "id": "zophar",
+      "asset": "person.zophar.elder",
+      "anchor": "right",
+      "at": [
+        1.4,
+        -1
+      ],
+      "action": "同坐聆听辩论",
+      "ref": "伯 2:11",
+      "verses": "1-22",
+      "registered": true,
+      "label": "琐法"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "比勒达初答：神不偏公义",
+      "focus": [
+        "job",
+        "eliphaz",
+        "bildad",
+        "zophar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

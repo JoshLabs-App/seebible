@@ -1,0 +1,85 @@
+{
+ "book": "lev",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "耶和华对摩西晓谕安息日与逾越节、无酵节、初熟节、五旬节、吹角节、赎罪日、住棚节等圣会节期；摩西便将耶和华的节期传给以色列人。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 23:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 23:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 23:2",
+   "verses": "1-44",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 23:1",
+   "verses": "1-44",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    2
+   ],
+   "action": "听摩西传讲耶和华的节期",
+   "ref": "利 23:44",
+   "verses": "44-44",
+   "label": "众民",
+   "registered": true
+  },
+  {
+   "id": "shofar",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.2
+   ],
+   "action": "七月初一吹角纪念的号角",
+   "ref": "利 23:24",
+   "verses": "23-44",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-44",
+   "title": "耶和华的七大节期",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "elders",
+    "shofar"
+   ]
+  }
+ ]
+}

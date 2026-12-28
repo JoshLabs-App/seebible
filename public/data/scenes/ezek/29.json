@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 29,
+ "status": "reviewed",
+ "description": "第十年十月十二日预言神必用钩子将自夸造河的法老拉上抛于旷野，埃及荒凉四十年后归回作低微之国；又记二十七年正月初一神宣称以埃及赏赐攻推罗无酬劳的尼布甲尼撒。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 29:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 29:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 29:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 29:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "言法老如大鱼受罚赐埃及酬巴",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

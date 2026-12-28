@@ -1,0 +1,297 @@
+{
+  "book": "acts",
+  "chapter": 20,
+  "status": "reviewed",
+  "description": "乱定后保罗往马其顿、希腊住三月，避开谋害复经马其顿折返，与所巴特、亚里达古等七位同工除酵节后由腓立比乘船会于特罗亚。七日第一日聚会擘饼时保罗直讲到半夜，少年犹推古睡熟从三层楼跌死；保罗下去抱起他言灵魂仍在，随后又上去谈论直到天亮。同伴乘船至亚朔接步行前往的保罗，经米推利尼与撒摩抵米利都；保罗急赶五旬节上耶路撒冷，遂打发人请以弗所长老来。保罗向以弗所长老回顾三年劳苦、嘱咐警醒牧养群羊并言不再见面；说完跪下同众人祷告，众人痛哭抱颈亲嘴送他上船。",
+  "place": {
+    "id": "ap_miletus",
+    "zh": "特罗亚楼房与米利都海边",
+    "ref": "徒 20:6,17"
+  },
+  "time": {
+    "zh": "半夜讲道至天亮",
+    "ref": "徒 20:7",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "upper_room",
+      "asset": "building.upper_room_jerusalem",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -2.1
+      ],
+      "action": "特罗亚三层楼上聚会处",
+      "ref": "徒 20:8",
+      "verses": "7-12",
+      "registered": true
+    },
+    {
+      "id": "oil_lamp",
+      "asset": "prop.oil_lamp",
+      "anchor": "center",
+      "at": [
+        -2.3,
+        0.5
+      ],
+      "action": "聚会的那座楼上有好些灯烛",
+      "ref": "徒 20:8",
+      "verses": "7-12",
+      "registered": true
+    },
+    {
+      "id": "bread_wine",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        -1.3,
+        0.6
+      ],
+      "action": "七日的第一日聚会擘饼",
+      "ref": "徒 20:7",
+      "verses": "7-11",
+      "registered": true
+    },
+    {
+      "id": "ship",
+      "asset": "prop.roman_grain_ship",
+      "anchor": "center",
+      "at": [
+        2.1,
+        1.5
+      ],
+      "action": "沿爱琴海岛链南下停泊米利都的大船（船贴岸）",
+      "ref": "徒 20:13",
+      "verses": "6-38",
+      "registered": true,
+      "scale": 1.6
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.2
+      ],
+      "action": "特罗亚讲道擘饼救活犹推古，后在米利都海边召以弗所长老跪祷泣别",
+      "ref": "徒 20:1",
+      "verses": "1-38",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 18,
+          "at": [
+            1,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke",
+      "asset": "person.luke.adult",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        -0.3
+      ],
+      "action": "路加同行记录特罗亚与米利都送别",
+      "ref": "徒 20:5",
+      "verses": "5-38",
+      "registered": true,
+      "label": "路加",
+      "walk": [
+        {
+          "from": 18,
+          "at": [
+            1.8,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sopater",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.7,
+        -0.6
+      ],
+      "action": "庇哩亚人所巴特同行往亚西亚",
+      "ref": "徒 20:4",
+      "verses": "4-6",
+      "registered": true,
+      "label": "所巴特"
+    },
+    {
+      "id": "aristarchus",
+      "asset": "person.aristarchus.adult",
+      "anchor": "center",
+      "at": [
+        -2,
+        -0.8
+      ],
+      "action": "帖撒罗尼迦人亚里达古同行",
+      "ref": "徒 20:4",
+      "verses": "4-6",
+      "registered": true,
+      "label": "亚里达古"
+    },
+    {
+      "id": "secundus",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        -0.9
+      ],
+      "action": "西公都同行",
+      "ref": "徒 20:4",
+      "verses": "4-6",
+      "registered": true,
+      "label": "西公都"
+    },
+    {
+      "id": "gaius_d",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -0.9
+      ],
+      "action": "特庇人该犹同行",
+      "ref": "徒 20:4",
+      "verses": "4-6",
+      "registered": true,
+      "label": "特庇该犹"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.9
+      ],
+      "action": "提摩太同行",
+      "ref": "徒 20:4",
+      "verses": "4-6",
+      "registered": true,
+      "label": "提摩太"
+    },
+    {
+      "id": "tychicus",
+      "asset": "person.tychicus.adult",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.8
+      ],
+      "action": "亚西亚人推基古同行",
+      "ref": "徒 20:4",
+      "verses": "4-6",
+      "registered": true,
+      "label": "推基古"
+    },
+    {
+      "id": "trophimus",
+      "asset": "person.trophimus.adult",
+      "anchor": "center",
+      "at": [
+        2,
+        -0.6
+      ],
+      "action": "特罗非摩同行",
+      "ref": "徒 20:4",
+      "verses": "4-6",
+      "registered": true,
+      "label": "特罗非摩"
+    },
+    {
+      "id": "eutychus",
+      "asset": "person.eutychus.youth",
+      "anchor": "center",
+      "at": [
+        -1.9,
+        0.1
+      ],
+      "action": "少年人犹推古从三层楼掉下蒙保罗抱住活过来",
+      "ref": "徒 20:9",
+      "verses": "9-12",
+      "registered": true,
+      "label": "犹推古"
+    },
+    {
+      "id": "elders",
+      "asset": "person.group_early_church_believers",
+      "anchor": "center",
+      "at": [
+        2.5,
+        0.3
+      ],
+      "action": "以弗所教会长老来米利都海边痛哭送保罗上船",
+      "ref": "徒 20:18",
+      "verses": "18-38",
+      "registered": true,
+      "label": "众长老"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "经马其顿希腊同七友会于特罗亚",
+      "focus": [
+        "ship",
+        "paul",
+        "luke",
+        "sopater",
+        "aristarchus",
+        "secundus",
+        "gaius_d",
+        "timothy",
+        "tychicus",
+        "trophimus"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-12",
+      "title": "特罗亚彻夜讲论少年犹推古复活",
+      "focus": [
+        "upper_room",
+        "oil_lamp",
+        "bread_wine",
+        "ship",
+        "paul",
+        "luke",
+        "eutychus"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "13-17",
+      "title": "步行亚朔乘船绕以弗所抵米利都",
+      "focus": [
+        "ship",
+        "paul",
+        "luke"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "18-38",
+      "title": "米利都嘱托以弗所长老痛哭送别",
+      "focus": [
+        "ship",
+        "paul",
+        "luke",
+        "elders"
+      ]
+    }
+  ]
+}

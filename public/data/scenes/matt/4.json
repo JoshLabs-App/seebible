@@ -1,0 +1,260 @@
+{
+ "book": "matt",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "耶稣被圣灵引到旷野禁食四十昼夜，先后在旷野、圣城殿顶和一座最高的山胜过魔鬼三次试探，魔鬼离开后有天使来伺候。听见约翰下监，耶稣退到加利利并往靠海的迦百农居住，开始传道叫人悔改；在加利利海边先后呼召西门彼得与安得烈，以及同父亲西庇太在船上补网的雅各与约翰；随后走遍加利利各会堂教训人、传天国福音并医治百姓各样病症。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "犹大旷野与迦百农海边",
+  "ref": "太 4:13"
+ },
+ "time": {
+  "zh": "禁食四十昼夜后至加利利传道",
+  "ref": "太 4:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.5
+   ],
+   "action": "旷野禁食胜过试探，往迦百农居住传道，在海边呼召四门徒并走遍会堂医治病人",
+   "ref": "太 4:1",
+   "verses": "1-25",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      -0.8,
+      -0.5
+     ]
+    },
+    {
+     "from": 23,
+     "at": [
+      2.2,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boat",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    0.9,
+    1.4
+   ],
+   "scale": 1.6,
+   "action": "西庇太与雅各、约翰补网的小船，紧贴岸边",
+   "ref": "太 4:21",
+   "verses": "18-22",
+   "registered": true
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.2
+   ],
+   "action": "在加利利海边撒网，蒙耶稣呼召立刻舍网跟从",
+   "ref": "太 4:18",
+   "verses": "18-22",
+   "registered": true,
+   "label": "彼得",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      -0.2,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "andrew",
+   "asset": "person.andrew.apostle",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.35
+   ],
+   "action": "同彼得在海边撒网，蒙召立刻舍网跟从",
+   "ref": "太 4:18",
+   "verses": "18-20",
+   "registered": true,
+   "label": "安得烈",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.3,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "james_zebedee",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.2
+   ],
+   "action": "同父亲西庇太在船旁补网，别父跟从耶稣",
+   "ref": "太 4:21",
+   "verses": "21-22",
+   "registered": true,
+   "label": "雅各",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      0.6,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "john",
+   "asset": "person.john.apostle",
+   "anchor": "center",
+   "at": [
+    1.15,
+    0.25
+   ],
+   "action": "同父亲西庇太在船旁补网，别父跟从耶稣",
+   "ref": "太 4:21",
+   "verses": "21-22",
+   "registered": true,
+   "label": "约翰",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      1.25,
+      -0.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zebedee",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.3
+   ],
+   "action": "与儿子雅各、约翰在船旁补网，儿子们舍船别父跟从耶稣",
+   "ref": "太 4:21",
+   "verses": "21-22",
+   "registered": true,
+   "label": "西庇太"
+  },
+  {
+   "id": "synagogue",
+   "asset": "building.synagogue",
+   "anchor": "back-left",
+   "at": [
+    2.6,
+    -2.0
+   ],
+   "action": "加利利各会堂，耶稣在其中教训人",
+   "ref": "太 4:23",
+   "verses": "23-25",
+   "registered": true
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    3.2,
+    0.1
+   ],
+   "action": "从加利利、低加波利、耶路撒冷、犹太和约旦河外带来病人并跟着耶稣的众人",
+   "ref": "太 4:25",
+   "verses": "23-25",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "sick_person",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-right",
+   "at": [
+    3.9,
+    0.3
+   ],
+   "action": "被带来求医的瘫痪病人，蒙耶稣医治",
+   "ref": "太 4:24",
+   "verses": "24",
+   "registered": true,
+   "label": "病人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "旷野禁食 · 胜过第一试探",
+   "focus": [
+    "jesus"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-11",
+   "title": "殿顶与高山 · 胜过试探",
+   "focus": [
+    "jesus"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "12-17",
+   "title": "迁居迦百农 · 传天国近了",
+   "focus": [
+    "jesus"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "18-22",
+   "title": "加利利海边 · 呼召四渔夫",
+   "focus": [
+    "jesus",
+    "boat",
+    "peter",
+    "andrew",
+    "james_zebedee",
+    "john",
+    "zebedee"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "23-25",
+   "title": "走遍加利利 · 传道医病",
+   "focus": [
+    "synagogue",
+    "jesus",
+    "crowd",
+    "sick_person"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "book": "jonah",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "约拿见神怜恤尼尼微便大大不悦发怒求死，随后出城坐在城东搭棚观看那城究竟如何。神安排蓖麻遮荫使他喜乐，次日黎明又安排虫子咬枯蓖麻并起炎热东风，神借此晓谕他当怜恤尼尼微十二万余人与许多牲畜。",
+ "place": {
+  "id": "ke_nineveh",
+  "zh": "尼尼微城东",
+  "ref": "拿 4:5"
+ },
+ "time": {
+  "zh": "次日黎明至日头出来",
+  "ref": "拿 4:7",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "nineveh_city",
+   "asset": "building.nineveh_great_city",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    -2.4
+   ],
+   "action": "西侧的尼尼微大城",
+   "ref": "拿 4:5",
+   "verses": "1-11",
+   "registered": true,
+   "scale": 1.4
+  },
+  {
+   "id": "jonah_city",
+   "asset": "person.jonah_prime_nineveh_herald",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.3
+   ],
+   "action": "见城免灾甚发怒向神祷告求死",
+   "ref": "拿 4:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "约拿"
+  },
+  {
+   "id": "jonah_east",
+   "asset": "person.jonah_prime_nineveh_herald",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.1
+   ],
+   "action": "出城坐在城东棚下观望城邑并听神教导",
+   "ref": "拿 4:5",
+   "verses": "5-11",
+   "registered": true,
+   "label": "约拿",
+   "enterFrom": "jonah_city"
+  },
+  {
+   "id": "booth",
+   "asset": "building.booth.field",
+   "anchor": "center",
+   "at": [
+    2.3,
+    -0.5
+   ],
+   "action": "约拿在城东为自己搭的棚",
+   "ref": "拿 4:5",
+   "verses": "5-11",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "约拿见城免灾发怒向神求死",
+   "focus": [
+    "nineveh_city",
+    "jonah_city"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-11",
+   "title": "城东搭棚因蓖麻枯领受神怜恤",
+   "focus": [
+    "nineveh_city",
+    "jonah_east",
+    "booth"
+   ]
+  }
+ ]
+}

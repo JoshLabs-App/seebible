@@ -1,0 +1,248 @@
+{
+  "book": "2kgs",
+  "chapter": 20,
+  "status": "reviewed",
+  "description": "那时希西家病得要死，先知以赛亚去见他，说他必死不能活；希西家转脸朝墙祷告，痛哭。以赛亚还没有出到中院，耶和华的话临到他，叫他回去告诉希西家，耶和华必医治他，加增十五年的寿数；以赛亚吩咐取一块无花果饼贴在疮上，王便痊愈。希西家求兆头，日影往后退了十度。巴比伦王巴拉但的儿子比罗达巴拉但听见希西家病愈，送书信和礼物给他；希西家把宝库的金银、香料、膏油和武库的军器都给使者看。以赛亚来见王，说日子必到，凡他家里所有的都要被掳到巴比伦去；希西家说这话甚好。希西家挖池、挖沟引水入城，与列祖同睡，他儿子玛拿西接续他作王。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "王下 20:1"
+  },
+  "time": {
+    "zh": "希西家病愈前后",
+    "ref": "王下 20:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.8
+      ],
+      "action": "希西家的王宫，有中院",
+      "ref": "王下 20:4",
+      "verses": "4-6",
+      "registered": true
+    },
+    {
+      "id": "hezekiah",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.3
+      ],
+      "action": "病得要死，转脸朝墙祷告，痛哭，后来痊愈",
+      "ref": "王下 20:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "希西家"
+    },
+    {
+      "id": "isaiah",
+      "asset": "person.isaiah.prophet",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "去见希西家，说他必死，后来奉耶和华的话回来医治他",
+      "ref": "王下 20:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "以赛亚",
+      "walk": [
+        {
+          "from": 4,
+          "at": [
+            2.6,
+            0.1
+          ]
+        },
+        {
+          "from": 5,
+          "at": [
+            0.8,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "envoys_babylon",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.4
+      ],
+      "action": "从远方的巴比伦来的使者",
+      "ref": "王下 20:12",
+      "verses": "12-15",
+      "registered": true,
+      "label": "巴比伦使",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "letter",
+      "asset": "prop.sealed_scroll",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.9
+      ],
+      "action": "巴比伦王送给希西家的书信",
+      "ref": "王下 20:12",
+      "verses": "12",
+      "registered": true
+    },
+    {
+      "id": "hezekiah_show",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "把宝库和武库的东西都给使者看",
+      "ref": "王下 20:13",
+      "verses": "13-19",
+      "registered": true,
+      "label": "希西家"
+    },
+    {
+      "id": "silver_store",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -0.8
+      ],
+      "action": "希西家宝库里的银子",
+      "ref": "王下 20:13",
+      "verses": "13",
+      "registered": true
+    },
+    {
+      "id": "oil_store",
+      "asset": "prop.anointing_oil_horn",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.4
+      ],
+      "action": "希西家宝库里贵重的膏油",
+      "ref": "王下 20:13",
+      "verses": "13",
+      "registered": true
+    },
+    {
+      "id": "arms_store",
+      "asset": "prop.spear",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.8
+      ],
+      "action": "希西家武库里的军器",
+      "ref": "王下 20:13",
+      "verses": "13",
+      "registered": true
+    },
+    {
+      "id": "isaiah_rebuke",
+      "asset": "person.isaiah.prophet",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.4
+      ],
+      "action": "来见希西家，问使者的来历，说日后要被掳到巴比伦",
+      "ref": "王下 20:14",
+      "verses": "14-19",
+      "registered": true,
+      "label": "以赛亚"
+    },
+    {
+      "id": "tunnel",
+      "asset": "building.hezekiah_tunnel",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -1.5
+      ],
+      "action": "希西家挖池、挖沟、引水入城的水道",
+      "ref": "王下 20:20",
+      "verses": "20",
+      "registered": true
+    },
+    {
+      "id": "hezekiah_works",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.4
+      ],
+      "action": "挖池、挖沟、引水入城",
+      "ref": "王下 20:20",
+      "verses": "20",
+      "registered": true,
+      "label": "希西家"
+    },
+    {
+      "id": "manasseh",
+      "asset": "person.manasseh_judah.king",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.4
+      ],
+      "action": "接续希西家作王的儿子",
+      "ref": "王下 20:21",
+      "verses": "21",
+      "registered": true,
+      "label": "玛拿西"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "希西家病重蒙医治",
+      "focus": [
+        "palace",
+        "hezekiah",
+        "isaiah"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-19",
+      "title": "巴比伦使者来访",
+      "focus": [
+        "envoys_babylon",
+        "letter",
+        "hezekiah_show",
+        "silver_store",
+        "oil_store",
+        "arms_store",
+        "isaiah_rebuke"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "20-21",
+      "title": "希西家引水入城玛拿西接位",
+      "focus": [
+        "tunnel",
+        "hezekiah_works",
+        "manasseh"
+      ]
+    }
+  ]
+}

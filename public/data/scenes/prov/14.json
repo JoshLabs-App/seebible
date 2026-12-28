@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 14,
+  "status": "reviewed",
+  "description": "对比智慧妇人建立家室与愚妄妇人亲手拆毁、奸恶人房屋倾倒与正直人帐棚兴盛；借牛力加增土产喻勤劳有益，警戒貌似正路却成死路，指出欺压贫寒辱没主、公义使邦国高举。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 14:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 14:1",
+      "verses": "1-35",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-35",
+      "title": "智慧妇建家室与公义使邦国高举",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

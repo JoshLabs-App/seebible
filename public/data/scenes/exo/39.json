@@ -1,0 +1,153 @@
+{
+ "book": "exo",
+ "chapter": 39,
+ "status": "reviewed",
+ "description": "比撒列与巧匠用金线、蓝紫朱红线与细麻制成大祭司以弗得、十二宝石胸牌、蓝外袍、细麻内袍与精金圣冠。会幕一切的工全部作完，以色列人将帐幕、圣具与圣衣送到摩西那里；摩西见一切悉照耶和华所吩咐作成，便给他们祝福。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈营地",
+  "ref": "出 39:32"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 39:32",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "32-43",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.3
+   ],
+   "action": "完工呈献摩西的帐幕与院帷器具",
+   "ref": "出 39:33",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-43",
+   "id": "ephod",
+   "asset": "prop.ephod_breastplate",
+   "at": [
+    0,
+    -0.4
+   ],
+   "action": "金线细麻制成的以弗得、十二宝石胸牌与圣冠",
+   "ref": "出 39:2",
+   "scale": 1.15,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "32-43",
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "at": [
+    -2.4,
+    -0.9
+   ],
+   "action": "呈献的法柜与施恩座",
+   "ref": "出 39:35",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "32-43",
+   "id": "lampstand",
+   "asset": "prop.lampstand_gold",
+   "at": [
+    2.4,
+    -0.9
+   ],
+   "action": "呈献的精金灯台与灯盏",
+   "ref": "出 39:37",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-43",
+   "id": "bezalel",
+   "asset": "person.bezalel.prime",
+   "at": [
+    -0.9,
+    0.6
+   ],
+   "action": "制成圣衣并将圣所全工呈献摩西",
+   "ref": "出 39:1",
+   "label": "比撒列",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "32-43",
+   "id": "oholiab",
+   "asset": "person.oholiab.prime",
+   "at": [
+    0.9,
+    0.6
+   ],
+   "action": "同呈献完工圣幕与器具",
+   "ref": "出 39:32",
+   "label": "亚何利亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "32-43",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.9
+   ],
+   "action": "查验全部圣工悉照神命作成，便给百姓祝福",
+   "ref": "出 39:33",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "32-43",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2.2
+   ],
+   "action": "以色列人将帐幕与一切器具送到摩西那里蒙祝福",
+   "ref": "出 39:33",
+   "label": "以色列众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "精工制成祭司以弗得与圣衣",
+   "focus": [
+    "ephod",
+    "bezalel"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "32-43",
+   "title": "呈献完工圣幕器具与摩西祝福",
+   "focus": [
+    "tabernacle",
+    "ark",
+    "lampstand",
+    "ephod",
+    "moses",
+    "bezalel",
+    "oholiab",
+    "israelites"
+   ]
+  }
+ ]
+}

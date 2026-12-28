@@ -1,0 +1,86 @@
+{
+ "book": "deu",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "摩西与以色列众长老并祭司利未人在摩押平原吩咐百姓：过约旦河后当在以巴路山立石墁灰写律法筑石坛，六支派站基利心山祝福、六支派站以巴路山宣布咒诅，并由利未人高声宣读十二条咒诅、百姓答应阿们。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "申 27:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "申 27:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "摩押平原以色列营帐",
+   "ref": "申 27:1",
+   "verses": "1-26",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.3
+   ],
+   "action": "面向以色列众人宣讲律法与圣约",
+   "ref": "申 27:1",
+   "verses": "1-26",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "elders_people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    1.5
+   ],
+   "action": "以色列众长老与百姓静听摩西晓谕",
+   "ref": "申 27:1",
+   "verses": "1-26",
+   "label": "长老众民",
+   "registered": true
+  },
+  {
+   "id": "levite_priest",
+   "asset": "person.eleazar.prime",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -0.2
+   ],
+   "action": "祭司利未人与摩西同晓谕以色列众人（暂用祭司通用像）",
+   "ref": "申 27:9",
+   "verses": "9-26",
+   "label": "祭司",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-26",
+   "title": "嘱过河在以巴路山立石宣咒诅",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "elders_people",
+    "levite_priest"
+   ]
+  }
+ ]
+}

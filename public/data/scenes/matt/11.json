@@ -1,0 +1,112 @@
+{
+ "book": "matt",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "耶稣吩咐完了十二个门徒，往各城去传道教训人。约翰在监里打发两个门徒来问他是不是那将要来的；耶稣叫他们把所听见所看见的瞎子看见、瘸子行走等事告诉约翰。他们走的时候，耶稣对众人讲论施洗约翰比先知大多了，是预备道路的使者，又责备哥拉汛、伯赛大和迦百农人不悔改，并向天父颂赞，呼召凡劳苦担重担的人到他这里来享安息。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "加利利各城",
+  "ref": "太 11:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 11:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.5
+   ],
+   "action": "传道教训、答约翰门徒、责备诸城并呼召人得安息",
+   "ref": "太 11:4",
+   "verses": "1-30",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "john_disciple_1",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    -0.2
+   ],
+   "action": "约翰打发来的两个门徒之一，代问主是不是那将要来的",
+   "ref": "太 11:2",
+   "verses": "2-7",
+   "registered": true,
+   "label": "约徒甲"
+  },
+  {
+   "id": "john_disciple_2",
+   "asset": "person.prophet.placeholder",
+   "anchor": "left",
+   "at": [
+    -1.6,
+    0.1
+   ],
+   "action": "约翰打发来的两个门徒之二，听主答复回去报信",
+   "ref": "太 11:2",
+   "verses": "2-7",
+   "registered": true,
+   "label": "约徒乙"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.1,
+    -0.1
+   ],
+   "action": "听耶稣讲论施洗约翰与天国",
+   "ref": "太 11:7",
+   "verses": "7-30",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "crowd_2",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-right",
+   "at": [
+    1.8,
+    0.3
+   ],
+   "action": "听主责备不悔改诸城并呼召得享安息",
+   "ref": "太 11:7",
+   "verses": "7-30",
+   "registered": true,
+   "label": "听众"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-19",
+   "title": "答约翰门徒并论施洗约翰",
+   "focus": [
+    "jesus",
+    "john_disciple_1",
+    "john_disciple_2",
+    "crowd",
+    "crowd_2"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "20-30",
+   "title": "责不悔改诸城并召人享安息",
+   "focus": [
+    "jesus",
+    "crowd",
+    "crowd_2"
+   ]
+  }
+ ]
+}

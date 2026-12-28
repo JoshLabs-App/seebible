@@ -1,0 +1,390 @@
+{
+ "book": "2chr",
+ "chapter": 36,
+ "status": "reviewed",
+ "description": "国民立约西亚的儿子约哈斯作王，三个月后埃及王尼哥废了他，罚国银子一百他连得、金子一他连得，立他的哥哥以利雅敬作王，改名约雅敬，把约哈斯带到埃及。约雅敬行恶，巴比伦王尼布甲尼撒上来攻击他，用铜链锁着他，把殿里的器皿带到巴比伦。约雅斤八岁登基，作王三个月零十天，一年后尼布甲尼撒差人将他和殿里宝贵的器皿带到巴比伦，立他的叔叔西底家作王。西底家行恶，在先知耶利米面前不自卑，背叛尼布甲尼撒；众祭司长和百姓也大大犯罪，污秽耶和华的殿，耶和华差遣使者警戒他们，他们嬉笑神的使者，讥诮先知。耶和华使迦勒底人的王来攻击他们，在圣殿里杀了壮丁，把殿里的器皿财宝都带到巴比伦；迦勒底人焚烧神的殿，拆毁耶路撒冷的城墙，凡脱离刀剑的都掳到巴比伦，直到波斯国兴起来，土地荒凉守安息七十年。波斯王古列元年，耶和华激动他的心，下诏通告全国，吩咐在犹大的耶路撒冷为耶和华建造殿宇，愿作神子民的都可以上去。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷与巴比伦",
+  "ref": "代下 36:1-8"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 36:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jehoahaz",
+   "asset": "person.jehoahaz_judah.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "被立作王三个月后被废的约哈斯",
+   "ref": "代下 36:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "约哈斯"
+  },
+  {
+   "id": "people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "立约哈斯作王的国民",
+   "ref": "代下 36:1",
+   "verses": "1",
+   "registered": true,
+   "label": "国民"
+  },
+  {
+   "id": "neco",
+   "asset": "person.pharaoh_neco",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "废了约哈斯、立约雅敬的埃及王尼哥",
+   "ref": "代下 36:3",
+   "verses": "3-4",
+   "registered": true,
+   "label": "尼哥"
+  },
+  {
+   "id": "fine",
+   "asset": "prop.caravan_packs",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "埃及王所罚的银子一百他连得、金子一他连得",
+   "ref": "代下 36:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "jehoiakim",
+   "asset": "person.jehoiakim.king",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被尼哥立作王、后被铜链锁着的约雅敬",
+   "ref": "代下 36:4",
+   "verses": "4-8",
+   "registered": true,
+   "label": "约雅敬"
+  },
+  {
+   "id": "nebuchadnezzar",
+   "asset": "person.nebuchadnezzar.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "上来攻击约雅敬的巴比伦王尼布甲尼撒",
+   "ref": "代下 36:6",
+   "verses": "6-7",
+   "registered": true,
+   "label": "巴比伦王"
+  },
+  {
+   "id": "bronze_chains",
+   "asset": "prop.prison_chains",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "锁着约雅敬的铜链",
+   "ref": "代下 36:6",
+   "verses": "6",
+   "registered": true
+  },
+  {
+   "id": "temple_vessels",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "被带到巴比伦的耶和华殿里的器皿",
+   "ref": "代下 36:7",
+   "verses": "7",
+   "registered": true
+  },
+  {
+   "id": "jehoiachin",
+   "asset": "person.jehoiachin.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "八岁登基、被带到巴比伦的约雅斤",
+   "ref": "代下 36:9",
+   "verses": "9-10",
+   "registered": true,
+   "label": "约雅斤"
+  },
+  {
+   "id": "zedekiah",
+   "asset": "person.zedekiah.king",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被尼布甲尼撒立作王、后来背叛的西底家",
+   "ref": "代下 36:10",
+   "verses": "10-14",
+   "registered": true,
+   "label": "西底家"
+  },
+  {
+   "id": "envoys",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被尼布甲尼撒差来带走约雅斤的人",
+   "ref": "代下 36:10",
+   "verses": "10",
+   "registered": true,
+   "label": "巴比伦使",
+   "count": 3,
+   "spread": 0.8
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "以耶和华的话劝西底家的先知耶利米",
+   "ref": "代下 36:12",
+   "verses": "12",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "priest_chiefs",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "效法外邦人行可憎之事的众祭司长",
+   "ref": "代下 36:14",
+   "verses": "14",
+   "registered": true,
+   "label": "祭司长"
+  },
+  {
+   "id": "temple",
+   "asset": "building.jachin_boaz_bronze_pillars",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "被污秽的耶和华的殿",
+   "ref": "代下 36:14",
+   "verses": "14",
+   "registered": true
+  },
+  {
+   "id": "chaldean_king",
+   "asset": "person.nebuchadnezzar.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "被耶和华使来攻击耶路撒冷的迦勒底王",
+   "ref": "代下 36:17",
+   "verses": "17-20",
+   "registered": true,
+   "label": "迦勒底王"
+  },
+  {
+   "id": "chaldeans",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "在圣殿里用刀杀了壮丁的迦勒底兵",
+   "ref": "代下 36:17",
+   "verses": "17-19",
+   "registered": true,
+   "label": "迦勒底兵",
+   "count": 6,
+   "spread": 0.9
+  },
+  {
+   "id": "taken_treasure",
+   "asset": "prop.golden_censer",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "被带到巴比伦的殿里的大小器皿",
+   "ref": "代下 36:18",
+   "verses": "18",
+   "registered": true
+  },
+  {
+   "id": "fire",
+   "asset": "prop.torch_fire",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "迦勒底人用来焚烧神殿和宫殿的火",
+   "ref": "代下 36:19",
+   "verses": "19",
+   "registered": true
+  },
+  {
+   "id": "burnt_temple",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "被焚烧的神的殿",
+   "ref": "代下 36:19",
+   "verses": "19",
+   "registered": true
+  },
+  {
+   "id": "broken_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.85
+   ],
+   "action": "被拆毁的耶路撒冷城墙",
+   "ref": "代下 36:19",
+   "verses": "19",
+   "registered": true
+  },
+  {
+   "id": "exiles",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "脱离刀剑、被掳到巴比伦的人",
+   "ref": "代下 36:20",
+   "verses": "20",
+   "registered": true,
+   "label": "被掳者",
+   "count": 8,
+   "spread": 1.0
+  },
+  {
+   "id": "cyrus",
+   "asset": "person.evil_merodach.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "下诏通告全国的波斯王古列",
+   "ref": "代下 36:22",
+   "verses": "22-23",
+   "registered": true,
+   "label": "古列"
+  },
+  {
+   "id": "edict",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "古列通告全国的诏书",
+   "ref": "代下 36:22",
+   "verses": "22-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "约哈斯被废，约雅敬被锁",
+   "focus": [
+    "jehoahaz",
+    "people",
+    "neco",
+    "fine",
+    "jehoiakim",
+    "nebuchadnezzar",
+    "bronze_chains",
+    "temple_vessels"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-14",
+   "title": "约雅斤被掳，西底家背叛",
+   "focus": [
+    "jehoiachin",
+    "zedekiah",
+    "envoys",
+    "jeremiah",
+    "priest_chiefs",
+    "temple"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-21",
+   "title": "耶路撒冷陷落，殿被焚烧",
+   "focus": [
+    "chaldean_king",
+    "chaldeans",
+    "taken_treasure",
+    "fire",
+    "burnt_temple",
+    "broken_wall",
+    "exiles"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "22-23",
+   "title": "古列下诏，许人上去建殿",
+   "focus": [
+    "cyrus",
+    "edict"
+   ]
+  }
+ ]
+}

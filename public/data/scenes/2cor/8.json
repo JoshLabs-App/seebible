@@ -1,0 +1,101 @@
+{
+  "book": "2cor",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "讲述马其顿众教会在大试炼极穷中仍格外乐捐的厚恩，引主耶稣本来富足却为人成为贫穷勉励哥林多人办成慈惠事；差遣热心同伴提多同另两位弟兄前往照光明行事。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）",
+    "ref": "林后 8:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林后 8:1",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.35,
+        -0.3
+      ],
+      "action": "保罗劝勉哥林多教会办成慈惠捐献之事",
+      "ref": "林后 8:6",
+      "verses": "1-24",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "titus",
+      "asset": "person.titus.young",
+      "anchor": "center",
+      "at": [
+        -0.45,
+        -0.45
+      ],
+      "action": "提多受托甘心前往哥林多办理慈惠之事",
+      "ref": "林后 8:6",
+      "verses": "6-24",
+      "registered": true,
+      "label": "提多"
+    },
+    {
+      "id": "brother_a",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        0.45,
+        -0.45
+      ],
+      "action": "受众教会称赞的一位弟兄奉差同提多前去",
+      "ref": "林后 8:18",
+      "verses": "18-24",
+      "registered": true,
+      "label": "同去弟兄"
+    },
+    {
+      "id": "brother_b",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        1.35,
+        -0.3
+      ],
+      "action": "屡次受试验热心的另一位弟兄奉差同去",
+      "ref": "林后 8:22",
+      "verses": "22-24",
+      "registered": true,
+      "label": "另一弟兄"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "马其顿乐捐与差提多办捐",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "titus",
+        "brother_a",
+        "brother_b"
+      ]
+    }
+  ]
+}

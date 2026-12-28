@@ -1,0 +1,40 @@
+{
+  "cityId": "babylon",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_babylon_openbible_geo",
+      "title": "OpenBible.info 巴比伦地理与美索不达米亚考古平面坐标基准",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY) + Koldewey Survey",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256": "b93b8089148568465f5fdf79505e4ab152cb6e3ccafee1854d5d2cef761f9331"
+    },
+    {
+      "id": "src_babylon_primary_texts",
+      "title": "巴比伦一手原典史料摘要（和合本 / 埃萨吉拉泥板 / 约雅斤口粮泥板 / 古列圆柱）",
+      "authority": "圣经和合本 + 佩加蒙博物馆 VAT 16288 + 大英博物馆 ME 90920 + 希罗多德",
+      "referenceUrls": [
+        "https://www.britishmuseum.org/collection/object/W_1880-0617-1941"
+      ],
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256": "92707ddc4f63db5a2e71ba3e2701ae546f47efb5f1343502f7e8b87a51da192e"
+    },
+    {
+      "id": "src_babylon_arch_benchmarks",
+      "title": "巴比伦考古测绘与复原基准（Koldewey / 佩加蒙博物馆 / 双墙塔庙水系）",
+      "authority": "Robert Koldewey (DOG 1899-1917) + Pergamonmuseum Berlin",
+      "referenceUrls": [
+        "https://www.smb.museum/en/museums-institutions/pergamonmuseum/home/"
+      ],
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256": "f585e5326a0b820457386b7ed60994f712d059fb9e8161020d90f571d56e4d7f"
+    }
+  ]
+}

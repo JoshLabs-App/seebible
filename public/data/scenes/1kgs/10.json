@@ -1,0 +1,336 @@
+{
+  "book": "1kgs",
+  "chapter": 10,
+  "status": "reviewed",
+  "description": "示巴女王听见所罗门的名声，带着许多随从和驮着香料、宝石、黄金的骆驼来到耶路撒冷，用难解的话试问；所罗门都答上，女王见他的智慧、宫室、席上珍馐、群臣和上耶和华殿的台阶，诧异得神不守舍，赠送金子宝石香料，所罗门也厚意馈送，女王转回本国。所罗门每年得金子六百六十六他连得，用金子打成挡牌盾牌放在利巴嫩林宫，用象牙造包金宝座，天下列王带贡物来求见，聚集战车一千四百辆、马兵一万二千名。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷所罗门王宫",
+    "ref": "王上 10:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 10:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace_a",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -2.1
+      ],
+      "action": "示巴女王所见所罗门所建造的宫室",
+      "ref": "王上 10:4",
+      "verses": "1-13",
+      "registered": true
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.1
+      ],
+      "action": "将女王所问的都答上，没有一句不明白",
+      "ref": "王上 10:3",
+      "verses": "1-13",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "queen",
+      "asset": "person.queen_of_sheba.prime",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "来用难解的话试问所罗门，诧异得神不守舍，送金子香料后转回本国",
+      "ref": "王上 10:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "示巴女王",
+      "walk": [
+        {
+          "from": 13,
+          "at": [
+            -3.0,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retinue",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "count": 4,
+      "spread": 0.5,
+      "action": "跟随示巴女王到耶路撒冷的人",
+      "ref": "王上 10:2",
+      "verses": "2-13",
+      "registered": true,
+      "label": "随从",
+      "walk": [
+        {
+          "from": 13,
+          "at": [
+            -3.2,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camels",
+      "asset": "fauna.camel",
+      "anchor": "center",
+      "at": [
+        -2.8,
+        -0.4
+      ],
+      "count": 3,
+      "spread": 0.6,
+      "action": "驮着香料、宝石和许多金子的骆驼（摆列代表）",
+      "ref": "王上 10:2",
+      "verses": "2-13",
+      "registered": true,
+      "walk": [
+        {
+          "from": 13,
+          "at": [
+            -3.4,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loads",
+      "asset": "prop.caravan_packs",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -0.6
+      ],
+      "action": "骆驼驮来的香料、宝石和金子",
+      "ref": "王上 10:2",
+      "verses": "2-10",
+      "registered": true
+    },
+    {
+      "id": "feast_table",
+      "asset": "prop.dining_table",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.6
+      ],
+      "action": "所罗门席上的珍馐美味",
+      "ref": "王上 10:5",
+      "verses": "5",
+      "registered": true
+    },
+    {
+      "id": "ministers",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.5
+      ],
+      "action": "分列而坐的群臣",
+      "ref": "王上 10:5",
+      "verses": "5-8",
+      "registered": true,
+      "label": "群臣"
+    },
+    {
+      "id": "temple",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -1.6
+      ],
+      "action": "所罗门上去的耶和华殿",
+      "ref": "王上 10:5",
+      "verses": "5-13",
+      "registered": true
+    },
+    {
+      "id": "palace_b",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.8
+      ],
+      "action": "放置挡牌盾牌的利巴嫩林宫",
+      "ref": "王上 10:16",
+      "verses": "14-29",
+      "registered": true
+    },
+    {
+      "id": "shields",
+      "asset": "prop.round_shield",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -0.4
+      ],
+      "count": 5,
+      "spread": 0.5,
+      "action": "锤出来的金子打成的挡牌盾牌，放在林宫里（摆列代表）",
+      "ref": "王上 10:16",
+      "verses": "16-17",
+      "registered": true
+    },
+    {
+      "id": "throne",
+      "asset": "prop.throne_royal",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.5
+      ],
+      "action": "用象牙制造、精金包裹、有六层台阶的宝座",
+      "ref": "王上 10:18",
+      "verses": "18-20",
+      "registered": true
+    },
+    {
+      "id": "throne_lions",
+      "asset": "fauna.lion",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.2
+      ],
+      "count": 4,
+      "spread": 0.5,
+      "action": "宝座两旁和台阶上站立的狮子（摆列代表）",
+      "ref": "王上 10:19",
+      "verses": "19-20",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.1
+      ],
+      "action": "财宝与智慧胜过天下的列王",
+      "ref": "王上 10:18",
+      "verses": "14-29",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "peacocks",
+      "asset": "fauna.peacock_solomon",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "船只装载回来的孔雀",
+      "ref": "王上 10:22",
+      "verses": "22",
+      "registered": true
+    },
+    {
+      "id": "kings_envoys",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.7
+      ],
+      "count": 4,
+      "spread": 0.5,
+      "action": "各带贡物来求见所罗门的人",
+      "ref": "王上 10:24",
+      "verses": "24-25",
+      "registered": true,
+      "label": "列国来人"
+    },
+    {
+      "id": "tribute",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.2
+      ],
+      "count": 2,
+      "spread": 0.6,
+      "action": "每年一定的贡物金器银器",
+      "ref": "王上 10:25",
+      "verses": "25",
+      "registered": true
+    },
+    {
+      "id": "chariots",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.0
+      ],
+      "count": 3,
+      "spread": 0.8,
+      "action": "所罗门聚集的战车（摆列代表）",
+      "ref": "王上 10:26",
+      "verses": "26",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "示巴女王来试问所罗门",
+      "focus": [
+        "palace_a",
+        "solomon_a",
+        "queen",
+        "retinue",
+        "camels",
+        "loads",
+        "feast_table",
+        "ministers",
+        "temple"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-29",
+      "title": "所罗门的财宝与象牙宝座",
+      "focus": [
+        "palace_b",
+        "shields",
+        "throne",
+        "throne_lions",
+        "solomon_b",
+        "peacocks",
+        "kings_envoys",
+        "tribute",
+        "chariots"
+      ]
+    }
+  ]
+}

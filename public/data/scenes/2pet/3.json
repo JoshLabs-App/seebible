@@ -1,0 +1,65 @@
+{
+  "book": "2pet",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "戒末世好讥诮者质疑主降临，指太古世界曾被水淹、现今天地留待烈火焚烧；释明主看一日如千年乃宽容愿人悔改，主日必如贼来到。勉仰望有义居其中的新天新地而圣洁无瑕；提及亲爱的兄弟保罗书信所论并警防强解经书自取沉沦，嘱在主恩典和知识上有长进。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马（拟）",
+    "ref": "彼后 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "彼后 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "彼后 3:1",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "彼得安静书写书信劝勉众圣徒",
+      "ref": "彼后 3:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "彼得"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "驳斥讥诮指主宽容愿人悔改",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-18",
+      "title": "盼望新天新地并在恩典长进",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    }
+  ]
+}

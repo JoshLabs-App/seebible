@@ -1,0 +1,44 @@
+{
+  "cityId": "rome_patmos",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-09",
+  "sources": [
+    {
+      "id": "src_rome_patmos_openbible_geo",
+      "title": "OpenBible.info 罗马、亚壁古道、马耳他与拔摩岛地理基准",
+      "authority": "OpenBible.info + Parco Archeologico del Colosseo",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "openbible-geo.json",
+      "sha256": "7500da86c8db93311ef58e577cf2d0a47b63674a394128a316167bada3109e18"
+    },
+    {
+      "id": "src_rome_patmos_primary_texts",
+      "title": "使徒末后行程与启示录一手原典（徒 27–28 / 提后 4 / 启 1–3）",
+      "authority": "圣经和合本 + Casson Ancient Ships",
+      "referenceUrls": [
+        "https://www.biblegateway.com/",
+        "https://scaife.perseus.org/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "primary-texts.md",
+      "sha256": "2dd4d3e5615bf9df69a30e3c7b48306e42fcfa8de6906f3ab3608fcbbac36218"
+    },
+    {
+      "id": "src_rome_patmos_arch_benchmarks",
+      "title": "罗马斗兽场断代、运粮船四锚制与老底嘉引水管基准",
+      "authority": "Coarelli Rome + Casson + Laodicea Excavations",
+      "referenceUrls": [
+        "https://colosseo.it/en/",
+        "https://www.parcoarcheologicoappiaantica.it/",
+        "https://laodikeia.pau.edu.tr/",
+        "https://www.culture.gov.gr/"
+      ],
+      "frozenDate": "2026-12-09",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2effe064e906a78e839f913f6b4efb70bcbc5c4338fc6f7e6186b16fc5db4147"
+    }
+  ]
+}

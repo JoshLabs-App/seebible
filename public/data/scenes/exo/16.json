@@ -1,0 +1,140 @@
+{
+ "book": "exo",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "百姓到汛的旷野发怨言，神在云中显荣光应许赐粮。晚上鹌鹑飞来遮满营地，早晨露水上升后地面出现如白霜的小圆物吗哪，百姓按日收取俄梅珥，第六日收双倍、第七安息日歇息；摩西命亚伦拿一个罐子盛一满俄梅珥吗哪留作世世代代纪念。",
+ "place": {
+  "id": "ex_elim",
+  "zh": "汛的旷野",
+  "ref": "出 16:1"
+ },
+ "time": {
+  "zh": "晚上有鹌鹑、早晨有吗哪",
+  "ref": "出 16:13",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-36",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    -1.5
+   ],
+   "action": "汛的旷野以色列营地",
+   "ref": "出 16:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "10-12",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "耶和华的荣光在云中向百姓显现",
+   "ref": "出 16:10",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-36",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "向百姓宣告天降吗哪与安息日条例",
+   "ref": "出 16:6",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-36",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.5,
+    0.2
+   ],
+   "action": "向会众传话并遵命拿罐盛一满俄梅珥吗哪存留",
+   "ref": "出 16:9",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-13",
+   "id": "quail",
+   "asset": "fauna.quail",
+   "at": [
+    2.4,
+    0.8
+   ],
+   "count": 3,
+   "spread": 0.65,
+   "action": "晚上飞来遮满营地的鹌鹑",
+   "ref": "出 16:13",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "14-36",
+   "id": "manna",
+   "asset": "prop.manna_gold_jar",
+   "at": [
+    -1.8,
+    0.9
+   ],
+   "action": "早晨所降吗哪及盛一满俄梅珥留存的罐",
+   "ref": "出 16:33",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-36",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    1.9
+   ],
+   "action": "以色列全会众每日早晨按需收取吗哪",
+   "ref": "出 16:2",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "汛的旷野怨言与云中荣光",
+   "focus": [
+    "camp_tent",
+    "pillar_cloud",
+    "moses",
+    "aaron",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-36",
+   "title": "晚上鹌鹑早晨吗哪与盛罐存留",
+   "focus": [
+    "moses",
+    "aaron",
+    "quail",
+    "manna",
+    "israelites"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "book": "dan",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "玛代王大利乌元年，但以理查考先知耶利米的书得知耶路撒冷荒凉七十年为满，便禁食披麻蒙灰为本国与圣城认罪祷告；约在献晚祭的时候蒙启示「七十个七」的预言。（天使加百列按规则不立像。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦",
+  "ref": "但 9:1"
+ },
+ "time": {
+  "zh": "约在献晚祭的时候",
+  "ref": "但 9:21",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "daniel",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "查考耶利米书卷并披麻禁食为圣城认罪祈祷",
+   "ref": "但 9:2",
+   "verses": "1-27",
+   "registered": true,
+   "label": "但以理"
+  },
+  {
+   "id": "jer_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记有耶路撒冷荒凉七十年预言的耶利米书卷",
+   "ref": "但 9:2",
+   "verses": "1-27",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-19",
+   "title": "查七十年预言披麻为圣城祷告",
+   "focus": [
+    "daniel",
+    "jer_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "20-27",
+   "title": "献晚祭时领受七十个七启示",
+   "focus": [
+    "daniel"
+   ]
+  }
+ ]
+}

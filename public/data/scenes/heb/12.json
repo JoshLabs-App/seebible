@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "既有云彩般见证人围着，当脱去重担罪累、仰望忍受十字架苦难的耶稣，并视神鞭打为父管教，经练后结出义的平安果子。戒如以扫轻看长子名分；指信徒非来那火焰震动的西乃山，乃来到千万天使与新约中保耶稣所在的锡安山，当感恩虔诚事奉。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 12:1",
+      "verses": "1-29",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "仰望耶稣忍受管教奔前路",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "14-29",
+      "title": "来到天上锡安山得不能震国",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 16,
+  "status": "reviewed",
+  "description": "阐明人心筹算而定事在于耶和华，公道天平与法码皆属他，国位靠公义坚立；良言如同蜂房甜润，骄傲在败坏以先，白发在公义道上为荣耀冠冕，治服己心强如取城，签在怀里定事由神。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 16:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 16:1",
+      "verses": "1-33",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-33",
+      "title": "人心筹算神指引与白发为荣",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

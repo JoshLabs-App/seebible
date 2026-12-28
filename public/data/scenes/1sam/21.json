@@ -1,0 +1,195 @@
+{
+ "book": "1sam",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "大卫独自逃到挪伯见祭司亚希米勒，向他求食物和兵器，亚希米勒将耶和华面前撤下的陈设饼和裹在布中放在以弗得后边的歌利亚之刀给他，扫罗司牧长以东人多益当日在场。随后大卫逃往迦特王亚吉处，被臣仆认出后甚惧怕，在城门门扇上胡写乱画、装疯使唾沫流在胡子上脱身。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "挪伯 · 圣所",
+  "ref": "撒上 21:1"
+ },
+ "time": {
+  "zh": "更换新陈设饼之日",
+  "ref": "撒上 21:6",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "nob_tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    -3.2
+   ],
+   "action": "挪伯耶和华的圣所帐幕",
+   "ref": "撒上 21:1",
+   "verses": "1-9",
+   "registered": true
+  },
+  {
+   "id": "showbread",
+   "asset": "prop.showbread",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -1.4
+   ],
+   "action": "从耶和华面前撤下的陈设饼圣饼",
+   "ref": "撒上 21:6",
+   "verses": "3-6",
+   "registered": true
+  },
+  {
+   "id": "ephod",
+   "asset": "prop.ephod_breastplate",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -1.4
+   ],
+   "action": "安放歌利亚刀在其后边的以弗得",
+   "ref": "撒上 21:9",
+   "verses": "9",
+   "registered": true
+  },
+  {
+   "id": "goliath_sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.8
+   ],
+   "action": "大卫在以拉谷杀歌利亚所得、裹在布中的刀",
+   "ref": "撒上 21:9",
+   "verses": "8-9",
+   "registered": true
+  },
+  {
+   "id": "david_nob",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    -0.2
+   ],
+   "action": "独自来到挪伯，向亚希米勒求饼与刀剑",
+   "ref": "撒上 21:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "ahimelech",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    -0.2
+   ],
+   "action": "战战兢兢出来迎接大卫，给予圣饼和歌利亚的刀",
+   "ref": "撒上 21:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "亚希米勒"
+  },
+  {
+   "id": "doeg",
+   "asset": "person.doeg.idumean",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    -0.8
+   ],
+   "action": "扫罗的司牧长以东人多益，当日留在耶和华面前目睹一切",
+   "ref": "撒上 21:7",
+   "verses": "7",
+   "registered": true,
+   "label": "多益"
+  },
+  {
+   "id": "gath_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -3.0
+   ],
+   "action": "迦特城门，大卫在门扇上胡写乱画",
+   "ref": "撒上 21:13",
+   "verses": "10-15",
+   "registered": true
+  },
+  {
+   "id": "david_gath",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.2
+   ],
+   "action": "逃到迦特见亚吉，在众人面前装疯使唾沫流在胡子上",
+   "ref": "撒上 21:10",
+   "verses": "10-15",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_nob"
+  },
+  {
+   "id": "achish",
+   "asset": "person.achish.king",
+   "anchor": "center",
+   "at": [
+    3.8,
+    -0.6
+   ],
+   "action": "迦特王亚吉，见大卫疯狂而不收留",
+   "ref": "撒上 21:10",
+   "verses": "10-15",
+   "registered": true,
+   "label": "亚吉"
+  },
+  {
+   "id": "achish_servants",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    4.6,
+    0.2
+   ],
+   "action": "认出大卫并带到亚吉面前的臣仆",
+   "ref": "撒上 21:11",
+   "verses": "11-15",
+   "registered": true,
+   "label": "亚吉臣仆"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "挪伯圣所 · 求陈设饼与歌利亚刀",
+   "focus": [
+    "nob_tabernacle",
+    "showbread",
+    "ephod",
+    "goliath_sword",
+    "david_nob",
+    "ahimelech",
+    "doeg"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-15",
+   "title": "逃往迦特 · 在亚吉前装疯脱身",
+   "focus": [
+    "gath_gate",
+    "david_gath",
+    "achish",
+    "achish_servants"
+   ]
+  }
+ ]
+}

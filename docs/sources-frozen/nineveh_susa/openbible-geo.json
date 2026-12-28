@@ -1,0 +1,13 @@
+{
+  "cityId": "nineveh_susa",
+  "sourceName": "OpenBible.info Bible Geocoding (CC-BY) & British Museum / Louvre Surveys",
+  "sourceUrl": "https://www.openbible.info/geo/",
+  "frozenDate": "2026-12-09",
+  "notes": "新亚述帝国都城尼尼微（底格里斯河东岸，今摩苏尔附近）、犹大重镇拉吉（Tel Lachish）与阿契美尼德波斯冬都书珊（Susa）。",
+  "locations": [
+    { "id": "nineveh_kuyunjik", "nameZh": "尼尼微（库云吉克山丘与城墙）", "nameEn": "Nineveh", "lat": 36.359000, "lon": 43.153000, "elevationM": 230, "certainty": "考古确凿", "note": "底格里斯河东岸，总周长约 12 km，有内尔伽勒门、阿达德门、马什基门等城门（西拿基立王铭先后记 14、15、18 座）" },
+    { "id": "tel_lachish", "nameZh": "犹大拉吉（Tel Lachish）", "nameEn": "Lachish", "lat": 31.565000, "lon": 34.849000, "elevationM": 265, "certainty": "考古确凿", "note": "犹大王国第二大设防重镇，公元前 701 年被西拿基立攻破，并留存现今所见古代世界唯一完好亚述攻城土坡" },
+    { "id": "susa_shushan", "nameZh": "书珊城（Susa / Shushan）", "nameEn": "Susa", "lat": 32.189000, "lon": 48.248000, "elevationM": 80, "certainty": "考古确凿", "note": "今伊朗胡齐斯坦省舒什，大流士一世与亚哈随鲁/薛西斯冬宫（Apadana）所在" },
+    { "id": "persepolis_reference", "nameZh": "波斯波利斯（万邦朝贡石阶参照）", "nameEn": "Persepolis", "lat": 29.935200, "lon": 52.891600, "elevationM": 1630, "certainty": "考古确凿", "note": "大流士一世及薛西斯大王同期兴建，完美保存与书珊同款阿帕达纳宫殿阶梯与列国使臣浮雕" }
+  ]
+}

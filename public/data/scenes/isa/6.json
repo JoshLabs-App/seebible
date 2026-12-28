@@ -1,0 +1,64 @@
+{
+ "book": "isa",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "乌西雅王崩的那年，以赛亚在圣殿见主高高宝座与撒拉弗的异象，自叹嘴唇不洁蒙红炭洁口，随即应召说「我在这里，请差遣我」，领受向百姓宣讲的使命。（高高宝座、撒拉弗与城邑荒凉橡树比喻按规则不画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "赛 6:1"
+ },
+ "time": {
+  "zh": "乌西雅王崩的那年",
+  "ref": "赛 6:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在圣殿蒙召认罪并应召受差遣",
+   "ref": "赛 6:5",
+   "verses": "1-13",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录蒙召使命与宣讲之言的书卷",
+   "ref": "赛 6:8",
+   "verses": "8-13",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "圣殿见主宝座异象红炭洁口",
+   "focus": [
+    "isaiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-13",
+   "title": "领受向百姓宣讲荒凉之使命",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

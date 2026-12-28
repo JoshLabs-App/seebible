@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 105,
+  "status": "reviewed",
+  "description": "诗人呼召称谢传扬耶和华的奇事，追述神永远记念与亚伯拉罕所立之约，在饥荒前差约瑟先下埃及并被立为王家之主，后差摩西亚伦行神迹降灾击打葡萄树与无花果树，铺云彩遮盖、夜间火光照耀，开磐石流水领民出离守律法。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 105:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 105:39",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 105:1",
+      "verses": "1-45",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-45",
+      "title": "追述神守亚伯拉罕约领民出埃及",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

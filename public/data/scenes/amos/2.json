@@ -1,0 +1,65 @@
+{
+ "book": "amos",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "宣告摩押因焚烧以东王骸骨必遭火灭，犹大人因厌弃耶和华训诲、随从列祖虚假偶像，神必降火烧灭耶路撒冷的宫殿。；斥以色列为银子和鞋卖义人穷人、父子行淫、坛旁饮受罚之酒，忘神出埃及之恩却禁先知预言；宣告神必压之，勇士必赤身逃跑。（非叙事神谕与异象章，安静宣讲背景，不将异象或比喻画成实物。）",
+ "place": {
+  "id": "ke_tekoa",
+  "zh": "提哥亚（论摩押犹大）",
+  "ref": "摩 2:1"
+ },
+ "time": {
+  "zh": "大地震前二年",
+  "ref": "摩 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "amos",
+   "asset": "person.amos.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "提哥亚牧人先知阿摩司宣讲神谕",
+   "ref": "摩 2:1",
+   "verses": "1-16",
+   "registered": true,
+   "label": "阿摩司"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录阿摩司所宣讲默示的书卷",
+   "ref": "摩 2:1",
+   "verses": "1-16",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "宣判摩押与厌弃训诲的犹大",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-16",
+   "title": "谴责以色列卖穷人亵渎圣名",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  }
+ ]
+}

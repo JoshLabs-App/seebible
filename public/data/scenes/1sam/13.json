@@ -1,0 +1,284 @@
+{
+ "book": "1sam",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "扫罗选三千人分驻密抹与基比亚；约拿单攻破迦巴非利士防营，扫罗吹角招聚众民至吉甲。非利士人率大军战车马兵安营密抹，百姓惊惶藏入山洞坑穴或渡约旦河。扫罗在吉甲等七日未见撒母耳，见民散去便勉强献燔祭，随即被刚到来的撒母耳责备王位必不长久。此后扫罗与约拿单率约六百人驻迦巴，当时以色列无铁匠，仅二人有刀有枪。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "吉甲 · 迦巴 · 密抹",
+  "ref": "撒上 13:4"
+ },
+ "time": {
+  "zh": "等候七日至密抹对峙",
+  "ref": "撒上 13:8",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jonathan",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "率一千人驻基比亚并攻破迦巴非利士防营",
+   "ref": "撒上 13:3",
+   "verses": "2-3",
+   "registered": true,
+   "label": "约拿单"
+  },
+  {
+   "id": "philistine_garrison",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.5
+   ],
+   "action": "迦巴与密抹的非利士防营营寨",
+   "ref": "撒上 13:3",
+   "verses": "3-5",
+   "registered": true
+  },
+  {
+   "id": "shofar",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.6
+   ],
+   "action": "扫罗在遍地吹响招聚希伯来人的号角",
+   "ref": "撒上 13:3",
+   "verses": "3-4",
+   "registered": true
+  },
+  {
+   "id": "philistine_chariot",
+   "asset": "prop.canaan_iron_chariot",
+   "anchor": "center",
+   "count": 2,
+   "spread": 0.7,
+   "at": [
+    2.2,
+    -0.6
+   ],
+   "action": "非利士人安营在伯亚文东边密抹的战车",
+   "ref": "撒上 13:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "philistine_horsemen",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "count": 4,
+   "spread": 0.6,
+   "at": [
+    2.8,
+    0.2
+   ],
+   "action": "随同出战安营密抹的非利士马兵战马",
+   "ref": "撒上 13:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "philistine_troops",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.9
+   ],
+   "action": "安营密抹并分三队出来掠夺的非利士步兵与防兵",
+   "ref": "撒上 13:5",
+   "verses": "5-23",
+   "registered": true,
+   "label": "非利士军"
+  },
+  {
+   "id": "israel_hiding",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.9
+   ],
+   "action": "见危急窘迫藏入山洞丛林坑中或过约旦河的百姓",
+   "ref": "撒上 13:6",
+   "verses": "6-7",
+   "registered": true,
+   "label": "躲藏百姓"
+  },
+  {
+   "id": "saul_gilgal",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0
+   ],
+   "action": "在吉甲等七日勉强献燔祭受责，后上到便雅悯的基比亚与迦巴",
+   "ref": "撒上 13:9",
+   "verses": "1-15",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      -1.8,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gilgal_altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.8
+   ],
+   "action": "扫罗在吉甲勉强献上燔祭之处",
+   "ref": "撒上 13:9",
+   "verses": "8-12",
+   "registered": true
+  },
+  {
+   "id": "samuel",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.2
+   ],
+   "action": "到吉甲责备扫罗未守命令、宣告王位必不长久，随后上基比亚",
+   "ref": "撒上 13:10",
+   "verses": "10-15",
+   "registered": true,
+   "label": "撒母耳",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      -1.2,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_600",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.5
+   ],
+   "action": "跟随扫罗和约拿单住在便雅悯迦巴的约六百人",
+   "ref": "撒上 13:15",
+   "verses": "15-22",
+   "registered": true,
+   "label": "六百勇士"
+  },
+  {
+   "id": "jonathan_geba",
+   "asset": "person.jonathan.young",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.2
+   ],
+   "action": "随扫罗驻守便雅悯迦巴，手中有刀有枪",
+   "ref": "撒上 13:16",
+   "verses": "16-23",
+   "registered": true,
+   "label": "约拿单",
+   "enterFrom": "jonathan"
+  },
+  {
+   "id": "spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.1
+   ],
+   "action": "惟独扫罗和约拿单手里所有的枪",
+   "ref": "撒上 13:22",
+   "verses": "22",
+   "registered": true
+  },
+  {
+   "id": "sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.1
+   ],
+   "action": "惟独扫罗和约拿单手里所有的刀",
+   "ref": "撒上 13:22",
+   "verses": "22",
+   "registered": true
+  },
+  {
+   "id": "plow_tools",
+   "asset": "prop.plow_sickle",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.9
+   ],
+   "action": "因无铁匠需下到非利士人处打磨的锄犁斧铲农具",
+   "ref": "撒上 13:20",
+   "verses": "20-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "攻迦巴防营 · 非利士车骑压境",
+   "focus": [
+    "jonathan",
+    "philistine_garrison",
+    "shofar",
+    "philistine_chariot",
+    "philistine_horsemen",
+    "philistine_troops",
+    "israel_hiding",
+    "saul_gilgal"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-15",
+   "title": "吉甲等七日 · 越分献祭受撒母耳责备",
+   "focus": [
+    "saul_gilgal",
+    "gilgal_altar",
+    "samuel",
+    "israel_600"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-23",
+   "title": "驻迦巴对峙 · 以色列无铁匠唯二人有刀枪",
+   "focus": [
+    "jonathan_geba",
+    "israel_600",
+    "philistine_troops",
+    "spear",
+    "sword",
+    "plow_tools"
+   ]
+  }
+ ]
+}

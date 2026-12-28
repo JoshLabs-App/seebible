@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 29,
+  "status": "reviewed",
+  "description": "大卫呼召神的众子将荣耀能力归给耶和华，以圣洁妆饰敬拜；描绘耶和华的声音大有能力威严，发在大水之上打雷、震碎利巴嫩的香柏树使之跳跃如牛犊、使火焰分岔、震动加低斯旷野并惊动母鹿落胎；洪水泛滥之时神坐着为王，必赐力量与平安给百姓。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 29:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 29:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 29:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "耶和华大水之上发声显荣",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

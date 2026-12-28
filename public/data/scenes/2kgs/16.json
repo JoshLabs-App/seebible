@@ -1,0 +1,390 @@
+{
+  "book": "2kgs",
+  "chapter": 16,
+  "status": "reviewed",
+  "description": "犹大王亚哈斯二十岁登基，在耶路撒冷作王十六年，不行大卫的正事，效法以色列诸王，在邱坛、山岗上、各青翠树下献祭烧香。亚兰王利汛和以色列王比加上来攻打耶路撒冷，围困亚哈斯却不能胜他；亚哈斯将耶和华殿里和王宫府库里的金银送给亚述王，差使者求他来救，亚述王攻取大马色，杀了利汛。亚哈斯上大马色迎接亚述王，看见一座坛，画了图样送给祭司乌利亚；乌利亚照图样建了坛，王回来在坛上献祭，把铜坛挪到新坛北边，又把盆从座上挪下，把铜海从铜牛上搬下来放在铺石地。亚哈斯死后葬在大卫城，儿子希西家接续他作王。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷与大马色",
+    "ref": "王下 16:2"
+  },
+  "time": {
+    "zh": "亚哈斯年间，各段相隔数年",
+    "ref": "王下 16:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "ahaz",
+      "asset": "person.ahaz.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "在耶路撒冷作王，在邱坛上献祭烧香",
+      "ref": "王下 16:2",
+      "verses": "1-4",
+      "registered": true,
+      "label": "亚哈斯"
+    },
+    {
+      "id": "high_place",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -1.0
+      ],
+      "action": "亚哈斯在邱坛上献祭烧香的坛",
+      "ref": "王下 16:4",
+      "verses": "4",
+      "registered": true
+    },
+    {
+      "id": "jer_wall",
+      "asset": "building.jerusalem_wall",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -1.7
+      ],
+      "action": "被亚兰王和以色列王围困的耶路撒冷",
+      "ref": "王下 16:5",
+      "verses": "5-8",
+      "registered": true
+    },
+    {
+      "id": "ahaz_siege",
+      "asset": "person.ahaz.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "被围困，差使者求亚述王来救",
+      "ref": "王下 16:5",
+      "verses": "5-8",
+      "registered": true,
+      "label": "亚哈斯"
+    },
+    {
+      "id": "rezin",
+      "asset": "person.rezin.king",
+      "anchor": "center",
+      "at": [
+        2.0,
+        -0.3
+      ],
+      "action": "上来攻打耶路撒冷的亚兰王",
+      "ref": "王下 16:5",
+      "verses": "5-6",
+      "registered": true,
+      "label": "利汛"
+    },
+    {
+      "id": "pekah",
+      "asset": "person.pekah.king",
+      "anchor": "center",
+      "at": [
+        2.9,
+        0.6
+      ],
+      "action": "上来攻打耶路撒冷的以色列王",
+      "ref": "王下 16:5",
+      "verses": "5",
+      "registered": true,
+      "label": "比加"
+    },
+    {
+      "id": "allied_army",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.9
+      ],
+      "action": "亚兰和以色列的军兵（小群示意）",
+      "ref": "王下 16:5",
+      "verses": "5",
+      "registered": true,
+      "label": "联军",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "envoy_assyria",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.5,
+        0.6
+      ],
+      "action": "亚哈斯差往亚述王那里的使者",
+      "ref": "王下 16:7",
+      "verses": "7",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "gift",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.9
+      ],
+      "action": "送给亚述王为礼物的殿里和府库的金银",
+      "ref": "王下 16:8",
+      "verses": "8",
+      "registered": true
+    },
+    {
+      "id": "temple_gift",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -1.7
+      ],
+      "action": "金银取自耶和华的殿",
+      "ref": "王下 16:8",
+      "verses": "8",
+      "registered": true
+    },
+    {
+      "id": "ahaz_dam",
+      "asset": "person.ahaz.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "上大马色迎接亚述王，看见一座坛",
+      "ref": "王下 16:10",
+      "verses": "10",
+      "registered": true,
+      "label": "亚哈斯"
+    },
+    {
+      "id": "assyrian_king",
+      "asset": "person.tiglath_pileser.prime",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.2
+      ],
+      "action": "攻取大马色的亚述王提革拉毗尼色",
+      "ref": "王下 16:10",
+      "verses": "9-10",
+      "registered": true,
+      "label": "亚述王"
+    },
+    {
+      "id": "dam_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.2
+      ],
+      "action": "亚哈斯在大马色看见的一座坛",
+      "ref": "王下 16:10",
+      "verses": "10",
+      "registered": true
+    },
+    {
+      "id": "plan",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.8
+      ],
+      "action": "照坛的样式画好的图样，送给祭司乌利亚",
+      "ref": "王下 16:10",
+      "verses": "10",
+      "registered": true
+    },
+    {
+      "id": "temple_jer",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.8
+      ],
+      "action": "耶和华的殿，铜坛在殿前",
+      "ref": "王下 16:14",
+      "verses": "11-18",
+      "registered": true
+    },
+    {
+      "id": "urijah",
+      "asset": "person.urijah_priest.priest",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.3
+      ],
+      "action": "照图样建坛的祭司，照王所吩咐的行",
+      "ref": "王下 16:11",
+      "verses": "11-16",
+      "registered": true,
+      "label": "乌利亚"
+    },
+    {
+      "id": "ahaz_altar",
+      "asset": "person.ahaz.king",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.5
+      ],
+      "action": "从大马色回来，在新坛上献祭",
+      "ref": "王下 16:12",
+      "verses": "12-17",
+      "registered": true,
+      "label": "亚哈斯"
+    },
+    {
+      "id": "new_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.6
+      ],
+      "action": "乌利亚照图样建的新坛",
+      "ref": "王下 16:11",
+      "verses": "11-16",
+      "registered": true
+    },
+    {
+      "id": "bronze_altar",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -0.6
+      ],
+      "action": "被挪到新坛北边的铜坛",
+      "ref": "王下 16:14",
+      "verses": "14-16",
+      "registered": true
+    },
+    {
+      "id": "water_stand",
+      "asset": "prop.bronze_water_stand",
+      "anchor": "center",
+      "at": [
+        2.8,
+        0.6
+      ],
+      "action": "被打掉心子、把盆挪下的盆座",
+      "ref": "王下 16:17",
+      "verses": "17",
+      "registered": true
+    },
+    {
+      "id": "bronze_sea",
+      "asset": "prop.bronze_sea_oxen",
+      "anchor": "center",
+      "at": [
+        -2.8,
+        0.7
+      ],
+      "action": "从铜牛上搬下来、放在铺石地的铜海",
+      "ref": "王下 16:17",
+      "verses": "17",
+      "registered": true
+    },
+    {
+      "id": "ahaz_tomb",
+      "asset": "building.tomb",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        -1.4
+      ],
+      "action": "大卫城他列祖的坟地，亚哈斯葬在那里",
+      "ref": "王下 16:20",
+      "verses": "20",
+      "registered": true
+    },
+    {
+      "id": "hezekiah",
+      "asset": "person.hezekiah.king",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "接续亚哈斯作王的儿子",
+      "ref": "王下 16:20",
+      "verses": "20",
+      "registered": true,
+      "label": "希西家"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "亚哈斯作王行恶",
+      "focus": [
+        "ahaz",
+        "high_place"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-8",
+      "title": "亚兰以色列围城亚哈斯求亚述",
+      "focus": [
+        "jer_wall",
+        "ahaz_siege",
+        "rezin",
+        "pekah",
+        "allied_army",
+        "envoy_assyria",
+        "gift",
+        "temple_gift"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "9-10",
+      "title": "亚哈斯在大马色见坛",
+      "focus": [
+        "ahaz_dam",
+        "assyrian_king",
+        "dam_altar",
+        "plan"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "11-18",
+      "title": "乌利亚建新坛亚哈斯献祭",
+      "focus": [
+        "temple_jer",
+        "urijah",
+        "ahaz_altar",
+        "new_altar",
+        "bronze_altar",
+        "water_stand",
+        "bronze_sea"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "19-20",
+      "title": "亚哈斯葬大卫城希西家接位",
+      "focus": [
+        "ahaz_tomb",
+        "hezekiah"
+      ]
+    }
+  ]
+}

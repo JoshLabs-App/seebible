@@ -1,0 +1,89 @@
+{
+ "book": "exo",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "神在西奈山亲自向以色列人颁布十诫。众百姓见雷轰、闪电、角声、山上冒烟便发颤远远站立，求摩西向他们说话以免听神声音致死；摩西挨近神所在的幽暗之中领受不可造金银像与筑土坛、未凿石坛之例。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山",
+  "ref": "出 20:18"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 20:18",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-26",
+   "id": "sinai_glory",
+   "asset": "prop.sinai_thunder_fire_cloud",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈山上雷轰闪电冒烟与幽暗云彩",
+   "ref": "出 20:18",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-26",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.4
+   ],
+   "action": "安慰发颤的百姓并挨近幽暗领受神言",
+   "ref": "出 20:20",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      0,
+      -0.7
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-21",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "百姓见雷轰冒烟发颤远远站立",
+   "ref": "出 20:18",
+   "label": "众百姓",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "西奈山颁布十诫",
+   "focus": [
+    "sinai_glory",
+    "moses"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-26",
+   "title": "百姓远站与摩西挨近幽暗",
+   "focus": [
+    "sinai_glory",
+    "moses",
+    "israelites"
+   ]
+  }
+ ]
+}

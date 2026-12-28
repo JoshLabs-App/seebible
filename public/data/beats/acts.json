@@ -1,0 +1,2555 @@
+{
+  "version": 1,
+  "bookId": "acts",
+  "people": {
+    "jesus": {
+      "zh": "耶稣",
+      "figureId": "jesus"
+    },
+    "peter": {
+      "zh": "彼得",
+      "figureId": "peter"
+    },
+    "john": {
+      "zh": "约翰",
+      "figureId": "约翰"
+    },
+    "james_zebedee": {
+      "zh": "雅各（西庇太的儿子）"
+    },
+    "andrew": {
+      "zh": "安得烈"
+    },
+    "philip_apostle": {
+      "zh": "腓力"
+    },
+    "thomas": {
+      "zh": "多马"
+    },
+    "bartholomew": {
+      "zh": "巴多罗买"
+    },
+    "matthew": {
+      "zh": "马太"
+    },
+    "james_alphaeus": {
+      "zh": "雅各（亚勒腓的儿子）"
+    },
+    "simon_zealot": {
+      "zh": "西门（奋锐党）"
+    },
+    "judas_son_of_james": {
+      "zh": "犹大（雅各的儿子）"
+    },
+    "mary_mother": {
+      "zh": "马利亚",
+      "figureId": "mary-mother-of-jesus"
+    },
+    "joseph_barsabbas": {
+      "zh": "约瑟（巴撒巴）"
+    },
+    "matthias": {
+      "zh": "马提亚"
+    },
+    "lame_man_gate": {
+      "zh": "美门生来瘸腿者"
+    },
+    "annas": {
+      "zh": "亚那"
+    },
+    "caiaphas": {
+      "zh": "该亚法"
+    },
+    "barnabas": {
+      "zh": "巴拿巴",
+      "figureId": "巴拿巴"
+    },
+    "ananias_jerusalem": {
+      "zh": "亚拿尼亚"
+    },
+    "sapphira": {
+      "zh": "撒非喇"
+    },
+    "gamaliel": {
+      "zh": "迦玛列"
+    },
+    "stephen": {
+      "zh": "司提反",
+      "figureId": "司提反"
+    },
+    "philip": {
+      "zh": "腓利",
+      "figureId": "腓利"
+    },
+    "prochorus": {
+      "zh": "伯罗哥罗"
+    },
+    "nicanor": {
+      "zh": "尼迦挪"
+    },
+    "timon": {
+      "zh": "提门"
+    },
+    "parmenas": {
+      "zh": "巴米拿"
+    },
+    "nicolas": {
+      "zh": "尼哥拉"
+    },
+    "saul": {
+      "zh": "扫罗",
+      "figureId": "paul"
+    },
+    "simon_magus": {
+      "zh": "西门（行邪术的）"
+    },
+    "ethiopian_eunuch": {
+      "zh": "埃提阿伯太监"
+    },
+    "ananias_damascus": {
+      "zh": "亚拿尼亚（大马色门徒）"
+    },
+    "aeneas": {
+      "zh": "以尼雅"
+    },
+    "tabitha": {
+      "zh": "大比大（多加）"
+    },
+    "cornelius": {
+      "zh": "哥尼流"
+    },
+    "agabus": {
+      "zh": "亚迦布"
+    },
+    "herod_agrippa_i": {
+      "zh": "希律王"
+    },
+    "rhoda": {
+      "zh": "罗大"
+    },
+    "james": {
+      "zh": "雅各",
+      "figureId": "james-apostle"
+    },
+    "blastus": {
+      "zh": "伯拉斯都"
+    },
+    "john_mark": {
+      "zh": "约翰（马可）"
+    },
+    "simeon_niger": {
+      "zh": "西面（尼结）"
+    },
+    "lucius": {
+      "zh": "路求"
+    },
+    "manaen": {
+      "zh": "马念"
+    },
+    "sergius_paulus": {
+      "zh": "士求保罗"
+    },
+    "bar_jesus": {
+      "zh": "巴耶稣（以吕马）"
+    },
+    "paul": {
+      "zh": "保罗",
+      "figureId": "paul"
+    },
+    "lame_man_lystra": {
+      "zh": "路司得生来瘸腿者"
+    },
+    "judas_barsabbas": {
+      "zh": "犹大（巴撒巴）"
+    },
+    "silas": {
+      "zh": "西拉"
+    },
+    "timothy": {
+      "zh": "提摩太",
+      "figureId": "提摩太"
+    },
+    "luke": {
+      "zh": "路加（我们）"
+    },
+    "lydia": {
+      "zh": "吕底亚"
+    },
+    "slave_girl_philippi": {
+      "zh": "被巫鬼所附的使女"
+    },
+    "jailer_philippi": {
+      "zh": "腓立比禁卒"
+    },
+    "jason": {
+      "zh": "耶孙"
+    },
+    "dionysius": {
+      "zh": "丢尼修"
+    },
+    "damaris": {
+      "zh": "大马哩"
+    },
+    "aquila": {
+      "zh": "亚居拉"
+    },
+    "priscilla": {
+      "zh": "百基拉"
+    },
+    "titius_justus": {
+      "zh": "提多犹士都"
+    },
+    "crispus": {
+      "zh": "基利司布"
+    },
+    "gallio": {
+      "zh": "迦流"
+    },
+    "sosthenes": {
+      "zh": "所提尼"
+    },
+    "apollos": {
+      "zh": "亚波罗"
+    },
+    "erastus": {
+      "zh": "以拉都"
+    },
+    "demetrius": {
+      "zh": "底米丢"
+    },
+    "gaius_macedonia": {
+      "zh": "该犹（马其顿人）"
+    },
+    "aristarchus": {
+      "zh": "亚里达古"
+    },
+    "alexander_ephesus": {
+      "zh": "亚力山大"
+    },
+    "town_clerk_ephesus": {
+      "zh": "以弗所城里书记"
+    },
+    "sopater": {
+      "zh": "所巴特"
+    },
+    "secundus": {
+      "zh": "西公都"
+    },
+    "gaius_derbe": {
+      "zh": "该犹（特庇人）"
+    },
+    "tychicus": {
+      "zh": "推基古"
+    },
+    "trophimus": {
+      "zh": "特罗非摩"
+    },
+    "eutychus": {
+      "zh": "犹推古"
+    },
+    "mnason": {
+      "zh": "拿孙"
+    },
+    "claudius_lysias": {
+      "zh": "革老丢吕西亚（千夫长）"
+    },
+    "ananias_high_priest": {
+      "zh": "大祭司亚拿尼亚"
+    },
+    "pauls_nephew": {
+      "zh": "保罗的外甥"
+    },
+    "felix": {
+      "zh": "腓力斯"
+    },
+    "tertullus": {
+      "zh": "帖土罗"
+    },
+    "drusilla": {
+      "zh": "土西拉"
+    },
+    "festus": {
+      "zh": "非斯都"
+    },
+    "agrippa": {
+      "zh": "亚基帕王"
+    },
+    "bernice": {
+      "zh": "百尼基"
+    },
+    "julius": {
+      "zh": "犹流"
+    },
+    "publius": {
+      "zh": "部百流"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "复活主显现四十天应许圣灵",
+        "event": "耶稣受害后四十天之久显给使徒看并讲说神国的事，嘱咐他们不要离开耶路撒冷，等候父所应许的圣灵洗。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "橄榄山",
+        "placeRef": "徒 1:4",
+        "cast": [
+          "jesus",
+          "peter",
+          "john",
+          "james_zebedee",
+          "andrew"
+        ],
+        "placeNote": "徒 1:9-12 记耶稣在橄榄山升天，台口取耶路撒冷东侧橄榄山顶示意。",
+        "stage": {
+          "lat": 31.7785,
+          "lon": 35.2455,
+          "label": "橄榄山",
+          "clearKm": 3
+        }
+      },
+      {
+        "from": 6,
+        "to": 11,
+        "title": "橄榄山被云彩接去升天",
+        "event": "门徒问复兴以色列国之时，主应许圣灵降临后从耶路撒冷直到地极作见证，随即被云彩接去上升，二白衣人言他必再来。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "橄榄山",
+        "placeRef": "徒 1:12",
+        "cast": [
+          "jesus",
+          "peter",
+          "john",
+          "james_zebedee",
+          "andrew"
+        ],
+        "approx": true,
+        "placeNote": "徒 1:9-12 记耶稣在橄榄山升天，台口取耶路撒冷东侧橄榄山顶示意。",
+        "stage": {
+          "lat": 31.7785,
+          "lon": 35.2455,
+          "label": "橄榄山",
+          "clearKm": 3
+        }
+      },
+      {
+        "from": 12,
+        "to": 14,
+        "title": "回耶路撒冷楼房同心祷告",
+        "event": "门徒从橄榄山回耶路撒冷上了所住楼房，十一位使徒同几个妇人、耶稣母亲马利亚并弟兄同心合意恒切祷告。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "橄榄山至耶路撒冷楼房",
+        "placeRef": "徒 1:12",
+        "cast": [
+          "peter",
+          "john",
+          "james_zebedee",
+          "andrew",
+          "philip_apostle",
+          "thomas",
+          "bartholomew",
+          "matthew",
+          "james_alphaeus",
+          "simon_zealot",
+          "judas_son_of_james",
+          "mary_mother"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 1:13"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 26,
+        "title": "百二十人聚会摇签补选马提亚",
+        "event": "约一百二十名聚会时，彼得起立议补犹大所丢使徒职分，众人祷告后从巴撒巴约瑟和马提亚中摇签选出马提亚同列使徒。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷聚会处",
+        "placeRef": "徒 1:15",
+        "cast": [
+          "peter",
+          "joseph_barsabbas",
+          "matthias"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "count": 120,
+            "ref": "徒 1:15"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "五旬节圣灵降临说别国乡谈",
+        "event": "五旬节天上有响声如大风吹满屋子，舌头如火焰落在门徒头上，众人被圣灵充满说起别国话来，各国犹太人聚集惊讶。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 2:5",
+        "cast": [
+          "peter",
+          "john",
+          "james_zebedee",
+          "matthias"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 2:6"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 36,
+        "title": "彼得站起证道宣告耶稣为主",
+        "event": "彼得与十一位使徒站起引约珥书与大卫诗篇辩明非醉酒，见证神已立被钉死又复活的拿撒勒人耶稣为主为基督。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 2:14",
+        "quiet": true,
+        "cast": [
+          "peter",
+          "john",
+          "james_zebedee",
+          "matthias"
+        ]
+      },
+      {
+        "from": 37,
+        "to": 41,
+        "title": "众人扎心悔改约添三千门徒",
+        "event": "众人听道扎心问当怎样行，彼得劝各人悔改奉耶稣基督名受洗领受圣灵；领受他话的人受洗，那一天门徒约添了三千人。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 2:14",
+        "cast": [
+          "peter"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "count": 3000,
+            "ref": "徒 2:41"
+          }
+        ]
+      },
+      {
+        "from": 42,
+        "to": 47,
+        "title": "信徒凡物公用恒切聚会擘饼",
+        "event": "信徒恒心遵守使徒教训、彼此交接擘饼祈祷，凡物公用并卖产分给各人，天天同心在殿里且在家中欢喜用饭赞美神。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷圣殿与家中",
+        "placeRef": "徒 2:46",
+        "cast": [
+          "peter",
+          "john"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "徒 2:46"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "圣殿美门口医治生来瘸腿者",
+        "event": "申初彼得约翰上圣殿，在美门口遇生来瘸腿求周济之人，彼得奉拿撒勒人耶稣基督名拉他起来行走跳跃赞美神，百姓满心希奇。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷圣殿美门",
+        "placeRef": "徒 3:2",
+        "cast": [
+          "peter",
+          "john",
+          "lame_man_gate"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "徒 3:2"
+          },
+          {
+            "kind": "temple",
+            "ref": "徒 3:1"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 26,
+        "title": "所罗门廊下劝以色列人悔改",
+        "event": "百姓跑向所罗门廊下，彼得说明那人健壮乃因信耶稣的名，引摩西与众先知预言劝以色列人悔改归正离恶得福。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "圣殿所罗门廊下",
+        "placeRef": "徒 3:11",
+        "quiet": true,
+        "cast": [
+          "peter",
+          "john",
+          "lame_man_gate"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "彼得约翰被拿收押五千男丁信主",
+        "event": "祭司、守殿官与撒都该人恼怒使徒传说死人复活，下手拿住二人押到次日；听道信主的人甚多，男丁数目约到五千。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷圣殿",
+        "placeRef": "徒 4:5",
+        "cast": [
+          "peter",
+          "john"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "count": 5000,
+            "ref": "徒 4:4"
+          }
+        ]
+      },
+      {
+        "from": 5,
+        "to": 22,
+        "title": "公会受审宣告除耶稣别无拯救",
+        "event": "次日官府长老与大祭司亚那该亚法聚集审问，彼得声明除耶稣外别无拯救；官长见治好的人站着无话可驳遂恐吓释放。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷公会",
+        "placeRef": "徒 4:5",
+        "cast": [
+          "peter",
+          "john",
+          "annas",
+          "caiaphas",
+          "lame_man_gate"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 4:10"
+          }
+        ]
+      },
+      {
+        "from": 23,
+        "to": 31,
+        "title": "会友高声祷告聚处震动得圣灵",
+        "event": "二人回会友处述说经过，众人同心高声祷告求主使仆人大放胆量并行神迹；祷告完了聚会地方震动，众人被圣灵充满。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷聚会处",
+        "placeRef": "徒 4:27",
+        "cast": [
+          "peter",
+          "john"
+        ]
+      },
+      {
+        "from": 32,
+        "to": 37,
+        "title": "信徒卖产分给各人与巴拿巴献银",
+        "event": "信的人一心一意凡物公用，卖掉田产房屋放使徒脚前分给各人；生在居比路的利未人约瑟（巴拿巴）也卖田将价银献上。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 4:33",
+        "cast": [
+          "peter",
+          "barnabas"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 4:34"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "亚拿尼亚与撒非喇欺哄而死",
+        "event": "亚拿尼亚与妻撒非喇卖田私留几分价银却谎称全数交上，经彼得责备欺哄圣灵后先后仆倒断气被埋，全教会听见甚惧怕。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 5:16",
+        "cast": [
+          "peter",
+          "ananias_jerusalem",
+          "sapphira"
+        ]
+      },
+      {
+        "from": 12,
+        "to": 16,
+        "title": "所罗门廊下大行神迹医治众人",
+        "event": "主借使徒行许多神迹，病人被抬到街上盼彼得影儿照身，四围城邑带着病人和被污鬼缠磨的人前来，全都得了医治。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "所罗门廊下及耶路撒冷",
+        "placeRef": "徒 5:12",
+        "cast": [
+          "peter"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 5:16"
+          },
+          {
+            "kind": "market",
+            "ref": "徒 5:15"
+          },
+          {
+            "kind": "city",
+            "ref": "徒 5:16"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 26,
+        "title": "使徒下监夜间蒙开监门出外讲道",
+        "event": "大祭司与撒都该人忌恨拿住使徒收在外监；主的使者夜间开监门领出嘱往殿里讲道，天亮差役到监不见人却见其在殿教训。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷监牢与圣殿",
+        "placeRef": "徒 5:21",
+        "cast": [
+          "peter",
+          "john",
+          "caiaphas"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "徒 5:19"
+          },
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "徒 5:20"
+          }
+        ]
+      },
+      {
+        "from": 27,
+        "to": 42,
+        "title": "公会前陈词迦玛列劝众释放使徒",
+        "event": "使徒在公会前直言顺从神不顺从人，教法师迦玛列劝众人不可攻击神；公会鞭打使徒后嘱勿奉耶稣名讲道便释放他们。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷公会",
+        "placeRef": "徒 5:28",
+        "cast": [
+          "peter",
+          "gamaliel",
+          "john",
+          "caiaphas"
+        ],
+        "scene": [
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "徒 5:42"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "按手选立七位执事管理饭食",
+        "event": "因寡妇供给生怨言，十二使徒嘱众选出七位圣灵充满、智慧充足之人管理饭食，使徒专心祈祷传道并按手立司提反腓利等七人。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 6:7",
+        "cast": [
+          "john",
+          "peter",
+          "stephen",
+          "philip",
+          "prochorus",
+          "nicanor",
+          "timon",
+          "parmenas",
+          "nicolas"
+        ]
+      },
+      {
+        "from": 8,
+        "to": 15,
+        "title": "司提反被买假见证捉拿入公会",
+        "event": "司提反行大奇事神迹，各会堂人与之辩论敌不住便买出假见证耸动百姓长老捉他到公会；坐着的人见其面貌好像天使的面貌。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷公会",
+        "placeRef": "徒 6:12",
+        "cast": [
+          "stephen"
+        ],
+        "scene": [
+          {
+            "kind": "synagogue",
+            "ref": "徒 6:9"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 53,
+        "title": "司提反在公会前长篇申诉历史",
+        "event": "大祭司盘问下，司提反综述神拣选亚伯拉罕、搭救约瑟与摩西、颁立帐幕圣殿之史，斥责公会众人硬着颈项杀害那义者。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷公会",
+        "placeRef": "徒 7:1",
+        "quiet": true,
+        "cast": [
+          "stephen"
+        ]
+      },
+      {
+        "from": 54,
+        "to": 60,
+        "title": "司提反望见人子被石头打死殉道",
+        "event": "众人听言极其恼怒，把司提反推到城外用石头打，衣裳放在少年扫罗脚前；司提反看见耶稣站在神右边并求主赦罪而睡。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷城外",
+        "placeRef": "徒 7:58",
+        "cast": [
+          "stephen",
+          "saul"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 7:57"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "耶路撒冷教会大遭逼迫门徒四散",
+        "event": "这日起耶路撒冷教会大遭逼迫，除使徒外门徒分散犹太和撒玛利亚各处传道；虔诚人埋葬司提反，扫罗进各家拉男女下监。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 8:1",
+        "cast": [
+          "saul"
+        ]
+      },
+      {
+        "from": 5,
+        "to": 13,
+        "title": "腓利在撒玛利亚传道与西门受洗",
+        "event": "腓利下撒玛利亚城宣讲基督、逐污鬼治瘫瘸，众人同心听从并男女受洗；连素来行邪术自夸的西门也信了并受洗常随腓利。",
+        "placeId": "ap_jerusalem",
+        "placeNote": "徒 8:5,14 记腓利下撒玛利亚城传道、彼得约翰随后前往，台口取撒玛利亚古城丘（塞巴斯蒂亚）示意。",
+        "placeLabel": "撒玛利亚城",
+        "placeRef": "徒 8:5",
+        "cast": [
+          "philip",
+          "simon_magus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 8:6"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 32.2764,
+          "lon": 35.195,
+          "label": "撒玛利亚城",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 14,
+        "to": 24,
+        "title": "彼得约翰按手与西门欲用钱买权",
+        "event": "耶路撒冷使徒打发彼得约翰来为撒玛利亚信徒按手受圣灵；行邪术的西门拿钱欲买按手赐圣灵的权柄，遭彼得严厉斥责。",
+        "placeId": "ap_jerusalem",
+        "placeNote": "徒 8:5,14 记腓利下撒玛利亚城传道、彼得约翰随后前往，台口取撒玛利亚古城丘（塞巴斯蒂亚）示意。",
+        "placeLabel": "撒玛利亚",
+        "placeRef": "徒 8:14",
+        "cast": [
+          "peter",
+          "john",
+          "simon_magus"
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 32.2764,
+          "lon": 35.195,
+          "label": "撒玛利亚城",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 25,
+        "to": 25,
+        "title": "使徒沿撒玛利亚村庄传道回圣城",
+        "event": "彼得约翰既证明主道而且传讲，就回耶路撒冷去，一路在撒玛利亚好些村庄传扬福音。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "撒玛利亚至耶路撒冷",
+        "placeRef": "徒 8:25",
+        "cast": [
+          "peter",
+          "john"
+        ]
+      },
+      {
+        "from": 26,
+        "to": 39,
+        "title": "旷野路上向埃提阿伯太监施洗",
+        "event": "腓利照主使者指引贴近埃提阿伯太监的车，借以赛亚书对其传讲耶稣，在有水处同下水施洗，随后主的灵把腓利提去。",
+        "placeId": "ap_jerusalem",
+        "placeNote": "徒 8:26 记从耶路撒冷下迦萨那条旷野路，台口取犹大南麓往迦萨古道示意。",
+        "placeLabel": "往迦萨的旷野路",
+        "placeRef": "徒 8:26",
+        "cast": [
+          "philip",
+          "ethiopian_eunuch"
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.5017,
+          "lon": 34.62,
+          "label": "往迦萨的旷野路",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 40,
+        "to": 40,
+        "title": "腓利在亚锁都现身传至该撒利亚",
+        "event": "后来有人在亚锁都遇见腓利；他走遍那地方，在各城宣传福音，直到该撒利亚。",
+        "placeId": "ap_caesarea",
+        "approx": true,
+        "placeLabel": "亚锁都至该撒利亚",
+        "placeRef": "徒 8:40",
+        "cast": [
+          "philip"
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "扫罗往大马色途中见大光呼召",
+        "event": "扫罗领大祭司文书往大马色拿信徒，将近城时天发大光照射，复活主耶稣向他说话；扫罗失明三日由同行人领进大马色。",
+        "placeId": "ap_jerusalem",
+        "toPlaceId": "ap_damascus",
+        "placeLabel": "往大马色路上",
+        "placeRef": "徒 9:3",
+        "cast": [
+          "saul"
+        ],
+        "approx": true,
+        "placeNote": "徒 9:3 记扫罗行路将到大马士革，台口取大马士革西南古道旷野处示意。",
+        "stage": {
+          "lat": 33.445,
+          "lon": 36.22,
+          "label": "往大马士革路上",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 10,
+        "to": 19,
+        "title": "亚拿尼亚按手使扫罗复明受洗",
+        "event": "大马色门徒亚拿尼亚蒙主异象差遣往直街犹大家，按手在扫罗身上；扫罗眼上如鳞片掉下重见光明，于是起来受洗吃饭健壮。",
+        "placeId": "ap_damascus",
+        "placeLabel": "大马色直街犹大家",
+        "placeRef": "徒 9:10",
+        "cast": [
+          "ananias_damascus",
+          "saul"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 9:11"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 25,
+        "title": "大马色会堂证道夜间缒城脱险",
+        "event": "扫罗在各会堂宣传耶稣是神的儿子、证明耶稣是基督；犹太人昼夜守城门要杀他，门徒夜间用筐子将他从城墙上缒下去。",
+        "placeId": "ap_damascus",
+        "placeLabel": "大马色会堂与城墙",
+        "placeRef": "徒 9:22",
+        "cast": [
+          "saul"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "徒 9:24"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 9:20"
+          }
+        ]
+      },
+      {
+        "from": 26,
+        "to": 31,
+        "title": "巴拿巴引见扫罗并送往大数",
+        "event": "扫罗到耶路撒冷遭门徒惧怕，巴拿巴接待引见使徒；扫罗因说希利尼话犹太人图谋杀害，弟兄送他下该撒利亚打发往大数。",
+        "placeId": "ap_jerusalem",
+        "toPlaceId": "ap_tarsus",
+        "placeLabel": "耶路撒冷经该撒利亚往大数",
+        "placeRef": "徒 9:26",
+        "cast": [
+          "saul",
+          "barnabas"
+        ]
+      },
+      {
+        "from": 32,
+        "to": 35,
+        "title": "彼得在吕大医好瘫痪八年以尼雅",
+        "event": "彼得周流四方来到居住吕大的圣徒那里，奉耶稣基督的名医好躺在褥子上八年的瘫子以尼雅；吕大和沙仑居民看见归服主。",
+        "placeId": "ap_joppa",
+        "placeNote": "徒 9:32-35 记彼得在吕大医治以尼雅，台口取吕大（约帕东南）示意。",
+        "placeLabel": "吕大",
+        "placeRef": "徒 9:32",
+        "cast": [
+          "peter",
+          "aeneas"
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.9516,
+          "lon": 34.8953,
+          "label": "吕大",
+          "clearKm": 3
+        }
+      },
+      {
+        "from": 36,
+        "to": 43,
+        "title": "约帕叫大比大复活并住西门家",
+        "event": "约帕女徒大比大（多加）病死，门徒派人从吕大请来彼得；彼得跪下祷告叫她起立交给寡妇圣徒，此后住硝皮匠西门家多日。",
+        "placeId": "ap_joppa",
+        "placeLabel": "约帕西门家",
+        "placeRef": "徒 9:36",
+        "cast": [
+          "peter",
+          "tabitha"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 9:43"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "百夫长哥尼流见异象遣人往约帕",
+        "event": "该撒利亚义大利营百夫长哥尼流虔诚祈祷周济，申初在异象中见神使者嘱差人往约帕请彼得，随即遣二家人与虔诚兵起行。",
+        "placeId": "ap_caesarea",
+        "placeLabel": "该撒利亚哥尼流家",
+        "placeRef": "徒 10:1",
+        "cast": [
+          "cornelius"
+        ]
+      },
+      {
+        "from": 9,
+        "to": 23,
+        "title": "彼得约帕见大布异象赴该撒利亚",
+        "event": "彼得在约帕房顶午正祷告，三次见大布降下受洁净之物异象；圣灵指示他勿疑惑，遂接来使留宿次日同约帕弟兄赴该撒利亚。",
+        "placeId": "ap_joppa",
+        "toPlaceId": "ap_caesarea",
+        "placeLabel": "约帕往该撒利亚",
+        "placeRef": "徒 10:9",
+        "cast": [
+          "peter"
+        ]
+      },
+      {
+        "from": 24,
+        "to": 33,
+        "title": "彼得进哥尼流家听其述说来意",
+        "event": "彼得进入该撒利亚哥尼流家，见亲属密友已集；哥尼流俯伏拜他，彼得拉起言神已指示不可视任何人为俗，哥尼流请他宣讲主言。",
+        "placeId": "ap_caesarea",
+        "placeLabel": "该撒利亚哥尼流家",
+        "placeRef": "徒 10:24",
+        "cast": [
+          "peter",
+          "cornelius"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 10:30"
+          },
+          {
+            "kind": "men",
+            "ref": "徒 10:27"
+          }
+        ]
+      },
+      {
+        "from": 34,
+        "to": 48,
+        "title": "彼得讲道外邦人领受圣灵受洗",
+        "event": "彼得宣告神不偏待人并见证耶稣受死复活；正说话间圣灵降在一切听道外邦人身上说起方言，彼得遂吩咐奉主名给他们施洗。",
+        "placeId": "ap_caesarea",
+        "approx": true,
+        "placeLabel": "该撒利亚哥尼流家",
+        "placeRef": "徒 10:24",
+        "cast": [
+          "peter",
+          "cornelius"
+        ]
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "彼得在耶路撒冷分诉神赐恩外邦",
+        "event": "奉割礼门徒责难彼得入外邦人家同吃，彼得挨次讲解异象与圣灵降临经过；众人听毕静默归荣耀与神，承认神赐恩外邦人。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 11:2",
+        "quiet": true,
+        "cast": [
+          "peter"
+        ]
+      },
+      {
+        "from": 19,
+        "to": 26,
+        "title": "安提阿教会兴起与首称基督徒",
+        "event": "四散门徒抵安提阿向希利尼人传主，耶路撒冷差巴拿巴前往坚固众人，他又往大数找来扫罗同聚一年教训人，首称「基督徒」。",
+        "placeId": "ap_antioch_syria",
+        "placeLabel": "叙利亚安提阿",
+        "placeRef": "徒 11:20",
+        "cast": [
+          "barnabas",
+          "saul"
+        ]
+      },
+      {
+        "from": 27,
+        "to": 30,
+        "title": "亚迦布预言饥荒安提阿捐资",
+        "event": "先知亚迦布从耶路撒冷下安提阿，借圣灵指明天下将有大饥荒；门徒定意照力捐钱，托巴拿巴和扫罗送到犹太众长老那里。",
+        "placeId": "ap_antioch_syria",
+        "toPlaceId": "ap_jerusalem",
+        "placeLabel": "安提阿往犹太耶路撒冷",
+        "placeRef": "徒 11:27",
+        "cast": [
+          "agabus",
+          "barnabas",
+          "saul"
+        ]
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "希律用刀杀雅各又收彼得在监",
+        "event": "希律王下手苦害教会，用刀杀约翰的哥哥雅各，见犹太人喜欢又拿彼得收监交付四班兵丁严守，教会切切为彼得祷告。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 12:1",
+        "cast": [
+          "herod_agrippa_i",
+          "james_zebedee",
+          "peter"
+        ]
+      },
+      {
+        "from": 6,
+        "to": 11,
+        "title": "使者夜里拍醒彼得铁门自开出监",
+        "event": "希律提审前夜彼得被两条铁链锁着睡于二兵间，主使者光照拍醒他，铁链脱落，过两层监牢铁门自开领出街外，彼得方悟蒙救。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷监牢",
+        "placeRef": "徒 12:10",
+        "cast": [
+          "peter"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "徒 12:10"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 19,
+        "title": "彼得叩马利亚门述经过后离去",
+        "event": "彼得往马可之母马利亚家叩外门，使女罗大听声欢喜报信，众人见他惊奇；彼得嘱报雅各离去，希律杀看守后下该撒利亚。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷马利亚家",
+        "placeRef": "徒 12:12",
+        "cast": [
+          "peter",
+          "rhoda"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 12:12"
+          },
+          {
+            "kind": "gate",
+            "ref": "徒 12:13"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 25,
+        "title": "希律被虫咬死三人自圣城归",
+        "event": "希律穿朝服坐位向推罗西顿人和谈，百姓高呼神声，希律不归荣耀与神被主使者罚而虫咬气绝；巴拿巴和扫罗带马可从耶路撒冷回来。",
+        "placeId": "ap_caesarea",
+        "placeLabel": "该撒利亚",
+        "placeRef": "徒 12:19",
+        "cast": [
+          "herod_agrippa_i",
+          "blastus",
+          "barnabas",
+          "saul",
+          "john_mark"
+        ]
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "安提阿按手差派巴拿巴和扫罗",
+        "event": "安提阿先知和教师禁食事奉主时，圣灵指示分派巴拿巴和扫罗去作工；众人禁食祷告按手在他们头上便打发他们去。",
+        "placeId": "ap_antioch_syria",
+        "placeLabel": "叙利亚安提阿",
+        "placeRef": "徒 13:1",
+        "cast": [
+          "barnabas",
+          "simeon_niger",
+          "lucius",
+          "manaen",
+          "saul"
+        ]
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "title": "下西流基乘船抵居比路撒拉米",
+        "event": "二人被圣灵差遣下到西流基，乘船往居比路到了撒拉米，就在犹太人各会堂传讲神的道，又有约翰（马可）作帮手。",
+        "placeId": "ap_antioch_syria",
+        "toPlaceId": "ap_salamis",
+        "placeLabel": "西流基至撒拉米",
+        "placeRef": "徒 13:5",
+        "cast": [
+          "barnabas",
+          "saul",
+          "john_mark"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 13:4"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 13:5"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 12,
+        "title": "帕弗方伯信主与扫罗又名保罗",
+        "event": "帕弗城行法术的巴耶稣阻挡方伯士求保罗听道；扫罗（又名保罗）被圣灵充满责使他暂且瞎眼，方伯希奇主的道就信了。",
+        "placeId": "ap_paphos",
+        "placeLabel": "居比路帕弗",
+        "placeRef": "徒 13:6",
+        "cast": [
+          "barnabas",
+          "paul",
+          "sergius_paulus",
+          "bar_jesus"
+        ]
+      },
+      {
+        "from": 13,
+        "to": 15,
+        "title": "抵别加转赴彼西底安提阿",
+        "event": "一行从帕弗开船至别加，约翰离开回耶路撒冷；保罗与巴拿巴前行至彼西底的安提阿，安息日进会堂读经后受邀劝勉众人。",
+        "placeId": "ap_perga",
+        "toPlaceId": "ap_antioch_pisidia",
+        "placeLabel": "别加至彼西底安提阿",
+        "placeRef": "徒 13:14",
+        "cast": [
+          "paul",
+          "barnabas",
+          "john_mark"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 13:13"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 13:14"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 41,
+        "title": "保罗在彼西底安提阿会堂证道",
+        "event": "保罗举手陈述以色列救赎史，证明神已使大卫后裔耶稣从死里复活不再见朽坏，宣告信靠他即得赦罪并称义。",
+        "placeId": "ap_antioch_pisidia",
+        "approx": true,
+        "placeLabel": "彼西底安提阿会堂",
+        "placeRef": "徒 13:14",
+        "quiet": true,
+        "cast": [
+          "paul",
+          "barnabas"
+        ]
+      },
+      {
+        "from": 42,
+        "to": 52,
+        "title": "转向外邦人传道与被逐往以哥念",
+        "event": "下安息日合城聚听，犹太人嫉妒毁谤；保罗巴拿巴宣告转向外邦人使许多外邦人信主，随后被挑唆逐出境外，跺尘土往以哥念。",
+        "placeId": "ap_antioch_pisidia",
+        "toPlaceId": "ap_iconium",
+        "placeLabel": "彼西底安提阿往以哥念",
+        "placeRef": "徒 13:51",
+        "cast": [
+          "paul",
+          "barnabas"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 13:44"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 13:42"
+          }
+        ]
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "以哥念传道避石头逃往路司得",
+        "event": "二人在以哥念会堂放胆讲道行神迹使多人信主，城中分党；外邦人与犹太人同官长欲用石头打他们，二人逃往吕高尼路司得、特庇。",
+        "placeId": "ap_iconium",
+        "toPlaceId": "ap_lystra",
+        "placeLabel": "以哥念往路司得",
+        "placeRef": "徒 14:1",
+        "cast": [
+          "paul",
+          "barnabas"
+        ],
+        "scene": [
+          {
+            "kind": "synagogue",
+            "ref": "徒 14:1"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 18,
+        "title": "路司得医瘸腿拦阻众人献祭",
+        "event": "保罗见生来瘸腿者有信心呼他站直行走，众人遂称巴拿巴为丢斯、保罗为希耳米并由祭司牵牛献祭；二使徒撕衣急喊拦住众人。",
+        "placeId": "ap_lystra",
+        "placeLabel": "路司得城",
+        "placeRef": "徒 14:8",
+        "cast": [
+          "paul",
+          "barnabas",
+          "lame_man_lystra"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "徒 14:13"
+          },
+          {
+            "kind": "men",
+            "ref": "徒 14:11"
+          }
+        ]
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "title": "保罗遭石头打昏后复起前往特庇",
+        "event": "安提阿和以哥念来的犹太人挑唆众人用石头打保罗，以为死了拖出城外；门徒围着时他起来进城，次日同巴拿巴往特庇去。",
+        "placeId": "ap_lystra",
+        "toPlaceId": "ap_derbe",
+        "placeLabel": "路司得往特庇",
+        "placeRef": "徒 14:19",
+        "cast": [
+          "paul",
+          "barnabas"
+        ]
+      },
+      {
+        "from": 21,
+        "to": 23,
+        "title": "特庇传福音并回坚各城选立长老",
+        "event": "二人在特庇传福音使好些人作门徒，随后回路司得、以哥念、安提阿坚固门徒心，并在各教会选立长老禁食祷告交托主。",
+        "placeId": "ap_derbe",
+        "toPlaceId": "ap_antioch_pisidia",
+        "placeLabel": "特庇至彼西底安提阿",
+        "placeRef": "徒 14:21",
+        "cast": [
+          "paul",
+          "barnabas"
+        ]
+      },
+      {
+        "from": 24,
+        "to": 28,
+        "title": "经别加亚大利乘船回安提阿",
+        "event": "二人经过彼西底到旁非利亚，在别加讲道后下亚大利坐船回叙利亚安提阿，聚众述说神借他们所行并向外邦人开信道之门。",
+        "placeId": "ap_perga",
+        "toPlaceId": "ap_antioch_syria",
+        "placeLabel": "别加经亚大利回叙利亚安提阿",
+        "placeRef": "徒 14:25",
+        "cast": [
+          "paul",
+          "barnabas"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 14:26"
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "割礼之争定规上耶路撒冷议事",
+        "event": "有犹太来人教训称不受割礼不能得救，保罗巴拿巴大起辩论，众定规差二人上耶路撒冷；抵圣城后教会使徒长老接待他们。",
+        "placeId": "ap_antioch_syria",
+        "toPlaceId": "ap_jerusalem",
+        "placeLabel": "安提阿往耶路撒冷",
+        "placeRef": "徒 15:2",
+        "cast": [
+          "paul",
+          "barnabas"
+        ]
+      },
+      {
+        "from": 6,
+        "to": 21,
+        "title": "耶路撒冷大会定外邦信徒条规",
+        "event": "使徒长老聚会辩论，彼得述神赐圣灵与外邦人，巴拿巴保罗证神迹，雅各引先知书定意不难为外邦人只嘱禁戒偶像奸淫血物。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷",
+        "placeRef": "徒 15:4",
+        "quiet": true,
+        "cast": [
+          "peter",
+          "paul",
+          "barnabas",
+          "james"
+        ]
+      },
+      {
+        "from": 22,
+        "to": 35,
+        "title": "差犹大西拉携书信赴安提阿",
+        "event": "教会拣选巴撒巴犹大和西拉携书信同保罗巴拿巴下安提阿，众人念信安慰欢喜；犹大西拉劝勉弟兄，保罗巴拿巴留住教训人。",
+        "placeId": "ap_jerusalem",
+        "toPlaceId": "ap_antioch_syria",
+        "placeLabel": "耶路撒冷往安提阿",
+        "placeRef": "徒 15:30",
+        "cast": [
+          "paul",
+          "barnabas",
+          "judas_barsabbas",
+          "silas"
+        ]
+      },
+      {
+        "from": 36,
+        "to": 41,
+        "title": "因马可争论分开保罗携西拉再行",
+        "event": "巴拿巴欲带马可同访各城，保罗因前次离开不允，二人起争论分开：巴拿巴带马可往居比路，保罗选西拉走遍叙利亚基利家。",
+        "placeId": "ap_antioch_syria",
+        "placeLabel": "叙利亚安提阿",
+        "placeRef": "徒 15:35",
+        "cast": [
+          "paul",
+          "barnabas",
+          "john_mark",
+          "silas"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 15:39"
+          }
+        ]
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "路司得选提摩太交条规予各城",
+        "event": "保罗经特庇抵路司得，收获称赞的青年门徒提摩太同去并因当地犹太人给他行割礼，经过各城交付耶路撒冷所定条规坚固教会。",
+        "placeId": "ap_derbe",
+        "toPlaceId": "ap_lystra",
+        "placeLabel": "特庇至路司得",
+        "placeRef": "徒 16:1",
+        "cast": [
+          "paul",
+          "silas",
+          "timothy"
+        ]
+      },
+      {
+        "from": 6,
+        "to": 10,
+        "title": "下特罗亚夜间见马其顿人异象",
+        "event": "圣灵与耶稣的灵先后不许往亚西亚与庇推尼，众人越过每西亚下到特罗亚；保罗夜间见马其顿人站着恳求过海相助的异象。",
+        "placeId": "ap_troas",
+        "approx": true,
+        "placeLabel": "弗吕家、加拉太至特罗亚",
+        "placeRef": "徒 16:8",
+        "cast": [
+          "paul",
+          "silas",
+          "timothy",
+          "luke"
+        ]
+      },
+      {
+        "from": 11,
+        "to": 11,
+        "title": "从特罗亚开船驶抵尼亚波利",
+        "event": "众人既见异象认定神召传福音给马其顿人，便从特罗亚开船直行至撒摩特喇，第二天到达尼亚波利。",
+        "placeId": "ap_troas",
+        "toPlaceId": "ap_neapolis",
+        "placeLabel": "特罗亚至尼亚波利",
+        "placeRef": "徒 16:11",
+        "cast": [
+          "paul",
+          "silas",
+          "timothy",
+          "luke"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 16:11"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 15,
+        "title": "腓立比河边吕底亚一家信主受洗",
+        "event": "众人到罗马驻防城腓立比，安息日出城门在河边祷告处向妇女讲道；卖紫色布匹的吕底亚领洗信主，强留众人住她家里。",
+        "placeId": "ap_philippi",
+        "placeLabel": "腓立比城外河边",
+        "placeRef": "徒 16:12",
+        "cast": [
+          "paul",
+          "silas",
+          "timothy",
+          "luke",
+          "lydia"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "徒 16:13"
+          },
+          {
+            "kind": "house",
+            "ref": "徒 16:15"
+          }
+        ],
+        "approx": true,
+        "placeNote": "徒 16:13 记在腓立比城门外河边祷告处，台口取城西干吉特斯河畔示意。",
+        "stage": {
+          "lat": 41.019,
+          "lon": 24.2735,
+          "label": "腓立比城外河边",
+          "clearKm": 3
+        }
+      },
+      {
+        "from": 16,
+        "to": 24,
+        "title": "逐出使女巫鬼遭官长棍打下监",
+        "event": "巫鬼所附使女多日跟从喊叫，保罗奉耶稣名逐出那鬼；使女主人因断财路揪保罗西拉见官长，二人受许多棍打下在内监上木狗。",
+        "placeId": "ap_philippi",
+        "approx": true,
+        "placeLabel": "腓立比市上与内监",
+        "placeRef": "徒 16:12",
+        "cast": [
+          "paul",
+          "silas",
+          "slave_girl_philippi",
+          "jailer_philippi",
+          "luke"
+        ],
+        "scene": [
+          {
+            "kind": "market",
+            "ref": "徒 16:19"
+          }
+        ]
+      },
+      {
+        "from": 25,
+        "to": 34,
+        "title": "半夜唱诗地大震动禁卒全家受洗",
+        "event": "半夜保罗西拉祷告唱诗，地大震动监门全开、锁链松脱；保罗阻禁卒拔刀自杀并讲明主道，禁卒洗伤后与全家受洗摆饭欢喜。",
+        "placeId": "ap_philippi",
+        "placeLabel": "腓立比监牢与禁卒家",
+        "placeRef": "徒 16:34",
+        "cast": [
+          "paul",
+          "silas",
+          "jailer_philippi"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "徒 16:26"
+          },
+          {
+            "kind": "house",
+            "ref": "徒 16:34"
+          }
+        ]
+      },
+      {
+        "from": 35,
+        "to": 40,
+        "title": "官长闻罗马籍害怕亲来领出离城",
+        "event": "天亮官长派差役放人，保罗称身为罗马人未经定罪被打不可私下赶走；官长害怕亲来劝勉领出，二人往吕底亚家劝慰后离开。",
+        "placeId": "ap_philippi",
+        "placeLabel": "腓立比监牢与吕底亚家",
+        "placeRef": "徒 16:40",
+        "cast": [
+          "paul",
+          "silas",
+          "lydia"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 16:40"
+          }
+        ]
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "帖撒罗尼迦会堂辩论与闯耶孙家",
+        "event": "保罗西拉抵帖撒罗尼迦连三个安息日在会堂辩论基督受害复活，众人信服；不信犹太人聚匪闯耶孙家，官长取耶孙保状后释放。",
+        "placeId": "ap_thessalonica",
+        "placeLabel": "帖撒罗尼迦会堂与耶孙家",
+        "placeRef": "徒 17:1",
+        "cast": [
+          "paul",
+          "silas",
+          "jason"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 17:5"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 17:1"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 15,
+        "title": "庇哩亚天天查考圣经与转赴雅典",
+        "event": "弟兄夜间送保罗西拉往庇哩亚，当地人天天查考圣经多有信主；帖撒罗尼迦犹太人赶来搅扰，弟兄遂送保罗赴雅典留西拉提摩太。",
+        "placeId": "ap_berea",
+        "toPlaceId": "ap_athens",
+        "placeLabel": "庇哩亚往雅典",
+        "placeRef": "徒 17:10",
+        "cast": [
+          "paul",
+          "silas",
+          "timothy"
+        ],
+        "scene": [
+          {
+            "kind": "synagogue",
+            "ref": "徒 17:10"
+          }
+        ]
+      },
+      {
+        "from": 16,
+        "to": 21,
+        "title": "雅典市上辩论受邀往亚略巴古",
+        "event": "保罗在雅典见满城偶像心里着急，在会堂与市上辩论耶稣和复活；以彼古罗和斯多亚两门学士遂带他到亚略巴古详问新道。",
+        "placeId": "ap_athens",
+        "placeLabel": "雅典会堂与亚略巴古",
+        "placeRef": "徒 17:16",
+        "cast": [
+          "paul"
+        ],
+        "scene": [
+          {
+            "kind": "market",
+            "ref": "徒 17:17"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 17:17"
+          }
+        ]
+      },
+      {
+        "from": 22,
+        "to": 34,
+        "title": "亚略巴古讲论未识之神与复活",
+        "event": "保罗借「未识之神」坛宣讲创造宇宙的主必借复活者按公义审判天下；众人或讥诮或再听，亚略巴古官丢尼修与大马哩等信从。",
+        "placeId": "ap_athens",
+        "placeLabel": "雅典亚略巴古",
+        "placeRef": "徒 17:22",
+        "cast": [
+          "paul",
+          "dionysius",
+          "damaris"
+        ],
+        "scene": [
+          {
+            "kind": "unknown_altar",
+            "count": 1,
+            "ref": "徒 17:23"
+          }
+        ]
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "哥林多同业织帐棚传道一年半",
+        "event": "保罗离雅典抵哥林多，投奔同业制造帐棚的亚居拉百基拉，后往提多犹士都家传道，管会堂基利司布信主；主夜安慰他住一年六个月。",
+        "placeId": "ap_corinth",
+        "placeLabel": "哥林多",
+        "placeRef": "徒 18:1",
+        "cast": [
+          "paul",
+          "aquila",
+          "priscilla",
+          "silas",
+          "timothy",
+          "titius_justus",
+          "crispus"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 18:7"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 18:8"
+          },
+          {
+            "kind": "tent",
+            "ref": "徒 18:3"
+          }
+        ]
+      },
+      {
+        "from": 12,
+        "to": 17,
+        "title": "迦流方伯拒审公堂外殴打所提尼",
+        "event": "犹太人拉保罗到亚该亚方伯迦流公堂控告，迦流拒绝审断律法名目之争并撵出众人，众人遂揪住管会堂的所提尼在堂前打他。",
+        "placeId": "ap_corinth",
+        "placeLabel": "哥林多公堂",
+        "placeRef": "徒 18:12",
+        "cast": [
+          "paul",
+          "gallio",
+          "sosthenes"
+        ]
+      },
+      {
+        "from": 18,
+        "to": 21,
+        "title": "坚革哩剪发还愿乘船抵以弗所",
+        "event": "保罗辞别弟兄在坚革哩剪发还愿，同百基拉亚居拉坐船抵以弗所留二人在彼，自己进会堂辩论后婉谢留宿开船离去。",
+        "placeId": "ap_corinth",
+        "toPlaceId": "ap_ephesus",
+        "placeLabel": "哥林多经坚革哩至以弗所",
+        "placeRef": "徒 18:19",
+        "cast": [
+          "paul",
+          "priscilla",
+          "aquila"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 18:18"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 18:19"
+          }
+        ]
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "title": "经该撒利亚耶路撒冷返安提阿",
+        "event": "保罗在该撒利亚下船上耶路撒冷问教会安，随后下安提阿住些日子，又经加拉太和弗吕家挨次坚固众门徒。",
+        "placeId": "ap_caesarea",
+        "toPlaceId": "ap_antioch_syria",
+        "placeLabel": "该撒利亚经耶路撒冷往安提阿",
+        "placeRef": "徒 18:22",
+        "cast": [
+          "paul"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 18:22"
+          }
+        ]
+      },
+      {
+        "from": 24,
+        "to": 28,
+        "title": "亚波罗受教于以弗所往亚该亚",
+        "event": "亚力山大有学问的亚波罗在以弗所讲道仅知约翰洗礼，百基拉亚居拉接他详解神的道，随后他往亚该亚引圣经极力驳倒犹太人。",
+        "placeId": "ap_ephesus",
+        "toPlaceId": "ap_corinth",
+        "placeLabel": "以弗所往亚该亚（哥林多）",
+        "placeRef": "徒 18:24",
+        "cast": [
+          "apollos",
+          "priscilla",
+          "aquila"
+        ],
+        "scene": [
+          {
+            "kind": "synagogue",
+            "ref": "徒 18:26"
+          }
+        ]
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "以弗所约十二门徒奉主名受洗",
+        "event": "保罗回到以弗所遇见约十二个仅受过约翰悔改洗礼的门徒，为他们奉主耶稣名施洗并按手，圣灵降在他们身上说方言预言。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所",
+        "placeRef": "徒 19:1",
+        "cast": [
+          "paul"
+        ]
+      },
+      {
+        "from": 8,
+        "to": 20,
+        "title": "推喇奴学房讲论两年焚烧邪术书",
+        "event": "保罗在会堂讲论三月后转往推喇奴学房天天辩论两年；士基瓦七子擅称主名赶鬼被制服，众人惧怕认罪并当众焚烧五万银邪术书。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所推喇奴学房",
+        "placeRef": "徒 19:9",
+        "cast": [
+          "paul"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 19:16"
+          },
+          {
+            "kind": "synagogue",
+            "ref": "徒 19:8"
+          }
+        ]
+      },
+      {
+        "from": 21,
+        "to": 29,
+        "title": "银匠底米丢聚众鼓噪拥进戏园",
+        "event": "保罗定意赴耶路撒冷并往罗马，先差提摩太以拉都赴马其顿；造亚底米神银龛的底米丢聚集同行鼓动全城，捉该犹亚里达古进戏园。",
+        "placeId": "ap_ephesus",
+        "placeLabel": "以弗所戏园",
+        "placeRef": "徒 19:29",
+        "cast": [
+          "paul",
+          "timothy",
+          "erastus",
+          "demetrius",
+          "gaius_macedonia",
+          "aristarchus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 19:29"
+          },
+          {
+            "kind": "theater",
+            "count": 1,
+            "ref": "徒 19:29"
+          }
+        ]
+      },
+      {
+        "from": 30,
+        "to": 41,
+        "title": "城里书记安抚乱众两小时后散会",
+        "event": "门徒与亚西亚首领拦住保罗不许进戏园，众人乱喊两小时；城里书记晓谕众人不可造次且自有公堂可告，遂安抚众人散去。",
+        "placeId": "ap_ephesus",
+        "approx": true,
+        "placeLabel": "以弗所戏园",
+        "placeRef": "徒 19:29",
+        "cast": [
+          "alexander_ephesus",
+          "town_clerk_ephesus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 19:32"
+          },
+          {
+            "kind": "theater",
+            "count": 1,
+            "ref": "徒 19:31"
+          }
+        ]
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "经马其顿希腊同七友会于特罗亚",
+        "event": "乱定后保罗往马其顿、希腊住三月，避开谋害复经马其顿折返，与所巴特、亚里达古等七位同工除酵节后由腓立比乘船会于特罗亚。",
+        "placeId": "ap_ephesus",
+        "toPlaceId": "ap_troas",
+        "placeLabel": "以弗所经马其顿希腊至特罗亚",
+        "placeRef": "徒 20:5",
+        "cast": [
+          "paul",
+          "sopater",
+          "aristarchus",
+          "secundus",
+          "gaius_derbe",
+          "timothy",
+          "tychicus",
+          "trophimus",
+          "luke"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 20:6"
+          }
+        ]
+      },
+      {
+        "from": 7,
+        "to": 12,
+        "title": "特罗亚彻夜讲论少年犹推古复活",
+        "event": "七日第一日聚会擘饼时保罗直讲到半夜，少年犹推古睡熟从三层楼跌死；保罗下去抱起他言灵魂仍在，随后又上去谈论直到天亮。",
+        "placeId": "ap_troas",
+        "placeLabel": "特罗亚聚会楼房",
+        "placeRef": "徒 20:6",
+        "cast": [
+          "paul",
+          "luke",
+          "eutychus"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 20:8"
+          }
+        ]
+      },
+      {
+        "from": 13,
+        "to": 17,
+        "title": "步行亚朔乘船绕以弗所抵米利都",
+        "event": "同伴乘船至亚朔接步行前往的保罗，经米推利尼与撒摩抵米利都；保罗急赶五旬节上耶路撒冷，遂打发人请以弗所长老来。",
+        "placeId": "ap_troas",
+        "toPlaceId": "ap_miletus",
+        "placeLabel": "特罗亚经亚朔至米利都",
+        "placeRef": "徒 20:15",
+        "cast": [
+          "paul",
+          "luke"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 20:13"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 38,
+        "title": "米利都嘱托以弗所长老痛哭送别",
+        "event": "保罗向以弗所长老回顾三年劳苦、嘱咐警醒牧养群羊并言不再见面；说完跪下同众人祷告，众人痛哭抱颈亲嘴送他上船。",
+        "placeId": "ap_miletus",
+        "placeLabel": "米利都海边",
+        "placeRef": "徒 20:17",
+        "quiet": true,
+        "cast": [
+          "paul",
+          "luke"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 20:38"
+          }
+        ],
+        "approx": true,
+        "placeNote": "徒 20:17,36-38 记保罗在米利都召以弗所长老至岸边跪祷送别，台口取米利都古港陆地岸边示意。",
+        "stage": {
+          "lat": 37.5308,
+          "lon": 27.2783,
+          "label": "米利都海边",
+          "clearKm": 4
+        }
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "乘船经帕大喇推罗多利买南下",
+        "event": "一行开船经哥士、罗底、帕大喇换船赴叙利亚，在推罗住七日，门徒全家送至岸边跪祷作别，随后行尽水路抵多利买同住一日。",
+        "placeId": "ap_miletus",
+        "placeLabel": "米利都至推罗与多利买",
+        "placeRef": "徒 21:1",
+        "cast": [
+          "paul",
+          "luke"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 21:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "徒 21:3-6 记船在推罗卸货，众门徒同妻子儿女送至城外岸上跪祷，台口取推罗海滨陆地示意。",
+        "stage": {
+          "lat": 33.2705,
+          "lon": 35.2038,
+          "label": "推罗岸边",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 8,
+        "to": 14,
+        "title": "该撒利亚腓利家亚迦布捆带预言",
+        "event": "众人抵该撒利亚住传福音的腓利家；先知亚迦布拿保罗腰带捆己手脚预言他在圣城被捆，保罗毅然明言为主名死也甘愿。",
+        "placeId": "ap_caesarea",
+        "placeLabel": "该撒利亚腓利家",
+        "placeRef": "徒 21:8",
+        "cast": [
+          "paul",
+          "luke",
+          "philip",
+          "agabus"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 21:8"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 26,
+        "title": "上耶路撒冷见雅各并入殿行洁净",
+        "event": "众人收拾行李同住老门徒拿孙家，次日见雅各与众长老述说外邦事工，遂从其劝带四位有愿在身者同入圣殿行洁净之礼。",
+        "placeId": "ap_caesarea",
+        "toPlaceId": "ap_jerusalem",
+        "placeLabel": "该撒利亚上耶路撒冷",
+        "placeRef": "徒 21:15",
+        "cast": [
+          "paul",
+          "luke",
+          "mnason",
+          "james"
+        ]
+      },
+      {
+        "from": 27,
+        "to": 40,
+        "title": "圣殿骚乱千夫长锁拿准台阶发言",
+        "event": "七日将完亚西亚犹太人诬保罗带外邦人污殿，合城暴动拉他出殿欲杀；千夫长带兵两条铁链锁拿进营楼，准他在台阶向百姓发言。",
+        "placeId": "ap_jerusalem",
+        "placeLabel": "耶路撒冷圣殿与营楼台阶",
+        "placeRef": "徒 21:31",
+        "cast": [
+          "paul",
+          "claudius_lysias"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "徒 21:30"
+          },
+          {
+            "kind": "men",
+            "ref": "徒 21:30"
+          },
+          {
+            "kind": "temple",
+            "count": 1,
+            "ref": "徒 21:27"
+          }
+        ]
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "台阶上用希伯来话分诉蒙召经过",
+        "event": "保罗在台阶用希伯来话追述在迦玛列门下受教、昔日逼迫信徒、大马色遇主大光归主，及圣殿祷告中领受往外邦传道之差遣。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷营楼台阶",
+        "placeRef": "徒 21:40",
+        "quiet": true,
+        "cast": [
+          "paul"
+        ]
+      },
+      {
+        "from": 22,
+        "to": 30,
+        "title": "众喧嚷保罗明罗马籍免受鞭拷",
+        "event": "百姓听见差往外邦之言高喊除掉他，千夫长欲用鞭拷问；保罗表明生来就是罗马人使之惧怕停刑，次日千夫长带他下到公会前。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷营楼与公会",
+        "placeRef": "徒 22:24",
+        "cast": [
+          "paul",
+          "claudius_lysias"
+        ]
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "公会两党争吵千夫长抢回营楼",
+        "event": "大祭司亚拿尼亚命人打保罗嘴，保罗言因盼死人复活受审令法利赛撒都该两党大吵，千夫长抢回营楼；主当夜安慰他必往罗马见证。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷公会与营楼",
+        "placeRef": "徒 23:10",
+        "cast": [
+          "paul",
+          "ananias_high_priest",
+          "claudius_lysias"
+        ]
+      },
+      {
+        "from": 12,
+        "to": 22,
+        "title": "四十余人誓杀与外甥入营楼报信",
+        "event": "四十余犹太人起誓不杀保罗不吃不喝并谋中途刺杀；保罗外甥听闻埋伏进营楼报信，由百夫长领见千夫长秘密陈明并受嘱勿言。",
+        "placeId": "ap_jerusalem",
+        "approx": true,
+        "placeLabel": "耶路撒冷营楼",
+        "placeRef": "徒 23:16",
+        "cast": [
+          "paul",
+          "pauls_nephew",
+          "claudius_lysias"
+        ]
+      },
+      {
+        "from": 23,
+        "to": 35,
+        "title": "夜间重兵护送保罗至该撒利亚",
+        "event": "千夫长写信禀巡抚腓力斯，当夜派步兵二百、马兵七十、长枪手二百护保罗经安提帕底抵该撒利亚，腓力斯命看守在希律衙门里。",
+        "placeId": "ap_jerusalem",
+        "toPlaceId": "ap_caesarea",
+        "placeLabel": "耶路撒冷经安提帕底至该撒利亚",
+        "placeRef": "徒 23:33",
+        "cast": [
+          "paul",
+          "claudius_lysias",
+          "felix"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 23:23"
+          },
+          {
+            "kind": "horse",
+            "ref": "徒 23:23"
+          }
+        ]
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "亚拿尼亚同辩士帖土罗控告保罗",
+        "event": "过五天大祭司亚拿尼亚同长老与辩士帖土罗下该撒利亚，向巡抚腓力斯控告保罗如瘟疫鼓动天下犹太人生乱且欲污秽圣殿。",
+        "placeId": "ap_caesarea",
+        "approx": true,
+        "placeLabel": "该撒利亚巡抚公堂",
+        "placeRef": "徒 24:1",
+        "cast": [
+          "felix",
+          "paul",
+          "ananias_high_priest",
+          "tertullus"
+        ]
+      },
+      {
+        "from": 10,
+        "to": 21,
+        "title": "保罗在腓力斯前申辩死人复活",
+        "event": "保罗分诉上耶路撒冷不过十二日从未聚众吵嚷，坦承按他们称为异端的道事奉神，指明今日受审实在唯独为死人复活的道理。",
+        "placeId": "ap_caesarea",
+        "approx": true,
+        "placeLabel": "该撒利亚巡抚公堂",
+        "placeRef": "徒 24:10",
+        "quiet": true,
+        "cast": [
+          "paul",
+          "felix"
+        ]
+      },
+      {
+        "from": 22,
+        "to": 27,
+        "title": "腓力斯听道恐惧留囚保罗两年",
+        "event": "腓力斯延审并宽待看守；后偕犹太夫人土西拉听保罗讲公义节制与审判甚觉恐惧，屡召谈论指望得银，两年后非斯都接任仍留囚。",
+        "placeId": "ap_caesarea",
+        "approx": true,
+        "placeLabel": "该撒利亚",
+        "placeRef": "徒 24:24",
+        "cast": [
+          "felix",
+          "drusilla",
+          "paul",
+          "festus"
+        ]
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "非斯都上耶路撒冷拒提保罗同返",
+        "event": "非斯都到任三日上耶路撒冷，祭司长和首领求提保罗上来欲在路上埋伏杀害；非斯都推辞不允，令有权势者随他下该撒利亚控告。",
+        "placeId": "ap_caesarea",
+        "toPlaceId": "ap_jerusalem",
+        "placeLabel": "该撒利亚上耶路撒冷",
+        "placeRef": "徒 25:1",
+        "cast": [
+          "festus"
+        ]
+      },
+      {
+        "from": 6,
+        "to": 12,
+        "title": "非斯都坐堂保罗声明上告于该撒",
+        "event": "非斯都回该撒利亚坐堂，犹太人所告无实；非斯都欲讨好问可愿赴圣城听审，保罗断然拒绝并正式声明上告于该撒，非斯都准行。",
+        "placeId": "ap_caesarea",
+        "placeLabel": "该撒利亚公堂",
+        "placeRef": "徒 25:6",
+        "cast": [
+          "festus",
+          "paul"
+        ]
+      },
+      {
+        "from": 13,
+        "to": 27,
+        "title": "亚基帕与百尼基进公厅听取案情",
+        "event": "亚基帕王与百尼基来问安，非斯都言解囚上告却无确罪可奏；次日王与百尼基大张威势进公厅，非斯都带出保罗请王查问。",
+        "placeId": "ap_caesarea",
+        "placeLabel": "该撒利亚公厅",
+        "placeRef": "徒 25:13",
+        "cast": [
+          "festus",
+          "agrippa",
+          "bernice",
+          "paul"
+        ]
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "保罗在亚基帕王前申述蒙召",
+        "event": "保罗获准伸手分诉，自陈严紧法利赛出身与昔日逼迫教会，述大马色晌午遇主大光差遣开外邦人眼，见证基督受害复活照亮万民。",
+        "placeId": "ap_caesarea",
+        "approx": true,
+        "placeLabel": "该撒利亚公厅",
+        "placeRef": "徒 26:1",
+        "quiet": true,
+        "cast": [
+          "paul",
+          "agrippa",
+          "bernice",
+          "festus"
+        ]
+      },
+      {
+        "from": 24,
+        "to": 32,
+        "title": "非斯都称狂亚基帕言本可释放",
+        "event": "非斯都大声称保罗学问大至癫狂，保罗反问亚基帕王可信先知；王与巡抚退入商议，均认保罗未犯该死罪，若未上告该撒本可释放。",
+        "placeId": "ap_caesarea",
+        "approx": true,
+        "placeLabel": "该撒利亚公厅",
+        "placeRef": "徒 26:24",
+        "cast": [
+          "paul",
+          "festus",
+          "agrippa",
+          "bernice"
+        ]
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "百夫长押保罗乘船经西顿至每拉",
+        "event": "百夫长犹流押保罗与众囚登亚大米田船，路加与亚里达古同行；经西顿蒙朋友照应，绕居比路背风岸驶过亚西亚海抵达吕家的每拉。",
+        "placeId": "ap_caesarea",
+        "toPlaceId": "ap_myra",
+        "placeLabel": "该撒利亚经西顿至每拉",
+        "placeRef": "徒 27:5",
+        "cast": [
+          "paul",
+          "luke",
+          "aristarchus",
+          "julius"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 27:1"
+          }
+        ]
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "title": "每拉换亚力山太船慢行抵佳澳",
+        "event": "百夫长在每拉换乘往义大利的亚力山太船，逆风慢行来到革尼土对面，后贴着革哩底背风岸沿岸行驶，仅仅来到佳澳海口。",
+        "placeId": "ap_myra",
+        "toPlaceId": "ap_fair_havens",
+        "placeLabel": "每拉至革哩底佳澳",
+        "placeRef": "徒 27:8",
+        "cast": [
+          "paul",
+          "luke",
+          "julius",
+          "aristarchus"
+        ]
+      },
+      {
+        "from": 9,
+        "to": 13,
+        "title": "佳澳力劝停冬未果趁南风离港",
+        "event": "已过禁食节期行船危险，保罗劝众勿离开免遭伤损性命，但百夫长信从船主与掌船人，众人趁微起南风起锚欲往非尼基过冬。",
+        "placeId": "ap_fair_havens",
+        "approx": true,
+        "placeLabel": "革哩底佳澳",
+        "placeRef": "徒 27:8",
+        "cast": [
+          "paul",
+          "luke",
+          "julius",
+          "aristarchus"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 27:12"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 26,
+        "title": "狂风友拉革罗袭船神使者夜安慰",
+        "event": "狂风扑下经高大岛收起小船、抛货弃具，日月不显指望断绝；保罗出立见证神使者昨夜应许全船人命赐他、必撞一岛而船失。",
+        "placeId": null,
+        "placeNote": "经文记船离革哩底后遇狂风友拉革罗在海中飘流",
+        "placeLabel": "革哩底以南海面",
+        "placeRef": "徒 27:14",
+        "cast": [
+          "paul",
+          "luke",
+          "julius",
+          "aristarchus"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 27:16"
+          }
+        ]
+      },
+      {
+        "from": 27,
+        "to": 38,
+        "title": "亚底亚海十四夜砍小船擘饼用饭",
+        "event": "第十四夜水手探浅抛四锚欲乘小船逃走，兵丁听保罗砍断小船；天亮前保罗祝谢擘饼劝全船二百七十六人吃饭，随即抛麦入海。",
+        "placeId": null,
+        "placeNote": "经文记船在亚底亚海飘流十四天尚未抵岸",
+        "placeLabel": "亚底亚海",
+        "placeRef": "徒 27:27",
+        "cast": [
+          "paul",
+          "luke",
+          "julius",
+          "aristarchus"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "徒 27:37"
+          },
+          {
+            "kind": "boat",
+            "ref": "徒 27:30"
+          },
+          {
+            "kind": "wheat",
+            "ref": "徒 27:38"
+          }
+        ]
+      },
+      {
+        "from": 39,
+        "to": 44,
+        "title": "船搁两水夹流浅滩全船安全上岸",
+        "event": "天亮见海湾遂斩锚拢岸，船头胶于两水夹流浅滩被浪冲坏；百夫长阻兵丁杀囚，众或洑水或抱木板零碎物件全数安全登岸。",
+        "placeId": "ap_malta",
+        "approx": true,
+        "placeLabel": "海湾浅滩",
+        "placeRef": "徒 27:39",
+        "cast": [
+          "paul",
+          "luke",
+          "julius",
+          "aristarchus"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 27:44"
+          }
+        ],
+        "placeNote": "徒 27:39-44 记船搁浅在海湾浅滩、众人全数上岸得救，台口取马耳他圣保罗湾陆地岸边示意。",
+        "stage": {
+          "lat": 35.9486,
+          "lon": 14.3869,
+          "label": "米利大浅滩",
+          "clearKm": 4
+        }
+      }
+    ],
+    "28": [
+      {
+        "from": 1,
+        "to": 6,
+        "title": "米利大岸边生火毒蛇咬手竟无伤",
+        "event": "登岸始知岛名米利大，土人雨冷生火接待；保罗拾柴放火遇毒蛇咬手，甩入火中毫发无损，土人从疑为凶手转为惊呼他是神。",
+        "placeId": "ap_malta",
+        "placeLabel": "米利大岛",
+        "placeRef": "徒 28:1",
+        "cast": [
+          "paul",
+          "luke"
+        ],
+        "scene": [
+          {
+            "kind": "serpent",
+            "ref": "徒 28:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "徒 28:1-6 记众人得救登岸米利大岛、土人生火接待，台口取马耳他圣保罗湾岸边陆地示意。",
+        "stage": {
+          "lat": 35.9486,
+          "lon": 14.3869,
+          "label": "米利大岸边",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 7,
+        "to": 10,
+        "title": "岛长部百流父与全岛病人得医治",
+        "event": "岛长部百流尽情款待三日，保罗祷告按手医好其父热病与痢疾；岛上其余病人陆续来得医治，众人尊敬并于启航时供给所需。",
+        "placeId": "ap_malta",
+        "placeLabel": "米利大岛部百流田产",
+        "placeRef": "徒 28:7",
+        "cast": [
+          "paul",
+          "luke",
+          "publius"
+        ],
+        "scene": [
+          {
+            "kind": "boat",
+            "ref": "徒 28:10"
+          }
+        ]
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "title": "过冬三月乘双子记号船泊叙拉古",
+        "event": "在岛过冬三个月后，众人上了以「丢斯双子」为记的亚力山太船往前行，到达叙拉古海口停泊三日。",
+        "placeId": "ap_malta",
+        "toPlaceId": "ap_syracuse",
+        "placeLabel": "米利大至叙拉古",
+        "placeRef": "徒 28:12",
+        "cast": [
+          "paul",
+          "luke"
+        ]
+      },
+      {
+        "from": 13,
+        "to": 13,
+        "title": "绕行利基翁借南风次日抵部丢利",
+        "event": "从叙拉古绕行来到利基翁，过了一天起了南风，第二天便顺风来到义大利的部丢利。",
+        "placeId": "ap_rhegium",
+        "toPlaceId": "ap_puteoli",
+        "placeLabel": "利基翁至部丢利",
+        "placeRef": "徒 28:13",
+        "cast": [
+          "paul",
+          "luke"
+        ]
+      },
+      {
+        "from": 14,
+        "to": 16,
+        "title": "部丢利遇弟兄遂进罗马城居留",
+        "event": "保罗在部丢利与弟兄同住七日后前往罗马，罗马弟兄迎至亚比乌市和三馆使之壮胆；进罗马后保罗蒙准与一兵看守另住一处。",
+        "placeId": "ap_puteoli",
+        "toPlaceId": "ap_rome",
+        "placeLabel": "部丢利经亚比乌市至罗马",
+        "placeRef": "徒 28:14",
+        "cast": [
+          "paul",
+          "luke"
+        ]
+      },
+      {
+        "from": 17,
+        "to": 31,
+        "title": "罗马租屋两年放胆传讲神国之道",
+        "event": "保罗邀罗马犹太首领从早到晚讲明神国与耶稣，见人有信有不信遂宣告救恩传于外邦人；在所租房子足住两年放胆接待传道。",
+        "placeId": "ap_rome",
+        "placeLabel": "罗马所租房子",
+        "placeRef": "徒 28:30",
+        "cast": [
+          "paul"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "徒 28:30"
+          }
+        ]
+      }
+    ]
+  }
+}

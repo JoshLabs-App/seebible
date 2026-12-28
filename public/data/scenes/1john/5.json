@@ -1,0 +1,65 @@
+{
+  "book": "1john",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "指爱神并守诫命即爱神儿女，胜过世界乃因信耶稣是神儿子；圣灵、水与血同作见证，人有神儿子就有生命，没有则无生命。明言写信叫信者确知自己有永生，照神旨意祈求必蒙垂听；劝为犯不至于死之罪的弟兄祈求，末嘱小子们自守远避偶像。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所一带（拟）",
+    "ref": "约一 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "约一 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "约一 5:13",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "约翰安静书写书信劝勉众圣徒",
+      "ref": "约一 5:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "信神儿子胜过世界得永生",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-21",
+      "title": "确知永生祈求必听并远避偶像",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    }
+  ]
+}

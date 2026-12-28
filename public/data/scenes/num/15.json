@@ -1,0 +1,141 @@
+{
+ "book": "num",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西进迦南后献祭同献素祭奠祭及误犯与擅敢犯罪之例；其间有人在安息日于旷野捡柴被带到摩西、亚伦与全会众前，遵命带出营外以石打死；神又命百姓衣服边上作繸子钉蓝细带以纪念遵行诫命。",
+ "place": {
+  "id": "ex_kadesh",
+  "zh": "旷野营地",
+  "ref": "民 15:32"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 15:32",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-41",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3,
+    -1.5
+   ],
+   "action": "旷野以色列营地",
+   "ref": "民 15:32",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-41",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.3
+   ],
+   "action": "领受条例并按神命处置干犯安息日者",
+   "ref": "民 15:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "32-36",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.5,
+    0.3
+   ],
+   "action": "同摩西审理安息日捡柴之人",
+   "ref": "民 15:33",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "32-36",
+   "id": "sabbath_breaker",
+   "asset": "person.nations.placeholder",
+   "at": [
+    1.8,
+    0.8
+   ],
+   "action": "安息日在旷野捡柴被带到摩西前并带出营外之人",
+   "ref": "民 15:32",
+   "label": "捡柴者",
+   "walk": [
+    {
+     "from": 36,
+     "at": [
+      3.6,
+      1.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "32-36",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.4,
+    2
+   ],
+   "action": "全会众照命将那人带到营外以石打死",
+   "ref": "民 15:36",
+   "label": "全会众",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "35-36",
+   "id": "stones",
+   "asset": "prop.stone_heap",
+   "at": [
+    4.2,
+    1.6
+   ],
+   "action": "营外行刑的石头",
+   "ref": "民 15:36",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "献祭素祭奠祭与误犯罪例",
+   "focus": [
+    "camp_tent",
+    "moses"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "32-36",
+   "title": "安息日捡柴者被带出营外",
+   "focus": [
+    "moses",
+    "aaron",
+    "sabbath_breaker",
+    "congregation",
+    "stones"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "37-41",
+   "title": "衣服边作繸子纪念诫命",
+   "focus": [
+    "camp_tent",
+    "moses"
+   ]
+  }
+ ]
+}

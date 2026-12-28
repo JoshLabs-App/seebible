@@ -1,0 +1,396 @@
+{
+ "book": "luke",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "耶稣站在革尼撒勒湖边，上西门的船讲道后嘱往水深处下网，圈住许多鱼装满两只船；西门彼得俯伏认罪，与伙伴西庇太的儿子雅各、约翰撇下所有的跟从他。在一城伸手洁净满身长大麻疯的人后退到旷野祷告。众人上房顶从瓦间把瘫子连褥子缒到耶稣面前，主宣告赦罪并命其拿褥子回家。在税关呼召税吏利未跟从，并在利未家摆筵席，回应法利赛人和文士。",
+ "place": {
+  "id": "gp_magdala",
+  "zh": "革尼撒勒湖边 · 迦百农",
+  "ref": "路 5:1"
+ },
+ "time": {
+  "zh": "整夜劳力后",
+  "ref": "路 5:5",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "boat_simon",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    1.7
+   ],
+   "scale": 1.6,
+   "action": "湾在革尼撒勒湖边西门的船，贴岸停泊（经文记稍微离岸并开往水深处；为岸上人物不泡水贴岸示意）",
+   "ref": "路 5:3",
+   "verses": "2-11",
+   "registered": true
+  },
+  {
+   "id": "boat_partners",
+   "asset": "prop.fishing_boat",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    1.8
+   ],
+   "scale": 1.5,
+   "action": "同伴的那只船，前来帮助装满了鱼并拢岸",
+   "ref": "路 5:7",
+   "verses": "2-11",
+   "registered": true
+  },
+  {
+   "id": "fishing_net_full",
+   "asset": "prop.fishing_net_full",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    0.9
+   ],
+   "action": "下网圈住许多鱼、险些裂开的满鱼渔网",
+   "ref": "路 5:6",
+   "verses": "6-11",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.5
+   ],
+   "action": "在革尼撒勒湖边教训人并召彼得、雅各、约翰，后洁净麻疯、赦罪治瘫、召利未",
+   "ref": "路 5:1",
+   "verses": "1-39",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      0.8,
+      -0.5
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      2.6,
+      -0.4
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      4.5,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "left",
+   "at": [
+    -2.7,
+    -0.6
+   ],
+   "action": "依话下网打满鱼，俯伏耶稣膝前，拢岸后撇下所有跟从主",
+   "ref": "路 5:8",
+   "verses": "3-11",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "james_zebedee",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "left",
+   "at": [
+    -3.5,
+    -0.8
+   ],
+   "action": "西庇太的儿子雅各，惊讶这一网鱼并撇下所有跟从耶稣",
+   "ref": "路 5:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "john_apostle",
+   "asset": "person.john.apostle",
+   "anchor": "left",
+   "at": [
+    -4.3,
+    -0.7
+   ],
+   "action": "西庇太的儿子约翰，惊讶这一网鱼并撇下所有跟从耶稣",
+   "ref": "路 5:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "crowd_lake",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.9
+   ],
+   "action": "站在革尼撒勒湖边拥挤听神之道的众人",
+   "ref": "路 5:1",
+   "verses": "1-11",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "leper",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.3
+   ],
+   "action": "满身长大麻疯的人俯伏求洁净，蒙主伸手一摸立刻洁净",
+   "ref": "路 5:12",
+   "verses": "12-14",
+   "registered": true,
+   "label": "麻风病人"
+  },
+  {
+   "id": "crowd_healing",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "action": "极多聚集来听道并指望医治的众人",
+   "ref": "路 5:15",
+   "verses": "15",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "house_healing",
+   "asset": "building.house_nomad",
+   "anchor": "right",
+   "at": [
+    2.6,
+    -2.1
+   ],
+   "action": "耶稣教训人、众人从房顶瓦间缒下瘫子的房屋",
+   "ref": "路 5:19",
+   "verses": "17-25",
+   "registered": true
+  },
+  {
+   "id": "bed_mat",
+   "asset": "prop.bed_mat_paralytic",
+   "anchor": "right",
+   "at": [
+    2.0,
+    0.0
+   ],
+   "action": "从房顶瓦间连瘫子一并缒下的褥子",
+   "ref": "路 5:18",
+   "verses": "18-25",
+   "registered": true
+  },
+  {
+   "id": "paralytic",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "right",
+   "at": [
+    1.9,
+    -0.3
+   ],
+   "action": "连褥子从房顶缒到耶稣面前，蒙主赦罪并立刻起来拿褥子回家",
+   "ref": "路 5:18",
+   "verses": "18-25",
+   "registered": true,
+   "label": "瘫子",
+   "walk": [
+    {
+     "from": 25,
+     "at": [
+      1.2,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharisees_house",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    3.4,
+    -0.7
+   ],
+   "count": 1,
+   "action": "在旁边坐着的法利赛人和教法师，心里议论耶稣赦罪之言",
+   "ref": "路 5:17",
+   "verses": "17-26",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "crowd_house",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    3.2,
+    0.4
+   ],
+   "action": "满心惊奇归荣耀与神的众人",
+   "ref": "路 5:26",
+   "verses": "19-26",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "house_levi",
+   "asset": "building.house_nomad",
+   "anchor": "right",
+   "at": [
+    5.0,
+    -2.1
+   ],
+   "action": "利未在自己家里大摆筵席的房屋",
+   "ref": "路 5:29",
+   "verses": "29-39",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "right",
+   "at": [
+    5.0,
+    -0.1
+   ],
+   "action": "利未为耶稣大摆筵席的席桌",
+   "ref": "路 5:29",
+   "verses": "29-32",
+   "registered": true
+  },
+  {
+   "id": "levi",
+   "asset": "person.matthew.apostle",
+   "anchor": "right",
+   "at": [
+    5.4,
+    -0.5
+   ],
+   "action": "坐在税关上蒙召撇下所有跟从耶稣，并在家大摆筵席",
+   "ref": "路 5:27",
+   "verses": "27-29",
+   "registered": true,
+   "label": "利未"
+  },
+  {
+   "id": "tax_collectors",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    5.9,
+    0.2
+   ],
+   "action": "在利未家里与耶稣一同坐席的许多税吏和别人",
+   "ref": "路 5:29",
+   "verses": "29-30",
+   "registered": true,
+   "label": "税吏众人"
+  },
+  {
+   "id": "disciples_feast",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    3.8,
+    0.2
+   ],
+   "count": 1,
+   "action": "与耶稣一同在利未家坐席吃喝的门徒",
+   "ref": "路 5:30",
+   "verses": "30-35",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "pharisees_feast",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    4.5,
+    0.7
+   ],
+   "count": 1,
+   "action": "怨言门徒与税吏并罪人同吃喝并质疑不禁食的法利赛人和文士",
+   "ref": "路 5:30",
+   "verses": "30-39",
+   "registered": true,
+   "label": "法利赛人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "革尼撒勒湖打鱼召门徒",
+   "focus": [
+    "boat_simon",
+    "boat_partners",
+    "fishing_net_full",
+    "jesus",
+    "peter",
+    "james_zebedee",
+    "john_apostle",
+    "crowd_lake"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-16",
+   "title": "洁净麻风退往旷野祷告",
+   "focus": [
+    "jesus",
+    "leper",
+    "crowd_healing"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-26",
+   "title": "拆房顶缒下瘫子赦罪得医",
+   "focus": [
+    "house_healing",
+    "jesus",
+    "paralytic",
+    "bed_mat",
+    "pharisees_house",
+    "crowd_house"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "27-39",
+   "title": "税关召利未摆席论禁食",
+   "focus": [
+    "house_levi",
+    "dining_table",
+    "jesus",
+    "levi",
+    "tax_collectors",
+    "disciples_feast",
+    "pharisees_feast"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "book": "judg",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "以法莲人聚集到北方责难耶弗他未召同战并扬言烧屋；耶弗他招聚基列人击败以法莲，并把守约旦河渡口，令过河者说「示播列」，咬音不真说「西播列」即杀，死四万二千人。耶弗他作士师六年葬基列；此后伯利恒人以比赞作士师七年、西布伦人以伦十年、比拉顿人押顿八年（有四十子三十孙骑七十匹驴驹）。",
+ "place": {
+  "id": "ke_mahanaim",
+  "zh": "约旦河渡口与基列（兼记伯利恒、亚雅仑、比拉顿）",
+  "ref": "士 12:5"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 12:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jephthah",
+   "asset": "person.jephthah.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.5
+   ],
+   "action": "招聚基列人击败以法莲并把守约旦河渡口",
+   "ref": "士 12:4",
+   "verses": "1-7",
+   "registered": true,
+   "label": "耶弗他",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      0,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gileadites",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "与以法莲争战并把守渡口辨音（以一人代表）",
+   "ref": "士 12:5",
+   "verses": "4-6",
+   "registered": true,
+   "label": "基列人"
+  },
+  {
+   "id": "ephraimites",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "聚集北方责难耶弗他，战败逃至约旦河渡口（以一人代表）",
+   "ref": "士 12:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "以法莲人",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      1,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jordan_ford",
+   "asset": "building.jordan_river_bank",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -2
+   ],
+   "action": "基列人把守的约旦河渡口",
+   "ref": "士 12:5",
+   "verses": "5-6",
+   "registered": true
+  },
+  {
+   "id": "ibzan",
+   "asset": "person.ibzan.prime",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -0.3
+   ],
+   "action": "伯利恒人以比赞作以色列士师七年",
+   "ref": "士 12:8",
+   "verses": "8-10",
+   "registered": true,
+   "label": "以比赞"
+  },
+  {
+   "id": "elon",
+   "asset": "person.elon.prime",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.3
+   ],
+   "action": "西布伦人以伦作以色列士师十年",
+   "ref": "士 12:11",
+   "verses": "11-12",
+   "registered": true,
+   "label": "以伦"
+  },
+  {
+   "id": "abdon",
+   "asset": "person.abdon.prime",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.3
+   ],
+   "action": "比拉顿人希列的儿子押顿作以色列士师八年",
+   "ref": "士 12:13",
+   "verses": "13-15",
+   "registered": true,
+   "label": "押顿"
+  },
+  {
+   "id": "abdon_sons",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.8
+   ],
+   "action": "押顿的四十个儿子、三十个孙子（以一人代表）",
+   "ref": "士 12:14",
+   "verses": "14",
+   "registered": true,
+   "label": "子孙"
+  },
+  {
+   "id": "donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.9
+   ],
+   "count": 4,
+   "spread": 0.7,
+   "action": "所骑的七十匹驴驹（经文作七十匹，以四匹示意）",
+   "ref": "士 12:14",
+   "verses": "14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "示播列口音辨杀四万二以法莲人",
+   "focus": [
+    "jephthah",
+    "gileadites",
+    "ephraimites",
+    "jordan_ford"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-15",
+   "title": "以比赞、以伦、押顿先后作士师",
+   "focus": [
+    "ibzan",
+    "elon",
+    "abdon",
+    "abdon_sons",
+    "donkeys"
+   ]
+  }
+ ]
+}

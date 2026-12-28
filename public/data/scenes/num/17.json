@@ -1,0 +1,162 @@
+{
+ "book": "num",
+ "chapter": 17,
+ "status": "reviewed",
+ "description": "耶和华命摩西取十二支派首领各一根杖，将亚伦名字写在利未杖上存在法柜前。次日摩西进法柜帐幕，见亚伦的杖已发芽、生苞、开花并结出熟杏；摩西拿给以色列众人看后，遵命将亚伦的杖还放法柜前留作记号。",
+ "place": {
+  "id": "ex_kadesh",
+  "zh": "旷野会幕",
+  "ref": "民 17:4"
+ },
+ "time": {
+  "zh": "第二天进法柜帐幕",
+  "ref": "民 17:8",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.4
+   ],
+   "action": "法柜的帐幕",
+   "ref": "民 17:4",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "ark_covenant",
+   "asset": "prop.ark_covenant",
+   "at": [
+    2.2,
+    -1
+   ],
+   "action": "法柜前存放十二根杖之处",
+   "ref": "民 17:4",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-13",
+   "id": "aaron_rod",
+   "asset": "prop.aarons_budded_rod",
+   "at": [
+    0,
+    0
+   ],
+   "action": "发芽开花结熟杏的亚伦的杖",
+   "ref": "民 17:8",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-9",
+   "id": "tribal_staffs",
+   "asset": "prop.moses_staff",
+   "at": [
+    -1.7,
+    -0.3
+   ],
+   "action": "十二支派首领所交的杖",
+   "ref": "民 17:6",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.5
+   ],
+   "action": "收杖存法柜前，次日拿出给众人看并放回",
+   "ref": "民 17:6",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      0.7,
+      -0.8
+     ]
+    },
+    {
+     "from": 9,
+     "at": [
+      -0.6,
+      0.7
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      0.9,
+      -0.8
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-13",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    1.1,
+    0.6
+   ],
+   "action": "亚伦之名写在利未杖上蒙神拣选",
+   "ref": "民 17:3",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-13",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "众首领与以色列众人看见亚伦的杖大起敬畏",
+   "ref": "民 17:9",
+   "label": "众首领",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "收十二支派杖存法柜前",
+   "focus": [
+    "tabernacle",
+    "ark_covenant",
+    "tribal_staffs",
+    "moses",
+    "aaron"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-13",
+   "title": "亚伦的杖发芽开花结熟杏",
+   "focus": [
+    "tabernacle",
+    "ark_covenant",
+    "aaron_rod",
+    "moses",
+    "congregation"
+   ]
+  }
+ ]
+}

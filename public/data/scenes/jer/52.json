@@ -1,0 +1,202 @@
+{
+ "book": "jer",
+ "chapter": 52,
+ "status": "reviewed",
+ "description": "历史附录：西底家十一年耶路撒冷城破，西底家夜遁在耶利哥平原被擒押至利比拉审判定罪；护卫长尼布撒拉旦焚殿拆墙打碎铜柱铜海掠器皿，于利比拉处决祭司首领；约雅斤被掳第三十七年，巴比伦王以未米罗达恩待抬举他出监终身在王前吃饭。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 利比拉与巴比伦",
+  "ref": "耶 52:4"
+ },
+ "time": {
+  "zh": "西底家十一年至被掳三十七年",
+  "ref": "耶 52:31",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -2.4
+   ],
+   "action": "被围困攻破并焚烧拆毁的耶路撒冷圣城",
+   "ref": "耶 52:13",
+   "verses": "1-23",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "zedekiah",
+   "asset": "person.zedekiah.king",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "西底家城破夜遁被擒押往利比拉剜眼锁铜链",
+   "ref": "耶 52:1",
+   "verses": "1-11",
+   "registered": true,
+   "label": "西底家",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      1.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nebuchadnezzar",
+   "asset": "person.nebuchadnezzar.king",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.1
+   ],
+   "action": "巴比伦王围城并在利比拉审判西底家",
+   "ref": "耶 52:4",
+   "verses": "4-11",
+   "registered": true,
+   "label": "巴比伦王"
+  },
+  {
+   "id": "nebuzaradan",
+   "asset": "person.nebuzaradan.commander",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "action": "护卫长尼布撒拉旦焚殿运铜柱铜海并押祭司至利比拉",
+   "ref": "耶 52:12",
+   "verses": "12-30",
+   "registered": true,
+   "label": "护卫长"
+  },
+  {
+   "id": "pillars",
+   "asset": "building.jachin_boaz_bronze_pillars",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -1.3
+   ],
+   "action": "被迦勒底人打碎带往巴比伦的圣殿两根铜柱",
+   "ref": "耶 52:17",
+   "verses": "12-23",
+   "registered": true
+  },
+  {
+   "id": "bronze_sea",
+   "asset": "prop.bronze_sea_oxen",
+   "anchor": "center",
+   "at": [
+    1.9,
+    -0.7
+   ],
+   "action": "圣殿铜海与铜牛座",
+   "ref": "耶 52:17",
+   "verses": "12-23",
+   "registered": true
+  },
+  {
+   "id": "nebuchadnezzar_riblah",
+   "asset": "person.nebuchadnezzar.king",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "action": "在哈马地利比拉击杀被押祭司首领的巴比伦王",
+   "ref": "耶 52:27",
+   "verses": "24-30",
+   "registered": true,
+   "label": "巴比伦王"
+  },
+  {
+   "id": "jehoiachin",
+   "asset": "person.jehoiachin.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "约雅斤囚三十七年蒙抬举出监脱囚服常在王前吃饭",
+   "ref": "耶 52:31",
+   "verses": "31-34",
+   "registered": true,
+   "label": "约雅斤"
+  },
+  {
+   "id": "evil_merodach",
+   "asset": "person.evil_merodach.king",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.1
+   ],
+   "action": "巴比伦王以未米罗达登基元年恩待约雅斤",
+   "ref": "耶 52:31",
+   "verses": "31-34",
+   "registered": true,
+   "label": "米罗达王"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "附记西底家背叛遭围饥荒城破",
+   "focus": [
+    "ruins",
+    "zedekiah",
+    "nebuchadnezzar"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-11",
+   "title": "耶利哥获王押利比拉剜眼囚巴",
+   "focus": [
+    "ruins",
+    "zedekiah",
+    "nebuchadnezzar"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "12-23",
+   "title": "尼布撒拉旦焚殿拆墙运铜柱海",
+   "focus": [
+    "ruins",
+    "nebuzaradan",
+    "pillars",
+    "bronze_sea"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "24-30",
+   "title": "祭司押利比拉被杀三批被掳数",
+   "focus": [
+    "nebuzaradan",
+    "nebuchadnezzar_riblah"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "31-34",
+   "title": "约雅斤囚三十七年蒙抬举出监",
+   "focus": [
+    "jehoiachin",
+    "evil_merodach"
+   ]
+  }
+ ]
+}

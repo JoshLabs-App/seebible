@@ -1,0 +1,356 @@
+{
+  "id": "mrk-storm",
+  "bookId": "mrk",
+  "chapter": 4,
+  "chapterLabel": "马可福音 4:35–41",
+  "title": "加利利平静风浪",
+  "subtitle": "傍晚渡湖 · 暴风骤起 · 船尾呼求 · 斥责风海 · 大大平静",
+  "era": "stage4_galilee_first_century",
+  "icon": "compass",
+  "audioUrl": "https://media.fhl.net/unvdavid/41/41_004.mp3",
+  "terrainProfile": "galilee_basin",
+  "scaleRules": { "waterBody": "lake" },
+  "pillarAnchor": [0, 0, 0],
+  "models": [
+    {
+      "id": "main_boat",
+      "url": "/models/galilee-boat.glb",
+      "label": "第一世纪加利利渔船",
+      "placement": "float",
+      "scale": 0.92,
+      "localForward": [1, 0, 0],
+      "position": [0, 0, 0],
+      "rotationY": 0.40,
+      "actPositions": {
+        "0": { "position": [-3.0, 0, 1.5], "rotationY": 0.40, "visible": true },
+        "1": { "position": [-1.0, 0, 0.5], "rotationY": 0.40, "visible": true },
+        "2": { "position": [0, 0, 0], "rotationY": 0.40, "visible": true },
+        "3": { "position": [1.0, 0, -0.5], "rotationY": 0.40, "visible": true },
+        "4": { "position": [2.5, 0, -1.0], "rotationY": 0.40, "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4]
+    },
+    {
+      "id": "companion_boat",
+      "url": "/models/galilee-boat.glb",
+      "label": "同行别船（可 4:36）",
+      "placement": "float",
+      "scale": 0.64,
+      "localForward": [1, 0, 0],
+      "position": [2.0, 0, -11.5],
+      "rotationY": 0.45,
+      "actPositions": {
+        "0": { "position": [-0.5, 0, -10.5], "rotationY": 0.45, "visible": true },
+        "1": { "position": [1.5, 0, -11.0], "rotationY": 0.52, "visible": true },
+        "2": { "position": [2.8, 0, -12.0], "rotationY": 0.48, "visible": true },
+        "3": { "position": [3.5, 0, -11.5], "rotationY": 0.42, "visible": true },
+        "4": { "position": [4.5, 0, -11.5], "rotationY": 0.40, "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4]
+    }
+  ],
+  "sprites": [
+    {
+      "id": "jesus",
+      "url": "/sprites/persons/jesus/prime_galilee_stand.webp",
+      "label": "耶稣",
+      "height": 1.50,
+      "placement": "float",
+      "deckHeight": 0.68,
+      "pose": "recline",
+      "position": [-2.16, 0, 0.92],
+      "actPositions": {
+        "0": { "position": [-5.16, 0, 2.42], "pose": "recline", "deckHeight": 0.68, "visible": true },
+        "1": { "position": [-3.16, 0, 1.42], "pose": "recline", "deckHeight": 0.68, "visible": true },
+        "2": { "position": [-2.16, 0, 0.92], "pose": "recline", "deckHeight": 0.68, "visible": true },
+        "3": { "position": [-1.16, 0, 0.42], "pose": "stand", "deckHeight": 0.68, "visible": true },
+        "4": { "position": [0.34, 0, -0.08], "pose": "stand", "deckHeight": 0.68, "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4]
+    },
+    {
+      "id": "peter",
+      "url": "/sprites/persons/peter/prime_galilee_fisherman_stand.webp",
+      "label": "门徒彼得",
+      "height": 1.48,
+      "placement": "float",
+      "deckHeight": 0.62,
+      "position": [1.96, 0, -0.88],
+      "actPositions": {
+        "0": { "position": [-1.04, 0, 0.62], "visible": true },
+        "1": { "position": [0.96, 0, -0.38], "visible": true },
+        "2": { "position": [1.96, 0, -0.88], "visible": true },
+        "3": { "position": [2.96, 0, -1.38], "visible": true },
+        "4": { "position": [4.46, 0, -1.88], "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4]
+    },
+    {
+      "id": "disciple_a",
+      "url": "/sprites/crowd/nt_man_1.webp",
+      "label": "同船门徒",
+      "height": 1.42,
+      "placement": "float",
+      "deckHeight": 0.56,
+      "position": [-0.81, 0, 0.13],
+      "actPositions": {
+        "0": { "position": [-3.81, 0, 1.63], "visible": true },
+        "1": { "position": [-1.81, 0, 0.63], "visible": true },
+        "2": { "position": [-0.81, 0, 0.13], "visible": true },
+        "3": { "position": [0.19, 0, -0.37], "visible": true },
+        "4": { "position": [1.69, 0, -0.87], "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4]
+    },
+    {
+      "id": "disciple_b",
+      "url": "/sprites/crowd/nt_man_2.webp",
+      "label": "同船门徒",
+      "height": 1.42,
+      "placement": "float",
+      "deckHeight": 0.56,
+      "position": [0.68, 0, -0.07],
+      "actPositions": {
+        "0": { "position": [-2.32, 0, 1.43], "visible": true },
+        "1": { "position": [-0.32, 0, 0.43], "visible": true },
+        "2": { "position": [0.68, 0, -0.07], "visible": true },
+        "3": { "position": [1.68, 0, -0.57], "visible": true },
+        "4": { "position": [3.18, 0, -1.07], "visible": true }
+      },
+      "visibleInActs": [0, 1, 2, 3, 4]
+    }
+  ],
+  "crowds": [],
+  "acts": [
+    {
+      "index": 0,
+      "id": "dusk_embark",
+      "phase": "setting",
+      "phaseLabel": "定场 · 启航",
+      "shortLabel": "一 · 渡湖",
+      "title": "傍晚渡往对岸 · 别船同行",
+      "fromVerse": 35,
+      "toVerse": 36,
+      "verseLabel": "可 4:35–36",
+      "mood": "primeval_dawn",
+      "decreeQuote": "当那天晚上，耶稣对门徒说：「我们渡到那边去吧。」……也有别的船和他同行。（可 4:35–36）",
+      "captionSummary": "黄昏余晖洒在加利利湖面，主船与同行别船并肩离岸东渡。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "远望湖盆暮色",
+      "gestureHint": "暮色中四周玄武岩山岭环抱，双船稳航在湖面上",
+      "absenceGuard": ["storm_waves", "deity_portrait"],
+      "visualAssertions": ["主船与同行别船均完整收入黄金框内，无切边", "人物站位分散零穿模"],
+      "focusTargets": ["main_boat", "companion_boat", "jesus", "peter"],
+      "world": {
+        "celestialHour": 17.8,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.08,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.16,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.18
+      },
+      "camera": {
+        "azimuth": 0.42,
+        "elevation": 0.28,
+        "distance": 38,
+        "target": [-2.0, 1.4, -3.5]
+      }
+    },
+    {
+      "index": 1,
+      "id": "sudden_squall",
+      "phase": "omen",
+      "phaseLabel": "先兆 · 骤风",
+      "shortLabel": "二 · 狂风",
+      "title": "忽起暴风 · 浪打船内",
+      "fromVerse": 37,
+      "toVerse": 37,
+      "verseLabel": "可 4:37",
+      "mood": "deluge_slate",
+      "decreeQuote": "忽然起了暴风，波浪打入船内，甚至船要满了水。（可 4:37）",
+      "captionSummary": "戈兰高地冷风倾泻湖盆，掀动陡峭狂浪扑打渔船。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "直面湖面巨浪",
+      "gestureHint": "细雨斜飘、浪涌白沫翻起，两船在波涛间起伏",
+      "absenceGuard": ["calm_mirror", "deity_portrait"],
+      "visualAssertions": ["细雨丝无白方块，浪涌白沫清晰", "主船与别船均不切出边缘且人物无重叠"],
+      "focusTargets": ["main_boat", "peter"],
+      "world": {
+        "celestialHour": 19.6,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.88,
+        "rainIntensity": 0.46,
+        "lightningIntensity": 0.36,
+        "seaParting": 0.0,
+        "mistDensity": 0.30,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.0
+      },
+      "camera": {
+        "azimuth": -0.42,
+        "elevation": 0.28,
+        "distance": 37,
+        "target": [-0.5, 1.4, -2.5]
+      }
+    },
+    {
+      "index": 2,
+      "id": "wake_the_master",
+      "phase": "passage",
+      "phaseLabel": "危急 · 呼求",
+      "shortLabel": "三 · 唤醒",
+      "title": "船尾枕睡 · 门徒惊呼",
+      "fromVerse": 38,
+      "toVerse": 38,
+      "verseLabel": "可 4:38",
+      "mood": "galilee_mist",
+      "decreeQuote": "耶稣在船尾上，枕着枕头睡觉。门徒叫醒了他，说：「夫子！我们丧命，你不顾吗？」（可 4:38）",
+      "captionSummary": "暗夜微光映照惊涛，门徒在晃动舟中急呼船尾的夫子。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "聚焦船尾时刻",
+      "gestureHint": "靠近船只观察门徒与耶稣，船首左右均留足呼吸空间",
+      "absenceGuard": ["calm_mirror", "deity_portrait"],
+      "visualAssertions": ["主船两侧留白充足不切边，零碰撞穿模", "船尾耶稣受天光轮廓照亮可辨"],
+      "focusTargets": ["main_boat", "jesus", "peter"],
+      "world": {
+        "celestialHour": 21.2,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.90,
+        "rainIntensity": 0.48,
+        "lightningIntensity": 0.42,
+        "seaParting": 0.0,
+        "mistDensity": 0.28,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.45
+      },
+      "camera": {
+        "azimuth": 0.62,
+        "elevation": 0.29,
+        "distance": 37,
+        "target": [0, 1.4, 0]
+      }
+    },
+    {
+      "index": 3,
+      "id": "rebuke_the_sea",
+      "phase": "miracle",
+      "phaseLabel": "奇观 · 平静",
+      "shortLabel": "四 · 斥责风海",
+      "title": "「住了吧！静了吧！」",
+      "fromVerse": 39,
+      "toVerse": 39,
+      "verseLabel": "可 4:39",
+      "mood": "galilee_mist",
+      "decreeQuote": "耶稣醒了，斥责风，向海说：「住了吧！静了吧！」风就止住，大大的平静了。（可 4:39）",
+      "captionSummary": "从狂风巨浪到一声斥责，呼啸暴风骤然止息，狂涛瞬息抚平。",
+      "gestureKind": "calm_storm",
+      "gestureLabel": "轻按抚平狂风巨浪",
+      "gestureHint": "触发前后对比强烈：从怒涛翻滚瞬间归于大大平静",
+      "interactiveDelta": {
+        "stormIntensity": 0.02,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "holyBeam": 0.62,
+        "starsVisibility": 1.0
+      },
+      "absenceGuard": ["deity_portrait", "storm_waves"],
+      "visualAssertions": ["触发前巨浪滔天、触发后瞬间归于平静，反差鲜明", "推近特写与第5幕远景拉开镜语节奏"],
+      "focusTargets": ["main_boat", "jesus"],
+      "world": {
+        "celestialHour": 22.0,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.86,
+        "rainIntensity": 0.42,
+        "lightningIntensity": 0.32,
+        "seaParting": 0.0,
+        "mistDensity": 0.24,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.0,
+        "starsVisibility": 0.15
+      },
+      "camera": {
+        "azimuth": 0.38,
+        "elevation": 0.24,
+        "distance": 36,
+        "target": [1.0, 1.4, -0.5]
+      }
+    },
+    {
+      "index": 4,
+      "id": "great_calm_awe",
+      "phase": "aftermath",
+      "phaseLabel": "回望 · 敬畏",
+      "shortLabel": "五 · 大大平静",
+      "title": "连风和海也听从他",
+      "fromVerse": 40,
+      "toVerse": 41,
+      "verseLabel": "可 4:40–41",
+      "mood": "patmos_gold",
+      "decreeQuote": "他们就大大的惧怕，彼此说：「这到底是谁，连风和海也听从他了。」（可 4:41）",
+      "captionSummary": "云散星明、湖如平镜，门徒在静谧波光中生出深深的敬畏。",
+      "gestureKind": "orbit_witness",
+      "gestureLabel": "静赏镜面湖水",
+      "gestureHint": "夜空繁星倒映平湖，破晓微光透出东岸山影",
+      "absenceGuard": ["storm_waves", "deity_portrait"],
+      "visualAssertions": ["湖面恢复镜面微澜，无残留狂浪", "双船倒影与黎明微光柔和自然"],
+      "focusTargets": ["main_boat", "jesus", "peter"],
+      "world": {
+        "celestialHour": 5.3,
+        "waterLevel": 0.0,
+        "stormIntensity": 0.02,
+        "rainIntensity": 0.0,
+        "lightningIntensity": 0.0,
+        "seaParting": 0.0,
+        "mistDensity": 0.16,
+        "rainbowVisibility": 0.0,
+        "cloudPillar": 0.0,
+        "firePillar": 0.0,
+        "holyBeam": 0.42,
+        "starsVisibility": 0.95
+      },
+      "camera": {
+        "azimuth": -0.34,
+        "elevation": 0.28,
+        "distance": 34,
+        "target": [2.8, 1.4, -2.4]
+      }
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "galilee-topography",
+      "certainty": "地理考古",
+      "title": "负 212 米盆地：戈兰冷风倾泻口",
+      "body": "加利利海位于约旦大裂谷深谷，四周环绕陡峭玄武岩高地，冷空气常经东侧峡谷突袭暖湿湖面，几分钟内即可掀起短促陡浪。",
+      "scriptureRef": "可 4:37"
+    },
+    {
+      "id": "first-century-boat",
+      "certainty": "地理考古",
+      "title": "1986 年「加利利古舟」考古实测形制",
+      "body": "主船模型按 1986 年基尼撒勒出土的一世纪古渔舟还原，长约 8.2 米、宽约 2.3 米，带船尾小甲板，符合「在船尾枕睡」的空间记述。",
+      "scriptureRef": "可 4:38"
+    },
+    {
+      "id": "other-boats",
+      "certainty": "经文直读",
+      "title": "「也有别的船和他同行」",
+      "body": "马可特意保留「也有别的船同行」这个亲历细节，因此本幕特意在外侧水域保留第二艘同制渔船，作为同一风暴与同一平静的旁证。",
+      "scriptureRef": "可 4:36"
+    }
+  ]
+}

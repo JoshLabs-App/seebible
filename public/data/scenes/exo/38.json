@@ -1,0 +1,124 @@
+{
+ "book": "exo",
+ "chapter": 38,
+ "status": "reviewed",
+ "description": "比撒列与亚何利亚伯制造皂荚木包铜的燔祭坛、用会幕门前伺候妇人铜镜造铜洗濯盆并立院帷；摩西派祭司亚伦儿子以他玛督导利未人核算建造会幕所用金、银、铜物料总账。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈营地",
+  "ref": "出 38:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 38:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "at": [
+    -2.2,
+    -0.9
+   ],
+   "action": "皂荚木包铜四方燔祭坛",
+   "ref": "出 38:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-31",
+   "id": "laver",
+   "asset": "prop.bronze_laver",
+   "at": [
+    2.2,
+    -0.9
+   ],
+   "action": "用妇人铜镜铸造的铜洗濯盆和盆座",
+   "ref": "出 38:8",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "bezalel",
+   "asset": "person.bezalel.prime",
+   "at": [
+    -0.8,
+    0.5
+   ],
+   "action": "制造燔祭坛、洗濯盆与院帷",
+   "ref": "出 38:22",
+   "label": "比撒列",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "oholiab",
+   "asset": "person.oholiab.prime",
+   "at": [
+    0.4,
+    0.5
+   ],
+   "action": "雕刻绣花同造圣所诸工",
+   "ref": "出 38:23",
+   "label": "亚何利亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-31",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.8,
+    0.9
+   ],
+   "action": "吩咐核算会幕金银铜物料总账",
+   "ref": "出 38:21",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-31",
+   "id": "ithamar",
+   "asset": "person.ithamar.priest",
+   "at": [
+    1.6,
+    0.8
+   ],
+   "action": "亚伦之子以他玛督导利未人核算物料（缺专属像，暂用利未人像）",
+   "ref": "出 38:21",
+   "label": "以他玛",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "制造铜燔祭坛洗濯盆与院帷",
+   "focus": [
+    "altar_burnt",
+    "laver",
+    "bezalel",
+    "oholiab"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-31",
+   "title": "以他玛督核会幕金银铜总账",
+   "focus": [
+    "moses",
+    "ithamar",
+    "bezalel",
+    "oholiab"
+   ]
+  }
+ ]
+}

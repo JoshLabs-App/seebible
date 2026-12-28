@@ -1,0 +1,95 @@
+{
+ "book": "josh",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "本章为非叙事胜绩总表：先追述以色列人从前在约旦河东击杀亚摩利王西宏与巴珊王噩、将地分给河东二支派半，随后总括约书亚与以色列人在约旦河西自耶利哥、艾城、耶路撒冷、拉吉、米吉多至夏琐、得撒等所击杀的共计三十一个王名录。",
+ "place": {
+  "id": "ex_gilgal",
+  "zh": "吉甲营地（约旦河东与河西胜绩名录）",
+  "ref": "书 12:7"
+ },
+ "time": {
+  "zh": "征战告一段落（胜绩总表追述）",
+  "ref": "书 12:7",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "gilgal_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -1.4
+   ],
+   "action": "吉甲以色列营地，总述河东河西诸役胜绩",
+   "ref": "书 12:7",
+   "verses": "1-24",
+   "registered": true
+  },
+  {
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.8
+   ],
+   "action": "在约旦河东随摩西击杀西宏与噩二王，在约旦河西随约书亚击杀诸王",
+   "ref": "书 12:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "以色列众"
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.2
+   ],
+   "action": "率以色列人在约旦河西击杀三十一个王并按支派宗族分地为业",
+   "ref": "书 12:7",
+   "verses": "7-24",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "conquest_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    1,
+    0.4
+   ],
+   "action": "追记河东二王与河西三十一王败亡名录的书卷（按 D-7 非叙事规则不铺摆三十一王）",
+   "ref": "书 12:24",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "追述河东击败西宏与噩二王",
+   "focus": [
+    "gilgal_camp",
+    "israelites",
+    "conquest_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-24",
+   "title": "约旦河西所杀三十一王名录",
+   "focus": [
+    "gilgal_camp",
+    "joshua",
+    "israelites",
+    "conquest_scroll"
+   ]
+  }
+ ]
+}

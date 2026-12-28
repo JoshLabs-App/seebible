@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 33,
+ "status": "reviewed",
+ "description": "宣判毁灭诡诈者必自遭毁灭，求主晨作膀臂拯救；先见使臣痛哭地土枯干，旋即主兴起焚灭列邦，义人必见王荣美与安稳不挪移之锡安居所。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 33:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 33:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 33:1",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "祸哉毁灭人者与见安静居所锡安",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

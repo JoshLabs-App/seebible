@@ -1,0 +1,125 @@
+{
+ "book": "isa",
+ "chapter": 39,
+ "status": "reviewed",
+ "description": "巴比伦王米罗达巴拉但听见希西家病愈，遣使者持书信礼物来慰问；希西家欣然尽示宝库武库。以赛亚来见王查问，宣告凡王宫中与列祖所积蓄的一切日后必被掳往巴比伦。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷王宫",
+  "ref": "赛 39:2"
+ },
+ "time": {
+  "zh": "希西家病愈之后",
+  "ref": "赛 39:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "希西家向巴比伦使者展示宝库武库的王宫",
+   "ref": "赛 39:2",
+   "verses": "1-8",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "hezekiah",
+   "asset": "person.hezekiah.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "希西家迎巴比伦使者尽示宝库，后听以赛亚责备",
+   "ref": "赛 39:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "希西家"
+  },
+  {
+   "id": "envoy_a",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "action": "巴比伦王米罗达巴拉但差来持书信礼物的使臣",
+   "ref": "赛 39:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "巴比伦使"
+  },
+  {
+   "id": "envoy_b",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.4
+   ],
+   "action": "随同慰问并观览王宫宝库的巴比伦使者",
+   "ref": "赛 39:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "随行使者"
+  },
+  {
+   "id": "letter_gift",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.6
+   ],
+   "action": "巴比伦王差人送来的书信与礼物",
+   "ref": "赛 39:1",
+   "verses": "1-2",
+   "registered": true
+  },
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.2
+   ],
+   "action": "以赛亚来见王宣告宝物与后裔必被掳往巴比伦",
+   "ref": "赛 39:3",
+   "verses": "3-8",
+   "registered": true,
+   "label": "以赛亚"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "迎巴比伦使者并尽示宝库武库",
+   "focus": [
+    "palace",
+    "hezekiah",
+    "envoy_a",
+    "envoy_b",
+    "letter_gift"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-8",
+   "title": "以赛亚责示宝并言掳巴比伦",
+   "focus": [
+    "palace",
+    "hezekiah",
+    "isaiah"
+   ]
+  }
+ ]
+}

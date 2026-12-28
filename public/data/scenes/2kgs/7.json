@@ -1,0 +1,391 @@
+{
+  "book": "2kgs",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "以利沙宣告明日约到这时候，在撒玛利亚城门口细面、大麦必贱卖，搀扶王的军长不信，以利沙说他必亲眼看见却不得吃。城门口有四个长大麻风的人商议去投降亚兰军，黄昏到了营边不见一人，因主使亚兰人听见车马大军的声音，撇下帐棚、马、驴逃命；麻风人进帐棚吃喝、拿出金银衣服收藏，随后想到该报信，告诉守城门的人，守门人报告王家。王夜间起来疑心是亚兰人的埋伏，臣仆建议取城里剩下的五匹马窥探，两辆车和马追到约旦河，见满道丢弃的衣服器具，回来报告。众人出去掳掠亚兰营盘，细面、大麦果然照耶和华的话贱卖，那搀扶王的军长被众人在城门口践踏而死。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "撒玛利亚 · 城门口 · 亚兰营盘",
+    "ref": "王下 7:1"
+  },
+  "time": {
+    "zh": "围城饥荒中，次日起（黄昏至夜间为麻风人往亚兰营时）",
+    "ref": "王下 7:5",
+    "sun": "dusk"
+  },
+  "elements": [
+    {
+      "id": "gate1",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.4
+      ],
+      "action": "撒玛利亚城门口",
+      "ref": "王下 7:1",
+      "verses": "1-4",
+      "registered": true
+    },
+    {
+      "id": "elisha",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.0
+      ],
+      "action": "宣告明日城门口细面、大麦贱卖",
+      "ref": "王下 7:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "king1",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.0
+      ],
+      "action": "由军长搀扶着听以利沙说话",
+      "ref": "王下 7:2",
+      "verses": "2",
+      "registered": true,
+      "label": "王"
+    },
+    {
+      "id": "officer1",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.2
+      ],
+      "action": "搀扶王的军长，说即便开了天窗也不能有这事",
+      "ref": "王下 7:2",
+      "verses": "2",
+      "registered": true,
+      "label": "军长"
+    },
+    {
+      "id": "lepers_gate",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.4
+      ],
+      "action": "城门口四个长大麻风的人，商议去投降亚兰军",
+      "ref": "王下 7:3",
+      "verses": "3-4",
+      "registered": true,
+      "label": "麻风人",
+      "count": 4,
+      "spread": 0.6
+    },
+    {
+      "id": "aram_tents",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -1.1
+      ],
+      "action": "亚兰人撇下的帐棚，营盘照旧",
+      "ref": "王下 7:7",
+      "verses": "5-8",
+      "registered": true,
+      "count": 4,
+      "spread": 0.9
+    },
+    {
+      "id": "aram_horses",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        2.0,
+        -0.3
+      ],
+      "action": "亚兰人撇下的马",
+      "ref": "王下 7:7",
+      "verses": "6-8",
+      "registered": true,
+      "count": 3,
+      "spread": 0.8
+    },
+    {
+      "id": "aram_donkeys",
+      "asset": "fauna.donkey",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.4
+      ],
+      "action": "亚兰人撇下的驴",
+      "ref": "王下 7:7",
+      "verses": "7-10",
+      "registered": true,
+      "count": 3,
+      "spread": 0.8
+    },
+    {
+      "id": "lepers_camp",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "到了营边，进帐棚吃喝，拿出金银衣服去收藏",
+      "ref": "王下 7:5",
+      "verses": "5-8",
+      "registered": true,
+      "label": "麻风人",
+      "count": 4,
+      "spread": 0.6,
+      "enterFrom": "lepers_gate"
+    },
+    {
+      "id": "food",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.0
+      ],
+      "action": "麻风人在帐棚里吃喝",
+      "ref": "王下 7:8",
+      "verses": "8",
+      "registered": true
+    },
+    {
+      "id": "loot",
+      "asset": "prop.thirty_silver_coins",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.0
+      ],
+      "action": "从帐棚里拿出来的金银",
+      "ref": "王下 7:8",
+      "verses": "8",
+      "registered": true
+    },
+    {
+      "id": "gate2",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.4
+      ],
+      "action": "撒玛利亚城门口，守城门的人在此",
+      "ref": "王下 7:10",
+      "verses": "9-11",
+      "registered": true
+    },
+    {
+      "id": "lepers_back",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.3
+      ],
+      "action": "回来向守城门的报信",
+      "ref": "王下 7:9",
+      "verses": "9-11",
+      "registered": true,
+      "label": "麻风人",
+      "count": 4,
+      "spread": 0.6,
+      "enterFrom": "lepers_camp"
+    },
+    {
+      "id": "gatekeepers",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.0
+      ],
+      "action": "守城门的人，叫了众守门的进去向王家报信",
+      "ref": "王下 7:10",
+      "verses": "10-11",
+      "registered": true,
+      "label": "守门人",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "king2",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -0.2
+      ],
+      "action": "夜间起来，疑心亚兰人埋伏在田野",
+      "ref": "王下 7:12",
+      "verses": "12-15",
+      "registered": true,
+      "label": "王"
+    },
+    {
+      "id": "servant",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.2
+      ],
+      "action": "臣仆建议用城里剩下的五匹马打发人窥探",
+      "ref": "王下 7:13",
+      "verses": "13",
+      "registered": true,
+      "label": "臣仆"
+    },
+    {
+      "id": "scout_chariots",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.3
+      ],
+      "action": "两辆车和马，被差去追寻亚兰军",
+      "ref": "王下 7:14",
+      "verses": "13-14",
+      "registered": true,
+      "count": 2,
+      "spread": 0.8
+    },
+    {
+      "id": "gate3",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -1.4
+      ],
+      "action": "撒玛利亚城门口，粮价照所说卖出",
+      "ref": "王下 7:17",
+      "verses": "16-20",
+      "registered": true
+    },
+    {
+      "id": "crowd",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "出去掳掠亚兰人的营盘的众人（小群示意）",
+      "ref": "王下 7:16",
+      "verses": "16-20",
+      "registered": true,
+      "label": "众民",
+      "count": 12,
+      "spread": 0.9
+    },
+    {
+      "id": "plunder_tents",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -1.0
+      ],
+      "action": "被掳掠的亚兰营盘",
+      "ref": "王下 7:16",
+      "verses": "16",
+      "registered": true,
+      "count": 3,
+      "spread": 0.9
+    },
+    {
+      "id": "officer2",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        0.1
+      ],
+      "action": "被派在城门口弹压，被众人践踏而死",
+      "ref": "王下 7:17",
+      "verses": "17-20",
+      "registered": true,
+      "label": "军长"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-2",
+      "title": "以利沙预言明日粮价",
+      "focus": [
+        "gate1",
+        "elisha",
+        "king1",
+        "officer1"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "3-4",
+      "title": "四个麻风人商议投降亚兰军",
+      "focus": [
+        "gate1",
+        "lepers_gate"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "5-8",
+      "title": "亚兰营盘空无一人",
+      "focus": [
+        "aram_tents",
+        "aram_horses",
+        "aram_donkeys",
+        "lepers_camp",
+        "food",
+        "loot"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "9-11",
+      "title": "麻风人到城门报信",
+      "focus": [
+        "aram_donkeys",
+        "gate2",
+        "lepers_back",
+        "gatekeepers"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "12-15",
+      "title": "王夜间疑心并遣人窥探",
+      "focus": [
+        "king2",
+        "servant",
+        "scout_chariots"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "16-20",
+      "title": "粮价如言应验军长被践踏",
+      "focus": [
+        "gate3",
+        "crowd",
+        "plunder_tents",
+        "officer2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+ "book": "luke",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "该撒亚古士督下旨报名上册，约瑟携马利亚从拿撒勒上伯利恒；马利亚生头胎儿子包布放在马槽里。伯利恒野地夜间看守羊群的牧羊人急往伯利恒寻见约瑟、马利亚和卧马槽的婴孩并传开。满八天起名耶稣，洁净日父母带他上耶路撒冷圣殿献与主，用一对斑鸠或雏鸽献祭；公义虔诚的西面接过抱起颂赞，八十四岁女先知亚拿称谢传扬；办完回拿撒勒。十二岁随父母上耶路撒冷守逾越节，坐在殿里教师中间一面听一面问，随后同回拿撒勒顺从父母。",
+ "place": {
+  "id": "gp_bethlehem",
+  "zh": "伯利恒 · 耶路撒冷圣殿 · 拿撒勒",
+  "ref": "路 2:4"
+ },
+ "time": {
+  "zh": "夜间（牧羊人在野地看守羊群）",
+  "ref": "路 2:8",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "manger_cave",
+   "asset": "building.bethlehem_manger_cave",
+   "anchor": "back-left",
+   "at": [
+    -0.4,
+    -2.2
+   ],
+   "action": "伯利恒客店无处，马利亚将圣婴包布放在马槽之处",
+   "ref": "路 2:7",
+   "verses": "6-20",
+   "registered": true
+  },
+  {
+   "id": "joseph",
+   "asset": "person.joseph_gospel.adult",
+   "anchor": "left",
+   "at": [
+    -0.8,
+    -0.5
+   ],
+   "action": "带马利亚从拿撒勒上伯利恒，后上耶路撒冷献婴并守逾越节",
+   "ref": "路 2:4",
+   "verses": "4-51",
+   "registered": true,
+   "label": "约瑟",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      1.8,
+      -0.4
+     ]
+    },
+    {
+     "from": 41,
+     "at": [
+      3.8,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary",
+   "asset": "person.mary.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.5
+   ],
+   "action": "生头胎儿子包布放马槽，将事存在心里反复思想，随约瑟上圣殿",
+   "ref": "路 2:7",
+   "verses": "5-51",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      2.5,
+      -0.4
+     ]
+    },
+    {
+     "from": 41,
+     "at": [
+      4.6,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus_infant",
+   "asset": "person.jesus.infant",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.0
+   ],
+   "action": "头胎圣婴包布卧马槽，第八日行割礼起名耶稣，抱入圣殿献与主",
+   "ref": "路 2:7",
+   "verses": "7-39",
+   "registered": true,
+   "label": "圣婴",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      2.5,
+      -0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shepherds",
+   "asset": "person.group_bethlehem_shepherds",
+   "anchor": "front-left",
+   "at": [
+    -2.8,
+    0.4
+   ],
+   "count": 1,
+   "action": "夜间在野地看守羊群，急往伯利恒寻见圣婴卧在马槽里并归荣耀与神",
+   "ref": "路 2:8",
+   "verses": "8-20",
+   "registered": true,
+   "label": "牧羊人",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      -1.7,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "far",
+   "at": [
+    -3.8,
+    0.9
+   ],
+   "action": "牧羊人夜间在伯利恒野地看守的羊群",
+   "ref": "路 2:8",
+   "verses": "8-15",
+   "registered": true
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "right",
+   "at": [
+    2.5,
+    -2.5
+   ],
+   "action": "耶路撒冷希律圣殿，献婴孩与十二岁少年耶稣坐教师中间之处",
+   "ref": "路 2:27",
+   "verses": "22-50",
+   "registered": true
+  },
+  {
+   "id": "turtledoves",
+   "asset": "fauna.turtledove_pair",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.1
+   ],
+   "action": "照主的律法所献的一对斑鸠或两只雏鸽",
+   "ref": "路 2:24",
+   "verses": "24",
+   "registered": true
+  },
+  {
+   "id": "simeon",
+   "asset": "person.simeon_temple.elder",
+   "anchor": "right",
+   "at": [
+    3.3,
+    -0.5
+   ],
+   "action": "受圣灵感动入殿接过圣婴称颂神并祝福父母（老西面暂用长老像，缺专属像）",
+   "ref": "路 2:25",
+   "verses": "25-35",
+   "registered": true,
+   "label": "西面"
+  },
+  {
+   "id": "anna",
+   "asset": "person.anna_prophetess.elder",
+   "anchor": "right",
+   "at": [
+    4.1,
+    -0.3
+   ],
+   "action": "八十四岁女先知并不离开圣殿，进前来称谢神并讲说孩子的事",
+   "ref": "路 2:36",
+   "verses": "36-38",
+   "registered": true,
+   "label": "亚拿"
+  },
+  {
+   "id": "jesus_child",
+   "asset": "person.jesus.child",
+   "anchor": "right",
+   "at": [
+    2.8,
+    -0.8
+   ],
+   "action": "十二岁在圣殿里坐在教师中间一面听一面问",
+   "ref": "路 2:42",
+   "verses": "42-52",
+   "registered": true,
+   "label": "少年耶稣"
+  },
+  {
+   "id": "teachers",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.1
+   ],
+   "count": 1,
+   "action": "殿中教师，听见少年耶稣的聪明应对都希奇",
+   "ref": "路 2:46",
+   "verses": "46-47",
+   "registered": true,
+   "label": "教师"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "伯利恒马槽降生",
+   "focus": [
+    "manger_cave",
+    "joseph",
+    "mary",
+    "jesus_infant"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-20",
+   "title": "野地牧羊人来拜圣婴",
+   "focus": [
+    "shepherds",
+    "sheep",
+    "manger_cave",
+    "mary",
+    "joseph",
+    "jesus_infant"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "21-40",
+   "title": "圣殿献婴与西面亚拿颂赞",
+   "focus": [
+    "temple",
+    "turtledoves",
+    "joseph",
+    "mary",
+    "jesus_infant",
+    "simeon",
+    "anna"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "41-52",
+   "title": "十二岁耶稣圣殿问难",
+   "focus": [
+    "temple",
+    "jesus_child",
+    "teachers",
+    "joseph",
+    "mary"
+   ]
+  }
+ ]
+}

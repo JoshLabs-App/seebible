@@ -1,0 +1,65 @@
+{
+  "book": "2john",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "长老因真理爱蒙拣选之太太和她的儿女，见其儿女遵行真理甚欢喜，劝勉大家照起初所受命令彼此相爱并照他的命令行。警戒不认耶稣成肉身来的迷惑人，嘱勿接不守基督教训者到家或问安免分恶行；言不愿用纸墨多写，盼当面谈论并代姐妹儿女问安。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所一带（拟）",
+    "ref": "约二 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "约二 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "约二 1:1",
+      "verses": "1-13",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "约翰安静书写书信劝勉众圣徒",
+      "ref": "约二 1:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "长老致蒙拣选太太劝彼此相爱",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-13",
+      "title": "戒接迷惑人到家并盼当面谈论",
+      "focus": [
+        "epistle_scroll",
+        "john"
+      ]
+    }
+  ]
+}

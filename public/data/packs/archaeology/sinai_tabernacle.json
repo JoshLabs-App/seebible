@@ -1,0 +1,669 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "sinai_tabernacle",
+  "cityNameZh": "西奈与旷野会幕",
+  "cityNameEn": "Sinai & Wilderness Tabernacle",
+  "tier": "S",
+  "decisionRef": "D-362",
+  "centerLatLon": [
+    28.5392,
+    33.975
+  ],
+  "elevationM": 2285,
+  "climateZone": "南西奈干燥花岗岩山地（红褐裸岩断崖与干涸沙砾谷地）",
+  "heroImageUrl": "/sprites/world/sinai_tabernacle.webp",
+  "heroImageCaption": "南西奈山麓旷野会幕与十二支派营地示意",
+  "heroImageSource": {
+    "creditZh": "示意图 · 来源未记录",
+    "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+  },
+  "summaryZh": "聚焦《出埃及记》救赎与立约核心场景：自芦苇海（Yam Suph）分水过海、西奈山顶火云立约，至严格按出埃及记 25–40 章百肘×五十肘细麻外院与皂荚木包金竖板所制「可拆卸、带扛杠」的旷野会幕及其六大核心圣器。",
+  "historicalArcSummary": "会幕是可拆可抬的帐幕圣所，不同于后世耶路撒冷的固定石殿与无杠大坛：外院便携铜坛（5×5 肘）、约柜、陈设饼桌和金香坛都配扛杠。西奈山与过海地点的确切位置标为「两说并陈」。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-09",
+    "reviewerRole": "旧约前三馆独立盲审官（只读子代理 ad74ed4f 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话",
+    "bundleSha256Short": "51beaa3cc607"
+  },
+  "sources": [
+    {
+      "id": "src_sinai_tabernacle_openbible_geo",
+      "title": "OpenBible.info 西奈山/何烈山与芦苇海候选题",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY)",
+      "url": "https://www.openbible.info/geo/",
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "e50aa85f760e"
+    },
+    {
+      "id": "src_sinai_tabernacle_primary_texts",
+      "title": "西奈与旷野会幕一手原典摘录（出埃及记 14–40 / 民数记）",
+      "authority": "圣经和合本出埃及记",
+      "url": "https://www.sefaria.org/Exodus",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "b1c9376a5c8c"
+    },
+    {
+      "id": "src_sinai_tabernacle_arch_benchmarks",
+      "title": "旷野会幕六大圣器尺规与古近东帐幕考古基准",
+      "authority": "Exodus 25-40 Cubit Spec + Timna Copper Shrine Survey",
+      "url": "https://www.imj.org.il/en/collections/archaeology",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "0e0ee3f7ee52"
+    }
+  ],
+  "eras": [
+    {
+      "id": "red_sea_to_sinai",
+      "titleZh": "出埃及与西奈山立约",
+      "periodLabel": "出埃及记 14–24 章时期",
+      "summaryZh": "脱离埃及砖窑渡过芦苇海（具体水域两说并陈）至何烈山/西奈山脚，承受十诫石版与盟约血祭；尚无永久城垣建筑。",
+      "keyScriptures": [
+        "出 14:21–22",
+        "出 19:16–19",
+        "出 24:4–8"
+      ],
+      "certainty": "两说并陈"
+    },
+    {
+      "id": "wilderness_tabernacle_camp",
+      "titleZh": "旷野会幕与十二支派营盘",
+      "periodLabel": "出埃及记 25–40 章 · 民数记 2 章",
+      "summaryZh": "严格依 100×50 肘外院与 30×10 肘皂荚木包金圣幕搭建，配四层皮毛织幔罩顶；全套圣器按利未人扛抬行军规范配置扛杠与金环。",
+      "keyScriptures": [
+        "出 25:10–40",
+        "出 26:1–37",
+        "出 27:1–18",
+        "出 30:1–8"
+      ],
+      "certainty": "主流拟定"
+    }
+  ],
+  "cards": [
+    {
+      "id": "sinai_wilderness_tabernacle",
+      "nameZh": "旷野会幕营地与四层罩棚圣幕",
+      "nameEn": "Wilderness Tabernacle & Outer Courtyard",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מִשְׁכַּן אֹהֶל מוֹעֵד",
+        "transliteration": "Mishkan Ohel Mo'ed",
+        "meaningZh": "会幕的居所——可快速拆卸组装的移动帐幕圣所"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "wilderness_tabernacle_camp"
+      ],
+      "dimensions": {
+        "cubitStandard": "古常用肘（约 45 cm）",
+        "lengthCubits": 100,
+        "widthCubits": 50,
+        "heightCubits": 5,
+        "approxMeters": "外院围幕 45 m × 22.5 m × 高 2.25 m；内圣幕主体 13.5 m × 4.5 m × 高 4.5 m",
+        "note": "坐西朝东，48 块皂荚木包金竖板插于 96 个银卯座上，覆以细麻彩绣、山羊毛、染红公羊皮与最外海狗皮"
+      },
+      "scriptureRefs": [
+        "出 26:1–37",
+        "出 27:9–18",
+        "出 40:17–33"
+      ],
+      "ancientTextRefs": [
+        "埃及拉美西斯二世战地行营平面可比形制",
+        "Timna 矿区帐篷圣龛"
+      ],
+      "archaeologySummary": "其三区递进轴线与长方形织布院落形制在埃及新王国王室行营及沙漠帐篷圣龛均可见同期近东物质类比；因系全套木织移动物无存世遗址，依照文本严谨尺寸列为「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 28.5392,
+        "lon": 33.975
+      },
+      "sourceIds": [
+        "src_sinai_tabernacle_primary_texts",
+        "src_sinai_tabernacle_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/world/sinai_tabernacle.webp",
+      "imageCaption": "旷野会幕 100×50 肘白细麻外院与四层罩棚",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_wilderness_tabernacle-1.webp",
+          "captionZh": "提姆纳公园会幕全尺寸复原",
+          "author": "יעקב",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:OhelMoedTimna.JPG"
+        },
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_wilderness_tabernacle-2.webp",
+          "captionZh": "提姆纳会幕模型",
+          "author": "Ruk7",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stiftshuette_Modell_Timnapark.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sinai_ark_of_covenant",
+      "nameZh": "包金约柜与施恩座二基路伯",
+      "nameEn": "Ark of the Covenant & Mercy Seat",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "אֲרוֹן הַבְּרִית / כַּפֹּרֶת",
+        "transliteration": "Aron haBrit / Kapporet",
+        "meaningZh": "立约之柜与纯金赎罪施恩座"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "wilderness_tabernacle_camp"
+      ],
+      "dimensions": {
+        "cubitStandard": "古常用肘（约 45 cm）",
+        "lengthCubits": 2.5,
+        "widthCubits": 1.5,
+        "heightCubits": 1.5,
+        "approxMeters": "约 1.12 m × 0.68 m × 0.68 m",
+        "note": "里外包精金配四金环与两根常留不可抽离之包金皂荚木杠（出 25:15），上立二展开翅膀基路伯"
+      },
+      "scriptureRefs": [
+        "出 25:10–22",
+        "出 37:1–9"
+      ],
+      "ancientTextRefs": [
+        "晚青铜埃及雪松木包金礼仪箱（穿杠式）考古工艺对照"
+      ],
+      "archaeologySummary": "约柜尺寸精确至半肘，里外包金木箱配穿环抬杠与晚青铜埃及王室仪仗箱制作工艺相近（如同时代图坦卡蒙陵穿杠神龛木箱）；杠常留在环内不可抽出（出 25:15），标为「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 28.5396,
+        "lon": 33.9746
+      },
+      "sourceIds": [
+        "src_sinai_tabernacle_primary_texts",
+        "src_sinai_tabernacle_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/props/ark_covenant.webp",
+      "imageCaption": "包金约柜、施恩座二基路伯与常穿扛杠",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_ark_of_covenant-1.webp",
+          "captionZh": "约柜现代复制品",
+          "author": "Graph+sas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ark_of_covenant_replica.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sinai_portable_bronze_altar",
+      "nameZh": "外院附杠便携青铜燔祭坛",
+      "nameEn": "Portable Bronze Altar with Carrying Poles",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מִזְבַּח הָעֹלָה",
+        "transliteration": "Mizbeach haOlah",
+        "meaningZh": "会幕门前 5×5×3 肘中空包铜便携式燔祭坛"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "wilderness_tabernacle_camp"
+      ],
+      "dimensions": {
+        "cubitStandard": "古常用肘（约 45 cm）",
+        "lengthCubits": 5,
+        "widthCubits": 5,
+        "heightCubits": 3,
+        "approxMeters": "约 2.25 m × 2.25 m × 1.35 m",
+        "note": "皂荚木包铜中空，腰间置铜网、四角出铜角、两侧穿青铜包木扛杠（不同于所罗门殿 20×20 肘的固定大坛）"
+      },
+      "scriptureRefs": [
+        "出 27:1–8",
+        "出 38:1–7"
+      ],
+      "ancientTextRefs": [
+        "Timna 沙漠铜冶与帐幕圣殿供具研究"
+      ],
+      "archaeologySummary": "此坛专供旷野行军由哥辖族扛抬（出 27:6–7），尺寸远小于所罗门殿固定 20×20 肘铸铜坛（代下 4:1）。带扛杠正是它与圣殿固定铜坛的区别。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 28.5389,
+        "lon": 33.9753
+      },
+      "sourceIds": [
+        "src_sinai_tabernacle_primary_texts",
+        "src_sinai_tabernacle_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/props/bronze_altar.webp",
+      "imageCaption": "会幕外院 5×5×3 肘附扛杠便携青铜燔祭坛",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_portable_bronze_altar-1.webp",
+          "captionZh": "会幕外院复原图",
+          "author": "ChatGPT",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabernacle_Courtyard.png"
+        }
+      ]
+    },
+    {
+      "id": "sinai_golden_lampstand_menorah",
+      "nameZh": "纯金七枝灯台（Menorah）",
+      "nameEn": "Golden Lampstand (Menorah)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מְנוֹרַת זָהָב טָהוֹר",
+        "transliteration": "Menorath Zahav Tahor",
+        "meaningZh": "精金一他连得整块锤出之七盏杏花灯台"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "wilderness_tabernacle_camp"
+      ],
+      "dimensions": {
+        "approxMeters": "重一他连得（约 34 kg 精金），立于圣所南侧（高约 1.5–1.8 m 推算，文本未写死具体肘高）",
+        "note": "一柱主干两侧杈出六枝，各带杏花状花萼、球与杯盏，燃清橄榄油"
+      },
+      "scriptureRefs": [
+        "出 25:31–40",
+        "出 37:17–24"
+      ],
+      "ancientTextRefs": [
+        "罗马提图斯凯旋门第二圣殿金灯台浮雕（后期演化见证）"
+      ],
+      "archaeologySummary": "置圣所南侧与陈设饼桌遥对；其接连锤出成型与杏花植物母题继承古近东生命树造型。文本重点记重量与花饰而未写精确肘高，诚实标注原典细节并定为「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 28.5393,
+        "lon": 33.9748
+      },
+      "sourceIds": [
+        "src_sinai_tabernacle_primary_texts",
+        "src_sinai_tabernacle_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/props/menorah.webp",
+      "imageCaption": "圣所南侧精金整块锤出七枝灯台（Menorah）",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_golden_lampstand_menorah-1.webp",
+          "captionZh": "提多凯旋门浮雕上的圣殿灯台",
+          "author": "original file by Steerpike",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah_22.jpg"
+        },
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_golden_lampstand_menorah-2.webp",
+          "captionZh": "提多门灯台浮雕",
+          "author": "Gunnar Bach Pedersen",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menorah_(Arc_de_Titus,_Rome).jpg"
+        }
+      ]
+    },
+    {
+      "id": "sinai_table_of_showbread",
+      "nameZh": "包金陈设饼桌（常设十二饼）",
+      "nameEn": "Table of Showbread",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "שֻׁלְחַן הַפָּנִים",
+        "transliteration": "Shulchan haPanim",
+        "meaningZh": "面饼之桌——摆放代表以色列十二支派之十二饼"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "wilderness_tabernacle_camp"
+      ],
+      "dimensions": {
+        "cubitStandard": "古常用肘（约 45 cm）",
+        "lengthCubits": 2,
+        "widthCubits": 1,
+        "heightCubits": 1.5,
+        "approxMeters": "约 0.90 m × 0.45 m × 0.68 m",
+        "note": "立于圣所北侧，周绕一掌宽（约 7.5 cm）精金牙边配盘、调羹、爵与瓶，四周有环穿杠"
+      },
+      "scriptureRefs": [
+        "出 25:23–30",
+        "利 24:5–9"
+      ],
+      "ancientTextRefs": [
+        "提图斯凯旋门第二圣殿圣桌浮雕对照"
+      ],
+      "archaeologySummary": "按出埃及记 25 章 2×1×1.5 肘比例复原，每周安息日更换两行各六个细面饼，连同金碟乳香列在耶和华面前；因属移动木金器无原物留存，列为「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 28.5395,
+        "lon": 33.9751
+      },
+      "sourceIds": [
+        "src_sinai_tabernacle_primary_texts",
+        "src_sinai_tabernacle_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/props/showbread_table.webp",
+      "imageCaption": "圣所北侧摆十二饼包金陈设饼桌与扛杠",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_table_of_showbread-1.webp",
+          "captionZh": "提姆纳复原的陈设饼桌",
+          "author": "Ori229",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timna_Tabernacle_Table_of_Showbread.jpg"
+        },
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_table_of_showbread-2.webp",
+          "captionZh": "陈设饼桌复制品",
+          "author": "Ben P L",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Table_of_Shewbread_(39793941122).jpg"
+        }
+      ]
+    },
+    {
+      "id": "sinai_golden_incense_altar",
+      "nameZh": "幔子前包金烧香坛",
+      "nameEn": "Golden Altar of Incense",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מִזְבַּח הַקְּטֹרֶת",
+        "transliteration": "Mizbeach haKetoret",
+        "meaningZh": "圣所内紧靠至圣所幔前、每日早晚烧馨香的精金香坛"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "wilderness_tabernacle_camp"
+      ],
+      "dimensions": {
+        "cubitStandard": "古常用肘（约 45 cm）",
+        "lengthCubits": 1,
+        "widthCubits": 1,
+        "heightCubits": 2,
+        "approxMeters": "约 0.45 m × 0.45 m × 0.90 m",
+        "note": "皂荚木包精金，顶四周有金牙边与四角，下有两金环穿抬杠"
+      },
+      "scriptureRefs": [
+        "出 30:1–8",
+        "出 37:25–28"
+      ],
+      "ancientTextRefs": [
+        "叙利亚—巴勒斯坦铁器时代四角石香坛形态参照"
+      ],
+      "archaeologySummary": "体型秀颀方形（1×1×2 肘）专燃香烟而不献牲祭，立于约柜幔子前方正中（即路 1:11 撒迦利亚侍奉的殿内香坛直系原型），标为「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 28.5394,
+        "lon": 33.9747
+      },
+      "sourceIds": [
+        "src_sinai_tabernacle_primary_texts",
+        "src_sinai_tabernacle_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/props-ext/golden_incense_altar.webp",
+      "imageCaption": "至圣所幔前 1×1×2 肘包精金烧香坛",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按器物名称和经文出处（出30:1）出图；提示词没有保存，也没有记录参考图，不是实物照片。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_golden_incense_altar-1.webp",
+          "captionZh": "提姆纳复原的烧香坛",
+          "author": "Ori229",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timna_Tabernacle_Incense_altar.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sinai_jebel_musa_horab",
+      "nameZh": "西奈山 / 何烈山确址考（杰贝勒穆萨说等）",
+      "nameEn": "Mount Sinai / Horeb (Candidate Sites)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "הַר סִינַי / חֹרֵב",
+        "transliteration": "Har Sinai / Chorev",
+        "meaningZh": "上帝在火云雷轰中向以色列颁布十诫的圣山"
+      },
+      "category": "site_outside",
+      "eraPhases": [
+        "red_sea_to_sinai",
+        "wilderness_tabernacle_camp"
+      ],
+      "dimensions": {
+        "approxMeters": "南西奈 Jebel Musa 峰高 2,285 m，北临约 3 km×1.5 km 平坦沙砾拉哈平原（Plain of Er-Raha）",
+        "note": "南西奈、北西奈及西北阿拉伯半岛等共存在多个学术候选山峰"
+      },
+      "scriptureRefs": [
+        "出 19:16–20",
+        "王上 19:8",
+        "加 4:25"
+      ],
+      "ancientTextRefs": [
+        "艾杰里亚《圣地朝圣记》（公元 4 世纪南西奈考察）",
+        "现代西奈半岛考古调查"
+      ],
+      "archaeologySummary": "公元 4 世纪以来传统认定南西奈红褐花岗岩名峰 Jebel Musa 与平阔的 Er-Raha 谷地，但其间未出土大量青铜末百万游牧人群遗物；学界对北西奈（如 Jebel Helal）或米甸以东山地各持一端，诚实标为「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 28.5392,
+        "lon": 33.975
+      },
+      "sourceIds": [
+        "src_sinai_tabernacle_openbible_geo",
+        "src_sinai_tabernacle_primary_texts",
+        "src_sinai_tabernacle_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/sacred/sinai_thunder_fire_cloud.webp",
+      "imageCaption": "西奈山/何烈山立约雷轰密云与花岗岩山体",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按这件展品和经文出处（出19:16）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_jebel_musa_horab-1.webp",
+          "captionZh": "杰贝勒穆萨（西奈山）晨景",
+          "author": "Abraham",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Sinai_morning_01.jpg"
+        },
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_jebel_musa_horab-2.webp",
+          "captionZh": "山顶日出",
+          "author": "Sara Nabih",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_from_the_summit_of_Mount_Sinai_or_Gabal_Musa.jpg"
+        },
+        {
+          "url": "/museum-refs/sinai_tabernacle/sinai_jebel_musa_horab-3.webp",
+          "captionZh": "西奈山全景",
+          "author": "Florian Prischl",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Mount_Sinai_south.jpg"
+        }
+      ]
+    },
+    {
+      "id": "red_sea_crossing_yam_suph",
+      "nameZh": "「芦苇海（Yam Suph）」过海渡口考",
+      "nameEn": "Yam Suph / Red Sea Crossing Candidates",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "יַם־סוּף",
+        "transliteration": "Yam Suph",
+        "meaningZh": "芦苇之海（出 14 章出埃及分水渡海处，七十士译本译红海）"
+      },
+      "category": "water",
+      "eraPhases": [
+        "red_sea_to_sinai"
+      ],
+      "dimensions": {
+        "approxMeters": "地理学者提出尼罗河三角洲东缘大苦湖（Bitter Lakes）、巴拉湖及亚喀巴湾等多种方案",
+        "note": "埃及古文献确载东部边防「苇海/湿地（pa-tjuf）」一词对应希伯来语 Yam Suph"
+      },
+      "scriptureRefs": [
+        "出 13:18",
+        "出 14:21–22",
+        "出 15:4"
+      ],
+      "ancientTextRefs": [
+        "埃及 Anastasi 莎草纸边塞驻防记录",
+        "苏伊士地峡古水文勘测"
+      ],
+      "archaeologySummary": "希伯来原词 Yam Suph 直译「芦苇之海」，一般认为与埃及文所称东部边疆的芦苇湖泽（*pa-tjuf*）对应；但因过海具体地点在苏伊士地峡湖沼与红海海湾间并存多派，严谨标为「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 30.265,
+        "lon": 32.435
+      },
+      "sourceIds": [
+        "src_sinai_tabernacle_openbible_geo",
+        "src_sinai_tabernacle_primary_texts",
+        "src_sinai_tabernacle_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/sacred/red_sea_water_walls.webp",
+      "imageCaption": "芦苇海（Yam Suph）分水过海两说候选考",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按这件展品和经文出处（出14:22）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/sinai_tabernacle/red_sea_crossing_yam_suph-1.webp",
+          "captionZh": "苦湖卫星影像",
+          "author": "NASA",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Bitter_Lake_from_space_(hires).JPG"
+        },
+        {
+          "url": "/museum-refs/sinai_tabernacle/red_sea_crossing_yam_suph-2.webp",
+          "captionZh": "太空拍摄的苏伊士湾（左）与亚喀巴湾（右）",
+          "author": "NASA Johnson Space Center",
+          "license": "公有领域",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Gulf_of_Aqaba_and_Gulf_of_Suez_(iss071e183804).jpg"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/sinai_tabernacle/red_sea_crossing_yam_suph-1.webp": [
+      720,
+      475
+    ],
+    "/museum-refs/sinai_tabernacle/red_sea_crossing_yam_suph-2.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_ark_of_covenant-1.webp": [
+      720,
+      629
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_golden_incense_altar-1.webp": [
+      720,
+      940
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_golden_lampstand_menorah-1.webp": [
+      720,
+      402
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_golden_lampstand_menorah-2.webp": [
+      455,
+      694
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_jebel_musa_horab-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_jebel_musa_horab-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_jebel_musa_horab-3.webp": [
+      720,
+      125
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_portable_bronze_altar-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_table_of_showbread-1.webp": [
+      720,
+      550
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_table_of_showbread-2.webp": [
+      720,
+      721
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_wilderness_tabernacle-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/sinai_tabernacle/sinai_wilderness_tabernacle-2.webp": [
+      720,
+      480
+    ],
+    "/sprites/props-ext/golden_incense_altar.webp": [
+      768,
+      620
+    ],
+    "/sprites/props/ark_covenant.webp": [
+      512,
+      512
+    ],
+    "/sprites/props/bronze_altar.webp": [
+      512,
+      512
+    ],
+    "/sprites/props/menorah.webp": [
+      512,
+      512
+    ],
+    "/sprites/props/showbread_table.webp": [
+      512,
+      512
+    ],
+    "/sprites/sacred/red_sea_water_walls.webp": [
+      560,
+      768
+    ],
+    "/sprites/sacred/sinai_thunder_fire_cloud.webp": [
+      648,
+      692
+    ],
+    "/sprites/world/sinai_tabernacle.webp": [
+      512,
+      512
+    ]
+  }
+}

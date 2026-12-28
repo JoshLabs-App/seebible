@@ -1,0 +1,160 @@
+{
+ "book": "2chr",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "约坦二十五岁登基，在耶路撒冷作王十六年，行耶和华眼中看为正的事，效法他父乌西雅，只是不入耶和华的殿，百姓还行邪僻的事。他建立耶和华殿的上门，在俄斐勒城上多有建造，又在犹大山地建造城邑，在树林中建筑营寨和高楼。他与亚扪人的王打仗得胜，亚扪人连年进贡银子、小麦和大麦。约坦与列祖同睡，葬在大卫城，儿子亚哈斯接续作王。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 27:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 27:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jotham",
+   "asset": "person.jotham.prime",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "二十五岁登基、行正道的约坦",
+   "ref": "代下 27:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "约坦"
+  },
+  {
+   "id": "upper_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约坦建立的耶和华殿的上门",
+   "ref": "代下 27:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "ophel_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "约坦在俄斐勒城上多有建造的城墙",
+   "ref": "代下 27:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "forest_tower",
+   "asset": "building.palace_rock",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约坦在树林中建筑的营寨和高楼",
+   "ref": "代下 27:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "ammonites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "战败后进贡的亚扪人",
+   "ref": "代下 27:5",
+   "verses": "5",
+   "registered": true,
+   "label": "亚扪人",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "tribute_grain",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "亚扪人进贡的小麦和大麦",
+   "ref": "代下 27:5",
+   "verses": "5",
+   "registered": true,
+   "count": 4,
+   "spread": 0.6
+  },
+  {
+   "id": "tribute_silver",
+   "asset": "prop.balance_scales",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "亚扪人进贡的银子",
+   "ref": "代下 27:5",
+   "verses": "5",
+   "registered": true
+  },
+  {
+   "id": "tomb",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约坦被葬的大卫城",
+   "ref": "代下 27:9",
+   "verses": "9",
+   "registered": true
+  },
+  {
+   "id": "ahaz",
+   "asset": "person.ahaz.king",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "接续父位作王的亚哈斯",
+   "ref": "代下 27:9",
+   "verses": "9",
+   "registered": true,
+   "label": "亚哈斯"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "约坦修建城楼，亚扪人进贡",
+   "focus": [
+    "jotham",
+    "upper_gate",
+    "ophel_wall",
+    "forest_tower",
+    "ammonites",
+    "tribute_grain",
+    "tribute_silver",
+    "tomb",
+    "ahaz"
+   ]
+  }
+ ]
+}

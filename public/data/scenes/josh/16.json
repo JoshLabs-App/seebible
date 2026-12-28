@@ -1,0 +1,71 @@
+{
+ "book": "josh",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "记述约瑟子孙拈阄所得之地，从靠近耶利哥的约旦河经伯特利、路斯通到基色与大海；复详列以法莲支派按宗族所得的东、西地界及在玛拿西地业中所得城邑，并记以法莲人没有赶出住基色的迦南人，仅使之成为作苦工的仆人。",
+ "place": {
+  "id": "gen_bethel",
+  "zh": "以法莲地界",
+  "ref": "书 16:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 16:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ephraim_tribes",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1,
+    0
+   ],
+   "action": "拈阄承受伯特利至基色与大海地业的约瑟子孙及以法莲支派",
+   "ref": "书 16:4",
+   "verses": "1-10",
+   "registered": true,
+   "label": "约瑟子孙"
+  },
+  {
+   "id": "ephraim_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "约瑟子孙与以法莲支派按宗族所得地界名录",
+   "ref": "书 16:1",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "gezer_canaanite",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "action": "未被赶出而住在以法莲人中间作苦工的基色迦南人",
+   "ref": "书 16:10",
+   "verses": "10",
+   "registered": true,
+   "label": "基色居民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "约瑟子孙与以法莲支派地界",
+   "focus": [
+    "ephraim_tribes",
+    "ephraim_scroll",
+    "gezer_canaanite"
+   ]
+  }
+ ]
+}

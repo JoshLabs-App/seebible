@@ -1,0 +1,206 @@
+{
+  "cityId": "sites_excavations",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-22",
+  "sources": [
+    {
+      "id": "src_se_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "referenceUrls": [
+        "https://xd.askbible.me/"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "primary-texts.md",
+      "sha256": "978765e4bed2ed9fe9cd4747defb98c294c7be6046395ca7df74dabf59d7e5de"
+    },
+    {
+      "id": "src_se_findspots",
+      "title": "出土地与现址坐标",
+      "authority": "各遗址与馆藏地公开坐标",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "findspots.json",
+      "sha256": "dc8cf200a43069d73f8adf527bf5a46c98aff765eec77739ae96bf1455ed968d"
+    },
+    {
+      "id": "src_se_photo_licenses",
+      "title": "照片作者与授权清单",
+      "authority": "Wikimedia Commons 文件页",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "photo-licenses.json",
+      "sha256": "9047dd1bdc3665043432b3dd016975c5c7936b95e27865ee44ce0cf75cbf50f6"
+    },
+    {
+      "id": "src_se_tel_dan_gate",
+      "title": "但丘的迦南城门：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tel_Dan"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_gezer_water_system",
+      "title": "基色的青铜时代水道：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Gezer"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_beit_shean_governor_house",
+      "title": "伯珊的埃及总督府遗址：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Beit_She%27an"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_tel_arad_fortress",
+      "title": "亚拉得的犹大要塞与水池：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tel_Arad"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_tel_es_safi_gath",
+      "title": "特尔沙菲：非利士城邑迦特：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tell_es-Safi"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_bethsaida_et_tell",
+      "title": "伯赛大（埃特泰尔遗址）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Bethsaida"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_samaria_omri_acropolis",
+      "title": "撒玛利亚王城遗址：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Samaria_(ancient_city)"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_megiddo_stables",
+      "title": "米吉多的“马厩”：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tel_Megiddo"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_qumran_cave_4",
+      "title": "昆兰山洞（死海古卷出土处）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Qumran_Caves",
+        "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_qeiyafa_two_gates",
+      "title": "基尔贝特·盖法的双城门：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Khirbet_Qeiyafa"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_ashkelon_canaanite_gate",
+      "title": "亚实基伦的迦南拱门：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ashkelon"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_jacobs_well_sychar",
+      "title": "雅各井（叙加）：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Jacob%27s_Well"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_hazor_royal_gate_fragment",
+      "title": "夏琐出土的王室建筑门道：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tel_Hazor"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_beersheba_horned_altar",
+      "title": "别是巴的有角祭坛：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Tel_Be%27er_Sheva"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    },
+    {
+      "id": "src_se_caesarea_herod_aqueduct",
+      "title": "该撒利亚的希律高架水道：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Caesarea_Maritima"
+      ],
+      "frozenDate": "2026-12-22",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "2aaa0f4b15007605ee035660a5de18b92ab162d33d052db36cc8da53efa94436"
+    }
+  ]
+}

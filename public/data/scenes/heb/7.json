@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "述撒冷王麦基洗德兼至高神祭司，无族谱终始，迎接杀败诸王归来的亚伯拉罕并收十分之一、给他祝福，显明其尊贵。论祭司职任既从利未改属犹大支派、照麦基洗德等次，律法亦更改；耶稣凭无穷生命大能起誓为祭司，只一次献己成全拯救。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 7:1",
+      "verses": "1-28",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "麦基洗德祝福亚伯拉罕",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-28",
+      "title": "起誓所立永远祭司成全救",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

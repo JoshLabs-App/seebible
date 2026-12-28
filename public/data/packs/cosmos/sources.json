@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-25",
+  "note": "「图片与数据来源」页的静态部分（事项 243 · T7）。天文馆图集与太空贴图两组由 exhibits.json、textures.json 生成，不在这里重抄。credit 是官方署名原文，一字不改；核不实的项写 pending，页面上显示「待核」。",
+  "disclaimer": {
+    "zh": "本应用不是 NASA、ESA、CSA、STScI、ESO 的官方产品，也没有得到它们的背书。",
+    "en": "This app is not an official product of NASA, ESA, CSA, STScI or ESO, and is not endorsed by them."
+  },
+  "groups": [
+    {
+      "id": "earth-day",
+      "kind": "photo",
+      "kindNote": {
+        "zh": "卫星影像",
+        "en": "Satellite imagery"
+      },
+      "title": {
+        "zh": "地球白天面",
+        "en": "Earth, day side"
+      },
+      "rows": [
+        {
+          "id": "eox-s2cloudless-2024",
+          "name": {
+            "zh": "EOX 哨兵二号云覆盖拼图 2024",
+            "en": "EOX Sentinel-2 cloudless mosaic 2024"
+          },
+          "use": {
+            "zh": "太空段地球白天面、创世与大中东地图的地球底图",
+            "en": "Day side of the Earth in space, and the globe base of the Creation and Middle East maps"
+          },
+          "credit": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "publisher": "EOX IT Services GmbH",
+          "license": {
+            "name": "CC BY-NC-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          },
+          "pageUrl": "https://cloudless.eox.at/license-non-commercial",
+          "edits": {
+            "zh": "我们改过：取全球 z=4 瓦片拼成 4096×2048 等距圆柱贴图，并与下面的海深与地形数据合成（海面按水深调色），转成 WebP。改过的贴图同样按 CC BY-NC-SA 4.0 提供，仅限非商用。",
+            "en": "Modified by us: global z=4 tiles stitched into a 4096×2048 equirectangular texture, combined with the sea-depth and terrain data below (sea shaded by depth), converted to WebP. The modified textures are provided under the same CC BY-NC-SA 4.0, non-commercial use only."
+          },
+          "checkedOn": "2026-12-25"
+        },
+        {
+          "id": "earth-pangaea",
+          "name": {
+            "zh": "创世场景里的古地貌地球",
+            "en": "Pangaea-era Earth in the Creation scene"
+          },
+          "use": {
+            "zh": "创世场景的地球贴图（earth_pangaea 三张）",
+            "en": "Earth textures in the Creation scene (three earth_pangaea files)"
+          },
+          "credit": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+          "publisher": "EOX IT Services GmbH",
+          "license": {
+            "name": "CC BY-NC-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          },
+          "pageUrl": "https://cloudless.eox.at/license-non-commercial",
+          "edits": {
+            "zh": "我们改过：用同一份哨兵二号拼图与海深数据，按古地貌重新烘焙（大陆合并、颜色重绘）。同样按 CC BY-NC-SA 4.0 提供。",
+            "en": "Modified by us: re-baked from the same mosaic and depth data into a Pangaea layout (merged continents, recoloured). Provided under the same CC BY-NC-SA 4.0."
+          },
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "terrain",
+      "kind": "synthetic",
+      "kindNote": {
+        "zh": "由高程数据合成",
+        "en": "Built from elevation data"
+      },
+      "title": {
+        "zh": "海深与地形",
+        "en": "Sea depth and terrain"
+      },
+      "rows": [
+        {
+          "id": "terrarium",
+          "name": {
+            "zh": "Terrain Tiles（Terrarium 编码）",
+            "en": "Terrain Tiles (Terrarium encoding)"
+          },
+          "use": {
+            "zh": "地球贴图的海深与山脉起伏；3D 地图的地形高程（在线取，经我们自己的边缘缓存转发）",
+            "en": "Sea depth and relief in the Earth texture; terrain height in the 3D map (fetched online through our own edge cache)"
+          },
+          "credit": "Mapzen; ArcticDEM terrain data DEM(s) were created from DigitalGlobe, Inc., imagery and funded under National Science Foundation awards 1043681, 1559691, and 1542736; Australia terrain data © Commonwealth of Australia (Geoscience Australia) 2017; Austria terrain data © offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich; Canada terrain data contains information licensed under the Open Government Licence – Canada; Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers; Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration; Mexico terrain data source: INEGI, Continental relief, 2016; New Zealand terrain data Copyright 2011 Crown copyright (c) Land Information New Zealand and the New Zealand Government (All rights reserved); Norway terrain data © Kartverket; United Kingdom terrain data © Environment Agency copyright and/or database right 2015. All rights reserved; United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.",
+          "creditNote": {
+            "zh": "署名原文照抄自 Tilezen 项目的署名页（含「使用 Mapzen 托管服务时」一栏的 Mapzen 字样）。该页写明各数据源条款不同，由使用者逐项遵守；这里把整段列全。",
+            "en": "Copied from the Tilezen attribution page, including the “Mapzen” line required for the hosted service. The page says each data source has its own terms; the whole list is reproduced here."
+          },
+          "publisher": "Tilezen / Mapzen（AWS 公开数据集）",
+          "license": {
+            "name": "各数据源条款不同，见署名页",
+            "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+          },
+          "pageUrl": "https://registry.opendata.aws/terrain-tiles/",
+          "pageLabel": {
+            "zh": "AWS 数据集页",
+            "en": "AWS dataset page"
+          },
+          "edits": {
+            "zh": "我们改过：烘焙时只取了全球低层级瓦片，把高程换成海深与山脉明暗叠在上面的地球贴图里；3D 地图里按瓦片原样取用。",
+            "en": "Modified by us: only low-zoom global tiles were used, converted into sea-depth and relief shading in the Earth texture; the 3D map uses the tiles as they are."
+          },
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "earth-night",
+      "kind": "photo",
+      "kindNote": {
+        "zh": "卫星影像",
+        "en": "Satellite imagery"
+      },
+      "title": {
+        "zh": "夜面灯光",
+        "en": "Night lights"
+      },
+      "rows": [
+        {
+          "id": "nasa-black-marble-2016",
+          "name": {
+            "zh": "NASA 黑色弹珠 2016",
+            "en": "NASA Black Marble 2016"
+          },
+          "use": {
+            "zh": "太空段地球夜面城市灯光",
+            "en": "City lights on the night side of the Earth in space"
+          },
+          "credit": "NASA",
+          "creditNote": {
+            "zh": "NASA 的使用指南写「应当把 NASA 标明为素材来源」；该图所在页面上的逐字署名句（含处理人与数据提供者）这次没核到，待核。",
+            "en": "NASA's guidelines say “NASA should be acknowledged as the source of the material”. The exact credit line on the image page (processor and data provider) was not verified this time."
+          },
+          "publisher": "NASA Earth Observatory",
+          "license": {
+            "name": "NASA 媒体使用指南",
+            "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+          },
+          "pageUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_01deg.jpg",
+          "pageLabel": {
+            "zh": "原图文件",
+            "en": "Original file"
+          },
+          "edits": {
+            "zh": "我们改过：缩成 2048×1024、转灰度、转 WebP（35KB）。",
+            "en": "Modified by us: resized to 2048×1024, converted to greyscale and WebP (35 KB)."
+          },
+          "pending": {
+            "zh": "逐字署名句（处理人与数据提供者）待核。",
+            "en": "Exact credit line (processor and data provider) to be verified."
+          },
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "map-imagery",
+      "kind": "photo",
+      "kindNote": {
+        "zh": "卫星影像，在线显示",
+        "en": "Satellite imagery, shown online"
+      },
+      "title": {
+        "zh": "在线地图影像",
+        "en": "Online map imagery"
+      },
+      "intro": {
+        "zh": "地图「卫星」模式在线直连 Esri 的影像服务，我们不抓取、不离线保存、不放到自己的服务器。地图控件的右下角署名栏现在是关着的，署名统一写在本页。",
+        "en": "The map's satellite mode streams Esri imagery online. We do not scrape, store offline or host it. The map's own attribution corner is switched off, so credit is given on this page."
+      },
+      "rows": [
+        {
+          "id": "esri-world-imagery",
+          "name": {
+            "zh": "Esri World Imagery（地图卫星模式）",
+            "en": "Esri World Imagery (map satellite mode)"
+          },
+          "use": {
+            "zh": "圣地地图的卫星底图",
+            "en": "Satellite base of the Holy Land map"
+          },
+          "credit": "Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+          "publisher": "Esri",
+          "license": {
+            "name": "Esri Master License Agreement",
+            "url": "https://www.esri.com/en-us/legal/terms/full-master-agreement"
+          },
+          "pageUrl": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+          "pageLabel": {
+            "zh": "图层页",
+            "en": "Layer page"
+          },
+          "edits": {
+            "zh": "没有改动。图层页写明：「This layer is not intended to be used to export tiles for offline.」，所以只在线显示。",
+            "en": "Not modified. The layer page states: “This layer is not intended to be used to export tiles for offline.” so it is shown online only."
+          },
+          "pending": {
+            "zh": "公开网站使用是否另需密钥或付费方案，这次没核到，待核。",
+            "en": "Whether a public website needs a key or paid plan was not verified, to be checked."
+          },
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "near-stars",
+      "kind": "schematic",
+      "kindNote": {
+        "zh": "按星表位置程序绘制，不是照片",
+        "en": "Plotted by program from catalogue positions, not a photograph"
+      },
+      "title": {
+        "zh": "近邻恒星",
+        "en": "Nearby stars"
+      },
+      "rows": [
+        {
+          "id": "hyg-v41",
+          "name": {
+            "zh": "HYG 星表 v4.1（271 颗）",
+            "en": "HYG star database v4.1 (271 stars)"
+          },
+          "use": {
+            "zh": "太空段 20 光年内的恒星与视星等 3.0 以内的亮星",
+            "en": "Stars within 20 light-years and stars brighter than magnitude 3.0 in the space flight"
+          },
+          "credit": "HYG Database, David Nash (astronexus). Compiled from the Hipparcos, Yale Bright Star and Gliese catalogs",
+          "creditNote": {
+            "zh": "项目页没有规定署名句，这一行按项目页上的作者名与数据来源写。项目页写：「This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.」「Versions since v4.0 are licensed as above (CC-BY-SA 4.0).」项目现在已更新到 v4.4，我们用的是 v4.1 的数据。",
+            "en": "The project page prescribes no credit line; this line follows the author name and data sources on the page. The project page says: “This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.” “Versions since v4.0 are licensed as above (CC-BY-SA 4.0).” The project is now at v4.4; we use v4.1 data."
+          },
+          "publisher": "David Nash",
+          "license": {
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+          },
+          "pageUrl": "https://codeberg.org/astronexus/hyg",
+          "pageLabel": {
+            "zh": "HYG 项目页",
+            "en": "HYG project page"
+          },
+          "edits": {
+            "zh": "我们改过：只取 271 颗，换算成银道坐标，距离、绝对星等、色指数压成每颗 8 字节。我们改过的星表文件同样按 CC BY-SA 4.0 提供，下面是线上数据文件。",
+            "en": "Modified by us: 271 stars only, converted to galactic coordinates, with distance, absolute magnitude and colour index packed into 8 bytes per star. Our modified catalogue file is provided under the same CC BY-SA 4.0; the online data file is linked below."
+          },
+          "download": {
+            "path": "/data/packs/cosmos/near-stars-hyg41.csv",
+            "label": {
+              "zh": "我们改过的星表文件（CSV，271 行）",
+              "en": "Our modified catalogue file (CSV, 271 rows)"
+            }
+          },
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "own-images",
+      "kind": "schematic",
+      "kindNote": {
+        "zh": "本应用自己用程序画的，不是照片",
+        "en": "Drawn by this app's own programs, not photographs"
+      },
+      "title": {
+        "zh": "本应用自己画的星空图",
+        "en": "Star-field pictures drawn by this app"
+      },
+      "intro": {
+        "zh": "下面几张图是本应用用脚本生成的，不取自任何照片或第三方图，没有外部署名。写在这里是为了说明它们是示意，不是实拍。",
+        "en": "These pictures are generated by this app's own scripts. They are not taken from any photograph or third-party image, so there is no outside credit. They are listed to make clear they are illustrations, not photographs."
+      },
+      "rows": [
+        {
+          "id": "own-milky-way-disk",
+          "name": {
+            "zh": "银河盘面图",
+            "en": "Milky Way disk image"
+          },
+          "use": {
+            "zh": "太空段和创世场景里的银河盘面",
+            "en": "The Milky Way disk in the space flight and the Creation scene"
+          },
+          "credit": "本应用（看到 · 圣经世界）脚本生成 / generated by this app (scripts/bake-milkyway-assets.py)",
+          "edits": {
+            "zh": "程序生成；从外面看的银河全貌没有人拍过，旋臂位置是模型。",
+            "en": "Generated by program; nobody has photographed the Milky Way from outside, and the arm positions are a model."
+          },
+          "checkedOn": "2026-12-25"
+        },
+        {
+          "id": "own-deep-field-nebula",
+          "name": {
+            "zh": "深场星系与星云图集",
+            "en": "Deep-field galaxy and nebula atlases"
+          },
+          "use": {
+            "zh": "宇宙网里的星系样子、创世场景的星云",
+            "en": "The look of galaxies in the cosmic web, and the nebula in the Creation scene"
+          },
+          "credit": "本应用（看到 · 圣经世界）脚本生成 / generated by this app (scripts/bake-nebula-atlas.py)",
+          "edits": {
+            "zh": "程序生成，不是哈勃或韦伯的照片；真实照片在天文馆里另列。",
+            "en": "Generated by program; they are not Hubble or Webb photographs. Real photographs are listed separately in the Observatory."
+          },
+          "checkedOn": "2026-12-25"
+        },
+        {
+          "id": "own-sun-photosphere",
+          "name": {
+            "zh": "太阳光球图",
+            "en": "Sun photosphere image"
+          },
+          "use": {
+            "zh": "创世场景的太阳（太空段已换成下面的合成纹理）",
+            "en": "The Sun in the Creation scene (the space flight now uses the synthesized textures below)"
+          },
+          "credit": "本应用（看到 · 圣经世界）脚本生成 / generated by this app (scripts/bake-sun-assets.py)",
+          "edits": {
+            "zh": "程序生成，不是太阳动力学天文台的照片。",
+            "en": "Generated by program; not a Solar Dynamics Observatory photograph."
+          },
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "coordinates",
+      "kind": "schematic",
+      "kindNote": {
+        "zh": "位置与距离取自文献，形状是程序示意",
+        "en": "Positions and distances from the literature; shapes are illustrative"
+      },
+      "title": {
+        "zh": "星云、银心与本星系群的坐标出处",
+        "en": "Where the coordinates of nebulae, the Galactic Centre and the Local Group come from"
+      },
+      "intro": {
+        "zh": "太空段里的位置（赤经赤纬换成银道坐标）和距离取自下面的文献或条目；星云的形状是按照片里的大结构用程序噪声摆的，属示意，不用任何照片。",
+        "en": "Positions in the space flight (right ascension and declination converted to galactic coordinates) and distances come from the sources below. Nebula shapes are procedural noise placed after the large structures in photographs; they are illustrative and use no photograph."
+      },
+      "rows": [
+        {
+          "id": "rho-oph-distance",
+          "name": {
+            "zh": "蛇夫座 ρ 云的距离：460 光年（140 秒差距）",
+            "en": "Rho Ophiuchi cloud distance: 460 light-years (140 parsecs)"
+          },
+          "use": {
+            "zh": "太空段飞掠的蛇夫座 ρ 云；天文馆里韦伯照片（weic2316a）的距离",
+            "en": "The Rho Ophiuchi cloud passed in the flight; the distance of the Webb photograph weic2316a in the Observatory"
+          },
+          "credit": "Bontemps, S., et al. 2001, Astronomy & Astrophysics 372, 173 (ISOCAM observations of the rho Ophiuchi cloud)",
+          "creditNote": {
+            "zh": "维基百科「Rho Ophiuchi cloud complex」信息框的 460 光年（140 pc）引的就是这篇。原文：「we therefore adopt a distance of d = 140 ± 10 pc for the ρ Ophiuchi IR cluster」，依据是依巴谷对上天蝎 OB 星协的测距 145 ± 2 pc（de Zeeuw 等 1999）。所以它是「采用值」，不是对这片云的直接测量。",
+            "en": "The 460 light-years (140 pc) in the Wikipedia infobox for “Rho Ophiuchi cloud complex” cites this paper. Its text: “we therefore adopt a distance of d = 140 ± 10 pc for the ρ Ophiuchi IR cluster”, based on the Hipparcos distance of 145 ± 2 pc to the Upper Scorpius OB association (de Zeeuw et al. 1999). It is an adopted value, not a direct measurement of the cloud."
+          },
+          "publisher": "Bontemps et al.",
+          "license": null,
+          "pageUrl": "https://arxiv.org/abs/astro-ph/0103373",
+          "pageLabel": {
+            "zh": "论文（arXiv）",
+            "en": "Paper (arXiv)"
+          },
+          "edits": {
+            "zh": "后来的直接测距与它相符：Ortiz-León 等 2017（VLBA 视差，arXiv:1611.06466）核心 L1688 为 137.3 ± 1.2 pc（约 448 光年），东支 L1689 为 147.3 ± 3.4 pc；Ortiz-León 等 2018（Gaia DR2，arXiv:1812.02360）L1689 到 L1688 为 144.2 ± 1.3 到 138.4 ± 2.6 pc；Mamajek 2008（arXiv:0709.0505）综合为 139 ± 6 pc。ESA/Webb 发布页写约 390 光年（约 120 pc），页面没写出处；这个数与 Loinard 等 2008（VLBA，arXiv:0801.2192）测得的核心 120.0 +4.5/−4.2 pc 一致，但比后来的 137 pc 左右的测量近，所以本应用统一用 460 光年，并在天文馆讲解卡里同时写出两个数。两个数的差别是测距方法与年代不同，不是任何一方抄错。",
+            "en": "Later direct measurements agree with it: Ortiz-León et al. 2017 (VLBA parallax, arXiv:1611.06466) give 137.3 ± 1.2 pc (about 448 light-years) for the core L1688 and 147.3 ± 3.4 pc for the eastern streamer L1689; Ortiz-León et al. 2018 (Gaia DR2, arXiv:1812.02360) give 144.2 ± 1.3 to 138.4 ± 2.6 pc from L1689 to L1688; Mamajek 2008 (arXiv:0709.0505) combines to 139 ± 6 pc. The ESA/Webb release page says about 390 light-years (about 120 pc) without a reference; that matches the 120.0 +4.5/−4.2 pc for the core measured by Loinard et al. 2008 (VLBA, arXiv:0801.2192), but is closer than the later measurements near 137 pc. This app therefore uses 460 light-years throughout and states both numbers on the Observatory card. The difference comes from method and date; neither side is a mistake."
+          },
+          "checkedOn": "2026-12-25"
+        },
+        {
+          "id": "nebula-positions",
+          "name": {
+            "zh": "星云与星团的位置、距离、视径",
+            "en": "Positions, distances and sizes of nebulae and clusters"
+          },
+          "use": {
+            "zh": "蛇夫座 ρ 云（中心 16h28m06s −24°32.5′，4.5°×6.5°）、托勒密星团 M7、礁湖星云 M8、三叶星云 M20、球状星团 M4",
+            "en": "Rho Ophiuchi cloud (centre 16h28m06s −24°32.5′, 4.5°×6.5°), Ptolemy Cluster M7, Lagoon Nebula M8, Trifid Nebula M20, globular cluster M4"
+          },
+          "credit": "Wikipedia infoboxes and their references, retrieved 2026-12-24: Rho Ophiuchi cloud complex; Messier 7 (Kharchenko et al. 2005 / NED); Lagoon Nebula (Arias et al. 2006); Trifid Nebula (Kuhn et al. 2019, Gaia); Messier 4 (Baumgardt et al. 2021)",
+          "publisher": "Wikipedia（取事实数据，逐条文献见左）",
+          "license": null,
+          "pageUrl": "https://en.wikipedia.org/wiki/Rho_Ophiuchi_cloud_complex",
+          "pageLabel": {
+            "zh": "ρ 云条目",
+            "en": "Rho Ophiuchi cloud entry"
+          },
+          "edits": {
+            "zh": "我们改过：赤经赤纬用标准的 J2000 矩阵换成银道坐标，距离按路线需要摆进银河模型。心宿二的位置与距离取自 HYG 星表（见上）。",
+            "en": "Modified by us: right ascension and declination converted to galactic coordinates with the standard J2000 matrix, and distances placed into the Milky Way model. Antares comes from the HYG catalogue (above)."
+          },
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "id": "galactic-center-distance",
+          "name": {
+            "zh": "银心距离：约 26 700 光年（8178 秒差距）",
+            "en": "Galactic Centre distance: about 26,700 light-years (8178 parsecs)"
+          },
+          "use": {
+            "zh": "天文馆里罗曼银河核心拼图的距离；太空段银河模型里太阳到银心取 2.6 万光年的通行约数",
+            "en": "Distance on the Roman Galactic Centre mosaic card; the Milky Way model in the flight puts the Sun 26,000 light-years from the centre, the usual round figure"
+          },
+          "credit": "GRAVITY Collaboration 2019, A geometric distance measurement to the Galactic Center black hole with 0.3% uncertainty, Astronomy & Astrophysics 625, L10",
+          "creditNote": {
+            "zh": "摘要原文：「R0 = 8178 ± 13(stat.) ± 22(sys.) pc」。位置用人马座 A* 的射电位置 17h45m40.0409s −29°00′28.118″（Reid 与 Brunthaler 2004）。",
+            "en": "From the abstract: “R0 = 8178 ± 13(stat.) ± 22(sys.) pc”. The position is the radio position of Sagittarius A*, 17h45m40.0409s −29°00′28.118″ (Reid and Brunthaler 2004)."
+          },
+          "publisher": "GRAVITY Collaboration",
+          "license": null,
+          "pageUrl": "https://arxiv.org/abs/1904.05721",
+          "pageLabel": {
+            "zh": "论文（arXiv）",
+            "en": "Paper (arXiv)"
+          },
+          "edits": {
+            "zh": "我们改过：8178 秒差距按 1 秒差距 = 3.2616 光年换成约 26 700 光年。",
+            "en": "Modified by us: 8178 parsecs converted at 3.2616 light-years per parsec to about 26,700 light-years."
+          },
+          "checkedOn": "2026-12-25"
+        },
+        {
+          "id": "local-group",
+          "name": {
+            "zh": "本星系群四个星系的方向与距离",
+            "en": "Directions and distances of four Local Group galaxies"
+          },
+          "use": {
+            "zh": "仙女座（l 121.17° b −21.57°，254 万光年）、三角座（l 133.61° b −31.33°，273 万光年）、大麦哲伦云（l 280.47° b −32.89°，16.3 万光年）、小麦哲伦云（l 302.81° b −44.33°，20 万光年）",
+            "en": "Andromeda (l 121.17° b −21.57°, 2.54 million ly), Triangulum (l 133.61° b −31.33°, 2.73 million ly), Large Magellanic Cloud (l 280.47° b −32.89°, 163,000 ly), Small Magellanic Cloud (l 302.81° b −44.33°, 200,000 ly)"
+          },
+          "credit": "通行约数 / commonly quoted round figures",
+          "license": null,
+          "edits": {
+            "zh": "银河与星系之间的距离按真实比例摆，没有压近；宇宙网与更远的星系团位置是示意。",
+            "en": "Distances are placed at true scale and not compressed; the cosmic web and farther clusters are illustrative."
+          },
+          "pending": {
+            "zh": "这四个值当时只记了「通行约数」，没有逐个记下原始文献，待核。",
+            "en": "These four values were recorded only as commonly quoted round figures, without the original references; to be verified."
+          },
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1928 @@
+{
+ "_说明": "137 张地点横幅图的出图存档（Wave 2，2026-12-06 至 07）。由 scripts/backfill-landmark-banner-sources.py 从本机原图目录的记录抄出，原样保存，不手改。prompt 是当时发给模型的全文（只有文字，没有参考图）；savedAtUtc 是每次落盘的时间，两条表示重画过；firstAudit 是 gemini-flash-latest 第一次看图审核的结果；trimmed 表示裁过边去仿签名。",
+ "script": "scripts/gen-wave2-art.mjs",
+ "queueBuilder": "scripts/build-wave2-queues.py",
+ "count": 137,
+ "items": [
+  {
+   "id": "gen_ararat",
+   "file": "public/banners/landmarks/gen_ararat.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:00:42.794Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mount Ararat in 安纳托利亚东部 · 亚美尼亚高原 during Bronze/Iron/1st-century antiquity: 位于安纳托利亚东端与凡湖东北方的火山高原群，主峰海拔逾五千米，积雪终年不化；南通底格里斯河上游谷地，北控阿拉斯河走廊，扼守高加索与两河流域北缘的天然分水岭。 太古大洪水退落时成为挪亚一家走出方舟、筑坛献祭与领受彩虹之约的起点；至列王纪与以赛亚书时期（王下 19:37；赛 37:38），亚拉腊指代强盛的乌拉尔图王国，西拿基立弑君二子曾逃往该地。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate landscape depiction of Mount Ararat without modern artifacts or signatures."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_ur",
+   "file": "public/banners/landmarks/gen_ur.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:00:45.949Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ur of the Chaldeans in 两河流域下游 · 迦勒底古邦 during Bronze/Iron/1st-century antiquity: 古时坐落幼发拉底河下游冲积平原与运河交汇处；中青铜时代古波斯湾海岸线远较今日靠北，吾珥借运河直通海港，外贸通达麦干与印度河流域。 苏美尔与吾珥第三王朝（约前 2112–2004 年）达至极盛，后渐入迦勒底时期；圣经中为亚伯拉罕家族祖居与拜别神之城，他拉由此携亚伯兰、撒莱、罗得沿河西北迁往哈兰。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically appropriate Mesopotamian city and ziggurat with clean borders."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_babel",
+   "file": "public/banners/landmarks/gen_babel.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:01:05.009Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Babel (Shinar) in 两河流域中下游 · 示拿平原 during Bronze/Iron/1st-century antiquity: 平坦无石的幼发拉底河冲积平原，土质细腻黏重，盛产芦苇与天然沥青矿脉（希特一带），需依靠人工灌渠与烧砖建造高耸塔台以标示威权。 创世记 10–11 章记述宁录在示拿地建巴别为国之起头，人类在此聚居造城筑塔致语言变乱、分散全地；至新巴比伦帝国时期发展为尼布甲尼撒的黄金京城。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Faint artist signature script in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gen_nineveh",
+   "file": "public/banners/landmarks/gen_nineveh.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:01:03.885Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Nineveh (Assyria) in 两河流域上游 · 亚述古地 during Bronze/Iron/1st-century antiquity: 坐落底格里斯河东岸与霍萨尔河交汇处的肥沃雨养农业区，冬春雨水充足，自古扼守安纳托利亚、伊朗高原与新月沃土北弧交界的渡口。 创世记记述宁录从示拿往亚述建造尼尼微、利河伯、迦拉与利鲜；主前九至七世纪发展为亚述帝国全盛王都，见证约拿宣道全城悔改及那鸿预言其倾覆。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Architecturally fitting ancient walled city; no artifacts or markings."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_haran",
+   "file": "public/banners/landmarks/gen_haran.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:01:25.333Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Haran (Paddan-aram) in 美索不达米亚西北 · 巴旦亚兰 during Bronze/Iron/1st-century antiquity: 位于幼发拉底河支流巴利赫河上游开阔冲积盆地，地处新月沃土北弧弯顶，是连接尼尼微、巴比伦与迦勒底诸城向西越过叙利亚入迦南的必经水井驿站。 他拉出吾珥后定居并卒于此，亚伯拉罕七十五岁在此蒙召入迦南；其后亚伯拉罕老仆人来此为以撒迎娶利百加，雅各亦避难投奔舅父拉班牧羊二十年娶妻生子；主前八世纪为亚述并吞（王下 19:12）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in lower-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gen_damascus",
+   "file": "public/banners/landmarks/gen_damascus.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:01:24.811Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Damascus in 亚兰绿洲 · 叙利亚西南部 during Bronze/Iron/1st-century antiquity: 背靠前黎巴嫩山脉与黑门山东坡，受巴拉达河（亚罢拿）与法尔帕河融雪灌溉，在叙利亚沙漠西缘造就肥沃的古塔绿洲，成为沿海大道与王道北端的总枢纽。 列祖时期亚伯拉罕精练壮丁曾追击基大老玛联军至此（且其管家以利以谢出自斯城）；王国时期发展为强大的亚兰国都（便哈达、哈薛），与南北两国竞合不断，最终沦于亚述。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature present in lower-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gen_galilee",
+   "file": "public/banners/landmarks/gen_galilee.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:01:44.156Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Dan & Mount Hermon in 上加利利东北 · 呼拉谷北端 during Bronze/Iron/1st-century antiquity: 紧依海拔 2,814 米的黑门山南麓，丰沛雪水穿过石灰岩层涌出大泉（丹泉与巴尼亚斯泉），汇成约旦河上游水源并南注呼拉谷与加利利海。 列祖时期名为拉亿，亚伯拉罕追击掠走罗得的四王至此折返；士师记 18 章记但支派攻取拉亿改名但，从此「从但到别是巴」成为以色列全境南北极界代称。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible artist signature in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "penuel_jabbok",
+   "file": "public/banners/landmarks/penuel_jabbok.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:01:46.912Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Jabbok Ford, Penuel & Shechem in 基列雅博谷地与撒玛利亚中部山地 during Bronze/Iron/1st-century antiquity: 雅博河自基列高原深切砂岩峡谷西冲入约旦裂谷东平原，跨过约旦河浅滩（亚当城/达米耶渡口）沿法里阿谷西登，即抵基利心山与以巴路山夹峙的示剑东西咽喉。 亚伯拉罕初入迦南在示剑摩利橡树筑首坛；雅各逃离拉班经基列山与玛哈念，在雅博渡口夜里摔跤蒙赐名以色列，又于以扫会后过河抵示剑购地筑坛并引发底拿事件；后来成为以色列立约重镇。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate historical topography with no artifacts."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_dothan",
+   "file": "public/banners/landmarks/gen_dothan.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:02:07.381Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Dothan in 撒玛利亚北缘 · 多坍谷地 during Bronze/Iron/1st-century antiquity: 撒玛利亚山地北端与耶斯列平原交界处的肥沃盆地，草场丰美，多坍山口更是连接基列山地、大马士革经耶斯列谷西接沿海大道下埃及的必经商道。 雅各众子从示剑北牧至此，将胞弟约瑟先丢入无水枯井，旋即按二十舍客勒银子卖给过路的米甸/以实玛利香料驼队；王国时期亚兰王派大军夜围多坍抓拿以利沙，先知祈祷开仆人眼目见满山火车火马。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Period-accurate pastoral landscape and architecture."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_bethel",
+   "file": "public/banners/landmarks/gen_bethel.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:02:06.876Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Bethel in 以法莲与便雅悯分水岭高脊 during Bronze/Iron/1st-century antiquity: 雄踞中央山地族长脊梁大道（Ridge Route）海拔近九百米石灰岩台脊，层状岩石天然如阶梯级级叠升，向东可俯瞰约旦河谷，扼南北交通与东西隘口十字枢纽。 亚伯拉罕初抵迦南在伯特利与艾城之间筑坛求告；雅各往哈兰夜宿此地见天梯异象，二十年后归来毁除偶像重筑坛（创 35 章）；士师时期曾停放约柜；南北分裂后耶罗波安在此立金牛犊沦为偶像重灾区，遭阿摩司谴责并被约西亚拆毁。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Faithful depiction of rugged hill-country terrain."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_moriah",
+   "file": "public/banners/landmarks/gen_moriah.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:02:31.905Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Salem & Mount Moriah in 犹大山地东坡脊 during Bronze/Iron/1st-century antiquity: 由汲沦谷、中央谷与欣嫩子谷三面环护的石灰岩山嘴，东麓基训泉常年涌流维系全城生计；北接摩利亚高脊，海拔七百余米。 亚伯拉罕败四王凯旋后，撒冷王兼至高神祭司麦基洗德带饼酒出迎祝福；其后亚伯拉罕遵命带以撒往摩利亚地献为燔祭，得备公羊替代而起名「耶和华以勒」；千年后大卫购下该岭阿珥楠禾场止瘟，所罗门于其上建圣殿。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Consistent Bronze Age hill-fort settlement."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_hebron",
+   "file": "public/banners/landmarks/gen_hebron.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:02:29.942Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Hebron & Oaks of Mamre in 犹大山地南部最高谷地 during Bronze/Iron/1st-century antiquity: 坐落海拔逾九百米的犹大山地南部高凉谷地，冬雪夏爽、山泉丰沛，自古以巨串葡萄与橄榄闻名；是中央脊梁大道进入南地（Negev）前最后的高山重镇。 原名基列亚巴，亚伯拉罕与罗得分离后迁居幔利橡树筑坛，迎候三客并得闻以撒生期及为所多玛代求，撒拉逝世后向赫人以弗仑购置麦比拉洞为家族祖墓（埋葬三代列祖）；约书亚入迦南赐予迦勒，大卫登基初在此作犹大王七年半。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Clean composition depicting patriarchal encampment."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_sodom",
+   "file": "public/banners/landmarks/gen_sodom.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:02:50.343Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Sodom & Cities of the Plain in 死海盆地 · 约旦裂谷南端 during Bronze/Iron/1st-century antiquity: 地球陆地最低断层裂谷地带，海面以下逾四百米；死海南部富含天然沥青块（创 14:10 石漆坑）、硫磺与岩盐丘，昔日因东侧支流丰沛而呈沃野，倾覆后化为高盐荒原。 罗得因水草丰茂犹如耶和华的园子而拣选迁居此平原；四王与五王在西订谷交战，罗得被掳而得亚伯拉罕解救；因城中罪恶甚重，神降硫磺火倾覆所多玛与蛾摩拉，唯救出罗得父女（妻回望变盐柱）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically fitting Dead Sea landscape and tar pits."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_gerar",
+   "file": "public/banners/landmarks/gen_gerar.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:02:48.731Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Gerar in 非利士南界 · 西部内盖夫黄土河谷 during Bronze/Iron/1st-century antiquity: 位于地中海滨海沙丘与内盖夫半干旱黄土平原的过渡干河谷地，雨季丰饶可获百倍收成，旱季则极度仰赖深掘谷底潜流井水。 亚伯拉罕与以撒两度因南地饥荒或迁徙寄居基拉耳王亚比米勒治下，皆因宣称妻子为妹而险酿风波；以撒在此耕种获百倍收成并深挖其父古井，终因争井东迁利河伯与别是巴。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Proper arid lowland setting and ancient well."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_beersheba",
+   "file": "public/banners/landmarks/gen_beersheba.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:03:15.260Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Beersheba in 南地 · 内盖夫北缘盆地 during Bronze/Iron/1st-century antiquity: 希伯仑山地南下过渡至干旱内盖夫荒漠的临界绿洲盆地，别是巴干河（Nahal Beer Sheva）雨季洪流渗入地下卵石层，使深井终年蓄水不断，为下埃及前最后大补给站。 亚伯拉罕以七只母羊羔与亚比米勒在此立约起名别是巴，栽垂丝柳求告永生神；以撒重挖古井亦在夜间蒙神坚立应许；雅各晚年下埃及探约瑟前在此献祭得启示；王国时期为以色列最南端重镇（从但到别是巴），以利亚逃避耶洗别也曾至此。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate historical depiction of Beersheba well without redline violations."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_seir",
+   "file": "public/banners/landmarks/gen_seir.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:03:11.188Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mount Seir (Edom) in 外约旦南部高原 · 以东地 during Bronze/Iron/1st-century antiquity: 亚拉巴裂谷东侧耸峙拔起的玫瑰红砂岩高原断崖，海拔逾一千米，峡谷幽深易守难攻，古代「王道」纵贯高原脊线连接阿卡巴湾与摩押。 原为何利人所居，以扫带妻儿财物迁往西珥山取代何利人建立以东诸族长与君王世系；出埃及时以东王拒绝以色列人借王道北上，使百姓绕行西珥山南缘；后来亦为先知俄巴底亚书预言审判之邦。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Painted artist signature visible in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gen_sinai_shur",
+   "file": "public/banners/landmarks/gen_sinai_shur.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:03:33.889Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Wilderness of Shur & Paran in 西奈半岛北中部 · 亚非陆桥旷野 during Bronze/Iron/1st-century antiquity: 连接尼罗河东三角洲与迦南南地的干燥石灰岩台地与砾石干谷（Wadi），间或分布地下渗泉与沙漠绿洲，自古为逃亡者与商队穿行埃及边界的险路。 夏甲怀以实玛利受主母苦待，沿书珥路逃回埃及时在井旁遇使者指示，名之为庇耳拉海莱；以实玛利被遣离后亦定居巴兰旷野以弓箭为业；出埃及民亦历经书珥三日无水及巴兰大营。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Painted signature visible in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gen_goshen",
+   "file": "public/banners/landmarks/gen_goshen.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:03:37.460Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Land of Goshen in 古埃及尼罗河东三角洲 · 图米拉特干谷 during Bronze/Iron/1st-century antiquity: 尼罗河最东分支（培琉喜阿姆支流）冲积三角洲与图米拉特东伸草甸带，水草丰肥且远离上埃及本土中心，既宜牧放牛羊，又紧接东北方向返迦南的古道。 约瑟作埃及宰相时奏请法老将全埃及最好的歌珊地赐予雅各全家牧放牲畜；以色列人在埃及生养众多强盛，四百年后仍住歌珊而免受埃及诸灾波及，直至出埃及当夜从兰塞起行。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Pastoral Nile delta scene compliant with all rules."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gen_memphis_on",
+   "file": "public/banners/landmarks/gen_memphis_on.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:03:56.262Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Memphis & On (Heliopolis) in 古埃及下埃及顶点 · 尼罗河三角洲首府带 during Bronze/Iron/1st-century antiquity: 扼守尼罗河干流分汊成三角洲的咽喉顶点，西倚利比亚高原石灰岩峭壁（吉萨、萨卡拉金字塔带），东临肥沃泛滥平原，为上下埃及行政与宗教双枢。 亚伯拉罕与撒莱下埃及避饥荒即见已矗立数百年的古王国金字塔群；约瑟被卖至护卫长波提乏家，坐监解梦后升任埃及宰相，并娶安城祭司波提非拉之女亚西纳为妻，统筹全国七丰年积粮大仓；先知书亦称孟菲斯为「挪弗」。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_rameses",
+   "file": "public/banners/landmarks/ex_rameses.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:03:56.718Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Rameses & Pithom in 埃及尼罗河东三角洲 during Bronze/Iron/1st-century antiquity: 尼罗河东三角洲培琉喜阿姆支流畔低平水道网，黏土与稻草/芦苇充足，适合大规模制泥砖兴筑王室积货仓城与战车库。 不认识约瑟的埃及新王迫使以色列人在兰塞与比东造砖修城；摩西在此与法老十灾交锋后，百姓在逾越节当夜从兰塞起行出埃及（出 12:37）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_succoth",
+   "file": "public/banners/landmarks/ex_succoth.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:04:18.061Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Succoth & Etham in 图米拉特干谷东口 · 埃及东部边疆 during Bronze/Iron/1st-century antiquity: 图米拉特干谷东出口与东部沙漠交界处，东面即进入连绵沙丘与沼泽湖带（蒂姆萨赫湖与大苦湖一线），是离开埃及本土农耕区的最后驿站。 以色列民出兰塞后首站在疏割扎营并领受守无酵节与头生归神之例；随后在旷野边的以倘安营，耶和华白日云柱、夜间火柱显明引领。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate encampment with pillar of cloud, free of artifacts."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_red_sea",
+   "file": "public/banners/landmarks/ex_red_sea.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:04:23.209Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Sea of Reeds (Red Sea Crossing) in 苏伊士地峡 · 古苦湖至苏伊士湾带 during Bronze/Iron/1st-century antiquity: 古代尼罗河东部渗水与红海北端之间狭长咸淡水湖沼与浅海地峡，东风强吹时浅滩水位可显著退却。 神引以色列人转回比哈希录安营海边，藉大东风一夜分开海水使百姓走干地而过，海水回流淹没追赶的法老全军战车，摩西与米利暗击鼓唱出著名的红海凯歌。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Faint signature script in extreme bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_elim",
+   "file": "public/banners/landmarks/ex_elim.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:04:40.269Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Marah & Elim in 西奈西岸 · 书珥旷野干谷走廊 during Bronze/Iron/1st-century antiquity: 苏伊士湾东岸干旱石膏与石灰岩沿海台地，间杂咸苦渗泉与少数高大椰枣绿洲干谷。 出红海后在书珥旷野行三日无水，抵玛拉见水苦不可饮，百姓发怨言，神指示摩西将一棵树丢入水中变甜并赐下「耶和华拉法」医治之名；续行抵以琳有十二股水泉与七十棵棕树安营憩息。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Faint signature mark in the bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_sinai",
+   "file": "public/banners/landmarks/ex_sinai.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:04:45.627Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mount Sinai (Horeb) in 西奈半岛南部花岗岩圣山群 during Bronze/Iron/1st-century antiquity: 前寒武纪粉红花岗岩峻峰突兀拔起于干旱谷地，北麓拉哈平原平坦宽广（宽约 3 公里），适于大批会众在山脚聚集仰望山巅。 摩西牧羊时于何烈山见荆棘被火烧却不毁并领受差遣；出埃及第三个月以色列全会众在此山脚安营近一年，领受十诫、约书、会幕蓝图并完成建造；金牛犊事件与摩西两度禁食四十昼夜亦发生于此；数百年后以利亚奔逃四十昼夜重返何烈山洞中听见微声。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate biblical landscape with no defects."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_midian",
+   "file": "public/banners/landmarks/ex_midian.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:05:01.270Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Land of Midian in 阿卡巴湾东岸 · 古代米甸地 during Bronze/Iron/1st-century antiquity: 红海阿卡巴湾东岸干燥砾石山谷与岩壁水泉绿洲交错区，扼守南阿拉伯香料北上与矿产开采（廷纳铜矿）通道。 摩西击杀埃及人后逃往米甸地躲避法老四十年，在井旁护助流珥（叶忒罗）七女饮羊并娶西坡拉为妻；出埃及后岳父叶忒罗带母子到神山会面，建言设立千夫长百夫长治理体制。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in lower-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_kadesh",
+   "file": "public/banners/landmarks/ex_kadesh.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:05:07.950Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Kadesh-barnea in 东北西奈 · 巴兰与寻的旷野交界 during Bronze/Iron/1st-century antiquity: 干旱的寻的旷野与巴兰旷野交会谷地中最丰沛的涌泉绿洲，足以供应大量游牧帐棚与牲畜长期饮水，北去直通迦南南地丘陵。 摩西从此差派十二探子北窥迦南四十日，因十探子报恶信引起全会众哭号叛逆，神判定那一代在旷野漂流四十年（仅约书亚、迦勒例外）；可拉一党叛变、亚伦杖发芽、米利暗离世葬于此，以及摩西在此磐石边两次击石出水失却入迦南资格。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature present in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_ezion_geber",
+   "file": "public/banners/landmarks/ex_ezion_geber.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:05:21.806Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ezion-geber in 亚拉巴谷南端 · 红海阿卡巴湾顶 during Bronze/Iron/1st-century antiquity: 红海东北支流阿卡巴湾最顶端，扼守亚拉巴大裂谷通往印度洋航海贸易与南阿拉伯商道的唯一以色列海口。 出埃及民遭以东王拒道后南行至以旬迦别绕道而上；联合王国时期所罗门联合推罗水手在此造远洋船队赴俄斐运回黄金（王上 9:26）；约沙法王时期曾再造他施船队，然在港中被风打破（王上 22:48）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_arnon",
+   "file": "public/banners/landmarks/ex_arnon.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:05:26.917Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Arnon Gorge & Moab in 外约旦高原 · 穆吉布深谷 during Bronze/Iron/1st-century antiquity: 东起阿拉伯沙漠、西注死海东岸的深邃砂岩峡谷，谷壁垂直落差逾五百米，自古构成摩押与亚摩利人不可逾越的天然分界线。 以色列民沿旷野东缘绕过摩押与以东，在亚嫩河畔吟唱比珥井之歌后越谷大败西宏；士师时期耶弗他以此河史实反驳亚扪王；路得记中拿俄米家族因伯利恒饥荒避居摩押十余年，由此带回贤淑的摩押女子路得成为大卫曾祖母。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Pristine historical canyon landscape."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_nebo",
+   "file": "public/banners/landmarks/ex_nebo.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:05:44.292Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mount Nebo & Plains of Moab in 外约旦亚巴琳山脉西缘 during Bronze/Iron/1st-century antiquity: 拔起于死海东北方外约旦高原边缘的毗斯迦山脊（海拔 817 米，相对约旦河谷落差逾 1,200 米），晴朗时可西眺耶利哥、耶路撒冷、希伯仑乃至黑门山；西麓什亭一带平川即为摩押平原。 巴勒雇巴兰在毗斯迦山顶四望咒诅不成反致祝福；巴力毗珥事件后摩西在摩押平原二次核点民数、分派约旦河东二支派半产业，向新生代以色列人宣讲整卷《申命记》，最后独登尼波山顶俯瞰应许之地全境后归天，神亲自将他埋葬于摩押地谷中。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_gilgal",
+   "file": "public/banners/landmarks/ex_gilgal.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:05:49.445Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Gilgal in 约旦河西岸平原 · 耶利哥东郊 during Bronze/Iron/1st-century antiquity: 约旦河下游西岸冲积台地，地势平坦开阔，介于河滩丛林（约旦河浅滩）与棕树城耶利哥之间，便于大军屯驻与饮用泉水。 以色列民正月初十走干地渡过约旦河后即在吉甲立十二块河石为证、补行割礼（「滚去埃及的羞辱」）、守入迦南后首个逾越节并见吗哪止降；攻打耶利哥与基遍之役皆以此为总营；撒母耳时期亦为巡回审判与坚立扫罗王位之处（扫罗在此越分献祭并擅留亚甲遭废）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Correct depiction of stone memorial and encampment."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_jericho",
+   "file": "public/banners/landmarks/ex_jericho.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:06:02.575Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Jericho (Tell es-Sultan) in 约旦河谷南端 · 棕树城绿洲 during Bronze/Iron/1st-century antiquity: 低于海平面约二百五十米，因苏丹大泉终年喷涌而在荒漠裂谷中化作茂密棕树林洲，西登陡峭干谷山路直通耶路撒冷与伯特利，扼守入迦南中央山地的咽喉。 约书亚派遣二探子入城获妓女喇合垂红绳相救，后全军绕城七日吹角呼喊，城墙塌陷攻取并咒诅重建者；士师伊笏刺杀摩押王伊矶伦；亚哈年间希伊勒重修受咒诅应验；以利亚被接升天前经过此地，以利沙用盐治好城中恶水。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Depicts ancient fortified oasis city accurately with clean margins."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_shechem_ebal",
+   "file": "public/banners/landmarks/ex_shechem_ebal.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:06:12.687Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Shechem & Mount Ebal in 撒玛利亚山地双峰谷口 during Bronze/Iron/1st-century antiquity: 南峰基利心山（881m）与北峰以巴路山（940m）如同天然双声道剧场夹峙示剑狭谷，山谷声学聚音效应极佳，站在谷中半数对山宣读律法声音清晰可闻。 攻取艾城后，约书亚率众上以巴路山筑未凿之石祭坛宣读祝福与咒诅，晚年又集众支派在示剑神圣橡树下立大石续约并埋葬约瑟骸骨；士师记 9 章基甸孽子亚比米勒在示剑屠杀七十弟兄篡位称王，约坦在基利心山宣讲荆棘寓言；罗波安亦在示剑登基失落北国十支派。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible artist signature in the lower-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_gibeon",
+   "file": "public/banners/landmarks/ex_gibeon.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:06:24.570Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Gibeon in 便雅悯高原 · 亚雅仑谷东端 during Bronze/Iron/1st-century antiquity: 雄踞便雅悯石灰岩高丘俯瞰耶路撒冷西北盆地，控扼自沿海平原经伯和仑上下坡直趋中央山脊的捷径，向西俯瞰宽阔亚雅仑谷。 基遍居民扮作远来使者持旧袋破鞋诱使约书亚立和约，遂被罚为会幕劈柴挑水，却因此引耶路撒冷五王合围，约书亚夜行急援并祷告「日头停在基遍，月亮止在亚雅仑谷」；大卫与伊施波设两军在基遍池旁比武演成混战；摩西会幕与铜祭坛曾长驻基遍邱坛，所罗门登基后在此献千牲夜梦求得智慧。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible script signature in the lower-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_shiloh",
+   "file": "public/banners/landmarks/ex_shiloh.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:06:36.615Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Shiloh in 以法莲山地中心盆地 during Bronze/Iron/1st-century antiquity: 藏身于以法莲中央山脊东侧隐蔽小盆地中的独立土丘，四围梯田缓坡环抱，北接示剑、南通伯特利，便于十二支派齐集却不居大路冲口。 迦南大致平定后，约书亚率众在此设立耶和华会幕并以拈阄分定其余七支派地业，历任士师与大祭司在此敬拜逾三百年（含哈拿流泪祷告求子、幼年撒母耳夜间三闻主呼）；直到非利士人掳走约柜并摧毁示罗（诗 78:60）；王国初年老先知亚希雅仍居此撕袍预言十支派分裂。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Tabernacle and surrounding settlement portrayed historically with no text or defects."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_hazor",
+   "file": "public/banners/landmarks/ex_hazor.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:06:45.731Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Hazor in 上加利利 · 呼拉谷西缘 during Bronze/Iron/1st-century antiquity: 雄踞呼拉谷西侧战略高地，俯瞰上加利利与加利利海北道交汇处，扼守沿海大道北穿贝卡谷地及东折赴大马士革的国际大动脉。 约书亚于米伦水边破耶宾所领北方诸王联军后专程回师焚毁夏琐；士师时期迦南王耶宾再居夏琐以九百辆铁车欺压以色列二十年，卒被底波拉与巴拉击溃元帅西西拉；所罗门王重筑夏琐防卫北疆，直至主前 732 年为亚述王提革拉毗尼色三世攻占焚毁。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Upper and lower city fortification accurately rendered without signatures."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_ashdod",
+   "file": "public/banners/landmarks/ex_ashdod.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:06:58.663Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ashdod & Ekron in 非利士沿海平原 · 五城邦北翼 during Bronze/Iron/1st-century antiquity: 地中海东岸宽阔肥沃的滨海砂壤平原，亚实突近海扼沿海大道，以革伦居梭烈谷东侧内陆边缘与犹大低地接壤，盛产麦类与橄榄油。 非利士五城邦北翼重镇；以便以谢战役后非利士人将约柜抬入亚实突大衮庙，一夜之间大衮像两度仆倒断首断手，瘟疫暴发后约柜辗转迦特、以革伦七个月终用新车送返；后来尼希米责备归回犹大人娶亚实突女子令儿女不懂犹大话（尼 13:23）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Coastal plain landscape and walled cities conform to historical brief."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_kiriath_jearim",
+   "file": "public/banners/landmarks/ex_kiriath_jearim.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:07:05.956Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Kiriath-jearim in 犹大山地西北缘 · 梭烈谷上源 during Bronze/Iron/1st-century antiquity: 扼守耶路撒冷西出梭烈谷与亚雅仑谷交界高脊森林带（海拔逾七百米），是从低地西向攀上犹大中央山地的天然阶梯枢纽。 基遍四城之一，又称巴拉犹大；约柜从伯示麦运回山地后，即由基列耶琳人接上山安放在亚比拿达家中二十余年直至大卫登基；后大卫用新车自此运回耶路撒冷途中因乌撒伸手扶柜遭击杀（撒下 6 章）；亦为勇敢预言圣殿毁灭而殉道的先知乌利亚故乡（耶 26:20）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible signature mark in the lower-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_paran",
+   "file": "public/banners/landmarks/ex_paran.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:07:18.072Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Wilderness of Paran in 西奈半岛中东部 · 蒂赫高原干谷 during Bronze/Iron/1st-century antiquity: 辽阔平坦的石灰岩与燧石砾漠高原（蒂赫高原），冬季偶发山洪奔泻于浅谷，春初生出稀疏荆棘牧草，向东俯瞰陡降入亚拉巴大裂谷。 云柱首次自西奈旷野起行后即停住巴兰旷野；营中接连发生怨言火烧（他备拉）、厌恶吗哪降大风吹来鹌鹑却起瘟疫（基博罗哈他瓦）、米利暗与亚伦因古实女子毁谤摩西受罚（哈洗录），并从此地打发十二探子北入迦南窥探。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature mark in the lower-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_mount_hor",
+   "file": "public/banners/landmarks/ex_mount_hor.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:07:22.897Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mount Hor in 以东边界 · 佩特拉西侧砂岩高峰 during Bronze/Iron/1st-century antiquity: 傲然独耸于玫瑰红砂岩台地与亚拉巴裂谷之上的孤绝高峰，登顶可极目西眺内盖夫荒漠，东望以东山地众谷。 以色列民出埃及第四十年五月朔日安营何珥山下，耶和华命摩西带亚伦与其子以利亚撒登顶，当众民眼前脱下亚伦大祭司圣衣穿上以利亚撒，亚伦遂离世于山顶，全会众哀哭三十日。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible artist signature in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_heshbon",
+   "file": "public/banners/landmarks/ex_heshbon.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:07:40.825Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Heshbon in 外约旦高原 · 亚摩利王西宏都城 during Bronze/Iron/1st-century antiquity: 雄踞外约旦高原北望安曼、南接摩押草原的分水岭高坡，俯瞰东面沙漠边缘与西面死海北端平原，素有甘甜鱼池与王道交汇枢纽。 原属摩押，后被亚摩利王西宏攻取定为京城；西宏出兵雅杂拦阻以色列人借道却遭击溃，以色列遂攻取希实本作为河东首个站稳的城池，分予流便支派与利未城邑；《雅歌》仍赞美「希实本巴特拉并门旁的池水」。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Faint artist signature in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_edrei",
+   "file": "public/banners/landmarks/ex_edrei.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:07:41.696Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Edrei (Bashan) in 外约旦北部 · 巴珊玄武岩高原 during Bronze/Iron/1st-century antiquity: 亚尔穆克河上游开阔肥沃的黑色玄武岩台地，水草茂密盛产肥牛与橡树（巴珊肥牛与巴珊橡树），控扼大马士革南下基列山地之咽喉。 利乏音人最后残余巨人、铁床长九肘的巴珊王噩统辖六十座高墙城邑，出兵在以得来迎战以色列大军终致全军败亡，整个亚珥歌伯与巴珊归入玛拿西半支派；其后与亚实他录同为玛拿西河东重镇。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in lower-right margin."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_ai",
+   "file": "public/banners/landmarks/ex_ai.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:08:00.211Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ai in 便雅悯山地 · 伯特利东侧山脊 during Bronze/Iron/1st-century antiquity: 坐落伯特利东方石灰岩山地陡峭峡谷交会处，北面隔一浅谷紧邻埋伏地，西登中央山脊而东瞰通往耶利哥的干谷险道。 亚伯拉罕初入迦南曾在伯特利与艾城之间支搭帐棚；约书亚入迦南攻取耶利哥后，因亚干偷取当灭之物而初战失利退败，清除亚干之罪后以诈败伏兵计攻取焚城并立石堆。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible cursive markings/signature in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ex_megiddo",
+   "file": "public/banners/landmarks/ex_megiddo.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:08:00.479Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Megiddo in 耶斯列平原西南缘 · 迦密山麓东口 during Bronze/Iron/1st-century antiquity: 俯瞰耶斯列大平原并精准堵住穿行迦密山脉的「阿拉干谷隘口（Wadi Ara）」东出口，为连接埃及与两河流域之「沿海大道」军事总锁钥。 约书亚胜米吉多王；底波拉战歌记述以色列与迦南王在米吉多水旁他纳激战；所罗门王征民工大建米吉多防卫重镇；亚哈谢受伤逃死于此；敬虔的犹大王约西亚于主前 609 年在此迎战北上的埃及法老尼哥而阵亡；新约启示录 16:16 「哈米吉多顿（Har-Megiddo）」即取自米吉多山名象征末后. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically appropriate setting without artifacts or text."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_ramah",
+   "file": "public/banners/landmarks/ex_ramah.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:08:20.213Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ramah (of Benjamin / Samuel) in 便雅悯高原 · 耶路撒冷北侧高丘 during Bronze/Iron/1st-century antiquity: 坐落中央山脊大道耶路撒冷与伯特利之间的突出石灰岩高阜，向南北皆有辽阔视野，战略上可锁住南北两国往来通道。 先知撒母耳出生、居住、筑坛及逝世归葬之城（并在城外拿约设先知学校庇护逃避扫罗的大卫）；南北分裂后北国巴沙重筑拉玛封锁耶路撒冷，亚撒王贿赂亚兰夺石运回改筑迦巴与米斯巴；主前 586 年巴比伦将耶路撒冷俘虏集中于拉玛待押，耶利米在此获释（耶 40:1）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Faithful depiction free of signatures, halos, or anachronisms."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ex_mizpah",
+   "file": "public/banners/landmarks/ex_mizpah.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:08:23.342Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mizpah (in Benjamin) in 便雅悯高原北望山脊 during Bronze/Iron/1st-century antiquity: 屹立中央山脊大道要冲的石灰岩高丘，居高临下俯瞰四周山地与东西大道，天然适合作为军事警哨与全国大会场所。 士师末期以色列众支派在此聚会决断基比亚恶行；撒母耳招聚百姓在米斯巴禁食倒水悔改、击溃非利士人并立以便以谢石，后又在此掣签选出首任君王扫罗；巴比伦毁耶路撒冷后巴比伦王立基大利在米斯巴作省长，却遭以实玛利刺杀致余民惶恐逃往埃及。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Clean architectural representation adhering to guidelines."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_jerusalem_temple",
+   "file": "public/banners/landmarks/ke_jerusalem_temple.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:08:42.522Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Jerusalem (Temple Mount & City of David) in 犹大山地 · 摩利亚山与大卫城 during Bronze/Iron/1st-century antiquity: 坐落犹大山地分水岭东坡石灰岩台地，汲沦谷与欣嫩子谷环绕护城，基训泉由西罗亚水道引入城内，地势险要而不居海岸商道直冲。 大卫从耶布斯人手中攻取锡安保障定都迎入约柜；所罗门王征调推罗匠人在摩利亚山筑起金碧辉煌的第一圣殿；希西家祈祷得免亚述西拿基立之围；主前 586 年遭巴比伦尼布甲尼撒焚毁；主前 516 年所罗巴伯重建第二圣殿，后以斯拉整顿灵命、尼希米五十二日重修城墙。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature present in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_gibeah",
+   "file": "public/banners/landmarks/ke_gibeah.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:08:45.735Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Gibeah & Nob in 便雅悯山地 · 耶路撒冷北麓 during Bronze/Iron/1st-century antiquity: 位于耶路撒冷正北约五公里的中央山脊石灰岩高丘（海拔八百余米），可南眺耶路撒冷城垣、东望死海北端。 士师记末年基比亚恶行引发全以色列近乎灭绝便雅悯支派之战；以色列首位君王扫罗出生并设王宫兼石榴树军营于基比亚；紧邻其南的挪伯成为示罗毁后祭司亚希米勒供设陈设饼圣所，大卫逃亡到此求得饼与歌利亚之刀，却因以东人多益告密致扫罗屠杀挪伯祭司八十五人。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Authentic historical hill settlement landscape meeting all criteria."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_adullam",
+   "file": "public/banners/landmarks/ke_adullam.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:09:02.071Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Cave of Adullam in 犹大示非拉低丘 · 以拉谷南翼 during Bronze/Iron/1st-century antiquity: 坐落犹大低地（示非拉）以拉谷南侧缓丘，石灰岩溶洞遍布山腰，地势进可攻非利士低地、退可攀犹大山地（伯利恒与希伯仑近在咫尺）。 创世记 38 章犹大曾在此遇亚杜兰人希拉；大卫离开迦特逃避扫罗后潜藏于此，父家亲属与约四百名受窘迫、欠债、心里苦恼者来投奔，渐成大卫早期勇士班底；大卫叹息想喝伯利恒井水，三大勇士冒险冲营汲水献呈却被他倾奠在耶和华前；多篇避难诗篇（诗 57、142）背景在此。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of refuge caves with no violations."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_engedi",
+   "file": "public/banners/landmarks/ke_engedi.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:09:06.257Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site En-gedi in 犹大旷野东缘 · 死海西岸绿洲 during Bronze/Iron/1st-century antiquity: 犹大旷野石灰岩悬崖东缘骤降至死海湖岸，岩隙涌出多股甘甜温泉形成四级瀑布绿洲，在炎热荒漠中孕育椰枣、葡萄园与珍贵凤仙花香膏。 创世记 14 章名为哈洗逊他玛；大卫躲避扫罗自玛云旷野撤至隐基底险峻洞穴，在洞中悄悄割下扫罗外袍衣襟而坚定不加害受膏者；代下 20 章摩押亚扪联军经此攀坡进犯犹大；《雅歌》以「隐基底葡萄园中的一棵凤仙花」赞美良人。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Painted signature visible in the bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_ziklag",
+   "file": "public/banners/landmarks/ke_ziklag.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:09:21.768Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ziklag in 非利士南界 · 尼革夫北缘 during Bronze/Iron/1st-century antiquity: 位于非利士沿海平原与南地内盖夫草原过渡丘陵带，控制南方游牧亚玛力人北侵的沙原与干谷走廊。 迦特王亚吉将边防城洗革拉赐予流亡的大卫居住一年零四个月，从此属犹大王室领地；大卫随非利士军出征返营时惊见城池被亚玛力人火焚、家眷尽掳，大卫倚靠耶和华坚固自己并带兵越比梭溪全数追回，同时立下「上阵与看守器具者同分掠物」之律例，并在城中闻知扫罗父子阵亡而作弓歌。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible artist signature in the lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_samaria",
+   "file": "public/banners/landmarks/ke_samaria.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:09:24.432Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Samaria (Capital of Northern Kingdom) in 以法莲山地 · 北国以色列京城 during Bronze/Iron/1st-century antiquity: 雄踞撒玛利亚山地西部一片四面陡峭而顶部开阔的孤立石灰岩丘陵（海拔 430 米），易守难攻并俯瞰通往沿海大道的西向谷地。 北国暗利王购下此山筑都并传子亚哈建造巴力庙与象牙王宫；长期承受亚兰便哈达围城饥荒而得神借四麻风病人解围（王下 7 章）；耶户在城外屠尽亚哈全家与巴力敬拜者；阿摩司与何西阿严厉责备王都奢靡偶像；主前 722 年遭亚述撒缦以色与撒珥根围城三年攻破，北国灭亡。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Cohesive fortified capital city fitting historical context."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_carmel",
+   "file": "public/banners/landmarks/ke_carmel.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:09:42.151Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mount Carmel in 地中海北岸石灰岩突脊 during Bronze/Iron/1st-century antiquity: 从地中海海法湾岬角向东南延伸至耶斯列谷的林木苍翠石灰岩山脉，因饱受地中海湿润海风而终年青翠繁茂，俯瞰基顺河与亚设肥土。 三年半大旱末期，以利亚召集全以色列与四百五十名巴力先知在迦密山顶对决，重修十二石坛倒水淋湿木柴后祈祷，耶和华降火烧尽燔祭石头与水，众民俯伏呼喊「耶和华是神」，旋即在山顶祈雨见巴掌小云降下沛雨；以利沙亦常驻此山接见书念妇人。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Signature text present in the lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_jezreel",
+   "file": "public/banners/landmarks/ke_jezreel.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:09:47.396Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Jezreel in 耶斯列大平原东端 · 哈律谷口 during Bronze/Iron/1st-century antiquity: 扼守耶斯列大平原东端转向哈律谷下往伯善与约旦河谷的凸出高阜，北望摩利山、南临基利波山，自古是纵览大平原的军事哨所与肥沃粮仓。 亚哈王冬宫所在，邻近拿伯祖传葡萄园，耶洗别设谋用假见证用石头打死拿伯霸占其园，引以利亚宣判报应；数年后耶户在此杀犹大王亚哈谢与以色列王约兰，耶洗别从宫窗被太监推下坠毙应验预言；先知何西阿亦以此名预言「耶斯列的日子」。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Well-rendered valley fortress matching biblical geography."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_sidon_zarephath",
+   "file": "public/banners/landmarks/ke_sidon_zarephath.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:10:03.104Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Sidon & Zarephath in 腓尼基海岸 · 推罗与西顿之间 during Bronze/Iron/1st-century antiquity: 黎巴嫩南部狭长肥沃的地中海沿岸岬角平原，东倚黎巴嫩山脉，西面优良海湾面向地中海远洋航线，西顿人以精良造船与紫红染织闻名。 迦南大旱三年期间，耶和华差遣以利亚避至巴力崇拜腹地西顿的撒勒法，借一位只剩一把面与一点油的寡妇供养，使坛内面不减少、瓶里油不缺短并使寡妇之子死里复活；西顿亦为耶洗别之父谒巴力所王之国（主耶稣在路 4:26 亦引撒勒法寡妇为例）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate Phoenician coastal port depiction without defects."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_tyre",
+   "file": "public/banners/landmarks/ke_tyre.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:10:10.021Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Tyre in 腓尼基海岛商港 during Bronze/Iron/1st-century antiquity: 原为距海岸约八百米的坚固礁岩海岛城塞及陆地乌舒城区，坐拥南北双深水良港，背倚黎巴嫩雪松林区，称霸地中海远洋贸易数百年。 推罗王希兰与大卫、所罗门世代交好，海运黎巴嫩香柏木与铜匠户兰助建大卫宫与第一圣殿，并合伙造船航行他施；后因骄傲自夸与贩卖犹大俘虏遭以赛亚与以西结（结 26–28 章）宣判必如光秃磐石沦为晒网之处（前 332 年亚历山大填海破城应验）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_joppa",
+   "file": "public/banners/landmarks/ke_joppa.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:10:25.621Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Joppa (Old Testament Port) in 沙仑平原南端 · 地中海古港 during Bronze/Iron/1st-century antiquity: 以色列中南部漫长沙岸线上突兀伸入地中海的砂岩岬角，前有暗礁护波成天然避风良港，东经平原直趋耶路撒冷仅约六十公里。 所罗门建第一圣殿与所罗巴伯重建第二圣殿时，推罗与西顿人均将黎巴嫩香柏木扎筏浮海运至约帕卸岸再转运上耶路撒冷（代下 2:16；拉 3:7）；约拿逃避神呼召不上尼尼微，反下到约帕买船票逃往他施途中遇大风浪被大鱼吞吐（拿 1:3）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of ancient port without artifacts."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_sheba",
+   "file": "public/banners/landmarks/ke_sheba.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:10:30.384Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Sheba (Marib, Saba) in 南阿拉伯 · 示巴古国绿洲 during Bronze/Iron/1st-century antiquity: 雄踞阿拉伯半岛西南端鲁卜哈利大沙漠西缘绿洲，借高大水坝蓄水灌溉成为「香料之路」起点，输出乳香、没药与红海沿岸黄金宝石。 《创世记》列示巴为约坍后裔；所罗门全盛时期，示巴女王率庞大骆驼队携黄金百二十他连得、极多香料与宝石长途跋涉两千余公里赴耶路撒冷，以难解之话试问所罗门智慧并称颂耶和华；主耶稣在福音书中称她为「南方的女王」（太 12:42）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Faint artist signature in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_tema",
+   "file": "public/banners/landmarks/ke_tema.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:10:47.248Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Tema & Dedan in 北阿拉伯内陆绿洲乳香古道 during Bronze/Iron/1st-century antiquity: 横贯阿拉伯半岛内陆沙漠的「乳香商道」北段双大绿洲，拥有古老井群与棕榈林，连接南阿拉伯示巴、玛甸与以东、美索不达米亚的商旅补给重镇。 提玛为以实玛利十二子之一的后裔所居（创 25:15），底但同为古阿拉伯商旅部族；约伯记描写提玛与示巴行旅盼望干溪水源（伯 6:19）；以赛亚与耶利米书皆预言提玛地居民拿饼和水迎接逃避刀剑的旷野族人，并以提玛、底但代表阿拉伯荒野列邦。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_riblah",
+   "file": "public/banners/landmarks/ke_riblah.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:10:47.375Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Riblah in 亚兰哈马地 · 奥龙特斯河上游平原 during Bronze/Iron/1st-century antiquity: 坐落黎巴嫩山脉与前黎巴嫩山脉之间贝卡谷地北端出口、奥龙特斯河畔宽阔水源充足的大平原，北通阿勒颇与幼发拉底河，南下大马士革与迦南。 埃及与巴比伦争霸近东时的北方前进指挥大营；主前 609 年法老尼哥在米吉多击杀约西亚后，将新王约哈斯锁禁在哈马地的利比拉并改立约雅敬（王下 23:33）；主前 586 年尼布甲尼撒围破耶路撒冷，把在耶利哥平原被拿的西底家与众祭司长押至利比拉审讯，当西底家眼前杀其众子并剜其双目（王. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature present in lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_gozan",
+   "file": "public/banners/landmarks/ke_gozan.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:11:08.605Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Gozan (on the Habor River) in 美索不达米亚北部 · 哈博河上源 during Bronze/Iron/1st-century antiquity: 位于幼发拉底河最大支流哈博河（Khabur）上游泉源丰沛的贾济拉草原地带，自古为亚述帝国控制北叙利亚农业与边境人口重镇。 主前 722 年北国撒玛利亚经过三年围困陷落于亚述，亚述王将大批以色列被掳百姓强行迁徙安置于哈腊与歌散的哈博河边并玛代人的城邑（王下 17:6；18:11），后亦在亚述拉伯沙基夸耀征服列邦时被提及（王下 19:12）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically appropriate landscape free of text or red lines."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_nineveh",
+   "file": "public/banners/landmarks/ke_nineveh.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:11:07.799Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Nineveh (Assyrian Capital) in 底格里斯河东岸 · 亚述帝国首都 during Bronze/Iron/1st-century antiquity: 扼守底格里斯河东岸平原，城墙周长约十二公里，城内引水渠纵横花园林立，与周边利鲜、迦拉连成极其庞大的都会区（「有三日的路程」）。 亚述帝国全盛王都；先知约拿奉差入城宣告「再等四十日尼尼微必倾覆」，从君王到百姓牲畜披麻禁食悔改而蒙神赦免；其后西拿基立围耶路撒冷折兵十八万五千退回尼尼微，终在尼斯洛庙被二子所杀；百年后先知那鸿与西番雅预言其覆灭，果于主前 612 年被巴比伦、玛代联军引水决堤攻毁。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature marking in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_babylon",
+   "file": "public/banners/landmarks/ke_babylon.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:11:28.504Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Babylon & Kebar Canal in 幼发拉底河下游 · 新巴比伦帝国京畿 during Bronze/Iron/1st-century antiquity: 幼发拉底河干流穿城而过，城外遍布大运河灌溉网与柳树林，扼守美索不达米亚水陆枢纽。 巴比伦三次掳掠耶路撒冷（主前 605、597、586 年），但以理与三友在巴比伦王宫受训解梦、经历火窑与狮子坑见证至高神；以西结在迦巴鲁河畔被掳群中蒙召见四活物与宝座异象；诗人悲咏「曾在巴比伦河边追想锡安哭泣」；主前 539 年伯沙撒筵席夜墙现手指写字，波斯居鲁士王一夜破城并颁诏. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist monogram present in bottom left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_susa",
+   "file": "public/banners/landmarks/ke_susa.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:11:29.369Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Susa (Shushan) in 以拦平原 · 波斯帝国冬宫 during Bronze/Iron/1st-century antiquity: 位于胡齐斯坦冲积平原卡尔黑河与乌莱河之间，北靠扎格罗斯山麓避寒，冬天温暖湿润，故波斯阿契美尼德诸王以此为冬宫并自书珊发往百二十七省诏书。 但以理在书珊城乌莱河边见公绵羊公山羊异象预言玛代波斯与希腊更替；波斯王亚哈随鲁（薛西斯）在此废瓦实提立犹大女子以斯帖为后，借她与末底改禁食祈求粉碎哈曼灭族阴谋立普珥日；约二十年后犹大酒政尼希米在书珊宫中听闻耶路撒冷城墙拆毁哭泣祷告，蒙亚达薛西王准假回乡重建。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible artist signature in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_ecbatana",
+   "file": "public/banners/landmarks/ke_ecbatana.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:11:48.279Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ecbatana (Achmetha) in 玛代高原 · 波斯帝国夏宫 during Bronze/Iron/1st-century antiquity: 位于海拔逾千八百米的扎格罗斯山脉阿尔万德山（Alvand）北麓高凉盆地，夏季清凉爽朗，扼守波斯帝王大道自巴比伦通往中亚之咽喉。 原为玛代王国故都；居鲁士大帝灭玛代后将之定为波斯帝王避暑夏宫兼皇家档案库；《以斯拉记》记述撒玛利亚官长阻挠重建耶路撒冷圣殿，波斯王大流士下令在巴比伦书库查档未果，最终在玛代省亚马他城（艾克巴坦那）宫内寻得居鲁士元年准建圣殿御批原卷，遂下旨护送并拨税银支应建殿。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of ancient mountain citadel."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_persepolis",
+   "file": "public/banners/landmarks/ke_persepolis.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:11:51.134Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Persepolis in 法尔斯高原 · 阿契美尼德帝国礼仪圣都 during Bronze/Iron/1st-century antiquity: 建于法尔斯高原拉赫马特山（Mercy Mountain）西麓巨大天然岩石高台之上，俯瞰马夫达什特肥沃平原，背倚险峰易守难攻。 由大流士一世兴建并经薛西斯（亚哈随鲁）与亚达薛西扩建为帝国新年万国朝贡的礼仪圣都，虽未在旧约以希腊译名直接登场，却真实映照了《以斯拉记》《尼希米记》《以斯帖记》中波斯帝国百二十七省驿道行政、金库拨款与王室诏令体系。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically faithful rendering of Persian palace architecture."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_mahanaim",
+   "file": "public/banners/landmarks/ke_mahanaim.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:12:10.555Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mahanaim in 外约旦雅博河畔 · 基列山地西缘 during Bronze/Iron/1st-century antiquity: 坐落雅博河（札尔卡河）流出基列峡谷处，俯瞰河谷两岸开阔坡地与水草，向西俯瞰约旦河东大平原，战略可守河东通往叙利亚与摩押之路。 雅各离开拉班南下时在此遇见神的二队军兵，遂起名玛哈念；扫罗阵亡后，元帅押尼珥迎立伊施波设在此作以色列王两年；大卫晚年因押沙龙叛乱赤脚逃出耶路撒冷渡约旦河至此驻跸，得八十高龄老翁巴西莱等供应床褥粮食，最终在此城门楼闻报押沙龙阵亡而痛哭「我儿押沙龙啊」。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature mark in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_dan",
+   "file": "public/banners/landmarks/ke_dan.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:12:10.290Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Dan (Tel Dan) in 上加利利东北 · 呼拉谷最北端 during Bronze/Iron/1st-century antiquity: 紧邻黑门山南麓大泉源头，林木茂盛溪水奔涌，乃以色列疆域极北边防名城（「从但到别是巴」）。 原名拉亿（或利善），属西顿人管辖而安静无虞；士师记 18 章但支派六百壮士夺取此地立米迦所雕像设祭司；北国耶罗波安一世分国后害怕百姓上耶路撒冷，遂在但城与伯特利分立两只金牛犊；后常遭亚兰与亚述重兵首当其冲攻打。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Clear painted signature in bottom-left margin."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_gath",
+   "file": "public/banners/landmarks/ke_gath.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:12:33.321Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Gath in 非利士平原东缘 · 以拉谷西出口 during Bronze/Iron/1st-century antiquity: 矗立于以拉谷西口白色石灰岩悬崖丘顶，雄踞非利士低地东界与犹大示非拉交界咽喉，东望犹大山地、西瞰滨海平原。 非利士五城邦中最靠近犹大山地的东门户与伟人（亚衲族余裔）故乡；巨人歌利亚出此城；约柜曾短暂停留引发全城生灾；大卫逃避扫罗曾两度投奔迦特王亚吉（初时假装疯癫，后再率六百勇士投效驻防洗革拉）；后被亚兰王哈薛攻取（王下 12:17），又遭乌西雅拆毁墙垣（代下 26:6）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Appropriate fortified tell on white chalk cliffs."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_gilboa",
+   "file": "public/banners/landmarks/ke_gilboa.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:12:35.321Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mount Gilboa in 耶斯列平原东南缘石灰岩山脊 during Bronze/Iron/1st-century antiquity: 西高东缓、向北面哈律谷骤然陡降近四百米的石灰岩背斜山脊，春季满山野花，夏季干燥无露，俯瞰伯善与约旦河东道。 士师基甸曾在山北麓哈律泉旁筛选三百勇士夜袭米甸营；王国初年非利士大军北进书念，扫罗扎营基利波山，因惶恐无助夜访隐多珥交鬼妇人；次日双方沿山坡激战，扫罗与约拿单等三子全部阵亡，扫罗伏刀自尽；大卫作弓歌咒诅基利波山无雨无露。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible painter signature in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_lachish",
+   "file": "public/banners/landmarks/ke_lachish.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:12:52.557Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Lachish in 犹大低地（示非拉）南翼重镇 during Bronze/Iron/1st-century antiquity: 矗立于拉吉干河河湾的巨型独立梯形石丘，扼守非利士平原经示非拉低丘东登希伯仑、南护犹大西疆的防卫锁钥，乃仅次于耶路撒冷的第二大重镇。 约书亚二日攻克；罗波安修筑为防城；犹大王亚玛谢遇叛逃亡拉吉被杀；主前 701 年亚述王西拿基立亲率主力攻陷拉吉，希西家派人至此纳银三百他连得求和，西拿基立又由此派拉伯沙基前往耶路撒冷叫阵；主前 588–586 年巴比伦灭犹大前，拉吉与亚西加是最后仍在烽火守望的两个城池（耶 34:. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate representation of fortified Judean tell city."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ke_tekoa",
+   "file": "public/banners/landmarks/ke_tekoa.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:12:57.642Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Tekoa in 犹大山地东缘 · 俯瞰犹大旷野 during Bronze/Iron/1st-century antiquity: 雄踞海拔八百余米犹大中央高脊东缘，西面尚有良田橄榄树，向东骤然化作崎岖荒凉的提哥亚旷野直落死海裂谷，气候高凉而偏旱，自古最宜放牧羊群与栽培无花果桑树。 约押曾从提哥亚请聪明妇人在大卫前设喻促使押沙龙获召返京；大卫三十勇士之一的以拉出此城；罗波安修为防御坚城；约沙法王在提哥亚旷野设歌唱赞美队伍走在大军前头，敌军自相残杀大败；先知阿摩司在此牧羊兼修理桑树（野无花果）蒙召赴北国宣讲公义。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ke_anathoth",
+   "file": "public/banners/landmarks/ke_anathoth.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:13:12.993Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Anathoth in 便雅悯山地 · 耶路撒冷东北丘陵 during Bronze/Iron/1st-century antiquity: 位于耶路撒冷东北郊橄榄山脊背东坡之石灰岩丘陵，西遮盛行海风而偏干燥，东望巴拉干谷与约旦裂谷的荒芜沙漠。 原分予便雅悯支派作利未人祭司城邑；大卫勇士亚比以谢与耶户出自此城；所罗门登基后将支持亚多尼雅的大祭司亚比亚他革职遣返亚拿突归田；三百年后，亚拿突祭司希勒家的儿子耶利米在此蒙召作列国先知，遭到乡亲图谋杀害，却仍在巴比伦围城期间买下堂弟哈拿篾亚拿突田地作为「将来必有归回」的信心见证。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature present in lower-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "sam_michmash",
+   "file": "public/banners/landmarks/sam_michmash.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:13:20.848Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Michmash in 便雅悯山地 · 素韦尼特深谷北崖 during Bronze/Iron/1st-century antiquity: 位于便雅悯东坡高台地，南侧深切素韦尼特峡谷如同天然护城河将密抹与迦巴隔断，仅东端两道陡峭岩石陡壁夹峙窄隘可攀爬突袭。 扫罗执政初期，非利士重兵驻营密抹并在谷地派出三队掠兵断绝以色列铁匠；约拿单仅带一名拿兵器的少年，趁夜攀爬「博薛、西尼」二石崖突入防营斩杀约二十人，引发神使地震敌营大乱自相击杀大败而逃；先知以赛亚预言亚述军南下将辎重留在密抹；被掳归回后便雅悯人复居斯城。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Text signature visible in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "sam_keilah",
+   "file": "public/banners/landmarks/sam_keilah.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:13:33.015Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Keilah in 犹大低地（示非拉）东缘 · 希伯仑西北谷道 during Bronze/Iron/1st-century antiquity: 坐落犹大低地示非拉与高峻犹大山地接壤的山麓小丘，四周谷地适宜麦作禾场，扼守非利士人沿山谷上山抢掠麦收的通路。 大卫逃难期间闻知非利士人攻击基伊拉抢夺禾场，两次求问耶和华后率六百人出击大破非利士救下城民；岂料扫罗闻讯欲来围困有门有闩的基伊拉，大卫经以弗得再问神得知城民必出卖他，遂忍痛带六百人迅速撤回西弗旷野。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature trace in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "sam_endor",
+   "file": "public/banners/landmarks/sam_endor.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:13:44.481Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Endor in 下加利利 · 摩利山北麓（他泊山南） during Bronze/Iron/1st-century antiquity: 位于摩利山北坡与他泊山南侧之间的岩洞泉水村落，距离基利波山以色列营需绕过非利士驻防的书念前线约十余公里夜路。 以色列人在米吉多河谷击溃西西拉与亚宾军队的古战场范围（诗 83:10）；扫罗在基利波决战前夜心惊胆战，求问神不蒙应允，竟自己曾驱逐国内交鬼者却改装暗夜摸索来访隐多珥交鬼妇人招撒母耳上来，闻知明日父子必死且营交非利士手而彻底绝望伏地。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Clean landscape matching biblical Endor setting."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "sam_rabbah",
+   "file": "public/banners/landmarks/sam_rabbah.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:13:57.454Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Rabbah (Rabbath-ammon) in 外约旦 · 亚扪王国首都（今安曼） during Bronze/Iron/1st-century antiquity: 雄踞雅博河最上游发源泉溪环抱的 L 形石灰岩险峻山丘，由「水城」（下城泉源防御区）与高耸的城堡卫城组成，控扼外约旦王道北中段。 原陈列利乏音巨人巴珊王噩所睡九肘铁床（申 3:11）；亚扪王哈嫩羞辱大卫吊丧使者引发亚扪—亚兰战争，约押长期围攻下城「水城」时，大卫在京犯罪并设计借亚扪人刀杀害忠诚勇士赫人乌利亚于拉巴城墙下；夺取水城后大卫亲来夺取王城与金冠冕。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "redrawPrompt": "Widescreen 16:9 Iron Age historical oil painting of Rabbah Ammon citadel stone walls on rocky Transjordan hills beside Wadi stream, strictly peaceful limestone city fortress with ZERO medieval wooden siege towers, ZERO catapults, ZERO trebuchets, zero corner signature.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "sam_jabesh",
+   "file": "public/banners/landmarks/sam_jabesh.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:14:03.417Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Jabesh-gilead in 外约旦 · 基列雅比溪谷 during Bronze/Iron/1st-century antiquity: 位于约旦河东岸亚比斯干河出峡谷汇入裂谷坡地处，向西隔约旦河正望伯善古城（约二十公里夜路），植被林木较丰茂。 士师末年唯独未派兵参与讨伐便雅悯遭屠城留四百处女延续便雅悯支派；扫罗登基初年，亚扪王拿辖围城逼迫剜去众人右眼，扫罗切牛传召全以色列星夜驰援解围，建立终身深厚情谊；多年后扫罗父子阵亡遭非利士钉在伯善城墙，基列雅比众勇士通宵走过约旦河抢回尸身焚骨安葬于垂丝柳树下，大卫闻讯特派使者褒奖. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature marking in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "sam_bethshemesh",
+   "file": "public/banners/landmarks/sam_bethshemesh.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:14:20.527Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Beth-shemesh in 犹大示非拉 · 梭烈谷南岸 during Bronze/Iron/1st-century antiquity: 扼守梭烈谷（Wadi es-Sarar）由非利士低地东穿犹大低丘攀往耶路撒冷的天然大门户，平川麦田开阔肥沃。 位于犹大与但支派边界的利未城邑；约柜被非利士人放在两头未曾负轭的乳牛拉着的新车上，牛直行大道上伯示麦，正在平原收割麦子的百姓欢喜拆车劈木献燔祭，却因有人擅观约柜内部遭击杀而请基列耶琳人来接走（撒上 6 章）；所罗门设十二官吏辖区之一；后犹大王亚玛谢在此战败被北王约阿施俘获（王下 . Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of Ark return at Beth Shemesh."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "sam_aphek",
+   "file": "public/banners/landmarks/sam_aphek.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:14:24.347Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Aphek & Ebenezer in 沙仑平原东缘 · 雅孔河源头 during Bronze/Iron/1st-century antiquity: 雅孔河泉源涌出沙仑平原东缘、背靠以法莲西坡山麓的「亚弗隘口」，是沿海大道自南向北避开沼泽森林、紧贴山脚通行仅约三公里宽的唯一军事走廊。 士师末期以色列人安营以便以谢对抗安营亚弗的非利士军，惨败四千人后盲目从示罗抬约柜上阵当作护身符，结果再死三万人、以利二子被杀、约柜被掳，引发示罗倾覆与以利摔死；后来大卫投效亚吉亦曾随非利士军集结亚弗，幸遭非利士众首领猜忌遣返洗革拉，免于在基利波与自己同胞交手（撒上 29 章）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Faint artist signature in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "sam_ziph",
+   "file": "public/banners/landmarks/sam_ziph.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:14:43.181Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Wilderness of Ziph & Maon in 犹大山地东南缘 · 犹大旷野边坡 during Bronze/Iron/1st-century antiquity: 位于希伯仑山地东南向陡降至犹大旷野与死海亚拉巴的干涸石灰岩丘陵带，西侧尚可放牧羊群与剪羊毛，东侧骤转荒凉贫瘠石漠。 大卫逃避扫罗期间在西弗旷野树林与扫罗之子约拿单最后一次会面坚固信仰；西弗人却两度向扫罗告密卖主，迫使大卫退避「逃避之崖（Sela-hammahlekoth）」及哈基拉山；第二次大卫与亚比筛夜探扫罗军营夺去枪与水瓶而不加害（撒上 26 章）；邻近玛云大富户拿八在迦密剪羊毛时羞辱大卫. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Painted signature visible in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "sam_gaza",
+   "file": "public/banners/landmarks/sam_gaza.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:14:46.928Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Gaza in 非利士滨海五城最南端 during Bronze/Iron/1st-century antiquity: 距离地中海东岸约四公里的黄土沙丘绿洲高地，南靠西奈北岸沙漠通往埃及三角洲，是亚洲与非洲大陆陆桥的西南大门锁钥。 非利士五城邦最南重镇；士师参孙曾半夜拆下迦萨城门连门框门闩扛上希伯仑山顶，后来被剃去头发剜去双眼在此推磨，终在三千首领汇聚的大衮庙抱双柱推倒与非利士人同死；《撒母耳记》中迦萨献一只金痔疮为约柜赔罪；《使徒行传》腓利亦在往迦萨的旷野路向埃塞俄比亚太监传福音（徒 8:26）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Signature script present in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "sam_ashkelon",
+   "file": "public/banners/landmarks/sam_ashkelon.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:15:02.430Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ashkelon in 非利士地中海滨海港城 during Bronze/Iron/1st-century antiquity: 非利士五城邦中唯一直接建在地中海断崖海岸边的大型天然海港城（有充沛地下淡泉），凭借海运贸易连接塞浦路斯、爱琴海与埃及。 参孙在婚筵谜语被泄后下到亚实基伦击杀三十人取衣裳赔赌；非利士人献金痔疮送还约柜包含亚实基伦一城；扫罗与约拿单在基利波阵亡后，大卫在弓歌痛呼「不要在迦特报告，不要在亚实基伦街上传扬，免得非利士的女子欢乐」（撒下 1:20）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historical coastal harbor scene meets all visual guidelines."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "sam_zoan",
+   "file": "public/banners/landmarks/sam_zoan.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:15:07.224Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Zoan (Tanis) in 古埃及尼罗河东北部三角洲 during Bronze/Iron/1st-century antiquity: 坐落尼罗河三角洲东北端塔尼斯支流畔，在水路淤塞并迁都取代旧兰塞城后成为第三中间期下埃及繁华王都与对黎凡特外交门户。 民数记 13:22 记「希伯仑建城比埃及的琐安早七年」；大卫、所罗门同期（约前 1070–945 年）埃及第二十一王朝以琐安为都，所罗门王与埃及法老（极可能为第二十一王朝斯阿蒙）结亲娶法老女儿（王上 3:1），以东逃亡王子哈达亦投奔法老庇护（王上 11:18）；诗篇 78 篇亦以. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Painted artist name and date in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_nazareth",
+   "file": "public/banners/landmarks/gp_nazareth.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:15:24.182Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Nazareth in 下加利利山地 · 拿撒勒山脊碗状谷地 during Bronze/Iron/1st-century antiquity: 藏身于下加利利南部石灰岩山丘怀抱的高碗状谷地，南坡悬崖骤降俯瞰开阔的耶斯列大平原及远眺他泊山与迦密山，既偏居静谧山地又遥望帝国商道。 旧约全未提及的僻静小村，拿但业曾问「拿撒勒还能出什么好的吗」；加百列奉差向童女马利亚报喜圣灵怀孕；约瑟携全家自埃及归回定居此地应验「称为拿撒勒人」；耶稣在此随约瑟作木匠长大，三十岁出外传道后在拿撒勒会堂宣读以赛亚书却遭乡人厌弃推至山崖边。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_bethlehem",
+   "file": "public/banners/landmarks/gp_bethlehem.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:15:29.422Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Bethlehem in 犹大山地 · 耶路撒冷以南九公里山脊 during Bronze/Iron/1st-century antiquity: 坐落耶路撒冷以南犹大山地石灰岩高脊（海拔七百七十余米），向西坡产葡萄橄榄麦田，向东坡牧羊人野地陡入犹大旷野。 旧约名以法他，拉结生便雅悯难产葬于途旁；路得在波阿斯麦田拾穗成全大卫家族谱系，撒母耳至此暗膏牧童大卫为王，弥迦书预言以色列掌权者必出于伯利恒以法他；新约时代罗马报名上册，约瑟携马利亚从拿撒勒南下至此，客店无处而将耶稣生在马槽，牧羊人与东方博士先后前来朝拜，旋即经历希律屠婴。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of Judean hill country town."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gp_egypt_refuge",
+   "file": "public/banners/landmarks/gp_egypt_refuge.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:15:44.501Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Egypt Refuge (Traditional Matariya / Heliopolis) in 埃及尼罗河三角洲南缘 · 犹太侨民区 during Bronze/Iron/1st-century antiquity: 沿着尼罗河东三角洲沿海商道西进可达亚历山大港与开罗北郊昔日安城一带，当年希腊化与罗马统治下埃及拥有庞大犹太侨民社群与列奥波利斯圣殿。 约瑟在梦中得主使者指示，连夜带小孩子与马利亚逃避大希律屠杀男婴往埃及暂居，直至希律驾崩（约前 4 年）才应验先知何西阿书「我从埃及召出我的儿子来」带回加利利拿撒勒。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Appropriate historical scene with no halos or modern artifacts."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gp_bethany_jordan",
+   "file": "public/banners/landmarks/gp_bethany_jordan.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:15:52.787Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Bethany Beyond the Jordan (Al-Maghtas) in 约旦河下游东岸谷地 · 死海北侧 during Bronze/Iron/1st-century antiquity: 低于海平面约三百七十米的约旦河下游浅滩芦苇丛林区，距离死海北端约八公里，西接耶利哥、东邻以利亚升天传统纪念丘（以利亚山）。 施洗约翰身穿骆驼毛衣吃蝗虫野蜜在此传悔改洗礼，耶稣从拿撒勒来受洗，天开见圣灵如鸽子降临、天父有声宣告爱子；次日约翰指认耶稣为「神的羔羊」，安得烈、西门（改名矶法）、腓力、拿但业等门徒首次跟随主；主受难前亦曾再度退往此处避居。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_judean_wilderness",
+   "file": "public/banners/landmarks/gp_judean_wilderness.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:16:04.140Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Judean Wilderness in 犹大山地东坡荒漠断崖带 during Bronze/Iron/1st-century antiquity: 从海拔近八百米耶路撒冷山脊向东仅二十余公里骤降一千两百米至死海海滨的「雨影荒漠」，白垩石灰岩沟壑纵横、洞穴密布、白昼酷热夜间凄冷。 旧约大卫避扫罗、先知以利亚奔波与死海古卷昆兰社团隐修之地；主耶稣受洗后随即被圣灵引到此旷野禁食四十昼夜，在饥饿孤单与野兽同处之中，连用三句申命记经文胜过魔鬼关于饼、试探神与万国荣华的三重试探，随即有天使来伺候他。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate historical terrain without artifacts or red lines."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gp_cana",
+   "file": "public/banners/landmarks/gp_cana.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:16:08.716Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Cana of Galilee in 下加利利谷地北缘 during Bronze/Iron/1st-century antiquity: 坐落拿撒勒北方丘陵越过山脊进入贝特纳托法肥沃谷地（Beit Netofa Valley）沿线，交通接连加利利山地与下往迦百农的大道。 门徒拿但业（巴多罗买）的家乡（约 21:2）；主耶稣受邀参加婚筵以六口洁净石缸水变上等好酒显出荣耀，行了头一件神迹；不久后主再临迦拿，迦百农大臣苦求救濒死爱子，耶稣一句话「回去吧，你的儿子活了」隔空医治使全家信主。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_capernaum",
+   "file": "public/banners/landmarks/gp_capernaum.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:16:26.210Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Capernaum in 加利利海西北岸 · 希律安提帕与腓力交界港 during Bronze/Iron/1st-century antiquity: 坐落加利利海西北岸黑玄武岩湖滨平地，低于海平面约两百零五米，毗邻大马士革往埃及沿海大道支线与两希律辖区边境税关，渔业与陆路商业繁忙。 被称为主耶稣传道的「本城」（太 9:1），在马太福音被称为「他自己的城」；主在此呼召渔夫彼得、安得烈、雅各、约翰与税吏马太，并在会堂讲「生命的粮」、医治彼得岳母热病、四人拆屋顶缒下瘫子、医百夫长仆人及使管会堂睚鲁女儿复活；亦因顽固不悔改受主严厉责备。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature faintly marked in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_magdala",
+   "file": "public/banners/landmarks/gp_magdala.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:16:29.540Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Mount of Beatitudes & Magdala in 加利利海西岸 · 革尼撒勒平原 during Bronze/Iron/1st-century antiquity: 加利利海西岸肥沃冲积扇革尼撒勒平原及其北缘天然环抱湖面的斜坡绿丘（七泉塔布加与八福山山坡具有极佳露天声学传播效果）。 抹大拉乃抹大拉的马利亚（主赶出七鬼、随行供养并首位见证主复活）故乡，亦以腌鱼供应罗马闻名；革尼撒勒北侧山坡传统为主耶稣宣讲《登山宝训》（八福）与拣选设立十二使徒之山坡；湖畔塔布加七泉亦关联五饼二鱼与复活主在炭火旁烤鱼三问彼得。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_bethsaida",
+   "file": "public/banners/landmarks/gp_bethsaida.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:16:49.812Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Bethsaida in 加利利海东北岸 · 约旦河入湖口东侧 during Bronze/Iron/1st-century antiquity: 位于约旦河冲入加利利海北端的三角洲东岸湿地与玄武岩台地，水产丰富，隶属分封王希律腓力管辖（故往东躲避安提帕）。 彼得、安得烈与腓力三位使徒的出生地（约 1:44）；分封王腓力扩建此渔村升格为犹利亚城；耶稣退往伯赛大野地以五饼二鱼喂饱五千男丁（路 9:10–17），又在伯赛大村外唾抹盲人眼睛两次按手使其彻底明朗（可 8:22–26）；却因不肯悔改而同哥拉汛、迦百农受主叹息。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_gerasa",
+   "file": "public/banners/landmarks/gp_gerasa.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:16:53.337Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Gerasenes / Gadara (East Shore of Galilee) in 低加波利 · 加利利海东岸外邦境 during Bronze/Iron/1st-century antiquity: 加利利海东岸高耸陡峭的戈兰玄武岩台地边缘，山崖紧贴湖水，崖壁分布大量古代坟茔石洞，与西岸繁密犹太渔村截然不同而属养猪的外邦低加波利辖境。 耶稣夜间乘船渡海平静风浪后清晨在东岸上岸，遇住在坟茔里连铁链都拉断的「群（Legion）」鬼附之人；耶稣赶鬼准群鬼进入山坡约二千头猪群，全群闯下山崖投海淹死，城里人害怕请耶稣离开，唯独得医治穿上衣服的人受主差遣在低加波利十城传扬神大恩。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature inscribed in bottom left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_nain",
+   "file": "public/banners/landmarks/gp_nain.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:17:12.238Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Nain in 耶斯列谷东缘 · 摩利山北麓 during Bronze/Iron/1st-century antiquity: 坐落摩利山（Hill of Moreh）西北陡坡半山腰（俯瞰耶斯列平原北眺他泊山与拿撒勒），仅北侧有一条主道进出山村。 仅见于《路加福音》7 章，却留下感人至深的怜悯神迹：主耶稣行路将近拿因城门，正遇寡妇的独生子出殡行列，主看见那寡妇就怜悯她说「不要哭」，上前按着杠停住抬的人，吩咐「少年人，我吩咐你，起来！」那死人便坐起说话，耶稣便交还母亲，震动犹太全地与周围（遥呼应旧约以利沙在邻近书念使孩子复活. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_sychar",
+   "file": "public/banners/landmarks/gp_sychar.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:17:12.702Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Sychar (Jacob's Well) in 撒玛利亚山地 · 基利心山与以巴路山谷口 during Bronze/Iron/1st-century antiquity: 位于基利心山与以巴路山夹峙谷口东出开阔平原的十字路口，正居耶路撒冷北上加利利的撒玛利亚中路驿站。 约 4:5 记此地靠近雅各当年买地给约瑟之处；主耶稣在正午疲乏坐在井旁向打水的撒玛利亚妇人要水喝，突破犹太与撒玛利亚隔阂揭示「赐活水」与「用心灵和诚实敬拜父」真理，公开自承「这和你说话的就是弥赛亚」，引出叙加全城百姓信主两天欢庆收割庄稼。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of Jacob's Well at Sychar with no defects."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gp_tyre_sidon",
+   "file": "public/banners/landmarks/gp_tyre_sidon.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:17:32.290Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Tyre & Sidon (Gospel Ministry) in 腓尼基地中海沿岸 · 叙利亚行省南部 during Bronze/Iron/1st-century antiquity: 加利利山地西北跨越上加利利丘陵即可进入的富庶腓尼基沿海港市走廊，居民以希腊化外邦人为主，粮食需仰赖加利利供应。 主耶稣传道期间退入推罗、西顿外邦境内歇息时，一位希利尼属叙利腓尼基族的迦南妇人俯伏恳求医治被鬼附的女儿，主试验她后赞叹「妇人，你的信心是大的」，照她所求立时医好其女；此行成为福音突破以色列边界走向外邦人的鲜明先声。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically consistent coastal setting without visible anomalies."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gp_caesarea_philippi",
+   "file": "public/banners/landmarks/gp_caesarea_philippi.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:17:32.393Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Caesarea Philippi & Mount Hermon in 黑门山南麓 · 巴尼亚斯泉源 during Bronze/Iron/1st-century antiquity: 背靠海拔 2,814 米终年积雪的宏伟黑门山南坡，赤红石灰岩绝壁脚下涌出滚滚冷泉汇成约旦河主要东源，罗马时期异教石窟神龛遍布崖壁。 旧约名巴力迦得，希律腓力扩建为外邦名城「该撒利亚腓立比」；主耶稣带门徒北行至此，在这异教权势象征的磐石与崖壁前提出「你们说我是谁」，彼得率先宣告「你是基督，是永生神的儿子」，主旋即宣告要在这磐石上建造教会阴间权柄不能胜过并首次明言必上京受难复活；六天后主带彼得、雅各、约翰登上高山. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_jericho_nt",
+   "file": "public/banners/landmarks/gp_jericho_nt.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:17:55.790Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site New Testament Jericho (Herodian Jericho) in 约旦河谷南端 · 格勒特干河口绿洲 during Bronze/Iron/1st-century antiquity: 坐落格勒特干河（Wadi Qelt）流出犹大峭壁汇入约旦裂谷的绿洲扇面，借复杂引水渠变成香膏椰枣盛产的冬季避寒花园城，为朝圣者绕过撒玛利亚后攀登「血坡（阿都冥坡）」赴耶路撒冷的最后驿站。 大希律晚年在此皇宫离世；主耶稣末次上耶路撒冷途中经新约耶利哥，路旁瞎子巴底买高喊「大卫的子孙耶稣，可怜我吧」而蒙医治复明；税吏长撒该因身量矮小爬上桑树盼看耶稣，主竟主动呼召「今天我必住在你家里」，使撒该欢喜悔改赔还四倍并得主宣告「今天救恩到了这家」。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Painted signature markings present in bottom-right margin."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_jerusalem",
+   "file": "public/banners/landmarks/gp_jerusalem.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:17:56.729Z",
+    "2026-12-07T00:49:10.010Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Jerusalem (Second Temple & Golgotha) in 犹大山地核心 · 犹太行省圣城 during Bronze/Iron/1st-century antiquity: 雄踞中央山脊东侧台地，东面隔汲沦溪谷对望橄榄山，城西由泰罗皮昂谷分隔上城权贵区与圣殿山，南坡延伸至希罗亚池。 婴孩耶稣在此被献与神并受西面亚拿颂赞；十二岁在圣殿与教师问难；三年传道屡赴节期（毕士大池医三十八年瘫子、西罗亚池医天生瞎子、住棚节喊活水）；荣耀骑驴入城洁净圣殿、在楼房立新约圣餐、大祭司府与彼拉多衙门受审、背十架出城在各各他被钉死赎罪、第三日从新坟墓复活并向门徒显现差遣使命。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Faithful depiction of Jerusalem and Second Temple without flaws."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "gp_bethany_olives",
+   "file": "public/banners/landmarks/gp_bethany_olives.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:18:18.074Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Bethany & Mount of Olives in 耶路撒冷东侧 · 汲沦溪谷东岭 during Bronze/Iron/1st-century antiquity: 横亘在耶路撒冷正东方隔开圣殿山与犹大旷野的高大石灰岩山脊，登顶可一览无遗俯瞰整个圣殿山广场，西坡遍植橄榄树（客西马尼即「榨油机」），东坡隐蔽安居着伯大尼与伯法其村。 受难周期间主耶稣白天在圣殿教训人，夜间皆越过汲沦谷回橄榄山与伯大尼留宿；伯大尼马大、马利亚与拉撒路一家深爱主，主在此哭泣并叫死去四天的拉撒路复活，六天后马利亚在西门家用真哪哒香膏抹主脚为安葬预备；主骑驴自此下山进城为京城哀哭、坐橄榄山宣讲末世预言、受难夜在客西马尼流汗如血祷告被卖. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature text visible in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "gp_emmaus",
+   "file": "public/banners/landmarks/gp_emmaus.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:18:16.277Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Emmaus in 犹大低地 · 亚雅仑谷口 during Bronze/Iron/1st-century antiquity: 位于从耶路撒冷西下犹大山地穿行亚雅仑谷与梭烈谷北支通往海岸平原的古罗马道路沿线山地丘陵村落。 主复活当日下午，革流巴与另一位门徒满面愁容边走边谈离城前往以马忤斯；复活主亲自走近与他们同行，从摩西与众先知书起详细讲解基督必须受害进入荣耀的话（令他们心里火热），傍晚强留主同住并在桌前拿起饼祝谢擘开时认出是主，主随即隐没，二人立刻星夜折返耶路撒冷向十一个使徒报信。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Proper Road to Emmaus scene free of artifacts or text."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_jerusalem",
+   "file": "public/banners/landmarks/ap_jerusalem.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:18:38.814Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Jerusalem (Early Church Mother Hub) in 犹太行省 · 初代教会母会 during Bronze/Iron/1st-century antiquity: 犹大中央山地核心圣城，节期期间四面八方散居列国的犹太侨民云集圣殿广场与各会堂，是福音从一城向万邦放射的起点。 一百二十门徒在马可楼上恒切祷告十日，五旬节圣灵降临一日添了三千人（徒 2 章）；彼得在圣殿美门医治瘸子、所罗门廊下证道，司提反在公会前殉道引发大逼迫使门徒四散传道；主后 49 年召开耶路撒冷会议豁免外邦信徒受割礼；保罗末次携外邦众教会捐款上殿被捕，在营楼台阶作见证并被押往该撒利亚. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_caesarea",
+   "file": "public/banners/landmarks/ap_caesarea.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:18:38.756Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Caesarea Maritima in 犹太行省滨海首府 · 沙仑平原北岸 during Bronze/Iron/1st-century antiquity: 位于沙仑平原北岸平坦海岸，缺乏天然港湾却凭大希律宏大工程建成地中海东岸深水良港，为罗马驻军与总督府直连帝国海运的门户。 执事腓利在此定居传道（四个女儿说预言）；彼得受圣灵差遣赴该撒利亚意大利营百夫长哥尼流家证道，外邦人首次领受圣灵受洗（徒 10 章）；希律亚基帕一世在剧场受百姓喊作神的声音而遭虫咬死；保罗在此囚禁于希律衙门两年，先后在巡抚腓力斯、非斯都与亚基帕王前申辩并上诉于该撒而从本港乘船往罗马. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of Caesarea Maritima harbor with period-appropriate Roman architecture."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_joppa",
+   "file": "public/banners/landmarks/ap_joppa.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:18:59.496Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Joppa (New Testament) in 犹太滨海古港 · 沙仑平原南缘 during Bronze/Iron/1st-century antiquity: 砂岩岬角突入地中海形成天然避风锚地，距吕大与耶路撒冷皆仅半日至一日程，为犹太内地通海最近港埠。 广行善事周济穷人的女门徒多加（大比大）患病死去，门徒从吕大急召彼得前来跪祷叫她死里复活；彼得随后在海边硝皮匠西门（行业按律法属不洁）家中住了多日，午正上房顶祷告看见大布缒下四足走兽异象，打破饮食与民族藩篱，立刻随哥尼流使者北赴该撒利亚。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Authentic coastal port view of ancient Joppa with historical tanner detail."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_damascus",
+   "file": "public/banners/landmarks/ap_damascus.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:19:03.068Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Damascus (Paul's Conversion) in 叙利亚行省南部 · 巴拉达河绿洲 during Bronze/Iron/1st-century antiquity: 黑门山东麓巴拉达河出山口绿洲大城，当时拥有庞大犹太侨民会堂群，自耶路撒冷北行约六日至一周可达（约二百二十公里）。 大数人扫罗领大祭司捉拿信徒文书将到大马士革时，正午天上大光四面照耀仆倒在地，听见复活主问「扫罗！扫罗！你为什么逼迫我」，双眼失明被牵进直街犹大家祷告三日；门徒亚拿尼亚奉主差遣按手使其鳞落复明受洗；扫罗旋即在当地会堂证明耶稣是基督，后因亚哩达王手下把守城门而借筐子从城墙窗户缒下脱险. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Painted signature visible in the lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_antioch_syria",
+   "file": "public/banners/landmarks/ap_antioch_syria.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:19:24.421Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Antioch on the Orontes in 叙利亚行省首府 · 奥龙特斯河下游 during Bronze/Iron/1st-century antiquity: 坐落奥龙特斯河东岸与西尔皮乌斯山（Mount Silpius）之间宽阔谷地，顺河西出二十余公里即达地中海西流基良港，东接两河商道，聚居数十万希腊、叙利亚与犹太各族人口。 因司提反事件逃难的居比路和古利奈门徒在此打破界限向希腊人传主耶稣，成立首个跨族裔外邦宣教中心，母会差巴拿巴前来并从大数请来扫罗同工教训整一年，「门徒称为基督徒是从安提阿起首」（徒 11:26）；圣灵在此指派巴拿巴与扫罗出外宣教，也是三次宣教行程的出发与凯旋汇报大本营（期间亦发生保. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically faithful representation of Antioch on the Orontes with Mount Silpius."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_tarsus",
+   "file": "public/banners/landmarks/ap_tarsus.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:19:22.907Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Tarsus in 基利家行省首府 · 托罗斯山脉南麓平原 during Bronze/Iron/1st-century antiquity: 坐落基利家肥沃冲积平原克德诺斯河（Cydnus）畔，北控穿越托罗斯雪山的险峻「基利家关隘（Cilician Gates）」，南通地中海出海口，是小亚细亚内陆通叙利亚门户。 保罗的出生地，使他既生为希伯来法利赛人世家、又兼备希腊大学城学养与罗马公民身份（「我本是犹太人，生在基利家的大数，并不是无名小城的人」，徒 21:39）；归主后因耶路撒冷性命受威胁，弟兄送他回大数避居数年默默服事基利家一带，直至巴拿巴亲自前来寻访邀请同赴安提阿。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Correct geographical setting for Tarsus along the river against the Taurus mountains."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_salamis",
+   "file": "public/banners/landmarks/ap_salamis.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:19:55.162Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Salamis (Cyprus) in 塞浦路斯岛东岸 · 佩迪阿伊斯河口 during Bronze/Iron/1st-century antiquity: 居比路岛东岸面向叙利亚西流基港的大沙湾良港，岛上盛产铜矿与柑橘木材，自古与犹太本土商业往来密切、犹太侨民众多。 第一次宣教旅程首站：保罗、巴拿巴（居比路人）带表弟约翰马可从西流基扬帆一天内横渡地中海东北角登岸撒拉米，随即按照使徒素常路径在犹太人各会堂传讲神道，而后向西遍历全岛直至帕弗；后巴拿巴与马可亦重返居比路坚固众教会（徒 15:39）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Believable portrayal of ancient Salamis harbor and Mediterranean coastline."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_paphos",
+   "file": "public/banners/landmarks/ap_paphos.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:19:46.908Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Paphos in 塞浦路斯西岸 · 罗马元老院行省首府 during Bronze/Iron/1st-century antiquity: 位于塞浦路斯岛西南角岩岸海港，面向埃及亚历山大与小亚细亚南岸旁非利亚航道，为罗马驻岛总督驻节首府。 保罗与巴拿巴横穿全岛至帕弗，方伯士求保罗急切召见两人要听神的道，遭方伯身边行法术的假先知巴耶稣（以吕马）极力敌挡；扫罗自此在叙事中改称罗马名「保罗」，被圣灵充满定睛责备以吕马暂时瞎眼，方伯看见这事就信了主（徒 13:6–12）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate biblical narrative scene depicting Paul before Sergius Paulus at Paphos."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_perga",
+   "file": "public/banners/landmarks/ap_perga.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:20:07.732Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Perga in 旁非利亚行省 · 克斯特鲁斯河畔 during Bronze/Iron/1st-century antiquity: 坐落安塔利亚沿海肥沃湿热平原距海十余公里处（昔日克斯特鲁斯河可通航内港），北面正对海拔逾千米的托罗斯山脉险峻峡道。 保罗一行从帕弗启航北渡抵旁非利亚的别加后，随行助手约翰马可离开他们折返耶路撒冷（徒 13:13）；保罗与巴拿巴毅然北上翻越瘴疠陡峭山道前往彼西底安提阿；回程时二人再度经别加在当地传讲真道，然后从近邻亚大利港乘船返回叙利亚安提阿（徒 14:25）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature marks present in the lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_antioch_pisidia",
+   "file": "public/banners/landmarks/ap_antioch_pisidia.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:20:16.151Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Antioch in Pisidia in 加拉太行省彼西底区 · 安纳托利亚高原 during Bronze/Iron/1st-century antiquity: 坐落托罗斯山脉北侧海拔约一千一百五十米的高原山麓，背靠苏丹山脉，俯瞰安纳托利亚肥沃谷地与罗马军用「塞巴斯蒂大道（Via Sebaste）」枢纽。 保罗与巴拿巴在安息日进此城会堂，发表了新约记载保罗首篇完整长篇证道，从出埃及到大卫后裔耶稣的死与复活阐明因信称义；下个安息日合城几乎都来聚集听道引发犹太人嫉妒毁谤，二人放胆宣告「我们就转向外邦人去」令外邦人欢喜赞美主道，旋即被尊贵妇女与官长挑唆逐出城境，乃跺下脚上尘土往以哥念去；. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of ancient Antioch of Pisidia without defects."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_iconium",
+   "file": "public/banners/landmarks/ap_iconium.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:20:29.853Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Iconium in 加拉太行省 · 安纳托利亚高原绿洲 during Bronze/Iron/1st-century antiquity: 雄踞安纳托利亚中部干旱草原西缘、受山溪灌溉而丰腴的高原绿洲大城（海拔千余米），东控通往叙利亚与基利家关隘的塞巴斯蒂大道。 保罗与巴拿巴自彼西底安提阿被逐后来到以哥念，照常进会堂讲道，叫大批犹太人与希腊人信主，二人久住多日靠主放胆讲道行出神迹奇事；全城却分成两派，反对者联合外邦人并官长图谋凌辱并用石头打他们，二人得知消息遂逃往吕高尼的路司得和特庇继续传福音。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historical city panorama meets archaeological standards."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_lystra",
+   "file": "public/banners/landmarks/ap_lystra.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:20:39.846Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Lystra in 加拉太行省 · 吕高尼高原山谷 during Bronze/Iron/1st-century antiquity: 隐蔽在吕高尼山地丘陵河谷中的罗马退役军人殖民城，当时甚至没有犹太会堂，居民多说本地吕高尼土语并混居罗马拉丁士兵后裔。 保罗在城中定睛看一个生来两脚无力瘸腿的人，大声叫他起来行走，那人即跳起行走；不懂神话语的群众用吕高尼话高呼「有神藉着人形降临」，称巴拿巴为丢斯（宙斯）、称说话领头的保罗为希耳米（赫耳墨斯），牵牛备花圈欲献祭，被二人撕裂衣裳急止；不久安提阿与以哥念挑唆者追至，用石头打保罗拖出城外以. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Faithful depiction of biblical narrative at Lystra."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_derbe",
+   "file": "public/banners/landmarks/ap_derbe.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:20:50.372Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Derbe in 加拉太行省东南边陲 during Bronze/Iron/1st-century antiquity: 位于吕高尼平原东南边缘、接邻基利家与卡帕多西亚交界的边境农业城镇，也是加拉太行省最东站。 保罗在路司得遭石击后次日东赴特庇，在此对城里人传福音使好些人作门徒，成为第一次宣教最东折返点（本可再东穿基利家关隘返安提阿，二人却毅然原路回转坚固受逼迫的门徒并在各教会选立长老）；二次行程经叙利亚和基利家最先重返特庇（徒 16:1）；第三次行程同伴「特庇人该犹」（徒 20:4）亦. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Clean historical landscape and architectural details."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_troas",
+   "file": "public/banners/landmarks/ap_troas.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:20:58.923Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Alexandria Troas in 亚细亚行省密西亚爱琴海港 during Bronze/Iron/1st-century antiquity: 扼守达达尼尔海峡南口西岸的爱琴海深水自由港，距离罗马渡口尼亚波利两日航程，是小亚细亚西北跨越爱琴海进军马其顿与希腊的核心跳板。 第二次宣教中圣灵禁止保罗在亚细亚与庇推尼讲道而指引下到特罗亚，夜间保罗见「马其顿人站着求请」异象，同时「我们」（作者路加在此首次加入）立即搭船过海将福音传入欧洲；第三次行程归途保罗在特罗亚七日头一日聚会擘饼彻夜讲道，三楼窗台瞌睡坠楼摔死的少年犹推古经保罗伏抱复生；晚年致提摩太亦托. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Visible artist signature script in lower right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_neapolis",
+   "file": "public/banners/landmarks/ap_neapolis.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:21:08.081Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Neapolis in 马其顿行省东岸 · 爱琴海门户港 during Bronze/Iron/1st-century antiquity: 岩石岬角伸入爱琴海北岸形成天然避风深港，越过背后辛博隆山口向西北行约十五公里罗马石板路即抵腓立比平原。 保罗、西拉、提摩太与路加从特罗亚开船经撒摩特喇岛次日靠岸尼亚波利，标志着基督福音首次正式踏上欧洲大陆；第三次行程自腓立比启程亦经此港出海（徒 20:6）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_philippi",
+   "file": "public/banners/landmarks/ap_philippi.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:21:20.968Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Philippi in 马其顿行省东区 · 罗马免税殖民城 during Bronze/Iron/1st-century antiquity: 位于潘盖翁金矿山北侧肥沃平原与沼泽北缘，东西横贯帝国干道埃格纳提亚大道，距尼亚波利港约十五公里，由奥古斯都设为享有意大利律法特权的罗马殖民城。 因城内犹太男子不足十人未设会堂，保罗安息日出城门到甘吉特斯河边祷告处向妇女讲道，主开导推雅推喇卖紫色布匹的虔诚女商吕底亚心窍全家受洗并开放家门，诞生欧洲第一间教会；随后保罗赶出使女身上巫鬼遭主人扭送官长剥衣棍打、双脚上木狗下在内监，夜半二人祷告唱诗赞美神，忽起大地震监门全开，禁卒. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate scene outside Philippi by the river."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_thessalonica",
+   "file": "public/banners/landmarks/ap_thessalonica.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:21:29.739Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Thessalonica in 马其顿行省首府 · 赛尔迈湾顶大港 during Bronze/Iron/1st-century antiquity: 坐落爱琴海西北端深水赛尔迈湾顶，既背靠巴尔干内陆通往多瑙河谷的商道，又正居罗马埃格纳提亚大道中段枢纽，为马其顿行省省会与繁盛商港。 保罗与西拉沿大道抵此一连三个安息日入犹太会堂本着圣经辩论基督必须受害复活，除犹太人外有许多虔敬的希腊人和尊贵妇女归信，借住耶孙家；嫉妒者聚众闯耶孙家闹上地方官前诬称「违背该撒命令说另有一个王耶稣」，迫使保罗夜间离城赴庇哩亚；不久保罗在哥林多差提摩太回访后，写出新约最早书信之一《帖. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature script present in lower left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_berea",
+   "file": "public/banners/landmarks/ap_berea.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:21:40.970Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Berea (Beroea) in 马其顿行省西南山麓 · 贝尔米翁山东坡 during Bronze/Iron/1st-century antiquity: 隐蔽于奥林匹斯山北侧贝尔米翁山（Mount Vermion）东麓林木水泉丰茂台地，远离主干大道喧嚣，形成注重学问与安静思考的小城社区。 保罗和西拉夜间从帖撒罗尼迦逃到庇哩亚便进犹太人会堂，这里的人贤于帖撒罗尼迦人，甘心领受真道且天天考查圣经要晓得这道是与不是，因此许多人与希腊尊贵妇女男人信主；直到帖撒罗尼迦犹太人追来挑唆，弟兄便护送保罗下海往雅典去，留西拉和提摩太暂留牧养；同伴所巴特出自庇哩亚（徒 20:4）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of Berea; no red lines violated."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_athens",
+   "file": "public/banners/landmarks/ap_athens.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:21:51.346Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Athens (Areopagus & Agora) in 亚该亚行省 · 阿提卡半岛文化名都 during Bronze/Iron/1st-century antiquity: 阿提卡盆地中雄踞平顶石灰岩卫城与其西北侧低矮多岩的战神山（亚略巴古），南临萨罗尼克湾比雷埃夫斯天然良港，乃地中海古典哲学与神庙艺术中心。 保罗独自在雅典等候西拉提摩太时看见满城都是偶像心里焦急，每日在会堂与亚哥拉市集辩论，与以彼古罗（伊壁鸠鲁）及斯多亚学派哲人争辩「耶稣与复活」，随后被请上雅典最高议会亚略巴古宣讲那篇护教典范讲章：从「未识之神」坛切入，宣告创造天地万物、定准年限疆界、赐生命气息又凭复活立定审判普天下. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_corinth",
+   "file": "public/banners/landmarks/ap_corinth.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:22:02.757Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Corinth in 亚该亚行省首府 · 科林斯地峡 during Bronze/Iron/1st-century antiquity: 雄踞连接希腊本土与伯罗奔尼撒半岛的狭窄科林斯地峡，坐拥西港勒凯翁与东港坚革哩，陆上铺设拖船石道，使全地中海东西商船与杂居各族水手水陆云集。 保罗在此投靠刚自罗马迁来的犹太织帐篷同业亚居拉与百基拉，安息日会堂辩论后转入毗邻的提多犹士都家，管会堂基利司布全家信主，主在夜间异象安慰保罗住满一年零六个月（写就帖前帖后）；后在迦流公堂受审无罪获释；数年后保罗写就《哥林多前后书》纠偏分党混乱与阐明爱的颂歌、复活凯歌，并在三访哥林. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature present in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_ephesus",
+   "file": "public/banners/landmarks/ap_ephesus.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:22:14.605Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Ephesus in 亚细亚行省首府 · 爱琴海东岸贸易大城 during Bronze/Iron/1st-century antiquity: 坐落卡伊斯忒河（Cayster）入海口良港与爱奥尼亚通往安纳托利亚内陆「皇家大道」西端起点，当时拥有逾二十万人口，全罗马帝国亚细亚行省行政与宗教崇拜核心。 亚居拉百基拉率先在此教导亚波罗更准确明白神的道；第三次行程保罗驻守以弗所近三年（先入推喇奴学房每日辩道两年，叫一切住在亚细亚的都听见主道，写《哥林多前书》），行异能使行邪术者当众烧毁价值五万银钱的魔法书，并引发造亚底米银龛银匠底米丢在大剧场聚众暴动；后来保罗托提摩太留守牧养以弗所. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature mark present in bottom-left margin."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_miletus",
+   "file": "public/banners/landmarks/ap_miletus.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:22:23.753Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Miletus in 亚细亚行省爱奥尼亚古港 · 门德雷斯河口 during Bronze/Iron/1st-century antiquity: 古爱奥尼亚四大深水海港名城（后世因门德雷斯河泥沙淤积而内陆化），离以弗所南行陆路约五十余公里，船队顺爱琴海岛屿南下必泊此港。 保罗第三次宣教末期赶在五旬节前返耶路撒冷，决定越过以弗所免致耽搁而泊船米利都，派人请以弗所教会诸位长老南来海边会面；保罗在此留下极动人的临别牧者训言（「我却不以性命为念，只要行完我的路程」并警戒凶暴豺狼入群），跪下同众人祷告痛哭送别上船（徒 20:17–38）；后提摩太后书 4:. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Faithful farewell scene at Miletus port; edges clean."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_patmos",
+   "file": "public/banners/landmarks/ap_patmos.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:22:36.202Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Island of Patmos in 爱琴海东部十二群岛 · 罗马放逐荒岛 during Bronze/Iron/1st-century antiquity: 面积仅三十四平方公里、火山玄武岩丘陵起伏的荒僻爱琴海小岛，距米利都西海面约六十公里，海岸弯折多澳却土地贫瘠。 罗马皇帝豆米仙（Domitian）逼迫后期，高龄使徒约翰因「为神的道，并为给耶稣作的见证」被放逐流放至拔摩海岛（徒刑劳役或软禁）；在主日，约翰被圣灵感动听见号筒大声并看见站在七金灯台中间的荣耀人子，奉命写下整卷《启示录》（致亚细亚七教会书信、羔羊揭七印、七号、七碗及新天新地新耶路. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature detected in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_smyrna",
+   "file": "public/banners/landmarks/ap_smyrna.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:22:44.705Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Smyrna in 亚细亚行省西岸 · 爱琴海深湾名港 during Bronze/Iron/1st-century antiquity: 坐拥受群山护卫、深水不冻的伊兹密尔海湾良港，环绕帕戈斯山麓环建的冠冕式城墙与金街列柱（所谓「亚细亚的冠冕」），为亚细亚最富裕繁华港埠之一。 曾于历史中被毁三百年后重建复生（「那死过又活的」）；早在提比略时期即率先建罗马女神与皇帝神庙效忠罗马；启示录七教会中唯二只得称赞、全无责备的苦难忠心教会——外在贫穷却蒙主称「你却是富足的」，主勉励他们面对「十日患难」与犹太会堂诬陷「你务要至死忠心，我就赐给你那生命的冠冕」；主后 . Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Faint artist signature visible in bottom-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_pergamum",
+   "file": "public/banners/landmarks/ap_pergamum.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:22:57.277Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Pergamum in 亚细亚行省密西亚古都 · 巴克尔恰伊河谷 during Bronze/Iron/1st-century antiquity: 巍然矗立于离海约二十五公里、陡然拔起平原逾三百米的孤绝火山岩卫城之巅，山风劲急、地势奇险，为昔日阿塔罗斯王朝与罗马亚细亚最早之省都。 羊皮纸（Pergamena）发明地与偶像及帝国崇拜重镇；启示录称其「有撒但座位之处」——直指山巅宙斯祭坛、医神蛇柱与省内最早的罗马皇帝崇拜神庙压力；主称赞信徒即便在忠心见证人安提帕被杀之时仍没有弃绝主名，却严厉警戒有人随从巴兰与尼哥拉一党吃祭偶像之物与行淫，呼召悔改并应许赐隐藏的. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically appropriate Pergamum acropolis; no artifacts."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_thyatira",
+   "file": "public/banners/landmarks/ap_thyatira.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:23:09.257Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Thyatira in 亚细亚行省吕底亚北谷 during Bronze/Iron/1st-century antiquity: 坐落别迦摩东南方开阔无天险护卫的河谷通道上，扼守罗马邮驿干道，因无山峰据险而自古为前哨防城与手工业商业枢纽。 欧洲首位信徒吕底亚的原籍家乡（徒 16:14）；全城经济高度依赖加入各行业同业公会（公会聚餐皆须向保护神亚波罗敬酒吃祭肉）；启示录长信赞许推雅推喇教会末后所行爱心、信心、勤劳、忍耐比先前更多，却严责容让自称先知的「耶洗别」引诱信徒在异教行会中行奸淫吃祭物，勉励其余未从「撒但深奥之. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in lower-left corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_sardis",
+   "file": "public/banners/landmarks/ap_sardis.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:23:20.834Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Sardis in 亚细亚行省 · 吕底亚古国首都 during Bronze/Iron/1st-century antiquity: 背倚特莫罗斯山（Mount Tmolus）险峻风化陡崖卫城，脚下帕克托洛斯河（Pactolus）自古产砂金，扼守波斯「皇家大道」西段枢纽，昔日吕底亚国王克罗伊斯即在此首创金银铸币而富甲天下。 虽地形极险，历史上却在主前 547 年（居鲁士大帝）与主前 214 年（安条克三世）两次因守军自恃天险疏于防备、被敌兵从岩石裂缝夜袭攀登破城——恰与启示录对撒狄教会「按名你是活的，其实是死的；若不警醒，我必临到你那里，如同贼一样」严厉警告形成震撼共鸣；唯有「几名未曾污秽自己衣服的. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate historical cityscape with no red-line violations."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_philadelphia",
+   "file": "public/banners/landmarks/ap_philadelphia.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:23:30.744Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Philadelphia (Asia) in 亚细亚行省弗吕家门户 during Bronze/Iron/1st-century antiquity: 扼守连接吕底亚河谷与安纳托利亚内陆弗吕家高原咽喉的重要战略通道（由帕加马王为推广希腊文化而设的「传教前哨」），坐落火山玄武岩肥沃葡萄园区，却因处于地震活跃带而频发剧震（主后 17 年曾毁于大地震）。 启示录七教会中另一间完全未受责备、唯独蒙主称赞的忠心教会：力量微小却遵守主道没有弃绝主名，经历地震频仍动荡、外人疏散不安而持守坚忍；主耶稣宣告手中拿着「大卫的钥匙」，赐给他们「一个敞开的门，是无人能关的」，并应许使那自称犹太人的撒但一会来下拜，使忍耐得胜者在「我神殿中作柱子，不再. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Faint signature inscription in lower-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_laodicea",
+   "file": "public/banners/landmarks/ap_laodicea.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:23:45.955Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Laodicea in 亚细亚行省 · 吕科斯河谷三城中心 during Bronze/Iron/1st-century antiquity: 位于弗吕家吕科斯河谷三城（希拉波立、歌罗西、老底嘉）中心平顶高丘，金融银行业极其发达，盛产光泽亮黑羊毛织物与世界闻名的「弗吕家眼药粉（Phrygian powder）」，唯独本城缺乏独立水源。 保罗在囚禁时写信极为关心老底嘉、歌罗西与希拉波立的信徒（曾写信交待歌罗西与老底嘉两城互换书信宣读，西 4:16）；三十余年后《启示录》致信责备其自满错觉（「我是富足，已经发了财，一样都不缺」，实则「困苦、可怜、贫穷、瞎眼、赤身」），用其切身引水痛点比喻「不冷不热，如温水吐出」（对. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Historically faithful view of Laodicea with aqueduct and civic structures."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_myra",
+   "file": "public/banners/landmarks/ap_myra.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:23:52.473Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Myra in 吕基亚行省南岸 · 谷仓补给深港 during Bronze/Iron/1st-century antiquity: 坐落安纳托利亚西南岸代姆雷河冲积扇，外港安德里亚克是埃及亚历山大大型运麦帆船顶着夏季盛行西北逆风斜渡东地中海北岸后最主要停靠避风补给港。 保罗被百夫长犹流押送赴罗马途中，先乘亚大米田船自该撒利亚经西顿沿岸北行借塞浦路斯北面背风航行，顺利驶过基利家旁非利亚抵达吕基亚的每拉；在港内犹流遇见一只从埃及亚历山大开往意大利的巨大运麦帆船，遂将保罗与众囚犯换乘该船启航西进。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature marks present in lower-right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_fair_havens",
+   "file": "public/banners/landmarks/ap_fair_havens.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:24:07.327Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Fair Havens (Crete) in 克里特岛中南岸 · 梅萨拉平原南缘港湾 during Bronze/Iron/1st-century antiquity: 位于克里特岛中南岸正对利比亚海的小海湾，有近岸岛礁轻微遮挡西南波浪，然开口宽阔并不宜大型粮船安全越冬；海湾西侧不远峭壁折入大海后即面临更强海风。 保罗所乘运麦船因季末风浪剧烈好不容易绕过撒摩尼海角，贴克里特南岸缓慢航行来到拉西亚近旁的佳澳；时已过禁食节（赎罪日，约十月初，地中海封航期临近），保罗警告「这次行船不但货物和船要受损伤，连生命也难保」，然船长与船主嫌佳澳偏僻不便过冬，百夫长信船主不信保罗，遂趁南风微起起锚想绕西进. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Signature markings detected along lower-right edge."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_malta",
+   "file": "public/banners/landmarks/ap_malta.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:24:15.509Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Malta (Melita) in 地中海中段海岛 · 西西里岛以南 during Bronze/Iron/1st-century antiquity: 位于西西里海峡南侧、北非与西西里之间的天然石灰岩海岛，东北岸多深曲海湾，其中圣保罗湾有小岛与主岛形成「两水夹流」浅滩暗道。 全船二百七十六人在亚底亚海漂流十四天、四次抛锚天亮割断锚绳想冲岸搁浅于两水夹流处，船尾被浪打坏而全员竟凭游泳或木板安然得救上岸；当地土人升火热情接待，保罗拾柴时一条毒蛇因热窜出咬住他的手竟被他甩入火中毫发无伤；岛长部百流（罗马官方头衔 Protos，当地碑铭已印证）接待众人三月，. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Authentic biblical narrative scene without halos or text marks."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_syracuse",
+   "file": "public/banners/landmarks/ap_syracuse.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:24:29.541Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Syracuse in 西西里行省东岸重港 during Bronze/Iron/1st-century antiquity: 坐拥地中海屈指可数的双湾深水良港，自古希腊起便是西西里最繁盛的政治海运重镇，从马耳他开春北渡越过海峡约一百四十公里直达此处。 保罗等在马耳他过冬三月后，改乘过冬停泊在岛上的亚历山大船（船头以丢斯双子为记）北上，第一站即驶抵叙拉古并停泊三日候风顺航（徒 28:12）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Script signature visible in lower-right margin."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_rhegium",
+   "file": "public/banners/landmarks/ap_rhegium.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:24:34.959Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Rhegium in 意大利半岛西南端 · 墨西拿海峡东岸 during Bronze/Iron/1st-century antiquity: 扼守分隔意大利本土与西西里岛的狭长急流海峡（墨西拿海峡）南端东岸，海流湍急且常须在港内等待偏南顺风才能借风势穿峡北入第勒尼安海。 船只从叙拉古绕行海岸来到利基翁（字面意即海峡撕裂口），过了一天等候顺风，果然起了南风借风势迅速穿过危险海峡向北直航（徒 28:13）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom right corner."
+   },
+   "trimmed": true
+  },
+  {
+   "id": "ap_puteoli",
+   "file": "public/banners/landmarks/ap_puteoli.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:24:53.026Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Puteoli in 意大利坎帕尼亚 · 罗马帝国谷物外港 during Bronze/Iron/1st-century antiquity: 位于维苏威火山西侧波佐利湾天然良港，借助亚壁古道分支（多米提安道）与水路转运向北约二百公里直供罗马城粮食，外邦水手与犹太社群早已有福音种子生根。 保罗乘粮船借南风两日便从利基翁疾驰驶抵部丢利登岸，惊喜地在港城遇见早已有之的基督徒弟兄们，受邀同住安歇七天（足见百夫长犹流对保罗的深切敬重），随后踏上陆路前往罗马（徒 28:13–14）。. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": true,
+    "reason": "Accurate depiction of ancient harbor without redline violations."
+   },
+   "trimmed": false
+  },
+  {
+   "id": "ap_rome",
+   "file": "public/banners/landmarks/ap_rome.webp",
+   "model": "gemini-nano-banana-2.1",
+   "savedAtUtc": [
+    "2026-12-07T00:24:58.272Z"
+   ],
+   "prompt": "Widescreen 16:9 historical archaeological reconstruction oil painting of biblical site Rome in 意大利拉齐奥 · 罗马帝国首都 during Bronze/Iron/1st-century antiquity: 横跨台伯河七丘之城，通向全球的罗马石板驿道（如亚壁古道）全汇聚于帝国中心广场的黄金里程碑（Milliarium Aureum），执掌地中海全境政军动脉。 五旬节即有罗马来的客旅听道归回建立教会，保罗早先在哥林多寄去神学巨著《罗马书》盼望造访借之西进西班牙；最终他虽以囚犯铁链锁身经亚壁市与三馆获弟兄远迎入京，仍在自租房子里由一名兵丁看守自由接见犹太首领与各方来访者足足两年，放胆传讲神国「并没有人禁止」，期间写就《以弗所书》《腓立比书. Warm golden Levantine sunlight, authentic ancient stonework and natural terrain, pure borderless painting with open sky and empty foreground.",
+   "firstAudit": {
+    "pass": false,
+    "reason": "Artist signature visible in bottom left corner."
+   },
+   "trimmed": true
+  }
+ ]
+}

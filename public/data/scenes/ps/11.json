@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 11,
+  "status": "reviewed",
+  "description": "面对旁人劝他如鸟逃往山去、又见恶人在暗中弯弓搭箭射向正直人，大卫宣告投靠耶和华；他深信神在圣殿与天上宝座用慧眼察看试验世人，恨恶强暴并向恶人降下烈火硫磺热风，正直人必得见神的面。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 11:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 11:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 11:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "耶和华在圣殿宝座上鉴察",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

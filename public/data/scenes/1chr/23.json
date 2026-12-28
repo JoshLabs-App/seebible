@@ -1,0 +1,108 @@
+{
+ "book": "1chr",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "大卫年纪老迈，立所罗门作王，招聚众首领与祭司利未人；随后记利未人的数目、革顺、哥辖、米拉利三族的班次，并利未人服事亚伦子孙、在殿中的各样职任。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代上 23:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代上 23:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_a",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.4
+   ],
+   "action": "年纪老迈、立儿子所罗门作王并招聚众首领的大卫",
+   "ref": "代上 23:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "solomon_a",
+   "asset": "person.solomon.youth",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "被大卫立作以色列王的所罗门",
+   "ref": "代上 23:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "leaders_a",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "被招聚的以色列众首领",
+   "ref": "代上 23:2",
+   "verses": "2",
+   "registered": true,
+   "label": "众首领"
+  },
+  {
+   "id": "priests_a",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    2.3,
+    0.3
+   ],
+   "action": "被招聚的祭司与利未人",
+   "ref": "代上 23:2",
+   "verses": "2",
+   "registered": true,
+   "label": "祭司利未"
+  },
+  {
+   "id": "levite_roll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "记利未人三十岁以外、二十岁以外数目与班次的册",
+   "ref": "代上 23:3",
+   "verses": "3-32",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "立所罗门作王，招聚首领",
+   "focus": [
+    "david_a",
+    "solomon_a",
+    "leaders_a",
+    "priests_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-32",
+   "title": "利未人的数目与班次",
+   "focus": [
+    "levite_roll"
+   ]
+  }
+ ]
+}

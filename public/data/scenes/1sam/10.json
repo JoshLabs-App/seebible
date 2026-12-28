@@ -1,0 +1,236 @@
+{
+ "book": "1sam",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "撒母耳在城角拿瓶膏油倒在扫罗头上膏他作君王，预言路上三兆头并嘱他先下吉甲等候七日。扫罗离别后神赐他新心，兆头尽应验；他在神的山遇见一班从邱坛下来的先知，受神灵感动一同受感说话，国事却未告叔叔。后撒母耳招聚百姓到米斯巴掣签，从器具中领出高过众民一头的扫罗，众民欢呼愿王万岁。",
+ "place": {
+  "id": "ex_ramah",
+  "zh": "拉玛城角 · 神的山 · 米斯巴",
+  "ref": "撒上 10:1"
+ },
+ "time": {
+  "zh": "清晨城角受膏至米斯巴掣签",
+  "ref": "撒上 10:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "samuel_anoint",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    -0.2
+   ],
+   "action": "倒膏油在扫罗头上与他亲嘴，预言路上三兆头并嘱往吉甲等候",
+   "ref": "撒上 10:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "撒母耳"
+  },
+  {
+   "id": "saul_anoint",
+   "asset": "person.saul_youth_anointed",
+   "anchor": "center",
+   "at": [
+    -2,
+    0
+   ],
+   "action": "站立城角领受膏油与神的话",
+   "ref": "撒上 10:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "anointing_oil",
+   "asset": "prop.anointing_oil_horn",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    -0.5
+   ],
+   "action": "撒母耳用来膏立扫罗作君的膏油",
+   "ref": "撒上 10:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "saul_hill",
+   "asset": "person.saul_youth_anointed",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.1
+   ],
+   "action": "到了神的山遇先知，受神灵感动一同受感说话，后向叔叔隐瞒国事",
+   "ref": "撒上 10:10",
+   "verses": "9-16",
+   "registered": true,
+   "label": "扫罗",
+   "enterFrom": "saul_anoint"
+  },
+  {
+   "id": "prophets",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.3
+   ],
+   "action": "鼓瑟击鼓吹笛弹琴从邱坛下来受感说话的一班先知",
+   "ref": "撒上 10:10",
+   "verses": "10-12",
+   "registered": true,
+   "label": "一班先知"
+  },
+  {
+   "id": "hill_high_place",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -1.3
+   ],
+   "action": "神的山上的邱坛",
+   "ref": "撒上 10:13",
+   "verses": "10-13",
+   "registered": true
+  },
+  {
+   "id": "saul_uncle",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.7
+   ],
+   "action": "向扫罗追问去处和撒母耳所说的话",
+   "ref": "撒上 10:14",
+   "verses": "14-16",
+   "registered": true,
+   "label": "扫罗叔叔"
+  },
+  {
+   "id": "samuel_mizpah",
+   "asset": "person.samuel.elder",
+   "anchor": "center",
+   "at": [
+    2,
+    -0.4
+   ],
+   "action": "在米斯巴招聚百姓按支派宗族掣签，宣读并写下国法",
+   "ref": "撒上 10:17",
+   "verses": "17-25",
+   "registered": true,
+   "label": "撒母耳",
+   "enterFrom": "samuel_anoint"
+  },
+  {
+   "id": "baggage",
+   "asset": "prop.prop_grain_sack_hd",
+   "anchor": "center",
+   "at": [
+    3.2,
+    -0.7
+   ],
+   "action": "扫罗掣签中选时所藏身的器具堆",
+   "ref": "撒上 10:22",
+   "verses": "22-23",
+   "registered": true
+  },
+  {
+   "id": "saul_mizpah",
+   "asset": "person.saul_youth_anointed",
+   "anchor": "center",
+   "at": [
+    3,
+    -0.4
+   ],
+   "action": "从器具中被领出，身体高过众民一头，后往基比亚回家去",
+   "ref": "撒上 10:23",
+   "verses": "21-27",
+   "registered": true,
+   "label": "扫罗",
+   "enterFrom": "saul_hill",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      2.4,
+      -0.1
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      3.6,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_tribes",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.6
+   ],
+   "action": "聚集米斯巴按支派掣签、欢呼愿王万岁的以色列众民",
+   "ref": "撒上 10:24",
+   "verses": "17-25",
+   "registered": true,
+   "label": "以色列众"
+  },
+  {
+   "id": "scroll_law",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    2.1,
+    -0.8
+   ],
+   "action": "撒母耳将国法记在上面并放在耶和华面前的书卷",
+   "ref": "撒上 10:25",
+   "verses": "25",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "城角受膏 · 预言三兆头",
+   "focus": [
+    "samuel_anoint",
+    "saul_anoint",
+    "anointing_oil"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-16",
+   "title": "神的山 · 与先知受感说话",
+   "focus": [
+    "saul_hill",
+    "prophets",
+    "hill_high_place",
+    "saul_uncle"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-27",
+   "title": "米斯巴掣签 · 众民呼王万岁",
+   "focus": [
+    "samuel_mizpah",
+    "baggage",
+    "saul_mizpah",
+    "israel_tribes",
+    "scroll_law"
+   ]
+  }
+ ]
+}

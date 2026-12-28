@@ -1,0 +1,46 @@
+{
+  "book": "job",
+  "chapter": 39,
+  "status": "reviewed",
+  "description": "耶和华从旋风中续问约伯，历数山岩野山羊生产、野驴奔野、野牛不肯服轭、鸵鸟振翅、战马闻角声长嘶踊跃，以及鹰雕上腾高处筑巢等造物之妙。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 39:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "静听耶和华从旋风中发问",
+      "ref": "伯 38:1",
+      "verses": "1-30",
+      "registered": true,
+      "label": "约伯"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-30",
+      "title": "耶和华续问野兽骏马与鹰雕",
+      "focus": [
+        "job"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

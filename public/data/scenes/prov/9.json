@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 9,
+  "status": "reviewed",
+  "description": "对比设摆筵席的两位妇人：智慧建造房屋凿成七根柱子，宰牲调酒邀愚蒙人吃饼饮酒、走光明道，并宣告敬畏耶和华是智慧的开端；愚昧妇人坐家门口诱人偷水暗饼，客却在阴间深处。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 9:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 9:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "智慧愚昧设筵：敬畏主开端",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

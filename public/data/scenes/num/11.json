@@ -1,0 +1,222 @@
+{
+ "book": "num",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "百姓发怨言遭耶和华的火烧营边，摩西祈求火熄，名他备拉。闲杂人起贪欲厌吗哪哭号求肉，摩西招聚七十长老站在会幕四围，神在云中降临分赐圣灵；伊利达、米达在营里说预言，约书亚请禁，摩西大度回应。神刮大风送来大批鹌鹑散在营边。",
+ "place": {
+  "id": "ex_paran",
+  "zh": "他备拉与基博罗哈他瓦",
+  "ref": "民 11:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 11:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "16-30",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.4
+   ],
+   "action": "七十长老围绕站立的会幕",
+   "ref": "民 11:16",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-25",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.6
+   ],
+   "action": "耶和华在云中降临分赐灵与七十长老",
+   "ref": "民 11:25",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    -0.9
+   ],
+   "action": "百姓各在帐棚门口哭号的营地",
+   "ref": "民 11:10",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-3",
+   "id": "fire_edge",
+   "asset": "prop.pillar_of_fire",
+   "at": [
+    -4,
+    -0.1
+   ],
+   "action": "耶和华的火烧到营的边界",
+   "ref": "民 11:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-15",
+   "id": "manna",
+   "asset": "prop.manna_gold_jar",
+   "at": [
+    -2,
+    0.7
+   ],
+   "action": "营中夜间随露水降下的吗哪",
+   "ref": "民 11:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "31-35",
+   "id": "quail",
+   "asset": "fauna.quail",
+   "at": [
+    2.8,
+    1.3
+   ],
+   "count": 4,
+   "spread": 0.65,
+   "action": "风由海面刮来飞散营边的鹌鹑",
+   "ref": "民 11:31",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "祈求止火、招聚七十长老并回应约书亚",
+   "ref": "民 11:2",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      -0.4,
+      -0.5
+     ]
+    },
+    {
+     "from": 30,
+     "at": [
+      -1.2,
+      0.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "16-30",
+   "id": "elders_70",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.6,
+    0.6
+   ],
+   "action": "七十位长老围绕会幕受感说话",
+   "ref": "民 11:24",
+   "label": "七十长老",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "26-29",
+   "id": "eldad",
+   "asset": "person.levite_ephraim.prime",
+   "at": [
+    -3,
+    1.2
+   ],
+   "action": "在营里受灵说话的伊利达（缺专属像，暂用时代像）",
+   "ref": "民 11:26",
+   "label": "伊利达",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "26-29",
+   "id": "medad",
+   "asset": "person.jonathan_levite.prime",
+   "at": [
+    -2.2,
+    1.4
+   ],
+   "action": "在营里受灵说话的米达（缺专属像，暂用时代像）",
+   "ref": "民 11:26",
+   "label": "米达",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "28-29",
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "at": [
+    0.8,
+    -0.4
+   ],
+   "action": "摩西帮手约书亚请摩西禁止二人",
+   "ref": "民 11:28",
+   "label": "约书亚",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "他备拉火烧与厌吗哪求肉",
+   "focus": [
+    "camp_tent",
+    "fire_edge",
+    "manna",
+    "moses"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-30",
+   "title": "七十长老受感与伊利达米达",
+   "focus": [
+    "tabernacle",
+    "pillar_cloud",
+    "moses",
+    "elders_70",
+    "eldad",
+    "medad",
+    "joshua"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "31-35",
+   "title": "大风刮来鹌鹑与迁往哈洗录",
+   "focus": [
+    "camp_tent",
+    "quail",
+    "moses"
+   ]
+  }
+ ]
+}

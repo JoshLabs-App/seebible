@@ -1,0 +1,120 @@
+{
+ "book": "matt",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "施洗约翰在犹太旷野传悔改之道说天国近了，耶路撒冷、犹太全地并约旦河一带的人都出去认罪在约旦河受洗；约翰严责前来的法利赛人和撒都该人结出悔改的果子，并见证那后来者要用圣灵与火施洗。耶稣从加利利来到约旦河受约翰的洗，从水里上来时天忽然为他开了，神的灵仿佛鸽子降下落在他身上，天上有声音称他是所喜悦的爱子。",
+ "place": {
+  "id": "gp_bethany_jordan",
+  "zh": "犹太旷野 · 约旦河",
+  "ref": "太 3:6"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "river_bank",
+   "asset": "building.jordan_river_bank",
+   "anchor": "back-left",
+   "at": [
+    -1.8,
+    -1.6
+   ],
+   "action": "约旦河岸施洗之处",
+   "ref": "太 3:6",
+   "verses": "1-17",
+   "registered": true
+  },
+  {
+   "id": "john_baptist",
+   "asset": "person.john_baptist.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    -0.3
+   ],
+   "action": "身穿骆驼毛衣服在旷野传悔改之道，并在约旦河为众人及耶稣施洗",
+   "ref": "太 3:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "left",
+   "at": [
+    -2.1,
+    0.3
+   ],
+   "action": "从耶路撒冷和犹太全地并约旦河一带出来认罪受洗的众人",
+   "ref": "太 3:5",
+   "verses": "5-12",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "pharisees_sadducees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    1.6,
+    0.3
+   ],
+   "count": 1,
+   "action": "前来受洗而被约翰责备结出悔改果子的法利赛人和撒都该人",
+   "ref": "太 3:7",
+   "verses": "7-12",
+   "registered": true,
+   "label": "法撒两派"
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.3,
+    -0.3
+   ],
+   "action": "从加利利来到约旦河受约翰的洗，随后从水里上来",
+   "ref": "太 3:13",
+   "verses": "13-17",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      0.9,
+      -0.5
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "施洗约翰旷野传道 · 众人受洗",
+   "focus": [
+    "river_bank",
+    "john_baptist",
+    "crowd",
+    "pharisees_sadducees"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-17",
+   "title": "耶稣约旦河受洗 · 天声印证",
+   "focus": [
+    "river_bank",
+    "john_baptist",
+    "jesus"
+   ]
+  }
+ ]
+}

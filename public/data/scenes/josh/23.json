@@ -1,0 +1,71 @@
+{
+ "book": "josh",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "耶和华使以色列人安静多年，约书亚年纪老迈，召来以色列众人的长老、族长、审判官并官长，见证神从前为他们争战、所应许赐福的话没有一句落空，切戒不可与余留的外邦人搀杂结亲、提别神之名或叩拜事奉，唯要专靠并爱耶和华他们的神，免得违约遭灾速速灭亡。",
+ "place": {
+  "id": "josh_unspecified",
+  "zh": "以色列地（未指明城邑）",
+  "ref": "书 23:2"
+ },
+ "time": {
+  "zh": "安静多日（时辰未明示）",
+  "ref": "书 23:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.4
+   ],
+   "action": "年纪老迈召来长老、族长、审判官并官长，嘱咐谨守摩西律法专靠神",
+   "ref": "书 23:1",
+   "verses": "1-16",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "elders_officers",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.2
+   ],
+   "action": "以色列众人的长老、族长、审判官并官长齐集聆听遗命",
+   "ref": "书 23:2",
+   "verses": "2-16",
+   "registered": true,
+   "label": "长老官长"
+  },
+  {
+   "id": "law_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.4
+   ],
+   "action": "约书亚嘱咐众民大大壮胆、谨守遵行的摩西律法书",
+   "ref": "书 23:6",
+   "verses": "6-16",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "约书亚年迈召众长老嘱守圣约",
+   "focus": [
+    "joshua",
+    "elders_officers",
+    "law_scroll"
+   ]
+  }
+ ]
+}

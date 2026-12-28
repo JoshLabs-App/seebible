@@ -1,0 +1,190 @@
+{
+ "book": "matt",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "当那一天，耶稣从房子里出来坐在海边，因聚集人多便上船坐下，对岸上众人用撒种、稗子、芥菜种、面酵等比喻讲论天国道理，并向门徒说明用比喻的缘由。随后离开众人进房子，为门徒讲解田间稗子的比喻，又讲藏地宝贝、重价珠子和撒网聚鱼的比喻。说完了这些比喻，耶稣来到自己家乡拿撒勒在会堂教训人，乡人虽希奇他的智慧和异能却厌弃他，耶稣因他们不信就在那里不多行异能。",
+ "place": {
+  "id": "gp_magdala",
+  "zh": "加利利海西岸与拿撒勒会堂",
+  "ref": "太 13:1,54"
+ },
+ "time": {
+  "zh": "当那一天",
+  "ref": "太 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "left",
+   "at": [
+    -2.2,
+    -1.6
+   ],
+   "action": "耶稣出来的海边房子，36节又进这房子向门徒讲解比喻",
+   "ref": "太 13:1",
+   "verses": "1-52",
+   "registered": true
+  },
+  {
+   "id": "boat",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    1.8
+   ],
+   "scale": 1.7,
+   "action": "紧贴岸边的小船，耶稣上船坐下向岸上众人讲天国比喻",
+   "ref": "太 13:2",
+   "verses": "2-35",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.5
+   ],
+   "action": "出房子在海边上船设喻教训众人，进屋向门徒讲解，后往家乡会堂教训",
+   "ref": "太 13:1",
+   "verses": "1-58",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 36,
+     "at": [
+      -1.8,
+      -1.0
+     ]
+    },
+    {
+     "from": 54,
+     "at": [
+      2.2,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    -0.3
+   ],
+   "count": 1,
+   "action": "进前来问为何用比喻，36节进屋求讲稗子比喻并答称都明白了",
+   "ref": "太 13:10",
+   "verses": "10-52",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 36,
+     "at": [
+      -1.1,
+      -1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "count": 1,
+   "action": "许多人聚集站在岸上听耶稣用比喻讲道",
+   "ref": "太 13:2",
+   "verses": "2-35",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "synagogue",
+   "asset": "building.synagogue",
+   "anchor": "back-left",
+   "at": [
+    2.4,
+    -2.0
+   ],
+   "action": "耶稣家乡拿撒勒的会堂",
+   "ref": "太 13:54",
+   "verses": "53-58",
+   "registered": true
+  },
+  {
+   "id": "townsfolk_a",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.5,
+    -0.4
+   ],
+   "action": "在会堂听教训而希奇又厌弃耶稣的拿撒勒乡人",
+   "ref": "太 13:54",
+   "verses": "54-58",
+   "registered": true,
+   "label": "乡人甲"
+  },
+  {
+   "id": "townsfolk_b",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    2.8,
+    -0.3
+   ],
+   "action": "议论耶稣家室门第而因他跌倒的拿撒勒乡人",
+   "ref": "太 13:55",
+   "verses": "54-58",
+   "registered": true,
+   "label": "乡人乙"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-35",
+   "title": "海边船上讲天国比喻",
+   "focus": [
+    "house",
+    "boat",
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "36-52",
+   "title": "屋里解稗子喻并讲藏宝珠网",
+   "focus": [
+    "house",
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "53-58",
+   "title": "家乡拿撒勒会堂被人厌弃",
+   "focus": [
+    "synagogue",
+    "jesus",
+    "townsfolk_a",
+    "townsfolk_b"
+   ]
+  }
+ ]
+}

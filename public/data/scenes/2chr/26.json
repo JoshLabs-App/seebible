@@ -1,0 +1,315 @@
+{
+ "book": "2chr",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "犹大众民立亚玛谢的儿子乌西雅作王，那时他十六岁。他行耶和华眼中看为正的事，撒迦利亚在世的时候定意寻求神，神就使他亨通；他攻击非利士人，亚扪人给他进贡，名声传到埃及。他在耶路撒冷建筑城楼，在旷野建望楼、挖井，又有农夫和修理葡萄园的人；他整备军队，预备盾牌、枪、盔、甲、弓和甩石的机弦。他既强盛就心高气傲，进殿要在香坛上烧香，祭司亚撒利雅率领八十个祭司阻挡，乌西雅发怒，额上忽然发出大麻疯，被催出殿；他住在别的宫里，与耶和华的殿隔绝，儿子约坦管理家事，治理国民。他死后葬在王陵的田间他列祖的坟地里。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 26:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 26:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "uzziah",
+   "asset": "person.azariah_uzziah",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "十六岁作王、一心寻求神的乌西雅",
+   "ref": "代下 26:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "乌西雅"
+  },
+  {
+   "id": "zechariah",
+   "asset": "person.zechariah_priest.elder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "在世时指教乌西雅寻求神的撒迦利亚",
+   "ref": "代下 26:5",
+   "verses": "5",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "ammonites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "给乌西雅进贡的亚扪人",
+   "ref": "代下 26:8",
+   "verses": "8",
+   "registered": true,
+   "label": "亚扪人",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "towers",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "乌西雅在角门、谷门和城墙转弯处所建的城楼",
+   "ref": "代下 26:9",
+   "verses": "9",
+   "registered": true
+  },
+  {
+   "id": "wells",
+   "asset": "prop.well_stone",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "乌西雅在旷野挖的井",
+   "ref": "代下 26:10",
+   "verses": "10",
+   "registered": true
+  },
+  {
+   "id": "vineyard",
+   "asset": "flora.vineyard",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "农夫和修理葡萄园的人所在的葡萄园",
+   "ref": "代下 26:10",
+   "verses": "10",
+   "registered": true
+  },
+  {
+   "id": "farmers",
+   "asset": "person.ziba.servant",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "在山地和佳美之地的农夫和修理葡萄园的人",
+   "ref": "代下 26:10",
+   "verses": "10",
+   "registered": true,
+   "label": "农夫",
+   "count": 3,
+   "spread": 0.8
+  },
+  {
+   "id": "army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "乌西雅分队出战的军兵",
+   "ref": "代下 26:11",
+   "verses": "11-13",
+   "registered": true,
+   "label": "军兵",
+   "count": 20,
+   "spread": 1.0
+  },
+  {
+   "id": "shields",
+   "asset": "prop.round_shield",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "乌西雅为全军预备的盾牌",
+   "ref": "代下 26:14",
+   "verses": "14",
+   "registered": true
+  },
+  {
+   "id": "bows",
+   "asset": "prop.bow_arrows",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "乌西雅为全军预备的弓",
+   "ref": "代下 26:14",
+   "verses": "14",
+   "registered": true
+  },
+  {
+   "id": "spears",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.85
+   ],
+   "action": "乌西雅为全军预备的枪",
+   "ref": "代下 26:14",
+   "verses": "14",
+   "registered": true
+  },
+  {
+   "id": "uzziah_b",
+   "asset": "person.azariah_uzziah",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "进殿烧香、额上发出大麻疯的乌西雅",
+   "ref": "代下 26:16",
+   "verses": "16-23",
+   "registered": true,
+   "label": "乌西雅"
+  },
+  {
+   "id": "incense_altar",
+   "asset": "prop.golden_incense_altar",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "乌西雅要在其上烧香的香坛",
+   "ref": "代下 26:16",
+   "verses": "16-19",
+   "registered": true
+  },
+  {
+   "id": "censer",
+   "asset": "prop.golden_censer",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "乌西雅手拿的香炉",
+   "ref": "代下 26:19",
+   "verses": "19",
+   "registered": true
+  },
+  {
+   "id": "azariah",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "率领八十个祭司阻挡乌西雅的祭司亚撒利雅",
+   "ref": "代下 26:17",
+   "verses": "17-20",
+   "registered": true,
+   "label": "亚撒利雅"
+  },
+  {
+   "id": "priests",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "跟随亚撒利雅进殿的勇敢的祭司",
+   "ref": "代下 26:17",
+   "verses": "17-20",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "other_palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "乌西雅住的别的宫",
+   "ref": "代下 26:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "jotham",
+   "asset": "person.jotham.prime",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "管理家事、治理国民的约坦",
+   "ref": "代下 26:21",
+   "verses": "21",
+   "registered": true,
+   "label": "约坦"
+  },
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "乌西雅被葬的王陵田间的坟地",
+   "ref": "代下 26:23",
+   "verses": "23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "乌西雅作王，国势强盛",
+   "focus": [
+    "uzziah",
+    "zechariah",
+    "ammonites",
+    "towers",
+    "wells",
+    "vineyard",
+    "farmers",
+    "army",
+    "shields",
+    "bows",
+    "spears"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-23",
+   "title": "乌西雅进殿烧香，长大麻疯",
+   "focus": [
+    "uzziah_b",
+    "incense_altar",
+    "censer",
+    "azariah",
+    "priests",
+    "other_palace",
+    "jotham",
+    "tomb"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+  "book": "gen",
+  "chapter": 41,
+  "status": "reviewed",
+  "description": "埃及，法老的宫。法老连作两个梦，早晨心里不安，召术士和博士，无人能解。酒政对法老想起狱中的希伯来少年人约瑟；约瑟被带出监，剃头刮脸换衣裳进到法老面前，说梦是神的指示：七个丰年之后必有七个荒年。法老派约瑟治理埃及全地，摘下戒指戴在他手上，给他穿细麻衣、戴金链、坐副车，赐名撒发那忒巴内亚，又将安城祭司波提非拉的女儿亚西纳给他为妻。丰年约瑟积蓄五谷如同海边的沙，荒年各地的人都往埃及去，到约瑟那里籴粮。梦中的母牛、穗子与河边情景只是梦，不摆成实物。",
+  "place": {
+    "id": "gen_memphis_on",
+    "zh": "埃及 · 法老的宫",
+    "ref": "创 41:8"
+  },
+  "time": {
+    "zh": "早晨法老醒来心里不安",
+    "ref": "创 41:8",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-46",
+      "id": "pharaoh",
+      "asset": "person.pharaoh_joseph",
+      "at": [
+        -1.3,
+        -0.4
+      ],
+      "action": "作梦，早晨心里不安，召人解梦，听约瑟解梦后派他治理埃及全地",
+      "ref": "创 41:1",
+      "label": "法老",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8",
+      "id": "magicians",
+      "asset": "person.egyptian.placeholder",
+      "at": [
+        -2.7,
+        0.6
+      ],
+      "action": "埃及的术士和博士，没有人能给法老圆解",
+      "ref": "创 41:8",
+      "count": 2,
+      "spread": 0.7,
+      "label": "术士博士",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "9-13",
+      "id": "cupbearer",
+      "asset": "person.cupbearer.egyptian",
+      "at": [
+        -2.3,
+        0.8
+      ],
+      "action": "对法老提起同监的希伯来少年人约瑟",
+      "ref": "创 41:9",
+      "label": "酒政",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-57",
+      "id": "joseph",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "被带出监，剃头刮脸换衣裳，进到法老面前解梦；受命治理埃及，丰年积粮、荒年粜粮",
+      "ref": "创 41:14",
+      "label": "约瑟",
+      "walk": [
+        {
+          "from": 43,
+          "at": [
+            1.7,
+            -0.5
+          ]
+        },
+        {
+          "from": 45,
+          "at": [
+            0.6,
+            0.4
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "42-43",
+      "id": "ring_chain",
+      "asset": "prop.pharaoh_ring_chain",
+      "at": [
+        0.9,
+        -0.9
+      ],
+      "action": "法老摘下手上打印的戒指戴在约瑟手上，又把金链戴在他颈项上",
+      "ref": "创 41:42",
+      "scale": 0.9,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "43-44",
+      "id": "chariot",
+      "asset": "prop.egypt_chariot",
+      "at": [
+        2.5,
+        -0.9
+      ],
+      "action": "法老叫约瑟坐自己的副车",
+      "ref": "创 41:43",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "45-52",
+      "id": "asenath",
+      "asset": "person.asenath",
+      "at": [
+        -0.3,
+        0.9
+      ],
+      "action": "安城祭司波提非拉的女儿，法老赐给约瑟为妻",
+      "ref": "创 41:45",
+      "label": "亚西纳",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "48-57",
+      "id": "granary",
+      "asset": "building.granary_egyptian",
+      "at": [
+        -2.7,
+        -1.2
+      ],
+      "action": "丰年积蓄五谷收存在各城里，荒年开仓粜粮",
+      "ref": "创 41:48",
+      "scale": 1.1,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "55-57",
+      "id": "buyers",
+      "asset": "person.nations.placeholder",
+      "at": [
+        2.7,
+        0.9
+      ],
+      "action": "各地的人往埃及去，到约瑟那里籴粮",
+      "ref": "创 41:57",
+      "label": "各地人",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "法老的两个梦",
+      "focus": [
+        "pharaoh",
+        "magicians"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-36",
+      "title": "酒政荐约瑟，约瑟解梦",
+      "focus": [
+        "cupbearer",
+        "joseph",
+        "pharaoh"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "37-45",
+      "title": "约瑟治理埃及全地",
+      "focus": [
+        "pharaoh",
+        "joseph",
+        "ring_chain",
+        "chariot",
+        "asenath"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "46-57",
+      "title": "丰年积粮，荒年开仓",
+      "focus": [
+        "joseph",
+        "asenath",
+        "granary",
+        "buyers"
+      ]
+    }
+  ]
+}

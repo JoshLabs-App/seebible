@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "耶哥尼雅与首领工匠铁匠被掳巴比伦后，神在殿前指给耶利米看两筐无花果：极好者喻被掳巴比伦的犹大人必蒙眷顾归回，极坏者喻西底家与留居埃及余民必遭刀剑饥荒灭绝。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿前",
+  "ref": "耶 24:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 24:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 24:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 24:1",
+   "verses": "1-10",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "殿前两筐好坏无花果之异象",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

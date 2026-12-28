@@ -1,0 +1,73 @@
+{
+ "book": "obad",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "俄巴底亚得耶和华的默示论以东：斥责以东居高自傲、趁兄弟雅各遭难旁观抢掠并剪除逃脱者，宣告耶和华降罚的日子必临万国，锡安山必有逃脱者且国度归耶和华。（全章为非叙事神谕，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷（示意）",
+  "ref": "俄 1:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "俄 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "obadiah",
+   "asset": "person.obadiah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知俄巴底亚宣讲论以东与锡安复兴的默示",
+   "ref": "俄 1:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "俄巴底亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录耶和华论以东默示的书卷",
+   "ref": "俄 1:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "论以东狂傲居高必被拉下",
+   "focus": [
+    "obadiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-16",
+   "title": "斥以东趁雅各遭难旁观抢掠",
+   "focus": [
+    "obadiah"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-21",
+   "title": "锡安必有逃脱者国度归主",
+   "focus": [
+    "obadiah",
+    "scroll"
+   ]
+  }
+ ]
+}

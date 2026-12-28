@@ -1,0 +1,8153 @@
+{
+  "version": 1,
+  "generatedBy": "scripts/build-journey-transitions.mjs",
+  "stats": {
+    "total": 192,
+    "tierS": 52,
+    "tierA": 116,
+    "tierB": 24,
+    "books": 31
+  },
+  "entries": [
+    {
+      "id": "gen_11_02",
+      "bookId": "gen",
+      "chapter": 11,
+      "beatIndex": 2,
+      "fromVerse": 27,
+      "toVerse": 32,
+      "fromPlaceId": "gen_ur",
+      "toPlaceId": "gen_haran",
+      "tier": "S",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          46.1,
+          30.96
+        ],
+        [
+          45.72,
+          31.26
+        ],
+        [
+          45.28,
+          31.64
+        ],
+        [
+          44.92,
+          32.02
+        ],
+        [
+          44.62,
+          32.34
+        ],
+        [
+          44.42,
+          32.54
+        ],
+        [
+          44.14,
+          32.98
+        ],
+        [
+          43.62,
+          33.36
+        ],
+        [
+          42.84,
+          33.66
+        ],
+        [
+          42.26,
+          34.12
+        ],
+        [
+          41.68,
+          34.44
+        ],
+        [
+          40.92,
+          34.56
+        ],
+        [
+          40.46,
+          35.02
+        ],
+        [
+          39.96,
+          35.42
+        ],
+        [
+          39.18,
+          35.88
+        ],
+        [
+          39.04,
+          36.36
+        ],
+        [
+          39.03,
+          36.86
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "desert_heat",
+      "pace": "slow",
+      "scriptureRef": "创 11:27-32",
+      "notes": "创11:27-32 他拉携亚伯兰沿幼发拉底河古道西北迁徙至哈兰"
+    },
+    {
+      "id": "gen_12_00",
+      "bookId": "gen",
+      "chapter": 12,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 5,
+      "fromPlaceId": "gen_haran",
+      "toPlaceId": "ex_shechem_ebal",
+      "tier": "S",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          39.03,
+          36.86
+        ],
+        [
+          38.88,
+          36.26
+        ],
+        [
+          38.48,
+          35.54
+        ],
+        [
+          37.88,
+          34.78
+        ],
+        [
+          37.14,
+          34.04
+        ],
+        [
+          36.52,
+          33.32
+        ],
+        [
+          36.06,
+          32.76
+        ],
+        [
+          35.78,
+          32.36
+        ],
+        [
+          35.56,
+          32.12
+        ],
+        [
+          35.42,
+          32.2
+        ],
+        [
+          35.28,
+          32.22
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 12:1-5",
+      "notes": "创12:1-5 亚伯兰带家眷财物离开哈兰，经哈马、大马士革南下进入迦南示剑"
+    },
+    {
+      "id": "gen_12_01",
+      "bookId": "gen",
+      "chapter": 12,
+      "beatIndex": 1,
+      "fromVerse": 6,
+      "toVerse": 7,
+      "fromPlaceId": "ex_shechem_ebal",
+      "toPlaceId": "gen_bethel",
+      "tier": "S",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          35.28,
+          32.22
+        ],
+        [
+          35.26,
+          32.06
+        ],
+        [
+          35.22,
+          31.93
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 12:6-7",
+      "notes": "创12:6-9 经示剑摩利橡树往伯特利与艾中间的山筑坛"
+    },
+    {
+      "id": "gen_22_00",
+      "bookId": "gen",
+      "chapter": 22,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 8,
+      "fromPlaceId": "gen_beersheba",
+      "toPlaceId": "gen_moriah",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.96,
+          31.36
+        ],
+        [
+          35.09,
+          31.52
+        ],
+        [
+          35.18,
+          31.66
+        ],
+        [
+          35.23,
+          31.78
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "slow",
+      "scriptureRef": "创 22:1-8",
+      "notes": "创22:1-8 亚伯拉罕与以撒备驴劈柴走三日路往摩利亚山"
+    },
+    {
+      "id": "gen_22_02",
+      "bookId": "gen",
+      "chapter": 22,
+      "beatIndex": 2,
+      "fromVerse": 15,
+      "toVerse": 19,
+      "fromPlaceId": "gen_moriah",
+      "toPlaceId": "gen_beersheba",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.2075,
+          31.704
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          34.84,
+          31.245
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 22:15-19",
+      "notes": "创22:15-19 献燔祭后父子一同回到别是巴"
+    },
+    {
+      "id": "gen_28_02",
+      "bookId": "gen",
+      "chapter": 28,
+      "beatIndex": 2,
+      "fromVerse": 10,
+      "toVerse": 10,
+      "fromPlaceId": "gen_beersheba",
+      "toPlaceId": "gen_bethel",
+      "tier": "A",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          34.84,
+          31.245
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          35.2075,
+          31.704
+        ],
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.22,
+          31.93
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 28:10",
+      "notes": "雅各离开别是巴（匹配历史主干古道切片）"
+    },
+    {
+      "id": "gen_31_01",
+      "bookId": "gen",
+      "chapter": 31,
+      "beatIndex": 1,
+      "fromVerse": 17,
+      "toVerse": 21,
+      "fromPlaceId": "gen_haran",
+      "toPlaceId": "penuel_jabbok",
+      "tier": "S",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          39.03,
+          36.86
+        ],
+        [
+          38.88,
+          36.26
+        ],
+        [
+          38.48,
+          35.54
+        ],
+        [
+          37.88,
+          34.78
+        ],
+        [
+          37.14,
+          34.04
+        ],
+        [
+          36.52,
+          33.32
+        ],
+        [
+          36.06,
+          32.76
+        ],
+        [
+          35.78,
+          32.36
+        ],
+        [
+          35.51,
+          32.15
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "创 31:17-21",
+      "notes": "创31:17-21 雅各携妻儿牛羊过伯拉大河面向基列山逃离拉班"
+    },
+    {
+      "id": "gen_31_02",
+      "bookId": "gen",
+      "chapter": 31,
+      "beatIndex": 2,
+      "fromVerse": 22,
+      "toVerse": 24,
+      "fromPlaceId": "gen_haran",
+      "toPlaceId": "penuel_jabbok",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          39.03,
+          36.86
+        ],
+        [
+          38.88,
+          36.26
+        ],
+        [
+          38.48,
+          35.54
+        ],
+        [
+          37.88,
+          34.78
+        ],
+        [
+          37.14,
+          34.04
+        ],
+        [
+          36.52,
+          33.32
+        ],
+        [
+          36.06,
+          32.76
+        ],
+        [
+          35.78,
+          32.36
+        ],
+        [
+          35.51,
+          32.15
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "创 31:22-24",
+      "notes": "拉班带人追赶（匹配历史主干古道切片）"
+    },
+    {
+      "id": "gen_35_00",
+      "bookId": "gen",
+      "chapter": 35,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 5,
+      "fromPlaceId": "ex_shechem_ebal",
+      "toPlaceId": "gen_bethel",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.28,
+          32.22
+        ],
+        [
+          35.26,
+          32.06
+        ],
+        [
+          35.22,
+          31.93
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 35:1-5",
+      "notes": "除掉外邦神（匹配历史主干古道切片）"
+    },
+    {
+      "id": "gen_37_01",
+      "bookId": "gen",
+      "chapter": 37,
+      "beatIndex": 1,
+      "fromVerse": 12,
+      "toVerse": 14,
+      "fromPlaceId": "gen_hebron",
+      "toPlaceId": "gen_dothan",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.1,
+          31.53
+        ],
+        [
+          35.2075,
+          31.704
+        ],
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.29,
+          32.055
+        ],
+        [
+          35.2818,
+          32.2137
+        ],
+        [
+          35.24,
+          32.413
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 37:12-14",
+      "notes": "创37:12-17 约瑟受父差遣自希伯仑谷经示剑北上多坍寻众兄长"
+    },
+    {
+      "id": "gen_37_02",
+      "bookId": "gen",
+      "chapter": 37,
+      "beatIndex": 2,
+      "fromVerse": 15,
+      "toVerse": 17,
+      "fromPlaceId": "ex_shechem_ebal",
+      "toPlaceId": "gen_dothan",
+      "tier": "A",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          35.28,
+          32.22
+        ],
+        [
+          35.26,
+          32.32
+        ],
+        [
+          35.24,
+          32.41
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 37:15-17",
+      "notes": "示剑田野遇人（匹配历史主干古道切片）"
+    },
+    {
+      "id": "gen_37_03",
+      "bookId": "gen",
+      "chapter": 37,
+      "beatIndex": 3,
+      "fromVerse": 18,
+      "toVerse": 28,
+      "fromPlaceId": "gen_dothan",
+      "toPlaceId": "gen_hebron",
+      "tier": "S",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          35.24,
+          32.413
+        ],
+        [
+          35.2818,
+          32.2137
+        ],
+        [
+          35.29,
+          32.055
+        ],
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.2075,
+          31.704
+        ],
+        [
+          35.1,
+          31.53
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "desert_heat",
+      "pace": "normal",
+      "scriptureRef": "创 37:18-28",
+      "notes": "创37:29-36 以实玛利商队沿基列大道下埃及，众兄持染血彩衣返希伯仑报丧"
+    },
+    {
+      "id": "gen_42_00",
+      "bookId": "gen",
+      "chapter": 42,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 5,
+      "fromPlaceId": "gen_hebron",
+      "toPlaceId": "gen_memphis_on",
+      "tier": "A",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          35.1,
+          31.53
+        ],
+        [
+          34.97,
+          31.38
+        ],
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          33.85,
+          31.03
+        ],
+        [
+          33.3,
+          30.9
+        ],
+        [
+          32.8,
+          30.72
+        ],
+        [
+          32.35,
+          30.68
+        ],
+        [
+          31.82,
+          30.82
+        ],
+        [
+          31.52,
+          30.48
+        ],
+        [
+          31.34,
+          30.18
+        ],
+        [
+          31.22,
+          30.02
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 42:1-5",
+      "notes": "雅各打发儿子籴粮（匹配历史主干古道切片）（通行推定路线：经文未记走哪条路，取别是巴经北西奈内陆大道到歌珊）"
+    },
+    {
+      "id": "gen_42_02",
+      "bookId": "gen",
+      "chapter": 42,
+      "beatIndex": 2,
+      "fromVerse": 26,
+      "toVerse": 28,
+      "fromPlaceId": "gen_memphis_on",
+      "toPlaceId": "gen_hebron",
+      "tier": "A",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          31.22,
+          30.02
+        ],
+        [
+          31.34,
+          30.18
+        ],
+        [
+          31.52,
+          30.48
+        ],
+        [
+          31.82,
+          30.82
+        ],
+        [
+          32.35,
+          30.68
+        ],
+        [
+          32.8,
+          30.72
+        ],
+        [
+          33.3,
+          30.9
+        ],
+        [
+          33.85,
+          31.03
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.97,
+          31.38
+        ],
+        [
+          35.1,
+          31.53
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 42:26-28",
+      "notes": "路上开口袋见银子（匹配历史主干古道切片）（通行推定路线：经文未记走哪条路，取别是巴经北西奈内陆大道到歌珊）"
+    },
+    {
+      "id": "gen_46_01",
+      "bookId": "gen",
+      "chapter": 46,
+      "beatIndex": 1,
+      "fromVerse": 5,
+      "toVerse": 7,
+      "fromPlaceId": "gen_beersheba",
+      "toPlaceId": "gen_goshen",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          33.85,
+          31.03
+        ],
+        [
+          33.3,
+          30.9
+        ],
+        [
+          32.8,
+          30.72
+        ],
+        [
+          32.35,
+          30.68
+        ],
+        [
+          31.82,
+          30.82
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 46:5-7",
+      "notes": "起行下埃及（匹配历史主干古道切片）（创 46:1、5、28 从别是巴起行到歌珊；中间走哪条路经文未记，取北西奈内陆大道，通行推定路线）"
+    },
+    {
+      "id": "gen_50_01",
+      "bookId": "gen",
+      "chapter": 50,
+      "beatIndex": 1,
+      "fromVerse": 4,
+      "toVerse": 6,
+      "fromPlaceId": "gen_memphis_on",
+      "toPlaceId": "gen_hebron",
+      "tier": "S",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          31.22,
+          30.02
+        ],
+        [
+          31.34,
+          30.18
+        ],
+        [
+          31.52,
+          30.48
+        ],
+        [
+          31.82,
+          30.82
+        ],
+        [
+          32.35,
+          30.68
+        ],
+        [
+          32.8,
+          30.72
+        ],
+        [
+          33.3,
+          30.9
+        ],
+        [
+          33.85,
+          31.03
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.97,
+          31.38
+        ],
+        [
+          35.1,
+          31.53
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "slow",
+      "scriptureRef": "创 50:4-6",
+      "notes": "创50:7-14 约瑟携埃及长老车辆马兵大队经亚达禾场送雅各遗体安葬希伯仑麦比拉洞（走向为通行推定路线；亚达禾场位置有不同说法，这里不绕约旦河东）"
+    },
+    {
+      "id": "gen_50_02",
+      "bookId": "gen",
+      "chapter": 50,
+      "beatIndex": 2,
+      "fromVerse": 7,
+      "toVerse": 9,
+      "fromPlaceId": "gen_goshen",
+      "toPlaceId": "gen_hebron",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          31.82,
+          30.82
+        ],
+        [
+          32.35,
+          30.68
+        ],
+        [
+          32.8,
+          30.72
+        ],
+        [
+          33.3,
+          30.9
+        ],
+        [
+          33.85,
+          31.03
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.97,
+          31.38
+        ],
+        [
+          35.1,
+          31.53
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "创 50:7-9",
+      "notes": "大队人上去葬父（匹配历史主干古道切片）（通行推定路线：经文未记走哪条路，取别是巴经北西奈内陆大道到歌珊）"
+    },
+    {
+      "id": "exo_2_01",
+      "bookId": "exo",
+      "chapter": 2,
+      "beatIndex": 1,
+      "fromVerse": 11,
+      "toVerse": 15,
+      "fromPlaceId": "ex_rameses",
+      "toPlaceId": "ex_midian",
+      "tier": "A",
+      "mode": "exodus_pillar",
+      "waypoints": [
+        [
+          31.83,
+          30.8
+        ],
+        [
+          32.3,
+          30.45
+        ],
+        [
+          32.65,
+          30.1
+        ],
+        [
+          33.3,
+          29.95
+        ],
+        [
+          33.75,
+          29.85
+        ],
+        [
+          34.3,
+          29.75
+        ],
+        [
+          34.95,
+          29.62
+        ],
+        [
+          35.15,
+          29.4
+        ],
+        [
+          35.25,
+          29.0
+        ],
+        [
+          35.2,
+          28.7
+        ],
+        [
+          35.02,
+          28.49
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "出 2:11-15",
+      "notes": "摩西逃往米甸（匹配历史主干古道切片）"
+    },
+    {
+      "id": "exo_2_03",
+      "bookId": "exo",
+      "chapter": 2,
+      "beatIndex": 3,
+      "fromVerse": 23,
+      "toVerse": 25,
+      "fromPlaceId": "ex_rameses",
+      "toPlaceId": null,
+      "tier": "B",
+      "mode": "aerial_cut",
+      "zoomProfile": "regional",
+      "pace": "normal",
+      "scriptureRef": "出 2:23-25",
+      "notes": "平行叙事或公文异地切镜，仅做干净视角切镜，不渲染实体移动"
+    },
+    {
+      "id": "exo_4_01",
+      "bookId": "exo",
+      "chapter": 4,
+      "beatIndex": 1,
+      "fromVerse": 18,
+      "toVerse": 20,
+      "fromPlaceId": "ex_midian",
+      "toPlaceId": "ex_rameses",
+      "tier": "A",
+      "mode": "exodus_pillar",
+      "waypoints": [
+        [
+          35.02,
+          28.49
+        ],
+        [
+          35.2,
+          28.7
+        ],
+        [
+          35.25,
+          29.0
+        ],
+        [
+          35.15,
+          29.4
+        ],
+        [
+          34.95,
+          29.62
+        ],
+        [
+          34.3,
+          29.75
+        ],
+        [
+          33.75,
+          29.85
+        ],
+        [
+          33.3,
+          29.95
+        ],
+        [
+          32.65,
+          30.1
+        ],
+        [
+          32.3,
+          30.45
+        ],
+        [
+          31.83,
+          30.8
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "出 4:18-20",
+      "notes": "辞别岳父回埃及（匹配历史主干古道切片）"
+    },
+    {
+      "id": "exo_12_02",
+      "bookId": "exo",
+      "chapter": 12,
+      "beatIndex": 2,
+      "fromVerse": 37,
+      "toVerse": 42,
+      "fromPlaceId": "ex_rameses",
+      "toPlaceId": "ex_succoth",
+      "tier": "S",
+      "mode": "exodus_pillar",
+      "waypoints": [
+        [
+          31.83,
+          30.8
+        ],
+        [
+          31.96,
+          30.68
+        ],
+        [
+          32.1,
+          30.55
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "pillar_cloud",
+      "pace": "urgent",
+      "scriptureRef": "出 12:37-42",
+      "notes": "出12:37-42 逾越节夜以色列大队六十万壮丁自兰塞起行往疏割"
+    },
+    {
+      "id": "exo_16_00",
+      "bookId": "exo",
+      "chapter": 16,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 12,
+      "fromPlaceId": "ex_elim",
+      "toPlaceId": null,
+      "tier": "S",
+      "mode": "exodus_pillar",
+      "waypoints": [
+        [
+          32.96,
+          29.3
+        ],
+        [
+          33.36,
+          28.88
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "pillar_cloud",
+      "pace": "slow",
+      "scriptureRef": "出 16:1-12",
+      "notes": "出16:1-12 修复旷野断点：会众从以琳起行进入以琳和西奈中间汛的旷野"
+    },
+    {
+      "id": "exo_16_01",
+      "bookId": "exo",
+      "chapter": 16,
+      "beatIndex": 1,
+      "fromVerse": 13,
+      "toVerse": 36,
+      "fromPlaceId": null,
+      "toPlaceId": "ex_sinai",
+      "tier": "S",
+      "mode": "exodus_pillar",
+      "waypoints": [
+        [
+          33.36,
+          28.88
+        ],
+        [
+          33.68,
+          28.69
+        ],
+        [
+          33.97,
+          28.54
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "pillar_cloud",
+      "pace": "slow",
+      "scriptureRef": "出 16:13-36",
+      "notes": "出16:13-36 降吗哪鹌鹑并经脱加、亚录向利非订与西奈山推进"
+    },
+    {
+      "id": "num_10_01",
+      "bookId": "num",
+      "chapter": 10,
+      "beatIndex": 1,
+      "fromVerse": 11,
+      "toVerse": 36,
+      "fromPlaceId": "ex_sinai",
+      "toPlaceId": "ex_paran",
+      "tier": "S",
+      "mode": "exodus_pillar",
+      "waypoints": [
+        [
+          33.97,
+          28.54
+        ],
+        [
+          34.2,
+          28.76
+        ],
+        [
+          34.42,
+          28.9
+        ],
+        [
+          34.3,
+          29.35
+        ],
+        [
+          34.15,
+          29.85
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "pillar_cloud",
+      "pace": "normal",
+      "scriptureRef": "民 10:11-36",
+      "notes": "民10:11-36 云彩自法版会幕上升，约柜在前探路离开西奈往巴兰旷野安营"
+    },
+    {
+      "id": "num_13_00",
+      "bookId": "num",
+      "chapter": 13,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 25,
+      "fromPlaceId": "ex_paran",
+      "toPlaceId": "gen_hebron",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          34.15,
+          29.85
+        ],
+        [
+          34.42,
+          30.65
+        ],
+        [
+          34.84,
+          31.24
+        ],
+        [
+          35.1,
+          31.53
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "民 13:1-25",
+      "notes": "民13:1-25 十二探子从巴兰旷野北上寻的旷野，直达希伯仑以实各谷"
+    },
+    {
+      "id": "num_20_02",
+      "bookId": "num",
+      "chapter": 20,
+      "beatIndex": 2,
+      "fromVerse": 22,
+      "toVerse": 29,
+      "fromPlaceId": "ex_kadesh",
+      "toPlaceId": "ex_mount_hor",
+      "tier": "S",
+      "mode": "exodus_pillar",
+      "waypoints": [
+        [
+          34.42,
+          30.65
+        ],
+        [
+          34.95,
+          30.5
+        ],
+        [
+          35.41,
+          30.32
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "pillar_cloud",
+      "pace": "slow",
+      "scriptureRef": "民 20:22-29",
+      "notes": "民20:22-29 全会众自加低斯起行赴以东边界何珥山"
+    },
+    {
+      "id": "josh_2_00",
+      "bookId": "josh",
+      "chapter": 2,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 7,
+      "fromPlaceId": "ex_nebo",
+      "toPlaceId": "ex_jericho",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.73,
+          31.77
+        ],
+        [
+          35.62,
+          31.83
+        ],
+        [
+          35.51,
+          31.87
+        ],
+        [
+          35.44,
+          31.87
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "书 2:1-7",
+      "notes": "探子进耶利哥与喇合藏人（匹配历史主干古道切片）"
+    },
+    {
+      "id": "josh_2_02",
+      "bookId": "josh",
+      "chapter": 2,
+      "beatIndex": 2,
+      "fromVerse": 22,
+      "toVerse": 24,
+      "fromPlaceId": "ex_jericho",
+      "toPlaceId": "ex_nebo",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.44,
+          31.87
+        ],
+        [
+          35.51,
+          31.87
+        ],
+        [
+          35.62,
+          31.83
+        ],
+        [
+          35.73,
+          31.77
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "书 2:22-24",
+      "notes": "探子山地藏三日回营复命（匹配历史主干古道切片）"
+    },
+    {
+      "id": "josh_3_01",
+      "bookId": "josh",
+      "chapter": 3,
+      "beatIndex": 1,
+      "fromVerse": 14,
+      "toVerse": 17,
+      "fromPlaceId": "ex_nebo",
+      "toPlaceId": "ex_gilgal",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.73,
+          31.77
+        ],
+        [
+          35.62,
+          31.83
+        ],
+        [
+          35.51,
+          31.87
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "书 3:14-17",
+      "notes": "约柜入河断流百姓走干地（匹配历史主干古道切片）"
+    },
+    {
+      "id": "josh_10_00",
+      "bookId": "josh",
+      "chapter": 10,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 15,
+      "fromPlaceId": "ex_gilgal",
+      "toPlaceId": "ex_gibeon",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.51,
+          31.87
+        ],
+        [
+          35.44,
+          31.87
+        ],
+        [
+          35.3,
+          31.91
+        ],
+        [
+          35.22,
+          31.89
+        ],
+        [
+          35.18,
+          31.85
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "书 10:1-15",
+      "notes": "五王围基遍约书亚祷日月止（匹配历史主干古道切片）"
+    },
+    {
+      "id": "josh_10_03",
+      "bookId": "josh",
+      "chapter": 10,
+      "beatIndex": 3,
+      "fromVerse": 36,
+      "toVerse": 43,
+      "fromPlaceId": "gen_hebron",
+      "toPlaceId": "ex_gilgal",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.1,
+          31.53
+        ],
+        [
+          34.86,
+          31.56
+        ],
+        [
+          34.96,
+          31.74
+        ],
+        [
+          35.08,
+          31.88
+        ],
+        [
+          35.18,
+          31.85
+        ],
+        [
+          35.22,
+          31.89
+        ],
+        [
+          35.3,
+          31.91
+        ],
+        [
+          35.44,
+          31.87
+        ],
+        [
+          35.51,
+          31.87
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "书 10:36-43",
+      "notes": "攻取希伯仑与底璧回营吉甲（匹配历史主干古道切片）"
+    },
+    {
+      "id": "josh_22_00",
+      "bookId": "josh",
+      "chapter": 22,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 9,
+      "fromPlaceId": "ex_shiloh",
+      "toPlaceId": "ke_mahanaim",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.29,
+          32.05
+        ],
+        [
+          35.67,
+          32.19
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "书 22:1-9",
+      "notes": "约书亚祝福遣河东支派返乡（匹配历史主干古道切片）"
+    },
+    {
+      "id": "josh_22_01",
+      "bookId": "josh",
+      "chapter": 22,
+      "beatIndex": 1,
+      "fromVerse": 10,
+      "toVerse": 20,
+      "fromPlaceId": "ex_shiloh",
+      "toPlaceId": "ke_mahanaim",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.29,
+          32.05
+        ],
+        [
+          35.67,
+          32.19
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "书 22:10-20",
+      "notes": "约旦河边筑高坛会众遣非尼哈（匹配历史主干古道切片）"
+    },
+    {
+      "id": "judg_4_00",
+      "bookId": "judg",
+      "chapter": 4,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 10,
+      "fromPlaceId": "ex_ramah",
+      "toPlaceId": "ex_hazor",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.231,
+          31.853
+        ],
+        [
+          35.18,
+          31.85
+        ],
+        [
+          35.08,
+          31.88
+        ],
+        [
+          34.96,
+          31.74
+        ],
+        [
+          34.86,
+          31.56
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          35.18,
+          31.72
+        ],
+        [
+          35.24,
+          31.94
+        ],
+        [
+          35.28,
+          32.22
+        ],
+        [
+          35.26,
+          32.45
+        ],
+        [
+          35.42,
+          32.68
+        ],
+        [
+          35.5,
+          32.92
+        ],
+        [
+          35.57,
+          33.02
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "士 4:1-10",
+      "notes": "底波拉召巴拉往基低斯聚兵（匹配历史主干古道切片）"
+    },
+    {
+      "id": "judg_16_00",
+      "bookId": "judg",
+      "chapter": 16,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 3,
+      "fromPlaceId": "ex_ashdod",
+      "toPlaceId": "gen_hebron",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          34.66,
+          31.76
+        ],
+        [
+          34.96,
+          32.22
+        ],
+        [
+          35.24,
+          32.41
+        ],
+        [
+          35.51,
+          32.15
+        ],
+        [
+          35.24,
+          31.88
+        ],
+        [
+          35.1,
+          31.53
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "士 16:1-3",
+      "notes": "夜拆迦萨城门扛上希伯仑山顶（匹配历史主干古道切片）"
+    },
+    {
+      "id": "judg_18_01",
+      "bookId": "judg",
+      "chapter": 18,
+      "beatIndex": 1,
+      "fromVerse": 11,
+      "toVerse": 31,
+      "fromPlaceId": "ex_shiloh",
+      "toPlaceId": "ke_dan",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.29,
+          32.05
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.24,
+          32.41
+        ],
+        [
+          35.3,
+          32.6
+        ],
+        [
+          35.4,
+          32.7
+        ],
+        [
+          35.45,
+          32.88
+        ],
+        [
+          35.5,
+          33.0
+        ],
+        [
+          35.652,
+          33.249
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "士 18:11-31",
+      "notes": "六百但人夺像带走祭司攻占拉亿（匹配历史主干古道切片）"
+    },
+    {
+      "id": "judg_21_00",
+      "bookId": "judg",
+      "chapter": 21,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 15,
+      "fromPlaceId": "gen_bethel",
+      "toPlaceId": "ex_shiloh",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.26,
+          32.0
+        ],
+        [
+          35.29,
+          32.05
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "士 21:1-15",
+      "notes": "伯特利痛哭诛基列雅比留四百女（匹配历史主干古道切片）"
+    },
+    {
+      "id": "ruth_1_00",
+      "bookId": "ruth",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 5,
+      "fromPlaceId": "gp_bethlehem",
+      "toPlaceId": "ex_arnon",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.2075,
+          31.7044
+        ],
+        [
+          35.34,
+          31.815
+        ],
+        [
+          35.46,
+          31.86
+        ],
+        [
+          35.62,
+          31.835
+        ],
+        [
+          35.74,
+          31.46
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "得 1:1-5",
+      "notes": "饥荒迁摩押以利米勒与二子离世（匹配历史主干古道切片）"
+    },
+    {
+      "id": "ruth_1_02",
+      "bookId": "ruth",
+      "chapter": 1,
+      "beatIndex": 2,
+      "fromVerse": 19,
+      "toVerse": 22,
+      "fromPlaceId": "ex_arnon",
+      "toPlaceId": "gp_bethlehem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.74,
+          31.46
+        ],
+        [
+          35.62,
+          31.835
+        ],
+        [
+          35.46,
+          31.86
+        ],
+        [
+          35.34,
+          31.815
+        ],
+        [
+          35.2075,
+          31.7044
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "得 1:19-22",
+      "notes": "割大麦时回到伯利恒合城惊讶（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1sam_1_00",
+      "bookId": "1sam",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 3,
+      "fromPlaceId": "ex_ramah",
+      "toPlaceId": "ex_shiloh",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.231,
+          31.853
+        ],
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.26,
+          32.0
+        ],
+        [
+          35.29,
+          32.05
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "撒上 1:1-3",
+      "notes": "以利加拿上示罗献祭（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2sam_14_00",
+      "bookId": "2sam",
+      "chapter": 14,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 3,
+      "fromPlaceId": "ke_tekoa",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.214,
+          31.637
+        ],
+        [
+          35.2075,
+          31.704
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "撒下 14:1-3",
+      "notes": "约押往提哥亚延请聪明妇人（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2sam_24_01",
+      "bookId": "2sam",
+      "chapter": 24,
+      "beatIndex": 1,
+      "fromVerse": 5,
+      "toVerse": 9,
+      "fromPlaceId": "ke_dan",
+      "toPlaceId": "gen_beersheba",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.652,
+          33.249
+        ],
+        [
+          35.58,
+          33.0
+        ],
+        [
+          35.45,
+          32.8
+        ],
+        [
+          35.4,
+          32.55
+        ],
+        [
+          35.32,
+          32.34
+        ],
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.08,
+          31.54
+        ],
+        [
+          34.84,
+          31.24
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "撒下 24:5-9",
+      "notes": "约押走遍以色列数点人数呈报（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1kgs_2_02",
+      "bookId": "1kgs",
+      "chapter": 2,
+      "beatIndex": 2,
+      "fromVerse": 26,
+      "toVerse": 27,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_anathoth",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.261,
+          31.814
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王上 2:26-27",
+      "notes": "亚比亚他被革除归亚拿突（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1kgs_5_00",
+      "bookId": "1kgs",
+      "chapter": 5,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 6,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_tyre",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.2818,
+          32.2137
+        ],
+        [
+          35.24,
+          32.413
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.2,
+          32.62
+        ],
+        [
+          35.12,
+          32.8
+        ],
+        [
+          35.12,
+          33.0
+        ],
+        [
+          35.196,
+          33.271
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王上 5:1-12",
+      "notes": "与推罗王希兰立约运木（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1kgs_7_01",
+      "bookId": "1kgs",
+      "chapter": 7,
+      "beatIndex": 1,
+      "fromVerse": 13,
+      "toVerse": 45,
+      "fromPlaceId": "ke_tyre",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          35.196,
+          33.271
+        ],
+        [
+          35.12,
+          33.0
+        ],
+        [
+          35.12,
+          32.8
+        ],
+        [
+          35.2,
+          32.62
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.24,
+          32.413
+        ],
+        [
+          35.2818,
+          32.2137
+        ],
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王上 7:13-47",
+      "notes": "召推罗铜匠户兰铸圣殿铜器（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1kgs_10_00",
+      "bookId": "1kgs",
+      "chapter": 10,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 13,
+      "fromPlaceId": "ke_sheba",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "camel_caravan",
+      "waypoints": [
+        [
+          45.344,
+          15.421
+        ],
+        [
+          44.82,
+          16.12
+        ],
+        [
+          44.132,
+          17.492
+        ],
+        [
+          43.28,
+          18.62
+        ],
+        [
+          42.61,
+          19.98
+        ],
+        [
+          41.32,
+          21.38
+        ],
+        [
+          40.25,
+          22.85
+        ],
+        [
+          39.61,
+          24.47
+        ],
+        [
+          38.75,
+          25.55
+        ],
+        [
+          37.916,
+          26.647
+        ],
+        [
+          38.22,
+          27.18
+        ],
+        [
+          38.544,
+          27.628
+        ],
+        [
+          37.52,
+          28.15
+        ],
+        [
+          36.565,
+          28.385
+        ],
+        [
+          36.05,
+          29.18
+        ],
+        [
+          35.82,
+          29.74
+        ],
+        [
+          35.735,
+          30.195
+        ],
+        [
+          35.61,
+          30.58
+        ],
+        [
+          35.71,
+          31.18
+        ],
+        [
+          35.76,
+          31.52
+        ],
+        [
+          35.62,
+          31.835
+        ],
+        [
+          35.46,
+          31.86
+        ],
+        [
+          35.34,
+          31.815
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王上 10:1-13",
+      "notes": "示巴女王来试问所罗门智慧（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1kgs_15_03",
+      "bookId": "1kgs",
+      "chapter": 15,
+      "beatIndex": 3,
+      "fromVerse": 18,
+      "toVerse": 20,
+      "fromPlaceId": "ex_ramah",
+      "toPlaceId": "ex_mizpah",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.231,
+          31.853
+        ],
+        [
+          35.185,
+          31.835
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王上 15:22-24",
+      "notes": "运拉玛石木修迦巴与米斯巴（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1kgs_18_02",
+      "bookId": "1kgs",
+      "chapter": 18,
+      "beatIndex": 2,
+      "fromVerse": 21,
+      "toVerse": 40,
+      "fromPlaceId": "ke_carmel",
+      "toPlaceId": "ke_jezreel",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.075,
+          32.668
+        ],
+        [
+          35.21,
+          32.605
+        ],
+        [
+          35.328,
+          32.558
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王上 18:41-46",
+      "notes": "迦密祈雨降沛雨奔至耶斯列（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1kgs_19_00",
+      "bookId": "1kgs",
+      "chapter": 19,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 2,
+      "fromPlaceId": "gen_beersheba",
+      "toPlaceId": "ex_sinai",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.62,
+          30.86
+        ],
+        [
+          34.34,
+          30.38
+        ],
+        [
+          34.12,
+          29.78
+        ],
+        [
+          33.96,
+          29.15
+        ],
+        [
+          33.97,
+          28.54
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "王上 19:1-8",
+      "notes": "避难逃别是巴与往何烈山（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_2_00",
+      "bookId": "2kgs",
+      "chapter": 2,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 3,
+      "fromPlaceId": "gen_bethel",
+      "toPlaceId": "ex_jericho",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.18,
+          31.72
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          34.86,
+          31.56
+        ],
+        [
+          34.96,
+          31.74
+        ],
+        [
+          35.08,
+          31.88
+        ],
+        [
+          35.18,
+          31.85
+        ],
+        [
+          35.22,
+          31.89
+        ],
+        [
+          35.3,
+          31.91
+        ],
+        [
+          35.44,
+          31.87
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 2:1-5",
+      "notes": "经伯特利耶利哥往约旦河（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_2_03",
+      "bookId": "2kgs",
+      "chapter": 2,
+      "beatIndex": 3,
+      "fromVerse": 18,
+      "toVerse": 22,
+      "fromPlaceId": "gen_bethel",
+      "toPlaceId": "ke_carmel",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.195,
+          32.276
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.21,
+          32.605
+        ],
+        [
+          35.075,
+          32.668
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 2:23-25",
+      "notes": "上伯特利途经迦密返撒玛利亚（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_3_00",
+      "bookId": "2kgs",
+      "chapter": 3,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 3,
+      "fromPlaceId": "ke_samaria",
+      "toPlaceId": "ex_arnon",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.195,
+          32.276
+        ],
+        [
+          35.23,
+          31.78
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          35.13,
+          31.28
+        ],
+        [
+          35.3,
+          31.08
+        ],
+        [
+          35.42,
+          30.93
+        ],
+        [
+          35.6,
+          30.95
+        ],
+        [
+          35.7,
+          31.18
+        ],
+        [
+          35.74,
+          31.46
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 3:1-12",
+      "notes": "三王绕行以东旷野寻以利沙（匹配历史主干古道切片）（王下 3:8–9、20 从以东旷野的路绕行：撒玛利亚—耶路撒冷—希伯仑—亚拉得—死海南端—撒烈溪—摩押；折点为通行推定）"
+    },
+    {
+      "id": "2kgs_5_00",
+      "bookId": "2kgs",
+      "chapter": 5,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 6,
+      "fromPlaceId": "gen_damascus",
+      "toPlaceId": "ke_samaria",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          36.29,
+          33.51
+        ],
+        [
+          35.84,
+          33.15
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.26,
+          32.42
+        ],
+        [
+          35.195,
+          32.276
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 5:1-8",
+      "notes": "乃缦携王书往撒玛利亚求医（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_6_01",
+      "bookId": "2kgs",
+      "chapter": 6,
+      "beatIndex": 1,
+      "fromVerse": 8,
+      "toVerse": 13,
+      "fromPlaceId": "gen_dothan",
+      "toPlaceId": "ke_samaria",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.24,
+          32.41
+        ],
+        [
+          35.195,
+          32.276
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 6:8-23",
+      "notes": "多坍见火车火马引敌入撒玛利亚（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_10_00",
+      "bookId": "2kgs",
+      "chapter": 10,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 6,
+      "fromPlaceId": "ke_samaria",
+      "toPlaceId": "ke_jezreel",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.195,
+          32.276
+        ],
+        [
+          35.328,
+          32.558
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 10:1-11",
+      "notes": "七十王子首级送抵耶斯列城门（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_10_01",
+      "bookId": "2kgs",
+      "chapter": 10,
+      "beatIndex": 1,
+      "fromVerse": 7,
+      "toVerse": 11,
+      "fromPlaceId": "ke_jezreel",
+      "toPlaceId": "ke_samaria",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.195,
+          32.276
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 10:12-17",
+      "notes": "剪羊毛处杀四十二人并会约拿达（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_14_03",
+      "bookId": "2kgs",
+      "chapter": 14,
+      "beatIndex": 3,
+      "fromVerse": 13,
+      "toVerse": 14,
+      "fromPlaceId": "ke_lachish",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          34.849,
+          31.565
+        ],
+        [
+          34.92,
+          31.64
+        ],
+        [
+          34.99,
+          31.7
+        ],
+        [
+          35.08,
+          31.74
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "王下 14:15-22",
+      "notes": "亚玛谢逃拉吉被杀，亚撒利雅立（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_16_00",
+      "bookId": "2kgs",
+      "chapter": 16,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 4,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "gen_damascus",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.29,
+          33.51
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 16:1-9",
+      "notes": "亚哈斯献殿金求亚述王攻大马色（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_16_01",
+      "bookId": "2kgs",
+      "chapter": 16,
+      "beatIndex": 1,
+      "fromVerse": 5,
+      "toVerse": 8,
+      "fromPlaceId": "gen_damascus",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          36.29,
+          33.51
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 16:10-20",
+      "notes": "仿大马色坛样式并在殿中改易（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_17_00",
+      "bookId": "2kgs",
+      "chapter": 17,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 6,
+      "fromPlaceId": "ke_samaria",
+      "toPlaceId": "ke_gozan",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.195,
+          32.276
+        ],
+        [
+          35.26,
+          32.42
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.84,
+          33.15
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.44,
+          33.98
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.71,
+          34.73
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          38.08,
+          36.68
+        ],
+        [
+          39.04,
+          36.77
+        ],
+        [
+          40.04,
+          36.826
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 17:1-6",
+      "notes": "撒玛利亚沦陷，以色列人被掳（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_18_01",
+      "bookId": "2kgs",
+      "chapter": 18,
+      "beatIndex": 1,
+      "fromVerse": 9,
+      "toVerse": 12,
+      "fromPlaceId": "ke_samaria",
+      "toPlaceId": "ke_gozan",
+      "tier": "B",
+      "mode": "aerial_cut",
+      "zoomProfile": "regional",
+      "pace": "normal",
+      "scriptureRef": "王下 18:9-12",
+      "notes": "平行叙事或公文异地切镜，仅做干净视角切镜，不渲染实体移动"
+    },
+    {
+      "id": "2kgs_18_02",
+      "bookId": "2kgs",
+      "chapter": 18,
+      "beatIndex": 2,
+      "fromVerse": 13,
+      "toVerse": 14,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_lachish",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          34.849,
+          31.565
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 18:13-16",
+      "notes": "西拿基立攻犹大，希西家纳重金（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_18_03",
+      "bookId": "2kgs",
+      "chapter": 18,
+      "beatIndex": 3,
+      "fromVerse": 15,
+      "toVerse": 16,
+      "fromPlaceId": "ke_lachish",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          34.849,
+          31.565
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 18:17-37",
+      "notes": "拉伯沙基兵临耶路撒冷城下叫阵（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_19_03",
+      "bookId": "2kgs",
+      "chapter": 19,
+      "beatIndex": 3,
+      "fromVerse": 20,
+      "toVerse": 34,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_nineveh",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.22,
+          31.93
+        ],
+        [
+          35.2818,
+          32.2137
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.6
+        ],
+        [
+          35.66,
+          32.78
+        ],
+        [
+          35.82,
+          33.13
+        ],
+        [
+          36.29,
+          33.51
+        ],
+        [
+          36.21,
+          34.0
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.75,
+          35.1
+        ],
+        [
+          36.68,
+          35.64
+        ],
+        [
+          37.15,
+          36.2
+        ],
+        [
+          38.0,
+          36.85
+        ],
+        [
+          39.027,
+          36.867
+        ],
+        [
+          41.22,
+          37.07
+        ],
+        [
+          41.87,
+          36.32
+        ],
+        [
+          43.153,
+          36.359
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 19:35-37",
+      "notes": "亚述营一夜大败，西拿基立被弑（真实地标弧线）"
+    },
+    {
+      "id": "2kgs_23_03",
+      "bookId": "2kgs",
+      "chapter": 23,
+      "beatIndex": 3,
+      "fromVerse": 21,
+      "toVerse": 28,
+      "fromPlaceId": "ex_megiddo",
+      "toPlaceId": "ke_riblah",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.184,
+          32.585
+        ],
+        [
+          35.4,
+          32.72
+        ],
+        [
+          35.55,
+          33.0
+        ],
+        [
+          35.6,
+          33.35
+        ],
+        [
+          35.85,
+          33.8
+        ],
+        [
+          36.21,
+          34.0
+        ],
+        [
+          36.4,
+          34.3
+        ],
+        [
+          36.565,
+          34.455
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 23:29-37",
+      "notes": "米吉多阵亡，约哈斯囚往利比拉（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_24_01",
+      "bookId": "2kgs",
+      "chapter": 24,
+      "beatIndex": 1,
+      "fromVerse": 8,
+      "toVerse": 16,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_babylon",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          38.12,
+          35.98
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          43.78,
+          33.36
+        ],
+        [
+          44.26,
+          33.06
+        ],
+        [
+          44.421,
+          32.542
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 24:8-16",
+      "notes": "约雅斤出降与万人被掳巴比伦（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_25_00",
+      "bookId": "2kgs",
+      "chapter": 25,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 4,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_riblah",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.565,
+          34.455
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "王下 25:1-7",
+      "notes": "西底家逃亡耶利哥平原被拿受审（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2kgs_25_01",
+      "bookId": "2kgs",
+      "chapter": 25,
+      "beatIndex": 1,
+      "fromVerse": 5,
+      "toVerse": 7,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_riblah",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.565,
+          34.455
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "王下 25:8-21",
+      "notes": "焚毁圣殿拆城墙并屠戮俘虏（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1chr_14_01",
+      "bookId": "1chr",
+      "chapter": 14,
+      "beatIndex": 1,
+      "fromVerse": 8,
+      "toVerse": 17,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ex_gibeon",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.18,
+          31.85
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "代上 14:8-17",
+      "notes": "两败非利士于利乏音谷威震列国（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1chr_18_00",
+      "bookId": "1chr",
+      "chapter": 18,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 2,
+      "fromPlaceId": "ke_gath",
+      "toPlaceId": "gen_damascus",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          34.847,
+          31.7
+        ],
+        [
+          35.18,
+          32.34
+        ],
+        [
+          35.62,
+          33.04
+        ],
+        [
+          36.14,
+          33.76
+        ],
+        [
+          36.58,
+          34.62
+        ],
+        [
+          36.74,
+          35.42
+        ],
+        [
+          37.24,
+          36.08
+        ],
+        [
+          38.08,
+          36.56
+        ],
+        [
+          39.03,
+          36.86
+        ],
+        [
+          39.02,
+          36.52
+        ],
+        [
+          38.94,
+          36.02
+        ],
+        [
+          38.68,
+          35.34
+        ],
+        [
+          38.22,
+          34.72
+        ],
+        [
+          37.54,
+          34.36
+        ],
+        [
+          36.88,
+          33.92
+        ],
+        [
+          36.29,
+          33.51
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "代上 18:1-8",
+      "notes": "胜非利士摩押并琐巴与大马色（匹配历史主干古道切片）"
+    },
+    {
+      "id": "1chr_21_00",
+      "bookId": "1chr",
+      "chapter": 21,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 6,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "gen_beersheba",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.18,
+          31.66
+        ],
+        [
+          35.09,
+          31.52
+        ],
+        [
+          34.96,
+          31.36
+        ],
+        [
+          34.84,
+          31.24
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "代上 21:1-6",
+      "notes": "大卫不顾约押劝阻强命数点民数（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2chr_1_01",
+      "bookId": "2chr",
+      "chapter": 1,
+      "beatIndex": 1,
+      "fromVerse": 13,
+      "toVerse": 17,
+      "fromPlaceId": "ex_gibeon",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.18,
+          31.85
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "代下 1:13-17",
+      "notes": "回耶路撒冷治国广聚战车马匹（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2chr_22_00",
+      "bookId": "2chr",
+      "chapter": 22,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 4,
+      "fromPlaceId": "ke_jezreel",
+      "toPlaceId": "ke_samaria",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.27,
+          32.42
+        ],
+        [
+          35.195,
+          32.276
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "代下 22:1-9",
+      "notes": "亚哈谢下耶斯列并于撒玛利亚死（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2chr_25_01",
+      "bookId": "2chr",
+      "chapter": 25,
+      "beatIndex": 1,
+      "fromVerse": 11,
+      "toVerse": 16,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_lachish",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.08,
+          31.74
+        ],
+        [
+          34.99,
+          31.7
+        ],
+        [
+          34.92,
+          31.64
+        ],
+        [
+          34.849,
+          31.565
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "代下 25:17-28",
+      "notes": "挑战北王败擒拆墙后逃拉吉被杀（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2chr_33_00",
+      "bookId": "2chr",
+      "chapter": 33,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 10,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_babylon",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          38.12,
+          35.98
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          43.78,
+          33.36
+        ],
+        [
+          44.26,
+          33.06
+        ],
+        [
+          44.421,
+          32.542
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "代下 33:1-13",
+      "notes": "玛拿西被掳巴比伦悔改蒙神归回（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2chr_35_01",
+      "bookId": "2chr",
+      "chapter": 35,
+      "beatIndex": 1,
+      "fromVerse": 20,
+      "toVerse": 27,
+      "fromPlaceId": "ex_megiddo",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.184,
+          32.585
+        ],
+        [
+          34.89,
+          32.5
+        ],
+        [
+          34.84,
+          32.28
+        ],
+        [
+          34.75,
+          32.05
+        ],
+        [
+          34.89,
+          31.95
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "代下 35:20-27",
+      "notes": "米吉多迎战埃及王尼哥重伤逝世（匹配历史主干古道切片）"
+    },
+    {
+      "id": "2chr_36_01",
+      "bookId": "2chr",
+      "chapter": 36,
+      "beatIndex": 1,
+      "fromVerse": 9,
+      "toVerse": 14,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_babylon",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          38.12,
+          35.98
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          43.78,
+          33.36
+        ],
+        [
+          44.26,
+          33.06
+        ],
+        [
+          44.421,
+          32.542
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "代下 36:15-21",
+      "notes": "殿毁城破百姓被掳往巴比伦（匹配历史主干古道切片）"
+    },
+    {
+      "id": "ezra_1_01",
+      "bookId": "ezra",
+      "chapter": 1,
+      "beatIndex": 1,
+      "fromVerse": 5,
+      "toVerse": 11,
+      "fromPlaceId": "ke_babylon",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          44.421,
+          32.542
+        ],
+        [
+          44.26,
+          33.06
+        ],
+        [
+          43.78,
+          33.36
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          38.12,
+          35.98
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "拉 1:5-11",
+      "notes": "携圣殿器皿从巴比伦归回（匹配历史主干古道切片）"
+    },
+    {
+      "id": "ezra_2_00",
+      "bookId": "ezra",
+      "chapter": 2,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 67,
+      "fromPlaceId": "ke_babylon",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          44.421,
+          32.542
+        ],
+        [
+          44.26,
+          33.06
+        ],
+        [
+          43.78,
+          33.36
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          38.12,
+          35.98
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "拉 2:1-67",
+      "notes": "首批被掳归回人丁与牲畜录（匹配历史主干古道切片）"
+    },
+    {
+      "id": "ezra_4_01",
+      "bookId": "ezra",
+      "chapter": 4,
+      "beatIndex": 1,
+      "fromVerse": 6,
+      "toVerse": 16,
+      "fromPlaceId": "ke_samaria",
+      "toPlaceId": null,
+      "tier": "B",
+      "mode": "aerial_cut",
+      "zoomProfile": "regional",
+      "pace": "normal",
+      "scriptureRef": "拉 4:6-16",
+      "notes": "平行叙事或公文异地切镜，仅做干净视角切镜，不渲染实体移动"
+    },
+    {
+      "id": "ezra_4_02",
+      "bookId": "ezra",
+      "chapter": 4,
+      "beatIndex": 2,
+      "fromVerse": 17,
+      "toVerse": 22,
+      "fromPlaceId": "ke_susa",
+      "toPlaceId": null,
+      "tier": "B",
+      "mode": "aerial_cut",
+      "zoomProfile": "regional",
+      "pace": "normal",
+      "scriptureRef": "拉 4:17-22",
+      "notes": "平行叙事或公文异地切镜，仅做干净视角切镜，不渲染实体移动"
+    },
+    {
+      "id": "ezra_6_01",
+      "bookId": "ezra",
+      "chapter": 6,
+      "beatIndex": 1,
+      "fromVerse": 6,
+      "toVerse": 12,
+      "fromPlaceId": "ke_susa",
+      "toPlaceId": null,
+      "tier": "B",
+      "mode": "aerial_cut",
+      "zoomProfile": "regional",
+      "pace": "normal",
+      "scriptureRef": "拉 6:6-12",
+      "notes": "平行叙事或公文异地切镜，仅做干净视角切镜，不渲染实体移动"
+    },
+    {
+      "id": "ezra_7_00",
+      "bookId": "ezra",
+      "chapter": 7,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 10,
+      "fromPlaceId": "ke_babylon",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          44.421,
+          32.542
+        ],
+        [
+          44.26,
+          33.06
+        ],
+        [
+          43.78,
+          33.36
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          38.12,
+          35.98
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "拉 7:1-10",
+      "notes": "文士以斯拉从巴比伦上耶路撒冷（匹配历史主干古道切片）"
+    },
+    {
+      "id": "ezra_7_01",
+      "bookId": "ezra",
+      "chapter": 7,
+      "beatIndex": 1,
+      "fromVerse": 11,
+      "toVerse": 26,
+      "fromPlaceId": "ke_susa",
+      "toPlaceId": null,
+      "tier": "B",
+      "mode": "aerial_cut",
+      "zoomProfile": "regional",
+      "pace": "normal",
+      "scriptureRef": "拉 7:11-26",
+      "notes": "平行叙事或公文异地切镜，仅做干净视角切镜，不渲染实体移动"
+    },
+    {
+      "id": "ezra_8_02",
+      "bookId": "ezra",
+      "chapter": 8,
+      "beatIndex": 2,
+      "fromVerse": 31,
+      "toVerse": 36,
+      "fromPlaceId": "ke_babylon",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          44.421,
+          32.542
+        ],
+        [
+          44.26,
+          33.06
+        ],
+        [
+          43.78,
+          33.36
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          38.12,
+          35.98
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "拉 8:31-36",
+      "notes": "安抵耶路撒冷过秤器皿并献祭（匹配历史主干古道切片）"
+    },
+    {
+      "id": "neh_2_01",
+      "bookId": "neh",
+      "chapter": 2,
+      "beatIndex": 1,
+      "fromVerse": 9,
+      "toVerse": 10,
+      "fromPlaceId": "ke_susa",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          48.248,
+          32.189
+        ],
+        [
+          47.42,
+          32.38
+        ],
+        [
+          46.46,
+          32.51
+        ],
+        [
+          45.48,
+          32.49
+        ],
+        [
+          44.421,
+          32.542
+        ],
+        [
+          44.18,
+          33.12
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          38.15,
+          36.22
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          35.8,
+          33.08
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.49,
+          32.49
+        ],
+        [
+          35.46,
+          31.95
+        ],
+        [
+          35.34,
+          31.815
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "尼 2:9-10",
+      "notes": "率骑护送入河西遭参巴拉恼怒（匹配历史主干古道切片）"
+    },
+    {
+      "id": "isa_36_00",
+      "bookId": "isa",
+      "chapter": 36,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 2,
+      "fromPlaceId": "ke_lachish",
+      "toPlaceId": "ke_jerusalem_temple",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          34.849,
+          31.565
+        ],
+        [
+          34.92,
+          31.64
+        ],
+        [
+          34.99,
+          31.7
+        ],
+        [
+          35.08,
+          31.74
+        ],
+        [
+          35.235,
+          31.778
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "赛 36:1-2",
+      "notes": "西拿基立遣拉伯沙基从拉吉赴京（匹配历史主干古道切片）"
+    },
+    {
+      "id": "jer_39_01",
+      "bookId": "jer",
+      "chapter": 39,
+      "beatIndex": 1,
+      "fromVerse": 5,
+      "toVerse": 7,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_riblah",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.565,
+          34.455
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "耶 39:5-7",
+      "notes": "耶利哥获王押利比拉剜眼锁链（匹配历史主干古道切片）"
+    },
+    {
+      "id": "jer_43_00",
+      "bookId": "jer",
+      "chapter": 43,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 7,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "gen_goshen",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          34.97,
+          31.38
+        ],
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          33.85,
+          31.03
+        ],
+        [
+          33.3,
+          30.9
+        ],
+        [
+          32.8,
+          30.72
+        ],
+        [
+          32.35,
+          30.68
+        ],
+        [
+          31.82,
+          30.82
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "耶 43:1-7",
+      "notes": "约哈难等强挟先知众人下答比匿（匹配历史主干古道切片）（耶 43:7 只记进入埃及到答比匿；路线为通行推定）"
+    },
+    {
+      "id": "jer_52_01",
+      "bookId": "jer",
+      "chapter": 52,
+      "beatIndex": 1,
+      "fromVerse": 8,
+      "toVerse": 11,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_riblah",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.565,
+          34.455
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "耶 52:8-11",
+      "notes": "耶利哥获王押利比拉剜眼囚巴（匹配历史主干古道切片）"
+    },
+    {
+      "id": "dan_1_00",
+      "bookId": "dan",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 2,
+      "fromPlaceId": "ke_jerusalem_temple",
+      "toPlaceId": "ke_babylon",
+      "tier": "A",
+      "mode": "exile_march",
+      "waypoints": [
+        [
+          35.235,
+          31.778
+        ],
+        [
+          35.231,
+          31.823
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.328,
+          32.558
+        ],
+        [
+          35.5,
+          32.5
+        ],
+        [
+          35.6,
+          32.62
+        ],
+        [
+          35.7,
+          32.8
+        ],
+        [
+          35.78,
+          33.0
+        ],
+        [
+          35.82,
+          33.11
+        ],
+        [
+          36.292,
+          33.513
+        ],
+        [
+          36.565,
+          34.455
+        ],
+        [
+          36.75,
+          35.14
+        ],
+        [
+          37.16,
+          36.2
+        ],
+        [
+          38.12,
+          35.98
+        ],
+        [
+          39.01,
+          35.95
+        ],
+        [
+          40.145,
+          35.335
+        ],
+        [
+          40.89,
+          34.45
+        ],
+        [
+          41.98,
+          34.14
+        ],
+        [
+          42.82,
+          33.64
+        ],
+        [
+          43.78,
+          33.36
+        ],
+        [
+          44.26,
+          33.06
+        ],
+        [
+          44.421,
+          32.542
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "但 1:1-2",
+      "notes": "巴比伦王围圣城掠圣殿器皿（匹配历史主干古道切片）"
+    },
+    {
+      "id": "jonah_1_00",
+      "bookId": "jonah",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 3,
+      "fromPlaceId": "ke_joppa",
+      "toPlaceId": null,
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          34.72,
+          32.05
+        ],
+        [
+          33.8,
+          32.35
+        ],
+        [
+          32.1,
+          32.75
+        ]
+      ],
+      "endsAtSea": true,
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "拿 1:1-3",
+      "notes": "拿1:1-3 约拿逃避神下约帕港外海买船往他施去，驶入东地中海深水区"
+    },
+    {
+      "id": "jonah_1_01",
+      "bookId": "jonah",
+      "chapter": 1,
+      "beatIndex": 1,
+      "fromVerse": 4,
+      "toVerse": 10,
+      "fromPlaceId": null,
+      "toPlaceId": null,
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          32.1,
+          32.75
+        ],
+        [
+          31.2,
+          33.1
+        ],
+        [
+          30.6,
+          33.4
+        ]
+      ],
+      "startsAtSea": true,
+      "endsAtSea": true,
+      "zoomProfile": "regional",
+      "weather": "storm",
+      "pace": "drift",
+      "scriptureRef": "拿 1:4-10",
+      "notes": "拿1:4-10 耶和华使海中起大风，船在狂浪中颠簸几乎破坏"
+    },
+    {
+      "id": "jonah_1_02",
+      "bookId": "jonah",
+      "chapter": 1,
+      "beatIndex": 2,
+      "fromVerse": 11,
+      "toVerse": 16,
+      "fromPlaceId": null,
+      "toPlaceId": null,
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          30.6,
+          33.4
+        ],
+        [
+          31.3,
+          33.2
+        ]
+      ],
+      "startsAtSea": true,
+      "endsAtSea": true,
+      "zoomProfile": "regional",
+      "weather": "storm",
+      "pace": "drift",
+      "scriptureRef": "拿 1:11-16",
+      "notes": "拿1:11-16 船员抛约拿入海，海的狂浪即刻平息"
+    },
+    {
+      "id": "jonah_2_01",
+      "bookId": "jonah",
+      "chapter": 2,
+      "beatIndex": 1,
+      "fromVerse": 10,
+      "toVerse": 10,
+      "fromPlaceId": null,
+      "toPlaceId": "ke_joppa",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          31.3,
+          33.2
+        ],
+        [
+          33.4,
+          32.45
+        ],
+        [
+          34.72,
+          32.05
+        ]
+      ],
+      "startsAtSea": true,
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "拿 2:10",
+      "notes": "拿2:10 三日三夜后大鱼把约拿吐在约帕海滩浅水近岸"
+    },
+    {
+      "id": "matt_2_02",
+      "bookId": "matt",
+      "chapter": 2,
+      "beatIndex": 2,
+      "fromVerse": 13,
+      "toVerse": 15,
+      "fromPlaceId": "gp_bethlehem",
+      "toPlaceId": "gp_egypt_refuge",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2075,
+          31.7044
+        ],
+        [
+          35.1,
+          31.53
+        ],
+        [
+          34.97,
+          31.38
+        ],
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          33.85,
+          31.03
+        ],
+        [
+          33.3,
+          30.9
+        ],
+        [
+          32.8,
+          30.72
+        ],
+        [
+          32.35,
+          30.68
+        ],
+        [
+          31.82,
+          30.82
+        ],
+        [
+          31.52,
+          30.48
+        ],
+        [
+          31.3075,
+          30.1294
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "太 2:13-15",
+      "notes": "太2:13-15 约瑟连夜带小孩子和母亲往埃及避难（太 2:14 只记逃往埃及；走法为通行推定路线：经希伯仑、别是巴，沿北西奈内陆大道入埃及，不贴地中海岸）"
+    },
+    {
+      "id": "matt_2_03",
+      "bookId": "matt",
+      "chapter": 2,
+      "beatIndex": 3,
+      "fromVerse": 16,
+      "toVerse": 18,
+      "fromPlaceId": "gp_bethlehem",
+      "toPlaceId": null,
+      "tier": "B",
+      "mode": "aerial_cut",
+      "zoomProfile": "regional",
+      "pace": "normal",
+      "scriptureRef": "太 2:16-18",
+      "notes": "平行叙事或公文异地切镜，仅做干净视角切镜，不渲染实体移动"
+    },
+    {
+      "id": "matt_2_04",
+      "bookId": "matt",
+      "chapter": 2,
+      "beatIndex": 4,
+      "fromVerse": 19,
+      "toVerse": 23,
+      "fromPlaceId": "gp_egypt_refuge",
+      "toPlaceId": "gp_nazareth",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          31.3075,
+          30.1294
+        ],
+        [
+          31.52,
+          30.48
+        ],
+        [
+          31.82,
+          30.82
+        ],
+        [
+          32.35,
+          30.68
+        ],
+        [
+          32.8,
+          30.72
+        ],
+        [
+          33.3,
+          30.9
+        ],
+        [
+          33.85,
+          31.03
+        ],
+        [
+          34.5,
+          31.1
+        ],
+        [
+          34.84,
+          31.24
+        ],
+        [
+          34.8,
+          31.6
+        ],
+        [
+          34.92,
+          32.1
+        ],
+        [
+          35.05,
+          32.45
+        ],
+        [
+          35.2978,
+          32.7021
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 2:19-23",
+      "notes": "太2:19-23 自埃及循北西奈内陆大道北返，过非利士平原内侧、经沿海平原东缘北上加利利拿撒勒（太 2:22–23 只记避开犹太、迁居拿撒勒；走法为通行推定路线，不贴地中海岸）"
+    },
+    {
+      "id": "matt_4_03",
+      "bookId": "matt",
+      "chapter": 4,
+      "beatIndex": 3,
+      "fromVerse": 12,
+      "toVerse": 17,
+      "fromPlaceId": "gp_nazareth",
+      "toPlaceId": "gp_capernaum",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2978,
+          32.7021
+        ],
+        [
+          35.5753,
+          32.8803
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 4:12-17",
+      "notes": "往迦百农居住并传天国近了（匹配历史主干古道切片）"
+    },
+    {
+      "id": "matt_8_03",
+      "bookId": "matt",
+      "chapter": 8,
+      "beatIndex": 3,
+      "fromVerse": 18,
+      "toVerse": 27,
+      "fromPlaceId": "gp_capernaum",
+      "toPlaceId": "gp_gerasa",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.575,
+          32.874
+        ],
+        [
+          35.6014,
+          32.8473
+        ],
+        [
+          35.642,
+          32.825
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "storm",
+      "pace": "normal",
+      "scriptureRef": "太 8:18-27",
+      "notes": "太8:18-27 门徒自迦百农开船渡加利利海往东岸格拉森，途中风浪大作主斥责平静"
+    },
+    {
+      "id": "matt_9_00",
+      "bookId": "matt",
+      "chapter": 9,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 8,
+      "fromPlaceId": "gp_gerasa",
+      "toPlaceId": "gp_capernaum",
+      "tier": "A",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.642,
+          32.825
+        ],
+        [
+          35.6014,
+          32.8473
+        ],
+        [
+          35.575,
+          32.874
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 9:1-8",
+      "notes": "回本城赦罪并治好瘫子（真实地标弧线）"
+    },
+    {
+      "id": "matt_14_02",
+      "bookId": "matt",
+      "chapter": 14,
+      "beatIndex": 2,
+      "fromVerse": 22,
+      "toVerse": 33,
+      "fromPlaceId": "gp_bethsaida",
+      "toPlaceId": "gp_magdala",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.616,
+          32.874
+        ],
+        [
+          35.5752,
+          32.8532
+        ],
+        [
+          35.526,
+          32.842
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "headwind",
+      "pace": "normal",
+      "scriptureRef": "太 14:22-33",
+      "notes": "太14:22-33 门徒先上船渡海往西岸革尼撒勒，四更天主履海面而来"
+    },
+    {
+      "id": "matt_15_02",
+      "bookId": "matt",
+      "chapter": 15,
+      "beatIndex": 2,
+      "fromVerse": 29,
+      "toVerse": 39,
+      "fromPlaceId": "gp_gerasa",
+      "toPlaceId": "gp_magdala",
+      "tier": "A",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.642,
+          32.825
+        ],
+        [
+          35.5843,
+          32.8361
+        ],
+        [
+          35.526,
+          32.842
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 15:29-39",
+      "notes": "海边医治众人七饼饱四千人（真实地标弧线）"
+    },
+    {
+      "id": "matt_16_00",
+      "bookId": "matt",
+      "chapter": 16,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 12,
+      "fromPlaceId": "gp_magdala",
+      "toPlaceId": "gp_bethsaida",
+      "tier": "A",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.526,
+          32.842
+        ],
+        [
+          35.5752,
+          32.8532
+        ],
+        [
+          35.616,
+          32.874
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 16:1-12",
+      "notes": "拒求神迹并嘱防法利赛人酵（真实地标弧线）"
+    },
+    {
+      "id": "matt_20_01",
+      "bookId": "matt",
+      "chapter": 20,
+      "beatIndex": 1,
+      "fromVerse": 17,
+      "toVerse": 28,
+      "fromPlaceId": "gp_bethany_jordan",
+      "toPlaceId": "gp_jericho_nt",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.5471,
+          31.8371
+        ],
+        [
+          35.4342,
+          31.8535
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 20:17-28",
+      "notes": "预言受难与人子来服事人（匹配历史主干古道切片）"
+    },
+    {
+      "id": "matt_21_00",
+      "bookId": "matt",
+      "chapter": 21,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 9,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 21:1-9",
+      "notes": "骑驴驹在欢呼中荣入圣城（匹配历史主干古道切片）"
+    },
+    {
+      "id": "matt_21_01",
+      "bookId": "matt",
+      "chapter": 21,
+      "beatIndex": 1,
+      "fromVerse": 10,
+      "toVerse": 16,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_bethany_olives",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2614,
+          31.7714
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 21:10-16",
+      "notes": "洁净圣殿医病并宿伯大尼（匹配历史主干古道切片）"
+    },
+    {
+      "id": "matt_21_02",
+      "bookId": "matt",
+      "chapter": 21,
+      "beatIndex": 2,
+      "fromVerse": 17,
+      "toVerse": 22,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 21:17-22",
+      "notes": "晨归咒诅路旁无花果树（匹配历史主干古道切片）"
+    },
+    {
+      "id": "matt_24_00",
+      "bookId": "matt",
+      "chapter": 24,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 2,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_bethany_olives",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2614,
+          31.7714
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 24:1-2",
+      "notes": "出圣殿预言石头不留一块（匹配历史主干古道切片）"
+    },
+    {
+      "id": "matt_26_03",
+      "bookId": "matt",
+      "chapter": 26,
+      "beatIndex": 3,
+      "fromVerse": 17,
+      "toVerse": 29,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_bethany_olives",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2614,
+          31.7714
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "太 26:17-29",
+      "notes": "同吃逾越节筵席设主餐（匹配历史主干古道切片）"
+    },
+    {
+      "id": "mark_4_01",
+      "bookId": "mark",
+      "chapter": 4,
+      "beatIndex": 1,
+      "fromVerse": 35,
+      "toVerse": 41,
+      "fromPlaceId": "gp_capernaum",
+      "toPlaceId": "gp_gerasa",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.575,
+          32.874
+        ],
+        [
+          35.6014,
+          32.8473
+        ],
+        [
+          35.642,
+          32.825
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "storm",
+      "pace": "normal",
+      "scriptureRef": "可 4:35-41",
+      "notes": "可4:35-41 当天晚上从迦百农渡加利利海往那边格拉森去，暴风起主斥责风海"
+    },
+    {
+      "id": "mark_5_01",
+      "bookId": "mark",
+      "chapter": 5,
+      "beatIndex": 1,
+      "fromVerse": 21,
+      "toVerse": 43,
+      "fromPlaceId": "gp_gerasa",
+      "toPlaceId": "gp_capernaum",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.642,
+          32.825
+        ],
+        [
+          35.6014,
+          32.8473
+        ],
+        [
+          35.575,
+          32.874
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 5:21-43",
+      "notes": "可5:21-43 耶稣坐船又渡到西岸迦百农海边，医血漏妇人与睚鲁女儿"
+    },
+    {
+      "id": "mark_6_04",
+      "bookId": "mark",
+      "chapter": 6,
+      "beatIndex": 4,
+      "fromVerse": 45,
+      "toVerse": 52,
+      "fromPlaceId": "gp_bethsaida",
+      "toPlaceId": "gp_magdala",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.616,
+          32.874
+        ],
+        [
+          35.5752,
+          32.8532
+        ],
+        [
+          35.526,
+          32.842
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "headwind",
+      "pace": "normal",
+      "scriptureRef": "可 6:45-52",
+      "notes": "可6:45-52 门徒摇橹甚苦渡加利利海向革尼撒勒岸驶去"
+    },
+    {
+      "id": "mark_8_00",
+      "bookId": "mark",
+      "chapter": 8,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 9,
+      "fromPlaceId": "gp_gerasa",
+      "toPlaceId": "gp_magdala",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.6497,
+          32.8256
+        ],
+        [
+          35.612,
+          32.852
+        ],
+        [
+          35.5753,
+          32.8803
+        ],
+        [
+          35.554,
+          32.878
+        ],
+        [
+          35.5172,
+          32.8435
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 8:1-9",
+      "notes": "七饼数鱼喂饱四千人（匹配历史主干古道切片）"
+    },
+    {
+      "id": "mark_8_01",
+      "bookId": "mark",
+      "chapter": 8,
+      "beatIndex": 1,
+      "fromVerse": 10,
+      "toVerse": 21,
+      "fromPlaceId": "gp_magdala",
+      "toPlaceId": "gp_bethsaida",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.526,
+          32.842
+        ],
+        [
+          35.5752,
+          32.8532
+        ],
+        [
+          35.616,
+          32.874
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 8:10-21",
+      "notes": "可8:10-21 从大玛努他上船渡到对岸伯赛大"
+    },
+    {
+      "id": "mark_9_02",
+      "bookId": "mark",
+      "chapter": 9,
+      "beatIndex": 2,
+      "fromVerse": 30,
+      "toVerse": 32,
+      "fromPlaceId": "gp_caesarea_philippi",
+      "toPlaceId": "gp_capernaum",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.6942,
+          33.2484
+        ],
+        [
+          35.585,
+          33.36
+        ],
+        [
+          35.495,
+          33.485
+        ],
+        [
+          35.3758,
+          33.5606
+        ],
+        [
+          35.285,
+          33.415
+        ],
+        [
+          35.196,
+          33.2705
+        ],
+        [
+          35.34,
+          33.105
+        ],
+        [
+          35.485,
+          32.978
+        ],
+        [
+          35.5753,
+          32.8803
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 9:30-32",
+      "notes": "经加利利再言将被杀与复活（匹配历史主干古道切片）"
+    },
+    {
+      "id": "mark_10_02",
+      "bookId": "mark",
+      "chapter": 10,
+      "beatIndex": 2,
+      "fromVerse": 32,
+      "toVerse": 45,
+      "fromPlaceId": "gp_bethany_jordan",
+      "toPlaceId": "gp_jericho_nt",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.5471,
+          31.8371
+        ],
+        [
+          35.4342,
+          31.8535
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 10:32-45",
+      "notes": "上京路三言受难与服事人的救赎（匹配历史主干古道切片）"
+    },
+    {
+      "id": "mark_11_00",
+      "bookId": "mark",
+      "chapter": 11,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 11,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 11:1-11",
+      "notes": "骑驴驹进耶路撒冷察看圣殿（匹配历史主干古道切片）"
+    },
+    {
+      "id": "mark_11_01",
+      "bookId": "mark",
+      "chapter": 11,
+      "beatIndex": 1,
+      "fromVerse": 12,
+      "toVerse": 14,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 11:12-14",
+      "notes": "离伯大尼饿寻无花果树咒诅之（匹配历史主干古道切片）"
+    },
+    {
+      "id": "mark_11_03",
+      "bookId": "mark",
+      "chapter": 11,
+      "beatIndex": 3,
+      "fromVerse": 19,
+      "toVerse": 26,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 11:19-26",
+      "notes": "见树连根枯干论信心祷告饶恕（匹配历史主干古道切片）"
+    },
+    {
+      "id": "mark_13_00",
+      "bookId": "mark",
+      "chapter": 13,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 2,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_bethany_olives",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2614,
+          31.7714
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 13:1-2",
+      "notes": "出殿预言大殿石头不被留块（匹配历史主干古道切片）"
+    },
+    {
+      "id": "mark_14_04",
+      "bookId": "mark",
+      "chapter": 14,
+      "beatIndex": 4,
+      "fromVerse": 26,
+      "toVerse": 31,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_bethany_olives",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2614,
+          31.7714
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "可 14:26-31",
+      "notes": "往橄榄山预言鸡叫两遍前不认主（匹配历史主干古道切片）"
+    },
+    {
+      "id": "luke_2_00",
+      "bookId": "luke",
+      "chapter": 2,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 7,
+      "fromPlaceId": "gp_nazareth",
+      "toPlaceId": "gp_bethlehem",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2978,
+          32.7021
+        ],
+        [
+          35.3,
+          32.45
+        ],
+        [
+          35.28,
+          32.21
+        ],
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.2075,
+          31.7044
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "slow",
+      "scriptureRef": "路 2:1-7",
+      "notes": "路2:1-7 约瑟携怀有身孕的马利亚自加利利拿撒勒上犹太伯利恒报名上册"
+    },
+    {
+      "id": "luke_2_02",
+      "bookId": "luke",
+      "chapter": 2,
+      "beatIndex": 2,
+      "fromVerse": 21,
+      "toVerse": 38,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_nazareth",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.448,
+          31.862
+        ],
+        [
+          35.545,
+          32.265
+        ],
+        [
+          35.498,
+          32.502
+        ],
+        [
+          35.342,
+          32.615
+        ],
+        [
+          35.2978,
+          32.7021
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "路 2:21-38",
+      "notes": "圣殿献婴与西面亚拿颂赞（匹配历史主干古道切片）"
+    },
+    {
+      "id": "luke_2_03",
+      "bookId": "luke",
+      "chapter": 2,
+      "beatIndex": 3,
+      "fromVerse": 39,
+      "toVerse": 40,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_nazareth",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.448,
+          31.862
+        ],
+        [
+          35.545,
+          32.265
+        ],
+        [
+          35.498,
+          32.502
+        ],
+        [
+          35.342,
+          32.615
+        ],
+        [
+          35.2978,
+          32.7021
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "路 2:39-40",
+      "notes": "回拿撒勒孩子渐长强健（匹配历史主干古道切片）"
+    },
+    {
+      "id": "luke_2_04",
+      "bookId": "luke",
+      "chapter": 2,
+      "beatIndex": 4,
+      "fromVerse": 41,
+      "toVerse": 52,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_nazareth",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.448,
+          31.862
+        ],
+        [
+          35.545,
+          32.265
+        ],
+        [
+          35.498,
+          32.502
+        ],
+        [
+          35.342,
+          32.615
+        ],
+        [
+          35.2978,
+          32.7021
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "路 2:41-52",
+      "notes": "十二岁耶稣殿中与师问难（匹配历史主干古道切片）"
+    },
+    {
+      "id": "luke_8_02",
+      "bookId": "luke",
+      "chapter": 8,
+      "beatIndex": 2,
+      "fromVerse": 22,
+      "toVerse": 25,
+      "fromPlaceId": "gp_capernaum",
+      "toPlaceId": "gp_gerasa",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.575,
+          32.874
+        ],
+        [
+          35.6014,
+          32.8473
+        ],
+        [
+          35.642,
+          32.825
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "storm",
+      "pace": "normal",
+      "scriptureRef": "路 8:22-25",
+      "notes": "路8:22-25 门徒渡加利利湖往格拉森，狂风降在湖上主平静风浪"
+    },
+    {
+      "id": "luke_19_02",
+      "bookId": "luke",
+      "chapter": 19,
+      "beatIndex": 2,
+      "fromVerse": 28,
+      "toVerse": 44,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "路 19:28-44",
+      "notes": "骑驴下橄榄山进京哀哭（匹配历史主干古道切片）"
+    },
+    {
+      "id": "luke_21_02",
+      "bookId": "luke",
+      "chapter": 21,
+      "beatIndex": 2,
+      "fromVerse": 37,
+      "toVerse": 38,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_bethany_olives",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2614,
+          31.7714
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "路 21:37-38",
+      "notes": "日间殿里教训夜间宿橄榄山（匹配历史主干古道切片）"
+    },
+    {
+      "id": "luke_24_01",
+      "bookId": "luke",
+      "chapter": 24,
+      "beatIndex": 1,
+      "fromVerse": 13,
+      "toVerse": 32,
+      "fromPlaceId": "gp_jerusalem",
+      "toPlaceId": "gp_emmaus",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2354,
+          31.7781
+        ],
+        [
+          34.9894,
+          31.8394
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "slow",
+      "scriptureRef": "路 24:13-32",
+      "notes": "路24:13-32 七日头一日两门徒离耶路撒冷往二十五里外以马忤斯，主同行解经"
+    },
+    {
+      "id": "luke_24_02",
+      "bookId": "luke",
+      "chapter": 24,
+      "beatIndex": 2,
+      "fromVerse": 33,
+      "toVerse": 49,
+      "fromPlaceId": "gp_emmaus",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          34.9894,
+          31.8394
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "路 24:33-49",
+      "notes": "路24:33-49 两门徒连夜立时起身回耶路撒冷向十一个使徒报信"
+    },
+    {
+      "id": "luke_24_03",
+      "bookId": "luke",
+      "chapter": 24,
+      "beatIndex": 3,
+      "fromVerse": 50,
+      "toVerse": 53,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "路 24:50-53",
+      "notes": "伯大尼对面举手祝福被接升天（匹配历史主干古道切片）"
+    },
+    {
+      "id": "john_2_01",
+      "bookId": "john",
+      "chapter": 2,
+      "beatIndex": 1,
+      "fromVerse": 12,
+      "toVerse": 12,
+      "fromPlaceId": "gp_cana",
+      "toPlaceId": "gp_capernaum",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.3391,
+          32.7472
+        ],
+        [
+          35.2978,
+          32.7021
+        ],
+        [
+          35.3472,
+          32.6305
+        ],
+        [
+          35.465,
+          32.735
+        ],
+        [
+          35.5172,
+          32.8435
+        ],
+        [
+          35.554,
+          32.878
+        ],
+        [
+          35.5753,
+          32.8803
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "约 2:12",
+      "notes": "与母弟兄门徒下迦百农小住（匹配历史主干古道切片）"
+    },
+    {
+      "id": "john_4_01",
+      "bookId": "john",
+      "chapter": 4,
+      "beatIndex": 1,
+      "fromVerse": 43,
+      "toVerse": 54,
+      "fromPlaceId": "gp_sychar",
+      "toPlaceId": "gp_cana",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2852,
+          32.2096
+        ],
+        [
+          35.3,
+          32.56
+        ],
+        [
+          35.3391,
+          32.7472
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "约 4:43-54",
+      "notes": "约4:43-54 离撒玛利亚叙加经山道北上回到加利利迦拿"
+    },
+    {
+      "id": "john_6_00",
+      "bookId": "john",
+      "chapter": 6,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 15,
+      "fromPlaceId": "gp_capernaum",
+      "toPlaceId": "gp_bethsaida",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.575,
+          32.874
+        ],
+        [
+          35.5923,
+          32.8644
+        ],
+        [
+          35.616,
+          32.874
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "约 6:1-15",
+      "notes": "约6:1-15 耶稣渡过提比哩亚海（加利利海）往伯赛大东岸旷野"
+    },
+    {
+      "id": "john_6_01",
+      "bookId": "john",
+      "chapter": 6,
+      "beatIndex": 1,
+      "fromVerse": 16,
+      "toVerse": 21,
+      "fromPlaceId": "gp_bethsaida",
+      "toPlaceId": "gp_capernaum",
+      "tier": "S",
+      "mode": "galilee_boat",
+      "waypoints": [
+        [
+          35.616,
+          32.874
+        ],
+        [
+          35.5923,
+          32.8644
+        ],
+        [
+          35.575,
+          32.874
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "headwind",
+      "pace": "normal",
+      "scriptureRef": "约 6:16-21",
+      "notes": "约6:16-21 门徒黑夜摇橹渡海往迦百农，风翻海浪主履海面直抵所往之地"
+    },
+    {
+      "id": "john_7_00",
+      "bookId": "john",
+      "chapter": 7,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 13,
+      "fromPlaceId": "gp_capernaum",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.5753,
+          32.8803
+        ],
+        [
+          35.2978,
+          32.7021
+        ],
+        [
+          35.382,
+          32.585
+        ],
+        [
+          35.502,
+          32.502
+        ],
+        [
+          35.575,
+          32.32
+        ],
+        [
+          35.582,
+          32.08
+        ],
+        [
+          35.5471,
+          31.8371
+        ],
+        [
+          35.4342,
+          31.8535
+        ],
+        [
+          35.378,
+          31.832
+        ],
+        [
+          35.318,
+          31.805
+        ],
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "约 7:1-13",
+      "notes": "加利利游行不随弟兄上过节（匹配历史主干古道切片）"
+    },
+    {
+      "id": "john_8_00",
+      "bookId": "john",
+      "chapter": 8,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 11,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "约 8:1-11",
+      "notes": "殿里以指画地不定被拿妇人罪（匹配历史主干古道切片）"
+    },
+    {
+      "id": "john_11_00",
+      "bookId": "john",
+      "chapter": 11,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 16,
+      "fromPlaceId": "gp_bethany_jordan",
+      "toPlaceId": "gp_bethany_olives",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.5471,
+          31.8371
+        ],
+        [
+          35.4342,
+          31.8535
+        ],
+        [
+          35.378,
+          31.832
+        ],
+        [
+          35.318,
+          31.805
+        ],
+        [
+          35.2614,
+          31.7714
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "约 11:1-16",
+      "notes": "闻拉撒路病留两日往犹太（匹配历史主干古道切片）"
+    },
+    {
+      "id": "john_12_01",
+      "bookId": "john",
+      "chapter": 12,
+      "beatIndex": 1,
+      "fromVerse": 12,
+      "toVerse": 19,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "gp_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2354,
+          31.7781
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "约 12:12-19",
+      "notes": "众持棕枝喊和散那主骑驴入京（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_1_02",
+      "bookId": "acts",
+      "chapter": 1,
+      "beatIndex": 2,
+      "fromVerse": 12,
+      "toVerse": 14,
+      "fromPlaceId": "gp_bethany_olives",
+      "toPlaceId": "ap_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2614,
+          31.7714
+        ],
+        [
+          35.2455,
+          31.7785
+        ],
+        [
+          35.2345,
+          31.7767
+        ]
+      ],
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 1:12-14",
+      "notes": "回耶路撒冷楼房同心祷告（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_9_00",
+      "bookId": "acts",
+      "chapter": 9,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 9,
+      "fromPlaceId": "ap_jerusalem",
+      "toPlaceId": "ap_damascus",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2345,
+          31.7767
+        ],
+        [
+          34.89,
+          31.95
+        ],
+        [
+          34.75,
+          32.05
+        ],
+        [
+          34.84,
+          32.28
+        ],
+        [
+          34.89,
+          32.5
+        ],
+        [
+          35.18,
+          32.58
+        ],
+        [
+          35.53,
+          32.78
+        ],
+        [
+          35.58,
+          32.98
+        ],
+        [
+          35.72,
+          33.24
+        ],
+        [
+          36.3065,
+          33.5117
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 9:1-9",
+      "notes": "扫罗往大马色途中见大光呼召（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_9_03",
+      "bookId": "acts",
+      "chapter": 9,
+      "beatIndex": 3,
+      "fromVerse": 26,
+      "toVerse": 31,
+      "fromPlaceId": "ap_jerusalem",
+      "toPlaceId": "ap_tarsus",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.2345,
+          31.7767
+        ],
+        [
+          34.89,
+          31.95
+        ],
+        [
+          34.75,
+          32.05
+        ],
+        [
+          34.84,
+          32.28
+        ],
+        [
+          34.89,
+          32.5
+        ],
+        [
+          35.18,
+          32.58
+        ],
+        [
+          35.53,
+          32.78
+        ],
+        [
+          35.58,
+          32.98
+        ],
+        [
+          35.72,
+          33.24
+        ],
+        [
+          36.31,
+          33.51
+        ],
+        [
+          36.72,
+          34.02
+        ],
+        [
+          36.71,
+          34.73
+        ],
+        [
+          36.75,
+          35.13
+        ],
+        [
+          36.44,
+          35.56
+        ],
+        [
+          36.26,
+          35.92
+        ],
+        [
+          36.16,
+          36.2
+        ],
+        [
+          36.22,
+          36.49
+        ],
+        [
+          36.18,
+          36.85
+        ],
+        [
+          35.76,
+          36.96
+        ],
+        [
+          35.32,
+          36.99
+        ],
+        [
+          34.8952,
+          36.9165
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 9:26-31",
+      "notes": "巴拿巴引见扫罗并送往大数（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_10_01",
+      "bookId": "acts",
+      "chapter": 10,
+      "beatIndex": 1,
+      "fromVerse": 9,
+      "toVerse": 23,
+      "fromPlaceId": "ap_joppa",
+      "toPlaceId": "ap_caesarea",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          34.7503,
+          32.0543
+        ],
+        [
+          34.84,
+          32.28
+        ],
+        [
+          34.8906,
+          32.5008
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 10:9-23",
+      "notes": "彼得约帕见大布异象赴该撒利亚（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_11_02",
+      "bookId": "acts",
+      "chapter": 11,
+      "beatIndex": 2,
+      "fromVerse": 27,
+      "toVerse": 30,
+      "fromPlaceId": "ap_antioch_syria",
+      "toPlaceId": "ap_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          36.1604,
+          36.2021
+        ],
+        [
+          36.26,
+          35.92
+        ],
+        [
+          36.44,
+          35.56
+        ],
+        [
+          36.75,
+          35.13
+        ],
+        [
+          36.71,
+          34.73
+        ],
+        [
+          36.72,
+          34.02
+        ],
+        [
+          36.31,
+          33.51
+        ],
+        [
+          35.72,
+          33.24
+        ],
+        [
+          35.58,
+          32.98
+        ],
+        [
+          35.53,
+          32.78
+        ],
+        [
+          35.18,
+          32.58
+        ],
+        [
+          34.89,
+          32.5
+        ],
+        [
+          34.84,
+          32.28
+        ],
+        [
+          34.75,
+          32.05
+        ],
+        [
+          34.89,
+          31.95
+        ],
+        [
+          35.2345,
+          31.7767
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 11:27-30",
+      "notes": "亚迦布预言饥荒安提阿捐资（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_12_03",
+      "bookId": "acts",
+      "chapter": 12,
+      "beatIndex": 3,
+      "fromVerse": 20,
+      "toVerse": 25,
+      "fromPlaceId": "ap_caesarea",
+      "toPlaceId": null,
+      "tier": "B",
+      "mode": "aerial_cut",
+      "zoomProfile": "regional",
+      "pace": "normal",
+      "scriptureRef": "徒 12:20-25",
+      "notes": "平行叙事或公文异地切镜，仅做干净视角切镜，不渲染实体移动"
+    },
+    {
+      "id": "acts_13_01",
+      "bookId": "acts",
+      "chapter": 13,
+      "beatIndex": 1,
+      "fromVerse": 4,
+      "toVerse": 5,
+      "fromPlaceId": "ap_antioch_syria",
+      "toPlaceId": "ap_salamis",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          35.92,
+          36.12
+        ],
+        [
+          35.15,
+          35.8
+        ],
+        [
+          34.15,
+          35.25
+        ],
+        [
+          33.93,
+          35.18
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 13:4-5",
+      "notes": "徒13:4-5 自西流基港水面启航渡海至居比路撒拉米港水面（不经内陆开船）"
+    },
+    {
+      "id": "acts_13_03",
+      "bookId": "acts",
+      "chapter": 13,
+      "beatIndex": 3,
+      "fromVerse": 13,
+      "toVerse": 15,
+      "fromPlaceId": "ap_paphos",
+      "toPlaceId": "ap_antioch_pisidia",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          30.8532,
+          36.9606
+        ],
+        [
+          30.72,
+          37.55
+        ],
+        [
+          31.1889,
+          38.3056
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 13:13-15",
+      "notes": "徒13:13-14 抵别加后翻托罗斯山脉陆路北上彼西底安提阿"
+    },
+    {
+      "id": "acts_13_05",
+      "bookId": "acts",
+      "chapter": 13,
+      "beatIndex": 5,
+      "fromVerse": 42,
+      "toVerse": 52,
+      "fromPlaceId": "ap_antioch_pisidia",
+      "toPlaceId": "ap_iconium",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          31.1889,
+          38.3056
+        ],
+        [
+          32.4846,
+          37.8716
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 13:42-52",
+      "notes": "转向外邦人传道与被逐往以哥念（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_14_00",
+      "bookId": "acts",
+      "chapter": 14,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 7,
+      "fromPlaceId": "ap_iconium",
+      "toPlaceId": "ap_lystra",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          32.4846,
+          37.8716
+        ],
+        [
+          32.4547,
+          37.5753
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "urgent",
+      "scriptureRef": "徒 14:1-7",
+      "notes": "以哥念传道避石头逃往路司得（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_14_02",
+      "bookId": "acts",
+      "chapter": 14,
+      "beatIndex": 2,
+      "fromVerse": 19,
+      "toVerse": 20,
+      "fromPlaceId": "ap_lystra",
+      "toPlaceId": "ap_derbe",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          32.4547,
+          37.5753
+        ],
+        [
+          33.3686,
+          37.4342
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 14:19-20",
+      "notes": "保罗遭石头打昏后复起前往特庇（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_14_03",
+      "bookId": "acts",
+      "chapter": 14,
+      "beatIndex": 3,
+      "fromVerse": 21,
+      "toVerse": 23,
+      "fromPlaceId": "ap_derbe",
+      "toPlaceId": "ap_antioch_pisidia",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          33.3686,
+          37.4342
+        ],
+        [
+          32.45,
+          37.58
+        ],
+        [
+          32.48,
+          37.87
+        ],
+        [
+          31.1889,
+          38.3056
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 14:21-23",
+      "notes": "特庇传福音并回坚各城选立长老（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_14_04",
+      "bookId": "acts",
+      "chapter": 14,
+      "beatIndex": 4,
+      "fromVerse": 24,
+      "toVerse": 28,
+      "fromPlaceId": "ap_perga",
+      "toPlaceId": "ap_antioch_syria",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          30.69,
+          36.84
+        ],
+        [
+          32.75,
+          36.05
+        ],
+        [
+          34.8,
+          36.05
+        ],
+        [
+          35.92,
+          36.12
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 14:24-28",
+      "notes": "徒14:24-28 经别加下亚大利港水面，乘船横渡东北地中海回西流基港水面"
+    },
+    {
+      "id": "acts_15_00",
+      "bookId": "acts",
+      "chapter": 15,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 5,
+      "fromPlaceId": "ap_antioch_syria",
+      "toPlaceId": "ap_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          36.1604,
+          36.2021
+        ],
+        [
+          36.26,
+          35.92
+        ],
+        [
+          36.44,
+          35.56
+        ],
+        [
+          36.75,
+          35.13
+        ],
+        [
+          36.71,
+          34.73
+        ],
+        [
+          36.72,
+          34.02
+        ],
+        [
+          36.31,
+          33.51
+        ],
+        [
+          35.72,
+          33.24
+        ],
+        [
+          35.58,
+          32.98
+        ],
+        [
+          35.53,
+          32.78
+        ],
+        [
+          35.18,
+          32.58
+        ],
+        [
+          34.89,
+          32.5
+        ],
+        [
+          34.84,
+          32.28
+        ],
+        [
+          34.75,
+          32.05
+        ],
+        [
+          34.89,
+          31.95
+        ],
+        [
+          35.2345,
+          31.7767
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 15:1-5",
+      "notes": "割礼之争定规上耶路撒冷议事（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_15_02",
+      "bookId": "acts",
+      "chapter": 15,
+      "beatIndex": 2,
+      "fromVerse": 22,
+      "toVerse": 35,
+      "fromPlaceId": "ap_jerusalem",
+      "toPlaceId": "ap_antioch_syria",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          35.2345,
+          31.7767
+        ],
+        [
+          34.89,
+          31.95
+        ],
+        [
+          34.75,
+          32.05
+        ],
+        [
+          34.84,
+          32.28
+        ],
+        [
+          34.89,
+          32.5
+        ],
+        [
+          35.18,
+          32.58
+        ],
+        [
+          35.53,
+          32.78
+        ],
+        [
+          35.58,
+          32.98
+        ],
+        [
+          35.72,
+          33.24
+        ],
+        [
+          36.31,
+          33.51
+        ],
+        [
+          36.72,
+          34.02
+        ],
+        [
+          36.71,
+          34.73
+        ],
+        [
+          36.75,
+          35.13
+        ],
+        [
+          36.44,
+          35.56
+        ],
+        [
+          36.26,
+          35.92
+        ],
+        [
+          36.1604,
+          36.2021
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 15:22-35",
+      "notes": "差犹大西拉携书信赴安提阿（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_16_00",
+      "bookId": "acts",
+      "chapter": 16,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 5,
+      "fromPlaceId": "ap_derbe",
+      "toPlaceId": "ap_lystra",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          33.3686,
+          37.4342
+        ],
+        [
+          32.4547,
+          37.5753
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 16:1-5",
+      "notes": "路司得选提摩太交条规予各城（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_16_02",
+      "bookId": "acts",
+      "chapter": 16,
+      "beatIndex": 2,
+      "fromVerse": 11,
+      "toVerse": 11,
+      "fromPlaceId": "ap_troas",
+      "toPlaceId": "ap_neapolis",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          26.12,
+          39.75
+        ],
+        [
+          25.55,
+          40.42
+        ],
+        [
+          24.42,
+          40.92
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 16:11",
+      "notes": "徒16:11 从特罗亚港外海开船经撒摩特喇西外海抵尼亚波利海湾"
+    },
+    {
+      "id": "acts_17_01",
+      "bookId": "acts",
+      "chapter": 17,
+      "beatIndex": 1,
+      "fromVerse": 10,
+      "toVerse": 15,
+      "fromPlaceId": "ap_berea",
+      "toPlaceId": "ap_athens",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          22.2024,
+          40.5214
+        ],
+        [
+          22.58,
+          40.25
+        ],
+        [
+          23.25,
+          39.4
+        ],
+        [
+          24.22,
+          38.65
+        ],
+        [
+          24.05,
+          37.62
+        ],
+        [
+          23.7257,
+          37.9715
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 17:10-15",
+      "notes": "庇哩亚天天查考圣经与转赴雅典（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_18_02",
+      "bookId": "acts",
+      "chapter": 18,
+      "beatIndex": 2,
+      "fromVerse": 18,
+      "toVerse": 21,
+      "fromPlaceId": "ap_corinth",
+      "toPlaceId": "ap_ephesus",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          23.02,
+          37.88
+        ],
+        [
+          23.35,
+          37.66
+        ],
+        [
+          24.02,
+          37.55
+        ],
+        [
+          25.55,
+          37.78
+        ],
+        [
+          27.24,
+          37.94
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 18:18-21",
+      "notes": "徒18:18-21 坚革哩东港水面登船，绕阿提卡苏尼翁角南侧深海横渡爱琴海抵以弗所海湾"
+    },
+    {
+      "id": "acts_18_03",
+      "bookId": "acts",
+      "chapter": 18,
+      "beatIndex": 3,
+      "fromVerse": 22,
+      "toVerse": 23,
+      "fromPlaceId": "ap_caesarea",
+      "toPlaceId": "ap_antioch_syria",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          34.8906,
+          32.5008
+        ],
+        [
+          35.2345,
+          31.7767
+        ],
+        [
+          35.2,
+          32.28
+        ],
+        [
+          35.2,
+          33.27
+        ],
+        [
+          35.82,
+          34.45
+        ],
+        [
+          35.78,
+          35.52
+        ],
+        [
+          36.1604,
+          36.2021
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 18:22-23",
+      "notes": "徒18:22-23 该撒利亚登岸后上耶路撒冷问安，再循陆路北返叙利亚安提阿"
+    },
+    {
+      "id": "acts_18_04",
+      "bookId": "acts",
+      "chapter": 18,
+      "beatIndex": 4,
+      "fromVerse": 24,
+      "toVerse": 28,
+      "fromPlaceId": "ap_ephesus",
+      "toPlaceId": "ap_corinth",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          27.3414,
+          37.9411
+        ],
+        [
+          26.25,
+          37.82
+        ],
+        [
+          24.65,
+          37.75
+        ],
+        [
+          22.99,
+          37.88
+        ],
+        [
+          22.8789,
+          37.9056
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 18:24-28",
+      "notes": "亚波罗受教于以弗所往亚该亚（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_20_00",
+      "bookId": "acts",
+      "chapter": 20,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 6,
+      "fromPlaceId": "ap_ephesus",
+      "toPlaceId": "ap_troas",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          27.3414,
+          37.9411
+        ],
+        [
+          24.2869,
+          41.0131
+        ],
+        [
+          22.8789,
+          37.9056
+        ],
+        [
+          24.2869,
+          41.0131
+        ],
+        [
+          26.1536,
+          39.7567
+        ]
+      ],
+      "zoomProfile": "epic",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 20:1-6",
+      "notes": "徒20:1-6 离以弗所经马其顿与希腊巡回坚固众教会后抵特罗亚"
+    },
+    {
+      "id": "acts_20_02",
+      "bookId": "acts",
+      "chapter": 20,
+      "beatIndex": 2,
+      "fromVerse": 13,
+      "toVerse": 17,
+      "fromPlaceId": "ap_troas",
+      "toPlaceId": "ap_miletus",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          26.12,
+          39.75
+        ],
+        [
+          26.02,
+          39.46
+        ],
+        [
+          26.34,
+          39.44
+        ],
+        [
+          26.58,
+          39.08
+        ],
+        [
+          26.25,
+          38.37
+        ],
+        [
+          26.98,
+          37.66
+        ],
+        [
+          27.24,
+          37.53
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 20:13-17",
+      "notes": "徒20:13-17 自特罗亚外海绕巴巴角经亚朔南外海、莱斯沃斯东海峡、希俄斯与萨摩斯海峡抵米利都海湾"
+    },
+    {
+      "id": "acts_21_00",
+      "bookId": "acts",
+      "chapter": 21,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 7,
+      "fromPlaceId": "ap_miletus",
+      "toPlaceId": "ap_caesarea",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          27.24,
+          37.53
+        ],
+        [
+          27.2,
+          36.85
+        ],
+        [
+          28.18,
+          36.52
+        ],
+        [
+          29.22,
+          36.14
+        ],
+        [
+          32.15,
+          34.4
+        ],
+        [
+          35.04,
+          33.28
+        ],
+        [
+          34.94,
+          32.92
+        ],
+        [
+          34.82,
+          32.88
+        ],
+        [
+          34.86,
+          32.5
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 21:1-7",
+      "notes": "徒21:1-7 米利都海湾开船直行哥士海峡、罗得北外海、帕大喇外海，过居比路南岸与绕迦密山外海抵该撒利亚外海"
+    },
+    {
+      "id": "acts_21_02",
+      "bookId": "acts",
+      "chapter": 21,
+      "beatIndex": 2,
+      "fromVerse": 15,
+      "toVerse": 26,
+      "fromPlaceId": "ap_caesarea",
+      "toPlaceId": "ap_jerusalem",
+      "tier": "A",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          34.8906,
+          32.5008
+        ],
+        [
+          35.2345,
+          31.7767
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 21:15-26",
+      "notes": "上耶路撒冷见雅各并入殿行洁净（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_23_02",
+      "bookId": "acts",
+      "chapter": 23,
+      "beatIndex": 2,
+      "fromVerse": 23,
+      "toVerse": 35,
+      "fromPlaceId": "ap_jerusalem",
+      "toPlaceId": "ap_caesarea",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          35.2345,
+          31.7767
+        ],
+        [
+          34.8906,
+          32.5008
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 23:23-35",
+      "notes": "夜间重兵护送保罗至该撒利亚（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_25_00",
+      "bookId": "acts",
+      "chapter": 25,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 5,
+      "fromPlaceId": "ap_caesarea",
+      "toPlaceId": "ap_jerusalem",
+      "tier": "A",
+      "mode": "chariot_army",
+      "waypoints": [
+        [
+          34.8906,
+          32.5008
+        ],
+        [
+          34.97,
+          32.3
+        ],
+        [
+          34.93,
+          32.1
+        ],
+        [
+          34.89,
+          31.95
+        ],
+        [
+          35.11,
+          31.88
+        ],
+        [
+          35.18,
+          31.85
+        ],
+        [
+          35.2345,
+          31.7767
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 25:1-5",
+      "notes": "非斯都上耶路撒冷拒提保罗同返（匹配历史主干古道切片）"
+    },
+    {
+      "id": "acts_27_00",
+      "bookId": "acts",
+      "chapter": 27,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 5,
+      "fromPlaceId": "ap_caesarea",
+      "toPlaceId": "ap_myra",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          34.86,
+          32.5
+        ],
+        [
+          34.8,
+          32.68
+        ],
+        [
+          34.82,
+          32.88
+        ],
+        [
+          34.96,
+          33.1
+        ],
+        [
+          35.12,
+          33.29
+        ],
+        [
+          35.32,
+          33.56
+        ],
+        [
+          35.18,
+          34.3
+        ],
+        [
+          34.92,
+          35.15
+        ],
+        [
+          34.78,
+          35.75
+        ],
+        [
+          34.48,
+          35.98
+        ],
+        [
+          32.85,
+          35.95
+        ],
+        [
+          31.25,
+          36.1
+        ],
+        [
+          30.42,
+          36.12
+        ],
+        [
+          30.01,
+          36.235
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 27:1-5",
+      "notes": "徒27:1-5 亚大米田船自该撒利亚外海经迦密山海角西侧深海、西顿港外海，绕居比路东北背风岸与格利多尼亚角抵每拉"
+    },
+    {
+      "id": "acts_27_01",
+      "bookId": "acts",
+      "chapter": 27,
+      "beatIndex": 1,
+      "fromVerse": 6,
+      "toVerse": 8,
+      "fromPlaceId": "ap_myra",
+      "toPlaceId": "ap_fair_havens",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          29.99,
+          36.22
+        ],
+        [
+          29.22,
+          36.12
+        ],
+        [
+          28.55,
+          36.38
+        ],
+        [
+          28.18,
+          36.56
+        ],
+        [
+          27.42,
+          36.66
+        ],
+        [
+          27.2,
+          36.25
+        ],
+        [
+          26.75,
+          35.55
+        ],
+        [
+          26.42,
+          35.15
+        ],
+        [
+          26.25,
+          34.9
+        ],
+        [
+          25.75,
+          34.84
+        ],
+        [
+          24.81,
+          34.9
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "headwind",
+      "pace": "slow",
+      "scriptureRef": "徒 27:6-8",
+      "notes": "徒27:6-8 换乘亚力山太运麦巨舰逆风慢行经帕大喇外海、革尼土对面与马尔马里斯海峡，绕罗得岛西外海贴撒摩尼角抵佳澳"
+    },
+    {
+      "id": "acts_27_02",
+      "bookId": "acts",
+      "chapter": 27,
+      "beatIndex": 2,
+      "fromVerse": 9,
+      "toVerse": 13,
+      "fromPlaceId": "ap_fair_havens",
+      "toPlaceId": null,
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          24.81,
+          34.9
+        ],
+        [
+          24.74,
+          34.89
+        ],
+        [
+          24.58,
+          34.92
+        ]
+      ],
+      "endsAtSea": true,
+      "zoomProfile": "local",
+      "weather": "calm",
+      "pace": "slow",
+      "scriptureRef": "徒 27:9-13",
+      "notes": "徒27:9-13 趁微起南风离开佳澳湾绕利提诺角南侧驶向麦萨拉湾外海"
+    },
+    {
+      "id": "acts_27_03",
+      "bookId": "acts",
+      "chapter": 27,
+      "beatIndex": 3,
+      "fromVerse": 14,
+      "toVerse": 26,
+      "fromPlaceId": null,
+      "toPlaceId": null,
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          24.58,
+          34.92
+        ],
+        [
+          24.05,
+          34.76
+        ],
+        [
+          22.5,
+          34.95
+        ],
+        [
+          20.6,
+          35.2
+        ],
+        [
+          18.6,
+          35.48
+        ]
+      ],
+      "startsAtSea": true,
+      "endsAtSea": true,
+      "zoomProfile": "mediterranean",
+      "weather": "storm",
+      "pace": "drift",
+      "scriptureRef": "徒 27:14-26",
+      "notes": "徒27:14-26 狂风友拉革罗自克里特山地扑下，经高大岛南侧背风面飘入亚底亚海东段"
+    },
+    {
+      "id": "acts_27_04",
+      "bookId": "acts",
+      "chapter": 27,
+      "beatIndex": 4,
+      "fromVerse": 27,
+      "toVerse": 38,
+      "fromPlaceId": null,
+      "toPlaceId": null,
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          18.6,
+          35.48
+        ],
+        [
+          16.5,
+          35.72
+        ],
+        [
+          14.85,
+          35.92
+        ],
+        [
+          14.55,
+          35.95
+        ]
+      ],
+      "startsAtSea": true,
+      "endsAtSea": true,
+      "zoomProfile": "mediterranean",
+      "weather": "storm",
+      "pace": "drift",
+      "scriptureRef": "徒 27:27-38",
+      "notes": "徒27:27-38 第十四夜亚底亚海飘流渐近陆地，夜探水深二十至十五丈并砍断小船"
+    },
+    {
+      "id": "acts_27_05",
+      "bookId": "acts",
+      "chapter": 27,
+      "beatIndex": 5,
+      "fromVerse": 39,
+      "toVerse": 44,
+      "fromPlaceId": null,
+      "toPlaceId": "ap_malta",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          14.55,
+          35.95
+        ],
+        [
+          14.42,
+          35.962
+        ],
+        [
+          14.395,
+          35.955
+        ]
+      ],
+      "startsAtSea": true,
+      "zoomProfile": "local",
+      "weather": "storm",
+      "pace": "urgent",
+      "scriptureRef": "徒 27:39-44",
+      "notes": "徒27:39-44 天亮见海湾斩锚驶向圣保罗湾两水夹流浅滩搁浅"
+    },
+    {
+      "id": "acts_28_02",
+      "bookId": "acts",
+      "chapter": 28,
+      "beatIndex": 2,
+      "fromVerse": 11,
+      "toVerse": 12,
+      "fromPlaceId": "ap_malta",
+      "toPlaceId": "ap_syracuse",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          14.395,
+          35.955
+        ],
+        [
+          14.85,
+          36.45
+        ],
+        [
+          15.31,
+          37.05
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 28:11-12",
+      "notes": "徒28:11-12 过冬三月后乘丢斯双子记号亚力山太船北航马耳他海峡泊叙拉古港水面"
+    },
+    {
+      "id": "acts_28_03",
+      "bookId": "acts",
+      "chapter": 28,
+      "beatIndex": 3,
+      "fromVerse": 13,
+      "toVerse": 13,
+      "fromPlaceId": "ap_syracuse",
+      "toPlaceId": "ap_puteoli",
+      "tier": "S",
+      "mode": "roman_ship",
+      "waypoints": [
+        [
+          15.31,
+          37.05
+        ],
+        [
+          15.46,
+          37.65
+        ],
+        [
+          15.63,
+          38.11
+        ],
+        [
+          15.63,
+          38.28
+        ],
+        [
+          15.1,
+          38.95
+        ],
+        [
+          14.62,
+          39.85
+        ],
+        [
+          14.12,
+          40.81
+        ]
+      ],
+      "zoomProfile": "mediterranean",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 28:13",
+      "notes": "徒28:13 从叙拉古港水面绕行利基翁外海，起南风过墨西拿海峡第勒尼安海抵部丢利海湾"
+    },
+    {
+      "id": "acts_28_04",
+      "bookId": "acts",
+      "chapter": 28,
+      "beatIndex": 4,
+      "fromVerse": 14,
+      "toVerse": 16,
+      "fromPlaceId": "ap_puteoli",
+      "toPlaceId": "ap_rome",
+      "tier": "S",
+      "mode": "foot_party",
+      "waypoints": [
+        [
+          14.12,
+          40.8225
+        ],
+        [
+          14.25,
+          41.08
+        ],
+        [
+          13.25,
+          41.29
+        ],
+        [
+          12.99,
+          41.48
+        ],
+        [
+          12.86,
+          41.58
+        ],
+        [
+          12.4853,
+          41.8925
+        ]
+      ],
+      "zoomProfile": "regional",
+      "weather": "calm",
+      "pace": "normal",
+      "scriptureRef": "徒 28:14-16",
+      "notes": "徒28:14-16 经卡普阿入亚壁古道，经特拉奇纳、亚比乌市、三馆进罗马"
+    },
+    {
+      "id": "1cor_1_00",
+      "bookId": "1cor",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 9,
+      "fromPlaceId": "ap_ephesus",
+      "toPlaceId": "ap_corinth",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "林前 1:1-9",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "1cor_16_01",
+      "bookId": "1cor",
+      "chapter": 16,
+      "beatIndex": 1,
+      "fromVerse": 13,
+      "toVerse": 24,
+      "fromPlaceId": "ap_ephesus",
+      "toPlaceId": "ap_corinth",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "林前 16:13-24",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "2cor_1_00",
+      "bookId": "2cor",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 11,
+      "fromPlaceId": "ap_philippi",
+      "toPlaceId": "ap_corinth",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "林后 1:1-11",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "2cor_13_00",
+      "bookId": "2cor",
+      "chapter": 13,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 14,
+      "fromPlaceId": "ap_philippi",
+      "toPlaceId": "ap_corinth",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "林后 13:1-14",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "eph_1_00",
+      "bookId": "eph",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 14,
+      "fromPlaceId": "ap_rome",
+      "toPlaceId": "ap_ephesus",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "弗 1:1-14",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "eph_6_02",
+      "bookId": "eph",
+      "chapter": 6,
+      "beatIndex": 2,
+      "fromVerse": 21,
+      "toVerse": 24,
+      "fromPlaceId": "ap_rome",
+      "toPlaceId": "ap_ephesus",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "弗 6:21-24",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "phil_1_00",
+      "bookId": "phil",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 11,
+      "fromPlaceId": "ap_rome",
+      "toPlaceId": "ap_philippi",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "腓 1:1-11",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "phil_4_02",
+      "bookId": "phil",
+      "chapter": 4,
+      "beatIndex": 2,
+      "fromVerse": 21,
+      "toVerse": 23,
+      "fromPlaceId": "ap_rome",
+      "toPlaceId": "ap_philippi",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "腓 4:21-23",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "col_1_00",
+      "bookId": "col",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 14,
+      "fromPlaceId": "ap_rome",
+      "toPlaceId": "ap_laodicea",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "西 1:1-14",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "col_4_01",
+      "bookId": "col",
+      "chapter": 4,
+      "beatIndex": 1,
+      "fromVerse": 7,
+      "toVerse": 18,
+      "fromPlaceId": "ap_rome",
+      "toPlaceId": "ap_laodicea",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "西 4:7-18",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "1thess_1_00",
+      "bookId": "1thess",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 10,
+      "fromPlaceId": "ap_corinth",
+      "toPlaceId": "ap_thessalonica",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "帖前 1:1-10",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "1thess_5_01",
+      "bookId": "1thess",
+      "chapter": 5,
+      "beatIndex": 1,
+      "fromVerse": 12,
+      "toVerse": 28,
+      "fromPlaceId": "ap_corinth",
+      "toPlaceId": "ap_thessalonica",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "帖前 5:12-28",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "2thess_1_00",
+      "bookId": "2thess",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 12,
+      "fromPlaceId": "ap_corinth",
+      "toPlaceId": "ap_thessalonica",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "帖后 1:1-12",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "2thess_3_00",
+      "bookId": "2thess",
+      "chapter": 3,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 18,
+      "fromPlaceId": "ap_corinth",
+      "toPlaceId": "ap_thessalonica",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "帖后 3:1-18",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "phlm_1_00",
+      "bookId": "phlm",
+      "chapter": 1,
+      "beatIndex": 0,
+      "fromVerse": 1,
+      "toVerse": 7,
+      "fromPlaceId": "ap_rome",
+      "toPlaceId": "ap_laodicea",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "门 1:1-7",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    },
+    {
+      "id": "phlm_1_02",
+      "bookId": "phlm",
+      "chapter": 1,
+      "beatIndex": 2,
+      "fromVerse": 22,
+      "toVerse": 25,
+      "fromPlaceId": "ap_rome",
+      "toPlaceId": "ap_laodicea",
+      "tier": "B",
+      "mode": "epistle_courier",
+      "zoomProfile": "mediterranean",
+      "pace": "normal",
+      "scriptureRef": "门 1:22-25",
+      "notes": "书信写致或传书对象切换，不渲染实体车船沿线移动"
+    }
+  ]
+}

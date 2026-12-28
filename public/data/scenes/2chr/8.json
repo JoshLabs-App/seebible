@@ -1,0 +1,246 @@
+{
+ "book": "2chr",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "所罗门建造耶和华殿和王宫，二十年才完毕；他重新修筑希兰所送的城邑，使以色列人住在那里，往哈马琐巴攻取其地，建造达莫和积货城、上下伯和仑等有墙有门有闩的保障城，并屯车马的城。国中剩下的外邦人被挑作服苦的奴仆，以色列人则作战士、军长、车兵长、马兵长，另有二百五十督工。他将法老的女儿带出大卫城、上到为她建造的宫里，又在廊子前所筑的坛上献燔祭，派定祭司班次，利未人和守门的各尽其职。后来所罗门往以东地靠海的以旬迦别和以禄去，希兰差遣臣仆送船只，同到俄斐得了四百五十他连得金子。",
+ "place": {
+  "id": "ex_gibeon",
+  "zh": "下伯和仑 · 耶路撒冷 · 以旬迦别",
+  "ref": "代下 8:5"
+ },
+ "time": {
+  "zh": "所罗门建造完毕后的日子",
+  "ref": "代下 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "solomon_cities",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "重新修筑希兰所送的城邑，往哈马琐巴攻取其地，建造保障城",
+   "ref": "代下 8:2",
+   "verses": "1-10",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "fortified_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    -1.2
+   ],
+   "action": "上下伯和仑等保障城，有墙有门有闩",
+   "ref": "代下 8:5",
+   "verses": "2-10",
+   "registered": true
+  },
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1.3
+   ],
+   "action": "保障城的门，有闩",
+   "ref": "代下 8:5",
+   "verses": "5-6",
+   "registered": true
+  },
+  {
+   "id": "forced_labor",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.2
+   ],
+   "action": "国中剩下不属以色列人的赫人、亚摩利人等的后裔，作服苦的奴仆",
+   "ref": "代下 8:7",
+   "verses": "7-8",
+   "registered": true,
+   "label": "服苦者",
+   "count": 5
+  },
+  {
+   "id": "israel_warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.7
+   ],
+   "action": "以色列人作所罗门的战士、军长、车兵长、马兵长",
+   "ref": "代下 8:9",
+   "verses": "9-9",
+   "registered": true,
+   "label": "战士",
+   "count": 4
+  },
+  {
+   "id": "overseers",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.9
+   ],
+   "action": "二百五十督工的，监管工人",
+   "ref": "代下 8:10",
+   "verses": "10-10",
+   "registered": true,
+   "label": "督工",
+   "count": 3
+  },
+  {
+   "id": "solomon_jer",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.3
+   ],
+   "action": "将法老的女儿带出大卫城上到为她建造的宫里，在坛上献燔祭",
+   "ref": "代下 8:11",
+   "verses": "11-16",
+   "registered": true,
+   "label": "所罗门",
+   "enterFrom": "solomon_cities"
+  },
+  {
+   "id": "pharaoh_daughter",
+   "asset": "person.wife.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "法老的女儿，被带出大卫城上到为她建造的宫里",
+   "ref": "代下 8:11",
+   "verses": "11-11",
+   "registered": true,
+   "label": "法老女",
+   "enterFrom": "solomon_jer"
+  },
+  {
+   "id": "new_palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.1
+   ],
+   "action": "为法老的女儿建造的宫",
+   "ref": "代下 8:11",
+   "verses": "11-11",
+   "registered": true
+  },
+  {
+   "id": "burnt_altar",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.2
+   ],
+   "action": "廊子前所罗门筑的耶和华的坛，献燔祭",
+   "ref": "代下 8:12",
+   "verses": "12-16",
+   "registered": true
+  },
+  {
+   "id": "priests",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.8
+   ],
+   "action": "祭司按班次各供己事",
+   "ref": "代下 8:14",
+   "verses": "13-16",
+   "registered": true,
+   "label": "祭司",
+   "count": 3
+  },
+  {
+   "id": "solomon_gulf",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.4
+   ],
+   "action": "往以东地靠海的以旬迦别和以禄去",
+   "ref": "代下 8:17",
+   "verses": "17-18",
+   "registered": true,
+   "label": "所罗门",
+   "enterFrom": "solomon_jer"
+  },
+  {
+   "id": "hiram_servants",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.3,
+    0.5
+   ],
+   "action": "希兰差遣的臣仆和熟悉泛海的仆人，送船只到所罗门那里",
+   "ref": "代下 8:18",
+   "verses": "17-18",
+   "registered": true,
+   "label": "希兰臣仆",
+   "count": 3
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "修筑保障城役使外邦人",
+   "focus": [
+    "solomon_cities",
+    "fortified_city",
+    "city_gate",
+    "forced_labor",
+    "israel_warriors",
+    "overseers"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-16",
+   "title": "法老女儿住宫并在坛上献祭",
+   "focus": [
+    "solomon_jer",
+    "pharaoh_daughter",
+    "new_palace",
+    "burnt_altar",
+    "priests"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-18",
+   "title": "往以旬迦别去并从俄斐得金子",
+   "focus": [
+    "solomon_gulf",
+    "hiram_servants"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

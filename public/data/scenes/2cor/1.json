@@ -1,0 +1,80 @@
+{
+  "book": "2cor",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "保罗同兄弟提摩太致信哥林多教会及亚该亚众圣徒，颂赞发慈悲赐各样安慰的神，追述在亚西亚遭遇极重苦难力不能胜、断定必死却蒙神搭救及众人为之代祷。以良心见证昔日与西拉、提摩太所传基督之道没有是而又非，说明原意先经哥林多往马其顿再回，后来未去是为宽容他们，并非辖管信心。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）（致哥林多）",
+    "ref": "林后 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "林后 1:1",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.4
+      ],
+      "action": "保罗在马其顿写信安慰哥林多教会",
+      "ref": "林后 1:1",
+      "verses": "1-24",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        0.7,
+        -0.5
+      ],
+      "action": "兄弟提摩太同保罗具名写信",
+      "ref": "林后 1:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "提摩太"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "问安并述亚西亚苦难安慰",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "timothy"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-24",
+      "title": "分诉未往哥林多非反复",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

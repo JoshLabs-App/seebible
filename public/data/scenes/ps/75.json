@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 75,
+  "status": "reviewed",
+  "description": "亚萨称谢述说神奇妙作为，传达神按所定日期正直审判、曾立定地柱子的宣告，警戒狂傲凶恶人不可举角高傲，因高举唯独出于耶和华，恶人必喝尽神手中起沫的杯，其角必被砍断而义人的角必被高举。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 75:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 75:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 75:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "宣示唯有神能高举与施行审判",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

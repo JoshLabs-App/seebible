@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 96,
+  "status": "reviewed",
+  "description": "诗人呼召全地向耶和华唱新歌，在列邦中述说他的荣耀奇事，宣告外邦诸神属虚无唯耶和华创造诸天；劝民中万族拿供物进入他的院宇以圣洁妆饰敬拜，愿天、地、海、田与林中树木一同欢呼迎接神来按公义审判全地。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 96:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 96:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 96:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "向万民唱新歌传扬神来审判",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

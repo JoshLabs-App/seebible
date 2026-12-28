@@ -1,0 +1,60 @@
+{
+  "book": "prov",
+  "chapter": 10,
+  "status": "reviewed",
+  "description": "所罗门箴言正编起首：逐句对比智慧之子与愚昧之子、手勤与手懒、夏天聚敛与收割沉睡；指出义人的口是生命泉源、耶和华的道是正直人保障，敬畏神使人日子加多。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 10:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 10:1",
+      "verses": "1-32",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "所罗门箴言书卷",
+      "ref": "箴 10:1",
+      "verses": "1-32",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-32",
+      "title": "所罗门箴言：义人与恶人对比",
+      "focus": [
+        "solomon",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

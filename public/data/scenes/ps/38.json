@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 38,
+  "status": "reviewed",
+  "description": "大卫的记念诗，因罪孽高过头如重担、伤处发臭流脓、浑身疼痛拳曲、眼中无光，求神勿在烈怒中责备惩罚；面对良朋密友与亲戚本家远远站立、仇敌设下网罗、自己如聋哑不开口回话，坦承罪孽忧愁并呼求拯救的主快快帮助。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 38:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 38:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 38:1",
+      "verses": "1-22",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "病痛与亲友远离中认罪求救",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

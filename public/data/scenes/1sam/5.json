@@ -1,0 +1,176 @@
+{
+ "book": "1sam",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "非利士人将约柜抬进亚实突大衮庙，连两日清早大衮皆仆倒在约柜前，次日头与两手在门槛折断；神又使亚实突人及四境生痔疮。众首领将约柜运往迦特，全城惊慌大小生痔疮；再送到以革伦，城中人有惊慌死者、未死生痔疮，合城呼号求送回约柜。",
+ "place": {
+  "id": "ex_ashdod",
+  "zh": "亚实突 · 迦特 · 以革伦",
+  "ref": "撒上 5:1"
+ },
+ "time": {
+  "zh": "次日清早至合城呼号",
+  "ref": "撒上 5:3",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "dagon_temple",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2,
+    -1.8
+   ],
+   "action": "亚实突的大衮庙与庙门门槛",
+   "ref": "撒上 5:2",
+   "verses": "1-7",
+   "registered": true
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    -2,
+    -0.5
+   ],
+   "action": "神耶和华的约柜，依次被抬进亚实突、运往迦特、送到以革伦",
+   "ref": "撒上 5:1",
+   "verses": "1-12",
+   "registered": true,
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.2,
+      -0.4
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      2.2,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ashdod_people",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    0.4
+   ],
+   "action": "清早见大衮仆倒断手、又遭痔疮之灾的亚实突人",
+   "ref": "撒上 5:3",
+   "verses": "3-7",
+   "registered": true,
+   "label": "亚实突人"
+  },
+  {
+   "id": "philistine_lords",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.8
+   ],
+   "action": "聚集商议如何处置以色列神约柜的非利士众首领",
+   "ref": "撒上 5:8",
+   "verses": "8-11",
+   "registered": true,
+   "label": "众首领"
+  },
+  {
+   "id": "gath_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.8
+   ],
+   "action": "非利士城邑迦特",
+   "ref": "撒上 5:8",
+   "verses": "8-9",
+   "registered": true
+  },
+  {
+   "id": "gath_people",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "action": "遭神手攻击、无论大小皆生痔疮惊慌的迦特人",
+   "ref": "撒上 5:9",
+   "verses": "8-9",
+   "registered": true,
+   "label": "迦特城人"
+  },
+  {
+   "id": "ekron_city",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.8
+   ],
+   "action": "非利士城邑以革伦",
+   "ref": "撒上 5:10",
+   "verses": "10-12",
+   "registered": true
+  },
+  {
+   "id": "ekron_people",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.5,
+    0.5
+   ],
+   "action": "合城喊嚷呼号求送回约柜的以革伦人",
+   "ref": "撒上 5:10",
+   "verses": "10-12",
+   "registered": true,
+   "label": "以革伦人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "亚实突大衮庙 · 偶像仆倒断肢",
+   "focus": [
+    "dagon_temple",
+    "ark",
+    "ashdod_people"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-9",
+   "title": "运往迦特 · 全城生疮惊慌",
+   "focus": [
+    "ark",
+    "philistine_lords",
+    "gath_city",
+    "gath_people"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "10-12",
+   "title": "送至以革伦 · 合城呼号送回",
+   "focus": [
+    "ark",
+    "philistine_lords",
+    "ekron_city",
+    "ekron_people"
+   ]
+  }
+ ]
+}

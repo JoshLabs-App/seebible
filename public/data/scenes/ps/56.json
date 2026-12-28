@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 56,
+  "status": "reviewed",
+  "description": "非利士人在迦特拿住大卫时，仇敌终日埋伏窥探要吞灭他。大卫呼求神记数他的流离、将他的眼泪装在皮袋里并记在册子上，宣告自己倚靠神的话必不惧怕，并要向神献上感谢祭。",
+  "place": {
+    "id": "ke_gath",
+    "zh": "非利士迦特",
+    "ref": "诗 56:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 56:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 56:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "在迦特被非利士人拿住时祈祷",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

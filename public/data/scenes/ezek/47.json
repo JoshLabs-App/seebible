@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 47,
+ "status": "reviewed",
+ "description": "见殿门槛下有水往东流出，每量一千肘渐深至踝、膝、腰终成可洑大河，使盐海变甜百物生活、渔夫张网、两岸树木月月结果治病；末了划定以色列地四界并准寄居外人同得地业。（新圣殿与新地异象章，按规则不将异象圣殿画为实物，呈现以西结持苇领受并记录异象的安静背景。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 47:1"
+ },
+ "time": {
+  "zh": "被掳第二十五年年初",
+  "ref": "结 47:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 47:1",
+   "verses": "1-23",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 47:1",
+   "verses": "1-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-23",
+   "title": "异象殿下生命水医盐海与地界",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

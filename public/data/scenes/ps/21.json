@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 21,
+  "status": "reviewed",
+  "description": "大卫歌颂王因耶和华的能力与救恩欢喜；神以美福迎接王，把精金的冠冕戴在他头上并赐下长寿尊荣；王因倚靠至高者的慈爱永不动摇，而神的手必搜出一切仇敌使之如在火炉中、搭箭射退，会众同声唱诗颂赞神的大能。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 21:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 21:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 21:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "王因耶和华的能力欢喜",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

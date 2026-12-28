@@ -1,0 +1,97 @@
+{
+  "book": "1thess",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "嘱咐照所领受教训更加勉励讨神喜悦，成为圣洁远避淫行；赞许相爱并劝更加勉励，立志作安静人办自己事亲手作工向外人行事端正不缺。安慰悲伤者不必像无指望外人忧愁，指明主必亲自从天降临有天使长声音与神号吹响，在基督里死了的人必先复活，活着存留者一同被提到云里在空中与主相遇永远同在。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致帖撒罗尼迦教会）",
+    "ref": "帖前 4:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "帖前 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "帖前 4:9",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "保罗同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 4:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.5
+      ],
+      "action": "西拉同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 4:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "西拉"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "提摩太同在写信处致信帖撒罗尼迦教会",
+      "ref": "帖前 4:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "提摩太"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "劝勉成圣远避淫行与作工",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-18",
+      "title": "主降临号响死人复活被提",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    }
+  ]
+}

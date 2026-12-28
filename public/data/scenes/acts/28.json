@@ -1,0 +1,272 @@
+{
+  "book": "acts",
+  "chapter": 28,
+  "status": "reviewed",
+  "description": "登岸始知岛名米利大，土人雨冷生火接待；保罗拾柴放火遇毒蛇咬手，甩入火中毫发无损，土人从疑为凶手转为惊呼他是神。岛长部百流尽情款待三日，保罗祷告按手医好其父热病与痢疾；岛上其余病人陆续来得医治，众人尊敬并于启航时供给所需。在岛过冬三个月后，众人上了以「丢斯双子」为记的亚力山太船往前行，到达叙拉古海口停泊三日。从叙拉古绕行来到利基翁，过了一天起了南风，第二天便顺风来到义大利的部丢利。保罗在部丢利与弟兄同住七日后前往罗马，罗马弟兄迎至亚比乌市和三馆使之壮胆；进罗马后保罗蒙准与一兵看守另住一处。保罗邀罗马犹太首领从早到晚讲明神国与耶稣，见人有信有不信遂宣告救恩传于外邦人；在所租房子足住两年放胆接待传道。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "米利大岸边 · 亚壁古道与罗马租屋",
+    "ref": "徒 28:1,14,30"
+  },
+  "time": {
+    "zh": "从早到晚讲论神国",
+    "ref": "徒 28:23",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "fire",
+      "asset": "prop.charcoal_fire",
+      "anchor": "center",
+      "at": [
+        -2,
+        0.5
+      ],
+      "action": "米利大土人因下雨天冷生起接待众人的火堆",
+      "ref": "徒 28:2",
+      "verses": "1-6",
+      "registered": true
+    },
+    {
+      "id": "viper",
+      "asset": "fauna.serpent",
+      "anchor": "center",
+      "at": [
+        -1.3,
+        0.6
+      ],
+      "action": "一条毒蛇因热出来咬住保罗的手，保罗把蛇甩在火里无伤",
+      "ref": "徒 28:3",
+      "verses": "3-5",
+      "registered": true
+    },
+    {
+      "id": "ship",
+      "asset": "prop.roman_grain_ship",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        1.6
+      ],
+      "action": "以丢斯双子为记过冬的亚历山大船（贴岸）",
+      "ref": "徒 28:11",
+      "verses": "11-13",
+      "registered": true,
+      "scale": 1.5
+    },
+    {
+      "id": "appian_way",
+      "asset": "building.rome_appian_way",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -2.1
+      ],
+      "action": "罗马亚壁古道，弟兄们到亚比乌市和三馆迎接",
+      "ref": "徒 28:15",
+      "verses": "14-16",
+      "registered": true
+    },
+    {
+      "id": "house_arrest",
+      "asset": "building.rome_house_arrest",
+      "anchor": "center",
+      "at": [
+        2.1,
+        -2.1
+      ],
+      "action": "保罗在罗马自己所租的房子，足足两年放胆传讲神国",
+      "ref": "徒 28:30",
+      "verses": "17-31",
+      "registered": true
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        1.5,
+        0.7
+      ],
+      "action": "保罗为以色列人所指望的被这链子捆锁",
+      "ref": "徒 28:20",
+      "verses": "17-31",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -0.3
+      ],
+      "action": "米利大抖蛇医治部百流之父，抵罗马租屋两年放胆传道",
+      "ref": "徒 28:3",
+      "verses": "1-31",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 14,
+          "at": [
+            0.3,
+            -0.3
+          ]
+        },
+        {
+          "from": 17,
+          "at": [
+            1.6,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke",
+      "asset": "person.luke.adult",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -0.3
+      ],
+      "action": "路加同行经米利大、叙拉古、部丢利抵达罗马",
+      "ref": "徒 28:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "路加",
+      "walk": [
+        {
+          "from": 14,
+          "at": [
+            -0.5,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publius",
+      "asset": "person.publius.official",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.5
+      ],
+      "action": "米利大岛长部百流尽情款待众人三日，其父热病得医治",
+      "ref": "徒 28:7",
+      "verses": "7-10",
+      "registered": true,
+      "label": "部百流"
+    },
+    {
+      "id": "believers_welcome",
+      "asset": "person.group_early_church_believers",
+      "anchor": "center",
+      "at": [
+        0.9,
+        0.3
+      ],
+      "action": "罗马弟兄听见保罗来，远到亚比乌市和三馆迎接",
+      "ref": "徒 28:15",
+      "verses": "15-16",
+      "registered": true,
+      "label": "众弟兄"
+    },
+    {
+      "id": "jews_rome",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.3
+      ],
+      "action": "罗马犹太人首领与众犹太人来寓所听保罗从早到晚讲论神国",
+      "ref": "徒 28:17",
+      "verses": "17-29",
+      "registered": true,
+      "label": "犹太众人"
+    },
+    {
+      "id": "visitors_rome",
+      "asset": "person.group_early_church_believers",
+      "anchor": "center",
+      "at": [
+        2.5,
+        0.3
+      ],
+      "action": "凡来保罗租屋见他听讲神国之道的人他全都接待",
+      "ref": "徒 28:30",
+      "verses": "30-31",
+      "registered": true,
+      "label": "来访众人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "米利大岸边生火毒蛇咬手竟无伤",
+      "focus": [
+        "fire",
+        "viper",
+        "paul",
+        "luke"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-10",
+      "title": "岛长部百流父与全岛病人得医治",
+      "focus": [
+        "paul",
+        "luke",
+        "publius"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "11-12",
+      "title": "过冬三月乘双子记号船泊叙拉古",
+      "focus": [
+        "ship",
+        "paul",
+        "luke"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "13",
+      "title": "绕行利基翁借南风次日抵部丢利",
+      "focus": [
+        "ship",
+        "paul",
+        "luke"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "14-16",
+      "title": "部丢利遇弟兄遂进罗马城居留",
+      "focus": [
+        "appian_way",
+        "paul",
+        "luke",
+        "believers_welcome"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "17-31",
+      "title": "罗马租屋两年放胆传讲神国之道",
+      "focus": [
+        "house_arrest",
+        "chains",
+        "paul",
+        "jews_rome",
+        "visitors_rome"
+      ]
+    }
+  ]
+}

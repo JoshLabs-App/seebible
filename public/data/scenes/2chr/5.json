@@ -1,0 +1,286 @@
+{
+ "book": "2chr",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "所罗门作完耶和华殿的工，把大卫分别为圣的金银和器皿放在神殿的府库里，招聚以色列的长老、支派首领和族长，要把约柜从大卫城锡安运上来。利未人抬起约柜，祭司利未人又带上会幕和圣器具，所罗门与全会众在约柜前献牛羊为祭，多得不可胜数。祭司把约柜抬进至圣所，放在两个基路伯的翅膀底下；歌唱的利未人亚萨、希幔、耶杜顿和众子弟兄穿细麻布衣服站在坛东边，敲钹鼓瑟弹琴，同着一百二十个祭司吹号，那时耶和华的殿有云充满，祭司不能站立供职。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "代下 5:2"
+ },
+ "time": {
+  "zh": "七月节前",
+  "ref": "代下 5:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "solomon",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    0.7
+   ],
+   "action": "作完殿工，招聚长老，在约柜前献牛羊为祭",
+   "ref": "代下 5:6",
+   "verses": "1-6",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "treasury_vessels",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    2.3,
+    -1.0
+   ],
+   "action": "大卫分别为圣的金银和器皿，放在神殿的府库里",
+   "ref": "代下 5:1",
+   "verses": "1-1",
+   "registered": true,
+   "count": 3
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.4
+   ],
+   "action": "以色列的长老、支派首领和族长聚集到耶路撒冷",
+   "ref": "代下 5:2",
+   "verses": "2-6",
+   "registered": true,
+   "label": "众长老"
+  },
+  {
+   "id": "levites_carry",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.1
+   ],
+   "action": "利未人抬起约柜",
+   "ref": "代下 5:4",
+   "verses": "4-6",
+   "registered": true,
+   "label": "利未人",
+   "count": 4
+  },
+  {
+   "id": "ark_carried",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.4
+   ],
+   "action": "从大卫城锡安运上来的耶和华约柜",
+   "ref": "代下 5:4",
+   "verses": "2-6",
+   "registered": true
+  },
+  {
+   "id": "tent_of_meeting",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -1.3
+   ],
+   "action": "祭司利未人带上来的会幕",
+   "ref": "代下 5:5",
+   "verses": "5-6",
+   "registered": true
+  },
+  {
+   "id": "offerings_cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.3
+   ],
+   "action": "献为祭的牛（以小群代表多得不可胜数）",
+   "ref": "代下 5:6",
+   "verses": "6-6",
+   "registered": true,
+   "count": 4
+  },
+  {
+   "id": "offerings_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.7
+   ],
+   "action": "献为祭的羊（以小群代表多得不可胜数）",
+   "ref": "代下 5:6",
+   "verses": "6-6",
+   "registered": true,
+   "count": 5
+  },
+  {
+   "id": "temple_inner",
+   "asset": "building.temple",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -1.2
+   ],
+   "action": "耶和华的殿，内殿即至圣所",
+   "ref": "代下 5:7",
+   "verses": "7-14",
+   "registered": true
+  },
+  {
+   "id": "priests_inner",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.4
+   ],
+   "action": "祭司把约柜抬进至圣所；一百二十个祭司吹号（以小群代表）",
+   "ref": "代下 5:7",
+   "verses": "7-14",
+   "registered": true,
+   "label": "祭司",
+   "count": 4,
+   "enterFrom": "levites_carry"
+  },
+  {
+   "id": "ark_inner",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.7
+   ],
+   "action": "放在两个基路伯翅膀底下的约柜",
+   "ref": "代下 5:7",
+   "verses": "7-11",
+   "registered": true,
+   "enterFrom": "ark_carried"
+  },
+  {
+   "id": "cherubim_inner",
+   "asset": "prop.cedar_cherubim_carving",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.9
+   ],
+   "action": "张着翅膀在约柜之上，遮掩约柜的基路伯",
+   "ref": "代下 5:8",
+   "verses": "7-11",
+   "registered": true,
+   "count": 2
+  },
+  {
+   "id": "singers",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.5
+   ],
+   "action": "歌唱的利未人亚萨、希幔、耶杜顿和众子弟兄，穿细麻布衣服站在坛东边",
+   "ref": "代下 5:12",
+   "verses": "12-14",
+   "registered": true,
+   "label": "歌唱者"
+  },
+  {
+   "id": "trumpets",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.9
+   ],
+   "action": "一百二十个祭司所吹的号",
+   "ref": "代下 5:12",
+   "verses": "12-14",
+   "registered": true
+  },
+  {
+   "id": "harp",
+   "asset": "prop.david_kinnor_harp",
+   "anchor": "center",
+   "at": [
+    2.7,
+    1.0
+   ],
+   "action": "歌唱的利未人所弹的琴",
+   "ref": "代下 5:12",
+   "verses": "12-14",
+   "registered": true
+  },
+  {
+   "id": "cloud",
+   "asset": "prop.pillar_of_cloud",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.9
+   ],
+   "action": "耶和华的殿有云充满",
+   "ref": "代下 5:13",
+   "verses": "13-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "从大卫城抬上约柜献牛羊为祭",
+   "focus": [
+    "solomon",
+    "treasury_vessels",
+    "elders",
+    "levites_carry",
+    "ark_carried",
+    "tent_of_meeting",
+    "offerings_cattle",
+    "offerings_sheep"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-11",
+   "title": "约柜抬进至圣所",
+   "focus": [
+    "temple_inner",
+    "priests_inner",
+    "ark_inner",
+    "cherubim_inner"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "12-14",
+   "title": "吹号歌唱赞美云充满神殿",
+   "focus": [
+    "temple_inner",
+    "priests_inner",
+    "singers",
+    "trumpets",
+    "harp",
+    "cloud"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

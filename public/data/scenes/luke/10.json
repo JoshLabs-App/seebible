@@ -1,0 +1,222 @@
+{
+ "book": "luke",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "主设立七十个人两个两个差遣到所要到的各城各地方去，责备哥拉汛、伯赛大和迦百农；那七十个人欢欢喜喜回来报称连鬼也服了，耶稣欢乐称颂天父，又转身暗暗称赞门徒看见的眼睛有福。有律法师起来试探问怎样承受永生与谁是邻舍，耶稣讲好撒玛利亚人比喻教导他照样怜悯行。他们走路时耶稣进了一村庄，马大接他到自己家里伺候忙乱，妹子马利亚在耶稣脚前坐着听道，主赞马利亚选择了上好的福分。",
+ "place": {
+  "id": "gp_bethany_olives",
+  "zh": "往耶路撒冷途中与伯大尼马大家",
+  "ref": "路 10:1, 38"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 10:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus_s1",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.6
+   ],
+   "action": "设立差遣七十人，闻回报欢乐称颂天父",
+   "ref": "路 10:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "seventy_disciples",
+   "asset": "person.group_seventy_disciples",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    -0.4
+   ],
+   "count": 1,
+   "action": "两个两个奉差出去传道，17节欢喜回来回报",
+   "ref": "路 10:17",
+   "verses": "1-20",
+   "registered": true,
+   "label": "七十人",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      2.6,
+      0.2
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      0.8,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_s1",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    -0.4
+   ],
+   "count": 1,
+   "action": "听主暗暗称赞眼睛有福并随行听道",
+   "ref": "路 10:23",
+   "verses": "23-37",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "jesus_s2",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.6
+   ],
+   "action": "回应律法师试探，设好撒玛利亚人比喻教导怜悯邻舍",
+   "ref": "路 10:30",
+   "verses": "25-37",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_s1"
+  },
+  {
+   "id": "lawyer",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-right",
+   "at": [
+    0.9,
+    -0.5
+   ],
+   "action": "站起来试探问怎样承受永生与谁是我的邻舍",
+   "ref": "路 10:25",
+   "verses": "25-37",
+   "registered": true,
+   "label": "律法师"
+  },
+  {
+   "id": "house_martha",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "action": "马大接耶稣到自己家里",
+   "ref": "路 10:38",
+   "verses": "38-42",
+   "registered": true
+  },
+  {
+   "id": "jesus_bethany",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.6
+   ],
+   "action": "进马大家教导，赞马利亚选择了上好的福分",
+   "ref": "路 10:41",
+   "verses": "38-42",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_s2"
+  },
+  {
+   "id": "mary_bethany",
+   "asset": "person.mary_bethany.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.5,
+    -0.05
+   ],
+   "action": "在耶稣脚前坐着听他的道",
+   "ref": "路 10:39",
+   "verses": "39-42",
+   "registered": true,
+   "label": "马利亚"
+  },
+  {
+   "id": "martha",
+   "asset": "person.martha.adult",
+   "anchor": "right",
+   "at": [
+    1.3,
+    -0.9
+   ],
+   "action": "接耶稣到家，伺候的事多心里忙乱，40节进前说话",
+   "ref": "路 10:40",
+   "verses": "38-42",
+   "registered": true,
+   "label": "马大",
+   "walk": [
+    {
+     "from": 40,
+     "at": [
+      0.7,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_bethany",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -1.6,
+    -0.4
+   ],
+   "count": 1,
+   "action": "随耶稣走路进到这村庄",
+   "ref": "路 10:38",
+   "verses": "38",
+   "registered": true,
+   "label": "门徒",
+   "enterFrom": "disciples_s1"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "差遣七十人出传并凯旋感恩",
+   "focus": [
+    "jesus_s1",
+    "seventy_disciples",
+    "disciples_s1"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "25-37",
+   "title": "律法师问永生与好撒玛利亚人",
+   "focus": [
+    "jesus_s2",
+    "lawyer",
+    "disciples_s1"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "38-42",
+   "title": "伯大尼马大马利亚家听道",
+   "focus": [
+    "house_martha",
+    "jesus_bethany",
+    "mary_bethany",
+    "martha",
+    "disciples_bethany"
+   ]
+  }
+ ]
+}

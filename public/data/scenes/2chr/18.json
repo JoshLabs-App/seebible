@@ -1,0 +1,367 @@
+{
+ "book": "2chr",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "约沙法与亚哈结亲，过了几年下到撒玛利亚去见亚哈，亚哈为他宰了许多牛羊，劝他同去攻取基列的拉末。约沙法请先求问耶和华，亚哈招聚先知四百人，都说可以上去；约沙法问是否还有耶和华的先知，亚哈说有音拉的儿子米该雅，只是他恨他。两王在撒玛利亚城门前的空场上各穿朝服坐在位上，基拿拿的儿子西底家说预言；米该雅被召来，先说吉言，后说凶言，西底家打他的脸，亚哈命将他下在监里。两王上基列的拉末，亚哈改装上阵，亚兰车兵长认出约沙法，神帮助他们离开他；有一人随便开弓射入亚哈的甲缝，亚哈勉强站在车上直到日落时死了。",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "撒玛利亚 · 基列的拉末",
+  "ref": "代下 18:2"
+ },
+ "time": {
+  "zh": "约沙法下到撒玛利亚",
+  "ref": "代下 18:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.samaria_ivory_palace",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.2
+   ],
+   "action": "撒玛利亚亚哈的王宫，亚哈在此为约沙法宰牛羊",
+   "ref": "代下 18:2",
+   "verses": "1-3",
+   "registered": true
+  },
+  {
+   "id": "jehoshaphat_s1",
+   "asset": "person.jehoshaphat.king",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.5
+   ],
+   "action": "下到撒玛利亚去见亚哈，答应同去攻取基列的拉末",
+   "ref": "代下 18:2",
+   "verses": "1-3",
+   "registered": true,
+   "label": "约沙法"
+  },
+  {
+   "id": "ahab_s1",
+   "asset": "person.ahab.king",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.4
+   ],
+   "action": "宰了许多牛羊款待约沙法，劝他同去攻取基列的拉末",
+   "ref": "代下 18:2",
+   "verses": "1-3",
+   "registered": true,
+   "label": "亚哈"
+  },
+  {
+   "id": "feast_cattle",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.8
+   ],
+   "action": "亚哈为约沙法宰的牛（以小群代表）",
+   "ref": "代下 18:2",
+   "verses": "2-2",
+   "registered": true,
+   "count": 3
+  },
+  {
+   "id": "feast_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    3.0,
+    1.0
+   ],
+   "action": "亚哈为约沙法宰的羊（以小群代表）",
+   "ref": "代下 18:2",
+   "verses": "2-2",
+   "registered": true,
+   "count": 4
+  },
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.4
+   ],
+   "action": "撒玛利亚的城门，两王在门前的空场上坐位",
+   "ref": "代下 18:9",
+   "verses": "4-27",
+   "registered": true
+  },
+  {
+   "id": "thrones",
+   "asset": "prop.throne_royal",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.4
+   ],
+   "action": "两王各穿朝服坐在位上",
+   "ref": "代下 18:9",
+   "verses": "9-27",
+   "registered": true,
+   "count": 2,
+   "scale": 0.8
+  },
+  {
+   "id": "jehoshaphat_s2",
+   "asset": "person.jehoshaphat.king",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.2
+   ],
+   "action": "请先求问耶和华，坐在撒玛利亚城门前的空场上",
+   "ref": "代下 18:4",
+   "verses": "4-27",
+   "registered": true,
+   "label": "约沙法",
+   "enterFrom": "jehoshaphat_s1"
+  },
+  {
+   "id": "ahab_s2",
+   "asset": "person.ahab.king",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -0.3
+   ],
+   "action": "招聚先知四百人，询问可否攻取基列的拉末",
+   "ref": "代下 18:5",
+   "verses": "4-27",
+   "registered": true,
+   "label": "亚哈",
+   "enterFrom": "ahab_s1"
+  },
+  {
+   "id": "prophets_400",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.8
+   ],
+   "action": "以色列王招聚的先知四百人，都说可以上去（以小群代表）",
+   "ref": "代下 18:5",
+   "verses": "5-27",
+   "registered": true,
+   "label": "众先知",
+   "count": 8
+  },
+  {
+   "id": "zedekiah",
+   "asset": "person.zedekiah_chenaanah.prophet",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.6
+   ],
+   "action": "基拿拿的儿子西底家，说预言，又打米该雅的脸",
+   "ref": "代下 18:10",
+   "verses": "10-27",
+   "registered": true,
+   "label": "西底家"
+  },
+  {
+   "id": "messenger",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.3
+   ],
+   "action": "被亚哈召来、去召米该雅的太监和使者",
+   "ref": "代下 18:8",
+   "verses": "8-12",
+   "registered": true,
+   "label": "太监",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      3.8,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "micaiah",
+   "asset": "person.micaiah.prophet",
+   "anchor": "center",
+   "at": [
+    3.2,
+    0.4
+   ],
+   "action": "音拉的儿子米该雅，说神说什么他就说什么，被下在监里",
+   "ref": "代下 18:12",
+   "verses": "12-27",
+   "registered": true,
+   "label": "米该雅",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      1.0,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jehoshaphat_war",
+   "asset": "person.jehoshaphat.king",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.3
+   ],
+   "action": "仍穿王服上阵，一呼喊耶和华就帮助他",
+   "ref": "代下 18:29",
+   "verses": "28-34",
+   "registered": true,
+   "label": "约沙法",
+   "enterFrom": "jehoshaphat_s2"
+  },
+  {
+   "id": "ahab_war",
+   "asset": "person.ahab.king",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.4
+   ],
+   "action": "改装上阵，被人随便开弓射入甲缝，勉强站在车上直到日落死了",
+   "ref": "代下 18:29",
+   "verses": "28-34",
+   "registered": true,
+   "label": "亚哈",
+   "enterFrom": "ahab_s2"
+  },
+  {
+   "id": "ahab_chariot",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -0.5
+   ],
+   "action": "亚哈所站的战车，赶车的奉命转回拉他出阵",
+   "ref": "代下 18:33",
+   "verses": "29-34",
+   "registered": true
+  },
+  {
+   "id": "aram_chariots",
+   "asset": "prop.canaan_iron_chariot",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "亚兰王所吩咐的车兵长与他的战车（以小队代表）",
+   "ref": "代下 18:30",
+   "verses": "30-32",
+   "registered": true,
+   "count": 3
+  },
+  {
+   "id": "aram_captains",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.7
+   ],
+   "action": "亚兰车兵长，只与以色列王争战，认出约沙法后又转去不追",
+   "ref": "代下 18:30",
+   "verses": "30-32",
+   "registered": true,
+   "label": "车兵长",
+   "count": 3
+  },
+  {
+   "id": "stray_arrow",
+   "asset": "prop.bow_arrows",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.8
+   ],
+   "action": "有一人随便开弓射入以色列王甲缝的弓箭",
+   "ref": "代下 18:33",
+   "verses": "33-34",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "约沙法下撒玛利亚见亚哈",
+   "focus": [
+    "palace",
+    "jehoshaphat_s1",
+    "ahab_s1",
+    "feast_cattle",
+    "feast_sheep"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-11",
+   "title": "四百先知预言可以上去",
+   "focus": [
+    "city_gate",
+    "thrones",
+    "jehoshaphat_s2",
+    "ahab_s2",
+    "prophets_400",
+    "zedekiah",
+    "messenger"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "12-27",
+   "title": "米该雅说凶言被下在监里",
+   "focus": [
+    "city_gate",
+    "thrones",
+    "jehoshaphat_s2",
+    "ahab_s2",
+    "prophets_400",
+    "zedekiah",
+    "messenger",
+    "micaiah"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "28-34",
+   "title": "上基列的拉末亚哈中箭而死",
+   "focus": [
+    "jehoshaphat_war",
+    "ahab_war",
+    "ahab_chariot",
+    "aram_chariots",
+    "aram_captains",
+    "stray_arrow"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

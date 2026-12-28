@@ -1,0 +1,333 @@
+{
+ "book": "1chr",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "大卫躲避扫罗时，便雅悯的弓箭手到洗革拉帮助他；迦得的勇士到旷野山寨投奔，便雅悯与犹大人也来，亚玛撒说愿大卫平安；玛拿西人也来投奔。末段记各支派战士到希伯仑立大卫作王，一同吃喝三日，邻近支派用驴、骆驼、牛驮来食物。",
+ "place": {
+  "id": "ke_ziklag",
+  "zh": "洗革拉与希伯仑",
+  "ref": "代上 12:1"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 12:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_z1",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "躲避基士之子扫罗、住在洗革拉的大卫",
+   "ref": "代上 12:1",
+   "verses": "1-7",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "benjamin_archers",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    0.4
+   ],
+   "action": "善于拉弓、能用左右两手甩石射箭的便雅悯人",
+   "ref": "代上 12:2",
+   "verses": "1-7",
+   "registered": true,
+   "label": "便雅悯人",
+   "count": 5,
+   "spread": 0.8
+  },
+  {
+   "id": "bow_z1",
+   "asset": "prop.bow_arrows",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.7
+   ],
+   "action": "便雅悯勇士所用的弓箭",
+   "ref": "代上 12:2",
+   "verses": "2",
+   "registered": true
+  },
+  {
+   "id": "sling_z1",
+   "asset": "prop.david_sling_stones",
+   "anchor": "center",
+   "at": [
+    2.3,
+    0.5
+   ],
+   "action": "便雅悯勇士用左右手所甩的石头",
+   "ref": "代上 12:2",
+   "verses": "2",
+   "registered": true
+  },
+  {
+   "id": "david_z2",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.3
+   ],
+   "action": "出去迎接前来的人、说话相契的大卫",
+   "ref": "代上 12:17",
+   "verses": "8-18",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      1.3,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gadites",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.3
+   ],
+   "action": "到旷野山寨投奔大卫、能拿盾牌和枪的迦得勇士",
+   "ref": "代上 12:8",
+   "verses": "8-15",
+   "registered": true,
+   "label": "迦得人",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "benj_judah_men",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.4
+   ],
+   "action": "到山寨大卫那里的便雅悯人与犹大人",
+   "ref": "代上 12:16",
+   "verses": "16-18",
+   "registered": true,
+   "label": "两支派人",
+   "count": 3,
+   "spread": 0.7
+  },
+  {
+   "id": "amasai",
+   "asset": "person.baanah.military",
+   "anchor": "center",
+   "at": [
+    1.9,
+    -0.3
+   ],
+   "action": "神的灵感动、说「我们是归于你的」的三十勇士首领亚玛撒",
+   "ref": "代上 12:18",
+   "verses": "18",
+   "registered": true,
+   "label": "亚玛撒"
+  },
+  {
+   "id": "david_z3",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.4
+   ],
+   "action": "往洗革拉去时收留玛拿西人的大卫",
+   "ref": "代上 12:20",
+   "verses": "19-22",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "manassites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    0.4
+   ],
+   "action": "来投奔大卫的玛拿西千夫长及其人",
+   "ref": "代上 12:20",
+   "verses": "19-22",
+   "registered": true,
+   "label": "玛拿西人",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "david_h",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    0.1,
+    0.4
+   ],
+   "action": "在希伯仑被众支派立为王的大卫",
+   "ref": "代上 12:38",
+   "verses": "23-40",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "tribes_troops",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.3
+   ],
+   "action": "预备打仗、诚心来到希伯仑的各支派战士",
+   "ref": "代上 12:38",
+   "verses": "23-38",
+   "registered": true,
+   "label": "各支派兵",
+   "count": 8,
+   "spread": 1.0
+  },
+  {
+   "id": "zadok_h",
+   "asset": "person.zadok.priest",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.6
+   ],
+   "action": "同着族长二十二人来的少年勇士撒督",
+   "ref": "代上 12:28",
+   "verses": "28",
+   "registered": true,
+   "label": "撒督"
+  },
+  {
+   "id": "feast_bread",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.6
+   ],
+   "action": "在希伯仑与大卫一同吃喝所用的饼与酒",
+   "ref": "代上 12:39",
+   "verses": "39-40",
+   "registered": true
+  },
+  {
+   "id": "feast_donkeys",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.7
+   ],
+   "action": "驮来面饼、无花果饼、干葡萄、酒、油的驴",
+   "ref": "代上 12:40",
+   "verses": "40",
+   "registered": true,
+   "count": 3,
+   "spread": 0.7
+  },
+  {
+   "id": "feast_camels",
+   "asset": "fauna.camel",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    -0.8
+   ],
+   "action": "驮来食物的骆驼",
+   "ref": "代上 12:40",
+   "verses": "40",
+   "registered": true,
+   "count": 2,
+   "spread": 0.7
+  },
+  {
+   "id": "feast_oxen",
+   "asset": "fauna.calf",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -1.0
+   ],
+   "action": "送来的牛",
+   "ref": "代上 12:40",
+   "verses": "40",
+   "registered": true,
+   "count": 3,
+   "spread": 0.7
+  },
+  {
+   "id": "feast_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.0
+   ],
+   "action": "送来的羊",
+   "ref": "代上 12:40",
+   "verses": "40",
+   "registered": true,
+   "count": 4,
+   "spread": 0.8
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "便雅悯人到洗革拉",
+   "focus": [
+    "david_z1",
+    "benjamin_archers",
+    "bow_z1"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-18",
+   "title": "迦得人等投奔山寨",
+   "focus": [
+    "david_z2",
+    "gadites",
+    "benj_judah_men",
+    "amasai"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-22",
+   "title": "玛拿西人投奔大卫",
+   "focus": [
+    "david_z3",
+    "manassites"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "23-40",
+   "title": "各支派到希伯仑立王",
+   "focus": [
+    "david_h",
+    "tribes_troops",
+    "zadok_h",
+    "feast_bread"
+   ]
+  }
+ ]
+}

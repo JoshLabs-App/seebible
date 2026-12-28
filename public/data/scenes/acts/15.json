@@ -1,0 +1,213 @@
+{
+  "book": "acts",
+  "chapter": 15,
+  "status": "reviewed",
+  "description": "有犹太来人教训称不受割礼不能得救，保罗巴拿巴大起辩论，众定规差二人上耶路撒冷；抵圣城后教会使徒长老接待他们。使徒长老聚会辩论，彼得述神赐圣灵与外邦人，巴拿巴保罗证神迹，雅各引先知书定意不难为外邦人只嘱禁戒偶像奸淫血物。教会拣选巴撒巴犹大和西拉携书信同保罗巴拿巴下安提阿，众人念信安慰欢喜；犹大西拉劝勉弟兄，保罗巴拿巴留住教训人。巴拿巴欲带马可同访各城，保罗因前次离开不允，二人起争论分开：巴拿巴带马可往居比路，保罗选西拉走遍叙利亚基利家。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷会议与叙利亚安提阿",
+    "ref": "徒 15:2,6,30"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 15:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "antioch_st",
+      "asset": "building.antioch_colonnade_street",
+      "anchor": "center",
+      "at": [
+        2,
+        -2.1
+      ],
+      "action": "叙利亚安提阿教会宣读耶路撒冷公函",
+      "ref": "徒 15:30",
+      "verses": "22-41",
+      "registered": true
+    },
+    {
+      "id": "council_letter",
+      "asset": "prop.sealed_scroll",
+      "anchor": "center",
+      "at": [
+        0,
+        0.8
+      ],
+      "action": "使徒和长老写给外邦弟兄的决议书信",
+      "ref": "徒 15:23",
+      "verses": "22-31",
+      "registered": true
+    },
+    {
+      "id": "ship",
+      "asset": "prop.roman_grain_ship",
+      "anchor": "center",
+      "at": [
+        2.4,
+        1.4
+      ],
+      "action": "巴拿巴带着马可坐船往居比路去（船贴岸）",
+      "ref": "徒 15:39",
+      "verses": "39-41",
+      "registered": true,
+      "scale": 1.4
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -0.3
+      ],
+      "action": "彼得站起见证神早已借他口使外邦人听道相信",
+      "ref": "徒 15:7",
+      "verses": "6-21",
+      "registered": true,
+      "label": "彼得"
+    },
+    {
+      "id": "james",
+      "asset": "person.james_brother.elder",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.4
+      ],
+      "action": "雅各总结议决不难为归服神的外邦人",
+      "ref": "徒 15:13",
+      "verses": "6-21",
+      "registered": true,
+      "label": "雅各"
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.2
+      ],
+      "action": "保罗述说神在外邦人中的神迹，后携西拉走遍叙利亚基利家",
+      "ref": "徒 15:2",
+      "verses": "1-41",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 22,
+          "at": [
+            1.1,
+            -0.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barnabas",
+      "asset": "person.barnabas.apostle",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.3
+      ],
+      "action": "巴拿巴同保罗出席会议，后带马可往居比路",
+      "ref": "徒 15:2",
+      "verses": "1-41",
+      "registered": true,
+      "label": "巴拿巴"
+    },
+    {
+      "id": "judas_b",
+      "asset": "person.judas_barsabbas.elder",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.2
+      ],
+      "action": "称呼巴撒巴的犹大奉差送公函往安提阿",
+      "ref": "徒 15:22",
+      "verses": "22-35",
+      "registered": true,
+      "label": "巴撒巴"
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        2.5,
+        -0.1
+      ],
+      "action": "西拉奉差往安提阿并随后同保罗第二次宣教",
+      "ref": "徒 15:22",
+      "verses": "22-41",
+      "registered": true,
+      "label": "西拉"
+    },
+    {
+      "id": "john_mark",
+      "asset": "person.john_mark.young",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.9
+      ],
+      "action": "称呼马可的约翰随巴拿巴乘船往居比路",
+      "ref": "徒 15:37",
+      "verses": "36-41",
+      "registered": true,
+      "label": "马可"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "割礼之争定规上耶路撒冷议事",
+      "focus": [
+        "paul",
+        "barnabas"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-21",
+      "title": "耶路撒冷大会定外邦信徒条规",
+      "focus": [
+        "peter",
+        "james",
+        "paul",
+        "barnabas"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "22-35",
+      "title": "差犹大西拉携书信赴安提阿",
+      "focus": [
+        "antioch_st",
+        "council_letter",
+        "paul",
+        "barnabas",
+        "judas_b",
+        "silas"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "36-41",
+      "title": "因马可争论分开保罗携西拉再行",
+      "focus": [
+        "antioch_st",
+        "ship",
+        "paul",
+        "barnabas",
+        "silas",
+        "john_mark"
+      ]
+    }
+  ]
+}

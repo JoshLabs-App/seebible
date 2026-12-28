@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 35,
+  "status": "reviewed",
+  "description": "大卫面对无故暗设网罗、挖坑、以恶报善、作凶恶见证并咬牙撕裂他的仇敌，求耶和华拿大小盾牌、抽枪起立相争；追述对方患病时自己曾穿麻衣禁食哀痛，祈求救命脱离少壮狮子，立志在大会中称谢并终日论说神的公义。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 35:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 35:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 35:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-28",
+      "title": "遭无故恨恶时求神伸冤争战",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

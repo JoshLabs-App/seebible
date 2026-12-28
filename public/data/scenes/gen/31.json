@@ -1,0 +1,382 @@
+{
+ "book": "gen",
+ "chapter": 31,
+ "status": "reviewed",
+ "description": "耶和华吩咐雅各回他祖、他父之地，雅各就叫拉结和利亚到田野羊群那里商议，她们都同意离开。拉班剪羊毛去了，雅各背着他逃走，使儿子和妻子都骑上骆驼，赶着一切牲畜，渡过大河，面向基列山行去；拉结偷了她父亲家中的神像。拉班带领众弟兄追了七日，在基列山追上，夜间神在梦中吩咐他不可与雅各说好说歹。拉班摸遍帐棚，没有搜出神像。雅各述说二十年的劳苦，二人立约，雅各立石为柱，众弟兄堆石为堆，名叫迦累得，又叫米斯巴。拉班清早起来，与外孙和女儿亲嘴，给他们祝福，回往自己的地方去了。",
+ "place": {
+  "id": "gen_haran",
+  "zh": "巴旦亚兰至基列山 · 米斯巴",
+  "ref": "创 31:21"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 31:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-21",
+   "id": "jacob",
+   "asset": "person.jacob.adult",
+   "at": [
+    -1.4,
+    0.7
+   ],
+   "action": "耶和华吩咐回乡，雅各叫妻子到田野羊群那里商议，带全家离开拉班",
+   "ref": "创 31:3",
+   "label": "雅各",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-21",
+   "id": "rachel",
+   "asset": "person.rachel.young",
+   "at": [
+    0.2,
+    1.0
+   ],
+   "action": "听雅各说话，同意离开；偷了她父亲家中的神像",
+   "ref": "创 31:4",
+   "label": "拉结",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-21",
+   "id": "leah",
+   "asset": "person.leah.young",
+   "at": [
+    1.4,
+    0.9
+   ],
+   "action": "听雅各说话，同意离开",
+   "ref": "创 31:4",
+   "label": "利亚",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "4-21",
+   "id": "sheep_field",
+   "asset": "fauna.sheep",
+   "at": [
+    -3.0,
+    -0.5
+   ],
+   "action": "田野里的羊群",
+   "ref": "创 31:4",
+   "count": 4,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-21",
+   "id": "camels_flight",
+   "asset": "fauna.camel",
+   "at": [
+    2.6,
+    -0.4
+   ],
+   "action": "载着雅各的儿子和妻子逃往基列山的骆驼",
+   "ref": "创 31:17",
+   "count": 2,
+   "spread": 0.9,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-24",
+   "id": "laban",
+   "asset": "person.laban.young",
+   "at": [
+    -0.4,
+    0.6
+   ],
+   "action": "听说雅各逃走，带众弟兄追赶；夜间神在梦中警告他",
+   "ref": "创 31:22",
+   "label": "拉班",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-55",
+   "id": "jacob_gilead",
+   "asset": "person.jacob.adult",
+   "at": [
+    -1.2,
+    0.6
+   ],
+   "action": "在基列山支搭帐棚，向拉班述说二十年劳苦，立石为柱",
+   "ref": "创 31:25",
+   "label": "雅各",
+   "walk": [
+    {
+     "from": 36,
+     "at": [
+      -0.8,
+      0.7
+     ]
+    },
+    {
+     "from": 43,
+     "at": [
+      -1.2,
+      0.6
+     ]
+    }
+   ],
+   "enterFrom": "jacob",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-55",
+   "id": "rachel_gilead",
+   "asset": "person.rachel.young",
+   "at": [
+    0.0,
+    1.2
+   ],
+   "action": "把神像藏在骆驼驮篓里坐在上面，拉班摸遍帐棚没有搜出",
+   "ref": "创 31:34",
+   "label": "拉结",
+   "walk": [
+    {
+     "from": 33,
+     "at": [
+      2.1,
+      0.5
+     ]
+    },
+    {
+     "from": 36,
+     "at": [
+      0.4,
+      1.3
+     ]
+    },
+    {
+     "from": 43,
+     "at": [
+      0.9,
+      1.3
+     ]
+    }
+   ],
+   "enterFrom": "rachel",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "43-55",
+   "id": "leah_gilead",
+   "asset": "person.leah.young",
+   "at": [
+    -0.2,
+    1.3
+   ],
+   "action": "拉班称她们是自己的女儿，清早与女儿亲嘴祝福",
+   "ref": "创 31:43",
+   "label": "利亚",
+   "enterFrom": "leah",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-55",
+   "id": "laban_gilead",
+   "asset": "person.laban.young",
+   "at": [
+    1.3,
+    0.7
+   ],
+   "action": "在基列山追上雅各，搜帐棚，与雅各立约",
+   "ref": "创 31:25",
+   "label": "拉班",
+   "walk": [
+    {
+     "from": 33,
+     "at": [
+      -2.9,
+      0.3
+     ]
+    },
+    {
+     "from": 36,
+     "at": [
+      1.4,
+      0.6
+     ]
+    },
+    {
+     "from": 43,
+     "at": [
+      1.8,
+      0.6
+     ]
+    }
+   ],
+   "enterFrom": "laban",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "23-55",
+   "id": "laban_kin",
+   "asset": "person.visitor.placeholder",
+   "at": [
+    3.2,
+    0.9
+   ],
+   "action": "拉班带领追赶雅各的众弟兄",
+   "ref": "创 31:23",
+   "count": 2,
+   "spread": 0.6,
+   "label": "拉班族人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "46-54",
+   "id": "jacob_kin",
+   "asset": "person.nations.placeholder",
+   "at": [
+    -2.9,
+    0.8
+   ],
+   "action": "雅各叫弟兄们堆石头、在堆上吃饭",
+   "ref": "创 31:46",
+   "count": 2,
+   "spread": 0.6,
+   "label": "众弟兄",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-55",
+   "id": "sheep_gilead",
+   "asset": "fauna.sheep",
+   "at": [
+    -3.3,
+    -0.8
+   ],
+   "action": "拉班称为自己的羊群，雅各一路赶来的牲畜",
+   "ref": "创 31:43",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-42",
+   "id": "tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -2.3,
+    -0.9
+   ],
+   "action": "雅各在山上支搭的帐棚，拉班搜遍",
+   "ref": "创 31:25",
+   "scale": 1.1,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "33-35",
+   "id": "camel_saddle",
+   "asset": "fauna.camel",
+   "at": [
+    2.8,
+    -0.2
+   ],
+   "action": "拉结藏神像、坐在上面的骆驼驮篓",
+   "ref": "创 31:34",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "45-55",
+   "id": "pillar",
+   "asset": "prop.salt_pillar",
+   "at": [
+    0.2,
+    -0.9
+   ],
+   "action": "雅各立作柱子的石头",
+   "ref": "创 31:45",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "46-55",
+   "id": "stone_heap",
+   "asset": "prop.stone_heap",
+   "at": [
+    1.3,
+    -0.7
+   ],
+   "action": "众弟兄堆成的石堆，名迦累得，又叫米斯巴",
+   "ref": "创 31:46",
+   "scale": 1.1,
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "决定回迦南",
+   "focus": [
+    "jacob",
+    "rachel",
+    "leah",
+    "sheep_field"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-21",
+   "title": "背着拉班逃走",
+   "focus": [
+    "jacob",
+    "rachel",
+    "leah",
+    "camels_flight"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-24",
+   "title": "拉班带人追赶",
+   "focus": [
+    "laban",
+    "laban_kin"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "25-42",
+   "title": "基列山搜神像与申辩",
+   "focus": [
+    "jacob_gilead",
+    "laban_gilead",
+    "rachel_gilead",
+    "tent"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "43-55",
+   "title": "立柱堆石为证",
+   "focus": [
+    "jacob_gilead",
+    "laban_gilead",
+    "pillar",
+    "stone_heap"
+   ]
+  }
+ ]
+}

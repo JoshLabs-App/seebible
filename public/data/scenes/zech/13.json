@@ -1,0 +1,56 @@
+{
+ "book": "zech",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "宣告那日必为大卫家和耶路撒冷开泉源洗除罪污，除灭偶像与假先知；刀剑击打牧人使羊分散，全地存留的三分之一必经火熬炼归主为民。（非叙事复兴与末世神谕章，安静宣讲背景，不将比喻与预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 13:1"
+ },
+ "time": {
+  "zh": "大利乌王年间",
+  "ref": "亚 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 13:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 13:1",
+   "verses": "1-9",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "开除罪泉源击牧人余民经火熬炼",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 139,
+  "status": "reviewed",
+  "description": "大卫赞叹耶和华已经完全鉴察认识他，坐下起来、行路躺卧与舌头话语无一不知，无论升天、下阴间或展开清晨翅膀飞到海极居住皆不能逃离；颂赞在母腹中被奇妙联络塑造且日子早写于神册上，求主试炼引导走永生之路。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 139:1"
+  },
+  "time": {
+    "zh": "早晨",
+    "ref": "诗 139:9",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 139:1",
+      "verses": "1-24",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "神鉴察心思且在母腹中奇妙塑造",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

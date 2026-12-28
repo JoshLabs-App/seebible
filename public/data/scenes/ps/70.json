@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 70,
+  "status": "reviewed",
+  "description": "大卫在困苦穷乏的急难中恳求神快快搭救不要耽延，愿寻索他命和嘲笑他的人羞愧退后，并愿一切寻求神、喜爱神救恩的人因神高兴欢喜。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 70:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 70:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 70:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "急难中恳求神速速搭救",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

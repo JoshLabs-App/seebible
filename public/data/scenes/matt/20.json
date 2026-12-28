@@ -1,0 +1,192 @@
+{
+ "book": "matt",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "耶稣讲论天国好像家主从清早到酉初分批雇人进葡萄园作工、晚上同发一钱银子的比喻，显明在后的将要在前。上耶路撒冷去的时候，在路上把十二个门徒带到一边三度预言将交祭司长、文士与外邦人钉十字架且第三日复活；西庇太儿子的母亲同两个儿子来求在国里坐左右，十个门徒恼怒，主教导谁愿为大必作仆人，因人子来乃是要服事人并舍命作多人的赎价。出耶利哥时有极多人跟随，两个坐在路旁的瞎子喊大卫的子孙求怜悯，主站住一摸他们的眼睛，二人立刻看见并跟从了耶稣。",
+ "place": {
+  "id": "gp_jericho_nt",
+  "zh": "上耶路撒冷途中 · 耶利哥路旁",
+  "ref": "太 20:17,29"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 20:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.3
+   ],
+   "action": "设葡萄园雇工喻、路上预言受难、出耶利哥摸瞎子眼睛",
+   "ref": "太 20:1",
+   "verses": "1-34",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      0.8,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twelve_apostles",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.7,
+    -0.6
+   ],
+   "count": 1,
+   "action": "同行听讲论与受难预言，后见二子求位而恼怒",
+   "ref": "太 20:17",
+   "verses": "1-28",
+   "registered": true,
+   "label": "十二门徒"
+  },
+  {
+   "id": "zebedee_wife",
+   "asset": "person.zebedee_wife.prime",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    0.3
+   ],
+   "action": "同两个儿子上前来拜耶稣，求在国里坐左右",
+   "ref": "太 20:20",
+   "verses": "20-23",
+   "registered": true,
+   "label": "二子之母"
+  },
+  {
+   "id": "james_zebedee",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "right",
+   "at": [
+    0.7,
+    0.7
+   ],
+   "action": "随母亲上前来求坐主左右并答能喝主的杯",
+   "ref": "太 20:20",
+   "verses": "20-28",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "john",
+   "asset": "person.john.apostle",
+   "anchor": "right",
+   "at": [
+    1.5,
+    1.0
+   ],
+   "action": "随母亲上前来求坐主左右并答能喝主的杯",
+   "ref": "太 20:20",
+   "verses": "20-28",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "crowd_jericho",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "far",
+   "at": [
+    -0.4,
+    0.9
+   ],
+   "action": "出耶利哥时极多人跟随，并责备呼喊的两个瞎子",
+   "ref": "太 20:29",
+   "verses": "29-34",
+   "registered": true,
+   "label": "跟随众人"
+  },
+  {
+   "id": "blind_man_a",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    2.3,
+    0.4
+   ],
+   "action": "坐在路旁呼求大卫的子孙怜悯，蒙摸眼复明并跟从",
+   "ref": "太 20:30",
+   "verses": "30-34",
+   "registered": true,
+   "label": "瞎子甲",
+   "walk": [
+    {
+     "from": 32,
+     "at": [
+      1.5,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blind_man_b",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-right",
+   "at": [
+    2.9,
+    0.8
+   ],
+   "action": "与同伴同坐路旁呼求，蒙主怜悯复明后跟从耶稣",
+   "ref": "太 20:30",
+   "verses": "30-34",
+   "registered": true,
+   "label": "瞎子乙",
+   "walk": [
+    {
+     "from": 32,
+     "at": [
+      1.8,
+      -0.6
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "讲论葡萄园雇工的比喻",
+   "focus": [
+    "jesus",
+    "twelve_apostles"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-28",
+   "title": "预言受难与二子之母求坐左右",
+   "focus": [
+    "jesus",
+    "twelve_apostles",
+    "zebedee_wife",
+    "james_zebedee",
+    "john"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "29-34",
+   "title": "出耶利哥医治两个瞎子",
+   "focus": [
+    "jesus",
+    "crowd_jericho",
+    "blind_man_a",
+    "blind_man_b"
+   ]
+  }
+ ]
+}

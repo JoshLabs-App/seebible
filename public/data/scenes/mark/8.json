@@ -1,0 +1,339 @@
+{
+ "book": "mark",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "约有四千人随行三天没有吃的，耶稣怜悯众人，拿七个饼和几条小鱼祝谢擘开叫众人吃饱，收拾零碎有七筐子，随即同门徒上船来到大玛努他境内。法利赛人求天上神迹遭拒，渡海时门徒忘带饼，主警诫防备法利赛人和希律的酵。来到伯赛大，领瞎子到村外按手两次使他样样看得清楚。往该撒利亚腓立比村庄去的路上，彼得认信「你是基督」，主初次明言人子必受苦被杀过三天复活，斥责拦阻的彼得，并呼召众人与门徒舍己背起十字架跟从。",
+ "place": {
+  "id": "gp_caesarea_philippi",
+  "zh": "低加波利野地、大玛努他、伯赛大与该撒利亚腓立比",
+  "ref": "可 8:1, 10, 22, 27"
+ },
+ "time": {
+  "zh": "昼间（未明示时刻）",
+  "ref": "可 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus_east",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -0.7
+   ],
+   "action": "怜悯随行三日众人，拿七个饼和几条小鱼祝谢擘开喂饱四千人，10节上船",
+   "ref": "可 8:6",
+   "verses": "1-10",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      -2.8,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_east",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -4.4,
+    -0.9
+   ],
+   "count": 1,
+   "action": "把饼和鱼摆在众人面前，收拾零碎装满七筐子，10节同主上船",
+   "ref": "可 8:6",
+   "verses": "1-10",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      -3.7,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bread_fish",
+   "asset": "prop.bread_wine",
+   "anchor": "front-left",
+   "at": [
+    -2.8,
+    -1.0
+   ],
+   "action": "七个饼与几条小鱼，约四千人吃饱后收拾零碎七筐子",
+   "ref": "可 8:5",
+   "verses": "5-9",
+   "registered": true
+  },
+  {
+   "id": "crowd_east",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -1.9,
+    -1.3
+   ],
+   "action": "约有四千人聚集随行三天，坐在地上吃饱后被打发离去",
+   "ref": "可 8:8",
+   "verses": "1-9",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "boat_east",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    2.0
+   ],
+   "scale": 1.6,
+   "action": "耶稣同门徒上船来到大玛努他境内（紧贴岸边）",
+   "ref": "可 8:10",
+   "verses": "10-21",
+   "registered": true
+  },
+  {
+   "id": "boat_west",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    2.0
+   ],
+   "scale": 1.6,
+   "action": "离开法利赛人后上船往海那边伯赛大去的小船（紧贴岸边）",
+   "ref": "可 8:13",
+   "verses": "11-21",
+   "registered": true
+  },
+  {
+   "id": "jesus_west",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.7
+   ],
+   "action": "拒绝法利赛人求天上神迹，嘱门徒防备法利赛人和希律的酵",
+   "ref": "可 8:12",
+   "verses": "11-21",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_east",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -0.2,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    0.5,
+    -0.8
+   ],
+   "count": 1,
+   "action": "出来盘问耶稣，求从天上显个神迹给他们看以试探他",
+   "ref": "可 8:11",
+   "verses": "11-12",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "disciples_west",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.3,
+    -0.5
+   ],
+   "count": 1,
+   "action": "忘带饼而彼此议论，听主提醒五饼与七饼的神迹",
+   "ref": "可 8:14",
+   "verses": "13-21",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "jesus_bethsaida",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -0.9
+   ],
+   "action": "拉着伯赛大瞎子的手领到村外，吐唾沫按手两次使他样样看得清楚",
+   "ref": "可 8:23",
+   "verses": "22-26",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_west",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      2.2,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blind_man",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-right",
+   "at": [
+    2.5,
+    -0.9
+   ],
+   "action": "被人带来求主摸他，被领到村外按手两次后复原看清",
+   "ref": "可 8:22",
+   "verses": "22-26",
+   "registered": true,
+   "label": "瞎子",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      3.0,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_bethsaida",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -0.3
+   ],
+   "action": "带一个瞎子来求耶稣摸他",
+   "ref": "可 8:22",
+   "verses": "22",
+   "registered": true,
+   "label": "带路人"
+  },
+  {
+   "id": "jesus_caesarea",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    4.2,
+    -0.6
+   ],
+   "action": "问门徒人说我是谁，明言人子必受苦被杀过三天复活，呼召舍己跟从",
+   "ref": "可 8:31",
+   "verses": "27-38",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_bethsaida"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    5.0,
+    -0.5
+   ],
+   "action": "回答「你是基督」，后拉着主劝阻反被责备不体贴神的意思",
+   "ref": "可 8:29",
+   "verses": "27-38",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "disciples_caesarea",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    3.3,
+    -1.0
+   ],
+   "count": 1,
+   "action": "随行往该撒利亚腓立比村庄去，听彼得认信与主受难预言",
+   "ref": "可 8:27",
+   "verses": "27-38",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd_caesarea",
+   "asset": "person.prophet.placeholder",
+   "anchor": "far",
+   "at": [
+    4.9,
+    -1.4
+   ],
+   "action": "被召同门徒来听舍己背起十字架跟从主的教训",
+   "ref": "可 8:34",
+   "verses": "34-38",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "旷野七饼数鱼饱四千人并上船",
+   "focus": [
+    "jesus_east",
+    "disciples_east",
+    "bread_fish",
+    "crowd_east",
+    "boat_east"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-21",
+   "title": "大玛努他拒神迹并渡海警防酵",
+   "focus": [
+    "boat_west",
+    "jesus_west",
+    "pharisees",
+    "disciples_west"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "22-26",
+   "title": "伯赛大村外按手医治瞎子",
+   "focus": [
+    "jesus_bethsaida",
+    "blind_man",
+    "crowd_bethsaida"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "27-38",
+   "title": "该撒利亚腓立比彼得认基督",
+   "focus": [
+    "jesus_caesarea",
+    "peter",
+    "disciples_caesarea",
+    "crowd_caesarea"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "book": "josh",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "续记西缅、西布伦、以萨迦、亚设、拿弗他利与但六个支派在示罗会幕门口拈阄所得的疆界与城邑，其中但人攻占利善改名为但。众支派分地完毕，以色列人照耶和华的吩咐将约书亚所求的以法莲山地亭拿西拉城赐给他；以利亚撒、约书亚与各支派族长在示罗会幕门口完成分业。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "示罗会幕门口",
+  "ref": "书 19:51"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 19:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "shiloh_tabernacle",
+   "asset": "building.shiloh_tabernacle_court",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "以利亚撒、约书亚与各支派族长在其门口完成拈阄分业的示罗会幕",
+   "ref": "书 19:51",
+   "verses": "1-51",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.3
+   ],
+   "action": "在示罗会幕门口主持各支派拈阄分地",
+   "ref": "书 19:51",
+   "verses": "1-51",
+   "registered": true,
+   "label": "以利亚撒"
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.3
+   ],
+   "action": "分完六支派地业后获赐并修筑亭拿西拉城",
+   "ref": "书 19:50",
+   "verses": "1-51",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "leaders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0
+   ],
+   "action": "与以利亚撒、约书亚一同在会幕门口分地的各支派族长",
+   "ref": "书 19:51",
+   "verses": "1-51",
+   "registered": true,
+   "label": "支派族长"
+  },
+  {
+   "id": "israelites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.7,
+    0.4
+   ],
+   "action": "分完地业后照神命将亭拿西拉赐给约书亚的以色列人",
+   "ref": "书 19:49",
+   "verses": "49-51",
+   "registered": true,
+   "label": "以色列人"
+  },
+  {
+   "id": "allotment_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "action": "西缅、西布伦、以萨迦、亚设、拿弗他利与但六支派疆界城邑名录",
+   "ref": "书 19:1",
+   "verses": "1-51",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-48",
+   "title": "西缅等六支派拈阄分地详录",
+   "focus": [
+    "shiloh_tabernacle",
+    "eleazar",
+    "joshua",
+    "leaders",
+    "allotment_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "49-51",
+   "title": "约书亚得亭拿西拉与分地告成",
+   "focus": [
+    "shiloh_tabernacle",
+    "eleazar",
+    "joshua",
+    "leaders",
+    "israelites"
+   ]
+  }
+ ]
+}

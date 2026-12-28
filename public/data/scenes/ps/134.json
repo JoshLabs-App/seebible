@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 134,
+  "status": "reviewed",
+  "description": "上行之诗末篇呼召耶和华的仆人夜间站在耶和华殿中向圣所举手称颂主，继而愿造天地的耶和华从锡安赐福给众人。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷圣殿",
+    "ref": "诗 134:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 134:1",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 134:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "夜间站耶和华殿中的守夜祝福歌",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

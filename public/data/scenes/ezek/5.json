@@ -1,0 +1,107 @@
+{
+ "book": "ezek",
+ "chapter": 5,
+ "status": "reviewed",
+ "description": "神命以西结拿快刀剃去头发和胡须，用天平平分三份：三分之一用火焚烧、三分之一用刀砍碎、三分之一任风吹散，几根包在衣襟里，以此作耶路撒冷遭瘟疫刀剑分散的预兆。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "提勒亚毕住处",
+  "ref": "结 5:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "结 5:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "提勒亚毕住处",
+   "ref": "结 5:1",
+   "verses": "1-17",
+   "registered": true
+  },
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "剃须发平分焚烧砍碎吹散并解说预兆",
+   "ref": "结 5:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scales",
+   "asset": "prop.balance_scales",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.3
+   ],
+   "action": "平分须发所用的天平",
+   "ref": "结 5:1",
+   "verses": "1-4",
+   "registered": true
+  },
+  {
+   "id": "fire",
+   "asset": "prop.charcoal_fire",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.3
+   ],
+   "action": "焚烧三分之一须发的火",
+   "ref": "结 5:2",
+   "verses": "2-4",
+   "registered": true
+  },
+  {
+   "id": "blade",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -0.5
+   ],
+   "action": "剃头剃须并砍碎须发的快刀",
+   "ref": "结 5:1",
+   "verses": "1-4",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "快刀剃须发平分焚烧砍碎吹散",
+   "focus": [
+    "house",
+    "ezekiel",
+    "scales",
+    "fire",
+    "blade"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-17",
+   "title": "解剃须发预兆耶路撒冷遭灾",
+   "focus": [
+    "house",
+    "ezekiel"
+   ]
+  }
+ ]
+}

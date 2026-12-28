@@ -1,0 +1,111 @@
+{
+ "book": "josh",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "利未人的众族长在迦南地的示罗来到祭司以利亚撒、约书亚和各支派族长面前，请分给城邑居住与郊野牧养牲畜。以色列人照神借摩西的吩咐按阄分出共四十八座城及属城郊野，归亚伦祭司子孙十三城、哥辖其余子孙十城、革顺子孙十三城、米拉利子孙十二城；神使以色列四境平安，应许赐福的话一句也没有落空。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "示罗",
+  "ref": "书 21:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "书 21:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.3
+   ],
+   "action": "在示罗主持按阄将四十八城及郊野分给利未人",
+   "ref": "书 21:1",
+   "verses": "1-45",
+   "registered": true,
+   "label": "以利亚撒"
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.elder",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.4
+   ],
+   "action": "在示罗与以利亚撒及族长一同分出利未人四十八城",
+   "ref": "书 21:1",
+   "verses": "1-45",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "tribal_heads",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.3,
+    -0.2
+   ],
+   "action": "从各支派地业中按阄分出居城与郊野给利未人的支派族长",
+   "ref": "书 21:1",
+   "verses": "1-42",
+   "registered": true,
+   "label": "支派族长"
+  },
+  {
+   "id": "levite_heads",
+   "asset": "person.levite_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    2.5,
+    0.3
+   ],
+   "action": "来到示罗请分居住城邑与牧畜郊野的利未众族长",
+   "ref": "书 21:1",
+   "verses": "1-42",
+   "registered": true,
+   "label": "利未族长"
+  },
+  {
+   "id": "levite_cities_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.5
+   ],
+   "action": "亚伦祭司、哥辖、革顺与米拉利族所得四十八城名录",
+   "ref": "书 21:41",
+   "verses": "1-45",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-42",
+   "title": "示罗按阄分利未人四十八城",
+   "focus": [
+    "eleazar",
+    "joshua",
+    "tribal_heads",
+    "levite_heads",
+    "levite_cities_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "43-45",
+   "title": "四境平安 · 神应许一句无落空",
+   "focus": [
+    "eleazar",
+    "joshua",
+    "levite_cities_scroll"
+   ]
+  }
+ ]
+}

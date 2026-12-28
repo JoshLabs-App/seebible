@@ -1,0 +1,637 @@
+{
+  "book": "2kgs",
+  "chapter": 25,
+  "status": "reviewed",
+  "description": "西底家背叛巴比伦，尼布甲尼撒率全军围困耶路撒冷至十一年四月大饥荒城破；王与兵丁夜间从王园门逃往亚拉巴，在耶利哥平原被擒押至利比拉，眼前众子被杀后遭剜眼用铜链锁往巴比伦。五月七日护卫长尼布撒拉旦入城焚烧圣殿、王宫与大户房屋，拆毁城墙，打碎铜柱、盆座与铜海运往巴比伦，留最穷者耕种葡萄园与田地，押大祭司西莱雅等在利比拉处决。巴比伦王立基大利在米斯巴作省长，七月宗室以实玛利带十人暗杀基大利与迦勒底人，余民惧祸逃埃及。约雅斤被掳三十七年，巴比伦王以未米罗达提他出监脱囚服，使其终身在王面前吃饭。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷 · 利比拉 · 米斯巴 · 巴比伦",
+    "ref": "王下 25:9"
+  },
+  "time": {
+    "zh": "围城至城破、焚城、米斯巴遇害与出监（分幕相隔数年）",
+    "ref": "王下 25:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "city_wall",
+      "asset": "building.jerusalem_wall",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -2.1
+      ],
+      "action": "耶路撒冷四围的城墙，迦勒底人对城安营攻城",
+      "ref": "王下 25:1",
+      "verses": "1-4",
+      "registered": true
+    },
+    {
+      "id": "wall_ruins",
+      "asset": "building.ruins",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -2.1
+      ],
+      "action": "迦勒底全军拆毁的耶路撒冷城墙",
+      "ref": "王下 25:10",
+      "verses": "10-17",
+      "registered": true
+    },
+    {
+      "id": "neb_siege",
+      "asset": "person.nebuchadnezzar.king",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -0.6
+      ],
+      "action": "巴比伦王率领全军来攻击耶路撒冷，对城安营",
+      "ref": "王下 25:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "巴比伦王"
+    },
+    {
+      "id": "chaldeans_siege",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.2
+      ],
+      "action": "迦勒底人四围攻城（小群示意）",
+      "ref": "王下 25:4",
+      "verses": "1-4",
+      "registered": true,
+      "label": "迦勒底兵",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "zedekiah_flee",
+      "asset": "person.zedekiah.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -1.0
+      ],
+      "action": "夜间随兵丁从王园两城中间的门逃跑，向亚拉巴去",
+      "ref": "王下 25:4",
+      "verses": "4",
+      "registered": true,
+      "label": "西底家"
+    },
+    {
+      "id": "soldiers_flee",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        0.1,
+        -0.6
+      ],
+      "action": "夜间从城门逃跑的一切兵丁",
+      "ref": "王下 25:4",
+      "verses": "4",
+      "registered": true,
+      "label": "兵丁",
+      "count": 6,
+      "spread": 0.8
+    },
+    {
+      "id": "zedekiah_plain",
+      "asset": "person.zedekiah.king",
+      "anchor": "center",
+      "at": [
+        2.7,
+        0.3
+      ],
+      "action": "在耶利哥平原被追上，全军离开他四散",
+      "ref": "王下 25:5",
+      "verses": "5",
+      "registered": true,
+      "label": "西底家",
+      "enterFrom": "zedekiah_flee"
+    },
+    {
+      "id": "chaldeans_chase",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.6
+      ],
+      "action": "迦勒底军队追赶王，在耶利哥平原追上他",
+      "ref": "王下 25:5",
+      "verses": "5-6",
+      "registered": true,
+      "label": "迦勒底兵",
+      "count": 5,
+      "spread": 0.8
+    },
+    {
+      "id": "neb_riblah",
+      "asset": "person.nebuchadnezzar.king",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.8
+      ],
+      "action": "在利比拉审判西底家",
+      "ref": "王下 25:6",
+      "verses": "6-7",
+      "registered": true,
+      "label": "巴比伦王"
+    },
+    {
+      "id": "zedekiah_riblah",
+      "asset": "person.zedekiah.king",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        0.0
+      ],
+      "action": "被带到利比拉受审，眼睛被剜，用铜链锁着",
+      "ref": "王下 25:7",
+      "verses": "6-7",
+      "registered": true,
+      "label": "西底家",
+      "enterFrom": "zedekiah_plain"
+    },
+    {
+      "id": "zedekiah_sons",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        0.6
+      ],
+      "action": "在西底家眼前被杀的众子",
+      "ref": "王下 25:7",
+      "verses": "7",
+      "registered": true,
+      "label": "众子",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "锁西底家的铜链",
+      "ref": "王下 25:7",
+      "verses": "7",
+      "registered": true
+    },
+    {
+      "id": "temple",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -1.7
+      ],
+      "action": "耶和华的殿被火焚烧",
+      "ref": "王下 25:9",
+      "verses": "8-17",
+      "registered": true
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        2.3,
+        -1.7
+      ],
+      "action": "被火焚烧的王宫",
+      "ref": "王下 25:9",
+      "verses": "8-17",
+      "registered": true
+    },
+    {
+      "id": "fire",
+      "asset": "prop.torch_fire",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -1.1
+      ],
+      "action": "用火焚烧耶和华的殿和王宫",
+      "ref": "王下 25:9",
+      "verses": "9",
+      "registered": true
+    },
+    {
+      "id": "nebuzaradan_jer",
+      "asset": "person.nebuzaradan.commander",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.4
+      ],
+      "action": "护卫长来到耶路撒冷，焚殿、掳民、碎铜",
+      "ref": "王下 25:8",
+      "verses": "8-17",
+      "registered": true,
+      "label": "护卫长"
+    },
+    {
+      "id": "chaldeans_raze",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.2
+      ],
+      "action": "跟从护卫长的迦勒底全军拆毁城墙",
+      "ref": "王下 25:10",
+      "verses": "10",
+      "registered": true,
+      "label": "迦勒底兵",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "captives_jer",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        2.7,
+        0.4
+      ],
+      "action": "被护卫长掳去的城里剩下的百姓",
+      "ref": "王下 25:11",
+      "verses": "11",
+      "registered": true,
+      "label": "被掳民",
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "poor_left",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.8
+      ],
+      "action": "留下的民中最穷的人",
+      "ref": "王下 25:12",
+      "verses": "12-17",
+      "registered": true,
+      "label": "穷民",
+      "count": 4,
+      "spread": 0.6
+    },
+    {
+      "id": "vineyard",
+      "asset": "flora.vineyard",
+      "anchor": "center",
+      "at": [
+        -2.9,
+        0.0
+      ],
+      "action": "留给最穷的人修理的葡萄园",
+      "ref": "王下 25:12",
+      "verses": "12-17",
+      "registered": true
+    },
+    {
+      "id": "bronze_pillars",
+      "asset": "building.jachin_boaz_bronze_pillars",
+      "anchor": "center",
+      "at": [
+        -0.3,
+        -0.8
+      ],
+      "action": "耶和华殿的铜柱，被迦勒底人打碎",
+      "ref": "王下 25:16",
+      "verses": "13-17",
+      "registered": true
+    },
+    {
+      "id": "bronze_sea",
+      "asset": "prop.bronze_sea_oxen",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.6
+      ],
+      "action": "耶和华殿的铜海，被迦勒底人打碎",
+      "ref": "王下 25:13",
+      "verses": "13-17",
+      "registered": true
+    },
+    {
+      "id": "nebuzaradan_riblah",
+      "asset": "person.nebuzaradan.commander",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "拿住祭司与官员，带到利比拉巴比伦王那里",
+      "ref": "王下 25:20",
+      "verses": "18-21",
+      "registered": true,
+      "label": "护卫长",
+      "enterFrom": "nebuzaradan_jer"
+    },
+    {
+      "id": "seraiah",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.4
+      ],
+      "action": "被拿住的大祭司西莱雅",
+      "ref": "王下 25:18",
+      "verses": "18-21",
+      "registered": true,
+      "label": "西莱雅"
+    },
+    {
+      "id": "zephaniah",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        -1.9,
+        0.6
+      ],
+      "action": "被拿住的副祭司西番亚",
+      "ref": "王下 25:18",
+      "verses": "18-21",
+      "registered": true,
+      "label": "西番亚"
+    },
+    {
+      "id": "captives_riblah",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.7,
+        0.3
+      ],
+      "action": "同被拿住的把门人、官员、书记和国民（小群示意）",
+      "ref": "王下 25:19",
+      "verses": "18-21",
+      "registered": true,
+      "label": "俘虏",
+      "count": 12,
+      "spread": 0.8
+    },
+    {
+      "id": "neb_riblah2",
+      "asset": "person.nebuchadnezzar.king",
+      "anchor": "center",
+      "at": [
+        1.7,
+        -0.8
+      ],
+      "action": "把他们击杀在哈马地的利比拉",
+      "ref": "王下 25:21",
+      "verses": "20-21",
+      "registered": true,
+      "label": "巴比伦王"
+    },
+    {
+      "id": "gedaliah",
+      "asset": "person.gedaliah.prime",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.2
+      ],
+      "action": "巴比伦王所立的省长，在米斯巴起誓安抚众军长",
+      "ref": "王下 25:22",
+      "verses": "22-25",
+      "registered": true,
+      "label": "基大利"
+    },
+    {
+      "id": "officers",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.2
+      ],
+      "action": "到米斯巴见基大利的众军长和属他们的人（小群示意）",
+      "ref": "王下 25:23",
+      "verses": "23-26",
+      "registered": true,
+      "label": "众军长",
+      "count": 4,
+      "spread": 0.8
+    },
+    {
+      "id": "ishmael",
+      "asset": "person.ishmael_nethaniah.prime",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "宗室以实玛利，七月带人杀了基大利",
+      "ref": "王下 25:25",
+      "verses": "23-25",
+      "registered": true,
+      "label": "以实玛利"
+    },
+    {
+      "id": "ishmael_ten",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -1.3,
+        1.0
+      ],
+      "action": "同以实玛利来的十个人",
+      "ref": "王下 25:25",
+      "verses": "25",
+      "registered": true,
+      "label": "十人",
+      "count": 10,
+      "spread": 0.8
+    },
+    {
+      "id": "chaldeans_mizpah",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.9,
+        0.1
+      ],
+      "action": "在米斯巴同基大利的迦勒底人",
+      "ref": "王下 25:25",
+      "verses": "24-25",
+      "registered": true,
+      "label": "迦勒底人",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "people_flee",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.9,
+        1.0
+      ],
+      "action": "因惧怕迦勒底人，无论大小起身往埃及去的众民",
+      "ref": "王下 25:26",
+      "verses": "26",
+      "registered": true,
+      "label": "众民",
+      "count": 12,
+      "spread": 0.9,
+      "walk": [
+        {
+          "from": 26,
+          "at": [
+            -3.4,
+            1.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jehoiachin",
+      "asset": "person.jehoiachin.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.2
+      ],
+      "action": "被提出监，脱了囚服，终身在王面前吃饭",
+      "ref": "王下 25:27",
+      "verses": "27-30",
+      "registered": true,
+      "label": "约雅斤"
+    },
+    {
+      "id": "evil_merodach",
+      "asset": "person.evil_merodach.king",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.2
+      ],
+      "action": "巴比伦王，使约雅斤抬头提他出监，说恩言",
+      "ref": "王下 25:27",
+      "verses": "27-30",
+      "registered": true,
+      "label": "米罗达"
+    },
+    {
+      "id": "table",
+      "asset": "prop.dining_table",
+      "anchor": "center",
+      "at": [
+        0.1,
+        0.5
+      ],
+      "action": "约雅斤在王面前吃饭的桌子",
+      "ref": "王下 25:29",
+      "verses": "29-30",
+      "registered": true
+    },
+    {
+      "id": "food",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        0.1,
+        0.3
+      ],
+      "action": "王日日赐他所需用的食物",
+      "ref": "王下 25:30",
+      "verses": "30",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "巴比伦王围耶路撒冷至城破",
+      "focus": [
+        "city_wall",
+        "neb_siege",
+        "chaldeans_siege",
+        "zedekiah_flee",
+        "soldiers_flee"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-7",
+      "title": "西底家被追上押至利比拉受审",
+      "focus": [
+        "zedekiah_plain",
+        "chaldeans_chase",
+        "neb_riblah",
+        "zedekiah_riblah",
+        "zedekiah_sons",
+        "chains"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "8-17",
+      "title": "尼布撒拉旦焚殿拆墙掳民碎铜",
+      "focus": [
+        "nebuzaradan_jer",
+        "temple",
+        "palace",
+        "fire",
+        "wall_ruins",
+        "captives_jer",
+        "bronze_pillars",
+        "bronze_sea"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "18-21",
+      "title": "祭司与官员在利比拉被击杀",
+      "focus": [
+        "nebuzaradan_riblah",
+        "seraiah",
+        "zephaniah",
+        "captives_riblah",
+        "neb_riblah2"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "22-26",
+      "title": "基大利在米斯巴被杀，众民往埃及",
+      "focus": [
+        "gedaliah",
+        "officers",
+        "ishmael",
+        "ishmael_ten",
+        "people_flee"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "27-30",
+      "title": "约雅斤被掳三十七年后出监",
+      "focus": [
+        "jehoiachin",
+        "evil_merodach",
+        "table"
+      ]
+    }
+  ]
+}

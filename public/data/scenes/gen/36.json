@@ -1,0 +1,82 @@
+{
+ "book": "gen",
+ "chapter": 36,
+ "status": "reviewed",
+ "description": "以扫带着他的妻子、儿女和家中一切的人口，并牛羊、各样牲畜，以及在迦南地所得的货财，离了他兄弟雅各往别处去，因为二人的财物太多，不能同居；于是以扫住在西珥山里，以扫就是以东。其余是以扫的子孙、西珥的何利人，以及以色列人未有君王治理以先在以东地作王之人的名录。",
+ "place": {
+  "id": "gen_seir",
+  "zh": "西珥山 · 以东地",
+  "ref": "创 36:8"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 36:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-43",
+   "id": "esau",
+   "asset": "person.esau.adult",
+   "at": [
+    0.0,
+    0.7
+   ],
+   "action": "带着妻子、儿女和货财离开雅各，住在西珥山里，就是以东",
+   "ref": "创 36:1",
+   "label": "以扫",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-8",
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "at": [
+    -2.5,
+    -0.3
+   ],
+   "action": "以扫带去的牲畜",
+   "ref": "创 36:6",
+   "count": 2,
+   "spread": 0.6,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-8",
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "at": [
+    2.5,
+    -0.3
+   ],
+   "action": "以扫带去的牛羊",
+   "ref": "创 36:6",
+   "count": 3,
+   "spread": 0.6,
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "以扫迁往西珥",
+   "focus": [
+    "esau",
+    "cattle",
+    "sheep"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-43",
+   "title": "以东的族长与君王",
+   "focus": [
+    "esau"
+   ]
+  }
+ ]
+}

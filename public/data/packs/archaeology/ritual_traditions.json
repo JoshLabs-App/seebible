@@ -1,0 +1,1201 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "ritual_traditions",
+  "cityNameZh": "礼仪与后世传统",
+  "cityNameEn": "Ritual Objects and Later Traditions",
+  "kind": "theme",
+  "tier": "A",
+  "decisionRef": "D-558",
+  "centerLatLon": [
+    31.7784,
+    35.2296
+  ],
+  "elevationM": 0,
+  "climateZone": "器物分散在欧洲、叙利亚、埃及和美国的馆藏，圣经里的礼仪来自耶路撒冷与圣殿",
+  "heroImageUrl": "/museum-refs/ritual_traditions/gold_glass_bowl_menorah-1.webp",
+  "heroImageCaption": "夹金箔的玻璃碗残片：七枝灯台、羊角号、妥拉柜（4 世纪）",
+  "summaryZh": "18 件与圣经礼仪相连的器物：犹太会堂和家里的羊角号、妥拉冠、哈努卡灯、安息日灯、逾越节盘，早期基督教堂里的香炉、圣杯、圣体盘和十字架。它们多数是后世做的，不是圣经时代的实物；每件写明与哪段经文挂钩、哪些做法是后来才有的。",
+  "historicalArcSummary": "圣经里的礼仪（吹角、安息日、逾越节、献祭的香）在圣殿被毁后由会堂和教堂接过去，用新的器物继续做。本馆收的是这些“接过去”的器物：4–7 世纪的犹太与基督徒器物，以及 17–19 世纪的犹太礼仪银器。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-23",
+    "reviewerRole": "收集工人自审（逐件核对，不是独立审稿人；待独立复审，见 HANDOFF）",
+    "bundleSha256Short": "c5f04a3c1fe7"
+  },
+  "sources": [
+    {
+      "id": "src_rt_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "url": "https://xd.askbible.me/",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "b180e79cb824"
+    },
+    {
+      "id": "src_rt_findspots",
+      "title": "出土地与现址坐标",
+      "authority": "各遗址与馆藏地公开坐标",
+      "url": "https://www.openbible.info/geo/",
+      "file": "findspots.json",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "8104186639c3"
+    },
+    {
+      "id": "src_rt_photo_licenses",
+      "title": "照片作者与授权清单",
+      "authority": "Wikimedia Commons 文件页",
+      "url": "https://commons.wikimedia.org/",
+      "file": "photo-licenses.json",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "535f02708a11"
+    },
+    {
+      "id": "src_rt_gold_glass_bowl_menorah",
+      "title": "金箔玻璃碗残片：七枝灯台、羊角号与妥拉柜（4 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Menorah_(Temple)",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_attarouthi_censer",
+      "title": "阿塔鲁提宝藏的银香炉（6–7 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Censer",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_censer_six_holy_figures",
+      "title": "六位圣者银香炉（约 582–602 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Censer",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_coptic_bone_pendant_cross",
+      "title": "埃及骨制十字架吊坠（5–7 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Christian_cross",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_coptic_bronze_chalice",
+      "title": "埃及铜圣杯（5–6 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Chalice_(cup)",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_byzantine_silver_paten",
+      "title": "拜占庭银盘（圣体盘，5–6 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Paten",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_byzantine_reliquary_cross_11c",
+      "title": "拜占庭十字架：受难基督与圣母子（11 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Reliquary",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_shofar_nmah",
+      "title": "羊角号（1838 年前，德国）：参考条目",
+      "authority": "史密森尼国家美国历史博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Shofar",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_shofar_met_jewish",
+      "title": "羊角号（约 18 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Shofar",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_torah_mantle_wenkheim",
+      "title": "妥拉外衣（德国，1785–86 年）：参考条目",
+      "authority": "史密森尼国家美国历史博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Torah_scroll",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_torah_crown_keter",
+      "title": "妥拉冠（约 1740–50 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Keter_Torah",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_torah_finials_rimmonim",
+      "title": "一对妥拉卷轴顶饰（1775–90 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Torah_finials",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_hanukkah_lamp_17c",
+      "title": "哈努卡灯（17 世纪末）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Hanukkah",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_sabbath_lamp_1771",
+      "title": "安息日吊灯（1771 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Shabbat",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_passover_seder_plate_1824",
+      "title": "逾越节盘（1824 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Passover_Seder_plate",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_besamim_fish_container",
+      "title": "鱼形香料盒（1813 年）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Havdalah",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_ivory_pyx_lyons",
+      "title": "象牙小圆盒：四个新约场景（6 世纪）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://clevelandart.org/art/1951.114",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    },
+    {
+      "id": "src_rt_byzantine_cross_lamp_stand",
+      "title": "带十字架的灯与灯座（5 世纪）：参考条目",
+      "authority": "大都会艺术博物馆馆藏记录与维基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Oil_lamp",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-23",
+      "sha256Short": "3c9b62b3488c"
+    }
+  ],
+  "eras": [
+    {
+      "id": "r_late",
+      "titleZh": "古代晚期的犹太与基督徒器物",
+      "periodLabel": "约公元 4–7 世纪",
+      "summaryZh": "金箔玻璃上的七枝灯台，以及拜占庭、科普特教会的香炉、圣杯、圣体盘和十字架。",
+      "keyScriptures": [
+        "出 25:31",
+        "启 8:3",
+        "路 22:20"
+      ],
+      "certainty": "主流拟定"
+    },
+    {
+      "id": "r_medieval",
+      "titleZh": "中世纪的十字架",
+      "periodLabel": "约公元 11 世纪",
+      "summaryZh": "拜占庭的小十字架，随身携带，里面可以放圣物。",
+      "keyScriptures": [
+        "约 19:26"
+      ],
+      "certainty": "主流拟定"
+    },
+    {
+      "id": "r_modern",
+      "titleZh": "近世犹太会堂与家中礼仪",
+      "periodLabel": "约 17–19 世纪",
+      "summaryZh": "羊角号、妥拉经卷的冠与顶饰、哈努卡灯、安息日灯、逾越节盘与香料盒：圣殿被毁后犹太人在会堂和家里延续圣经节期的器物。",
+      "keyScriptures": [
+        "利 25:9",
+        "出 12:8",
+        "出 20:8"
+      ],
+      "certainty": "主流拟定"
+    }
+  ],
+  "cards": [
+    {
+      "id": "gold_glass_bowl_menorah",
+      "nameZh": "金箔玻璃碗残片：七枝灯台、羊角号与妥拉柜（4 世纪）",
+      "nameEn": "Gold-glass bowl fragments with menorah, shofar and Torah ark",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_late"
+      ],
+      "dimensions": {
+        "approxMeters": "玻璃夹金箔，残片宽 8.9 厘米，约公元 300–350 年；藏品号 18.145.1a, b"
+      },
+      "scriptureRefs": [
+        "出 25:31",
+        "利 25:9",
+        "申 31:26"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "出 25:31",
+        "textZh": "「要用精金作一个灯台。灯台的座和干与杯、球、花，都要接连一块锤出来。"
+      },
+      "archaeologySummary": "两小片罗马时期的玻璃碗残片，在两层玻璃之间夹了刻出图案的金箔。画面上能认出七枝灯台、羊角号和存放妥拉经卷的柜子，都是犹太礼仪的标志。这种夹金箔的玻璃多做成碗底或杯底，常见于罗马的墓穴，一般是基督徒和犹太人共用的工艺。",
+      "discovery": "大都会 1918 年购入（罗杰斯基金）；馆方没有写出土地点。同类夹金箔玻璃多出自罗马的地下墓穴，这一件的具体出处不详。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "摩西听到的吩咐是“要用精金作一个灯台”（出 25:31）；禧年那一年的赎罪日，要“在遍地发出角声”（利 25:9）。这三样东西同在一块玻璃上，说明 4 世纪的犹太社群仍然用这些图像认出自己。",
+      "debate": "残片只是整只碗的一小部分，不知道原来是谁买的、做什么用；有学者认为这类金箔玻璃是庆祝婚礼或节日的礼物。年代 300–350 年是馆方的断代。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_gold_glass_bowl_menorah",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/gold_glass_bowl_menorah-1.webp",
+      "imageCaption": "夹金箔玻璃碗残片：七枝灯台、羊角号与妥拉柜（大都会艺术博物馆 18.145.1a, b，300–350 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/gold_glass_bowl_menorah-1.webp",
+          "captionZh": "夹金箔玻璃碗残片：七枝灯台、羊角号与妥拉柜（大都会艺术博物馆 18.145.1a, b，300–350 年）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/465921"
+        }
+      ]
+    },
+    {
+      "id": "attarouthi_censer",
+      "nameZh": "阿塔鲁提宝藏的银香炉（6–7 世纪）",
+      "nameEn": "The Attarouthi Treasure: silver censer",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_late"
+      ],
+      "dimensions": {
+        "approxMeters": "银与鎏金银，铜内衬，高 8.2、宽 13.2 厘米（不含链条），约公元 500–650 年；藏品号 1986.3.11"
+      },
+      "scriptureRefs": [
+        "启 8:3",
+        "启 8:4",
+        "出 30:34"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "启 8:3",
+        "textZh": "另有一位天使拿着金香炉来，站在祭坛旁边。有许多香赐给他，要和众圣徒的祈祷一同献在宝座前的金坛上。"
+      },
+      "archaeologySummary": "一只带链子的小银香炉，炉身鎏金，原来用链条提着，在礼拜里烧香。炉身上的基督是年轻、卷短发的形象，两旁是天使长，炉上刻着希腊文铭文“阿塔鲁塔村的圣约翰的”。它属于一批据说出自叙利亚北部阿塔鲁提（Attarouthi）一座教堂的银器，同批还有圣杯、盘、十字架等礼拜用具。",
+      "discovery": "大都会 1986 年购入。这批银器没有科学发掘记录，出处是经手人的说法；馆方把它们定在 6–7 世纪的拜占庭叙利亚。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "约翰在异象里看见：“另有一位天使拿着金香炉来，站在祭坛旁边”，香的烟“和众圣徒的祈祷从天使的手中一同升到神面前”（启 8:3–4）。旧约里烧香的香料有明文吩咐：“你要取馨香的香料”（出 30:34）。教堂里提着香炉绕行，是把这个意象带进礼拜。",
+      "debate": "宝藏是否确实出自同一座教堂，只有出售者的说法；这类香炉在礼拜中怎样使用，各地教会做法不同，不能用它还原 1 世纪的礼仪。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_attarouthi_censer",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/attarouthi_censer-1.webp",
+      "imageCaption": "阿塔鲁提宝藏的银香炉（大都会艺术博物馆 1986.3.11，约 500–650 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/attarouthi_censer-1.webp",
+          "captionZh": "阿塔鲁提宝藏的银香炉（大都会艺术博物馆 1986.3.11，约 500–650 年）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/466131"
+        }
+      ]
+    },
+    {
+      "id": "censer_six_holy_figures",
+      "nameZh": "六位圣者银香炉（约 582–602 年）",
+      "nameEn": "Censer with six holy figures",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_late"
+      ],
+      "dimensions": {
+        "approxMeters": "银，局部鎏金，高 8.9、宽 13.2 厘米，重 363.8 克，约公元 582–602 年；藏品号 1985.123"
+      },
+      "scriptureRefs": [
+        "启 8:3",
+        "启 8:4"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "启 8:3",
+        "textZh": "另有一位天使拿着金香炉来，站在祭坛旁边。有许多香赐给他，要和众圣徒的祈祷一同献在宝座前的金坛上。"
+      },
+      "archaeologySummary": "一只拜占庭银香炉，炉身上的六个人像各站在一座拱廊下：基督居中，两旁是使徒彼得和保罗；圣母两旁是天使长。馆方记为可能在君士坦丁堡制作，约 582–602 年；炉上的铭文说明它是献给教堂或圣地的还愿礼物。",
+      "discovery": "大都会 1985 年购入（罗杰斯基金）。馆方记为可能在君士坦丁堡制作，早期的来历没有写出。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "启示录写天使提着金香炉，“要和众圣徒的祈祷一同献在宝座前的金坛上”（启 8:3）。这只香炉的炉身是基督、圣母、天使长和彼得、保罗的站像；香烟升起的样子，让人联想到“那香的烟和众圣徒的祈祷从天使的手中一同升到神面前”（启 8:4）。这是后人的联想，馆方没有这样说。",
+      "debate": "年代 582–602 年是馆方的断代；人像的身份来自馆方的说明，铭文只说明这是献给教堂或圣地的还愿礼物。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_censer_six_holy_figures",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/censer_six_holy_figures-1.webp",
+      "imageCaption": "香炉炉身一面：一位天使长站在拱廊下（大都会艺术博物馆 1985.123，约 582–602 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/censer_six_holy_figures-1.webp",
+          "captionZh": "香炉炉身一面：一位天使长站在拱廊下（大都会艺术博物馆 1985.123，约 582–602 年）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/466121"
+        },
+        {
+          "url": "/museum-refs/ritual_traditions/censer_six_holy_figures-2.webp",
+          "captionZh": "整只香炉连同提链悬挂的样子（大都会艺术博物馆 1985.123）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/466121"
+        }
+      ]
+    },
+    {
+      "id": "coptic_bone_pendant_cross",
+      "nameZh": "埃及骨制十字架吊坠（5–7 世纪）",
+      "nameEn": "Bone pendant cross from Egypt",
+      "category": "small_find",
+      "eraPhases": [
+        "r_late"
+      ],
+      "dimensions": {
+        "approxMeters": "骨，高 2.2 厘米，约公元 5–7 世纪；藏品号 12.182.103"
+      },
+      "scriptureRefs": [
+        "加 6:14",
+        "林前 1:18"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "加 6:14",
+        "textZh": "但我断不以别的夸口，只夸我们主耶稣基督的十字架；因这十字架，就我而论，世界已经钉在十字架上；就世界而论，我已经钉在十字架上。"
+      },
+      "archaeologySummary": "一枚只有 2.2 厘米高的骨制十字架，表面刻着一圈圈的小圆。馆方说它可能是穿在项链或绳子上、戴在脖子上的。大都会记录它出自埃及中部的马加加，同批有好几枚相似的吊坠。",
+      "discovery": "大都会 1912 年购入（罗杰斯基金），记录的出土地是埃及中部的马加加（Maghagha）。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "保罗说：“我断不以别的夸口，只夸我们主耶稣基督的十字架”（加 6:14）。馆方说，十字架在早期拜占庭世界随处可见，信徒常把它当作护身的记号；刻在上面的圆圈，可能象征镜子的反光，当时的人相信镜子能挡开邪恶。",
+      "debate": "吊坠无法确定是男是女、是谁戴的，年代是依形制定的大致范围（5–7 世纪），不是出土层位断代。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_coptic_bone_pendant_cross",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/coptic_bone_pendant_cross-1.webp",
+      "imageCaption": "埃及骨制十字架吊坠（大都会艺术博物馆 12.182.103，5–7 世纪）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/coptic_bone_pendant_cross-1.webp",
+          "captionZh": "埃及骨制十字架吊坠（大都会艺术博物馆 12.182.103，5–7 世纪）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/446230"
+        }
+      ]
+    },
+    {
+      "id": "coptic_bronze_chalice",
+      "nameZh": "埃及铜圣杯（5–6 世纪）",
+      "nameEn": "Coptic bronze chalice",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_late"
+      ],
+      "dimensions": {
+        "approxMeters": "铜，高 15.3、宽 11.7 厘米，约公元 5–6 世纪；藏品号 90.6.58a, b"
+      },
+      "scriptureRefs": [
+        "路 22:20",
+        "太 26:27"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "路 22:20",
+        "textZh": "饭后也照样拿起杯来，说：「这杯是用我血所立的新约，是为你们流出来的。"
+      },
+      "archaeologySummary": "一只带座的铜杯，馆方记为科普特制品，出自拜占庭统治下的埃及；杯口沿有缺损。馆方称它为圣杯（chalice），没有更多说明。",
+      "discovery": "大都会 1890 年由詹姆斯·道格拉斯捐赠，出土情况馆方没有写。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "耶稣在被卖的那一夜“拿起杯来，说：‘这杯是用我血所立的新约，是为你们流出来的’”（路 22:20）；马太记他“又拿起杯来，祝谢了，递给他们”（太 26:27）。圣杯就是教会用来重复这个举动的器具。",
+      "debate": "馆方写的是圣杯，但没有铭文能直接证明它用于圣餐礼；同样形制的杯也可能是俗用，是否礼拜用具要看出土背景，而这一件缺少背景。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_coptic_bronze_chalice",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/coptic_bronze_chalice-1.webp",
+      "imageCaption": "埃及铜圣杯（大都会艺术博物馆 90.6.58a, b，5–6 世纪）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/coptic_bronze_chalice-1.webp",
+          "captionZh": "埃及铜圣杯（大都会艺术博物馆 90.6.58a, b，5–6 世纪）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/468972"
+        }
+      ]
+    },
+    {
+      "id": "byzantine_silver_paten",
+      "nameZh": "拜占庭银盘（圣体盘，5–6 世纪）",
+      "nameEn": "Byzantine silver paten",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_late"
+      ],
+      "dimensions": {
+        "approxMeters": "银与鎏金银，口径约 23.2 厘米，高 5.3 厘米，约公元 5–6 世纪；藏品号 1987.442.1"
+      },
+      "scriptureRefs": [
+        "太 26:26",
+        "路 22:19"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "太 26:26",
+        "textZh": "他们吃的时候，耶稣拿起饼来，祝福，就擘开，递给门徒，说：「你们拿着吃，这是我的身体」；"
+      },
+      "archaeologySummary": "一只浅口银盘，馆方称为 paten（圣体盘），在拜占庭的圣餐礼上盛放圣饼：特制的大圣饼放在盘沿之内。馆方记录是银与鎏金银制成；盘的外壁有一个至今没有识读出来的花押。",
+      "discovery": "大都会 1987 年由海福德·皮尔斯夫人捐赠；没有出土记录。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "马太写道：“耶稣拿起饼来，祝福，就擘开，递给门徒，说：‘你们拿着吃，这是我的身体’”（太 26:26）。盛饼的盘子，在这个动作里是递出的那只手托着的东西。",
+      "debate": "馆方直接称它为圣体盘；外壁的花押至今没有解读，是谁的名字不清楚。年代 5–6 世纪是馆方的断代。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_byzantine_silver_paten",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/byzantine_silver_paten-1.webp",
+      "imageCaption": "拜占庭银盘（圣体盘）（大都会艺术博物馆 1987.442.1，5–6 世纪）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/byzantine_silver_paten-1.webp",
+          "captionZh": "拜占庭银盘（圣体盘）（大都会艺术博物馆 1987.442.1，5–6 世纪）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/466152"
+        }
+      ]
+    },
+    {
+      "id": "byzantine_reliquary_cross_11c",
+      "nameZh": "拜占庭十字架：受难基督与圣母子（11 世纪）",
+      "nameEn": "Byzantine reliquary cross with Christ crucified and the Virgin and Child",
+      "category": "small_find",
+      "eraPhases": [
+        "r_medieval"
+      ],
+      "dimensions": {
+        "approxMeters": "铜合金，乌银（niello）镶嵌，高 9.5、宽 4.1、厚 1.2 厘米，11 世纪；藏品号 26.15"
+      },
+      "scriptureRefs": [
+        "约 19:25",
+        "约 19:26",
+        "加 6:14"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "约 19:26",
+        "textZh": "耶稣见母亲和他所爱的那门徒站在旁边，就对他母亲说：「母亲〔原文作妇人〕，看，你的儿子！」"
+      },
+      "archaeologySummary": "一只手掌大的铜十字架，正面刻着被钉的基督，背面是圣母，怀前有一块圆牌，里面是孩子基督；线条里镶着黑色的乌银（niello）。馆方称它为圣髑十字架，十字架内部可以放入小块圣物。",
+      "discovery": "大都会 1926 年购入（罗杰斯基金）；出土地点没有记录。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "约翰福音写：“耶稣见母亲和他所爱的那门徒站在旁边，就对他母亲说：‘母亲，看，你的儿子’”（约 19:26）这件十字架一面是受难，一面是圣母怀前圆牌里的孩子基督；馆方说，这种画法是为了强调基督的神性。",
+      "debate": "里面放的是什么圣物，馆方没有说；11 世纪的年代来自风格，圣母子图像是否与十字架同期制作也要靠研究。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_byzantine_reliquary_cross_11c",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/byzantine_reliquary_cross_11c-1.webp",
+      "imageCaption": "拜占庭受难十字架（大都会艺术博物馆 26.15，11 世纪）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/byzantine_reliquary_cross_11c-1.webp",
+          "captionZh": "拜占庭受难十字架（大都会艺术博物馆 26.15，11 世纪）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/466630"
+        }
+      ]
+    },
+    {
+      "id": "shofar_nmah",
+      "nameZh": "羊角号（1838 年前，德国）",
+      "nameEn": "Shofar, before 1838",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "公羊角，高 8.9 × 长 29.2 × 宽 2.5 厘米，1838 年前；藏品号 22131"
+      },
+      "scriptureRefs": [
+        "利 23:24",
+        "利 25:9",
+        "书 6:4",
+        "民 10:10"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "利 23:24",
+        "textZh": "「你晓谕以色列人说：七月初一，你们要守为圣安息日，要吹角作纪念，当有圣会。"
+      },
+      "archaeologySummary": "一只中欧样式的羊角号：号身拉直，吹口压扁。羊角号在圣经时代用来传递重要的讯号，今天在犹太新年（吹角节）和赎罪日的礼拜里吹响。",
+      "discovery": "它属于史密森尼馆员赛勒斯·阿德勒（Cyrus Adler）的祖父利奥波德·苏兹贝格尔，1889 年苏兹贝格尔的后人捐给史密森尼；馆方说它曾在棉花州国际博览会（Cotton States Exposition，1895 年举行）上展出。",
+      "nowAt": "美国华盛顿史密森尼国家美国历史博物馆（Open Access）",
+      "scriptureLink": "每年七月初一的吩咐是：“要吹角作纪念”（利 23:24）；禧年那一年的赎罪日，要“在遍地发出角声”（利 25:9）；攻耶利哥时“七个祭司要拿七个羊角走在约柜前”（书 6:4）；节期和月朔也要吹号（民 10:10）。",
+      "debate": "这件号是 19 世纪的德国制品，不是圣经时代的实物；羊角号怎样吹、吹几声，是后来拉比传统规定的，经文只写“吹角”。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_shofar_nmah",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/shofar_nmah-1.webp",
+      "imageCaption": "羊角号（史密森尼国家美国历史博物馆，1838 年前）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/shofar_nmah-1.webp",
+          "captionZh": "羊角号（史密森尼国家美国历史博物馆，1838 年前）",
+          "author": "史密森尼国家美国历史博物馆（National Museum of American History）",
+          "license": "CC0 1.0（Smithsonian Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746aa-9c57-704b-e053-15f76fa0b4fa"
+        }
+      ]
+    },
+    {
+      "id": "shofar_met_jewish",
+      "nameZh": "羊角号（约 18 世纪）",
+      "nameEn": "Shofar, probably 18th century",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "תִּקְע֣וּ בַחֹ֣דֶשׁ שׁוֹפָ֑ר בַּ֜כֶּ֗סֶה לְי֣וֹם חַגֵּֽנוּ",
+        "transliteration": "Tiku ba'chodesh shofar, ba'keseh l'yom chagainu",
+        "meaningZh": "当在月朔吹角，在月望我们过节的日期（诗 81:3，馆方的译法略有不同）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "公羊角，高 58.2 厘米，约 18 世纪；藏品号 89.4.2899"
+      },
+      "scriptureRefs": [
+        "诗 81:3",
+        "利 23:24"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "诗 81:3",
+        "textZh": "当在月朔并月望我们过节的日期吹角，"
+      },
+      "archaeologySummary": "一支长约 58 厘米的羊角号，馆方记为犹太制品，约 18 世纪（年代有问号）。公羊角经加热加工成扁平的形状，上面刻着一句希伯来文铭文，意思是“当在月朔吹角”，出自诗篇 81 篇；馆方说这句铭文在羊角号上很常见。",
+      "discovery": "属于大都会的克罗斯比·布朗乐器收藏，1889 年入藏；没有关于制作地的记录。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "羊角号上刻的是诗篇里的话：“当在月朔并月望我们过节的日期吹角”（诗 81:3）。律法里每年七月初一也有吹角的吩咐：“要吹角作纪念”（利 23:24）。",
+      "debate": "年代只是估计，大都会自己也在年代后加了问号；是否曾在犹太会堂里使用，没有记录。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_shofar_met_jewish",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/shofar_met_jewish-1.webp",
+      "imageCaption": "犹太羊角号（大都会艺术博物馆 89.4.2899，约 18 世纪）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/shofar_met_jewish-1.webp",
+          "captionZh": "犹太羊角号（大都会艺术博物馆 89.4.2899，约 18 世纪）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/503949"
+        }
+      ]
+    },
+    {
+      "id": "torah_mantle_wenkheim",
+      "nameZh": "妥拉外衣（德国，1785–86 年）",
+      "nameEn": "Torah mantle, Wenkheim, 1785–86",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "丝、金属线等，高 87 × 宽 39.4 厘米，1785–1786 年；藏品号 1988.0183.001"
+      },
+      "scriptureRefs": [
+        "申 31:26",
+        "尼 8:5"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "申 31:26",
+        "textZh": "「将这律法书放在耶和华你们神的约柜旁，可以在那里见证以色列人的不是；"
+      },
+      "archaeologySummary": "一件丝制的妥拉外衣，用来包住卷起的妥拉经卷。它做于德国温克海姆，后来被犹太移民带到旧金山，捐给以马内利会堂。",
+      "discovery": "德国的犹太移民在淘金热时带到旧金山，交给 1850 年成立的以马内利会堂；1987 年会堂捐给史密森尼，1988 年登记入藏。",
+      "nowAt": "美国华盛顿史密森尼国家美国历史博物馆（Open Access）",
+      "scriptureLink": "摩西吩咐利未人：“将这律法书放在耶和华你们神的约柜旁”（申 31:26）；以斯拉在水门前“在众民眼前展开这书”（尼 8:5）。妥拉经卷平时包起来存放，读时才展开，外衣就是包经卷的那一层。",
+      "debate": "它是 18 世纪的会堂用品，不是考古出土物；馆方的说明重点在移民史，这里取它作为妥拉经卷的“外衣”。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_torah_mantle_wenkheim",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/torah_mantle_wenkheim-1.webp",
+      "imageCaption": "妥拉外衣（史密森尼国家美国历史博物馆，1785–86 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/torah_mantle_wenkheim-1.webp",
+          "captionZh": "妥拉外衣（史密森尼国家美国历史博物馆，1785–86 年）",
+          "author": "史密森尼国家美国历史博物馆（National Museum of American History）",
+          "license": "CC0 1.0（Smithsonian Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746aa-9ac5-704b-e053-15f76fa0b4fa"
+        }
+      ]
+    },
+    {
+      "id": "torah_crown_keter",
+      "nameZh": "妥拉冠（约 1740–50 年）",
+      "nameEn": "Torah crown (keter)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "כֶּתֶר",
+        "transliteration": "keter",
+        "meaningZh": "冠冕"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "银，局部鎏金，高约 27.5、直径约 31 厘米，约 1740–1750 年；藏品号 2013.443"
+      },
+      "scriptureRefs": [
+        "申 31:26",
+        "出 28:36",
+        "赛 28:5"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "申 31:26",
+        "textZh": "「将这律法书放在耶和华你们神的约柜旁，可以在那里见证以色列人的不是；"
+      },
+      "archaeologySummary": "一顶银制的妥拉冠（keter，“冠冕”），戴在妥拉经卷上，让经卷像戴着冠冕。威尼斯银匠安德烈亚·赞贝利（Andrea Zambelli）约 1740–50 年所作，镂空花纹加局部鎏金；冠上有祭司衣饰、小圣殿、七枝灯台和十诫板等礼仪图案。",
+      "discovery": "大都会 2013 年购入（馆长基金）。冠上有一段后来加刻的希伯来文铭文，记着 19 世纪中叶帕多瓦犹太社区的会长加布里埃尔·特里耶斯特（Gabriel Trieste）把它捐给自己的会众；具体是哪座会堂的旧物，馆方没有写。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "摩西吩咐把律法书放在约柜旁（申 31:26）；大祭司的额上有“归耶和华为圣”的金牌（出 28:36）。冠上后加的铭文引的是“万军之耶和华必作他余剩之民的荣冠华冕”（赛 28:5）。给经卷戴冠，是把对神的尊荣加到律法书上，这是后来的习俗，经文里没有这条规定。",
+      "debate": "妥拉冠和外衣、指针一样是中世纪以后才有的会堂装饰；本卡用来说明犹太人怎样对待经卷，不是圣经时代的物件。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_torah_crown_keter",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/torah_crown_keter-1.webp",
+      "imageCaption": "妥拉冠（keter）（大都会艺术博物馆 2013.443，约 1740–50 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/torah_crown_keter-1.webp",
+          "captionZh": "妥拉冠（keter）（大都会艺术博物馆 2013.443，约 1740–50 年）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/239512"
+        }
+      ]
+    },
+    {
+      "id": "torah_finials_rimmonim",
+      "nameZh": "一对妥拉卷轴顶饰（1775–90 年）",
+      "nameEn": "Pair of Torah finials (rimmonim)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "רִמּוֹנִים",
+        "transliteration": "rimmonim",
+        "meaningZh": "石榴（妥拉卷轴顶饰就叫这个名字）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "银、局部鎏金，镶红宝石、祖母绿、淡水珍珠、珐琅，高 16.5 厘米，重 631 克，1775–1790 年；藏品号 2023.732.1, .2"
+      },
+      "scriptureRefs": [
+        "申 31:26",
+        "出 28:33"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "申 31:26",
+        "textZh": "「将这律法书放在耶和华你们神的约柜旁，可以在那里见证以色列人的不是；"
+      },
+      "archaeologySummary": "一对套在妥拉卷轴木轴顶端的银饰，希伯来文叫 rimmonim，意思是“石榴”；上面镶着宝石和珍珠。馆方记为奥属加利西亚（今波兰、乌克兰一带）的制品。",
+      "discovery": "大都会近年购入（2023 年入藏）；馆方没有写出原来属于哪座会堂。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "大祭司的袍子底边“用蓝色、紫色、朱红色线作石榴”（出 28:33），这是 rimmonim 名称的来由，石榴的形状后来被借来装饰妥拉经卷（经卷的收藏见申 31:26）。",
+      "debate": "石榴顶饰和圣经里的石榴装饰有名字上的联系，但这种用法是后世的习俗；从石榴到会堂用品的路径，学者只能推断。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_torah_finials_rimmonim",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/torah_finials_rimmonim-1.webp",
+      "imageCaption": "一对妥拉卷轴顶饰（大都会艺术博物馆 2023.732.1, .2，1775–90 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/torah_finials_rimmonim-1.webp",
+          "captionZh": "一对妥拉卷轴顶饰（大都会艺术博物馆 2023.732.1, .2，1775–90 年）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/903518"
+        }
+      ]
+    },
+    {
+      "id": "hanukkah_lamp_17c",
+      "nameZh": "哈努卡灯（17 世纪末）",
+      "nameEn": "Hanukkah lamp, late 17th century",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "银，压花并刻纹，高 34.3 × 宽 26.7 厘米，17 世纪末；藏品号 13.41.9"
+      },
+      "scriptureRefs": [
+        "约 10:22",
+        "出 25:31"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "约 10:22",
+        "textZh": "在耶路撒冷有修殿节，是冬天的时候。"
+      },
+      "archaeologySummary": "一盏银制的哈努卡灯，压花刻纹，花纹仿荷兰的郁金香，背板抛光，像壁灯一样能反射火光。哈努卡灯一般有八个灯位和一盏用来引火的“仆人灯”，节期每夜多点一盏，八夜点完（这一件的灯位数馆方没有写）。",
+      "discovery": "馆方记为德国汉堡制作；大都会 1913 年购入（罗杰斯基金），是该馆较早收进的犹太礼仪品之一。汉堡是当时伊比利亚半岛犹太难民的集散港。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "约翰福音提到：“在耶路撒冷有修殿节，是冬天的时候。”（约 10:22）修殿节就是哈努卡节，纪念公元前 2 世纪马加比人重新洁净圣殿。灯的样子让人想到圣殿里的灯台（出 25:31）。",
+      "debate": "哈努卡节的故事在圣经正典里没有记载，出自次经《马加比书》；点灯的习俗是拉比时代形成的，灯的形制是后世的创造。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_hanukkah_lamp_17c",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/hanukkah_lamp_17c-1.webp",
+      "imageCaption": "哈努卡灯（大都会艺术博物馆 13.41.9，17 世纪末）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/hanukkah_lamp_17c-1.webp",
+          "captionZh": "哈努卡灯（大都会艺术博物馆 13.41.9，17 世纪末）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/192064"
+        }
+      ]
+    },
+    {
+      "id": "sabbath_lamp_1771",
+      "nameZh": "安息日吊灯（1771 年）",
+      "nameEn": "Sabbath lamp, 1771",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "银，捶打雕花，高 92.7 × 宽 33 厘米，重 2285 克，1771 年；藏品号 2026.334a–f"
+      },
+      "scriptureRefs": [
+        "出 20:8",
+        "出 35:3"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "出 20:8",
+        "textZh": "「当记念安息日，守为圣日。"
+      },
+      "archaeologySummary": "一盏高近一米的银制吊灯，荷兰式设计，由生在瑞典、在阿姆斯特丹做银匠的约翰内斯·席奥特林（Johannes Schiotling）为一位犹太主顾制作，家里安息日和节日用。犹太家庭一般在安息日开始前点灯，因为安息日里不能生火。",
+      "discovery": "大都会 2026 年购入；馆方没有写出具体的原主人。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "十诫第四条是“当记念安息日，守为圣日”（出 20:8），另有吩咐：“当安息日，不可在你们一切的住处生火”（出 35:3）。所以犹太家庭要在日落前点灯，让整个安息日有光。",
+      "debate": "安息日吊灯是中世纪以后欧洲犹太家庭的习俗；经文只写不能生火，没有规定点灯。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_sabbath_lamp_1771",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/sabbath_lamp_1771-1.webp",
+      "imageCaption": "安息日吊灯（大都会艺术博物馆 2026.334a–f，1771 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/sabbath_lamp_1771-1.webp",
+          "captionZh": "安息日吊灯（大都会艺术博物馆 2026.334a–f，1771 年）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/937064"
+        }
+      ]
+    },
+    {
+      "id": "passover_seder_plate_1824",
+      "nameZh": "逾越节盘（1824 年）",
+      "nameEn": "Passover seder plate, 1824",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "银，压花并刻纹，直径 43.2、高 2.9 厘米，重约 794 克，1824 年；藏品号 2024.515"
+      },
+      "scriptureRefs": [
+        "出 12:3",
+        "出 12:8",
+        "出 12:14"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "出 12:8",
+        "textZh": "当夜要吃羊羔的肉；用火烤了，与无酵饼和苦菜同吃。"
+      },
+      "archaeologySummary": "一只直径 43 厘米的大银盘，由意大利（都灵）的犹太银匠伊斯拉埃尔·拉泰斯（Israel Lattes）制作，盘面压出卷曲的叶饰。逾越节家宴（seder）上用来摆放象征出埃及故事的食物，常见的有苦菜、无酵饼等。",
+      "discovery": "大都会 2024 年购入；匠人是意大利的犹太银匠拉泰斯，馆方没有写出具体的原主人。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "出埃及前夜的吩咐是：“当夜要吃羊羔的肉；用火烤了，与无酵饼和苦菜同吃”（出 12:8），又说“你们要记念这日，守为耶和华的节”（出 12:14）。家宴上盘里摆的食物，是后世用来重述这个故事的象征。馆方说，皮埃蒙特地区的犹太社区常用不分格、不题字的盘，平时也当装饰大盘用，这一只就是这样。",
+      "debate": "家宴上食物怎么摆，各地各家做法不同；常见的六格盘一般认为是中世纪以后才定型的，这一只没有分格。圣经里的逾越节是家家户户杀羊羔，今天的家宴没有这一步。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_passover_seder_plate_1824",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/passover_seder_plate_1824-1.webp",
+      "imageCaption": "逾越节盘（大都会艺术博物馆 2024.515，1824 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/passover_seder_plate_1824-1.webp",
+          "captionZh": "逾越节盘（大都会艺术博物馆 2024.515，1824 年）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/912983"
+        }
+      ]
+    },
+    {
+      "id": "besamim_fish_container",
+      "nameZh": "鱼形香料盒（1813 年）",
+      "nameEn": "Fish-form spice container (besamim), 1813",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "בְּשָׂמִים",
+        "transliteration": "bǝśāmim",
+        "meaningZh": "香料（分别礼上闻的香料盒就叫这个名字）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_modern"
+      ],
+      "dimensions": {
+        "approxMeters": "银，衬金箔玻璃，高 8 × 长 34 × 宽 7.6 厘米，重 450 克，1813 年；藏品号 2025.104"
+      },
+      "scriptureRefs": [
+        "出 30:34",
+        "出 35:3"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "出 30:34",
+        "textZh": "耶和华吩咐摩西说：「你要取馨香的香料，就是拿他弗、施喜列、喜利比拿；这馨香的香料和净乳香各样要一般大的分量。"
+      },
+      "archaeologySummary": "一只做成鱼形的银香料盒，鱼头有铰链，掀开能看到用希伯来字母标出的十诫。安息日结束时的“分别礼”（Havdalah）上，人们传递盒子闻香料，纪念安息日离开。",
+      "discovery": "大都会 2025 年购入；馆方记为 1813 年奥地利维也纳制作，没有写出原主人。馆方说，这种鱼形的香料盒常见于奥地利、波兰、俄国和德国的犹太社区。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "圣幕里烧的香有明文的配方：“你要取馨香的香料，就是拿他弗、施喜列、喜利比拿”（出 30:34）。安息日结束时闻香，是后世的习俗，与这段经文只在“香”上有联系。",
+      "debate": "闻香的解释有几种：有人说安息日里多出来的“灵魂”离开，要用香安慰；这些说法来自拉比文献，不是圣经本文。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_besamim_fish_container",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/besamim_fish_container-1.webp",
+      "imageCaption": "鱼形香料盒（大都会艺术博物馆 2025.104，1813 年）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/besamim_fish_container-1.webp",
+          "captionZh": "鱼形香料盒（大都会艺术博物馆 2025.104，1813 年）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/912985"
+        }
+      ]
+    },
+    {
+      "id": "ivory_pyx_lyons",
+      "nameZh": "象牙小圆盒：四个新约场景（6 世纪）",
+      "nameEn": "Ivory pyx with New Testament scenes",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_late"
+      ],
+      "dimensions": {
+        "approxMeters": "象牙雕刻，直径 12.7、高 8.5 厘米，6 世纪；藏品号 1951.114"
+      },
+      "scriptureRefs": [
+        "路 1:28",
+        "太 21:9",
+        "约 11:43",
+        "约 9:7"
+      ],
+      "ancientTextRefs": [
+        "四福音书"
+      ],
+      "keyVerse": {
+        "ref": "约 11:43",
+        "textZh": "说了这话，就大声呼叫说：「拉撒路出来！」"
+      },
+      "archaeologySummary": "一只用象牙牙段雕成的圆盒，希腊文称 pyx（盒子）。外壁雕着四个新约场景：天使报喜、耶稣进耶路撒冷、耶稣叫拉撒路复活、耶稣医治瞎子；还有一座基督教祭坛，上面摆着圣杯。馆方说，祭坛上的圣杯可能说明这只盒子用在礼拜里。",
+      "discovery": "据馆方记录，这只盒子在法国里昂拆除圣艾蒂安教堂时出现；按来历记录里“传统的说法”，它后来分成三份，克利夫兰 1951 年买下其中约三分之一，另外约三分之二经另一位藏家之手，1952 年也由克利夫兰买下。",
+      "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+      "scriptureLink": "路加写天使进去对马利亚说话（路 1:28）；耶稣进城时众人喊着称颂（太 21:9）；耶稣在拉撒路的坟前“大声呼叫说：‘拉撒路出来’”（约 11:43）。福音书里有好几处医治瞎子的记载，馆方没有指明盒上是哪一次，约翰福音 9 章里耶稣对瞎子说“你往西罗亚池子里去洗”（约 9:7）是其中一处。盒上的这些场景都能在福音书里找到对应。",
+      "debate": "盒子是否真的用来装圣饼，馆方说是“可能”；被拆成几份的经过出自家族传说，已无法逐一核实，所以本卡只取现存的这一份。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_ivory_pyx_lyons",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/ivory_pyx_lyons-1.webp",
+      "imageCaption": "象牙小圆盒：新约四个场景（克利夫兰艺术博物馆 1951.114，6 世纪）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/ivory_pyx_lyons-1.webp",
+          "captionZh": "象牙小圆盒：新约四个场景（克利夫兰艺术博物馆 1951.114，6 世纪）",
+          "author": "克利夫兰艺术博物馆（The Cleveland Museum of Art）",
+          "license": "CC0 1.0（Cleveland Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://clevelandart.org/art/1951.114"
+        }
+      ]
+    },
+    {
+      "id": "byzantine_cross_lamp_stand",
+      "nameZh": "带十字架的灯与灯座（5 世纪）",
+      "nameEn": "Standing lamp with a cross on a pricket stand",
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "r_late"
+      ],
+      "dimensions": {
+        "approxMeters": "铜合金，高 42.6、宽 20.7、厚 14.7 厘米，5 世纪；藏品号 61.114.1a, b"
+      },
+      "scriptureRefs": [
+        "太 5:15",
+        "诗 119:105"
+      ],
+      "ancientTextRefs": [
+        "摩西五经"
+      ],
+      "keyVerse": {
+        "ref": "太 5:15",
+        "textZh": "人点灯，不放在斗底下，是放在灯台上，就照亮一家的人。"
+      },
+      "archaeologySummary": "一盏拜占庭的铜灯，灯上有十字架，下面是带尖的灯座（可把灯插住）。教堂里的灯既照明，也是礼拜的陈设。",
+      "discovery": "大都会 1961 年购入（弗莱彻基金）；出土地点馆方没有写。",
+      "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+      "scriptureLink": "耶稣说：“人点灯，不放在斗底下，是放在灯台上，就照亮一家的人”（太 5:15）；诗人说：“你的话是我脚前的灯”（诗 119:105）。灯上加十字架，把照亮和信仰的记号放在一起。",
+      "debate": "5 世纪的年代来自形制；这件是否用于教堂、还是家用，馆方没有明确。",
+      "certainty": "主流拟定",
+      "sourceIds": [
+        "src_rt_byzantine_cross_lamp_stand",
+        "src_rt_primary_texts"
+      ],
+      "imageUrl": "/museum-refs/ritual_traditions/byzantine_cross_lamp_stand-1.webp",
+      "imageCaption": "带十字架的拜占庭铜灯与灯座（大都会艺术博物馆 61.114.1a, b，5 世纪）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ritual_traditions/byzantine_cross_lamp_stand-1.webp",
+          "captionZh": "带十字架的拜占庭铜灯与灯座（大都会艺术博物馆 61.114.1a, b，5 世纪）",
+          "author": "纽约大都会艺术博物馆（The Metropolitan Museum of Art）",
+          "license": "CC0 1.0（Met Open Access）",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.zh",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/468573"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/ritual_traditions/attarouthi_censer-1.webp": [
+      600,
+      449
+    ],
+    "/museum-refs/ritual_traditions/besamim_fish_container-1.webp": [
+      599,
+      311
+    ],
+    "/museum-refs/ritual_traditions/byzantine_cross_lamp_stand-1.webp": [
+      468,
+      624
+    ],
+    "/museum-refs/ritual_traditions/byzantine_reliquary_cross_11c-1.webp": [
+      416,
+      624
+    ],
+    "/museum-refs/ritual_traditions/byzantine_silver_paten-1.webp": [
+      600,
+      331
+    ],
+    "/museum-refs/ritual_traditions/censer_six_holy_figures-1.webp": [
+      600,
+      450
+    ],
+    "/museum-refs/ritual_traditions/censer_six_holy_figures-2.webp": [
+      468,
+      624
+    ],
+    "/museum-refs/ritual_traditions/coptic_bone_pendant_cross-1.webp": [
+      461,
+      625
+    ],
+    "/museum-refs/ritual_traditions/coptic_bronze_chalice-1.webp": [
+      468,
+      625
+    ],
+    "/museum-refs/ritual_traditions/gold_glass_bowl_menorah-1.webp": [
+      600,
+      469
+    ],
+    "/museum-refs/ritual_traditions/hanukkah_lamp_17c-1.webp": [
+      599,
+      624
+    ],
+    "/museum-refs/ritual_traditions/ivory_pyx_lyons-1.webp": [
+      720,
+      628
+    ],
+    "/museum-refs/ritual_traditions/passover_seder_plate_1824-1.webp": [
+      599,
+      571
+    ],
+    "/museum-refs/ritual_traditions/sabbath_lamp_1771-1.webp": [
+      508,
+      624
+    ],
+    "/museum-refs/ritual_traditions/shofar_met_jewish-1.webp": [
+      600,
+      332
+    ],
+    "/museum-refs/ritual_traditions/shofar_nmah-1.webp": [
+      640,
+      409
+    ],
+    "/museum-refs/ritual_traditions/torah_crown_keter-1.webp": [
+      599,
+      466
+    ],
+    "/museum-refs/ritual_traditions/torah_finials_rimmonim-1.webp": [
+      599,
+      474
+    ],
+    "/museum-refs/ritual_traditions/torah_mantle_wenkheim-1.webp": [
+      720,
+      903
+    ]
+  }
+}

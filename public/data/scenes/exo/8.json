@@ -1,0 +1,137 @@
+{
+ "book": "exo",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "亚伦伸杖降第二灾蛙灾遍满埃及，法老求祷告却反悔；再击尘土降第三灾虱灾，术士认出是神的手段。清早摩西宣告第四灾成群苍蝇满埃及，惟分别以色列人所住歌珊地无灾，法老依旧硬心。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及与歌珊",
+  "ref": "出 8:22"
+ },
+ "time": {
+  "zh": "清早见法老（第四灾）",
+  "ref": "出 8:20",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-32",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.1,
+    0.3
+   ],
+   "action": "向法老宣告蛙灾、虱灾、蝇灾并代求止灾",
+   "ref": "出 8:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-19",
+   "id": "aaron",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    -0.1,
+    0.3
+   ],
+   "action": "伸杖招青蛙并击打尘土变虱子",
+   "ref": "出 8:6",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-32",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_exodus.prime",
+   "at": [
+    1.5,
+    -0.1
+   ],
+   "action": "灾重时求祷告、灾止又硬心的法老",
+   "ref": "出 8:8",
+   "label": "法老",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-15",
+   "id": "frogs",
+   "asset": "fauna.frog_plague",
+   "at": [
+    -0.5,
+    1.5
+   ],
+   "count": 3,
+   "spread": 0.65,
+   "action": "从河里上来遮满埃及地的青蛙",
+   "ref": "出 8:6",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-32",
+   "id": "flies",
+   "asset": "fauna.flies_swarm",
+   "at": [
+    0.8,
+    1.3
+   ],
+   "count": 2,
+   "spread": 0.7,
+   "action": "进入法老宫与埃及遍地的成群苍蝇",
+   "ref": "出 8:24",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "5-19",
+   "id": "staff",
+   "asset": "prop.moses_staff",
+   "at": [
+    -0.6,
+    -0.3
+   ],
+   "action": "伸手击打尘土的杖",
+   "ref": "出 8:17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "第二灾青蛙遍满埃及",
+   "focus": [
+    "moses",
+    "aaron",
+    "pharaoh",
+    "frogs"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-19",
+   "title": "第三灾尘土变虱术士认神手",
+   "focus": [
+    "moses",
+    "aaron",
+    "pharaoh",
+    "staff"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-32",
+   "title": "第四灾成群苍蝇分别歌珊",
+   "focus": [
+    "moses",
+    "pharaoh",
+    "flies"
+   ]
+  }
+ ]
+}

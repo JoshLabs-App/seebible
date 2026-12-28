@@ -1,0 +1,65 @@
+{
+  "book": "1cor",
+  "chapter": 10,
+  "status": "reviewed",
+  "description": "述说以色列人同在云海受洗吃灵食喝灵水仍多人倒毙旷野，警戒信徒不可贪恶、拜偶像、行奸淫、试探主发怨言；指出不可同饮主杯又饮鬼杯。教导凡事都可行但不都造就人，市上所卖只管吃不必多问，赴席时若人指明是祭物则为对方良心不吃；总要不论吃喝或作何事皆为荣耀神而不使人跌倒。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 10:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林前 10:1",
+      "verses": "1-33",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 10:1",
+      "verses": "1-33",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-22",
+      "title": "引旷野鉴戒并远避拜偶像",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "23-33",
+      "title": "凡事为荣耀神而行并求众人益处",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+ "book": "num",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西、亚伦，定规以色列十二支派围绕会幕按东西南北四营归于本纛安营与起行的次序，利未营在诸营中间护卫会幕。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野",
+  "ref": "民 2:2"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 2:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-34",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "位于诸营中央的会幕",
+   "ref": "民 2:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-34",
+   "id": "camp_tents",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3,
+    -0.8
+   ],
+   "action": "四围对着会幕安营的以色列帐棚",
+   "ref": "民 2:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-34",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "领受十二支派安营起行次序",
+   "ref": "民 2:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-34",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "同摩西领受安营起行次序",
+   "ref": "民 2:1",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-34",
+   "id": "camp_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "各支派首领照命归于本纛",
+   "ref": "民 2:34",
+   "label": "各支派",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-34",
+   "title": "十二支派按纛安营起行",
+   "focus": [
+    "tabernacle",
+    "camp_tents",
+    "moses",
+    "aaron",
+    "camp_elders"
+   ]
+  }
+ ]
+}

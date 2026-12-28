@@ -1,0 +1,20 @@
+{
+  "cityId": "bethlehem_nazareth",
+  "decisionRef": "D-362",
+  "reviewDate": "2026-12-09",
+  "reviewerRole": "帝国与福音早年双馆独立盲审官（只读子代理 0971c197 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话",
+  "verdict": "PASS",
+  "bundleSha256": "96cb7d5121ca03c92c3b4cf1c2bbeb887dfb52d7e44bd7015e4712ee00fbcc07",
+  "perFileSha256": {
+    "src/data/archaeology/bethlehem_nazareth.dossier.json": "ff5c0f81f185f153d4897329e5aafe01429dee7207e451e752e4496911561bcb",
+    "public/models/bethlehem-manger-cave.glb": "bb986548d42726f0e8627d994e36f56d8be9ffbad77419117fd8f7c7a211935f"
+  },
+  "summary": "完成伯利恒与拿撒勒（石灰岩洞宅与整石马槽、希律堡 63m 远景、IAA 一世纪农宅与南缘山崖地貌、塞佛瑞斯 1 世纪初与 2 世纪扩建区隔、洁净石灰岩水缸与迦拿两说）S 级定案卡与权威 GLB 联合锁定。（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 11 处文字改动，不沿用改动者结论。全部通过，没有改动；希律堡在伯利恒东南约 5 公里、Netzer「认定是希律之墓」的写法复核无误。详见 docs/museum-wording-D534.md 第三轮）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/bethlehem_nazareth/ 三份文件 SHA-256 100% 匹配",
+    "反穿越与地质材质锁 PASS：锁定 open_limestone_village 禁黑玄武岩与欧式木谷仓，区隔塞佛瑞斯晚期列柱剧场",
+    "原典与诚实分级 PASS：太 13:44 修正精准，伯利恒传统点主流拟定，童年故居与迦拿确址两说并陈",
+    "博物馆静态微包与 GLB PASS：bethlehem_nazareth.json 8 张展品卡与 bethlehem-manger-cave.glb 全部通过校验",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 11 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

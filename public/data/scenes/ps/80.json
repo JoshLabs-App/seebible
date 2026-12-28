@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 80,
+  "status": "reviewed",
+  "description": "亚萨祈求领约瑟如领羊群、坐在二基路伯上的大牧者发出光来拯救以法莲、便雅悯与玛拿西；比喻以色列如神从埃及挪出栽植的葡萄树，枝子如佳美香柏树如今篱笆拆毁遭林中野猪糟踏，恳求神回转眷顾。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 80:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 80:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "asaph",
+      "asset": "person.asaph.psalmist",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "亚萨向神献上训诲与赞美诗歌",
+      "ref": "诗 80:1",
+      "verses": "1-19",
+      "registered": true,
+      "label": "亚萨"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-19",
+      "title": "求大牧者复兴所栽葡萄树",
+      "focus": [
+        "asaph"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

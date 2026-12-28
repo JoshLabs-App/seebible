@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "颂赞不从恶人计谋、不站罪人道路、不坐亵慢人座位而昼夜思想耶和华律法的有福之人；义人如栽在溪水旁按时结果子的树，恶人如糠秕被风吹散，在审判时必站立不住。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 1:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "诗人"
+    },
+    {
+      "id": "scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "昼夜思想的耶和华律法书卷",
+      "ref": "诗 1:2",
+      "verses": "2-6",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "义人与恶人的两条道路",
+      "focus": [
+        "psalmist",
+        "scroll"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

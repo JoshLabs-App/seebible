@@ -1,0 +1,40 @@
+{
+  "_说明": "gzip 后 KB。基线 2026-12-07 第六轮 Web 启动终极收口锁定基线（D-344），严禁未经批准放宽；2026-12-09 JOSHUA 批准方案 A 将 SeamlessAtlasView 从 43 微调至 44（合入 12e7e10 BasemapTransitionController）。",
+  "firstLoadKB": 16,
+  "bootPreloadTotalKB": 424,
+  "shortPathPreloadKB": 100,
+  "museumEmbedPreloadKB": 70,
+  "defaultChunkKB": 30,
+  "chunks": {
+    "App": 18,
+    "app": 32,
+    "BibleWorldScene": 86,
+    "SeamlessRoot": 10,
+    "SeamlessAtlasView": 44,
+    "bibleAllRoutesData": 40,
+    "maplibre-gl-worker": 172,
+    "vendor-maplibre": 305,
+    "vendor-three": 145
+  },
+  "forbiddenStaticImports": {
+    "index": ["vendor-maplibre", "vendor-three", "App-", "SeamlessAtlasView", "personAssets", "bibleAllRoutesData"],
+    "SeamlessRoot": ["vendor-three", "App-", "BibleWorldScene", "personAssets", "bibleAllRoutesData"],
+    "SeamlessAtlasView": [
+      "vendor-three",
+      "personAssets",
+      "App-",
+      "BibleWorldScene",
+      "bibleAllRoutesData",
+      "postBootLayers",
+      "worldSoundscapeEngine",
+      "sceneSoundProfiles",
+      "SeamlessLandmarkCard",
+      "askbibleAuth",
+      "sceneKinds",
+      "bookRoute",
+      "StagePersonCard",
+      "waterwaysGeoJson",
+      "ancientWaterways"
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "cityId": "byzantine_holy_land",
+  "schemaVersion": "1.0",
+  "frozenDate": "2026-12-23",
+  "sources": [
+    {
+      "id": "src_bh_primary_texts",
+      "title": "经文原文与古代文献",
+      "authority": "和合本圣经",
+      "referenceUrls": [
+        "https://xd.askbible.me/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "primary-texts.md",
+      "sha256": "40194ae7aa4f734cf2a3095fed22d666d920d8f26afcf1e84dad54e7565c2f4a"
+    },
+    {
+      "id": "src_bh_findspots",
+      "title": "出土地与现址坐标",
+      "authority": "各遗址与馆藏地公开坐标",
+      "referenceUrls": [
+        "https://www.openbible.info/geo/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "findspots.json",
+      "sha256": "f245226b4fbaed85cef426ebee6cf5e12c5c4f6328cf6c8a463e736ae4a42709"
+    },
+    {
+      "id": "src_bh_photo_licenses",
+      "title": "照片作者与授权清单",
+      "authority": "Wikimedia Commons 文件页",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "photo-licenses.json",
+      "sha256": "94cc4a91f6e5b553fdadb3d1b8c945f3aa912aa38dbf8d9d1124851285df8e26"
+    },
+    {
+      "id": "src_bh_madaba_map",
+      "title": "马达巴镶嵌地图：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Madaba_Map"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_tabgha_loaves_fishes_mosaic",
+      "title": "塔布嘉“饼和鱼”镶嵌画：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Church_of_the_Multiplication"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_nativity_church_floor_mosaic",
+      "title": "伯利恒降生教堂的君士坦丁时期地面镶嵌：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Church_of_the_Nativity"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_nebo_moses_memorial_mosaics",
+      "title": "尼波山摩西纪念堂的镶嵌地面：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Mount_Nebo"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_beth_alpha_synagogue_mosaic",
+      "title": "贝特阿尔法会堂的镶嵌地板：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Beth_Alpha"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_hammat_tiberias_synagogue",
+      "title": "哈末提比哩亚会堂的黄道镶嵌画：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Hammat_Tiberias"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_sepphoris_synagogue_zodiac",
+      "title": "采弗拉会堂的黄道镶嵌画：参考条目",
+      "authority": "维基百科（英文）与馆藏说明",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Sepphoris"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_eulogia_bread_mold",
+      "title": "圣墓教堂的“祝福饼”木模（拜占庭）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://clevelandart.org/art/1951.152",
+        "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_cleveland_ampulla_crucifixion",
+      "title": "圣地朝圣者的铅锡小瓶：钉十字架与升天（克利夫兰）：参考条目",
+      "authority": "克利夫兰艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://clevelandart.org/art/1999.46",
+        "https://en.wikipedia.org/wiki/Monza_ampullae"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_aic_jerusalem_pilgrim_jug",
+      "title": "耶路撒冷的朝圣玻璃瓶：十字与菱形（芝加哥）：参考条目",
+      "authority": "芝加哥艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://www.artic.edu/artworks/62091",
+        "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_ethiopian_icon_thorns_descent",
+      "title": "埃塞俄比亚圣像双联画：荆冠基督与卸下十字架：参考条目",
+      "authority": "史密森尼国家非洲艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ethiopian_Orthodox_Tewahedo_Church"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_ethiopian_triptych_crucifixion",
+      "title": "埃塞俄比亚圣像三联画：十字架受难与圣母子（16 世纪初）：参考条目",
+      "authority": "史密森尼国家非洲艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ethiopian_Orthodox_Tewahedo_Church"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_ethiopian_triptych_virgin_apostles",
+      "title": "埃塞俄比亚圣像三联画：圣母子与十二使徒（15 世纪）：参考条目",
+      "authority": "史密森尼国家非洲艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ethiopian_Orthodox_Tewahedo_Church"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    },
+    {
+      "id": "src_bh_ethiopian_processional_cross",
+      "title": "埃塞俄比亚铜铸游行十字架（15 世纪）：参考条目",
+      "authority": "史密森尼国家非洲艺术博物馆馆藏记录与维基百科（英文）",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Ethiopian_cross",
+        "https://en.wikipedia.org/wiki/Ethiopian_Orthodox_Tewahedo_Church"
+      ],
+      "frozenDate": "2026-12-23",
+      "file": "archaeology-benchmarks.md",
+      "sha256": "01900bd3b335a724a120e13f7ce5a1c8939ae493a9246573a000f2ca995438e8"
+    }
+  ]
+}

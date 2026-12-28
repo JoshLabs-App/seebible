@@ -1,0 +1,254 @@
+{
+ "book": "2chr",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "耶路撒冷的居民立约兰的小儿子亚哈谢作王，他的母亲亚他利雅给他主谋，使他行亚哈家的恶道。他同以色列王约兰往基列的拉末与亚兰王哈薛争战，约兰受伤回耶斯列医治，亚哈谢下去看望他，耶户在那里讨亚哈家的罪，杀了犹大的众首领和亚哈谢的侄子；亚哈谢藏在撒玛利亚，被找到后杀了。亚哈谢的母亲亚他利雅就起来剿灭犹大王室，王的女儿约示巴把亚哈谢的儿子约阿施偷出来，和乳母藏在殿里六年，亚他利雅篡了国位。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 22:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 22:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ahaziah",
+   "asset": "person.ahaziah_judah.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "被立作王、随亚哈家行恶的亚哈谢",
+   "ref": "代下 22:1",
+   "verses": "1-9",
+   "registered": true,
+   "label": "亚哈谢"
+  },
+  {
+   "id": "residents",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "立亚哈谢作王的耶路撒冷居民",
+   "ref": "代下 22:1",
+   "verses": "1",
+   "registered": true,
+   "label": "居民"
+  },
+  {
+   "id": "athaliah",
+   "asset": "person.athaliah.queen",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "给亚哈谢主谋的母亲亚他利雅",
+   "ref": "代下 22:2",
+   "verses": "2-4",
+   "registered": true,
+   "label": "亚他利雅"
+  },
+  {
+   "id": "athaliah_b",
+   "asset": "person.athaliah.queen",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "剿灭犹大王室并篡了国位的亚他利雅",
+   "ref": "代下 22:10",
+   "verses": "10-12",
+   "registered": true,
+   "label": "亚他利雅"
+  },
+  {
+   "id": "counselors",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "亚哈家给亚哈谢主谋的人",
+   "ref": "代下 22:4",
+   "verses": "4",
+   "registered": true,
+   "label": "谋士"
+  },
+  {
+   "id": "joram",
+   "asset": "person.joram_israel.king",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "在拉末被亚兰人打伤、回耶斯列医治的以色列王约兰",
+   "ref": "代下 22:5",
+   "verses": "5-6",
+   "registered": true,
+   "label": "约兰"
+  },
+  {
+   "id": "jehu",
+   "asset": "person.jehu.king",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被耶和华所膏、剪除亚哈家的耶户",
+   "ref": "代下 22:7",
+   "verses": "7-9",
+   "registered": true,
+   "label": "耶户"
+  },
+  {
+   "id": "princes",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "服事亚哈谢、被耶户遇见杀了的犹大众首领",
+   "ref": "代下 22:8",
+   "verses": "8",
+   "registered": true,
+   "label": "犹大首领",
+   "count": 3,
+   "spread": 0.8
+  },
+  {
+   "id": "nephews",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "服事亚哈谢、被耶户遇见杀了的亚哈谢的众侄子",
+   "ref": "代下 22:8",
+   "verses": "8",
+   "registered": true,
+   "label": "侄子",
+   "count": 3,
+   "spread": 0.8
+  },
+  {
+   "id": "sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "耶户用来杀人的刀",
+   "ref": "代下 22:8",
+   "verses": "8-9",
+   "registered": true
+  },
+  {
+   "id": "jehosheba",
+   "asset": "person.jehosheba.prime",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "把约阿施偷出来藏起的约示巴",
+   "ref": "代下 22:11",
+   "verses": "11-12",
+   "registered": true,
+   "label": "约示巴"
+  },
+  {
+   "id": "joash",
+   "asset": "person.joash_judah.king",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被偷出来藏在神殿里的王子约阿施",
+   "ref": "代下 22:11",
+   "verses": "11-12",
+   "registered": true,
+   "label": "约阿施"
+  },
+  {
+   "id": "nurse",
+   "asset": "person.deborah_nurse.elder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "和约阿施一同被藏的乳母",
+   "ref": "代下 22:11",
+   "verses": "11-12",
+   "registered": true,
+   "label": "乳母"
+  },
+  {
+   "id": "temple",
+   "asset": "building.jachin_boaz_bronze_pillars",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约阿施藏身的神殿",
+   "ref": "代下 22:12",
+   "verses": "12",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "亚哈谢作王，随亚哈家行恶",
+   "focus": [
+    "ahaziah",
+    "residents",
+    "athaliah",
+    "counselors"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-9",
+   "title": "亚哈谢往耶斯列，被耶户所杀",
+   "focus": [
+    "ahaziah",
+    "joram",
+    "jehu",
+    "princes",
+    "nephews",
+    "sword"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "10-12",
+   "title": "亚他利雅灭王室，约阿施获救",
+   "focus": [
+    "athaliah_b",
+    "jehosheba",
+    "joash",
+    "nurse",
+    "temple"
+   ]
+  }
+ ]
+}

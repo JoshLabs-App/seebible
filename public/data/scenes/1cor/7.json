@@ -1,0 +1,65 @@
+{
+  "book": "1cor",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "答复信中所问嫁娶、夫妻同房与和睦相处之理，嘱咐已婚勿离、不信配偶愿同住就勿离去；勉励无论是受割礼或作奴隶蒙召，各人仍要在神前守住本分。因现今艰难劝勉守童身者无挂虑专心讨主喜悦，申明娶妻出嫁并非犯罪而守素安常更为有福，寡妇可自由再嫁但须嫁主里之人。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林前 7:1",
+      "verses": "1-40",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 7:1",
+      "verses": "1-40",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-24",
+      "title": "论婚姻之道与守蒙召身分",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "25-40",
+      "title": "论童身守素专心为主挂虑",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

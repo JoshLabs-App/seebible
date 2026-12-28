@@ -1,0 +1,100 @@
+{
+ "book": "lev",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "耶和华对摩西晓谕祭司与大祭司的圣洁条例，以及有残疾者不可近坛献火祭之规；摩西遂晓谕亚伦和亚伦的子孙，并以色列众人。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 21:23"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 21:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 21:23",
+   "verses": "1-24",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 21:1",
+   "verses": "1-24",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "听摩西传讲祭司圣洁条例",
+   "ref": "利 21:24",
+   "verses": "24-24",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    2
+   ],
+   "action": "以色列众人听摩西晓谕",
+   "ref": "利 21:24",
+   "verses": "24-24",
+   "label": "众民",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "不可亵渎的圣所祭坛",
+   "ref": "利 21:23",
+   "verses": "1-24",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-24",
+   "title": "祭司与大祭司的圣洁条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "elders",
+    "altar_burnt"
+   ]
+  }
+ ]
+}

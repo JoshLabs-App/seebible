@@ -1,0 +1,161 @@
+{
+ "book": "jer",
+ "chapter": 37,
+ "status": "reviewed",
+ "description": "迦勒底军因法老军出埃及暂退，耶利米往便雅悯门赴地分产业时被守门官伊利雅拿住诬为投降迦勒底人，遭首领殴打囚于文士约拿单房屋的牢房；西底家暗召询问，随后改囚护卫兵院并每日从饼铺街取一个饼供给他。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "便雅悯门 · 牢狱与护卫兵院",
+  "ref": "耶 37:13"
+ },
+ "time": {
+  "zh": "西底家年间",
+  "ref": "耶 37:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "benjamin_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -2.3
+   ],
+   "action": "耶路撒冷便雅悯门",
+   "ref": "耶 37:13",
+   "verses": "11-16",
+   "registered": true
+  },
+  {
+   "id": "guard_court",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -2.1
+   ],
+   "action": "王宫与护卫兵院",
+   "ref": "耶 37:21",
+   "verses": "17-21",
+   "registered": true
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "先知耶利米出便雅悯门被捕下狱，后受王暗问改囚护卫兵院",
+   "ref": "耶 37:6",
+   "verses": "1-21",
+   "registered": true,
+   "label": "耶利米",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -0.2,
+      0.4
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      1.1,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "irijah",
+   "asset": "person.irijah.prime",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.4
+   ],
+   "action": "守门官伊利雅拿住耶利米解交众首领",
+   "ref": "耶 37:13",
+   "verses": "11-16",
+   "registered": true,
+   "label": "伊利雅"
+  },
+  {
+   "id": "chains",
+   "asset": "prop.prison_chains",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.9
+   ],
+   "action": "约拿单房屋牢狱中的囚禁",
+   "ref": "耶 37:15",
+   "verses": "15-16",
+   "registered": true
+  },
+  {
+   "id": "zedekiah",
+   "asset": "person.zedekiah.king",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.1
+   ],
+   "action": "西底家打发人请先知代祷",
+   "ref": "耶 37:3",
+   "verses": "1-10",
+   "registered": true,
+   "label": "西底家"
+  },
+  {
+   "id": "zedekiah_ask",
+   "asset": "person.zedekiah.king",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.2
+   ],
+   "action": "西底家在宫内暗问耶利米并命改囚护卫兵院给饼",
+   "ref": "耶 37:17",
+   "verses": "17-21",
+   "registered": true,
+   "label": "西底家"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "法老军出围暂退先知言必焚城",
+   "focus": [
+    "jeremiah",
+    "zedekiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-16",
+   "title": "往便雅悯途中被捕殴打囚狱",
+   "focus": [
+    "benjamin_gate",
+    "jeremiah",
+    "irijah",
+    "chains"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-21",
+   "title": "西底家暗问后改囚护卫兵院",
+   "focus": [
+    "guard_court",
+    "jeremiah",
+    "zedekiah_ask"
+   ]
+  }
+ ]
+}

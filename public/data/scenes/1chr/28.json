@@ -1,0 +1,125 @@
+{
+ "book": "1chr",
+ "chapter": 28,
+ "status": "reviewed",
+ "description": "大卫招聚以色列各支派首领、军长和勇士到耶路撒冷，站起来说明自己想建殿而神不许，拣选所罗门坐国位并建殿。随后嘱咐所罗门认识并事奉神，将殿的游廊、院子、府库的样式和各样器皿的分两指示他，勉励他刚强去行。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代上 28:1"
+ },
+ "time": {
+  "zh": "白日",
+  "ref": "代上 28:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david_a",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.4
+   ],
+   "action": "站起来对会众说话的大卫王",
+   "ref": "代上 28:2",
+   "verses": "1-8",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "leaders_a",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.3
+   ],
+   "action": "被大卫招聚到耶路撒冷的各支派首领",
+   "ref": "代上 28:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "众首领"
+  },
+  {
+   "id": "captains_a",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "被招聚的军长、千夫长、百夫长与大能的勇士",
+   "ref": "代上 28:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "军长",
+   "count": 3,
+   "spread": 0.8
+  },
+  {
+   "id": "david_b",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.4
+   ],
+   "action": "嘱咐所罗门并指示殿的样式的大卫",
+   "ref": "代上 28:9",
+   "verses": "9-21",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "solomon_b",
+   "asset": "person.solomon.youth",
+   "anchor": "center",
+   "at": [
+    0.7,
+    0.4
+   ],
+   "action": "受大卫嘱咐、领受殿的样式的所罗门",
+   "ref": "代上 28:9",
+   "verses": "9-21",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "plan_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0,
+    0.1
+   ],
+   "action": "大卫指示所罗门的殿与院宇的样式",
+   "ref": "代上 28:11",
+   "verses": "11-19",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "招聚首领，说明拣选",
+   "focus": [
+    "david_a",
+    "leaders_a",
+    "captains_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-21",
+   "title": "嘱咐所罗门，指示样式",
+   "focus": [
+    "david_b",
+    "solomon_b",
+    "plan_scroll"
+   ]
+  }
+ ]
+}

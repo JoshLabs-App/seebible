@@ -1,0 +1,89 @@
+{
+ "book": "amos",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "阿摩司领受蝗虫、火与准绳三异象并为雅各代求（异象不画实物）；随后伯特利祭司亚玛谢向耶罗波安王控告并驱赶阿摩司回犹大地，阿摩司回应自己原是牧人修理桑树，奉耶和华差遣向以色列说预言。",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "伯特利王的圣所",
+  "ref": "摩 7:10"
+ },
+ "time": {
+  "zh": "耶罗波安二世年间",
+  "ref": "摩 7:10",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "bethel_altar",
+   "asset": "building.bethel_stone_altar",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "伯特利王的圣所背景",
+   "ref": "摩 7:13",
+   "verses": "10-17",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "amos",
+   "asset": "person.amos.prime",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.3
+   ],
+   "action": "先知阿摩司领受异象并在伯特利直面祭司亚玛谢",
+   "ref": "摩 7:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "阿摩司",
+   "walk": [
+    {
+     "from": 10,
+     "at": [
+      -0.8,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amaziah",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.1
+   ],
+   "action": "伯特利祭司亚玛谢控告并驱逐阿摩司",
+   "ref": "摩 7:10",
+   "verses": "10-17",
+   "registered": true,
+   "label": "亚玛谢"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "领受蝗虫火与准绳异象",
+   "focus": [
+    "amos"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-17",
+   "title": "伯特利祭司亚玛谢对抗阿摩司",
+   "focus": [
+    "bethel_altar",
+    "amos",
+    "amaziah"
+   ]
+  }
+ ]
+}

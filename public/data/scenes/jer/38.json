@@ -1,0 +1,183 @@
+{
+ "book": "jer",
+ "chapter": 38,
+ "status": "reviewed",
+ "description": "首领因耶利米劝民归降巴比伦，求得西底家许可将他用绳子缒入护卫兵院玛基雅的淤泥枯井。古实太监以伯米勒在便雅悯门急禀王，奉命领三十人带碎布破衣与绳索将耶利米从井里拉上来；西底家在圣殿第三门与耶利米秘谈。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "护卫兵院枯井与圣殿第三门",
+  "ref": "耶 38:6"
+ },
+ "time": {
+  "zh": "围城危急时",
+  "ref": "耶 38:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "cistern",
+   "asset": "prop.pit_dry",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.0
+   ],
+   "action": "护卫兵院内无水只有淤泥的玛基雅枯井",
+   "ref": "耶 38:6",
+   "verses": "6-13",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "third_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -2.2
+   ],
+   "action": "耶和华殿的第三门",
+   "ref": "耶 38:14",
+   "verses": "14-28",
+   "registered": true
+  },
+  {
+   "id": "jeremiah_pit",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.1
+   ],
+   "action": "被首领缒入淤泥枯井，经以伯米勒用绳索拉救上来",
+   "ref": "耶 38:6",
+   "verses": "1-13",
+   "registered": true,
+   "label": "耶利米",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      0.9,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeremiah_talk",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.1
+   ],
+   "action": "在圣殿第三门与西底家秘谈劝降后仍回护卫兵院",
+   "ref": "耶 38:14",
+   "verses": "14-28",
+   "registered": true,
+   "label": "耶利米",
+   "enterFrom": "jeremiah_pit"
+  },
+  {
+   "id": "zedekiah",
+   "asset": "person.zedekiah.king",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    0.2
+   ],
+   "action": "西底家允准救出耶利米并在殿第三门私下求问",
+   "ref": "耶 38:5",
+   "verses": "1-28",
+   "registered": true,
+   "label": "西底家",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      2.7,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ebed_melech",
+   "asset": "person.ebed_melech.official",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.5
+   ],
+   "action": "古实人以伯米勒急禀王并领人以碎布绳索拉救耶利米",
+   "ref": "耶 38:7",
+   "verses": "7-13",
+   "registered": true,
+   "label": "以伯米勒"
+  },
+  {
+   "id": "official_a",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.8
+   ],
+   "action": "控告耶利米并将其缒入枯井的犹大首领",
+   "ref": "耶 38:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "首领"
+  },
+  {
+   "id": "helpers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.7
+   ],
+   "action": "奉王命随以伯米勒拉救耶利米的随从",
+   "ref": "耶 38:10",
+   "verses": "10-13",
+   "registered": true,
+   "label": "救人随从"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "首领控耶利米将他系入淤泥井",
+   "focus": [
+    "cistern",
+    "jeremiah_pit",
+    "zedekiah",
+    "official_a"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-13",
+   "title": "以伯米勒领三十人碎布绳拉救",
+   "focus": [
+    "cistern",
+    "jeremiah_pit",
+    "zedekiah",
+    "ebed_melech",
+    "helpers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "14-28",
+   "title": "殿第三门秘谈劝王归降勿泄密",
+   "focus": [
+    "third_gate",
+    "jeremiah_talk",
+    "zedekiah"
+   ]
+  }
+ ]
+}

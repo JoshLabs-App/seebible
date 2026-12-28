@@ -1,0 +1,65 @@
+{
+ "book": "amos",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "宣告万族中神唯独认识以色列故必追讨其罪；连用七比喻阐明因果，主耶和华若不将奥秘指示众先知就一无所行，主发命先知不能不说预言。；召列邦观看撒玛利亚山上的扰乱欺压，预言敌必围攻抢掠，只余如狮口残肢之民；宣告讨罪之日必砍倒伯特利祭坛并拆毁象牙与冬夏房屋。（非叙事神谕与异象章，安静宣讲背景，不将异象或比喻画成实物。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "撒玛利亚",
+  "ref": "摩 3:1"
+ },
+ "time": {
+  "zh": "大地震前二年",
+  "ref": "摩 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "amos",
+   "asset": "person.amos.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "提哥亚牧人先知阿摩司宣讲神谕",
+   "ref": "摩 3:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "阿摩司"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录阿摩司所宣讲默示的书卷",
+   "ref": "摩 3:1",
+   "verses": "1-15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "主既指示奥秘先知岂能不说",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-15",
+   "title": "指斥撒玛利亚欺压毁伯特利坛",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  }
+ ]
+}

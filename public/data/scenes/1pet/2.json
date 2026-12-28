@@ -1,0 +1,65 @@
+{
+  "book": "1pet",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "勉除恶毒爱慕纯净灵奶，就近主这活石被建造成灵宫，宣告信徒是被拣选的族类、有君尊的祭司、圣洁的国度、属神的子民。劝外邦中作客旅者禁戒私欲、顺服君王制度，仆人连乖僻主人也当顺服；效法被骂不还口、在木头上亲身担当罪的基督行善受苦。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "巴比伦（多指罗马）",
+    "ref": "彼前 5:13"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "彼前 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "彼前 2:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "彼得安静书写书信劝勉众圣徒",
+      "ref": "彼前 2:1",
+      "verses": "1-25",
+      "registered": true,
+      "label": "彼得"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "活石建灵宫作君尊的祭司",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-25",
+      "title": "客旅品行端正效法基督受苦",
+      "focus": [
+        "epistle_scroll",
+        "peter"
+      ]
+    }
+  ]
+}

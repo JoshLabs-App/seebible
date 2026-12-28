@@ -1,0 +1,110 @@
+{
+ "book": "deu",
+ "chapter": 34,
+ "status": "reviewed",
+ "description": "摩西从摩押平原登尼波山上了与耶利哥相对的毗斯迦山顶，耶和华将基列、但、犹大直到西海与耶利哥平原全应许地指给他看。年一百二十岁的摩西死在摩押地，耶和华将他埋葬在伯毗珥对面的谷中，无人知其坟墓。以色列人在摩押平原为他哀哭三十日；嫩的儿子约书亚被智慧的灵充满，百姓便听从他。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "尼波山毗斯迦山顶",
+  "ref": "申 34:1"
+ },
+ "time": {
+  "zh": "未明示（后记哀哭三十日）",
+  "ref": "申 34:8",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "moses_nebo",
+   "asset": "person.moses_elder_nebo_gaze",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.6
+   ],
+   "action": "从摩押平原登尼波山毗斯迦山顶远眺迦南应许地",
+   "ref": "申 34:1",
+   "verses": "1-7",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 1,
+     "at": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -3,
+    0.8
+   ],
+   "action": "摩押平原以色列营地",
+   "ref": "申 34:8",
+   "verses": "8-12",
+   "registered": true
+  },
+  {
+   "id": "israelites_mourn",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    1.4
+   ],
+   "action": "以色列人在摩押平原为摩西哀哭三十日，随后听从约书亚",
+   "ref": "申 34:8",
+   "verses": "8-12",
+   "label": "众民",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    0.8,
+    1
+   ],
+   "action": "嫩的儿子约书亚被智慧的灵充满，百姓听从他",
+   "ref": "申 34:9",
+   "verses": "9-12",
+   "label": "约书亚",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "登毗斯迦山顶遥望应许地",
+   "focus": [
+    "moses_nebo"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-7",
+   "title": "耶和华仆人摩西归主",
+   "focus": [
+    "moses_nebo"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "8-12",
+   "title": "哀哭三十日与约书亚接续",
+   "focus": [
+    "joshua",
+    "israelites_mourn",
+    "camp_tent"
+   ]
+  }
+ ]
+}

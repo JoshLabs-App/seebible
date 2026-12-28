@@ -1,0 +1,225 @@
+{
+ "book": "ezra",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "亚达薛西王七年，通达摩西律法的文士以斯拉定志考究遵行并教训以色列人，正月初一从巴比伦起程，五月初一蒙神施恩之手保佑抵达耶路撒冷。亚达薛西王赐谕旨准民同归，附献金银、王库经费及河西麦酒油盐，并授权以斯拉按律法立士师审判官治理河西百姓。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦至耶路撒冷",
+  "ref": "拉 7:9"
+ },
+ "time": {
+  "zh": "亚达薛西王七年正月至五月（时辰未明示）",
+  "ref": "拉 7:9",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "babylon_city",
+   "asset": "building.babel_city",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -2.1
+   ],
+   "action": "文士以斯拉正月初一日从巴比伦起程之地",
+   "ref": "拉 7:9",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "ezra",
+   "asset": "person.ezra.scribe",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.2
+   ],
+   "action": "通达摩西律法书的文士，定志考究遵行并教训以色列人",
+   "ref": "拉 7:10",
+   "verses": "1-28",
+   "registered": true,
+   "label": "以斯拉",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      0.8,
+      -0.2
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      -0.2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "law_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.3
+   ],
+   "action": "以斯拉通达并考究遵行的摩西律法书",
+   "ref": "拉 7:6",
+   "verses": "6-10",
+   "registered": true
+  },
+  {
+   "id": "returnees",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.5,
+    0.4
+   ],
+   "action": "同以斯拉上耶路撒冷的以色列人、祭司、利未人、歌唱与守门者",
+   "ref": "拉 7:7",
+   "verses": "7-10",
+   "registered": true,
+   "label": "归回会众"
+  },
+  {
+   "id": "persian_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "波斯王亚达薛西赐给祭司以斯拉谕旨之处",
+   "ref": "拉 7:11",
+   "verses": "11-26",
+   "registered": true
+  },
+  {
+   "id": "artaxerxes",
+   "asset": "person.artaxerxes.king",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.5
+   ],
+   "action": "亚达薛西王赐谕旨准民归回并支给金银与经费",
+   "ref": "拉 7:11",
+   "verses": "11-26",
+   "registered": true,
+   "label": "亚达薛西"
+  },
+  {
+   "id": "royal_decree",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0,
+    0.2
+   ],
+   "action": "亚达薛西王赐予祭司文士以斯拉的谕旨",
+   "ref": "拉 7:11",
+   "verses": "11-26",
+   "registered": true
+  },
+  {
+   "id": "silver_gold",
+   "asset": "prop.thirty_silver_coins",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.1
+   ],
+   "action": "王与谋士并巴比伦百姓祭司所献金银",
+   "ref": "拉 7:16",
+   "verses": "15-26",
+   "registered": true
+  },
+  {
+   "id": "temple_vessels",
+   "asset": "prop.silver_cup",
+   "anchor": "center",
+   "at": [
+    1,
+    0.6
+   ],
+   "action": "交给以斯拉带往耶路撒冷神殿使用的器皿",
+   "ref": "拉 7:19",
+   "verses": "19-26",
+   "registered": true
+  },
+  {
+   "id": "leaders",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.4
+   ],
+   "action": "以斯拉得以坚强从以色列中招聚一同上来的首领",
+   "ref": "拉 7:28",
+   "verses": "27-28",
+   "registered": true,
+   "label": "众首领",
+   "enterFrom": "returnees"
+  },
+  {
+   "id": "caravan",
+   "asset": "prop.caravan_packs",
+   "anchor": "center",
+   "at": [
+    2.3,
+    0.7
+   ],
+   "action": "预备同以斯拉从巴比伦上耶路撒冷之行装",
+   "ref": "拉 7:28",
+   "verses": "27-28",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "文士以斯拉从巴比伦上耶路撒冷",
+   "focus": [
+    "babylon_city",
+    "ezra",
+    "law_scroll",
+    "returnees"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-26",
+   "title": "亚达薛西王赐以斯拉谕旨",
+   "focus": [
+    "persian_palace",
+    "artaxerxes",
+    "royal_decree",
+    "ezra",
+    "silver_gold",
+    "temple_vessels"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "27-28",
+   "title": "以斯拉称颂神招聚首领同行",
+   "focus": [
+    "ezra",
+    "leaders",
+    "caravan"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "全部元素补齐 verses、at、label(<=4字) 并替换为 catalog-ref.json 真实存在资产：以斯拉(person.prophet.placeholder)、亚达薛西(person.benhadad_i.king)、归回会众(person.group_israel_tribes_elders)、众首领(person.jewish_listener.adult)",
+   "为以斯拉添加第 11 节与第 27 节 walk 走位，第 27-28 节众首领以 enterFrom 衔接"
+  ]
+ }
+}

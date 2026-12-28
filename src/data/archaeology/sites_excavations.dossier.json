@@ -1,0 +1,821 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "sites_excavations",
+  "tier": "A",
+  "kind": "theme",
+  "exhibitsOnly": true,
+  "nameZh": "圣经遗址与发掘现场",
+  "nameEn": "Biblical Sites and Excavations",
+  "decisionRef": "D-558",
+  "anchor": {
+    "lat": 32.0,
+    "lon": 35.3,
+    "elevationM": 0,
+    "climateZone": "遗址都在以色列地：加利利、撒玛利亚、犹大山地与南地"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/sites_excavations/manifest.json",
+  "museumProfile": {
+    "summaryZh": "15 处圣经里出现的城邑遗址和发掘现场：但、基色、伯珊、亚拉得、迦特、伯赛大、撒玛利亚、夏琐、别是巴和该撒利亚等。每处写明谁发掘、挖到什么、与经文的关系，也写明学者对遗址身份和年代的争论。",
+    "historicalArcSummary": "遗址让人看到城邑当时的样子，但“这座遗址就是圣经里的某城”往往靠推断。这里分开写：遗址本身是什么、年代多少，与经文地名的对应有多大把握。",
+    "eraOverviews": {
+      "se_early": {
+        "titleZh": "列祖到征服迦南",
+        "periodLabel": "约前 18–前 11 世纪",
+        "summaryZh": "但丘的迦南城门、基色的水道、伯珊的埃及总督府。",
+        "keyScriptures": [
+          "创 14:14",
+          "书 10:33",
+          "撒上 31:10"
+        ],
+        "certainty": "主流拟定"
+      },
+      "se_kings": {
+        "titleZh": "列王时代",
+        "periodLabel": "约前 10–前 8 世纪",
+        "summaryZh": "撒玛利亚王城、亚拉得的犹大要塞、迦特的废墟。",
+        "keyScriptures": [
+          "王上 16:24",
+          "撒上 17:4",
+          "民 21:1"
+        ],
+        "certainty": "主流拟定"
+      },
+      "se_gospels": {
+        "titleZh": "福音书时代的加利利",
+        "periodLabel": "约公元 1 世纪",
+        "summaryZh": "加利利海北岸的伯赛大。",
+        "keyScriptures": [
+          "约 1:44",
+          "路 9:10"
+        ],
+        "certainty": "两说并陈"
+      },
+      "se_second_temple": {
+        "titleZh": "第二圣殿时期",
+        "periodLabel": "约前 2 世纪–公元 1 世纪",
+        "summaryZh": "昆兰的山洞，以及福音书里提到的雅各井。",
+        "keyScriptures": [
+          "约 4:5",
+          "但 12:4"
+        ],
+        "certainty": "主流拟定"
+      }
+    },
+    "cards": [
+      {
+        "id": "tel_dan_gate",
+        "nameZh": "但丘的迦南城门",
+        "nameEn": "Canaanite Gate at Tel Dan",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "דן",
+          "transliteration": "Dan",
+          "meaningZh": "但"
+        },
+        "category": "site_outside",
+        "eraPhases": [
+          "se_early"
+        ],
+        "dimensions": {
+          "approxMeters": "泥砖拱门，保存高度约 7 米"
+        },
+        "scriptureRefs": [
+          "创 14:14",
+          "士 18:29",
+          "王上 12:29"
+        ],
+        "ancientTextRefs": [
+          "但丘遗址"
+        ],
+        "keyVerse": {
+          "ref": "创 14:14",
+          "textZh": "亚伯兰听见他侄儿〔原文作「弟兄」〕被掳去，就率领他家里生养的精练壮丁三百一十八人，直追到但，"
+        },
+        "archaeologySummary": "以色列北部但丘遗址里的中青铜时代泥砖城门，约前 18 世纪，有三道拱，是已知较早保存下来的拱门之一。",
+        "discovery": "以色列考古学家比兰（Avraham Biran）从 1966 年起主持但丘发掘，城门是其中的重要发现。",
+        "nowAt": "原地，在以色列北部但丘自然保护区",
+        "scriptureLink": "圣经里的“但”原名拉亿（士 18:29）；亚伯兰追赶掳走罗得的人，追到但（创 14:14）；耶罗波安在但设立金牛犊（王上 12:29）。但丘就是圣经里的但，城门属于更早的拉亿时期。",
+        "debate": "这座门俗称“亚伯拉罕门”，但没有证据显示亚伯拉罕经过这里，创世记 14:14 里的“但”可能是后来的地名。门的年代按陶片定在约前 1750 年。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 33.2488,
+          "lon": 35.6519
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 14,
+          "eraLabel": "但丘遗址"
+        },
+        "sourceIds": [
+          "src_se_tel_dan_gate",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "gezer_water_system",
+        "nameZh": "基色的青铜时代水道",
+        "nameEn": "Water System at Tel Gezer",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "גזר",
+          "transliteration": "Gezer",
+          "meaningZh": "基色"
+        },
+        "category": "water",
+        "eraPhases": [
+          "se_early"
+        ],
+        "dimensions": {
+          "approxMeters": "凿入岩石的阶梯式地下水道"
+        },
+        "scriptureRefs": [
+          "书 10:33",
+          "王上 9:15",
+          "王上 9:16"
+        ],
+        "ancientTextRefs": [
+          "基色遗址"
+        ],
+        "keyVerse": {
+          "ref": "王上 9:16",
+          "textZh": "先前埃及王法老上来攻取基色，用火焚烧，杀了城内居住的迦南人，将城赐给他女儿所罗门的妻作妆奁。"
+        },
+        "archaeologySummary": "基色土丘里凿入岩石的地下水道，属青铜时代，由马卡利斯特（Macalister）率先发掘，近年又清理开放。",
+        "discovery": "1902–1909 年英国考古学家马卡利斯特在基色发掘，找出这条水道；基色历法也是他在这里找到的（1908 年）。近年以色列考古队再度清理。",
+        "nowAt": "原地，在以色列中部基色国家公园",
+        "scriptureLink": "约书亚打败基色王荷兰（书 10:33）；所罗门建造基色（王上 9:15–17）：埃及法老攻下基色，放火烧了，把它赐给女儿作妆奁。基色在迦南通往耶路撒冷的大道旁。",
+        "debate": "基色城门与城墙是不是所罗门时代的，是学界长期争论的题目，一派认为是所罗门的建筑，一派认为晚到前 9 世纪。水道属于更早的青铜时代，与所罗门没有直接关系。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.8586,
+          "lon": 34.9217
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1kgs",
+          "chapter": 9,
+          "eraLabel": "基色（Tel Gezer）遗址"
+        },
+        "sourceIds": [
+          "src_se_gezer_water_system",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "beit_shean_governor_house",
+        "nameZh": "伯珊的埃及总督府遗址",
+        "nameEn": "Egyptian Governor's Residence at Beth-Shean",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "בית שאן",
+          "transliteration": "Beit Shean",
+          "meaningZh": "伯珊"
+        },
+        "category": "palace_quarter",
+        "eraPhases": [
+          "se_early"
+        ],
+        "dimensions": {
+          "approxMeters": "土丘上的埃及式官署建筑遗迹"
+        },
+        "scriptureRefs": [
+          "撒上 31:10",
+          "撒上 31:12",
+          "书 17:11"
+        ],
+        "ancientTextRefs": [
+          "伯珊遗址"
+        ],
+        "keyVerse": {
+          "ref": "撒上 31:10",
+          "textZh": "又将扫罗的军装放在亚斯他录庙里，将他的尸身钉在伯珊的城墙上。"
+        },
+        "archaeologySummary": "伯珊（贝特谢安）土丘上青铜时代晚期的埃及式官署遗址。那时埃及的势力管着迦南，这里是埃及驻军与总督的重镇。",
+        "discovery": "美国宾夕法尼亚大学博物馆 1921–1933 年首先在这里发掘，找到埃及法老的石碑；后来希伯来大学的马扎尔（Amihai Mazar）等人又继续发掘。",
+        "nowAt": "原地，在以色列伯珊国家公园",
+        "scriptureLink": "扫罗战死后，非利士人把他的尸首钉在伯珊的城墙上（撒上 31:10）；伯珊也是玛拿西支派的境内城，但迦南人仍占着（书 17:11）。这些记载所处的背景，正是埃及势力退去、非利士人兴起的时期。",
+        "debate": "发掘出的各层与撒母耳记里“钉在城墙上”的具体时间怎样对应，学者有不同看法。图中展示的是埃及时期遗迹，早于扫罗约两百年。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.5042,
+          "lon": 35.5065
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1sam",
+          "chapter": 31,
+          "eraLabel": "伯珊土丘"
+        },
+        "sourceIds": [
+          "src_se_beit_shean_governor_house",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "tel_arad_fortress",
+        "nameZh": "亚拉得的犹大要塞与水池",
+        "nameEn": "Judahite Fortress and Reservoir at Tel Arad",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "ערד",
+          "transliteration": "Arad",
+          "meaningZh": "亚拉得"
+        },
+        "category": "wall_gate",
+        "eraPhases": [
+          "se_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "要塞内凿岩蓄水池，用于前 9–前 8 世纪"
+        },
+        "scriptureRefs": [
+          "民 21:1",
+          "士 1:16",
+          "民 33:40"
+        ],
+        "ancientTextRefs": [
+          "亚拉得遗址"
+        ],
+        "keyVerse": {
+          "ref": "民 21:1",
+          "textZh": "住南地的迦南人亚拉得王，听说以色列人从亚他林路来，就和以色列人争战，掳了他们几个人。"
+        },
+        "archaeologySummary": "内盖夫北部的亚拉得土丘，上面是犹大王国的要塞，用了前 10 世纪到前 6 世纪初的多个时期；要塞里有凿入岩石的蓄水池，要塞内还有一座小圣所。",
+        "discovery": "1962–1967 年，以色列考古学家亚哈罗尼（Yohanan Aharoni）主持发掘，在要塞里找到圣所和大批希伯来文陶片文书。",
+        "nowAt": "原地，在以色列南部亚拉得国家公园",
+        "scriptureLink": "民数记写“住南地的迦南人亚拉得王”攻击以色列人（民 21:1）；士师记写基尼人上到犹大旷野，住在亚拉得南边（士 1:16）。亚拉得是犹大南境的重镇。",
+        "debate": "民数记 21:1 的亚拉得是不是这座土丘，是有争论的：这座土丘在青铜时代晚期没有人住，有人认为经文说的是附近另一处地方。要塞里小圣所的祭坛与石柱，什么时候被拆掉（希西家或约西亚），也有不同看法。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.2833,
+          "lon": 35.1267
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "num",
+          "chapter": 21,
+          "eraLabel": "亚拉得土丘"
+        },
+        "sourceIds": [
+          "src_se_tel_arad_fortress",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "tel_es_safi_gath",
+        "nameZh": "特尔沙菲：非利士城邑迦特",
+        "nameEn": "Tell es-Safi / Gath of the Philistines",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "גת",
+          "transliteration": "Gat",
+          "meaningZh": "迦特（榨酒池）"
+        },
+        "category": "site_outside",
+        "eraPhases": [
+          "se_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "面积很大的土丘，立在示非拉丘陵地边缘"
+        },
+        "scriptureRefs": [
+          "撒上 17:4",
+          "王下 12:17",
+          "摩 6:2"
+        ],
+        "ancientTextRefs": [
+          "特尔沙菲遗址"
+        ],
+        "keyVerse": {
+          "ref": "撒上 17:4",
+          "textZh": "从非利士营中出来一个讨战的人，名叫歌利亚，是迦特人，身高六肘零一虎口；"
+        },
+        "archaeologySummary": "以色列中部的特尔沙菲土丘，一般认为是非利士五大城之一的迦特。铁器时代的城市在约前 830 年被毁，土丘上留着围城的壕沟。",
+        "discovery": "1996 年起以色列巴伊兰大学的马伊尔（Aren Maeir）主持长期发掘，找到非利士的神庙、陶器与围城壕沟。",
+        "nowAt": "原地，在以色列特尔沙菲国家公园",
+        "scriptureLink": "歌利亚是迦特人（撒上 17:4）；列王纪说亚兰王哈薛攻取迦特（王下 12:17）。发掘出的毁灭层与围城壕沟，与这次战事的年代相合。",
+        "debate": "特尔沙菲就是迦特，学者大多接受；但前 10 世纪这里是否已是大城，和大卫时代非利士势力有多大，有争论。围城壕沟属于哈薛，与大卫时代无直接关系。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.7019,
+          "lon": 34.8479
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1sam",
+          "chapter": 17,
+          "eraLabel": "特尔沙菲土丘"
+        },
+        "sourceIds": [
+          "src_se_tel_es_safi_gath",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "bethsaida_et_tell",
+        "nameZh": "伯赛大（埃特泰尔遗址）",
+        "nameEn": "Bethsaida (Et-Tell)",
+        "originalTerm": {
+          "lang": "aramaic",
+          "script": "בית צידה",
+          "transliteration": "Beit Tzaida",
+          "meaningZh": "渔村"
+        },
+        "category": "site_outside",
+        "eraPhases": [
+          "se_gospels"
+        ],
+        "dimensions": {
+          "approxMeters": "加利利海东北、约旦河入海口附近的土丘"
+        },
+        "scriptureRefs": [
+          "约 1:44",
+          "路 9:10",
+          "可 8:22"
+        ],
+        "ancientTextRefs": [
+          "埃特泰尔遗址"
+        ],
+        "keyVerse": {
+          "ref": "约 1:44",
+          "textZh": "这腓力是伯赛大人，和安得烈、彼得同城。"
+        },
+        "archaeologySummary": "加利利海东北、约旦河入海口附近的土丘，发掘出铁器时代的城门与石碑，一世纪时有罗马式的建筑。有学者认为就是福音书里的伯赛大。",
+        "discovery": "1987 年起，美国内布拉斯加大学的阿拉夫（Rami Arav）主持发掘埃特泰尔，找到铁器时代的城门和一世纪的房屋。",
+        "nowAt": "原地，在以色列戈兰西南的伯赛大自然保护区",
+        "scriptureLink": "腓力、安得烈和彼得是伯赛大人（约 1:44）；耶稣带门徒退到伯赛大一带（路 9:10），又在伯赛大医治瞎子（可 8:22）。希律腓力把它升为城，改称“朱利亚”。",
+        "debate": "埃特泰尔是不是福音书里的伯赛大，有争论：它离湖岸较远，而福音书称它是渔村；也有人主张在湖边的埃尔阿拉吉，近年那里也在发掘，尚无定论。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 32.9111,
+          "lon": 35.6306
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "luke",
+          "chapter": 9,
+          "eraLabel": "埃特泰尔土丘"
+        },
+        "sourceIds": [
+          "src_se_bethsaida_et_tell",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "samaria_omri_acropolis",
+        "nameZh": "撒玛利亚王城遗址",
+        "nameEn": "Samaria, Capital of the Northern Kingdom",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "שֹׁמְרוֹן",
+          "transliteration": "Shomron",
+          "meaningZh": "撒玛利亚"
+        },
+        "category": "palace_quarter",
+        "eraPhases": [
+          "se_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "山丘卫城与宫殿区遗迹"
+        },
+        "scriptureRefs": [
+          "王上 16:24",
+          "王下 17:5",
+          "摩 6:1"
+        ],
+        "ancientTextRefs": [
+          "撒玛利亚遗址"
+        ],
+        "keyVerse": {
+          "ref": "王上 16:24",
+          "textZh": "暗利用二他连得银子向撒玛买了撒玛利亚山，在山上造城，就按着山的原主撒玛的名，给所造的城起名叫撒玛利亚。"
+        },
+        "archaeologySummary": "北国以色列的都城遗址，山顶上是暗利及后来诸王建的卫城和宫殿区；前 722 年被亚述攻陷。后来希律把它重建为“塞巴斯特”。",
+        "discovery": "1908–1910 年哈佛大学的发掘队（赖斯纳、费舍尔）首先发掘；1931–1935 年又有英美联合考察队（克劳福特等）发掘，找到宫殿区和象牙。",
+        "nowAt": "原地，在约旦河西岸塞巴斯蒂亚村一带",
+        "scriptureLink": "暗利用二他连得银子向撒玛买下那座山，在山上建城，以山主之名叫撒玛利亚（王上 16:24）；亚述王攻取撒玛利亚，把以色列人掳到亚述（王下 17:5–6）。",
+        "debate": "宫殿区的哪一层属于暗利，哪一层属于亚哈，学者有不同的断代。亚述攻陷撒玛利亚的年份（前 722 或 721 年）以及是撒缦以色五世还是撒珥根二世完成，也有讨论。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.2764,
+          "lon": 35.1906
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1kgs",
+          "chapter": 16,
+          "eraLabel": "撒玛利亚（塞巴斯蒂亚）遗址"
+        },
+        "sourceIds": [
+          "src_se_samaria_omri_acropolis",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "megiddo_stables",
+        "nameZh": "米吉多的“马厩”",
+        "nameEn": "The So-Called Stables at Megiddo",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "מגידו",
+          "transliteration": "Megiddo",
+          "meaningZh": "米吉多"
+        },
+        "category": "wall_gate",
+        "eraPhases": [
+          "se_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "两排石柱与石槽隔开的长形建筑，不止一处"
+        },
+        "scriptureRefs": [
+          "王上 9:15",
+          "王上 10:26",
+          "王上 9:19"
+        ],
+        "ancientTextRefs": [
+          "米吉多"
+        ],
+        "keyVerse": {
+          "ref": "王上 9:15",
+          "textZh": "所罗门王挑取服苦的人，是为建造耶和华的殿、自己的宫、米罗、耶路撒冷的城墙、夏琐、米吉多，并基色。"
+        },
+        "archaeologySummary": "米吉多山丘上两排立柱、石槽隔出的长条形建筑群，早期发掘者以为是马厩，所以叫“所罗门的马厩”。",
+        "discovery": "20 世纪 20–30 年代芝加哥大学东方研究所发掘出来；后来雅丁、芬克尔斯坦等人重新研究年代和用途。",
+        "nowAt": "以色列米吉多国家公园（原地）",
+        "scriptureLink": "列王纪上 9:15 说所罗门建造米吉多，10:26 说他有战车和马兵，在“屯车城”安置。这些建筑常被拿来对照。",
+        "debate": "建筑是所罗门时期（前 10 世纪）还是亚哈时期（前 9 世纪）？是马厩，还是仓库或市集？学界仍有不同意见，没有定论。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 32.5847,
+          "lon": 35.1847
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1kgs",
+          "chapter": 9,
+          "eraLabel": "米吉多山丘"
+        },
+        "sourceIds": [
+          "src_se_megiddo_stables",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "qumran_cave_4",
+        "nameZh": "昆兰山洞（死海古卷出土处）",
+        "nameEn": "Qumran Caves",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "קומראן",
+          "transliteration": "Qumran",
+          "meaningZh": "昆兰"
+        },
+        "category": "site_outside",
+        "eraPhases": [
+          "se_second_temple"
+        ],
+        "dimensions": {
+          "approxMeters": "死海西北岸崖壁上的天然与人工洞穴"
+        },
+        "scriptureRefs": [
+          "但 12:4",
+          "赛 40:3",
+          "申 6:4"
+        ],
+        "ancientTextRefs": [
+          "昆兰洞穴"
+        ],
+        "keyVerse": {
+          "ref": "赛 40:3",
+          "textZh": "有人声喊着说：在旷野预备耶和华的路〔或作：在旷野，有人声喊着说：当预备耶和华的路〕，在沙漠地修平我们神的道。"
+        },
+        "archaeologySummary": "死海西北岸、昆兰遗址旁崖壁上的山洞。1947 年起，在其中十一个山洞里先后发现了死海古卷。第四洞出土的残片数量很大，是数以千计的抄本残片。",
+        "discovery": "1947 年一个贝都因牧童在第一洞里找到陶罐中的古卷，之后的十年里又在周边找到另外十个洞。",
+        "nowAt": "以色列昆兰国家公园（山洞原地）",
+        "scriptureLink": "古卷里有除以斯帖记以外的全部旧约书卷的残片（或全部），是现存年代很早的抄本。以赛亚书 40:3“在旷野有人声喊着说，预备耶和华的路”是昆兰社团自称的依据。",
+        "debate": "昆兰遗址的居民是否就是撰写古卷的以赛亚（艾赛尼）派，是否有人长住，学界仍有不同意见。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.7417,
+          "lon": 35.459
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "isa",
+          "chapter": 40,
+          "eraLabel": "昆兰洞穴"
+        },
+        "sourceIds": [
+          "src_se_qumran_cave_4",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "qeiyafa_two_gates",
+        "nameZh": "基尔贝特·盖法的双城门",
+        "nameEn": "Khirbet Qeiyafa: West and South Gates",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "שערים",
+          "transliteration": "Sha‘arayim",
+          "meaningZh": "沙拉音（意为“两座门”）"
+        },
+        "category": "wall_gate",
+        "eraPhases": [
+          "se_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "有两座城门的设防小城，建在以拉谷边的山丘"
+        },
+        "scriptureRefs": [
+          "撒上 17:52",
+          "书 15:36",
+          "撒上 17:1"
+        ],
+        "ancientTextRefs": [
+          "沙拉音（有人提出）"
+        ],
+        "keyVerse": {
+          "ref": "撒上 17:52",
+          "textZh": "以色列人和犹大人便起身呐喊，追赶非利士人，直到迦特〔或作：该〕和以革伦的城门。被杀的非利士人倒在沙拉音的路上，直到迦特和以革伦。"
+        },
+        "archaeologySummary": "以拉谷边的小山丘上有一座约前 11 世纪末至前 10 世纪初的设防城，周围有厚墙和西、南两座城门。",
+        "discovery": "2007–2013 年由耶路撒冷希伯来大学的加芬克尔与加诺主持发掘。",
+        "nowAt": "以色列以拉谷基尔贝特·盖法（原地）",
+        "scriptureLink": "撒上 17 章记大卫与歌利亚在以拉谷对阵，非利士人败逃，“被杀的非利士人倒在沙拉音的路上”（撒上 17:52）。发掘者提出这座有两座门的城可能就是“沙拉音”（意思是“两座门”，书 15:36）。",
+        "debate": "城的居民是犹大人还是迦南、非利士人，是否是大卫时代的王国设防，以及它是否就是沙拉音，学者的意见分歧很大。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 31.6969,
+          "lon": 34.9617
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1sam",
+          "chapter": 17,
+          "eraLabel": "以拉谷基尔贝特·盖法"
+        },
+        "sourceIds": [
+          "src_se_qeiyafa_two_gates",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "ashkelon_canaanite_gate",
+        "nameZh": "亚实基伦的迦南拱门",
+        "nameEn": "Canaanite Gate at Ashkelon",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "אשקלון",
+          "transliteration": "Ashqelon",
+          "meaningZh": "亚实基伦"
+        },
+        "category": "wall_gate",
+        "eraPhases": [
+          "se_early"
+        ],
+        "dimensions": {
+          "approxMeters": "泥砖砌的拱形城门，前 18 世纪"
+        },
+        "scriptureRefs": [
+          "士 14:19",
+          "撒上 6:17",
+          "耶 47:5"
+        ],
+        "ancientTextRefs": [
+          "亚实基伦"
+        ],
+        "keyVerse": {
+          "ref": "撒上 6:17",
+          "textZh": "非利士人献给耶和华作赔罪的金痔疮像，就是这些：一个是为亚实突，一个是为迦萨，一个是为亚实基伦，一个是为迦特，一个是为以革伦。"
+        },
+        "archaeologySummary": "地中海岸亚实基伦城里保存的青铜时代中期（约前 18 世纪）泥砖拱形城门，是迦南城市的防御门。",
+        "discovery": "20 世纪 80 年代起，以哈佛大学为主的考古队在亚实基伦发掘，找到这座城门和城垣。",
+        "nowAt": "以色列亚实基伦国家公园（原地）",
+        "scriptureLink": "亚实基伦是非利士五城之一（撒上 6:17），参孙在那里杀了三十人（士 14:19）。这座门早于非利士人，是该城在迦南时期的防御，也说明这里的城市生活很早就开始。",
+        "debate": "城门建于非利士人迁入之前，不等于圣经里的非利士城门；两个时代的城是同一处，但不是同一座建筑。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.6667,
+          "lon": 34.55
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1sam",
+          "chapter": 6,
+          "eraLabel": "亚实基伦国家公园"
+        },
+        "sourceIds": [
+          "src_se_ashkelon_canaanite_gate",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "jacobs_well_sychar",
+        "nameZh": "雅各井（叙加）",
+        "nameEn": "Jacob's Well",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "πηγὴ τοῦ Ἰακώβ",
+          "transliteration": "pēgē tou Iakōb",
+          "meaningZh": "雅各的井"
+        },
+        "category": "water",
+        "eraPhases": [
+          "se_second_temple"
+        ],
+        "dimensions": {
+          "approxMeters": "深井，现位于东正教圣堂的地下室"
+        },
+        "scriptureRefs": [
+          "约 4:5",
+          "约 4:6",
+          "创 33:19"
+        ],
+        "ancientTextRefs": [
+          "雅各井"
+        ],
+        "keyVerse": {
+          "ref": "约 4:6",
+          "textZh": "在那里有雅各井；耶稣因走路困乏，就坐在井旁。那时约有午正。"
+        },
+        "archaeologySummary": "今天约旦河西岸纳布卢斯（古示剑）城边的一口深井，位于希腊东正教圣堂地下，传统上认为是约翰福音第 4 章耶稣与撒玛利亚妇人谈话的井。",
+        "discovery": "这口井自古有人记载，4 世纪的朝圣者（波尔多旅人，约 333 年）就写到了它。上面的教堂几经毁建，今天的圣堂是近代重建的。",
+        "nowAt": "巴勒斯坦纳布卢斯（古示剑）圣堂地下",
+        "scriptureLink": "约 4:6 说“在那里有雅各井，耶稣因走路困乏，就坐在井旁”。井旁的地块就是雅各从示剑人买来的那块地（创 33:19）。",
+        "debate": "这口井是否就是福音书里的井，难以证实；但附近只有这一口深井，传统一致，学者多认为可信。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.2131,
+          "lon": 35.2815
+        },
+        "mapFocus": {
+          "eraId": "gospels",
+          "bookId": "john",
+          "chapter": 4,
+          "eraLabel": "纳布卢斯（古示剑）雅各井"
+        },
+        "sourceIds": [
+          "src_se_jacobs_well_sychar",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "hazor_royal_gate_fragment",
+        "nameZh": "夏琐出土的王室建筑门道",
+        "nameEn": "Gateway from Tel Hazor",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "חצור",
+          "transliteration": "Ḥaṣor",
+          "meaningZh": "夏琐"
+        },
+        "category": "wall_gate",
+        "eraPhases": [
+          "se_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "琢石门道，门柱顶是带涡卷的柱头（原始爱奥尼式）"
+        },
+        "scriptureRefs": [
+          "书 11:10",
+          "士 4:2",
+          "王上 9:15",
+          "王下 15:29"
+        ],
+        "ancientTextRefs": [
+          "夏琐遗址"
+        ],
+        "keyVerse": {
+          "ref": "王上 9:15",
+          "textZh": "所罗门王挑取服苦的人，是为建造耶和华的殿、自己的宫、米罗、耶路撒冷的城墙、夏琐、米吉多，并基色。"
+        },
+        "archaeologySummary": "以色列北部夏琐遗址出土、现在陈列在以色列博物馆的一座琢石门道：门柱顶部是铁器时代以色列王国常见的涡卷形柱头。夏琐是圣经里迦南诸国之首，面积约 80 公顷，是以色列境内规模很大的古城遗址之一。",
+        "discovery": "夏琐从 1950 年代起由雅丁（Yigael Yadin）发掘，1990 年起由本-托尔（Amnon Ben-Tor）接手，至今不断有新发现。",
+        "nowAt": "以色列博物馆（耶路撒冷）；遗址在加利利北部",
+        "scriptureLink": "约书亚记说夏琐是迦南诸国之首，约书亚用刀击杀夏琐王并用火焚烧夏琐（书 11:10–11）；士师时代有在夏琐作王的迦南王耶宾（士 4:2）；所罗门挑取服苦的人建造夏琐等城（王上 9:15）；亚述王提革拉毗尼色夺取夏琐（王下 15:29）。",
+        "debate": "夏琐的城门与王宫是所罗门还是后来的暗利王朝所建，学者分成两派；迦南夏琐毁于火，是约书亚所为还是别的原因，也有争论。这件门道的具体地层归属这里不下结论。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 33.0169,
+          "lon": 35.5686
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1kgs",
+          "chapter": 9,
+          "eraLabel": "夏琐遗址"
+        },
+        "sourceIds": [
+          "src_se_hazor_royal_gate_fragment",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "beersheba_horned_altar",
+        "nameZh": "别是巴的有角祭坛",
+        "nameEn": "Horned Altar of Tel Beer-sheba",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "באר שבע",
+          "transliteration": "Be'er Sheva",
+          "meaningZh": "七口井，或誓约之井"
+        },
+        "category": "temple",
+        "eraPhases": [
+          "se_kings"
+        ],
+        "dimensions": {
+          "approxMeters": "约 1.6 m 见方、高约 1.6 m，琢石方坛，四角各有一个突起的角",
+          "note": "原坛已被拆解，石块二次利用于后来的仓库墙体，现按原石复原；三只角为原物，第四只为复原补配"
+        },
+        "scriptureRefs": [
+          "创 21:31",
+          "出 27:2",
+          "摩 5:5",
+          "王下 18:4"
+        ],
+        "ancientTextRefs": [
+          "别是巴遗址"
+        ],
+        "keyVerse": {
+          "ref": "摩 5:5",
+          "textZh": "不要往伯特利寻求，不要进入吉甲，不要过到别是巴；因为吉甲必被掳掠，伯特利也必归于无有。"
+        },
+        "archaeologySummary": "别是巴遗址上复原的一座琢石祭坛：方形，四角各有一个角，与圣经里描写的祭坛样式相同。原来的祭坛石块是在遗址一堵墙里被拆散垫用的，所以今天的样子是后人拼回的。",
+        "discovery": "1973 年以色列考古学家亚哈罗尼（Yohanan Aharoni）发掘别是巴，在一处仓库的墙里找到被拆散再利用的祭坛石块，其中几块带角。原件的石块陈列在以色列博物馆，遗址上摆的是复原的祭坛。",
+        "nowAt": "以色列别是巴遗址（复原祭坛）；原石块在以色列博物馆",
+        "scriptureLink": "圣经说祭坛四角要有角（出 27:2），也提到别是巴有人敬拜（摩 5:5）。希西家改革时废去邱坛（王下 18:4），一般认为这座祭坛被拆，与他的改革或同一时期的变动有关。",
+        "debate": "这座祭坛是在哪个时期被拆的，仍有争论：亚哈罗尼认为与希西家改革有关；也有人认为是亚述入侵时遭毁，或别有原因。它原本就在别是巴还是从别处搬来，也不确定。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.2433,
+          "lon": 34.8431
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 18,
+          "eraLabel": "别是巴遗址"
+        },
+        "sourceIds": [
+          "src_se_beersheba_horned_altar",
+          "src_se_primary_texts"
+        ]
+      },
+      {
+        "id": "caesarea_herod_aqueduct",
+        "nameZh": "该撒利亚的希律高架水道",
+        "nameEn": "Herodian Aqueduct at Caesarea Maritima",
+        "originalTerm": {
+          "lang": "greek",
+          "script": "Καισάρεια",
+          "transliteration": "Kaisareia",
+          "meaningZh": "凯撒的城（和合本译“该撒利亚”）"
+        },
+        "category": "water",
+        "eraPhases": [
+          "se_gospels"
+        ],
+        "dimensions": {
+          "approxMeters": "沿海岸延伸的拱形高架水道"
+        },
+        "scriptureRefs": [
+          "徒 10:1",
+          "徒 21:8",
+          "徒 23:23",
+          "徒 23:33"
+        ],
+        "ancientTextRefs": [
+          "该撒利亚（凯撒利亚）"
+        ],
+        "keyVerse": {
+          "ref": "徒 10:1",
+          "textZh": "在该撒利亚有一个人，名叫哥尼流，是「义大利营」的百夫长。"
+        },
+        "archaeologySummary": "地中海岸该撒利亚古城北边的一段罗马高架水道，把北面山区的泉水引到城里。该撒利亚是希律王在公元前 1 世纪晚期建成的港城，后来成了罗马犹太行省的首府。",
+        "discovery": "水道长期露在海边的沙地上；后来的研究分出希律时期的水道和罗马皇帝后来加高加宽的几期，沿线可以看到不同时期的拱券。",
+        "nowAt": "以色列该撒利亚国家公园北侧海滩（原地）",
+        "scriptureLink": "该撒利亚是使徒行传里的重要地点：罗马百夫长哥尼流在这里（徒 10:1），传福音的腓利住在这里（徒 21:8），保罗在耶路撒冷被捕后被押送到这里交给巡抚（徒 23:23、33）。",
+        "debate": "水道各段分属希律与后来罗马皇帝的哪一期，各家说法不同；福音书里的罗马总督彼拉多在这座城里办公，在遗址出土过刻有他名字的石碑，但那是另一件文物。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.5036,
+          "lon": 34.8903
+        },
+        "mapFocus": {
+          "eraId": "acts_paul",
+          "bookId": "acts",
+          "chapter": 10,
+          "eraLabel": "凯撒利亚古城"
+        },
+        "sourceIds": [
+          "src_se_caesarea_herod_aqueduct",
+          "src_se_primary_texts"
+        ]
+      }
+    ]
+  }
+}

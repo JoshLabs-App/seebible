@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 32,
+  "status": "reviewed",
+  "description": "大卫的训诲诗，颂赞罪过得赦免、心里无诡诈之人的福气；追述闭口不认罪时黑夜白日骨头枯干，及至向神陈明认罪即蒙赦免；劝勉人不可像无知的骡马需嚼环辔头勒住，而要倚靠神、靠耶和华欢喜快乐。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 32:1"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "诗 32:4",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 32:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "罪得赦免遮盖之人的福气",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

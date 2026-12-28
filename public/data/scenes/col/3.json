@@ -1,0 +1,65 @@
+{
+  "book": "col",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "勉励既与基督同复活就求上面的事，治死地上淫乱贪婪等肢体，脱去旧人穿上照造主形像渐新的新人；劝勉存怜悯谦虚忍耐爱心，让基督道理存在心里以诗章灵歌彼此教导。嘱咐妻子顺服丈夫、丈夫爱妻子不可苦待，儿女听从父母、父亲勿惹儿女气；教导仆人凡事诚实听从肉身主人，无论作什么从心里作像是给主作的必得基业赏赐。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中（致歌罗西教会）",
+    "ref": "西 3:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "西 3:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "西 3:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "西 3:1",
+      "verses": "1-25",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "思念上面事穿上新人包容",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "18-25",
+      "title": "家庭主仆之道如给主作的",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "以赛亚得默示论犹大和耶路撒冷：末后耶和华殿的山必高举，万民流归受训诲，将刀打成犁头、枪打成镰刀，不再学习战事。；责雅各家充斥东方风俗并满地金银车马偶像；宣告耶和华降罚日临到一切高傲之物，地大震动时人藏入岩穴、抛弃金银偶像。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 2:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 2:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 2:1",
+   "verses": "1-22",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "末后万民奔流登耶和华殿山",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-22",
+   "title": "斥满地偶像与耶和华降罚日",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

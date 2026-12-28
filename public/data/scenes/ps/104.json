@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 104,
+  "status": "reviewed",
+  "description": "诗人赞美铺张穹苍、立定大地界限的造物主，使泉源涌在山谷滋润野兽野驴，利巴嫩香柏树上有雀鸟搭窝，高山有野山羊、岩石有沙番、暗夜少壮狮子吼叫、白昼人出去劳碌，大海广阔中有船与大小活物仰望神赐食。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 104:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 104:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 104:1",
+      "verses": "1-35",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-35",
+      "title": "默想神铺张穹苍养育万物之奇工",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "book": "2tim",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "写信给亲爱儿子提摩太，记念外祖母罗以和母亲友尼基传下无伪之信，提醒挑旺神所赐刚强仁爱谨守的灵，勿以主的见证和被囚保罗为耻；感念亚西亚众人离弃中唯阿尼色弗在罗马殷勤找着并服事。",
+  "place": {
+    "id": "ap_rome",
+    "zh": "罗马监中",
+    "ref": "提后 1:17"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提后 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "rome_house_arrest",
+      "asset": "building.rome_house_arrest",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "罗马监禁寓所（非叙事书信写作现场）",
+      "ref": "提后 1:8",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "提后 1:2",
+      "verses": "1-18",
+      "registered": true
+    },
+    {
+      "id": "prison_chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        1.75,
+        0.55
+      ],
+      "action": "保罗为主被囚身带锁链（提后 1:8,16）",
+      "ref": "提后 1:8",
+      "verses": "8-18",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗在罗马监中写信勉励提摩太",
+      "ref": "提后 1:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "挑旺恩赐并念阿尼色弗",
+      "focus": [
+        "rome_house_arrest",
+        "epistle_scroll",
+        "prison_chains",
+        "paul"
+      ]
+    }
+  ]
+}

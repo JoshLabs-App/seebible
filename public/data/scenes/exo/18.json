@@ -1,0 +1,152 @@
+{
+ "book": "exo",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "米甸祭司叶忒罗带着西坡拉和两个儿子革舜、以利以谢来到神的山营地见摩西，摩西出营迎接下拜亲嘴，述说神救赎作为，叶忒罗献燔祭与亚伦众长老同坐吃饭。次日叶忒罗见摩西从早到晚独审百姓过于劳苦，遂建议按才干立千夫长、百夫长、五十夫长、十夫长分理小事，摩西采纳照行。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "神的山营地",
+  "ref": "出 18:5"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 18:5",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-27",
+   "id": "tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "摩西在神的山营地的帐棚",
+   "ref": "出 18:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-27",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "出营迎岳父，次日听从建言设立众官长分担审判",
+   "ref": "出 18:7",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      0.4,
+      0.2
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      -0.8,
+      0.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-27",
+   "id": "jethro",
+   "asset": "person.jethro.elder",
+   "at": [
+    1.6,
+    0.2
+   ],
+   "action": "携西坡拉二子来访并献计设立千夫长百夫长",
+   "ref": "出 18:5",
+   "label": "叶忒罗",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      3.6,
+      0.8
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-12",
+   "id": "zipporah",
+   "asset": "person.zipporah.prime",
+   "at": [
+    2.5,
+    0.5
+   ],
+   "action": "摩西的妻子西坡拉随父来到营地",
+   "ref": "出 18:2",
+   "label": "西坡拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "12-12",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    -1.8,
+    0.6
+   ],
+   "action": "同以色列众长老与叶忒罗在神前吃饭",
+   "ref": "出 18:12",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-27",
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "以色列众长老与前来求问审断的百姓",
+   "ref": "出 18:12",
+   "label": "长老百姓",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "叶忒罗携西坡拉来访同席献祭",
+   "focus": [
+    "tent",
+    "moses",
+    "jethro",
+    "zipporah",
+    "aaron",
+    "elders"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-27",
+   "title": "采纳建言设立千夫长百夫长",
+   "focus": [
+    "tent",
+    "moses",
+    "jethro",
+    "elders"
+   ]
+  }
+ ]
+}

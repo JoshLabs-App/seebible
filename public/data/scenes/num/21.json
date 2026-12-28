@@ -1,0 +1,186 @@
+{
+ "book": "num",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "以色列人在南地败亚拉得王起名何珥玛。绕以东地时百姓怨渎神与摩西，火蛇入营咬死多人，百姓认罪后摩西遵命造铜蛇挂在杆子上，被咬者一望便活。其后北上在比珥掘井唱歌，又相继击败不肯借道的亚摩利王西宏与巴珊王噩，得约旦河东全地。",
+ "place": {
+  "id": "ex_ezion_geber",
+  "zh": "绕以东旷野至希实本以得来",
+  "ref": "民 21:4"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 21:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "4-35",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.8,
+    0.3
+   ],
+   "action": "为百姓祷告、造铜蛇挂杆，并率众败西宏与噩",
+   "ref": "民 21:7",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "israel_soldiers",
+   "asset": "person.soldier.israelite",
+   "at": [
+    -1.8,
+    1.3
+   ],
+   "action": "以色列军民击败亚拉得、西宏与噩",
+   "ref": "民 21:3",
+   "label": "以色列军",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-3",
+   "id": "arad_foe",
+   "asset": "person.warrior.placeholder",
+   "at": [
+    2.6,
+    0.9
+   ],
+   "action": "南地迦南人亚拉得军兵",
+   "ref": "民 21:1",
+   "label": "亚拉得军",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "6-9",
+   "id": "fiery_serpents",
+   "asset": "fauna.fiery_serpent",
+   "at": [
+    1.6,
+    1.1
+   ],
+   "count": 3,
+   "spread": 0.65,
+   "action": "进入百姓中间咬人的火蛇",
+   "ref": "民 21:6",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-9",
+   "id": "bronze_serpent",
+   "asset": "prop.bronze_serpent_pole",
+   "at": [
+    0.3,
+    -0.6
+   ],
+   "action": "摩西制造挂在杆子上的铜蛇，一望就活",
+   "ref": "民 21:9",
+   "scale": 1.3,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "16-20",
+   "id": "beer_well",
+   "asset": "prop.well_stone",
+   "at": [
+    1.8,
+    -0.8
+   ],
+   "action": "首领用圭用杖所掘的比珥井",
+   "ref": "民 21:16",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "21-32",
+   "id": "sihon",
+   "asset": "person.king_hebron.prime",
+   "at": [
+    2.6,
+    0.2
+   ],
+   "action": "亚摩利王西宏出战雅杂被败（缺专属像，暂用迦南王像）",
+   "ref": "民 21:23",
+   "label": "西宏王",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "25-32",
+   "id": "heshbon_city",
+   "asset": "building.gate_city",
+   "at": [
+    3.6,
+    -1.2
+   ],
+   "action": "亚摩利王西宏京城希实本",
+   "ref": "民 21:26",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "33-35",
+   "id": "og",
+   "asset": "person.king_ai.prime",
+   "at": [
+    2.8,
+    0.3
+   ],
+   "action": "巴珊王噩出战以得来被败（缺专属像，暂用古近东王像）",
+   "ref": "民 21:33",
+   "label": "巴珊王噩",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "南地败亚拉得王名何珥玛",
+   "focus": [
+    "israel_soldiers",
+    "arad_foe"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "4-9",
+   "title": "火蛇咬人与举起铜蛇得活",
+   "focus": [
+    "moses",
+    "fiery_serpents",
+    "bronze_serpent",
+    "israel_soldiers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "10-20",
+   "title": "经亚嫩谷北上与比珥井之歌",
+   "focus": [
+    "moses",
+    "beer_well"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "21-35",
+   "title": "连败亚摩利王西宏与巴珊王噩",
+   "focus": [
+    "moses",
+    "israel_soldiers",
+    "sihon",
+    "heshbon_city",
+    "og"
+   ]
+  }
+ ]
+}

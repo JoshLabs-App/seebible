@@ -1,0 +1,26 @@
+{
+  "ref": "D-362",
+  "description": "五道防飘硬锁防削弱棘轮锁：未经 D-* 审批记录严禁删减任何历史/三维门禁行数或断言下限",
+  "scripts": {
+    "scripts/check-archaeology-sources.mjs": {
+      "minLines": 330,
+      "minAssertHits": 50
+    },
+    "scripts/check-glb.mjs": {
+      "minLines": 130,
+      "minAssertHits": 8
+    },
+    "scripts/check-real-jerusalem.mjs": {
+      "minLines": 145,
+      "minAssertHits": 1
+    },
+    "scripts/check-cities.mjs": {
+      "minLines": 375,
+      "minAssertHits": 50
+    },
+    "scripts/check-world-realism.mjs": {
+      "minLines": 280,
+      "minAssertHits": 27
+    }
+  }
+}

@@ -478,7 +478,7 @@ export function generateIsraelVillagePlan(spec: IsraelSettlementSpec): IsraelVil
     // 阻断城内全部空间，确保城外农业与树木绝不长进城内
     placed.push({ x: townCx, z: townCz, rad: rx + 3.5 });
 
-    // 城外农业设施（打麦禾场、葡萄园守护楼、干砌梯田、城外小农庄）
+    // 城外农业设施（打麦禾场、葡萄园守望楼、干砌梯田、城外小农庄）
     const outMinR = rx + 7;
     const outMaxR = rx + 26;
     tryPlaceOutskirt('thresh_0', 'threshing_floor', 8.8, 0.5, 8.8, outMinR, outMaxR, townCx, townCz);
@@ -552,7 +552,7 @@ export function generateIsraelVillagePlan(spec: IsraelSettlementSpec): IsraelVil
       });
     }
 
-    // 村外农耕设施（打麦禾场、葡萄园守护小屋、石砌梯田）
+    // 村外农耕设施（打麦禾场、葡萄园守望小屋、石砌梯田）
     const outRMin = spec.ringOnly ? 36 : 24;
     const outRMax = spec.radiusUnits * 0.94;
     tryPlaceOutskirt('thresh_0', 'threshing_floor', 8.4, 0.5, 8.4, outRMin, outRMax);

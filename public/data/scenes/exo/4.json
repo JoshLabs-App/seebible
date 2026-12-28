@@ -1,0 +1,185 @@
+{
+ "book": "exo",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "神在何烈山赐摩西杖变蛇、手长麻风复原等神迹，并定哥哥亚伦替他作口。摩西辞别岳父叶忒罗，叫妻子西坡拉与儿子骑驴回埃及；路上住宿处西坡拉行割礼。亚伦往旷野神的山遇见摩西亲嘴，二人回埃及招聚以色列众长老行神迹，百姓就信服低头下拜。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "何烈山至埃及",
+  "ref": "出 4:27"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 4:27",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1,
+    0.2
+   ],
+   "action": "受杖变蛇神迹、辞别岳父并同亚伦回埃及见长老",
+   "ref": "出 4:2",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 18,
+     "at": [
+      0.2,
+      0.4
+     ]
+    },
+    {
+     "from": 27,
+     "at": [
+      -0.4,
+      0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-20",
+   "id": "staff",
+   "asset": "prop.moses_staff",
+   "at": [
+    -0.3,
+    -0.3
+   ],
+   "action": "摩西手中丢地变蛇、复拿仍变为杖之杖",
+   "ref": "出 4:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-4",
+   "id": "serpent",
+   "asset": "fauna.serpent",
+   "at": [
+    0.7,
+    0.2
+   ],
+   "action": "杖丢在地上变作的蛇",
+   "ref": "出 4:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-19",
+   "id": "jethro",
+   "asset": "person.jethro.elder",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "岳父叶忒罗允准摩西平平安安回埃及",
+   "ref": "出 4:18",
+   "label": "叶忒罗",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-26",
+   "id": "zipporah",
+   "asset": "person.zipporah.prime",
+   "at": [
+    1.4,
+    0.4
+   ],
+   "action": "携子随摩西回埃及并在住宿处行割礼",
+   "ref": "出 4:20",
+   "label": "西坡拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "20-26",
+   "id": "donkey",
+   "asset": "fauna.donkey",
+   "at": [
+    2.4,
+    0.9
+   ],
+   "action": "摩西叫妻子儿子骑上的驴",
+   "ref": "出 4:20",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "27-31",
+   "id": "aaron",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    1.8,
+    -0.2
+   ],
+   "action": "往旷野神的山遇见摩西并同往招聚以色列众长老",
+   "ref": "出 4:27",
+   "label": "亚伦",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      0.6,
+      0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "29-31",
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "以色列众长老听见神眷顾并见神迹便信服下拜",
+   "ref": "出 4:29",
+   "label": "众长老",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "杖变蛇神迹与派亚伦作口",
+   "focus": [
+    "moses",
+    "staff",
+    "serpent"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-26",
+   "title": "辞别叶忒罗携妻儿骑驴回埃及",
+   "focus": [
+    "moses",
+    "jethro",
+    "zipporah",
+    "donkey"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "27-31",
+   "title": "神的山与亚伦相会招聚长老",
+   "focus": [
+    "moses",
+    "aaron",
+    "elders"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "cityId": "egypt_goshen",
+  "decisionRef": "D-521",
+  "reviewDate": "2026-12-16",
+  "reviewerRole": "独立史实审稿人（只读子代理，两轮）",
+  "verdict": "PASS",
+  "bundleSha256": "94683d01f450fb1805552553a667447ec27649c1d524e7eba86032087d9b51c8",
+  "perFileSha256": {
+    "src/data/archaeology/egypt_goshen.dossier.json": "802444b1841241ce00440e030475bebbbc338f659f7abaf57f9e76386b37b0a6",
+    "docs/sources-frozen/egypt_goshen/manifest.json": "cc53d3576ce7ee57279f43ffce7975afeb580728735db32479ad248f2185f1f2"
+  },
+  "summary": "10 件逐件核对发现经过、现藏地、年代、原文词条、经文与争议。首轮 FAIL，两馆合计 6 处必须改；改后复审 PASS。签审前按复审建议另改了象岛文书一处措辞。同日 D-523 在象岛文书补一句参巴拉的来历，同一审稿人复审，改定歧义后 PASS。",
+  "checklist": [
+    "代表经文逐字对照和合本本地真源：一致",
+    "每件第一张照片与 Commons 原图说明对照：拍的是所说的文物",
+    "首轮 6 处必须改全部改对，没有改出新的事实错误",
+    "未核实：大英博物馆官方藏品页未逐件打开；部分坐标只按常识判断；梅伦普塔石碑是否已迁大埃及博物馆、狄奥多图斯铭文现展地没有官方页确认"
+  ]
+}

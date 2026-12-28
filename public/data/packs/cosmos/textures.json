@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 1,
+  "realTextures": true,
+  "generatedOn": "2026-12-25",
+  "note": "事项 243 · T23a。太空段贴图与全天星图。地址均在 https://dl.askbible.me/seebible/cosmos/ 下，文件名带内容哈希，永久缓存（immutable）。",
+  "items": [
+    {
+      "id": "moon",
+      "status": "published",
+      "title": {
+        "zh": "月球",
+        "en": "Moon"
+      },
+      "category": "texture",
+      "label": "实拍拼图",
+      "credit": "Scientific Visualization Studio — CGI Moon Kit (#4720). Visualizer: Ernie Wright (USRA). Scientist: Noah Petro (NASA/GSFC). Dataset: Natural Color Hapke Normalized WAC Mosaic (LROC WAC Color Mosaic), Organizations: Arizona State University",
+      "creditNote": {
+        "zh": "SVS 页面没有规定统一署名句；此处把页面 Credits 区（Visualizer、Scientist、数据集及其机构）的原文照抄拼成一行。",
+        "en": "SVS prescribes no single credit line; this joins the page Credits block verbatim (Visualizer, Scientist, dataset and organization)."
+      },
+      "license": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "quote": "NASA content – images, audio, video, and media files used in the rendition of 3-dimensional models, such as texture maps and polygon data in any format – generally are not subject to copyright in the United States. You may use this material for educational or informational purposes, including photo collections, textbooks, public exhibits, computer graphical simulations and Internet Web pages. This general permission extends to personal Web pages.",
+        "quote2": "NASA content used in a factual manner that does not imply endorsement may be used without needing explicit permission. NASA should be acknowledged as the source of the material.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://svs.gsfc.nasa.gov/4720/",
+      "checkedOn": "2026-12-25",
+      "pageNotes": [
+        "These color and elevation maps are designed for use in 3D rendering software. They are created from data assembled by the Lunar Reconnaissance Orbiter camera and laser altimeter instrument teams.",
+        "These image is optimized for aesthetics, not science. Scientific applications should use the source data.",
+        "The color maps were adapted from the Hapke Normalized WAC Mosaic, a composite built by the camera team from over 100,000 WAC (Wide Angle Camera) images.",
+        "Both color maps were assembled from three of the seven wavelength bands of the LROC color data, with the 643 nm band representing the red channel, 566 nm the green, and 415 nm the blue. Exposure and white balance were adjusted to more closely match human vision, and small data dropouts at high latitudes were inpainted.",
+        "For these color maps, the missing latitudes were filled in with a lower resolution monochromatic albedo map (LDAM) from LRO's laser altimeter"
+      ],
+      "source": {
+        "file": "lroc_color_16bit_srgb_4k.tif",
+        "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_16bit_srgb_4k.tif",
+        "bytes": 61891324,
+        "sha256": "9731fa8af425b6c2f88f277ecca82bf8c603f3743894f64ed7b25c5bfefa22ff",
+        "size": [
+          4096,
+          2048
+        ]
+      },
+      "sourceNotes": {
+        "zh": "页面现有两版彩色图：2025 年 12 月新版（16 位 sRGB TIFF，档位 4K、8K、16K、全尺寸）与 2019 年旧版（8 位，1K、2K、4K 等）。两版亮度不同（全图均值约 190 对 152）。为让 1K、2K、4K 三档同源一致，三档全部取新版 4K TIFF 缩得；页面的 lroc_color_2k.jpg 实为 2048×1024（不是 1280×640，页面已更正），是新版，与我们缩得的 2K 对比平均绝对差 2.5/255，仅作交叉核对，未采用；页面 1K（lroc_color_poles_1k.jpg）属旧版，未采用。",
+        "en": "The page now has two color maps: the Dec 2025 version (16-bit sRGB TIFF; 4K, 8K, 16K, full) and the 2019 version (8-bit; 1K, 2K, 4K, ...). Brightness differs (mean ~190 vs ~152). To keep 1K/2K/4K consistent all three tiers are derived from the new 4K TIFF. The page's lroc_color_2k.jpg is actually 2048x1024 (the old 1280x640 note is outdated) and is the new version; it matched our 2K to a mean absolute difference of 2.5/255 and was used only as a cross-check. The page 1K (lroc_color_poles_1k.jpg) is the old version and was not used."
+      },
+      "crossCheckFiles": [
+        {
+          "file": "lroc_color_2k.jpg",
+          "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_2k.jpg",
+          "bytes": 457942,
+          "sha256": "f7130a1822681fa7512d7dcfd40db8c10b9ba4f06777910348698260ed7a2170",
+          "size": [
+            2048,
+            1024
+          ]
+        }
+      ],
+      "edits": {
+        "zh": "已缩放、转格式：16 位 TIFF 按 v/257 四舍五入取 8 位（不调色），2K、1K 用 Lanczos 缩小，转 WebP（有损，q=88）；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 16-bit TIFF to 8-bit by round(v/257) (no color change), 2K/1K by Lanczos downscale, WebP lossy q=88; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面原话：The map is centered on 0° longitude。图中心为 0° 经度（面向地球的一面）；核对：按「经度向东增加、向右」落点，哥白尼、第谷亮，雨海、风暴洋、静海暗（见报告 moon-check.png），与镜像相反的假设相比，哥白尼亮度 203 对 115。",
+        "en": "Page: \"The map is centered on 0° longitude\". The image center is 0° longitude (the near side). Check: with longitude increasing east to the right, Copernicus and Tycho are bright and Imbrium, Procellarum, Tranquillitatis dark (see moon-check.png); under a mirrored assumption Copernicus reads 115 instead of 203."
+      },
+      "note": {
+        "zh": "月球勘测轨道器（LRO）广角相机的真实影像拼图，用于外观而非科学用途；南北纬 70° 以外缺影像，用激光测高仪的单色反照率图补上（约占像素 20%，占月面 6%）。",
+        "en": "Mosaic of real Lunar Reconnaissance Orbiter wide-angle camera images, optimized for appearance not science. Poleward of 70° there is no imagery; those parts are filled from a monochrome LOLA albedo map (about 20% of pixels, 6% of the surface)."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/moon-1k.fdcb4c33.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 87816,
+          "sha256": "fdcb4c33a18bc96bdd243825a0842aa050e5ce652a927c3b3442e14f71075e82",
+          "q": 88
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/moon-2k.11fa93be.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 355776,
+          "sha256": "11fa93be4a4f90d8a84d171523e55ef839b89d2658e32c8f9831f022fe14d32e",
+          "q": 88
+        },
+        "4k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/moon-4k.dcad626f.webp",
+          "width": 4096,
+          "height": 2048,
+          "bytes": 1339860,
+          "sha256": "dcad626f50f40b3878c3fc76de8936248b29e45ca58eee9247248a384e193d87",
+          "q": 88
+        }
+      }
+    },
+    {
+      "id": "sun",
+      "status": "published",
+      "title": {
+        "zh": "太阳",
+        "en": "Sun"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "2k_sun.jpg",
+        "url": "https://www.solarsystemscope.com/textures/download/2k_sun.jpg",
+        "bytes": 822427,
+        "sha256": "ff0f076ba65e03b5ab518451bc96699325be38e3ccbdd5869ee1c00f3a0c8816",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：2K 原尺寸转 WebP（有损，q=90），1K 用 Lanczos 由 2K 缩小；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 2K native size to WebP (lossy, q=90); 1K by Lanczos downscale from 2K; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面写明为等距圆柱投影的行星地图；本图未逐项核对零经度位置，T2 贴球面时按通常的 UV 展开使用，不据此做经纬度标注。",
+        "en": "Per the page these are planetary maps in equirectangular projection; the zero-longitude position was not verified, so T2 should use it as an ordinary UV-mapped texture and not for longitude annotation."
+      },
+      "note": {
+        "zh": "Solar System Scope 据 NASA 数据加工的太阳表面纹理，不是一张太阳照片；颜色为艺术化渲染。",
+        "en": "A synthetic Sun surface texture by Solar System Scope based on NASA data, not a photograph; colors are stylized."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/sun-1k.b9ef455b.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 131168,
+          "sha256": "b9ef455b6347801519ebeab7e8dcd8fd806de1272bbd06e83d8e657253532f5e",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/sun-2k.ddfdf9ca.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 368406,
+          "sha256": "ddfdf9ca2f531dad52c163e012b7b522deb96700e876f87bb74aa0fc42af10a5",
+          "q": 90
+        }
+      }
+    },
+    {
+      "id": "mercury",
+      "status": "published",
+      "title": {
+        "zh": "水星",
+        "en": "Mercury"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "2k_mercury.jpg",
+        "url": "https://www.solarsystemscope.com/textures/download/2k_mercury.jpg",
+        "bytes": 872555,
+        "sha256": "5a5c80607f643496bac9a631e71957def35ed788895f18b678ac849c2b38e48a",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：2K 原尺寸转 WebP（有损，q=90），1K 用 Lanczos 由 2K 缩小；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 2K native size to WebP (lossy, q=90); 1K by Lanczos downscale from 2K; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面写明为等距圆柱投影的行星地图；本图未逐项核对零经度位置，T2 贴球面时按通常的 UV 展开使用，不据此做经纬度标注。",
+        "en": "Per the page these are planetary maps in equirectangular projection; the zero-longitude position was not verified, so T2 should use it as an ordinary UV-mapped texture and not for longitude annotation."
+      },
+      "note": {
+        "zh": "据 NASA 水手号、信使号数据与图像加工的合成纹理；页面说明未测绘处用虚构地形补齐，颜色略加饱和。",
+        "en": "Synthetic texture from NASA MESSENGER/Mariner data and imagery; the page says unmapped parts are filled with fictional terrain and colors are slightly more saturated."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/mercury-1k.7f1d1781.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 142638,
+          "sha256": "7f1d178163db88976f7ca66a25c566f820d2efeba7e1dbd83bc9df4c68f8eeab",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/mercury-2k.36c730a0.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 625630,
+          "sha256": "36c730a082f062b4fde11f341304bb7d917288a97821a55514fcdd3c8bc7bc52",
+          "q": 90
+        }
+      }
+    },
+    {
+      "id": "venus",
+      "status": "published",
+      "title": {
+        "zh": "金星（云层）",
+        "en": "Venus (atmosphere)"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "4k_venus_atmosphere.jpg",
+        "url": "https://www.solarsystemscope.com/textures/download/4k_venus_atmosphere.jpg",
+        "bytes": 1546146,
+        "sha256": "a14aeba3c6ad7a56f989bb32008dec548077aeded420495b34df98f2dc14ba91",
+        "size": [
+          4096,
+          2048
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：4K 原尺寸转 WebP（有损，q=90），2K、1K 用 Lanczos 由 4K 缩小；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 4K native size to WebP (lossy, q=90); 2K and 1K by Lanczos downscale from 4K; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面写明为等距圆柱投影的行星地图；本图未逐项核对零经度位置，T2 贴球面时按通常的 UV 展开使用，不据此做经纬度标注。",
+        "en": "Per the page these are planetary maps in equirectangular projection; the zero-longitude position was not verified, so T2 should use it as an ordinary UV-mapped texture and not for longitude annotation."
+      },
+      "note": {
+        "zh": "取页面「Venus Atmosphere」大气云层版，是从云顶看到的样子，不是金星地表（金星地表被云盖住，地表图是雷达假彩色，本期不取）；合成纹理，不是照片。",
+        "en": "The page's \"Venus Atmosphere\" cloud-top version, not the surface (the surface is hidden by clouds; the surface map is false-color radar and is not used). Synthetic texture, not a photograph."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/venus-1k.6c7cd78a.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 21332,
+          "sha256": "6c7cd78a79c999572ee6f2e74475cdb1bd7739edc43c891c54a6bfee7bbd2482",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/venus-2k.948e9098.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 62368,
+          "sha256": "948e90989014dfee87c37a65d68bb47be773c99b02b4cfc84d0df4d5bf5b15e9",
+          "q": 90
+        },
+        "4k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/venus-4k.0f0f2412.webp",
+          "width": 4096,
+          "height": 2048,
+          "bytes": 246040,
+          "sha256": "0f0f24124a8faca034b8e5e1365861552f778d70409ed7c83024bdc6e47909df",
+          "q": 90
+        }
+      }
+    },
+    {
+      "id": "mars",
+      "status": "published",
+      "title": {
+        "zh": "火星",
+        "en": "Mars"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "2k_mars.jpg",
+        "url": "https://www.solarsystemscope.com/textures/download/2k_mars.jpg",
+        "bytes": 750547,
+        "sha256": "2d187f3e77a98eaa8cea5f4cc722f633c122ef170b9e94ace6b5fb6cbc3f8e01",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：2K 原尺寸转 WebP（有损，q=90），1K 用 Lanczos 由 2K 缩小；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 2K native size to WebP (lossy, q=90); 1K by Lanczos downscale from 2K; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面写明为等距圆柱投影的行星地图；本图未逐项核对零经度位置，T2 贴球面时按通常的 UV 展开使用，不据此做经纬度标注。",
+        "en": "Per the page these are planetary maps in equirectangular projection; the zero-longitude position was not verified, so T2 should use it as an ordinary UV-mapped texture and not for longitude annotation."
+      },
+      "note": {
+        "zh": "据 NASA 海盗号等数据与图像加工的合成纹理；颜色略加饱和。",
+        "en": "Synthetic texture based on NASA Viking and other data; colors slightly more saturated."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/mars-1k.3d99bb3d.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 104948,
+          "sha256": "3d99bb3d153c84840cbc5168a90c5a9a528b10f2d10b3d0aeadd3e3a9f72bf34",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/mars-2k.12a40a86.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 353206,
+          "sha256": "12a40a86ed8b5711632e177977dd3f0be0e62e349bb788ee48e46d6517a7d24d",
+          "q": 90
+        }
+      }
+    },
+    {
+      "id": "jupiter",
+      "status": "published",
+      "title": {
+        "zh": "木星",
+        "en": "Jupiter"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "2k_jupiter.jpg",
+        "url": "https://www.solarsystemscope.com/textures/download/2k_jupiter.jpg",
+        "bytes": 498976,
+        "sha256": "b0f04d005350252636b0e3396fc592548cbd9e9126b269d32d5c6abd4b0e4f2b",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：2K 原尺寸转 WebP（有损，q=90），1K 用 Lanczos 由 2K 缩小；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 2K native size to WebP (lossy, q=90); 1K by Lanczos downscale from 2K; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面写明为等距圆柱投影的行星地图；本图未逐项核对零经度位置，T2 贴球面时按通常的 UV 展开使用，不据此做经纬度标注。",
+        "en": "Per the page these are planetary maps in equirectangular projection; the zero-longitude position was not verified, so T2 should use it as an ordinary UV-mapped texture and not for longitude annotation."
+      },
+      "note": {
+        "zh": "据 NASA 任务照片拼合修整的合成云带纹理，不是一张真实照片。",
+        "en": "Synthetic cloud-band texture assembled and retouched from NASA mission photos; not a single real photograph."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/jupiter-1k.66f57599.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 71932,
+          "sha256": "66f57599e0f77c708be88c463b16c277f86766d8ae3c77307abc605e0dffbb55",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/jupiter-2k.d931cf6a.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 209714,
+          "sha256": "d931cf6adcef7a6b6de141a096327f1dd626729ea8842c72cbe5e03f4cb2a0e4",
+          "q": 90
+        }
+      }
+    },
+    {
+      "id": "saturn",
+      "status": "published",
+      "title": {
+        "zh": "土星",
+        "en": "Saturn"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "2k_saturn.jpg",
+        "url": "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg",
+        "bytes": 199916,
+        "sha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：2K 原尺寸转 WebP（有损，q=90），1K 用 Lanczos 由 2K 缩小；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 2K native size to WebP (lossy, q=90); 1K by Lanczos downscale from 2K; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面写明为等距圆柱投影的行星地图；本图未逐项核对零经度位置，T2 贴球面时按通常的 UV 展开使用，不据此做经纬度标注。",
+        "en": "Per the page these are planetary maps in equirectangular projection; the zero-longitude position was not verified, so T2 should use it as an ordinary UV-mapped texture and not for longitude annotation."
+      },
+      "note": {
+        "zh": "据卡西尼号等 NASA 数据加工的合成云带纹理，不是一张真实照片。",
+        "en": "Synthetic cloud-band texture based on Cassini and other NASA data; not a single real photograph."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/saturn-1k.7f560e42.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 17792,
+          "sha256": "7f560e42525a7d060401eb230a74301040ed82b8d8ab31f4b46895fae580328b",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/saturn-2k.baedddf7.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 59112,
+          "sha256": "baedddf7db60bea91b8e1c98ca90e6742dd1c131d886fa2e94e305ee8aeb531b",
+          "q": 90
+        }
+      }
+    },
+    {
+      "id": "saturn-ring",
+      "status": "published",
+      "title": {
+        "zh": "土星环",
+        "en": "Saturn rings"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "2k_saturn_ring_alpha.png",
+        "url": "https://www.solarsystemscope.com/textures/download/2k_saturn_ring_alpha.png",
+        "bytes": 12119,
+        "sha256": "4b0644b2f3ef259fd0bfaedd9dc52f9e7d9738f65f50363e8c4dd19f650d7334",
+        "size": [
+          2048,
+          125
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：2K 原尺寸（2048×125）无损 WebP，1K（1024×62）用 Lanczos（带透明通道）缩小后无损 WebP；未调色、未用 AI。",
+        "en": "Resized and converted: 2K native size (2048x125) to lossless WebP; 1K (1024x62) by Lanczos downscale with alpha, lossless WebP; no color grading or AI."
+      },
+      "projection": "径向条带：横向 = 由内圈到外圈的半径，纵向重复；RGBA，带透明通道（不是等距圆柱）",
+      "coordinates": {
+        "zh": "一维径向剖面：左端为环内缘，右端为环外缘（页面未标注，按通常用法）；用 RingGeometry 贴图时按半径取横坐标。",
+        "en": "One-dimensional radial profile: left end = inner edge, right end = outer edge (not stated on the page, usual convention); sample by radius on a ring geometry."
+      },
+      "note": {
+        "zh": "土星环的示意剖面：由内到外的一条带透明通道的色带，不是一张环的照片；T2 用环形几何按半径取色。",
+        "en": "A schematic radial profile of the rings: one strip with an alpha channel from inner to outer edge, not a photograph; T2 maps it by radius onto a ring geometry."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/saturn-ring-1k.d7c31b14.webp",
+          "width": 1024,
+          "height": 62,
+          "bytes": 4944,
+          "sha256": "d7c31b14c3d986751af324fb174cb0a68a269392f32292cae1c24e6d8e52d04b",
+          "q": "lossless"
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/saturn-ring-2k.63777062.webp",
+          "width": 2048,
+          "height": 125,
+          "bytes": 8488,
+          "sha256": "637770627827cfd4839f73038b32e5d36749aa0883bf87e15752647137e53a6c",
+          "q": "lossless"
+        }
+      },
+      "hasAlpha": true
+    },
+    {
+      "id": "uranus",
+      "status": "published",
+      "title": {
+        "zh": "天王星",
+        "en": "Uranus"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "2k_uranus.jpg",
+        "url": "https://www.solarsystemscope.com/textures/download/2k_uranus.jpg",
+        "bytes": 77751,
+        "sha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：2K 原尺寸转 WebP（有损，q=90），1K 用 Lanczos 由 2K 缩小；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 2K native size to WebP (lossy, q=90); 1K by Lanczos downscale from 2K; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面写明为等距圆柱投影的行星地图；本图未逐项核对零经度位置，T2 贴球面时按通常的 UV 展开使用，不据此做经纬度标注。",
+        "en": "Per the page these are planetary maps in equirectangular projection; the zero-longitude position was not verified, so T2 should use it as an ordinary UV-mapped texture and not for longitude annotation."
+      },
+      "note": {
+        "zh": "据 NASA 数据加工的合成纹理，几乎没有表面细节（天王星云层很平淡）；不是照片。",
+        "en": "Synthetic texture based on NASA data with almost no surface detail (Uranus is nearly featureless); not a photograph."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/uranus-1k.2ed261b1.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 3882,
+          "sha256": "2ed261b1db4f3bea523c5947814e9415bdb6748fe1bf6cc849d42ae7e5bc1bdc",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/uranus-2k.fa960837.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 11406,
+          "sha256": "fa9608375c2c5805fdd23d879151e6ad187a142474c8298f28441df66740660c",
+          "q": 90
+        }
+      }
+    },
+    {
+      "id": "neptune",
+      "status": "published",
+      "title": {
+        "zh": "海王星",
+        "en": "Neptune"
+      },
+      "category": "texture",
+      "label": "合成纹理",
+      "credit": "Solar System Scope (https://www.solarsystemscope.com/textures/), Distributed under Attribution 4.0 International license",
+      "creditNote": {
+        "zh": "页面只写了授权句，没有规定署名格式；署名用站点名加授权句（页面原话），并写明已改动。",
+        "en": "The page states only the license sentence and prescribes no credit format; the credit is the site name plus the license sentence (page wording), with the modifications stated."
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "quote": "Distributed under Attribution 4.0 International license: You may use, adapt, and share these textures for any purpose, even commercially.",
+        "viewedOn": "2026-12-25"
+      },
+      "pageUrl": "https://www.solarsystemscope.com/textures/",
+      "pageNotes": [
+        "Textures in this pack are based on NASA elevation and imagery data. Colors and shades of the textures are tuned accordng to true-color photos made by Messenger, Viking and Cassini spacecrafts, and, of course, the Hubble Space Telescope.",
+        "Some parts of the planets remain to be mapped. These “gaps” are filled with fictional terrain that corresponds with the rest of the landscape.",
+        "The colors are slightly more saturated in order to highlite a unique nature for each object."
+      ],
+      "checkedOn": "2026-12-25",
+      "source": {
+        "file": "2k_neptune.jpg",
+        "url": "https://www.solarsystemscope.com/textures/download/2k_neptune.jpg",
+        "bytes": 241580,
+        "sha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "edits": {
+        "zh": "已缩放、转格式：2K 原尺寸转 WebP（有损，q=90），1K 用 Lanczos 由 2K 缩小；未调色、未锐化、未用 AI。",
+        "en": "Resized and converted: 2K native size to WebP (lossy, q=90); 1K by Lanczos downscale from 2K; no color grading, sharpening or AI."
+      },
+      "projection": "等距圆柱（equirectangular），横向 360° 经度、纵向 180° 纬度",
+      "coordinates": {
+        "zh": "页面写明为等距圆柱投影的行星地图；本图未逐项核对零经度位置，T2 贴球面时按通常的 UV 展开使用，不据此做经纬度标注。",
+        "en": "Per the page these are planetary maps in equirectangular projection; the zero-longitude position was not verified, so T2 should use it as an ordinary UV-mapped texture and not for longitude annotation."
+      },
+      "note": {
+        "zh": "据旅行者 2 号等 NASA 数据加工的合成纹理，不是一张真实照片。",
+        "en": "Synthetic texture based on Voyager 2 and other NASA data; not a photograph."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/neptune-1k.1b7291bc.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 8420,
+          "sha256": "1b7291bcfebc5503640bf3a7fecd8b964483468c44a2e95c9a064ca1d4b6d3ca",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/tex/neptune-2k.2a1e452c.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 27180,
+          "sha256": "2a1e452cdd803a8cf487363ae43ee58aef910d4713a772f86f0d3d7e45e6400a",
+          "q": 90
+        }
+      }
+    },
+    {
+      "id": "nasa-starmap",
+      "status": "published",
+      "title": {
+        "zh": "全天星图（NASA 深星图 2020）",
+        "en": "All-sky star map (NASA Deep Star Maps 2020)"
+      },
+      "category": "sky",
+      "label": "合成纹理",
+      "credit": "Scientific Visualization Studio — Deep Star Maps 2020 (#4851). Visualizations by: Ernie Wright. Credits — Animator: Ernie Wright (USRA); Technical support: Laurence Schuler (ADNET Systems, Inc.), Ian Jones (ADNET Systems, Inc.). Datasets: Hipparcos Catalogue; Tycho 2 Catalogue; Catalog (UCAC3), USNO; Data Release 2 (Gaia DR2), Credit: Gaia team/ESA",
+      "creditNote": {
+        "zh": "SVS 页面没有规定统一署名句；此处把页面 Credits 区与数据集条目（含 Gaia DR2 的「Credit: Gaia team/ESA」）原文照抄拼成一行。",
+        "en": "SVS prescribes no single credit line; this joins the page Credits block and dataset entries (including \"Credit: Gaia team/ESA\" for Gaia DR2) verbatim."
+      },
+      "license": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "quote": "NASA content – images, audio, video, and media files used in the rendition of 3-dimensional models, such as texture maps and polygon data in any format – generally are not subject to copyright in the United States. You may use this material for educational or informational purposes, including photo collections, textbooks, public exhibits, computer graphical simulations and Internet Web pages. This general permission extends to personal Web pages.",
+        "quote2": "NASA content used in a factual manner that does not imply endorsement may be used without needing explicit permission. NASA should be acknowledged as the source of the material.",
+        "viewedOn": "2026-12-25",
+        "pageNote": "SVS 4851 页面本身没有单独的使用条款句（2026-12-25 核对），按 NASA 通用媒体指南处理；页面数据集条目署名 Gaia team/ESA，我们一并写上。"
+      },
+      "pageUrl": "https://svs.gsfc.nasa.gov/4851/",
+      "checkedOn": "2026-12-25",
+      "pageNotes": [
+        "This set of star maps was created by plotting the position, brightness, and color of 1.7 billion stars from the Hipparcos-2, Tycho-2, and Gaia Data Release 2 star catalogs, with help from the Yale Bright Star Catalog, UCAC3, and the XHIP Hipparcos cross-reference.",
+        "The star map in celestial coordinates, at five different resolutions. The map is centered at 0h right ascension, and r.a. increases to the left.",
+        "The maps are presented in plate carrée projections using either celestial (ICRF/J2000 geocentric right ascension and declination) or galactic coordinates.",
+        "The star maps are in OpenEXR's half-float format, which provides higher dynamic range in a linear colorspace"
+      ],
+      "source": {
+        "file": "starmap_2020_4k.exr",
+        "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004851/starmap_2020_4k.exr",
+        "bytes": 35997085,
+        "sha256": "69b841cd048c2ef35543eb1c5819b322530e78aa4b0cab97ec1de3ef56a4ddcd",
+        "size": [
+          4096,
+          2048
+        ]
+      },
+      "sourceNotes": {
+        "zh": "取赤经赤纬版（starmap_2020_4k.exr，4096×2048，半精度线性 OpenEXR，3 通道，最大值 1.0，无高光被截）；不取银道版、不取 8K 以上。",
+        "en": "Celestial (RA/Dec) version starmap_2020_4k.exr, 4096x2048 half-float linear OpenEXR, 3 channels, max value 1.0 (nothing clipped). Galactic version and 8K+ not used."
+      },
+      "edits": {
+        "zh": "已缩放、转格式、色调映射：线性值在线性光下按整数倍面积平均缩小（2K 为 2×2、1K 为 4×4），再按 sRGB 传递函数编码为 8 位——v = 12.92·x（x ≤ 0.0031308），否则 v = 1.055·x^(1/2.4) − 0.055，x 截到 [0,1]；转 WebP（有损，q=90）。没有增强、调色、拉伸、锐化、加星、用 AI。选 sRGB 曲线而不是单纯 2.2 次方，因为贴图在 three.js 里按 sRGB 解码，正好互为反函数；且 NASA 自己的 1024×512 预览图（starmap_2020_4k_print.jpg）与它最接近（平均绝对差 0.014，2.2 次方为 0.031）。",
+        "en": "Resized, converted, tone-mapped: linear values are box-averaged in linear light by integer factors (2x2 for 2K, 4x4 for 1K), then encoded to 8-bit with the sRGB transfer function — v = 12.92·x (x ≤ 0.0031308), else v = 1.055·x^(1/2.4) − 0.055, x clipped to [0,1] — and saved as WebP lossy q=90. No enhancement, color grading, stretching, sharpening, added stars or AI. The sRGB curve was chosen over a plain 2.2 power because three.js decodes the texture as sRGB (exact inverse) and NASA's own 1024x512 preview matches it best (mean abs diff 0.014 vs 0.031 for gamma 2.2)."
+      },
+      "projection": "等距圆柱（plate carrée）",
+      "coordinates": {
+        "zh": "坐标系：赤道坐标，ICRF/J2000 地心赤经赤纬。图中心 = 赤经 0h（赤纬 0°）；赤经向左增加（页面原话：r.a. increases to the left）；上边 = 赤纬 +90°，下边 = −90°。像素公式：x = (0.5 − 赤经/24h)·宽 − 0.5（取模），y = (0.5 − 赤纬/180°)·高 − 0.5。",
+        "en": "Frame: equatorial, ICRF/J2000 geocentric right ascension and declination. Image center = RA 0h (Dec 0°); RA increases to the LEFT (page: \"r.a. increases to the left\"); top = Dec +90°, bottom = −90°. Pixel formula: x = (0.5 − RA/24h)·W − 0.5 (mod W), y = (0.5 − Dec/180°)·H − 0.5.",
+        "verification": {
+          "zh": "用 19 颗亮星（天狼、老人、大角、织女、五车二、参宿七、参宿四、南河三、水委一、河鼓二、心宿二、角宿一、北落师门、天津四、毕宿五、轩辕十四、参宿五、参宿二、参宿三）的 J2000 坐标按上式算像素，在 ±5 像素窗口内找最亮点：偏差中位 0.6 像素、最大 2.0 像素，峰值亮度均 ≥ 0.88（随机位置中位 0.05）；换成「赤经向右增加」的镜像假设则偏差中位 4.2 像素、峰值多在 0.01 到 0.45。猎户座截图见 orion-check.png。银心方向：最亮的 32 像素块落在赤经 18.1h、赤纬 −29.5°（银心 17.8h、−29.0°）。",
+          "en": "J2000 positions of 19 bright stars (Sirius, Canopus, Arcturus, Vega, Capella, Rigel, Betelgeuse, Procyon, Achernar, Altair, Antares, Spica, Fomalhaut, Deneb, Aldebaran, Regulus, Bellatrix, Alnilam, Mintaka) were converted to pixels with the formula above and searched in a ±5 px window: median offset 0.6 px, max 2.0 px, peak brightness ≥ 0.88 (random positions: median 0.05). Under the mirrored assumption (RA increasing right) the median offset is 4.2 px and peaks are mostly 0.01–0.45. Orion screenshot: orion-check.png. Galactic-center direction: the brightest 32-px block sits at RA 18.1h, Dec −29.5° (Sgr A* is at 17.8h, −29.0°)."
+        }
+      },
+      "note": {
+        "zh": "按星表（Hipparcos-2、Tycho-2、Gaia DR2）实测的位置、亮度、颜色绘制的全天图，不是照片；星点与银河光带是由 17 亿颗星的数据画出的。",
+        "en": "An all-sky map plotted from measured positions, brightnesses and colors in the Hipparcos-2, Tycho-2 and Gaia DR2 catalogs; it is not a photograph — the stars and the Milky Way glow are drawn from data on 1.7 billion stars."
+      },
+      "files": {
+        "1k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/sky/nasa-starmap-1k.b4bc7a1a.webp",
+          "width": 1024,
+          "height": 512,
+          "bytes": 121950,
+          "sha256": "b4bc7a1aed7d1f22dde3ca6351fc3ad74f0404837fd8ef0685ab6174f0b47b38",
+          "q": 90
+        },
+        "2k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/sky/nasa-starmap-2k.800a1cbf.webp",
+          "width": 2048,
+          "height": 1024,
+          "bytes": 558168,
+          "sha256": "800a1cbf28cafc0bd9395dff481644195f93950b324aea9a3ae12ed0aecfdcd7",
+          "q": 90
+        },
+        "4k": {
+          "url": "https://dl.askbible.me/seebible/cosmos/sky/nasa-starmap-4k.ceabaafa.webp",
+          "width": 4096,
+          "height": 2048,
+          "bytes": 2552346,
+          "sha256": "ceabaafadf77dc9792cf2ad8e3d80d4c3cba069602bee035763fe9ddeefa4ab4",
+          "q": 90
+        }
+      }
+    }
+  ]
+}

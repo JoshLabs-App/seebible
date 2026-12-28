@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "分别面向亚扪人、摩押西珥、以东及非利士人发预言，责其见圣所被亵渎、犹大被掳时击掌欢呼或积恨报复，宣告东方人必占亚扪、以东与非利士必遭报应灭绝。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 25:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 25:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 25:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 25:1",
+   "verses": "1-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "预言亚扪摩押以东非利士受报",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

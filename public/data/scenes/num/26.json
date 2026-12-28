@@ -1,0 +1,86 @@
+{
+ "book": "num",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "瘟疫之后，耶和华晓谕摩西与祭司以利亚撒在摩押平原约旦河边对着耶利哥第二次数点以色列二十岁以上能打仗的男丁，共六十万零一千七百三十名；除迦勒与约书亚外，西奈旷野被数者无一存留。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "民 26:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 26:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-65",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3,
+    -1.5
+   ],
+   "action": "摩押平原耶利哥对面的以色列营地",
+   "ref": "民 26:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-65",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.3
+   ],
+   "action": "与祭司以利亚撒第二次数点以色列人",
+   "ref": "民 26:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-65",
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "action": "同摩西在摩押平原数点各支派男丁",
+   "ref": "民 26:1",
+   "label": "以利亚撒",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-65",
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    1.9
+   ],
+   "action": "各支派宗族前来受数点",
+   "ref": "民 26:2",
+   "label": "各支派",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-65",
+   "title": "摩押平原第二次数点民数",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "eleazar",
+    "elders"
+   ]
+  }
+ ]
+}

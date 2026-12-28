@@ -1,0 +1,71 @@
+{
+ "book": "deu",
+ "chapter": 30,
+ "status": "reviewed",
+ "description": "摩西在摩押平原宣告日后若在万国中悔改归向神必蒙领回，指出诫命就在口中与心里，呼天唤地请以色列人拣选生命与祝福。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "申 30:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "申 30:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "action": "摩押平原以色列营帐",
+   "ref": "申 30:19",
+   "verses": "1-20",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.3
+   ],
+   "action": "面向以色列众人宣讲律法与圣约",
+   "ref": "申 30:1",
+   "verses": "1-20",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "elders_people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    1.5
+   ],
+   "action": "以色列众长老与百姓静听摩西晓谕",
+   "ref": "申 30:19",
+   "verses": "1-20",
+   "label": "长老众民",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "呼唤天地作证：拣选生命与祝福",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "elders_people"
+   ]
+  }
+ ]
+}

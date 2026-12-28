@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "神古时借众先知晓谕列祖，末世借承受万有、造诸世界、洗净人罪并坐在高天至大者右边的儿子晓谕我们，其名远超天使。引经证神未曾称天使为儿子，却称子为神与永远坐宝座之主，起初立定天地根基并必使仇敌作脚凳，天使皆服役效力。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 1:1",
+      "verses": "1-14",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-4",
+      "title": "末世借子晓谕远超天使",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "5-14",
+      "title": "旧约证言显明子尊于天使",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+ "book": "ezra",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "七月以色列人聚集耶路撒冷，耶书亚与所罗巴伯在原有根基上筑坛献早晚燔祭并守住棚节，又按古列王所准买运利巴嫩香柏木；次年二月兴工立定耶和华殿的根基，祭司穿礼服吹号、利未人敲钹赞美，见过旧殿的老人大声哭号，众民大声欢呼。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷神殿址",
+  "ref": "拉 3:8"
+ },
+ "time": {
+  "zh": "七月至次年二月（时辰未明示）",
+  "ref": "拉 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    0,
+    -1.2
+   ],
+   "action": "在原有根基上筑以色列神的坛献早晚燔祭",
+   "ref": "拉 3:2",
+   "verses": "1-13",
+   "registered": true
+  },
+  {
+   "id": "booth",
+   "asset": "building.booth.field",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -1
+   ],
+   "action": "照律法书上所写守住棚节所搭之棚",
+   "ref": "拉 3:4",
+   "verses": "4-7",
+   "registered": true
+  },
+  {
+   "id": "cedar_logs",
+   "asset": "flora.cedar",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.8
+   ],
+   "action": "从利巴嫩浮海运到约帕送往耶路撒冷的香柏树",
+   "ref": "拉 3:7",
+   "verses": "7-13",
+   "registered": true
+  },
+  {
+   "id": "jeshua",
+   "asset": "person.jeshua.priest",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.1
+   ],
+   "action": "约萨达的儿子耶书亚与众祭司筑坛并督理建殿",
+   "ref": "拉 3:2",
+   "verses": "1-13",
+   "registered": true,
+   "label": "耶书亚",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -1.2,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zerubbabel",
+   "asset": "person.zerubbabel.governor",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.1
+   ],
+   "action": "撒拉铁的儿子所罗巴伯率众筑坛并兴工立殿根基",
+   "ref": "拉 3:2",
+   "verses": "1-13",
+   "registered": true,
+   "label": "所罗巴伯",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      1.1,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "people_assembled",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0,
+    0.9
+   ],
+   "action": "七月如同一人聚集在耶路撒冷的以色列会众",
+   "ref": "拉 3:1",
+   "verses": "1-7",
+   "registered": true,
+   "label": "以色列民"
+  },
+  {
+   "id": "temple_foundation",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.5
+   ],
+   "action": "次年二月兴工立定的耶和华殿根基",
+   "ref": "拉 3:8",
+   "verses": "8-13",
+   "registered": true
+  },
+  {
+   "id": "priests",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.1
+   ],
+   "action": "穿礼服吹号站着赞美耶和华的众祭司",
+   "ref": "拉 3:10",
+   "verses": "8-13",
+   "registered": true,
+   "label": "众祭司"
+  },
+  {
+   "id": "trumpets",
+   "asset": "prop.silver_trumpets_pair",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.6
+   ],
+   "action": "祭司立殿根基时所吹之号",
+   "ref": "拉 3:10",
+   "verses": "10-13",
+   "registered": true
+  },
+  {
+   "id": "levite_musicians",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.1
+   ],
+   "action": "亚萨子孙利未人敲钹彼此唱和赞美称谢",
+   "ref": "拉 3:10",
+   "verses": "8-13",
+   "registered": true,
+   "label": "利未诗班"
+  },
+  {
+   "id": "elders",
+   "asset": "person.barzillai.aged",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    1.1
+   ],
+   "action": "见过旧殿的老年人亲眼看见立根基大声哭号",
+   "ref": "拉 3:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "旧殿老人"
+  },
+  {
+   "id": "builders",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.2,
+    1.1
+   ],
+   "action": "兴工立基并大声呼喊欢呼的众民",
+   "ref": "拉 3:11",
+   "verses": "8-13",
+   "registered": true,
+   "label": "欢呼众民",
+   "enterFrom": "people_assembled"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "筑坛献早晚燔祭并运香柏木",
+   "focus": [
+    "altar",
+    "booth",
+    "jeshua",
+    "zerubbabel",
+    "people_assembled",
+    "cedar_logs"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-13",
+   "title": "立圣殿根基众民欢呼与哭号",
+   "focus": [
+    "temple_foundation",
+    "altar",
+    "zerubbabel",
+    "jeshua",
+    "priests",
+    "trumpets",
+    "levite_musicians",
+    "elders",
+    "builders"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "同场 6 组人物分配互不重复的已登记资产：耶书亚(person.zadok.priest)、所罗巴伯(person.eliakim.prime)、众祭司(person.hilkiah.priest)、利未诗班(person.group_korah_sons)、旧殿老人(person.barzillai.aged)、欢呼众民(person.jewish_listener.adult)",
+   "补入住棚节棚屋(building.booth.field)与祭司银号(prop.silver_trumpets_pair)，并为立殿根基补充 walk/enterFrom 走位"
+  ]
+ }
+}

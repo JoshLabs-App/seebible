@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 40,
+  "status": "reviewed",
+  "description": "大卫见证曾耐性等候耶和华，蒙神从祸坑淤泥中拉上来，立在磐石上使口唱新歌；宣告神不喜悦祭物燔祭，唯开通耳朵悦纳按经卷旨意行；并在大会中宣传公义信实与救恩，虽被无数罪孽祸患围困仍困苦仰望，求神搭救不要耽延。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 40:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 40:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 40:1",
+      "verses": "1-17",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-17",
+      "title": "从祸坑淤泥被拉起唱新歌",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

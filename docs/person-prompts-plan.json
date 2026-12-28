@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T23:34:24.463Z",
+  "specSource": "docs/CHARACTER_ART_SPEC.md",
+  "summary": {
+    "totalPlanned": 62,
+    "archetypes": 11,
+    "multiLifeStagePersons": 51,
+    "byLifeStage": {
+      "prime": 38,
+      "child": 3,
+      "elder": 10,
+      "youth": 9,
+      "infant": 2
+    },
+    "byEraStage": {
+      "stage1_skins": 9,
+      "stage2_patriarch_wool": 9,
+      "stage3_joseph_egypt": 4,
+      "stage3b_exodus_bronze": 7,
+      "stage3c_iron_kingdom": 11,
+      "stage3d_exile_babylon": 4,
+      "stage3e_persian_return": 5,
+      "stage4_galilee_first_century": 4,
+      "stage4b_jerusalem_temple": 3,
+      "stage5_greco_roman_acts": 4,
+      "stage0_eden": 2
+    }
+  },
+  "items": [
+    {
+      "assetKey": "archetype.stage1_skins.clansman",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage1_skins_clansman.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 3:21 耶和华神为亚当和他妻子用皮子作衣服",
+        "创 4:20-21 住帐棚、牧养牲畜"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Post-fall early era: simple rough untanned animal-skin garment in muted earth tones. Early post-fall male herder wearing a simple rough animal-skin garment, holding a plain wooden staff, calm neutral appearance. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 3:21 耶和华神为亚当和他妻子用皮子作衣服；创 4:20-21 住帐棚、牧养牲畜]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage1_skins.matriarch",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage1_skins_matriarch.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.88,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 3:21 用皮子作衣服穿"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Post-fall early era: simple rough untanned animal-skin garment in muted earth tones. Early post-fall adult woman modestly covered in a simple rough animal-skin garment, relaxed empty hands, natural dark hair. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 3:21 用皮子作衣服穿]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage2_patriarch.child",
+      "category": "archetype",
+      "lifeStage": "child",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage2_patriarch_child.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.66,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 21:8; 25:27 列祖帐棚时期的孩童"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Young child around 7 to 12 years old, authentic child body proportions, noticeably shorter stature, smooth youthful face, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Bronze Age semi-nomadic Levantine child wearing a simple knee-length undyed wool tunic, barefoot, empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 21:8; 25:27 列祖帐棚时期的孩童]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage3_egypt.official",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage3_egypt_official.webp",
+      "eraStage": "stage3_joseph_egypt",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 41:42-46 埃及法老朝廷与细麻衣礼制"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Middle to New Kingdom ancient Egyptian court attire: crisp undyed white Egyptian linen garment and reed or leather sandals. Middle/New Kingdom Egyptian scribe in a stiff high-waisted white linen kilt, clean-shaven head, holding a rolled papyrus reed scroll. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, iron armor, roman gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 41:42-46 埃及法老朝廷与细麻衣礼制]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage3b_exodus.high_priest",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "384x384",
+      "outputPath": "/sprites/archetypes/stage3b_high_priest.webp",
+      "eraStage": "stage3b_exodus_bronze",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "出 28:4-39 胸牌、以弗得、蓝色外袍、杂色内袍、细麻冠冕与金牌",
+        "出 28:9-14 两块红玛瑙肩带与金链",
+        "出 28:33-34 外袍底边蓝紫朱红石榴与金铃铛相间"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Late Bronze Age Israelite attire: durable coarse undyed wool and linen robes, plain leather belt. Israelite High Priest wearing a white fine-linen inner tunic, blue outer robe hemmed with alternating pomegranates and tiny gold bells, sleeveless apron-like woven ephod of gold/blue/purple/scarlet yarn with two onyx shoulder stones, square breastpiece set with twelve gemstones, and white linen turban tied with a blue cord holding a small engraved gold forehead plate. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron plate armor, roman centurion gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 384x384 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [出 28:4-39 胸牌、以弗得、蓝色外袍、杂色内袍、细麻冠冕与金牌；出 28:9-14 两块红玛瑙肩带与金链；出 28:33-34 外袍底边蓝紫朱红石榴与金铃铛相间]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage3c_iron_kingdom.judah_king",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage3c_judah_king.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "撒下 1:10 王的冠冕（nezer）",
+        "王上 22:10 以色列王和犹大王各穿朝服"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Iron Age Israelite king wearing a dignified Tyrian murex deep crimson-purple wool cloak over a fine linen tunic, wearing a narrow hammered gold royal circlet headband (nezer). Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [撒下 1:10 王的冠冕（nezer）；王上 22:10 以色列王和犹大王各穿朝服]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage3d_babylon.exile_scribe",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage3d_babylon_exile.webp",
+      "eraStage": "stage3d_exile_babylon",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "耶 29:1; 结 1:1 被掳巴比伦的犹大百姓与文士"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Neo-Babylonian exile period attire: Mesopotamian fringed wrap-around wool robe or sober Judean exile linen-wool garment in muted earth tones. Babylonian exile period Judean elder/scribe in a sober earth-toned wool wrap cloak and simple headcloth, holding a small leather or papyrus scroll. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, persian torc, roman armor, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [耶 29:1; 结 1:1 被掳巴比伦的犹大百姓与文士]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage3e_persian.governor",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage3e_persian_governor.webp",
+      "eraStage": "stage3e_persian_return",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "斯 8:15 蓝色白色的朝服、紫色细麻布外袍",
+        "尼 2:1-6 波斯宫廷与省长"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Achaemenid Persian period attire: long-sleeved draped Persian court robe or post-exilic Judean wool-linen mantle in natural dyes. Achaemenid Persian period Judean official wearing a long-sleeved blue-and-white inner tunic and purple fine-linen outer mantle, neat trimmed beard. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, roman armor, greek toga, medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [斯 8:15 蓝色白色的朝服、紫色细麻布外袍；尼 2:1-6 波斯宫廷与省长]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage4_galilee.fisherman",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage4_galilee_fisherman.webp",
+      "eraStage": "stage4_galilee_first_century",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "太 4:18-21 撒网、补网的加利利渔夫"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. 1st-century CE Galilean Jewish everyday attire: simple knee- or ankle-length undyed coarse wool tunic (chiton) and plain rectangular outer mantle, simple leather sandals or barefoot. 1st-century Galilean Jewish fisherman in a knee-length coarse undyed wool working tunic tied at the waist, barefoot, holding a folded flax-twine cast fishing net. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval church robe, renaissance brocade, glowing halo, angel wings",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [太 4:18-21 撒网、补网的加利利渔夫]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage4b_jerusalem.pharisee",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage4b_jerusalem_pharisee.webp",
+      "eraStage": "stage4b_jerusalem_temple",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "太 23:5 佩戴经文匣（phylacteries），把衣裳的繸子做长了"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. 1st-century CE Jerusalem temple and religious attire: clean white linen priestly tunic or wide-fringed Jewish mantle (tallit) with woven tzitzit tassels. 1st-century Jerusalem Pharisee in a clean off-white wool tallit mantle with prominent woven corner tassels (tzitzit), small leather tefillin box strapped on forehead and left arm, dark beard. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval bishop mitre, glowing halo, roman armor, renaissance robe",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [太 23:5 佩戴经文匣（phylacteries），把衣裳的繸子做长了]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "archetype.stage5_greco_roman.roman_centurion",
+      "category": "archetype",
+      "lifeStage": "prime",
+      "tier": "T2",
+      "resolution": "256x256",
+      "outputPath": "/sprites/archetypes/stage5_roman_centurion.webp",
+      "eraStage": "stage5_greco_roman_acts",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "太 8:5 迦百农百夫长",
+        "徒 10:1; 27:1 罗马营百夫长"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. 1st-century CE Eastern Mediterranean Greco-Roman provincial attire: plain traveler linen-wool tunic and himation cloak, or 1st-century Roman military gear when explicitly stated. 1st-century Roman centurion wearing iron mail armor (lorica hamata) over a red wool tunic, metal greaves (ocreae), transverse-crested bronze helmet, gladius sword scabbard on left hip, holding a vine-wood centurion staff (vitis), wearing Roman military hobnailed sandals (caligae). Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval armor, renaissance robe, glowing halo, angel wings",
+      "qaChecklist": [
+        "分辨率 256x256 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [太 8:5 迦百农百夫长；徒 10:1; 27:1 罗马营百夫长]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "adam.prime.unfallen",
+      "category": "person",
+      "personId": "adam",
+      "lifeStage": "prime",
+      "variantId": "unfallen",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/adam/prime_unfallen_stand.webp",
+      "eraStage": "stage0_eden",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 2:7, 15 安置在伊甸园修理看守",
+        "创 2:25 夫妻二人赤身露体并不羞耻"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Pre-fall Eden state: anatomically natural and nonsexual figure in soft warm golden light, veiled minimally only by 1 or 2 slender delicate garden stems with sparse leaves or soft light haze across the hips, keeping the full body silhouette clean and uncluttered. First man Adam before the fall, healthy natural adult build, calm upright posture, empty hands, bare shoulders and torso, only a single slender olive-like branch with 3 or 4 sparse leaves crossing lightly in front of the hips for modesty. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven tunic, fig leaves skirt, thick bush, heavy foliage cluster, cloth, sandals, tools, metal, jewelry",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 2:7, 15 安置在伊甸园修理看守；创 2:25 夫妻二人赤身露体并不羞耻]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "eve.prime.unfallen",
+      "category": "person",
+      "personId": "eve",
+      "lifeStage": "prime",
+      "variantId": "unfallen",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/eve/prime_unfallen_stand.webp",
+      "eraStage": "stage0_eden",
+      "defaultSize": 0.88,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 2:21-25 造成一个女人，领她到那人跟前"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Pre-fall Eden state: anatomically natural and nonsexual figure in soft warm golden light, veiled minimally only by 1 or 2 slender delicate garden stems with sparse leaves or soft light haze across the hips, keeping the full body silhouette clean and uncluttered. First woman Eve before the fall, natural long flowing dark hair softly draping over her chest and shoulders, calm modest posture, only a single slender delicate branch with 3 or 4 sparse leaves crossing lightly in front of the hips for modesty. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven tunic, fig leaves skirt, thick bush, heavy foliage cluster, cloth, sandals, tools, metal, jewelry",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 2:21-25 造成一个女人，领她到那人跟前]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "adam.prime.fig_leaves",
+      "category": "person",
+      "personId": "adam",
+      "lifeStage": "prime",
+      "variantId": "fig_leaves",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/adam/prime_fig_leaves_stand.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 3:7 他们二人的眼睛就明亮了，才知道自己是赤身露体，便拿无花果树的叶子，为自己编作裙子"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Adam immediately after the fall wearing only a rudimentary waist apron knotted and sewn of broad green fig leaves, slightly guarded humble posture, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 3:7 他们二人的眼睛就明亮了，才知道自己是赤身露体，便拿无花果树的叶子，为自己编作裙子]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "adam.prime.skins",
+      "category": "person",
+      "personId": "adam",
+      "lifeStage": "prime",
+      "variantId": "skins",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/adam/prime_skins_stand.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 3:21 耶和华神为亚当和他妻子用皮子作衣服给他们穿"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Post-fall early era: simple rough untanned animal-skin garment in muted earth tones. Adam clothed in a rough untanned animal-skin garment covering torso to knees, humble weathered expression, empty hands, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 3:21 耶和华神为亚当和他妻子用皮子作衣服给他们穿]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "eve.prime.skins",
+      "category": "person",
+      "personId": "eve",
+      "lifeStage": "prime",
+      "variantId": "skins",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/eve/prime_skins_stand.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.88,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 3:21 用皮子作衣服给他们穿"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Post-fall early era: simple rough untanned animal-skin garment in muted earth tones. Eve clothed modestly in a rough untanned animal-skin garment, natural dark hair, calm humble posture, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 3:21 用皮子作衣服给他们穿]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "cain.prime.skins",
+      "category": "person",
+      "personId": "cain",
+      "lifeStage": "prime",
+      "variantId": "skins",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/cain/prime_skins_stand.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 4:2 该隐是种地的（未载具体农具，空手表现）"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Post-fall early era: simple rough untanned animal-skin garment in muted earth tones. Adult Cain in a rough animal-skin garment, sun-weathered farmer complexion, empty hands, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 4:2 该隐是种地的（未载具体农具，空手表现）]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "abel.prime.skins",
+      "category": "person",
+      "personId": "abel",
+      "lifeStage": "prime",
+      "variantId": "skins",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/abel/prime_skins_stand.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 4:2 亚伯是牧羊的"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Post-fall early era: simple rough untanned animal-skin garment in muted earth tones. Adult Abel in a rough animal-skin garment, gentle calm posture, holding a simple plain wooden shepherd stick, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 4:2 亚伯是牧羊的]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "noah.elder.ark_builder",
+      "category": "person",
+      "personId": "noah",
+      "lifeStage": "elder",
+      "variantId": "ark_builder",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/noah/elder_ark_builder_stand.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 6:9-14 挪亚是个义人……造一只方舟",
+        "创 7:6 挪亚整六百岁"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. Post-fall early era: simple rough untanned animal-skin garment in muted earth tones. Aged patriarch Noah with silver-white beard, dressed in plain coarse rough garment, steady hands empty or resting calmly, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 6:9-14 挪亚是个义人……造一只方舟；创 7:6 挪亚整六百岁]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "isaac.youth.moriah",
+      "category": "person",
+      "personId": "isaac",
+      "lifeStage": "youth",
+      "variantId": "moriah",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/isaac/youth_moriah_stand.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 22:6 亚伯拉罕把燔祭的柴放在他儿子以撒身上"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Youthful Isaac carrying a bundle of split firewood tied over his shoulder with plain rope, wearing a simple undyed wool tunic. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 22:6 亚伯拉罕把燔祭的柴放在他儿子以撒身上]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "isaac.prime.gerar",
+      "category": "person",
+      "personId": "isaac",
+      "lifeStage": "prime",
+      "variantId": "gerar",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/isaac/prime_gerar_stand.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 26:12-25 在基拉耳耕种、重挖井泉"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Adult patriarch Isaac in a Middle Bronze undyed wool tunic and mantle, calm peaceable posture, holding a plain wooden staff. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 26:12-25 在基拉耳耕种、重挖井泉]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "isaac.elder.blessing",
+      "category": "person",
+      "personId": "isaac",
+      "lifeStage": "elder",
+      "variantId": "blessing",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/isaac/elder_blessing_stand.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 27:1 以撒年老，眼睛昏花，不能看见"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Very aged patriarch Isaac with white hair and long silver beard, eyes gently closed/dimmed, wearing a dignified undyed wool patriarchal robe, hands empty in gentle blessing gesture. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 27:1 以撒年老，眼睛昏花，不能看见]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "jacob.youth.tents",
+      "category": "person",
+      "personId": "jacob",
+      "lifeStage": "youth",
+      "variantId": "tents",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/jacob/youth_tents_stand.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 25:27 雅各为人安静，常住在帐棚里"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Quiet young Jacob in a plain undyed Middle Bronze wool tunic, calm composed demeanor, empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 25:27 雅各为人安静，常住在帐棚里]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "jacob.elder.egypt",
+      "category": "person",
+      "personId": "jacob",
+      "lifeStage": "elder",
+      "variantId": "egypt",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/jacob/elder_egypt_stand.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 47:9, 31 雅各年纪老迈",
+        "来 11:21 扶着杖头敬拜"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Very aged patriarch Jacob with long white beard, leaning slightly on the top of a plain wooden staff, wearing a weathered wool patriarchal mantle. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 47:9, 31 雅各年纪老迈；来 11:21 扶着杖头敬拜]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "joseph.youth.multicolor_robe",
+      "category": "person",
+      "personId": "joseph",
+      "lifeStage": "youth",
+      "variantId": "multicolor_robe",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/joseph/youth_multicolor_robe_stand.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 37:2-3 约瑟年纪十七岁……以色列为他作了一件彩衣"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Seventeen-year-old Joseph wearing a long-sleeved woven Canaanite tunic with natural mineral-dyed multicolored stripes (ochre, madder red, indigo, cream), empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 37:2-3 约瑟年纪十七岁……以色列为他作了一件彩衣]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "joseph.prime.egypt_vizier",
+      "category": "person",
+      "personId": "joseph",
+      "lifeStage": "prime",
+      "variantId": "egypt_vizier",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/joseph/prime_egypt_vizier_stand.webp",
+      "eraStage": "stage3_joseph_egypt",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 41:14 剃头刮脸，换上衣服",
+        "创 41:42 摘下手上打印的戒指戴在约瑟手上，给他穿上细麻衣，把金链戴在他的颈项上",
+        "创 41:46 年三十岁"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Middle to New Kingdom ancient Egyptian court attire: crisp undyed white Egyptian linen garment and reed or leather sandals. Thirty-year-old Joseph in Egyptian vizier court attire: clean-shaven face and short Egyptian-cut hair, wearing a stiff high-waisted white fine-linen Egyptian vizier kilt suspended by shoulder straps, an ancient Egyptian multi-strand gold collar (Shebyu) around his neck, and a gold signet ring on his finger. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, iron armor, roman gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 41:14 剃头刮脸，换上衣服；创 41:42 摘下手上打印的戒指戴在约瑟手上，给他穿上细麻衣，把金链戴在他的颈项上；创 41:46 年三十岁]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "moses.infant.basket",
+      "category": "person",
+      "personId": "moses",
+      "lifeStage": "infant",
+      "variantId": "basket",
+      "tier": "T0",
+      "resolution": "384x384",
+      "outputPath": "/sprites/persons/moses/infant_basket.webp",
+      "eraStage": "stage3_joseph_egypt",
+      "defaultSize": 0.42,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "出 2:3 取了一个蒲草箱，抹上石漆和石油，将孩子放在里头"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, gentle top-three-quarter isometric view suited for a 3D map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated infant scene floating cleanly. Newborn infant wrapped modestly in plain undyed linen swaddling bands, tiny infant proportions. Infant Moses resting safely inside a small woven papyrus reed basket coated with dark pitch, wrapped in plain linen swaddling cloth. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, iron armor, roman gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 384x384 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "婴孩襁褓与容器完整，无多余水波/地面底板",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [出 2:3 取了一个蒲草箱，抹上石漆和石油，将孩子放在里头]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "moses.prime.egypt_prince",
+      "category": "person",
+      "personId": "moses",
+      "lifeStage": "prime",
+      "variantId": "egypt_prince",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/moses/prime_egypt_prince_stand.webp",
+      "eraStage": "stage3_joseph_egypt",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "出 2:10 作了法老女儿的儿子",
+        "徒 7:22-23 摩西学了埃及人一切的学问，到他将近四十岁"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Middle to New Kingdom ancient Egyptian court attire: crisp undyed white Egyptian linen garment and reed or leather sandals. Adult Moses in his late thirties in Egyptian court attire: clean-shaven face, dressed in a fine white Egyptian pleated linen kilt and simple linen shawl, dignified bearing. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, iron armor, roman gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [出 2:10 作了法老女儿的儿子；徒 7:22-23 摩西学了埃及人一切的学问，到他将近四十岁]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "moses.elder.midian_shepherd",
+      "category": "person",
+      "personId": "moses",
+      "lifeStage": "elder",
+      "variantId": "midian_shepherd",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/moses/elder_midian_shepherd_stand.webp",
+      "eraStage": "stage3b_exodus_bronze",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "出 3:1 牧养叶忒罗的羊群",
+        "出 4:2 手里的杖",
+        "徒 7:30 过了四十年（近八十岁）"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. Late Bronze Age Israelite attire: durable coarse undyed wool and linen robes, plain leather belt. Aged Moses near eighty years old in Midian wilderness shepherd robe of coarse earth-toned wool and plain headcloth, holding a long plain wooden shepherd staff. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron plate armor, roman centurion gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [出 3:1 牧养叶忒罗的羊群；出 4:2 手里的杖；徒 7:30 过了四十年（近八十岁）]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "samuel.child.shiloh_ephod",
+      "category": "person",
+      "personId": "samuel",
+      "lifeStage": "child",
+      "variantId": "shiloh_ephod",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/samuel/child_shiloh_ephod_stand.webp",
+      "eraStage": "stage3b_exodus_bronze",
+      "defaultSize": 0.66,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "撒上 2:18-19 撒母耳还是孩子，穿着细麻布的以弗得，每年他母亲给他作一件小外袍"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Young child around 7 to 12 years old, authentic child body proportions, noticeably shorter stature, smooth youthful face, both feet clearly visible in mid-air. Late Bronze Age Israelite attire: durable coarse undyed wool and linen robes, plain leather belt. Young boy Samuel around 8 to 10 years old serving at Shiloh, wearing a simple white linen child ephod over a modest handmade little outer robe, empty hands, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron plate armor, roman centurion gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [撒上 2:18-19 撒母耳还是孩子，穿着细麻布的以弗得，每年他母亲给他作一件小外袍]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "samuel.elder.ramah_judge",
+      "category": "person",
+      "personId": "samuel",
+      "lifeStage": "elder",
+      "variantId": "ramah_judge",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/samuel/elder_ramah_judge_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "撒上 12:2 我已年老发白",
+        "撒上 16:1 膏角里盛满了油"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Aged prophet Samuel with silver-white hair and long white beard, wearing a sober Iron Age wool prophet cloak, holding a natural animal horn flask of anointing oil. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [撒上 12:2 我已年老发白；撒上 16:1 膏角里盛满了油]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "david.youth.shepherd",
+      "category": "person",
+      "personId": "david",
+      "lifeStage": "youth",
+      "variantId": "shepherd",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/david/youth_shepherd_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "撒上 16:12 面色光红，双目清秀",
+        "撒上 17:40 手中拿杖，又在溪中挑选了五块光滑石子放在袋里，手中拿着甩石的机弦"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Youthful shepherd David, clean-shaven with ruddy healthy complexion, dressed in a simple undyed Bethlehem wool tunic, small leather shepherd pouch at waist, holding a wooden staff and woven leather sling. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [撒上 16:12 面色光红，双目清秀；撒上 17:40 手中拿杖，又在溪中挑选了五块光滑石子放在袋里，手中拿着甩石的机弦]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "david.prime.ark_ephod",
+      "category": "person",
+      "personId": "david",
+      "lifeStage": "prime",
+      "variantId": "ark_ephod",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/david/prime_ark_ephod_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "撒下 6:14 大卫穿着细麻布的以弗得，在耶和华面前极力跳舞"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). King David in his thirties wearing a simple white linen ephod over a linen tunic as he leads the ark procession, joyful reverent posture, neat dark beard. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [撒下 6:14 大卫穿着细麻布的以弗得，在耶和华面前极力跳舞]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "david.prime.king",
+      "category": "person",
+      "personId": "david",
+      "lifeStage": "prime",
+      "variantId": "king",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/david/prime_king_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "撒下 5:4 大卫登基的时候年三十岁",
+        "撒下 1:10 王的冠冕（nezer）"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). King David in his thirties with neat dark beard, wearing an Iron Age royal wool cloak in muted crimson-purple over a fine linen tunic, wearing a narrow hammered gold royal circlet headband (nezer). Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [撒下 5:4 大卫登基的时候年三十岁；撒下 1:10 王的冠冕（nezer）]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "david.elder.throne",
+      "category": "person",
+      "personId": "david",
+      "lifeStage": "elder",
+      "variantId": "throne",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/david/elder_throne_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "王上 1:1 大卫王年纪老迈，虽用被遮盖，仍不觉暖"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Aged King David with white beard, wrapped warmly in a thick layered Iron Age wool cloak over his royal tunic, slightly stooped dignified posture. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [王上 1:1 大卫王年纪老迈，虽用被遮盖，仍不觉暖]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "jesus.infant.manger",
+      "category": "person",
+      "personId": "jesus",
+      "lifeStage": "infant",
+      "variantId": "manger",
+      "tier": "T0",
+      "resolution": "384x384",
+      "outputPath": "/sprites/persons/jesus/infant_manger.webp",
+      "eraStage": "stage4_galilee_first_century",
+      "defaultSize": 0.42,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "路 2:7, 12 生了头胎的儿子，用布包起来，放在马槽里"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, gentle top-three-quarter isometric view suited for a 3D map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated infant scene floating cleanly. Newborn infant wrapped modestly in plain undyed linen swaddling bands, tiny infant proportions. Newborn infant wrapped modestly in plain undyed linen swaddling bands resting inside a rough carved limestone feeding trough (manger). Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval church robe, renaissance brocade, glowing halo, angel wings",
+      "qaChecklist": [
+        "分辨率 384x384 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "婴孩襁褓与容器完整，无多余水波/地面底板",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [路 2:7, 12 生了头胎的儿子，用布包起来，放在马槽里]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "jesus.child.temple_twelve",
+      "category": "person",
+      "personId": "jesus",
+      "lifeStage": "child",
+      "variantId": "temple_twelve",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/jesus/child_temple_twelve_stand.webp",
+      "eraStage": "stage4b_jerusalem_temple",
+      "defaultSize": 0.66,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "路 2:42, 46 当他十二岁的时候……坐在教师中间，一面听，一面问"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Young child around 7 to 12 years old, authentic child body proportions, noticeably shorter stature, smooth youthful face, both feet clearly visible in mid-air. 1st-century CE Jerusalem temple and religious attire: clean white linen priestly tunic or wide-fringed Jewish mantle (tallit) with woven tzitzit tassels. Twelve-year-old Jewish boy in modest 1st-century undyed wool tunic and simple rectangular mantle, respectful attentive side-three-quarter posture. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval bishop mitre, glowing halo, roman armor, renaissance robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [路 2:42, 46 当他十二岁的时候……坐在教师中间，一面听，一面问]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "paul.youth.pharisee_saul",
+      "category": "person",
+      "personId": "paul",
+      "lifeStage": "youth",
+      "variantId": "pharisee_saul",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/paul/youth_pharisee_saul_stand.webp",
+      "eraStage": "stage4b_jerusalem_temple",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "徒 7:58 少年人扫罗",
+        "腓 3:5 就律法说，我是法利赛人"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. 1st-century CE Jerusalem temple and religious attire: clean white linen priestly tunic or wide-fringed Jewish mantle (tallit) with woven tzitzit tassels. Young Pharisee Saul in 1st-century Jerusalem attire: clean off-white fringed tallit mantle with tzitzit tassels, disciplined earnest posture. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval bishop mitre, glowing halo, roman armor, renaissance robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [徒 7:58 少年人扫罗；腓 3:5 就律法说，我是法利赛人]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "paul.elder.prisoner",
+      "category": "person",
+      "personId": "paul",
+      "lifeStage": "elder",
+      "variantId": "prisoner",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/paul/elder_prisoner_stand.webp",
+      "eraStage": "stage5_greco_roman_acts",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "门 1:9 我这有年纪的保罗，现在又是为基督耶稣被囚的",
+        "徒 28:20 一条锁链捆锁"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. 1st-century CE Eastern Mediterranean Greco-Roman provincial attire: plain traveler linen-wool tunic and himation cloak, or 1st-century Roman military gear when explicitly stated. Aged Apostle Paul with graying beard, wearing a simple weathered traveler cloak, a light iron wrist chain linking one wrist, holding a small parchment scroll. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval armor, renaissance robe, glowing halo, angel wings",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [门 1:9 我这有年纪的保罗，现在又是为基督耶稣被囚的；徒 28:20 一条锁链捆锁]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "john.prime.galilee_fisherman",
+      "category": "person",
+      "personId": "john",
+      "lifeStage": "prime",
+      "variantId": "galilee_fisherman",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/john/prime_galilee_fisherman_stand.webp",
+      "eraStage": "stage4_galilee_first_century",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "太 4:21 约翰同他们的父亲西庇太在船上补网"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. 1st-century CE Galilean Jewish everyday attire: simple knee- or ankle-length undyed coarse wool tunic (chiton) and plain rectangular outer mantle, simple leather sandals or barefoot. Adult John in 1st-century Galilean coarse undyed wool working tunic, barefoot, holding a folded flax-twine fishing net. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval church robe, renaissance brocade, glowing halo, angel wings",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [太 4:21 约翰同他们的父亲西庇太在船上补网]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "shem.prime.ark_survivor",
+      "category": "person",
+      "personId": "shem",
+      "lifeStage": "prime",
+      "variantId": "ark_survivor",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/shem/prime_ark_survivor_stand.webp",
+      "eraStage": "stage1_skins",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 9:23 闪和雅弗拿件衣服搭在肩上",
+        "创 11:10 闪生亚法撒"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Post-fall early era: simple rough untanned animal-skin garment in muted earth tones. Adult Shem in rough post-flood earth-toned garment, dark beard, respectful calm posture, empty hands, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, woven linen, dyed silk, bronze armor, iron sword, crown, sandals",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 9:23 闪和雅弗拿件衣服搭在肩上；创 11:10 闪生亚法撒]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "abraham.prime.haran_call",
+      "category": "person",
+      "personId": "abraham",
+      "lifeStage": "prime",
+      "variantId": "haran_call",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/abraham/prime_haran_call_stand.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 12:4-8 亚伯兰出哈兰的时候年七十五岁……支搭帐棚"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Mature patriarch Abram in Middle Bronze Levantine striped wool cloak and headcloth, dark-graying beard, holding a plain wooden walking staff. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 12:4-8 亚伯兰出哈兰的时候年七十五岁……支搭帐棚]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "judah.prime.canaan",
+      "category": "person",
+      "personId": "judah",
+      "lifeStage": "prime",
+      "variantId": "canaan",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/judah/prime_canaan_stand.webp",
+      "eraStage": "stage2_patriarch_wool",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "创 38:18 你的印、你的带子和你手里的杖",
+        "创 44:18 犹大挨近约瑟"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Middle Bronze Age semi-nomadic Levantine attire: coarse handwoven wool or plain linen tunic and outer wrap in natural undyed cream, ochre, or muted mineral stripes, barefoot or simple leather sandals. Adult Judah in Middle Bronze Canaanite wool tunic and mantle, holding a wooden staff with a small cylinder seal cord at waist. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron weapons, plate armor, roman gear, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [创 38:18 你的印、你的带子和你手里的杖；创 44:18 犹大挨近约瑟]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "joshua.prime.exodus_minister",
+      "category": "person",
+      "personId": "joshua",
+      "lifeStage": "prime",
+      "variantId": "exodus_minister",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/joshua/prime_exodus_minister_stand.webp",
+      "eraStage": "stage3b_exodus_bronze",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "出 17:13 约书亚用刀杀败了亚玛力王和他的百姓",
+        "出 33:11 摩西的帮手约书亚"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Late Bronze Age Israelite attire: durable coarse undyed wool and linen robes, plain leather belt. Adult Joshua in Late Bronze Israelite wool tunic and leather belt, alert steady posture, carrying a simple Late Bronze short curved bronze blade in leather sheath at waist. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron plate armor, roman centurion gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [出 17:13 约书亚用刀杀败了亚玛力王和他的百姓；出 33:11 摩西的帮手约书亚]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "joshua.elder.shechem_covenant",
+      "category": "person",
+      "personId": "joshua",
+      "lifeStage": "elder",
+      "variantId": "shechem_covenant",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/joshua/elder_shechem_covenant_stand.webp",
+      "eraStage": "stage3b_exodus_bronze",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "书 23:1; 24:25-26 约书亚年纪老迈……在示剑与百姓立约"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. Late Bronze Age Israelite attire: durable coarse undyed wool and linen robes, plain leather belt. Aged Joshua with silver-white beard in weathered Late Bronze Israelite elder cloak, holding a wooden staff. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron plate armor, roman centurion gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [书 23:1; 24:25-26 约书亚年纪老迈……在示剑与百姓立约]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "boaz.prime.bethlehem",
+      "category": "person",
+      "personId": "boaz",
+      "lifeStage": "prime",
+      "variantId": "bethlehem",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/boaz/prime_bethlehem_stand.webp",
+      "eraStage": "stage3b_exodus_bronze",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "得 2:4 波阿斯正从伯利恒来，对收割的人说"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Late Bronze Age Israelite attire: durable coarse undyed wool and linen robes, plain leather belt. Mature Israelite landowner Boaz in clean undyed linen-wool tunic and outer mantle, kind dignified bearing, empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron plate armor, roman centurion gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [得 2:4 波阿斯正从伯利恒来，对收割的人说]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "ruth.youth.moab_gleaner",
+      "category": "person",
+      "personId": "ruth",
+      "lifeStage": "youth",
+      "variantId": "moab_gleaner",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/ruth/youth_moab_gleaner_stand.webp",
+      "eraStage": "stage3b_exodus_bronze",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "得 2:2, 7, 17 摩押女子路得……在田间拾取麦穗"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. Late Bronze Age Israelite attire: durable coarse undyed wool and linen robes, plain leather belt. Young woman Ruth in modest plain undyed wool field tunic and simple head-veil, holding a small bundle of gleaned barley stalks. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, iron plate armor, roman centurion gear, medieval robe",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [得 2:2, 7, 17 摩押女子路得……在田间拾取麦穗]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "solomon.youth.gibeon",
+      "category": "person",
+      "personId": "solomon",
+      "lifeStage": "youth",
+      "variantId": "gibeon",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/solomon/youth_gibeon_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "王上 3:7 我是幼童，不知道应当怎样出入"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Youthful King Solomon, clean-shaven humble countenance, wearing fine undyed linen tunic and simple royal mantle. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [王上 3:7 我是幼童，不知道应当怎样出入]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "solomon.prime.temple_builder",
+      "category": "person",
+      "personId": "solomon",
+      "lifeStage": "prime",
+      "variantId": "temple_builder",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/solomon/prime_temple_builder_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "王上 8:22 所罗门当着以色列会众，站在耶和华的坛前，向天举手"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Adult King Solomon in Iron Age royal Tyrian crimson-purple cloak over fine linen tunic, narrow hammered gold royal circlet headband (nezer), dignified prayerful bearing. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [王上 8:22 所罗门当着以色列会众，站在耶和华的坛前，向天举手]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "elisha.prime.jordan_mantle",
+      "category": "person",
+      "personId": "elisha",
+      "lifeStage": "prime",
+      "variantId": "jordan_mantle",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/elisha/prime_jordan_mantle_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "王下 2:13 拾起以利亚身上掉下来的外衣",
+        "王下 4:29 你拿着我的杖前去"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Adult prophet Elisha wearing a rough coarse wool prophet outer mantle over a plain Iron Age tunic, holding a wooden walking staff. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [王下 2:13 拾起以利亚身上掉下来的外衣；王下 4:29 你拿着我的杖前去]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "isaiah.prime.jerusalem",
+      "category": "person",
+      "personId": "isaiah",
+      "lifeStage": "prime",
+      "variantId": "jerusalem",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/isaiah/prime_jerusalem_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "赛 6:8 我在这里，请差遣我",
+        "赛 8:1 你取一个大牌，写上"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Adult prophet Isaiah in sober Iron Age Jerusalem wool cloak and linen tunic, dark beard, holding a large plain wooden or clay writing tablet. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [赛 6:8 我在这里，请差遣我；赛 8:1 你取一个大牌，写上]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "micah.prime.moresheth",
+      "category": "person",
+      "personId": "micah",
+      "lifeStage": "prime",
+      "variantId": "moresheth",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/micah/prime_moresheth_stand.webp",
+      "eraStage": "stage3c_iron_kingdom",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "弥 1:1 摩利沙人弥迦在约坦、亚哈斯、希西家作犹大王的时候得耶和华的默示"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Iron Age Israel and Judah attire: woven wool or linen inner tunic and outer cloak in natural Levantine mineral dyes (undyed cream, ochre, indigo, Tyrian murex deep crimson-purple). Adult prophet Micah in simple Judean countryside undyed wool tunic and mantle, earnest posture, empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, greek toga, roman armor, spiked medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [弥 1:1 摩利沙人弥迦在约坦、亚哈斯、希西家作犹大王的时候得耶和华的默示]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "jeremiah.prime.anathoth",
+      "category": "person",
+      "personId": "jeremiah",
+      "lifeStage": "prime",
+      "variantId": "anathoth",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/jeremiah/prime_anathoth_stand.webp",
+      "eraStage": "stage3d_exile_babylon",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "耶 36:4-6 耶利米召了尼利亚的儿子巴录来，写书卷"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Neo-Babylonian exile period attire: Mesopotamian fringed wrap-around wool robe or sober Judean exile linen-wool garment in muted earth tones. Adult prophet Jeremiah in sober earth-toned Judean wool mantle, solemn compassionate countenance, holding a rolled leather or papyrus scroll. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, persian torc, roman armor, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [耶 36:4-6 耶利米召了尼利亚的儿子巴录来，写书卷]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "ezekiel.prime.chebar",
+      "category": "person",
+      "personId": "ezekiel",
+      "lifeStage": "prime",
+      "variantId": "chebar",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/ezekiel/prime_chebar_stand.webp",
+      "eraStage": "stage3d_exile_babylon",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "结 1:1-3 在迦巴鲁河边被掳的人中，祭司布西的儿子以西结"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Neo-Babylonian exile period attire: Mesopotamian fringed wrap-around wool robe or sober Judean exile linen-wool garment in muted earth tones. Adult priest-prophet Ezekiel in plain Babylonian-exile Judean linen-wool wrap robe, solemn observant posture, empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, persian torc, roman armor, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [结 1:1-3 在迦巴鲁河边被掳的人中，祭司布西的儿子以西结]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "daniel.youth.babylon_court",
+      "category": "person",
+      "personId": "daniel",
+      "lifeStage": "youth",
+      "variantId": "babylon_court",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/daniel/youth_babylon_court_stand.webp",
+      "eraStage": "stage3d_exile_babylon",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "但 1:4, 6 年少没有残疾、俊美、通达各样学问的少年人"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. Neo-Babylonian exile period attire: Mesopotamian fringed wrap-around wool robe or sober Judean exile linen-wool garment in muted earth tones. Youthful Daniel in clean modest Babylonian court linen-wool tunic, clean-shaven composed face, empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, persian torc, roman armor, greek toga, medieval crown",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [但 1:4, 6 年少没有残疾、俊美、通达各样学问的少年人]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "daniel.elder.persian_court",
+      "category": "person",
+      "personId": "daniel",
+      "lifeStage": "elder",
+      "variantId": "persian_court",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/daniel/elder_persian_court_stand.webp",
+      "eraStage": "stage3e_persian_return",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "但 6:28; 10:1 波斯王古列年间年老的但以理"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. Achaemenid Persian period attire: long-sleeved draped Persian court robe or post-exilic Judean wool-linen mantle in natural dyes. Aged Daniel with silver-white hair and beard in dignified Achaemenid Persian-era long-sleeved mantle, prayerful calm bearing. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, roman armor, greek toga, medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [但 6:28; 10:1 波斯王古列年间年老的但以理]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "zerubbabel.prime.return",
+      "category": "person",
+      "personId": "zerubbabel",
+      "lifeStage": "prime",
+      "variantId": "return",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/zerubbabel/prime_return_stand.webp",
+      "eraStage": "stage3e_persian_return",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "拉 3:2; 该 1:12 撒拉铁的儿子所罗巴伯领犹大余民重建圣殿"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Achaemenid Persian period attire: long-sleeved draped Persian court robe or post-exilic Judean wool-linen mantle in natural dyes. Adult governor Zerubbabel in Persian-era Judean wool-linen mantle and practical tunic, steady builder demeanor, empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, roman armor, greek toga, medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [拉 3:2; 该 1:12 撒拉铁的儿子所罗巴伯领犹大余民重建圣殿]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "esther.youth.persian_queen",
+      "category": "person",
+      "personId": "esther",
+      "lifeStage": "youth",
+      "variantId": "persian_queen",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/esther/youth_persian_queen_stand.webp",
+      "eraStage": "stage3e_persian_return",
+      "defaultSize": 0.86,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "斯 2:17; 5:1 以斯帖穿上朝服，进王宫的内院"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adolescent youth around 15 to 22 years old, slender youthful proportions, smooth youthful face, both feet clearly visible in mid-air. Achaemenid Persian period attire: long-sleeved draped Persian court robe or post-exilic Judean wool-linen mantle in natural dyes. Young Queen Esther in modest Achaemenid Persian royal long-sleeved draped gown in muted crimson and cream linen, simple gold headband circlet, poised dignified posture. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, roman armor, greek toga, medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [斯 2:17; 5:1 以斯帖穿上朝服，进王宫的内院]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "nehemiah.prime.jerusalem_wall",
+      "category": "person",
+      "personId": "nehemiah",
+      "lifeStage": "prime",
+      "variantId": "jerusalem_wall",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/nehemiah/prime_jerusalem_wall_stand.webp",
+      "eraStage": "stage3e_persian_return",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "尼 2:17 我们来重建耶路撒冷的城墙",
+        "尼 5:14 作犹大省长"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. Achaemenid Persian period attire: long-sleeved draped Persian court robe or post-exilic Judean wool-linen mantle in natural dyes. Adult governor Nehemiah in Persian-era Judean wool-linen cloak over practical work tunic, resolute watchful posture, empty hands. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, roman armor, greek toga, medieval crown, european plate armor",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [尼 2:17 我们来重建耶路撒冷的城墙；尼 5:14 作犹大省长]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "peter.prime.galilee_fisherman",
+      "category": "person",
+      "personId": "peter",
+      "lifeStage": "prime",
+      "variantId": "galilee_fisherman",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/peter/prime_galilee_fisherman_stand.webp",
+      "eraStage": "stage4_galilee_first_century",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "太 4:18 西门，又称为彼得，和安得烈在海里撒网"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. 1st-century CE Galilean Jewish everyday attire: simple knee- or ankle-length undyed coarse wool tunic (chiton) and plain rectangular outer mantle, simple leather sandals or barefoot. Adult Simon Peter in 1st-century Galilean coarse undyed wool working tunic, weathered fisherman build with short dark beard, holding a folded flax-twine cast net, barefoot. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval church robe, renaissance brocade, glowing halo, angel wings",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [太 4:18 西门，又称为彼得，和安得烈在海里撒网]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "peter.elder.epistle",
+      "category": "person",
+      "personId": "peter",
+      "lifeStage": "elder",
+      "variantId": "epistle",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/peter/elder_epistle_stand.webp",
+      "eraStage": "stage5_greco_roman_acts",
+      "defaultSize": 0.95,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "约 21:18 你年老的时候，要伸出手来",
+        "彼前 5:1 我这作长老的"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Aged elder figure with silver-white hair and weathered elderly countenance (long silver-white beard for male), dignified posture, both feet clearly visible in mid-air. 1st-century CE Eastern Mediterranean Greco-Roman provincial attire: plain traveler linen-wool tunic and himation cloak, or 1st-century Roman military gear when explicitly stated. Aged Apostle Peter with graying hair and beard in plain 1st-century traveler tunic and mantle, holding a small parchment letter scroll. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval armor, renaissance robe, glowing halo, angel wings",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [约 21:18 你年老的时候，要伸出手来；彼前 5:1 我这作长老的]，确认零光环/零跨时代器物"
+      ]
+    },
+    {
+      "assetKey": "luke.prime.physician",
+      "category": "person",
+      "personId": "luke",
+      "lifeStage": "prime",
+      "variantId": "physician",
+      "tier": "T0",
+      "resolution": "768x768",
+      "outputPath": "/sprites/persons/luke/prime_physician_stand.webp",
+      "eraStage": "stage5_greco_roman_acts",
+      "defaultSize": 0.96,
+      "backgroundHex": "#88A690",
+      "scripturalBasis": [
+        "西 4:14 所亲爱的医生路加",
+        "路 1:3 按着次序写给你"
+      ],
+      "status": "planned",
+      "prompt": "Museum-grade painterly historical storybook realism standee asset, realistic human proportions, gentle front-three-quarter view slightly angled for a 3D isometric map camera, even shadowless soft diffused natural lighting, crisp clean silhouette edge, single isolated standing figure floating cleanly without touching any floor. Adult figure in mature prime years, realistic 7-to-7.5-head human proportions, steady natural posture, both feet clearly visible in mid-air. 1st-century CE Eastern Mediterranean Greco-Roman provincial attire: plain traveler linen-wool tunic and himation cloak, or 1st-century Roman military gear when explicitly stated. Adult Luke in clean 1st-century Eastern Mediterranean linen tunic and himation traveler cloak, holding a rolled parchment scroll. Isolated on a clean uniform solid muted sage-green (#88A690) studio backdrop.",
+      "negativePrompt": "cast shadow, drop shadow, contact shadow, ground ambient occlusion, floor line, horizon, gradient background, pedestal, sand patch, terrain, water ripples, white fringe edge, outline, halo, glowing aura, horns, angel wings, apple, chibi, cartoon, anime, modern clothing, text, labels, watermark, medieval armor, renaissance robe, glowing halo, angel wings",
+      "qaChecklist": [
+        "分辨率 768x768 RGBA 透明抠底（背景 #88A690 完全剥离）",
+        "双脚完整可见且脚底贴近贴图底边（留白 <= 3%），与同幕成人身高比例协调",
+        "白衣/白发边缘无背景泛白锯齿，零自带投影与地面接触灰斑",
+        "人工复核经文依据 [西 4:14 所亲爱的医生路加；路 1:3 按着次序写给你]，确认零光环/零跨时代器物"
+      ]
+    }
+  ]
+}

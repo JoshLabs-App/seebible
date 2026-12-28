@@ -1,0 +1,213 @@
+{
+  "book": "gen",
+  "chapter": 44,
+  "status": "reviewed",
+  "description": "约瑟吩咐家宰把粮食装满他们的口袋，各人的银子放在口袋里，又把自己的银杯放在最小那人的口袋里；天一亮，他们带着驴被打发走了。出城不远，约瑟叫家宰追上，搜查口袋，从年长的搜起，那杯竟在便雅悯的口袋里，他们就撕裂衣服回城。犹大和弟兄们来到约瑟的住处，俯伏在地；犹大挨近约瑟，述说父亲爱这孩子，求留下自己替便雅悯作奴仆。",
+  "place": {
+    "id": "gen_memphis_on",
+    "zh": "埃及 · 约瑟的屋里",
+    "ref": "创 44:1"
+  },
+  "time": {
+    "zh": "天一亮他们被打发走",
+    "ref": "创 44:3",
+    "sun": "dawn"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-5",
+      "id": "joseph_a",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.7,
+        -0.4
+      ],
+      "action": "吩咐家宰装粮、放银子，又把银杯放在最小那人口袋里",
+      "ref": "创 44:1",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-13",
+      "id": "steward",
+      "asset": "person.royal_official.adult",
+      "at": [
+        0.3,
+        0.4
+      ],
+      "action": "奉约瑟吩咐放银杯；追上他们，从年长的搜起",
+      "ref": "创 44:4",
+      "label": "家宰",
+      "walk": [
+        {
+          "from": 6,
+          "at": [
+            -1.0,
+            0.6
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-12",
+      "id": "sacks",
+      "asset": "prop.prop_grain_sack_hd",
+      "at": [
+        -0.3,
+        -0.9
+      ],
+      "action": "装满粮食的口袋，各人的银子在袋口",
+      "ref": "创 44:1",
+      "scale": 0.8,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "2-13",
+      "id": "silver_cup",
+      "asset": "prop.silver_cup",
+      "at": [
+        0.5,
+        -0.8
+      ],
+      "action": "约瑟的银杯，放在最小那人的口袋里，后来在便雅悯口袋里搜出",
+      "ref": "创 44:2",
+      "scale": 0.7,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "3-13",
+      "id": "brothers_a",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -2.4,
+        0.8
+      ],
+      "action": "哥哥们带着驴被打发走；被追上搜查，撕裂衣服",
+      "ref": "创 44:3",
+      "label": "众兄",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "3-34",
+      "id": "benjamin",
+      "asset": "person.benjamin.young",
+      "at": [
+        -1.3,
+        0.9
+      ],
+      "action": "最小的兄弟，杯在他的口袋里搜出来",
+      "ref": "创 44:12",
+      "label": "便雅悯",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "3-13",
+      "id": "donkeys",
+      "asset": "fauna.donkey",
+      "at": [
+        -3.0,
+        0.2
+      ],
+      "action": "他们的驴，打发走时带着，被搜出杯后各人把驮子抬在驴上",
+      "ref": "创 44:3",
+      "count": 2,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-34",
+      "id": "joseph_b",
+      "asset": "person.joseph.prime",
+      "at": [
+        1.8,
+        -0.4
+      ],
+      "action": "还在住处；说：你们做的是什么事呢",
+      "ref": "创 44:15",
+      "label": "约瑟",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-34",
+      "id": "judah",
+      "asset": "person.judah.prime",
+      "at": [
+        -0.3,
+        0.6
+      ],
+      "action": "俯伏在约瑟面前，挨近他恳求，愿替便雅悯作奴仆",
+      "ref": "创 44:14",
+      "label": "犹大",
+      "walk": [
+        {
+          "from": 18,
+          "at": [
+            0.7,
+            0.2
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "14-34",
+      "id": "brothers_b",
+      "asset": "person.group_israel_tribes_elders",
+      "at": [
+        -2.2,
+        0.9
+      ],
+      "action": "弟兄们回到约瑟的住处，俯伏在他面前",
+      "ref": "创 44:14",
+      "label": "众兄",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "吩咐家宰放银杯",
+      "focus": [
+        "joseph_a",
+        "steward",
+        "sacks",
+        "brothers_a"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-13",
+      "title": "家宰追上，杯在便雅悯袋里",
+      "focus": [
+        "steward",
+        "benjamin",
+        "silver_cup",
+        "brothers_a",
+        "donkeys"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "14-34",
+      "title": "犹大的恳求",
+      "focus": [
+        "judah",
+        "joseph_b",
+        "benjamin",
+        "brothers_b"
+      ]
+    }
+  ]
+}

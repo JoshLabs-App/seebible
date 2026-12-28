@@ -1,0 +1,134 @@
+{
+ "book": "jer",
+ "chapter": 40,
+ "status": "reviewed",
+ "description": "护卫长尼布撒拉旦在拉玛将带锁链的耶利米释放并赠给粮食礼物；耶利米往米斯巴去见巴比伦王所立的省长基大利。散在田野的犹大军长约哈难等人汇聚米斯巴，约哈难私告基大利亚扪王派以实玛利谋刺他，基大利却不信。",
+ "place": {
+  "id": "ex_mizpah",
+  "zh": "米斯巴",
+  "ref": "耶 40:6"
+ },
+ "time": {
+  "zh": "耶路撒冷沦陷后",
+  "ref": "耶 40:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "mizpah_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.3
+   ],
+   "action": "犹大省长基大利所驻的米斯巴城",
+   "ref": "耶 40:6",
+   "verses": "1-16",
+   "registered": true
+  },
+  {
+   "id": "nebuzaradan",
+   "asset": "person.nebuzaradan.commander",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "在拉玛释放耶利米并赠给粮食礼物的护卫长",
+   "ref": "耶 40:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "护卫长"
+  },
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "获释后选择留居本地往米斯巴与基大利同住",
+   "ref": "耶 40:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "耶利米",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.2,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gedaliah",
+   "asset": "person.gedaliah.prime",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.1
+   ],
+   "action": "省长基大利招抚犹大余民却不信刺杀密告",
+   "ref": "耶 40:5",
+   "verses": "5-16",
+   "registered": true,
+   "label": "基大利"
+  },
+  {
+   "id": "johanan",
+   "asset": "person.johanan.commander",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.5
+   ],
+   "action": "军长约哈难归顺米斯巴并私告以实玛利阴谋",
+   "ref": "耶 40:8",
+   "verses": "7-16",
+   "registered": true,
+   "label": "约哈难"
+  },
+  {
+   "id": "ishmael",
+   "asset": "person.ishmael_nethaniah.prime",
+   "anchor": "center",
+   "at": [
+    2.2,
+    0.6
+   ],
+   "action": "尼探雅的儿子以实玛利暗受亚扪王所派谋害基大利",
+   "ref": "耶 40:8",
+   "verses": "8-14",
+   "registered": true,
+   "label": "以实玛利"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "拉玛获释耶利米往米斯巴见省长",
+   "focus": [
+    "mizpah_gate",
+    "nebuzaradan",
+    "jeremiah",
+    "gedaliah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-16",
+   "title": "余民聚米斯巴基大利不信密告",
+   "focus": [
+    "mizpah_gate",
+    "gedaliah",
+    "johanan",
+    "ishmael"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "book": "hab",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "先知哈巴谷向神呼求为何坐视强暴奸恶；神启示必兴起迦勒底人施行刑罚，哈巴谷再问圣洁之神何以静观恶人吞灭比自己公义的。（非叙事祷告默示，不将迦勒底战马豹鹰比喻画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "哈 1:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "哈 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "habakkuk",
+   "asset": "person.habakkuk.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知哈巴谷向耶和华呼求默示",
+   "ref": "哈 1:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "哈巴谷"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见默示的书卷",
+   "ref": "哈 1:1",
+   "verses": "1-17",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "初问奸恶神示兴起迦勒底人",
+   "focus": [
+    "habakkuk",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-17",
+   "title": "再问何以静观恶人吞灭义人",
+   "focus": [
+    "habakkuk"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "book": "luke",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "安息日耶稣到法利赛人首领家里吃饭，治好面前患水臌的人叫他走了，并以牛驴掉井反问律法师和法利赛人。见宾客拣择首位便设婚筵坐末位之喻，劝主人请贫残瞎瘸赴席，又答同席者设大筵席遭推辞而召街巷贫残者之喻。随后极多人同行时，主转身论作门徒当爱主胜过至亲、背十字架并先算计代价。",
+ "place": {
+  "id": "gp_bethany_jordan",
+  "zh": "往耶路撒冷途中 · 法利赛人首领之家与路上",
+  "ref": "路 14:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 14:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "back-left",
+   "at": [
+    -1.4,
+    -1.9
+   ],
+   "action": "安息日耶稣去吃饭的法利赛人首领之家",
+   "ref": "路 14:1",
+   "verses": "1-24",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.6
+   ],
+   "action": "法利赛人首领家里坐席吃饭的筵席桌",
+   "ref": "路 14:1",
+   "verses": "1-24",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.45
+   ],
+   "action": "治好患水臌者、席间设末位与大筵席喻，后在路上教训同行众人",
+   "ref": "路 14:1",
+   "verses": "1-35",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 25,
+     "at": [
+      1.2,
+      -0.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dropsy_man",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.95,
+    0.25
+   ],
+   "action": "患水臌站在耶稣面前，得医治后走去",
+   "ref": "路 14:2",
+   "verses": "2-4",
+   "registered": true,
+   "label": "患水臌者",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -3.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharisee_leader",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.7
+   ],
+   "action": "法利赛人的首领请耶稣到家里吃饭，听摆设筵席请贫残者之训",
+   "ref": "路 14:1",
+   "verses": "1-24",
+   "registered": true,
+   "label": "首领"
+  },
+  {
+   "id": "pharisees_scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    0.3,
+    0.05
+   ],
+   "count": 1,
+   "action": "席间窥探的律法师、法利赛人与拣择首位的宾客",
+   "ref": "路 14:3",
+   "verses": "1-24",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    2.4,
+    0.15
+   ],
+   "count": 1,
+   "action": "极多人和耶稣同行，听论背十架与作门徒代价",
+   "ref": "路 14:25",
+   "verses": "25-35",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "安息日医患水臌的人",
+   "focus": [
+    "house",
+    "dining_table",
+    "jesus",
+    "dropsy_man",
+    "pharisee_leader",
+    "pharisees_scribes"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-24",
+   "title": "论坐末位与大筵席比喻",
+   "focus": [
+    "house",
+    "dining_table",
+    "jesus",
+    "pharisee_leader",
+    "pharisees_scribes"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "25-35",
+   "title": "与极多人同行论门徒代价",
+   "focus": [
+    "jesus",
+    "crowd"
+   ]
+  }
+ ]
+}

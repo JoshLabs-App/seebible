@@ -1,0 +1,80 @@
+{
+  "book": "rev",
+  "chapter": 22,
+  "status": "reviewed",
+  "description": "天使指看从神与羔羊宝座流出的生命水河及两岸月结十二果、叶医万民的生命树；城中再无咒诅黑夜，仆人见主面额有主名作王永永远远。约翰欲拜指示天使受劝单敬拜神；主重申赏罚在我必快来，邀请口渴者白白喝生命水，警戒勿加删本书预言，约翰呼应主耶稣啊我愿你来。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 22:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰奉命将所看见听见的写在书上所用的书卷与苇笔",
+      "ref": "启 22:18",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛领受并忠实记录所见的异象（异象意象不画成实物）",
+      "ref": "启 22:8",
+      "verses": "1-21",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "生命水河与生命树再无咒诅",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-21",
+      "title": "约翰受命勿封预言切盼主快来",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

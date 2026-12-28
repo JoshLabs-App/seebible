@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "第十一年十一月初一日，因推罗见耶路撒冷破败而窃喜，神预言必使多国民如海浪涌上并由尼布甲尼撒拆毁其墙垣城楼、刮净尘土成为净光晒网磐石，令海岛震动。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 26:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 26:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 26:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 26:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "十一年十一月言推罗成净光石",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

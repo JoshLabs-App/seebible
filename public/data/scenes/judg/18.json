@@ -1,0 +1,362 @@
+{
+ "book": "judg",
+ "chapter": 18,
+ "status": "reviewed",
+ "description": "尚未得地业的但支派从琐拉和以实陶打发五个勇士往窥拉亿，途中宿米迦家请少年利未人求问神，见拉亿民安居无虑便回呼族人。六百带兵器但人经基列耶琳安营北上至米迦住宅，夺走雕刻的像、铸像、以弗得与家神像并拉拢利未人约拿单同行；米迦带近邻追赶遭胁迫折返。但人杀焚拉亿重修改名为但，立像并以约拿单子孙作祭司，同时神的殿在示罗。",
+ "place": {
+  "id": "ke_dan",
+  "zh": "以法莲山地、基列耶琳至但（拉亿）",
+  "ref": "士 18:29"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 18:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "scouts_1",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "从琐拉以实陶派出的五个窥探地勇士，宿米迦家往窥拉亿后回告弟兄（以一人代表）",
+   "ref": "士 18:2",
+   "verses": "2-10",
+   "registered": true,
+   "label": "五探子",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      1.8,
+      -0.4
+     ]
+    },
+    {
+     "from": 8,
+     "at": [
+      -2.6,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonathan_1",
+   "asset": "person.jonathan_levite.prime",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.3
+   ],
+   "action": "在米迦家应五探子所请为其求问神",
+   "ref": "士 18:5",
+   "verses": "3-6",
+   "registered": true,
+   "label": "约拿单"
+  },
+  {
+   "id": "micah_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1.8
+   ],
+   "action": "以法莲山地米迦的住宅",
+   "ref": "士 18:2",
+   "verses": "2-18",
+   "registered": true
+  },
+  {
+   "id": "laish_people",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.5
+   ],
+   "action": "离西顿远、安居无虑且与人无往来的拉亿居民（以一人代表）",
+   "ref": "士 18:7",
+   "verses": "7-10",
+   "registered": true,
+   "label": "拉亿居民"
+  },
+  {
+   "id": "laish_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -1.9
+   ],
+   "action": "平原上安居无防的拉亿城",
+   "ref": "士 18:9",
+   "verses": "7-10",
+   "registered": true
+  },
+  {
+   "id": "danites_march",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -3,
+    0.3
+   ],
+   "action": "六百带兵器但人从琐拉以实陶前往，经基列耶琳至米迦家夺像带走妻子儿女牲畜北上（以一人代表）",
+   "ref": "士 18:11",
+   "verses": "11-26",
+   "registered": true,
+   "label": "但族勇士",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -1.2,
+      0.1
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      1.4,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scouts_2",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.2
+   ],
+   "action": "进米迦住宅拿走雕刻的像、以弗得、家神像并铸成的像（以一人代表）",
+   "ref": "士 18:17",
+   "verses": "14-18",
+   "registered": true,
+   "label": "五探子",
+   "enterFrom": "scouts_1"
+  },
+  {
+   "id": "jonathan_2",
+   "asset": "person.jonathan_levite.prime",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.1
+   ],
+   "action": "心里喜悦，拿着以弗得、家神像并雕刻的像随但人北去",
+   "ref": "士 18:20",
+   "verses": "15-26",
+   "registered": true,
+   "label": "约拿单",
+   "enterFrom": "jonathan_1",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      2.2,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "micah",
+   "asset": "person.micah_ephraim.prime",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.6
+   ],
+   "action": "聚集近邻追赶但人讨要神像与祭司，见势力比己强盛而返",
+   "ref": "士 18:24",
+   "verses": "22-26",
+   "registered": true,
+   "label": "米迦",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      -0.3,
+      0.6
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      -2.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neighbors",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    0.8
+   ],
+   "action": "随米迦聚集追赶但人的近邻（以一人代表）",
+   "ref": "士 18:22",
+   "verses": "22-26",
+   "registered": true,
+   "label": "米迦近邻",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      -1.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camp_jearim",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -1.6
+   ],
+   "action": "基列耶琳后边安营的玛哈尼但营地",
+   "ref": "士 18:12",
+   "verses": "12",
+   "registered": true
+  },
+  {
+   "id": "ephod",
+   "asset": "prop.ephod_breastplate",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.9
+   ],
+   "action": "从米迦家拿走的以弗得",
+   "ref": "士 18:17",
+   "verses": "14-20",
+   "registered": true
+  },
+  {
+   "id": "dan_cattle",
+   "asset": "fauna.goat",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.7
+   ],
+   "count": 3,
+   "spread": 0.7,
+   "action": "走在前头的但人牲畜",
+   "ref": "士 18:21",
+   "verses": "21",
+   "registered": true
+  },
+  {
+   "id": "danites_conquer",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0
+   ],
+   "action": "杀焚拉亿后重修城居住并改名为但（以一人代表）",
+   "ref": "士 18:27",
+   "verses": "27-30",
+   "registered": true,
+   "label": "但支派",
+   "enterFrom": "danites_march"
+  },
+  {
+   "id": "jonathan_dan",
+   "asset": "person.jonathan_levite.prime",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.2
+   ],
+   "action": "摩西孙革舜子约拿单及其子孙在但作支派祭司",
+   "ref": "士 18:30",
+   "verses": "27-30",
+   "registered": true,
+   "label": "约拿单",
+   "enterFrom": "jonathan_2"
+  },
+  {
+   "id": "dan_ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.8
+   ],
+   "action": "被放火烧毁又重修起名为但的拉亿城",
+   "ref": "士 18:27",
+   "verses": "27-29",
+   "registered": true
+  },
+  {
+   "id": "shiloh_house",
+   "asset": "building.shiloh_tabernacle_court",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.8
+   ],
+   "action": "同时期在示罗的神的殿（会幕院）",
+   "ref": "士 18:31",
+   "verses": "31",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "但支派五探子宿米迦家往窥拉亿",
+   "focus": [
+    "scouts_1",
+    "jonathan_1",
+    "micah_house",
+    "laish_people",
+    "laish_city"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-26",
+   "title": "六百但人夺像带走祭司 · 米迦追讨",
+   "focus": [
+    "danites_march",
+    "scouts_2",
+    "jonathan_2",
+    "micah",
+    "neighbors",
+    "camp_jearim",
+    "micah_house",
+    "ephod",
+    "dan_cattle"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "27-31",
+   "title": "攻占拉亿改名但 · 立像并行示罗殿",
+   "focus": [
+    "danites_conquer",
+    "jonathan_dan",
+    "dan_ruins",
+    "shiloh_house"
+   ]
+  }
+ ]
+}

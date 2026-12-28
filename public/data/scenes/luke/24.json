@@ -1,0 +1,383 @@
+{
+ "book": "luke",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "七日的头一日黎明，抹大拉的马利亚、约亚拿并雅各的母亲马利亚等带着香料来到坟墓，见石头滚开而不见主身体，回去告诉十一个使徒却不被信；彼得跑来低头看，见细麻布独在一处心里希奇。正当那日，革流巴与同行门徒往以马忤斯去，复活的耶稣就近同行讲解圣经，日头平西同住坐席祝谢擘饼时二人认出他，主忽不见。二人立回耶路撒冷向十一个使徒述说，主站在当中给看手脚、吃一片烧鱼并开他们心窍；随后领他们到伯大尼对面举手祝福时被带到天上，门徒大欢喜回耶路撒冷常在殿里称颂神。",
+ "place": {
+  "id": "gp_emmaus",
+  "zh": "耶路撒冷空坟墓、以马忤斯与伯大尼对面",
+  "ref": "路 24:13"
+ },
+ "time": {
+  "zh": "七日的头一日黎明至日头平西",
+  "ref": "路 24:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "left",
+   "at": [
+    -3.2,
+    -1.7
+   ],
+   "action": "七日头一日黎明石头已滚开的空坟墓",
+   "ref": "路 24:2",
+   "verses": "1-12",
+   "registered": true
+  },
+  {
+   "id": "linen",
+   "asset": "prop.linen_wrapping",
+   "anchor": "left",
+   "at": [
+    -3.2,
+    -0.5
+   ],
+   "action": "彼得低头往坟墓里看所见独在一处的细麻布",
+   "ref": "路 24:12",
+   "verses": "12",
+   "registered": true
+  },
+  {
+   "id": "mary_magdalene",
+   "asset": "person.mary_magdalene",
+   "anchor": "left",
+   "at": [
+    -4.1,
+    0.0
+   ],
+   "action": "黎明携香料到坟墓不见身体，回去报给十一个使徒",
+   "ref": "路 24:10",
+   "verses": "1-11",
+   "registered": true,
+   "label": "抹大拉",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      -2.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary_james",
+   "asset": "person.mary_james.adult",
+   "anchor": "left",
+   "at": [
+    -3.3,
+    0.3
+   ],
+   "action": "雅各的母亲马利亚同带香料至坟墓，并向使徒报信",
+   "ref": "路 24:10",
+   "verses": "1-11",
+   "registered": true,
+   "label": "雅各母",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      -1.5,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joanna",
+   "asset": "person.joanna.prime",
+   "anchor": "front-left",
+   "at": [
+    -2.5,
+    0.1
+   ],
+   "action": "约亚拿同至坟墓并把所见告诉使徒",
+   "ref": "路 24:10",
+   "verses": "1-11",
+   "registered": true,
+   "label": "约亚拿",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      -0.8,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter_tomb",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "起来跑到坟墓前，低头往里看见细麻布独在一处",
+   "ref": "路 24:12",
+   "verses": "12",
+   "registered": true,
+   "label": "彼得",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -2.8,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emmaus_inn",
+   "asset": "building.emmaus_inn",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.8
+   ],
+   "action": "日头平西时二门徒强留耶稣同住坐席的以马忤斯村舍",
+   "ref": "路 24:29",
+   "verses": "28-32",
+   "registered": true
+  },
+  {
+   "id": "bread_emmaus",
+   "asset": "prop.bread_wine",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.2
+   ],
+   "action": "耶稣坐席祝谢擘开递给二人的饼",
+   "ref": "路 24:30",
+   "verses": "30-32",
+   "registered": true
+  },
+  {
+   "id": "cleopas",
+   "asset": "person.cleopas.prime",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.2
+   ],
+   "action": "与同伴往以马忤斯去，擘饼认出主后立时回耶路撒冷述说",
+   "ref": "路 24:18",
+   "verses": "13-35",
+   "registered": true,
+   "label": "革流巴",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      -0.4,
+      -0.5
+     ]
+    },
+    {
+     "from": 33,
+     "at": [
+      2.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emmaus_companion",
+   "asset": "person.emmaus_companion.prime",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    0.4
+   ],
+   "action": "与革流巴同行往以马忤斯，听主解经并于擘饼时认出主",
+   "ref": "路 24:13",
+   "verses": "13-35",
+   "registered": true,
+   "label": "同行门徒",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      0.8,
+      -0.5
+     ]
+    },
+    {
+     "from": 33,
+     "at": [
+      2.9,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus_emmaus",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "就近同行从摩西和众先知讲解圣经，坐席擘饼显明后忽不见",
+   "ref": "路 24:15",
+   "verses": "15-31",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      0.2,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "upper_room",
+   "asset": "building.upper_room_jerusalem",
+   "anchor": "right",
+   "at": [
+    3.6,
+    -1.8
+   ],
+   "action": "十一个使徒和同人聚集的耶路撒冷聚处",
+   "ref": "路 24:33",
+   "verses": "33-49",
+   "registered": true
+  },
+  {
+   "id": "eleven_apostles_9",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "right",
+   "at": [
+    4.3,
+    0.1
+   ],
+   "count": 1,
+   "action": "听妇女回报空坟墓，以为胡言",
+   "ref": "路 24:9",
+   "verses": "9-11",
+   "registered": true,
+   "label": "十一使徒"
+  },
+  {
+   "id": "eleven_apostles_33",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "right",
+   "at": [
+    4.3,
+    0.1
+   ],
+   "count": 1,
+   "action": "在耶路撒冷聚会见复活主并随往伯大尼对面",
+   "ref": "路 24:33",
+   "verses": "33-53",
+   "registered": true,
+   "label": "十一使徒",
+   "walk": [
+    {
+     "from": 50,
+     "at": [
+      5.5,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus_jerusalem",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "right",
+   "at": [
+    2.8,
+    -0.2
+   ],
+   "action": "站门徒当中愿平安、示手脚吃烧鱼开窍，领至伯大尼对面祝福升天",
+   "ref": "路 24:36",
+   "verses": "36-51",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_emmaus",
+   "walk": [
+    {
+     "from": 50,
+     "at": [
+      4.9,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "temple_end",
+   "asset": "building.temple_herod_hd",
+   "anchor": "far",
+   "at": [
+    5.6,
+    -2.0
+   ],
+   "action": "门徒大大欢喜回耶路撒冷，常在圣殿里称颂神",
+   "ref": "路 24:53",
+   "verses": "52-53",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "黎明空坟墓与彼得奔察",
+   "focus": [
+    "tomb",
+    "linen",
+    "mary_magdalene",
+    "mary_james",
+    "joanna",
+    "peter_tomb"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-32",
+   "title": "以马忤斯同行解经擘饼",
+   "focus": [
+    "emmaus_inn",
+    "bread_emmaus",
+    "cleopas",
+    "emmaus_companion",
+    "jesus_emmaus"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "33-49",
+   "title": "耶路撒冷主显现吃烧鱼开窍",
+   "focus": [
+    "upper_room",
+    "cleopas",
+    "emmaus_companion",
+    "jesus_jerusalem",
+    "eleven_apostles_33"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "50-53",
+   "title": "伯大尼对面举手祝福升天",
+   "focus": [
+    "jesus_jerusalem",
+    "eleven_apostles_33",
+    "temple_end"
+   ]
+  }
+ ]
+}

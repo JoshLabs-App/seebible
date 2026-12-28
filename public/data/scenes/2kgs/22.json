@@ -1,0 +1,289 @@
+{
+  "book": "2kgs",
+  "chapter": 22,
+  "status": "reviewed",
+  "description": "约西亚八岁登基，在耶路撒冷作王三十一年，行耶和华眼中看为正的事。王十八年差遣书记沙番上耶和华殿去，吩咐大祭司希勒家把守门的从民中收聚的银子数算，交给殿里办事的人，转交木匠、工人、瓦匠，买木料和凿成的石头修理殿宇；希勒家对沙番说在殿里得了律法书，沙番就看了，又到王那里回复，并在王面前读那书。王听见律法书上的话，便撕裂衣服，吩咐希勒家、亚希甘、亚革波、沙番和亚撒雅去为他、为民、为犹大众人求问耶和华；他们去见女先知户勒大，户勒大传达耶和华的话，说必降祸与这地，却因王心里敬服、在耶和华面前自卑，王必平平安安归到坟墓。他们就回复王去了。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "王下 22:3"
+  },
+  "time": {
+    "zh": "约西亚十八年",
+    "ref": "王下 22:3",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple_jer",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -1.7
+      ],
+      "action": "耶和华的殿，需要修理破坏之处",
+      "ref": "王下 22:5",
+      "verses": "3-8",
+      "registered": true
+    },
+    {
+      "id": "josiah",
+      "asset": "person.josiah.prime",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.3
+      ],
+      "action": "八岁登基，作王三十一年，差遣沙番上殿，听沙番读律法书",
+      "ref": "王下 22:3",
+      "verses": "1-10",
+      "registered": true,
+      "label": "约西亚"
+    },
+    {
+      "id": "shaphan_king",
+      "asset": "person.shaphan.prime",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "受王差遣上耶和华殿的书记",
+      "ref": "王下 22:3",
+      "verses": "3",
+      "registered": true,
+      "label": "沙番"
+    },
+    {
+      "id": "shaphan_temple",
+      "asset": "person.shaphan.prime",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "上殿向希勒家传达王命，看希勒家递给他的书",
+      "ref": "王下 22:4",
+      "verses": "4-8",
+      "registered": true,
+      "label": "沙番",
+      "enterFrom": "shaphan_king"
+    },
+    {
+      "id": "hilkiah",
+      "asset": "person.hilkiah.priest",
+      "anchor": "center",
+      "at": [
+        -2.5,
+        0.3
+      ],
+      "action": "大祭司，在殿里得了律法书",
+      "ref": "王下 22:4",
+      "verses": "4-8",
+      "registered": true,
+      "label": "希勒家"
+    },
+    {
+      "id": "shaphan_report",
+      "asset": "person.shaphan.prime",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "action": "到王那里回复，并在王面前读那书",
+      "ref": "王下 22:9",
+      "verses": "9-10",
+      "registered": true,
+      "label": "沙番",
+      "enterFrom": "shaphan_temple"
+    },
+    {
+      "id": "silver",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.9
+      ],
+      "action": "守门的从民中收聚、奉到耶和华殿的银子",
+      "ref": "王下 22:4",
+      "verses": "4-9",
+      "registered": true
+    },
+    {
+      "id": "workers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.7
+      ],
+      "action": "殿里作工的木匠、工人、瓦匠（小群示意）",
+      "ref": "王下 22:5",
+      "verses": "5-7",
+      "registered": true,
+      "label": "工匠",
+      "count": 5,
+      "spread": 0.8
+    },
+    {
+      "id": "stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -1.2
+      ],
+      "action": "买来修理殿宇的凿成的石头",
+      "ref": "王下 22:6",
+      "verses": "6",
+      "registered": true
+    },
+    {
+      "id": "law_book",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.95
+      ],
+      "action": "希勒家在殿里得的律法书",
+      "ref": "王下 22:8",
+      "verses": "8-10",
+      "registered": true
+    },
+    {
+      "id": "josiah_b",
+      "asset": "person.josiah.prime",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.3
+      ],
+      "action": "听见律法书上的话，撕裂衣服，差人求问耶和华",
+      "ref": "王下 22:11",
+      "verses": "11-13",
+      "registered": true,
+      "label": "约西亚"
+    },
+    {
+      "id": "hilkiah_b",
+      "asset": "person.hilkiah.priest",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "奉王命去见女先知户勒大的祭司",
+      "ref": "王下 22:14",
+      "verses": "14-20",
+      "registered": true,
+      "label": "希勒家"
+    },
+    {
+      "id": "ahikam",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        -0.0,
+        0.8
+      ],
+      "action": "沙番的儿子，奉王命去见户勒大",
+      "ref": "王下 22:14",
+      "verses": "14-20",
+      "registered": true,
+      "label": "亚希甘"
+    },
+    {
+      "id": "achbor",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.5
+      ],
+      "action": "米该亚的儿子，奉王命去见户勒大",
+      "ref": "王下 22:14",
+      "verses": "14-20",
+      "registered": true,
+      "label": "亚革波"
+    },
+    {
+      "id": "shaphan_c",
+      "asset": "person.shaphan.prime",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.2
+      ],
+      "action": "书记，奉王命去见户勒大",
+      "ref": "王下 22:14",
+      "verses": "14-20",
+      "registered": true,
+      "label": "沙番"
+    },
+    {
+      "id": "asaiah",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.8
+      ],
+      "action": "王的臣仆，奉王命去见户勒大",
+      "ref": "王下 22:14",
+      "verses": "14-20",
+      "registered": true,
+      "label": "亚撒雅"
+    },
+    {
+      "id": "huldah",
+      "asset": "person.huldah.prophet",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.3
+      ],
+      "action": "住在耶路撒冷第二区的女先知，回复他们",
+      "ref": "王下 22:14",
+      "verses": "14-20",
+      "registered": true,
+      "label": "户勒大"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "耶和华殿修理中得律法书",
+      "focus": [
+        "temple_jer",
+        "josiah",
+        "shaphan_king",
+        "shaphan_temple",
+        "hilkiah",
+        "shaphan_report",
+        "silver",
+        "workers",
+        "stones",
+        "law_book"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-20",
+      "title": "约西亚差人问户勒大",
+      "focus": [
+        "josiah_b",
+        "hilkiah_b",
+        "ahikam",
+        "achbor",
+        "shaphan_c",
+        "asaiah",
+        "huldah"
+      ]
+    }
+  ]
+}

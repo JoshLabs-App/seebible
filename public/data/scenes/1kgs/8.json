@@ -1,0 +1,429 @@
+{
+  "book": "1kgs",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "所罗门招聚以色列长老和各支派首领，把约柜从大卫城运上来；祭司抬进内殿放在两个基路伯翅膀底下，云充满耶和华的殿。所罗门向会众祝福，站在耶和华的坛前向天举手祷告，求神垂听向这殿的祷告；祷告已毕站起来为全会众祝福，王和众民献平安祭为殿奉献，将殿前院子当中分别为圣献祭，聚集成大会守节十四日，第八日各归各家。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷耶和华殿",
+    "ref": "王上 8:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple_a",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.8
+      ],
+      "action": "所罗门建成的耶和华的殿",
+      "ref": "王上 8:10",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.4
+      ],
+      "action": "招聚长老和各支派首领，在约柜前献牛羊为祭",
+      "ref": "王上 8:1",
+      "verses": "1-11",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "elders",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.7
+      ],
+      "action": "招聚到耶路撒冷的以色列长老、支派首领和族长",
+      "ref": "王上 8:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "长老"
+    },
+    {
+      "id": "ark_priests",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.6
+      ],
+      "count": 4,
+      "spread": 0.4,
+      "action": "抬起耶和华约柜运进内殿的祭司",
+      "ref": "王上 8:3",
+      "verses": "3-8",
+      "registered": true,
+      "label": "抬柜祭司",
+      "walk": [
+        {
+          "from": 6,
+          "at": [
+            1.6,
+            -0.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "levites",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.8
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "将会幕和一切圣器具带上来的利未人",
+      "ref": "王上 8:4",
+      "verses": "4",
+      "registered": true,
+      "label": "利未人"
+    },
+    {
+      "id": "ark",
+      "asset": "prop.ark_covenant",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "祭司抬进内殿、放在基路伯翅膀底下的耶和华约柜",
+      "ref": "王上 8:3",
+      "verses": "3-11",
+      "registered": true,
+      "walk": [
+        {
+          "from": 6,
+          "at": [
+            1.8,
+            -0.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tabernacle_tent",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -3.0,
+        -1.0
+      ],
+      "action": "一同带上来的会幕",
+      "ref": "王上 8:4",
+      "verses": "4-11",
+      "registered": true
+    },
+    {
+      "id": "cherubim",
+      "asset": "prop.cedar_cherubim_carving",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.8
+      ],
+      "action": "内殿里张着翅膀遮掩约柜的两个基路伯",
+      "ref": "王上 8:6",
+      "verses": "6-11",
+      "registered": true
+    },
+    {
+      "id": "cloud",
+      "asset": "prop.pillar_of_cloud",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -1.8
+      ],
+      "action": "祭司出圣所时充满耶和华殿的云",
+      "ref": "王上 8:10",
+      "verses": "10-11",
+      "registered": true
+    },
+    {
+      "id": "congregation_a",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.9
+      ],
+      "count": 5,
+      "spread": 0.5,
+      "action": "同在约柜前献祭的以色列全会众",
+      "ref": "王上 8:5",
+      "verses": "5-11",
+      "registered": true,
+      "label": "全会众"
+    },
+    {
+      "id": "sacrifice_cattle",
+      "asset": "fauna.calf",
+      "anchor": "center",
+      "at": [
+        2.8,
+        0.3
+      ],
+      "count": 3,
+      "action": "在约柜前所献、多得不可胜数的牛（摆列代表）",
+      "ref": "王上 8:5",
+      "verses": "5",
+      "registered": true
+    },
+    {
+      "id": "sacrifice_sheep",
+      "asset": "fauna.sheep",
+      "anchor": "center",
+      "at": [
+        3.2,
+        0.7
+      ],
+      "count": 4,
+      "action": "在约柜前所献、多得不可胜数的羊（摆列代表）",
+      "ref": "王上 8:5",
+      "verses": "5",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "转脸为以色列会众祝福",
+      "ref": "王上 8:14",
+      "verses": "12-21",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "congregation_b",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.8
+      ],
+      "count": 5,
+      "spread": 0.5,
+      "action": "站立受祝福的以色列会众",
+      "ref": "王上 8:14",
+      "verses": "14-21",
+      "registered": true,
+      "label": "会众"
+    },
+    {
+      "id": "altar_b",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.2
+      ],
+      "action": "所罗门站在其前的耶和华的坛",
+      "ref": "王上 8:22",
+      "verses": "22-53",
+      "registered": true
+    },
+    {
+      "id": "solomon_c",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.4
+      ],
+      "action": "站在坛前，向天举手祷告",
+      "ref": "王上 8:22",
+      "verses": "22-53",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_b"
+    },
+    {
+      "id": "congregation_c",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.8
+      ],
+      "count": 5,
+      "spread": 0.5,
+      "action": "听所罗门祷告的以色列会众",
+      "ref": "王上 8:22",
+      "verses": "22-53",
+      "registered": true,
+      "label": "会众"
+    },
+    {
+      "id": "temple_b",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.8
+      ],
+      "action": "所罗门为耶和华建的殿",
+      "ref": "王上 8:22",
+      "verses": "22-66",
+      "registered": true
+    },
+    {
+      "id": "altar_c",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.2
+      ],
+      "action": "殿前院子当中分别为圣、献燔祭素祭平安祭脂油的地方",
+      "ref": "王上 8:64",
+      "verses": "54-66",
+      "registered": true
+    },
+    {
+      "id": "solomon_d",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.4
+      ],
+      "action": "屈膝祷告已毕，站起来大声为全会众祝福",
+      "ref": "王上 8:54",
+      "verses": "54-66",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_c"
+    },
+    {
+      "id": "congregation_d",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.8
+      ],
+      "count": 6,
+      "spread": 0.5,
+      "action": "与王一同献祭、守节十四日后各归各家的众民",
+      "ref": "王上 8:62",
+      "verses": "54-66",
+      "registered": true,
+      "label": "众民",
+      "walk": [
+        {
+          "from": 66,
+          "at": [
+            -3.2,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peace_cattle",
+      "asset": "fauna.calf",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.3
+      ],
+      "count": 4,
+      "action": "所罗门献平安祭用的牛（摆列代表）",
+      "ref": "王上 8:63",
+      "verses": "63",
+      "registered": true
+    },
+    {
+      "id": "peace_sheep",
+      "asset": "fauna.sheep",
+      "anchor": "center",
+      "at": [
+        3.2,
+        0.7
+      ],
+      "count": 6,
+      "action": "所罗门献平安祭用的羊（摆列代表）",
+      "ref": "王上 8:63",
+      "verses": "63",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "约柜抬进至圣所云充满殿",
+      "focus": [
+        "temple_a",
+        "solomon_a",
+        "elders",
+        "ark_priests",
+        "levites",
+        "ark",
+        "tabernacle_tent",
+        "cherubim",
+        "cloud",
+        "congregation_a",
+        "sacrifice_cattle",
+        "sacrifice_sheep"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-21",
+      "title": "所罗门向会众祝福",
+      "focus": [
+        "temple_a",
+        "solomon_b",
+        "congregation_b"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "22-53",
+      "title": "所罗门站在坛前举手祷告",
+      "focus": [
+        "altar_b",
+        "solomon_c",
+        "congregation_c",
+        "temple_b"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "54-66",
+      "title": "祝福献祭守节七日又七日",
+      "focus": [
+        "temple_b",
+        "altar_c",
+        "solomon_d",
+        "congregation_d",
+        "peace_cattle",
+        "peace_sheep"
+      ]
+    }
+  ]
+}

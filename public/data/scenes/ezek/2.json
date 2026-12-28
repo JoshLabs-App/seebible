@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "神在迦巴鲁河边使以西结站立，差遣他往悖逆的以色列家传话，并展开一卷内外写着哀号叹息悲痛之话的书卷在他面前。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边",
+  "ref": "结 2:1"
+ },
+ "time": {
+  "zh": "蒙召之时",
+  "ref": "结 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "以西结受命站立领受差遣",
+   "ref": "结 2:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "内外写着哀号叹息悲痛之话的书卷",
+   "ref": "结 2:9",
+   "verses": "9-10",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "蒙召受差往悖逆之家并见书卷",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

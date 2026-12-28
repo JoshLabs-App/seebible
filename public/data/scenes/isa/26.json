@@ -1,0 +1,56 @@
+{
+ "book": "isa",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "唱犹大地之歌：神以救恩为坚城垣，坚心倚赖永磐石者享十分平安；主审判使世人学习公义，应许死人复活兴起，劝民暂入内室躲避忿怒。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 26:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 26:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 26:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "犹大地之歌倚靠永磐石与复活",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "book": "2chr",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "约沙法去世，葬在大卫城列祖的坟地，儿子约兰接续作王。约兰杀了自己的众兄弟和以色列的几个首领，行以色列诸王的道，因他娶了亚哈的女儿为妻。他在位时以东人背叛，立拿人也背叛；先知以利亚给他写信，预告他和他家要遭大灾，他自己肠子必患病。以后耶和华激动非利士人和亚拉伯人来攻击犹大，掳掠王宫的财货和他的妻子儿女，只剩小儿子约哈斯。约兰患不能医治的肠病，两年后病重而死，去世无人思慕，葬在大卫城，不在列王的坟墓里。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 21:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 21:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jehoram",
+   "asset": "person.jehoram_judah.king",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "接续父位作王、杀兄弟、背离耶和华的约兰",
+   "ref": "代下 21:4",
+   "verses": "1-20",
+   "registered": true,
+   "label": "约兰"
+  },
+  {
+   "id": "tomb_a",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约沙法所葬在大卫城的列祖坟地",
+   "ref": "代下 21:1",
+   "verses": "1",
+   "registered": true
+  },
+  {
+   "id": "brothers",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被父亲赐了财宝和坚固城、后被约兰杀了的六个兄弟",
+   "ref": "代下 21:2",
+   "verses": "2-4",
+   "registered": true,
+   "label": "兄弟",
+   "count": 6,
+   "spread": 0.9
+  },
+  {
+   "id": "sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约兰用来杀兄弟和以色列首领的刀",
+   "ref": "代下 21:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "edomites",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "背叛犹大、自己立王的以东人",
+   "ref": "代下 21:8",
+   "verses": "8-10",
+   "registered": true,
+   "label": "以东人",
+   "count": 5,
+   "spread": 0.8
+  },
+  {
+   "id": "officers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "随约兰夜间攻击以东人的军长",
+   "ref": "代下 21:9",
+   "verses": "9",
+   "registered": true,
+   "label": "军长",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "chariots",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约兰率领的所有战车",
+   "ref": "代下 21:9",
+   "verses": "9",
+   "registered": true
+  },
+  {
+   "id": "hill_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约兰在犹大诸山建筑的邱坛",
+   "ref": "代下 21:11",
+   "verses": "11",
+   "registered": true
+  },
+  {
+   "id": "letter",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "先知以利亚写给约兰的信",
+   "ref": "代下 21:12",
+   "verses": "12-15",
+   "registered": true
+  },
+  {
+   "id": "philistines",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被耶和华激动来攻击犹大的非利士人",
+   "ref": "代下 21:16",
+   "verses": "16-17",
+   "registered": true,
+   "label": "非利士"
+  },
+  {
+   "id": "arabs",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "靠近古实、来攻击犹大的亚拉伯人",
+   "ref": "代下 21:16",
+   "verses": "16-17",
+   "registered": true,
+   "label": "亚拉伯人",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "jehoahaz",
+   "asset": "person.ahaziah_judah.king",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "被留下的小儿子约哈斯（又名亚哈谢）",
+   "ref": "代下 21:17",
+   "verses": "17",
+   "registered": true,
+   "label": "约哈斯"
+  },
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "被侵入掳掠的王宫",
+   "ref": "代下 21:17",
+   "verses": "17",
+   "registered": true
+  },
+  {
+   "id": "tomb_b",
+   "asset": "building.city_of_david",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "约兰被葬的大卫城",
+   "ref": "代下 21:20",
+   "verses": "20",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "约兰杀兄弟，行亚哈家的道",
+   "focus": [
+    "jehoram",
+    "tomb_a",
+    "brothers",
+    "sword"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-15",
+   "title": "以东背叛，以利亚来信",
+   "focus": [
+    "jehoram",
+    "edomites",
+    "officers",
+    "chariots",
+    "hill_altar",
+    "letter"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-20",
+   "title": "外敌掳掠王宫，约兰病死",
+   "focus": [
+    "jehoram",
+    "philistines",
+    "arabs",
+    "jehoahaz",
+    "palace",
+    "tomb_b"
+   ]
+  }
+ ]
+}

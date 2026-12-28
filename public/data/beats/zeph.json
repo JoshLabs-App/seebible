@@ -1,0 +1,106 @@
+{
+ "version": 1,
+ "bookId": "zeph",
+ "people": {
+  "zephaniah": {
+   "zh": "西番雅",
+   "figureId": "zephaniah"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 18,
+    "title": "约西亚年间论耶和华大日审判",
+    "event": "犹大王约西亚在位时西番雅得默示；宣告神必除灭犹大耶路撒冷拜巴力、房顶拜万象与玛勒堪者，点灯巡查圣城惩罚安逸人，耶和华大日吹角极快临近。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "番 1:4",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zephaniah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "劝谦卑人寻神审判列邦与尼尼微",
+    "event": "劝世上谦卑人趁烈怒未临寻求公义谦卑；预言非利士沿海荒凉归犹大余民，摩押亚扪如所多玛蛾摩拉，古实遭刀杀，北方亚述尼尼微变为野兽躺卧荒场。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "番 2:3",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zephaniah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "责圣城首领祭司先知定意聚列国",
+    "event": "祸哉悖逆污秽欺压的耶路撒冷，首领如咆哮狮、审判官如豺狼、先知诡诈、祭司亵渎圣所；神每日显明公义，定意招聚列国倾倒烈怒之火。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "番 3:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zephaniah"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 9,
+    "to": 20,
+    "title": "洁净万民嘴唇神在锡安欢欣救民",
+    "event": "应许使万民用清洁言语事奉神，留下困苦贫寒投靠神名之余民；呼召锡安耶路撒冷歌唱欢呼，神必在其中因百姓欢欣默然爱你，领被掳者归回得称赞。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "锡安耶路撒冷",
+    "placeRef": "番 3:14",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "zephaniah"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

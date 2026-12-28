@@ -1,0 +1,625 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "ur_shinar",
+  "cityNameZh": "吾珥与示拿",
+  "cityNameEn": "Ur & Shinar",
+  "tier": "S",
+  "decisionRef": "D-362",
+  "centerLatLon": [
+    30.9625,
+    46.1031
+  ],
+  "elevationM": 8,
+  "climateZone": "南美索不达米亚两河冲积三角洲与列祖北迁草原商廊",
+  "heroImageUrl": "/sprites/genesis/ur_ziggurat.webp",
+  "heroImageCaption": "迦勒底吾珥南纳大塔庙与示拿城邦示意",
+  "heroImageSource": {
+    "creditZh": "示意图 · 来源未记录",
+    "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+  },
+  "summaryZh": "涵盖《创世记》早期人类发源与亚伯拉罕蒙召起点：从洪水停靠的亚拉腊群山、烧砖沥青的示拿平原，至拥有巍峨乌尔南穆大塔庙与王陵的迦勒底吾珥，一路沿幼发拉底河经过巴旦亚兰的哈兰与大马士革绿洲走向应许之地。",
+  "historicalArcSummary": "分两期演进：洪水方舟与示拿筑城早期（创 6–11）→ 中青铜时代迦勒底吾珥城邦与亚伯拉罕沿哈兰—大马士革北弧迁徙（创 11:31–24 章）。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-09",
+    "reviewerRole": "旧约前三馆独立盲审官（只读子代理 ad74ed4f 首轮 PASS + 笔误修复复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话",
+    "bundleSha256Short": "075a44dabde3"
+  },
+  "sources": [
+    {
+      "id": "src_ur_shinar_openbible_geo",
+      "title": "OpenBible.info 吾珥与美索不达米亚地理基准",
+      "authority": "OpenBible.info Bible Geocoding (CC-BY) + Woolley Survey",
+      "url": "https://www.openbible.info/geo/",
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "dd142af65877"
+    },
+    {
+      "id": "src_ur_shinar_primary_texts",
+      "title": "吾珥与示拿一手原典摘要（创世记 6–24 / 乌尔报告）",
+      "authority": "圣经和合本 + British Museum Ur Excavations",
+      "url": "https://www.britishmuseum.org/collection/object/W_1928-1010-3",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "841798977012"
+    },
+    {
+      "id": "src_ur_shinar_arch_benchmarks",
+      "title": "吾珥塔庙、王陵、合院民居与方舟尺规基准",
+      "authority": "Leonard Woolley (1922-1934) + Penn Museum",
+      "url": "https://www.penn.museum/sites/iraq/",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "73f1cdf61392"
+    }
+  ],
+  "eras": [
+    {
+      "id": "flood_babel_horizon",
+      "titleZh": "洪水方舟与示拿早期平原",
+      "periodLabel": "远古示拿记忆时期（创 6–11）",
+      "summaryZh": "歌斐木涂松香平顶长方体方舟木箱（Tebah, 300×50×30 肘）停靠亚拉腊群山；后人在无石的示拿冲积平原以烧透窑砖和天然沥青灰泥建城。",
+      "keyScriptures": [
+        "创 6:14–16",
+        "创 8:4",
+        "创 11:2–4"
+      ],
+      "certainty": "两说并陈"
+    },
+    {
+      "id": "patriarchal_ur_haran",
+      "titleZh": "中青铜吾珥城邦与哈兰迁徙线",
+      "periodLabel": "约前 2100–前 1800 年（乌尔 III 至古巴比伦期）",
+      "summaryZh": "他拉与亚伯兰自拥有 64×46 米乌尔南穆塔庙、发达河海贸易与泥砖合院的吾珥出发，北抵巴利赫河谷重镇哈兰并经大马士革入迦南；那时还没有铁器，也没有希腊罗马式石柱。",
+      "keyScriptures": [
+        "创 11:31",
+        "创 12:1–5",
+        "创 14:15",
+        "创 24:10–11"
+      ],
+      "certainty": "主流拟定"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ur_nanna_ziggurat",
+      "nameZh": "乌尔南穆月神南纳大塔庙",
+      "nameEn": "Great Ziggurat of Ur (Nanna)",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "É-TEMEN-NÍ-GÙR-RU",
+        "transliteration": "E-temen-ni-guru",
+        "meaningZh": "威严根基之殿——乌尔第三王朝奉祀月神南纳的三层阶梯圣塔"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "patriarchal_ur_haran"
+      ],
+      "dimensions": {
+        "approxMeters": "底层方形台基实测约 64 m × 46 m，现存残高约 21 m（原三层加顶祠约 26–30 m）",
+        "note": "泥砖核心外裹窑烧砖并以天然沥青防水，正面三条百余级砖梯会聚于中央门楼"
+      },
+      "scriptureRefs": [
+        "创 11:31",
+        "书 24:2"
+      ],
+      "ancientTextRefs": [
+        "乌尔南穆泥钉铭文",
+        "Leonard Woolley《乌尔发掘报告》"
+      ],
+      "archaeologySummary": "约公元前 2100 年乌尔南穆王建成的月神阶梯圣塔，是亚伯拉罕家族尚未离开「迦勒底的吾珥」（创 11:31）前城中最高耸的宗教地标，与书 24:2 所说先祖在「大河那边」事奉别神的背景相合。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 30.9627,
+        "lon": 46.1031
+      },
+      "sourceIds": [
+        "src_ur_shinar_openbible_geo",
+        "src_ur_shinar_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/genesis/ur_ziggurat.webp",
+      "imageCaption": "乌尔南穆月神南纳三层大塔庙复原示意",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ur_shinar/ur_nanna_ziggurat-1.webp",
+          "captionZh": "吾珥大塔庙正面与台阶",
+          "author": "Alli Khalil",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Site_in_Nasiriyah_16.jpg"
+        },
+        {
+          "url": "/museum-refs/ur_shinar/ur_nanna_ziggurat-2.webp",
+          "captionZh": "塔庙台阶近景",
+          "author": "Aziz1005",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ur-Ziggurat_Stairs.JPG"
+        },
+        {
+          "url": "/museum-refs/ur_shinar/ur_nanna_ziggurat-3.webp",
+          "captionZh": "塔庙侧面",
+          "author": "Russell Petcoff",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Iraq.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ur_royal_cemeteries",
+      "nameZh": "吾珥王陵与公羊金工遗珍",
+      "nameEn": "Royal Cemetery of Ur (Ram in a Thicket)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "אוּר כַּשְׂדִּים",
+        "transliteration": "Ur Kasdim",
+        "meaningZh": "迦勒底的吾珥（早王朝至乌尔 III 极盛古都）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "patriarchal_ur_haran"
+      ],
+      "dimensions": {
+        "approxMeters": "标志性「枝中公羊」高 45.7 cm；王陵大坑深约 8–10 m",
+        "note": "公元前 2600–前 2450 年文物，早于亚伯拉罕时代数世纪，藏大英博物馆及宾大博物馆"
+      },
+      "scriptureRefs": [
+        "创 11:28–31",
+        "创 22:13"
+      ],
+      "ancientTextRefs": [
+        "Woolley PG 1237 王陵发掘报告"
+      ],
+      "archaeologySummary": "王陵出土的竖琴、金杯与青金石公羊造像，说明早于亚伯拉罕世代的美索不达米亚南部城邦已具备高超青铜金工、远距离青金石贸易与成熟的礼仪文化。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 30.962,
+        "lon": 46.1045
+      },
+      "sourceIds": [
+        "src_ur_shinar_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/ur_shinar/ur_royal_cemeteries-1.webp",
+      "imageCaption": "「灌木丛中的公羊」（吾珥王陵出土）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ur_shinar/ur_royal_cemeteries-1.webp",
+          "captionZh": "「灌木丛中的公羊」（吾珥王陵出土）",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ur,_2600_BC,_Ram_in_the_Thicket,_Great_Death_Pit_(9817443435).jpg"
+        },
+        {
+          "url": "/museum-refs/ur_shinar/ur_royal_cemeteries-2.webp",
+          "captionZh": "公羊另一角度",
+          "author": "Torquatus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ram_in_the_thicket_(8).jpg"
+        },
+        {
+          "url": "/museum-refs/ur_shinar/ur_royal_cemeteries-3.webp",
+          "captionZh": "王陵出土器物",
+          "author": "Gary Todd",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Tombs_of_Ur_Objects_from_tomb_PG_580.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ur_courtyard_houses",
+      "nameZh": "吾珥中青铜时代泥砖合院民居",
+      "nameEn": "Old Babylonian / Isin-Larsa Courtyard Houses",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Bītu",
+        "transliteration": "Bitu",
+        "meaningZh": "围绕露天砖砌中庭而建的两层美索不达米亚城市宅院"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "patriarchal_ur_haran"
+      ],
+      "dimensions": {
+        "approxMeters": "占地多为 10–14 m 见方，围绕中心砖庭设会客厅、厨房、木梯二楼与家用小圣龛",
+        "note": "约前 2000–前 1800 年 Area AH/EM 住宅区发掘，可见亚伯拉罕出身于发达的城市文明"
+      },
+      "scriptureRefs": [
+        "创 11:31",
+        "创 12:1"
+      ],
+      "ancientTextRefs": [
+        "Woolley Area AH 发掘报告"
+      ],
+      "archaeologySummary": "与圣经列祖同期的大片烧砖地基双层合院街坊配备陶管排水与楔形泥板学校，直观呈现他拉一家离开吾珥（创 11:31）转入旷野帐棚生活前所舍弃的城市生活水准。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 30.9612,
+        "lon": 46.1022
+      },
+      "sourceIds": [
+        "src_ur_shinar_openbible_geo",
+        "src_ur_shinar_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/genesis/mudbrick_courtyard.webp",
+      "imageCaption": "吾珥中青铜时代泥砖合院民居街坊示意",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ur_shinar/ur_courtyard_houses-1.webp",
+          "captionZh": "吾珥遗址「亚伯拉罕之家」",
+          "author": "The U.S. Army",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Soldiers_explore_the_biblical_home_of_Abraham.jpg"
+        },
+        {
+          "url": "/museum-refs/ur_shinar/ur_courtyard_houses-2.webp",
+          "captionZh": "吾珥民居平面图",
+          "author": "Zunkir",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ur_1_old_street.png"
+        }
+      ]
+    },
+    {
+      "id": "ur_ancient_persian_gulf",
+      "nameZh": "中青铜古波斯湾海岸与吾珥河港",
+      "nameEn": "Mid-Bronze Persian Gulf Shoreline at Ur",
+      "originalTerm": {
+        "lang": "akkadian",
+        "script": "Kāru / Marratu",
+        "transliteration": "Karu / Marratu",
+        "meaningZh": "运河商港码头与古代咸水海湾"
+      },
+      "category": "water",
+      "eraPhases": [
+        "patriarchal_ur_haran"
+      ],
+      "dimensions": {
+        "approxMeters": "古海岸线较今伊拉克南部波斯湾海岸向西北深入百余公里，直抵乌尔东南近旁",
+        "note": "今日吾珥深处荒漠实因幼发拉底河泥沙数千年淤积造陆；乌尔曾有南北两座砖砌港区"
+      },
+      "scriptureRefs": [
+        "创 11:31",
+        "代上 1:4–27"
+      ],
+      "ancientTextRefs": [
+        "苏美尔迪尔蒙（Dilmun）航海贸易泥板",
+        "海侵地质钻探报告"
+      ],
+      "archaeologySummary": "地质岩心与迪尔蒙商旅泥板显示乌尔在公元前两千纪初期曾扼守幼发拉底运河与波斯湾水网枢纽；关于创世记「迦勒底的吾珥」地名定位学界主取南乌尔（偶有上两河另说），本海岸水系复原标「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 30.9595,
+        "lon": 46.101
+      },
+      "sourceIds": [
+        "src_ur_shinar_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/ur_shinar/ur_ancient_persian_gulf-1.webp",
+      "imageCaption": "吾珥遗址全景（旧照）",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ur_shinar/ur_ancient_persian_gulf-1.webp",
+          "captionZh": "吾珥遗址全景（旧照）",
+          "author": "Matson Collection",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraq._Ur._(So_called_of_the_Chaldees)._A_general_view_of_the_ruins_LOC_matpc.16102.jpg"
+        }
+      ]
+    },
+    {
+      "id": "haran_beehive_wells",
+      "nameZh": "哈兰圆顶土屋与列祖取妻水井",
+      "nameEn": "Haran Beehive Mudbrick & Patriarchal Well",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "חָרָן / בְּאֵר מַיִם",
+        "transliteration": "Charan / Be'er Mayim",
+        "meaningZh": "哈兰（十字商途）与城外低矮石圈水井"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "patriarchal_ur_haran"
+      ],
+      "dimensions": {
+        "approxMeters": "圆锥形土屋高约 3.5–5 m；水井为贴近地面之石圈口井，配石砌饮牲水槽",
+        "note": "他拉终老哈兰，以撒之妻利百加与雅各之妻拉结皆在巴旦亚兰哈兰井旁相遇"
+      },
+      "scriptureRefs": [
+        "创 11:31–32",
+        "创 24:10–20",
+        "创 29:1–10"
+      ],
+      "ancientTextRefs": [
+        "马里（Mari）文献中 Harranum 商道城邦记述"
+      ],
+      "archaeologySummary": "哈兰地处上美索不达米亚巴利赫河交通要道（马里文献证实其前 18 世纪已是重要宗族立约重镇）；其无木多泥砖拱顶建筑及城外低石圈水井形态为「主流拟定」地域复原。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 36.866,
+        "lon": 39.031
+      },
+      "sourceIds": [
+        "src_ur_shinar_openbible_geo",
+        "src_ur_shinar_primary_texts",
+        "src_ur_shinar_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/genesis/haran_beehive_village.webp",
+      "imageCaption": "巴旦亚兰哈兰泥砖圆顶村舍与列祖水井示意",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-02。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ur_shinar/haran_beehive_wells-1.webp",
+          "captionZh": "哈兰蜂巢形土屋",
+          "author": "Dosseman",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harran_Beehive_houses_195.jpg"
+        },
+        {
+          "url": "/museum-refs/ur_shinar/haran_beehive_wells-2.webp",
+          "captionZh": "蜂巢屋群",
+          "author": "Alen Ištoković",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beehive_houses_in_Harran_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ararat_noah_ark_tebah",
+      "nameZh": "亚拉腊山区与平顶方舟木箱（Tebah）",
+      "nameEn": "Mountains of Ararat & Noah's Ark (Tebah)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "תֵּבַת נֹחַ / הָרֵי אֲרָרָט",
+        "transliteration": "Tevat Noach / Harei Ararat",
+        "meaningZh": "挪亚之方形木箱（Tebah）与亚拉腊群山（乌拉尔图山地）"
+      },
+      "category": "site_outside",
+      "eraPhases": [
+        "flood_babel_horizon"
+      ],
+      "dimensions": {
+        "cubitStandard": "古常用肘（约 45 cm）",
+        "lengthCubits": 300,
+        "widthCubits": 50,
+        "heightCubits": 30,
+        "approxMeters": "长约 135 m × 宽约 22.5 m × 高约 13.5 m（三层木框舱箱，非弯首航海帆船）",
+        "note": "创 6:14–16 严格使用箱匣词 Tebah；创 8:4 为复数群山「乌拉尔图（Urartu）」而非单一现代峰名"
+      },
+      "scriptureRefs": [
+        "创 6:14–16",
+        "创 8:4"
+      ],
+      "ancientTextRefs": [
+        "大英博物馆美索不达米亚洪水泥板（形制对比）"
+      ],
+      "archaeologySummary": "和合本及希伯来原文以「Tebah（木柜/箱匣）」形容无桅无舵之大型漂浮箱船；至于创 8:4 停靠点涵盖亚美尼亚高原广袤乌拉尔图群山，学界及探险界对具体山峰均无确证遗迹，诚实标为「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 39.7019,
+        "lon": 44.2983
+      },
+      "sourceIds": [
+        "src_ur_shinar_openbible_geo",
+        "src_ur_shinar_primary_texts",
+        "src_ur_shinar_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/genesis/noah_ark.webp",
+      "imageCaption": "亚拉腊山区三层平顶涂松香方舟木箱（Tebah）",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-06。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ur_shinar/ararat_noah_ark_tebah-1.webp",
+          "captionZh": "亚拉腊山（地貌）",
+          "author": "Vyacheslav Argenberg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Ararat,_Two_volcanic_cones,_Ararat_Plain,_Armenia.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bab_babel_brick_bitumen",
+      "nameZh": "示拿平原烧砖与天然石漆灰泥",
+      "nameEn": "Shinar Kiln-Baked Brick & Bitumen Mortar",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "לְבֵנָה וְחֵמָר",
+        "transliteration": "Levenah veChemar",
+        "meaningZh": "烧透窑砖（Lavan）与天然地沥青石漆（Chemar）"
+      },
+      "category": "sacred_vessel",
+      "eraPhases": [
+        "flood_babel_horizon"
+      ],
+      "dimensions": {
+        "approxMeters": "美索不达米亚标准正方形泥砖多约 32×32×8 cm，希特（Hit）沥青渗泉天然黏合",
+        "note": "反映创 11:3 移民自多石山地进入无石冲积平原后的建材工程转换"
+      },
+      "scriptureRefs": [
+        "创 11:3"
+      ],
+      "ancientTextRefs": [
+        "希罗多德《历史》1.179（伊苏/希特沥青源记述）"
+      ],
+      "archaeologySummary": "两河流域缺石而富含黏土与希特（Hit）天然沥青矿；各遗址的地基普遍可见泥砖芯、窑烧砖护壁与天然沥青防水胶泥的做法，创 11:3 所写的建材与当地的实际工艺相符。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.542,
+        "lon": 44.421
+      },
+      "sourceIds": [
+        "src_ur_shinar_primary_texts",
+        "src_ur_shinar_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/ur_shinar/bab_babel_brick_bitumen-1.webp",
+      "imageCaption": "尼布甲尼撒二世印记砖",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ur_shinar/bab_babel_brick_bitumen-1.webp",
+          "captionZh": "尼布甲尼撒二世印记砖",
+          "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stamped_mud-brick_of_king_Nebuchadnezzar_II_at_Babylon,_Iraq,_6th_century_BC.jpg"
+        }
+      ]
+    },
+    {
+      "id": "damascus_abraham_corridor",
+      "nameZh": "大马士革绿洲与两河—迦南古商道",
+      "nameEn": "Damascus Oasis & Patriarchal Trade Route",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "דַּמֶּשֶׂק",
+        "transliteration": "Dammeseq",
+        "meaningZh": "巴拉达河冲积扇绿洲——经哈兰南下迦南必经重镇"
+      },
+      "category": "wall_gate",
+      "eraPhases": [
+        "patriarchal_ur_haran"
+      ],
+      "dimensions": {
+        "approxMeters": "两河下游经哈兰沿肥沃新月（Fertile Crescent）弧形赴迦南全程逾 1,500 km",
+        "note": "创 14:15 亚伯兰追敌至大马士革以北；创 15:2 其忠仆以利以谢即大马士革人"
+      },
+      "scriptureRefs": [
+        "创 14:15",
+        "创 15:2"
+      ],
+      "ancientTextRefs": [
+        "埃勃拉（Ebla）与埃及 Execration 文献早青铜/中青铜大马士革记录"
+      ],
+      "archaeologySummary": "巴拉达河滋养的大马士革绿洲自前二千纪初即连接上美索不达米亚、约旦河谷与埃及；受阿拉伯沙漠阻隔，从吾珥到迦南通常要绕行哈兰—大马士革一线的北弧商道，与创世记所记的路线相合。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 33.511,
+        "lon": 36.306
+      },
+      "sourceIds": [
+        "src_ur_shinar_openbible_geo",
+        "src_ur_shinar_primary_texts"
+      ],
+      "imageUrl": "/sprites/buildings/damascus_aram_palace.webp",
+      "imageCaption": "两河经哈兰至大马士革绿洲的列祖南迁廊道",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「大马士革亚兰王宫」和经文出处（王上20:1; 王下5:5）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/ur_shinar/damascus_abraham_corridor-1.webp",
+          "captionZh": "大马士革绿洲卫星照",
+          "author": "NASA",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS-36_Damascus,_Syria.jpg"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/ur_shinar/ararat_noah_ark_tebah-1.webp": [
+      720,
+      478
+    ],
+    "/museum-refs/ur_shinar/bab_babel_brick_bitumen-1.webp": [
+      720,
+      478
+    ],
+    "/museum-refs/ur_shinar/damascus_abraham_corridor-1.webp": [
+      720,
+      478
+    ],
+    "/museum-refs/ur_shinar/haran_beehive_wells-1.webp": [
+      720,
+      460
+    ],
+    "/museum-refs/ur_shinar/haran_beehive_wells-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/ur_shinar/ur_ancient_persian_gulf-1.webp": [
+      720,
+      536
+    ],
+    "/museum-refs/ur_shinar/ur_courtyard_houses-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/ur_shinar/ur_courtyard_houses-2.webp": [
+      513,
+      370
+    ],
+    "/museum-refs/ur_shinar/ur_nanna_ziggurat-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/ur_shinar/ur_nanna_ziggurat-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/ur_shinar/ur_nanna_ziggurat-3.webp": [
+      480,
+      600
+    ],
+    "/museum-refs/ur_shinar/ur_royal_cemeteries-1.webp": [
+      720,
+      961
+    ],
+    "/museum-refs/ur_shinar/ur_royal_cemeteries-2.webp": [
+      720,
+      1080
+    ],
+    "/museum-refs/ur_shinar/ur_royal_cemeteries-3.webp": [
+      720,
+      374
+    ],
+    "/sprites/buildings/damascus_aram_palace.webp": [
+      576,
+      768
+    ],
+    "/sprites/genesis/haran_beehive_village.webp": [
+      512,
+      512
+    ],
+    "/sprites/genesis/mudbrick_courtyard.webp": [
+      512,
+      512
+    ],
+    "/sprites/genesis/noah_ark.webp": [
+      768,
+      768
+    ],
+    "/sprites/genesis/ur_ziggurat.webp": [
+      512,
+      512
+    ]
+  }
+}

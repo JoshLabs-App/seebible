@@ -1,0 +1,16 @@
+{
+  "maxLines": 800,
+  "scan": ["src", "worker", "scripts"],
+  "aliases": {},
+  "rules": [
+    ["src/data/", ["src/components/", "src/features/", "src/engine/", "src/hooks/", "src/state/", "src/App"], "data 只放纯数据与类型，不得依赖引擎或界面"],
+    ["src/utils/", ["src/components/", "src/features/", "src/hooks/", "src/App"], "utils 不得依赖界面层"],
+    ["src/i18n/", ["src/components/", "src/features/", "src/engine/", "src/App"], "i18n 不得依赖界面与引擎"],
+    ["src/engine/", ["src/components/", "src/features/", "src/App"], "3D 引擎不得依赖界面层"],
+    ["src/audio/", ["src/components/", "src/features/", "src/App"], "音频引擎不得依赖界面层"],
+    ["src/cartridges/", ["src/components/", "src/features/", "src/App"], "章节卡带不得依赖界面层"],
+    ["src/state/", ["src/components/", "src/features/", "src/App"], "状态层不得依赖界面层"],
+    ["src/components/", ["src/features/", "src/App"], "通用组件不得依赖功能页"],
+    ["worker/", ["src/"], "Worker 不得引用前端代码"]
+  ]
+}

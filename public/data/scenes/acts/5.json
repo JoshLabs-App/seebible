@@ -1,0 +1,200 @@
+{
+  "book": "acts",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "亚拿尼亚与妻撒非喇卖田私留几分价银却谎称全数交上，经彼得责备欺哄圣灵后先后仆倒断气被埋，全教会听见甚惧怕。主借使徒行许多神迹，病人被抬到街上盼彼得影儿照身，四围城邑带着病人和被污鬼缠磨的人前来，全都得了医治。大祭司与撒都该人忌恨拿住使徒收在外监；主的使者夜间开监门领出嘱往殿里讲道，天亮差役到监不见人却见其在殿教训。使徒在公会前直言顺从神不顺从人，教法师迦玛列劝众人不可攻击神；公会鞭打使徒后嘱勿奉耶稣名讲道便释放他们。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷 · 所罗门廊与公会",
+    "ref": "徒 5:12,27"
+  },
+  "time": {
+    "zh": "夜间开监门至天将亮",
+    "ref": "徒 5:19",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "solomon_portico",
+      "asset": "building.solomon_portico_hd",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -2.1
+      ],
+      "action": "众信徒同心合意在所罗门廊下",
+      "ref": "徒 5:12",
+      "verses": "12-16",
+      "registered": true
+    },
+    {
+      "id": "bed_mat",
+      "asset": "prop.bed_mat_paralytic",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.7
+      ],
+      "action": "有人将病人抬到街上放在床上或褥子上",
+      "ref": "徒 5:15",
+      "verses": "15-16",
+      "registered": true
+    },
+    {
+      "id": "prison_gate",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -2
+      ],
+      "action": "外监监门锁闭完好却被主使者夜间开启",
+      "ref": "徒 5:19",
+      "verses": "18-23",
+      "registered": true
+    },
+    {
+      "id": "temple",
+      "asset": "building.temple_herod_hd",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.2
+      ],
+      "action": "使徒天将亮进殿里教训人",
+      "ref": "徒 5:20",
+      "verses": "20-42",
+      "registered": true
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.2
+      ],
+      "action": "责备欺哄圣灵的亚拿尼亚夫妇，后在公会见证顺从神不顺从人",
+      "ref": "徒 5:3",
+      "verses": "1-42",
+      "registered": true,
+      "label": "彼得"
+    },
+    {
+      "id": "ananias_j",
+      "asset": "person.ananias_jerusalem.adult",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.2
+      ],
+      "action": "私自留下田价一部分，听见彼得的话仆倒断气",
+      "ref": "徒 5:1",
+      "verses": "1-5",
+      "registered": true,
+      "label": "亚拿尼亚"
+    },
+    {
+      "id": "sapphira",
+      "asset": "person.sapphira.adult",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "撒非喇进来仍同心试探主的灵而仆倒",
+      "ref": "徒 5:7",
+      "verses": "7-10",
+      "registered": true,
+      "label": "撒非喇"
+    },
+    {
+      "id": "john",
+      "asset": "person.john.apostle",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.5
+      ],
+      "action": "众使徒被收外监获释进殿并同在公会受审",
+      "ref": "徒 5:18",
+      "verses": "17-42",
+      "registered": true,
+      "label": "约翰"
+    },
+    {
+      "id": "caiaphas",
+      "asset": "person.caiaphas.elder",
+      "anchor": "center",
+      "at": [
+        1.5,
+        -0.7
+      ],
+      "action": "大祭司满心忌恨下令拿住使徒并在公会盘问",
+      "ref": "徒 5:17",
+      "verses": "17-40",
+      "registered": true,
+      "label": "该亚法"
+    },
+    {
+      "id": "gamaliel",
+      "asset": "person.gamaliel.elder",
+      "anchor": "center",
+      "at": [
+        2.3,
+        -0.3
+      ],
+      "action": "教法师迦玛列站起来劝公会暂且放手",
+      "ref": "徒 5:34",
+      "verses": "34-39",
+      "registered": true,
+      "label": "迦玛列"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "亚拿尼亚与撒非喇欺哄而死",
+      "focus": [
+        "peter",
+        "ananias_j",
+        "sapphira"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-16",
+      "title": "所罗门廊下大行神迹医治众人",
+      "focus": [
+        "solomon_portico",
+        "bed_mat",
+        "peter"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "17-26",
+      "title": "使徒下监夜间蒙开监门出外讲道",
+      "focus": [
+        "prison_gate",
+        "temple",
+        "peter",
+        "john",
+        "caiaphas"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "27-42",
+      "title": "公会前陈词迦玛列劝众释放使徒",
+      "focus": [
+        "temple",
+        "peter",
+        "john",
+        "caiaphas",
+        "gamaliel"
+      ]
+    }
+  ]
+}

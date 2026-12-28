@@ -1,0 +1,345 @@
+{
+  "book": "acts",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "耶稣受害后四十天之久显给使徒看并讲说神国的事，嘱咐他们不要离开耶路撒冷，等候父所应许的圣灵洗。门徒问复兴以色列国之时，主应许圣灵降临后从耶路撒冷直到地极作见证，随即被云彩接去上升，二白衣人言他必再来。门徒从橄榄山回耶路撒冷上了所住楼房，十一位使徒同几个妇人、耶稣母亲马利亚并弟兄同心合意恒切祷告。约一百二十名聚会时，彼得起立议补犹大所丢使徒职分，众人祷告后从巴撒巴约瑟和马提亚中摇签选出马提亚同列使徒。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "橄榄山与耶路撒冷楼房",
+    "ref": "徒 1:12-13"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 1:3",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "upper_room",
+      "asset": "building.upper_room_jerusalem",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.2
+      ],
+      "action": "众使徒回耶路撒冷所住的楼房",
+      "ref": "徒 1:13",
+      "verses": "12-26",
+      "registered": true
+    },
+    {
+      "id": "jesus",
+      "asset": "person.jesus.post_resurrect",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.8
+      ],
+      "action": "复活的耶稣显现讲说神国，在橄榄山被云彩接去",
+      "ref": "徒 1:3",
+      "verses": "1-9",
+      "registered": true,
+      "label": "耶稣"
+    },
+    {
+      "id": "peter",
+      "asset": "person.peter.apostle",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.2
+      ],
+      "action": "在橄榄山目送主升天，后回楼房站起议补使徒职分",
+      "ref": "徒 1:13",
+      "verses": "1-26",
+      "registered": true,
+      "label": "彼得",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            -0.8,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john",
+      "asset": "person.john.apostle",
+      "anchor": "center",
+      "at": [
+        -1,
+        0.3
+      ],
+      "action": "目送主升天后在楼房同心恒切祷告",
+      "ref": "徒 1:13",
+      "verses": "1-26",
+      "registered": true,
+      "label": "约翰",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            -0.1,
+            -0.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james_zebedee",
+      "asset": "person.james_zebedee.apostle",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.35
+      ],
+      "action": "西庇太的儿子雅各同心祷告",
+      "ref": "徒 1:13",
+      "verses": "1-26",
+      "registered": true,
+      "label": "雅各",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            0.6,
+            -0.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "andrew",
+      "asset": "person.andrew.apostle",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.35
+      ],
+      "action": "使徒安得烈同心祷告",
+      "ref": "徒 1:13",
+      "verses": "1-26",
+      "registered": true,
+      "label": "安得烈",
+      "walk": [
+        {
+          "from": 12,
+          "at": [
+            1.3,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philip_apostle",
+      "asset": "person.philip.apostle",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.25
+      ],
+      "action": "使徒腓利在楼房同心祷告",
+      "ref": "徒 1:13",
+      "verses": "12-26",
+      "registered": true,
+      "label": "腓利"
+    },
+    {
+      "id": "thomas",
+      "asset": "person.thomas.apostle",
+      "anchor": "center",
+      "at": [
+        2.1,
+        0.15
+      ],
+      "action": "使徒多马在楼房同心祷告",
+      "ref": "徒 1:13",
+      "verses": "12-26",
+      "registered": true,
+      "label": "多马"
+    },
+    {
+      "id": "bartholomew",
+      "asset": "person.nathanael.apostle",
+      "anchor": "center",
+      "at": [
+        -2.3,
+        -0.5
+      ],
+      "action": "使徒巴多罗买在楼房同心祷告",
+      "ref": "徒 1:13",
+      "verses": "12-26",
+      "registered": true,
+      "label": "巴多罗买"
+    },
+    {
+      "id": "matthew",
+      "asset": "person.matthew.apostle",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        -0.7
+      ],
+      "action": "使徒马太在楼房同心祷告",
+      "ref": "徒 1:13",
+      "verses": "12-26",
+      "registered": true,
+      "label": "马太"
+    },
+    {
+      "id": "james_alphaeus",
+      "asset": "person.apostle.placeholder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.7
+      ],
+      "action": "亚勒腓的儿子雅各在楼房同心祷告",
+      "ref": "徒 1:13",
+      "verses": "12-26",
+      "registered": true,
+      "label": "小雅各"
+    },
+    {
+      "id": "simon_zealot",
+      "asset": "person.jewish_listener.adult",
+      "anchor": "center",
+      "at": [
+        1.5,
+        -0.9
+      ],
+      "action": "奋锐党的西门在楼房同心祷告",
+      "ref": "徒 1:13",
+      "verses": "12-26",
+      "registered": true,
+      "label": "西门"
+    },
+    {
+      "id": "judas_son_of_james",
+      "asset": "person.judas_not_iscariot.apostle",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -1
+      ],
+      "action": "雅各的儿子犹大在楼房同心祷告",
+      "ref": "徒 1:13",
+      "verses": "12-26",
+      "registered": true,
+      "label": "犹大"
+    },
+    {
+      "id": "mary_mother",
+      "asset": "person.mary.adult",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.7
+      ],
+      "action": "耶稣的母亲马利亚同妇人恒切祷告",
+      "ref": "徒 1:14",
+      "verses": "14-26",
+      "registered": true,
+      "label": "马利亚"
+    },
+    {
+      "id": "joseph_barsabbas",
+      "asset": "person.joseph_barsabbas.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.9
+      ],
+      "action": "众人推举称为巴撒巴的约瑟",
+      "ref": "徒 1:23",
+      "verses": "23-26",
+      "registered": true,
+      "label": "巴撒巴"
+    },
+    {
+      "id": "matthias",
+      "asset": "person.matthias.apostle",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.9
+      ],
+      "action": "摇签选出马提亚与十一个使徒同列",
+      "ref": "徒 1:23",
+      "verses": "23-26",
+      "registered": true,
+      "label": "马提亚"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "复活主显现四十天应许圣灵",
+      "focus": [
+        "jesus",
+        "peter",
+        "john",
+        "james_zebedee",
+        "andrew"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-11",
+      "title": "橄榄山被云彩接去升天",
+      "focus": [
+        "jesus",
+        "peter",
+        "john",
+        "james_zebedee",
+        "andrew"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "12-14",
+      "title": "回耶路撒冷楼房同心祷告",
+      "focus": [
+        "upper_room",
+        "peter",
+        "john",
+        "james_zebedee",
+        "andrew",
+        "philip_apostle",
+        "thomas",
+        "bartholomew",
+        "matthew",
+        "james_alphaeus",
+        "simon_zealot",
+        "judas_son_of_james",
+        "mary_mother"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "15-26",
+      "title": "百二十人聚会摇签补选马提亚",
+      "focus": [
+        "upper_room",
+        "peter",
+        "john",
+        "james_zebedee",
+        "andrew",
+        "philip_apostle",
+        "thomas",
+        "bartholomew",
+        "matthew",
+        "james_alphaeus",
+        "simon_zealot",
+        "judas_son_of_james",
+        "mary_mother",
+        "joseph_barsabbas",
+        "matthias"
+      ]
+    }
+  ]
+}

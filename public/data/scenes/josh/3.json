@@ -1,0 +1,185 @@
+{
+ "book": "josh",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "约书亚清早起来和以色列众人离开什亭来到约旦河边住宿三日，吩咐百姓自洁、跟随祭司利未人抬着的约柜，并从十二支派拣选十二人。百姓离开帐棚过河时，抬约柜祭司的脚一入涨水，上流的水便在亚当城停住立起成垒；祭司在河中干地上站定，以色列众人在耶利哥对面走干地过去。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "什亭至约旦河边",
+  "ref": "书 3:1"
+ },
+ "time": {
+  "zh": "清早起行至过河之时",
+  "ref": "书 3:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "camp_tents",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -3.4,
+    -1.6
+   ],
+   "action": "约旦河边以色列营帐，百姓离开帐棚要过约旦河",
+   "ref": "书 3:14",
+   "verses": "1-14",
+   "registered": true
+  },
+  {
+   "id": "jordan_bank",
+   "asset": "building.jordan_river_bank",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.5
+   ],
+   "action": "收割日子涨过两岸的约旦河渡口，上流的水在亚当城停住立垒",
+   "ref": "书 3:15",
+   "verses": "8-17",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.2
+   ],
+   "action": "清早率众来到约旦河边，吩咐百姓自洁并命祭司抬约柜在前头过去",
+   "ref": "书 3:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "officers",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.8
+   ],
+   "action": "过了三天走遍营中，吩咐百姓看见约柜就跟着去，相离要量二千肘",
+   "ref": "书 3:2",
+   "verses": "2-4",
+   "registered": true,
+   "label": "官长"
+  },
+  {
+   "id": "priests",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.2
+   ],
+   "action": "抬约柜在百姓前头走，脚一入涨水便在约旦河中的干地上站定",
+   "ref": "书 3:6",
+   "verses": "3-17",
+   "registered": true,
+   "label": "抬柜祭司",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      1.4,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    -0.1,
+    0
+   ],
+   "action": "耶和华的约柜，由祭司利未人抬着在前头过去",
+   "ref": "书 3:6",
+   "verses": "3-17",
+   "registered": true,
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      1.8,
+      -0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chosen_twelve",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    1.3
+   ],
+   "action": "从以色列十二支派中拣选的十二个人（每支派一人）",
+   "ref": "书 3:12",
+   "verses": "12-17",
+   "registered": true,
+   "label": "十二选士"
+  },
+  {
+   "id": "israelites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    1.5
+   ],
+   "action": "在耶利哥的对面踏干地过约旦河，直到国民尽都过去",
+   "ref": "书 3:17",
+   "verses": "1-17",
+   "registered": true,
+   "label": "以色列众",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      2.6,
+      0.9
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "什亭起行至约旦河边待渡",
+   "focus": [
+    "camp_tents",
+    "joshua",
+    "officers",
+    "priests",
+    "ark",
+    "chosen_twelve",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-17",
+   "title": "约柜入河断流百姓走干地",
+   "focus": [
+    "jordan_bank",
+    "camp_tents",
+    "joshua",
+    "priests",
+    "ark",
+    "chosen_twelve",
+    "israelites"
+   ]
+  }
+ ]
+}

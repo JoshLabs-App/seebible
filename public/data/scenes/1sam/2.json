@@ -1,0 +1,217 @@
+{
+ "book": "1sam",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "哈拿在示罗献上赞美祷告后，以利加拿回拉玛，童子撒母耳穿细麻布以弗得在以利面前事奉。以利二子何弗尼、非尼哈藐视祭物并与会幕门前妇人苟合，不听年迈父亲劝阻。后有神人来见以利，责备他尊重儿子过于尊重神，预言二子必一日同死、神要另立忠心祭司。",
+ "place": {
+  "id": "ex_shiloh",
+  "zh": "示罗 · 会幕院前",
+  "ref": "撒上 2:22"
+ },
+ "time": {
+  "zh": "献年祭与平时事奉之时",
+  "ref": "撒上 2:19",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "shiloh_tabernacle",
+   "asset": "building.shiloh_tabernacle_court",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "示罗耶和华殿与会幕门前院落",
+   "ref": "撒上 2:22",
+   "verses": "1-36",
+   "registered": true
+  },
+  {
+   "id": "hannah_pray",
+   "asset": "person.hannah",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.6
+   ],
+   "action": "为得子欢欣祷告赞美耶和华",
+   "ref": "撒上 2:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "哈拿"
+  },
+  {
+   "id": "samuel_child",
+   "asset": "person.samuel.child",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.5
+   ],
+   "action": "穿细麻布以弗得在以利面前事奉，渐渐长大",
+   "ref": "撒上 2:18",
+   "verses": "11-26",
+   "registered": true,
+   "label": "撒母耳"
+  },
+  {
+   "id": "eli",
+   "asset": "person.eli",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -0.7
+   ],
+   "action": "年甚老迈，为以利加拿夫妇祝福并劝戒二子",
+   "ref": "撒上 2:22",
+   "verses": "11-36",
+   "registered": true,
+   "label": "以利"
+  },
+  {
+   "id": "elkanah_visit",
+   "asset": "person.elkanah",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    0.5
+   ],
+   "action": "先回拉玛，每年同哈拿再上示罗献年祭",
+   "ref": "撒上 2:19",
+   "verses": "11-20",
+   "registered": true,
+   "label": "以利加拿",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      -1.2,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hannah_visit",
+   "asset": "person.hannah",
+   "anchor": "center",
+   "at": [
+    -1.7,
+    0.3
+   ],
+   "action": "每年作小外袍上来带给撒母耳",
+   "ref": "撒上 2:19",
+   "verses": "19-20",
+   "registered": true,
+   "label": "哈拿",
+   "enterFrom": "hannah_pray"
+  },
+  {
+   "id": "hophni",
+   "asset": "person.hophni.prime",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.2
+   ],
+   "action": "藐视耶和华的祭物、抢夺生肉",
+   "ref": "撒上 2:12",
+   "verses": "12-25",
+   "registered": true,
+   "label": "何弗尼"
+  },
+  {
+   "id": "phinehas_eli",
+   "asset": "person.phinehas_eli.prime",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.1
+   ],
+   "action": "与会幕门前伺候的妇人苟合，不听父劝",
+   "ref": "撒上 2:12",
+   "verses": "12-25",
+   "registered": true,
+   "label": "非尼哈"
+  },
+  {
+   "id": "priest_servant",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.7
+   ],
+   "action": "正煮肉时拿着三齿叉子强取祭肉",
+   "ref": "撒上 2:13",
+   "verses": "13-16",
+   "registered": true,
+   "label": "祭司仆人"
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    0.9,
+    -1.3
+   ],
+   "action": "会幕前先烧脂油的祭坛",
+   "ref": "撒上 2:16",
+   "verses": "15-16",
+   "registered": true
+  },
+  {
+   "id": "man_of_god",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.4
+   ],
+   "action": "来见以利，宣告以利家必受降罚的警戒",
+   "ref": "撒上 2:27",
+   "verses": "27-36",
+   "registered": true,
+   "label": "神人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "哈拿欢欣颂赞神",
+   "focus": [
+    "shiloh_tabernacle",
+    "hannah_pray"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-26",
+   "title": "童子事奉 · 以利二子行恶",
+   "focus": [
+    "shiloh_tabernacle",
+    "samuel_child",
+    "eli",
+    "elkanah_visit",
+    "hannah_visit",
+    "hophni",
+    "phinehas_eli",
+    "priest_servant",
+    "altar_burnt"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "27-36",
+   "title": "神人责备 · 预言以利家受罚",
+   "focus": [
+    "shiloh_tabernacle",
+    "man_of_god",
+    "eli"
+   ]
+  }
+ ]
+}

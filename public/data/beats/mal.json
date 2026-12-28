@@ -1,0 +1,215 @@
+{
+ "version": 1,
+ "bookId": "mal",
+ "people": {
+  "malachi": {
+   "zh": "玛拉基",
+   "figureId": "malachi"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "神借玛拉基明证爱雅各恶以扫",
+    "event": "耶和华借玛拉基传默示给以色列，明言曾爱雅各、恶以扫使以东山岭荒凉，虽以东欲重建神必拆毁，以色列人必见主在境界外被尊为大。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "玛 1:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "malachi"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 6,
+    "to": 14,
+    "title": "责祭司献瞎瘸有病祭物轻慢主名",
+    "event": "严责祭司藐视神名、称神桌子可藐视，竟献瞎眼、瘸腿、有病和抢夺之祭，许愿却以残疾代公羊；宣告主是大君王，其名在外邦中必尊为大。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "玛 1:6",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "malachi"
+    ],
+    "scene": [
+     {
+      "kind": "altar",
+      "ref": "玛 1:7"
+     },
+     {
+      "kind": "temple",
+      "ref": "玛 1:10"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 9,
+    "title": "戒祭司废弃利未之约在律法徇情",
+    "event": "传诫命警告祭司若不听从荣耀主名，福分必变为咒诅；追述神曾与利未立生命平安之约，斥今祭司偏离正道使人跌倒并在律法上瞻徇情面。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "玛 2:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "malachi"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 10,
+    "to": 17,
+    "title": "斥娶外邦女子与休弃幼年盟约妻",
+    "event": "斥犹大人娶事奉外邦神的女子并以诡诈待幼年所娶盟约之妻，使前妻哭泣遮盖祭坛；又责民说行恶反蒙神喜悦，以言语烦琐神。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "玛 2:11",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "malachi"
+    ],
+    "scene": [
+     {
+      "kind": "altar",
+      "ref": "玛 2:13"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "预言立约使者忽然进殿炼利未人",
+    "event": "宣告差遣使者预备道路，主必忽然进入殿中如炼金之火、漂布之碱洁净利未人，并速速作见证警戒行邪术、奸淫、假誓及欺压孤寡寄居者。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "玛 3:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "malachi"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 7,
+    "to": 12,
+    "title": "责夺十分之一呼召送入仓库试神",
+    "event": "责通国在当纳十分之一和供物上夺取神物，呼召全然送入仓库使神家有粮，以此试试神是否敞开天窗倾福、斥责蝗虫使地成喜乐之地。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "玛 3:8",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "malachi"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "玛 3:10"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "耶路撒冷圣殿",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「耶路撒冷圣殿」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 13,
+    "to": 18,
+    "title": "斥顶撞话神立记念册分别善恶",
+    "event": "斥人称事奉神徒然顶撞主；而敬畏神者彼此谈论，神侧耳垂听并立记念册记录思念他名的人，定日必分别善人与恶人、事奉与不事奉神者。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "玛 3:16",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "malachi"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 6,
+    "title": "公义日头出现先差以利亚使心转",
+    "event": "宣告那日如烧着火炉烧尽狂傲行恶者，敬畏神名者必见公义日头出现如圈里肥犊跳跃；嘱记念摩西律法，神必先差以利亚来使父子心相转向。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "玛 4:2",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "malachi"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

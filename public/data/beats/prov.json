@@ -1,0 +1,572 @@
+{
+  "version": 1,
+  "bookId": "prov",
+  "people": {
+    "solomon": {
+      "zh": "所罗门",
+      "figureId": "solomon"
+    },
+    "agur": {
+      "zh": "亚古珥"
+    },
+    "ithiel": {
+      "zh": "以铁"
+    },
+    "ucal": {
+      "zh": "乌甲"
+    },
+    "lemuel": {
+      "zh": "利慕伊勒王"
+    },
+    "lemuel_mother": {
+      "zh": "利慕伊勒的母亲"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "敬畏耶和华是知识的开端",
+        "event": "以色列王大卫儿子所罗门阐明箴言宗旨，使人晓得智慧训诲与公平正直，并宣告敬畏耶和华是知识的开端，愚妄人藐视智慧。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "箴 1:1 记为以色列王大卫儿子所罗门的箴言，写作与宣讲地点按所罗门王宫所在以耶路撒冷示意。"
+      },
+      {
+        "from": 8,
+        "to": 33,
+        "title": "戒随恶人并听从智慧呼喊",
+        "event": "劝勉儿女听从父母教训、切勿随从强盗贪婪设伏；转而描写智慧在街市城门口呼喊，警告藐视劝戒者必吃自结之果，听从者安然居住。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "箴 1:1 记为以色列王大卫儿子所罗门的箴言，写作与宣讲地点按所罗门王宫所在以耶路撒冷示意。"
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "求智慧便明白敬畏神免恶道",
+        "event": "教导人若如寻银子般求聪明，必明白敬畏耶和华并得认识神；智慧必护卫正直人脱离奸诈人与淫妇之路，得以安居地上。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "专心仰赖耶和华莫靠己聪明",
+        "event": "嘱咐牢记慈爱诚实、专心仰赖耶和华并献初熟财物尊荣他；指出智慧胜过珍珠且作生命树，神借智慧立定大地，不可嫉妒强暴人。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "高举智慧并保守心胜过保守一切",
+        "event": "追述父亲以智慧教训自己，劝众人高举智慧必得荣冠；叮嘱不可走恶人暗道，因义人之路越照越明，且要保守己心因一生果效由此发出。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "戒淫妇谄媚当专爱幼年之妻",
+        "event": "警诫嘴唇滴蜜的淫妇终局苦如茵陈、脚踏阴间；嘱咐人远避外女，只喝自己池中水，喜悦幼年所娶之妻，免得败坏名誉。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "戒作保懒惰与神所憎七样恶",
+        "event": "劝戒替人作保当速求脱身，懒惰人当向蚂蚁学习；列举高傲眼、撒谎舌、流无辜血之手等耶和华所恨恶七件事，并重申犯奸淫必受羞辱。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "慎防淫妇诡计免如牛入死路",
+        "event": "吩咐将训诲系在指头刻在心版；描写无知少年黄昏走近妓女街巷，受多言谄媚所诱如同牛往宰杀之地，揭示她家乃是下到死亡之宫。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 36,
+        "title": "智慧呼唤并述创世之初已存",
+        "event": "智慧在城门高处呼叫，宣告其教训胜过精金，君王借她掌权；继而述说耶和华创造天地山海之时她已立在旁，寻得她的就寻得生命。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "智慧愚昧设筵：敬畏主开端",
+        "event": "对比两位设筵的妇人：智慧凿成七柱宰牲调酒邀愚蒙人弃愚入正道，宣告敬畏耶和华是智慧开端；愚昧妇人坐门口诱人偷水，客却在阴间。",
+        "placeRef": "箴 1:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 32,
+        "title": "所罗门箴言：义人与恶人对比",
+        "event": "所罗门箴言正编起首，逐句对比智慧之子与愚昧之子、殷勤手与懒惰手、义人生命泉源之口与恶人乖谬之舌，指明敬畏神使人日子加增。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "箴 10:1 记为所罗门的箴言，地点按王都耶路撒冷示意。"
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "公平法码蒙悦与慷慨反增添",
+        "event": "教导诡诈天平为神憎恶、谦逊人却有智慧；指出施散的反而增添、怜悯慈仁使己得福，而倚仗财物者必跌倒，义人所结的果子乃是生命树。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "爱管教得知识与良言能医人",
+        "event": "论喜爱管教就是喜爱知识、才德妇人是丈夫冠冕；比较说话浮躁如刀刺人而智慧舌头医人，殷勤耕种必得饱食，公义之道并无死亡。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 25,
+        "title": "听训谨守口舌与伴智慧人行",
+        "event": "论智慧子听父亲教训、谨守口者保命，指出暴得之财必耗而积蓄渐增，与智慧人同行必得智慧，不忍用杖管教儿子便是恨恶他。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "智慧妇建家室与公义使邦国高举",
+        "event": "对比建家与拆家的妇人、貌似正路至终却成死路，警戒轻易发怒显愚妄；劝人不可欺压贫寒人乃要怜悯穷乏，并宣告公义使邦国高举。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "回答柔和消怒与神眼察看善恶",
+        "event": "教导柔和回答使怒消退、吃素菜相爱胜过肥牛相恨；宣告耶和华的眼目无处不在察看善恶，恶人献祭为他憎恶，尊荣以前必有谦卑。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "人心筹算神指引与白发为荣",
+        "event": "阐明人心谋算而定事在于耶和华，人交托所作必得坚立；劝人胜过己心强如取城，良言如蜂房甜润，骄傲在败坏以先，白发在义道上是冠冕。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "干饼相安胜满屋相争与友爱",
+        "event": "言设筵相争不如干饼相安，责备一句深入聪明人心胜过打百下；论朋友乃时常亲爱、兄弟为患难而生，连愚昧人闭口静默也可算为聪明。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "神名为坚固台与生死在舌头权下",
+        "event": "警诫未听完先回答乃愚昧羞辱，指出耶和华的名是坚固台使义人奔入安稳；说明生死都在舌头权下，得贤妻是得好处，更有比弟兄亲密的朋友。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "有见识不轻易怒与怜悯贫穷",
+        "event": "言纯正贫穷人胜过愚妄富足人，人有见识就不轻易发怒；称贤惠的妻是耶和华所赐，怜悯贫穷的就是借给耶和华，趁有指望当管教儿女。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 30,
+        "title": "戒酒醉懒惰：谁能说心洁净",
+        "event": "警戒酒能使人亵慢浓酒使人喧嚷，冬季懒惰不耕到收割讨饭必无所得；重申两样法码为神憎恶，人的脚步为神所定，岂可只凭己智测度。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "王心在神手如水与公义胜祭",
+        "event": "宣告王的心在耶和华手中如陇沟水随意流转，行仁义公平比献祭更蒙悦纳；劝人远离争吵、殷勤筹划，并指出马虽预备打仗，得胜乃在乎耶和华。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "美名胜大财与听从智慧言语",
+        "event": "教导美名胜过大财、教养孩童使他走当行的道到老不偏离、不可挪移先祖所立的地界；自十七节起劝人侧耳听智慧人的言语，专心倚靠耶和华。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "戒贪财贪酒并听从父亲劝戒",
+        "event": "教导与官长同席不可贪食、莫定睛在长翅飞去的钱财；劝人买真道理不可卖去，并细述贪恋酒色终致眼红受伤仍欲寻酒的困局。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 34,
+        "title": "莫嫉妒恶人且患难胆怯力微",
+        "event": "劝人房屋因智慧建造、患难之日若胆怯力量就微小；嘱咐解救被拉去受死的人，仇敌跌倒不可欢喜，并借经过懒惰人长满荆棘的葡萄园警世。",
+        "placeRef": "箴 10:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "所罗门箴言与智慧训诲，非叙事经文，地点以耶路撒冷示意。"
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "希西家朝所录所罗门箴言",
+        "event": "犹大王希西家的人誊录的所罗门箴言开篇：教导在王前勿妄居高位、勿急于争讼，一句话说得合宜如金苹果在银网子，仇敌饿了当给他饭吃。",
+        "placeRef": "箴 25:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "箴 25:1 记为犹大王希西家的人所誊录的所罗门箴言，地点以耶路撒冷示意。"
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "警诫愚昧、懒惰与背后传舌",
+        "event": "连续比喻愚昧人得尊荣如夏雪不合时、人反复愚昧如狗转吃所吐；描绘懒惰人赖在床上且推托街上有狮子，并斥责假意谄媚与背后传舌之人。",
+        "placeRef": "箴 25:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "箴 25:1 记为犹大王希西家的人所誊录的所罗门箴言，地点以耶路撒冷示意。"
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "莫为明日自夸与铁磨铁相砺",
+        "event": "劝人勿为明日自夸，指出当面责备强如背地爱情、朋友相磨如铁磨铁；并叮嘱殷勤察看自家羊群、牛群与山羊景况，因资财不能永有，冠冕岂能存到万代。",
+        "placeRef": "箴 25:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "箴 25:1 记为犹大王希西家的人所誊录的所罗门箴言，地点以耶路撒冷示意。"
+      }
+    ],
+    "28": [
+      {
+        "from": 1,
+        "to": 28,
+        "title": "义人胆壮如狮与守律蒙恩福",
+        "event": "对比无人追赶仍逃跑的恶人与胆壮如狮的义人；指明遮掩罪过的必不亨通、承认离弃的必蒙怜恤，且赒济贫穷的必不致缺乏。",
+        "placeRef": "箴 25:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "箴 25:1 记为犹大王希西家的人所誊录的所罗门箴言，地点以耶路撒冷示意。"
+      }
+    ],
+    "29": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "没有异象民放肆与敬畏安稳",
+        "event": "警戒屡受责罚仍硬着颈项必顷刻败坏；指出没有异象民就放肆，惟遵守律法便为有福，杖打和责备使孩童得智慧，惧怕人陷入网罗，倚靠神得安稳。",
+        "placeRef": "箴 25:1",
+        "cast": [
+          "solomon"
+        ],
+        "placeId": "ke_jerusalem_temple",
+        "placeLabel": "耶路撒冷",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "箴 25:1 记为犹大王希西家的人所誊录的所罗门箴言，地点以耶路撒冷示意。"
+      }
+    ],
+    "30": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "亚古珥真言：求不贫不富",
+        "event": "亚古珥对以铁和乌甲陈言，宣告神话语句句炼净，求神只赐需用饮食以免富足不认神或贫穷偷窃；继而借蚂蚁、沙番、蝗虫、守宫等列举智慧奇物。",
+        "placeRef": "箴 30:1",
+        "cast": [
+          "agur",
+          "ithiel",
+          "ucal"
+        ],
+        "placeId": null,
+        "placeLabel": "写作地未明记",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "经文未明示亚古珥、以铁与乌甲所在之地。"
+      }
+    ],
+    "31": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "利慕伊勒王母训并颂才德妇",
+        "event": "利慕伊勒王述说母亲教训：君王不可耽迷妇女与浓酒免忘律例，当为哑巴与困苦人伸冤；后半颂赞才德妇人殷勤治家施舍，唯敬畏神当受称赞。",
+        "placeRef": "箴 31:1",
+        "cast": [
+          "lemuel",
+          "lemuel_mother"
+        ],
+        "placeId": null,
+        "placeLabel": "利慕伊勒王宫廷（地名不详）",
+        "approx": true,
+        "quiet": true,
+        "placeNote": "经文未明示利慕伊勒王所在之地。"
+      }
+    ]
+  }
+}

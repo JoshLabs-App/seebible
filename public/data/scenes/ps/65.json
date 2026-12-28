@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 65,
+  "status": "reviewed",
+  "description": "大卫在锡安向听祷告的主还愿称谢，因蒙拣选住在神院中圣殿美福而知足，赞美神安定诸山、平静海浪与万民喧哗，并降下透雨甘霖浇透犁沟，使草场羊群与山谷五谷欢呼歌唱。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 65:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 65:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 65:1",
+      "verses": "1-13",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-13",
+      "title": "锡安赞美神丰年浇灌大地",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

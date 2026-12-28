@@ -1,0 +1,237 @@
+{
+ "book": "josh",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "夏琐王耶宾联合北方诸王率大军（人数多如海边的沙）与众多马匹车辆屯聚米伦水边，约书亚率一切兵丁突然攻打大败敌军，照神吩咐砍断敌马蹄筋、焚烧车辆，并转回夺城击杀夏琐王且用火焚烧夏琐。约书亚多年征战夺取从哈拉山至巴力迦得的全地，剪除山地亚衲族人，国中从此太平没有争战。",
+ "place": {
+  "id": "ex_hazor",
+  "zh": "米伦水边与夏琐",
+  "ref": "书 11:10"
+ },
+ "time": {
+  "zh": "明日这时突袭破敌（时刻未明示）",
+  "ref": "书 11:6",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hazor_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -2.1
+   ],
+   "action": "夏琐城，素来在这诸国中是为首的",
+   "ref": "书 11:10",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "hazor_ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -2.1
+   ],
+   "action": "约书亚转回夺取杀王后用火焚烧的夏琐",
+   "ref": "书 11:11",
+   "verses": "11-15",
+   "registered": true
+  },
+  {
+   "id": "fire_torch",
+   "asset": "prop.torch_fire",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -1.5
+   ],
+   "action": "照神吩咐用火焚烧敌军车辆并焚烧夏琐",
+   "ref": "书 11:9",
+   "verses": "9-11",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua_prime_jericho_spear",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "率兵突然攻打米伦水边，砍马蹄筋焚烧车辆，转回焚毁夏琐并剪除山地亚衲族人",
+   "ref": "书 11:7",
+   "verses": "6-23",
+   "registered": true,
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -0.2,
+      0.2
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      1.2,
+      -0.3
+     ]
+    },
+    {
+     "from": 16,
+     "at": [
+      -0.6,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    1
+   ],
+   "action": "在米伦水边击杀北方联军，追赶直到西顿大城与东边米斯巴平原",
+   "ref": "书 11:7",
+   "verses": "7-23",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.4,
+      0.9
+     ]
+    },
+    {
+     "from": 16,
+     "at": [
+      -1.6,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jabin",
+   "asset": "person.jabin.prime",
+   "anchor": "center",
+   "at": [
+    1.6,
+    -0.5
+   ],
+   "action": "夏琐王，联合北方诸王屯兵米伦水边，约书亚转回用刀将他击杀",
+   "ref": "书 11:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "耶宾"
+  },
+  {
+   "id": "northern_coalition",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.5
+   ],
+   "action": "北方诸王大军（人数多如海边的沙）会合屯米伦水边，遭突袭大败",
+   "ref": "书 11:4",
+   "verses": "1-9",
+   "registered": true,
+   "label": "北方联军"
+  },
+  {
+   "id": "horses",
+   "asset": "fauna.horse.chariot",
+   "anchor": "center",
+   "count": 4,
+   "at": [
+    2.8,
+    0.4
+   ],
+   "action": "北方联军众多马匹，约书亚照神吩咐砍断其蹄筋",
+   "ref": "书 11:4",
+   "verses": "4-9",
+   "registered": true
+  },
+  {
+   "id": "chariots",
+   "asset": "prop.canaan_iron_chariot",
+   "anchor": "center",
+   "count": 2,
+   "at": [
+    3.2,
+    -0.4
+   ],
+   "action": "北方联军车辆，约书亚照神吩咐用火焚烧",
+   "ref": "书 11:4",
+   "verses": "4-9",
+   "registered": true
+  },
+  {
+   "id": "anakim",
+   "asset": "person.rephite.giant",
+   "anchor": "center",
+   "at": [
+    1.4,
+    1.1
+   ],
+   "action": "山地希伯仑等地被剪除的亚衲族人（仅迦萨、迦特、亚实突有留下的）",
+   "ref": "书 11:21",
+   "verses": "21-22",
+   "registered": true,
+   "label": "亚衲族人"
+  },
+  {
+   "id": "conquered_cities",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    2.6,
+    1.5
+   ],
+   "action": "造在山岗上未焚烧的诸王城邑与山地诸城",
+   "ref": "书 11:12",
+   "verses": "12-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "米伦水边破北方联军烧夏琐",
+   "focus": [
+    "hazor_city",
+    "hazor_ruins",
+    "fire_torch",
+    "joshua",
+    "israel_army",
+    "jabin",
+    "northern_coalition",
+    "horses",
+    "chariots",
+    "conquered_cities"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-23",
+   "title": "夺全地剪除山地亚衲族人",
+   "focus": [
+    "joshua",
+    "israel_army",
+    "anakim",
+    "conquered_cities"
+   ]
+  }
+ ]
+}

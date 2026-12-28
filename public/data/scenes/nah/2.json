@@ -1,0 +1,56 @@
+{
+ "book": "nah",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "那鸿继续预言尼尼微必遭攻打、河闸冲开、王宫冲没、城邑荒凉虚空，如狮子洞穴被拆毁。（非叙事神谕，不将未来战事与狮子比喻画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大（论尼尼微默示，示意）",
+  "ref": "鸿 2:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "鸿 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "nahum",
+   "asset": "person.nahum.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知那鸿宣讲并记下论尼尼微的默示",
+   "ref": "鸿 2:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "那鸿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "那鸿所得默示的书卷",
+   "ref": "鸿 2:1",
+   "verses": "1-13",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "预言尼尼微受攻河闸冲没倾覆",
+   "focus": [
+    "nahum",
+    "scroll"
+   ]
+  }
+ ]
+}

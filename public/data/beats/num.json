@@ -1,0 +1,1786 @@
+{
+  "version": 1,
+  "bookId": "num",
+  "people": {
+    "moses": {
+      "zh": "摩西",
+      "figureId": "moses"
+    },
+    "aaron": {
+      "zh": "亚伦",
+      "figureId": "aaron"
+    },
+    "hobab": {
+      "zh": "何巴"
+    },
+    "eldad": {
+      "zh": "伊利达"
+    },
+    "medad": {
+      "zh": "米达"
+    },
+    "miriam": {
+      "zh": "米利暗",
+      "figureId": "miriam"
+    },
+    "joshua": {
+      "zh": "约书亚",
+      "figureId": "joshua"
+    },
+    "caleb": {
+      "zh": "迦勒",
+      "figureId": "caleb"
+    },
+    "korah": {
+      "zh": "可拉"
+    },
+    "dathan": {
+      "zh": "大坍"
+    },
+    "abiram": {
+      "zh": "亚比兰"
+    },
+    "eleazar": {
+      "zh": "以利亚撒"
+    },
+    "balak": {
+      "zh": "巴勒"
+    },
+    "balaam": {
+      "zh": "巴兰",
+      "figureId": "balaam"
+    },
+    "phinehas": {
+      "zh": "非尼哈"
+    },
+    "zelophehad_daughters": {
+      "zh": "西罗非哈的女儿"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 54,
+        "title": "西奈旷野首次数点男丁",
+        "event": "出埃及第二年二月初一，神在西奈会幕晓谕摩西、亚伦数点二十岁以上能打仗的男丁，利未人不在其内。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野会幕",
+        "placeRef": "民 1:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 1:1"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 1:50"
+          },
+          {
+            "kind": "men",
+            "ref": "民 1:2"
+          },
+          {
+            "kind": "tent",
+            "ref": "民 1:52"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野会幕",
+          "clearKm": 5
+        }
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 34,
+        "title": "十二支派按纛安营起行",
+        "event": "神晓谕以色列十二支派各归本纛，分东西南北四面围绕会幕安营，并定起行先后次序。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野",
+        "placeRef": "民 2:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 2:2"
+          },
+          {
+            "kind": "men",
+            "ref": "民 2:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野",
+          "clearKm": 5
+        }
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 51,
+        "title": "利未人代以色列头生归神",
+        "event": "记亚伦与摩西后代，命利未三族在会幕四周看守器具并代替以色列一切头生的，数点后取赎银。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "民 3:1",
+        "cast": [
+          "moses",
+          "aaron",
+          "eleazar"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 3:7"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 3:31"
+          },
+          {
+            "kind": "menorah",
+            "ref": "民 3:31"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 49,
+        "title": "哥辖革顺米拉利三族职任",
+        "event": "数点三十至五十岁的哥辖、革顺、米拉利三族利未人，分配起营时包抬至圣所器具与帷幔板柱之职。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野",
+        "placeRef": "民 4:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 4:3"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 4:5"
+          },
+          {
+            "kind": "menorah",
+            "count": 1,
+            "ref": "民 4:9"
+          },
+          {
+            "kind": "showbread",
+            "count": 1,
+            "ref": "民 4:7"
+          },
+          {
+            "kind": "altar",
+            "ref": "民 4:11"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野",
+          "clearKm": 5
+        }
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "洁净营地与疑妻试水条例",
+        "event": "吩咐将大麻风与不洁者暂送营外，定赔偿赔罪之例，并晓谕丈夫起疑忌时带妻到祭司前饮苦水试察。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野",
+        "placeRef": "民 5:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "民 5:25"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野",
+          "clearKm": 5
+        }
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "拿细耳人之愿与祭司祝福",
+        "event": "晓谕男女许拿细耳人愿须戒酒、不剃发、不近死尸，并教导亚伦与众子奉耶和华名给以色列人祝福。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野",
+        "placeRef": "民 6:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 6:10"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野",
+          "clearKm": 5
+        }
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 89,
+        "title": "十二首领奉献坛与会幕礼物",
+        "event": "摩西立完帐幕行膏抹礼，十二支派首领一连十二日每日按名献上车牛与金银祭牲，行奉献坛之礼。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野会幕",
+        "placeRef": "民 7:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 7:5"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 7:89"
+          },
+          {
+            "kind": "altar",
+            "ref": "民 7:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野会幕",
+          "clearKm": 5
+        }
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 26,
+        "title": "灯台点灯与利未人洁净就职",
+        "event": "吩咐亚伦使金灯台七灯向灯台前发光，并为利未人行弹水剃毛与摇祭洁净礼，定二十五岁至五十岁事奉。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野",
+        "placeRef": "民 8:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 8:9"
+          },
+          {
+            "kind": "menorah",
+            "count": 1,
+            "ref": "民 8:2"
+          },
+          {
+            "kind": "men",
+            "ref": "民 8:9"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野",
+          "clearKm": 5
+        }
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "第二年正月守逾越节",
+        "event": "第二年正月十四日黄昏，以色列人在西奈旷野守逾越节，并为摸死尸不洁或远行者另定二月十四日补守。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野",
+        "placeRef": "民 9:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 15,
+        "to": 23,
+        "title": "云彩与火柱引领安营起行",
+        "event": "帐幕立起时云彩遮盖其上、夜间如火；云彩几时停住百姓就安营，云彩几时上升他们就起行。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野",
+        "placeRef": "民 9:15",
+        "cast": [],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 9:15"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 9:15"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野",
+          "clearKm": 5
+        }
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "造两枝银号招聚与起行",
+        "event": "神吩咐摩西用银子锤出两枝号，用以招聚全会众、传令各营起行、争战求救及节期献祭。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈旷野",
+        "placeRef": "民 10:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 10:3"
+          },
+          {
+            "kind": "men",
+            "ref": "民 10:2"
+          },
+          {
+            "kind": "shofar",
+            "ref": "民 10:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈旷野",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 11,
+        "to": 36,
+        "title": "云彩上升离开西奈往巴兰",
+        "event": "二月二十日云彩从法柜帐幕收上去，以色列人按站口离开西奈旷野；摩西邀何巴同行，云彩停在巴兰旷野。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈 → 巴兰旷野",
+        "placeRef": "民 10:12",
+        "cast": [
+          "moses",
+          "hobab"
+        ],
+        "toPlaceId": "ex_paran",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 10:14"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 10:11"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 10:11"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈旷野会幕营地；台口取传统西奈山北侧拉哈平原示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "label": "西奈 → 巴兰旷野",
+          "clearKm": 5
+        }
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "他备拉火烧与厌吗哪求肉",
+        "event": "百姓发怨言遭火烧营边，摩西祷告火才熄；闲杂人大起贪欲哭号要肉吃，摩西向神诉苦担子太重。",
+        "placeId": "ex_paran",
+        "placeLabel": "他备拉",
+        "placeRef": "民 11:3",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 11:4"
+          },
+          {
+            "kind": "tent",
+            "ref": "民 11:10"
+          }
+        ],
+        "placeNote": "经文记在巴兰旷野营地（他备拉、基博罗哈他瓦、哈洗录一带）；台口取巴兰旷野示意。",
+        "stage": {
+          "lat": 29.85,
+          "lon": 34.15,
+          "label": "他备拉",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 16,
+        "to": 35,
+        "title": "七十长老受感与鹌鹑降下",
+        "event": "神拣选七十长老分担重任，伊利达和米达在营里受感说话；大风吹来鹌鹑铺满营地，百姓因贪欲遭击杀。",
+        "placeId": "ex_paran",
+        "placeLabel": "基博罗哈他瓦至哈洗录",
+        "placeRef": "民 11:34",
+        "cast": [
+          "moses",
+          "eldad",
+          "medad",
+          "joshua"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 11:32"
+          },
+          {
+            "kind": "quail",
+            "ref": "民 11:31"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 11:16"
+          }
+        ],
+        "placeNote": "经文记在巴兰旷野营地（他备拉、基博罗哈他瓦、哈洗录一带）；台口取巴兰旷野示意。",
+        "stage": {
+          "lat": 29.85,
+          "lon": 34.15,
+          "label": "基博罗哈他瓦至哈洗录",
+          "clearKm": 5
+        }
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "米利暗亚伦毁谤与迁巴兰",
+        "event": "米利暗和亚伦因摩西娶古实女子而毁谤他，米利暗长出大麻风关锁七日，此后百姓从哈洗录迁入巴兰旷野。",
+        "placeId": "ex_paran",
+        "placeLabel": "哈洗录与巴兰",
+        "placeRef": "民 12:16",
+        "cast": [
+          "moses",
+          "miriam",
+          "aaron"
+        ],
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 12:4"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在巴兰旷野营地（他备拉、基博罗哈他瓦、哈洗录一带）；台口取巴兰旷野示意。",
+        "stage": {
+          "lat": 29.85,
+          "lon": 34.15,
+          "label": "哈洗录与巴兰",
+          "clearKm": 5
+        }
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 25,
+        "title": "巴兰打发十二探子窥迦南",
+        "event": "摩西从巴兰旷野打发约书亚、迦勒等十二支派首领北上窥探迦南，经希伯仑砍一挂葡萄，四十天满归回。",
+        "placeId": "ex_paran",
+        "placeLabel": "巴兰 → 迦南",
+        "placeRef": "民 13:3",
+        "cast": [
+          "moses",
+          "joshua",
+          "caleb"
+        ],
+        "toPlaceId": "gen_hebron",
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "民 13:20"
+          },
+          {
+            "kind": "city",
+            "ref": "民 13:22"
+          },
+          {
+            "kind": "fig",
+            "ref": "民 13:23"
+          },
+          {
+            "kind": "grapevine",
+            "ref": "民 13:23"
+          },
+          {
+            "kind": "pomegranate",
+            "ref": "民 13:23"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在巴兰旷野营地（他备拉、基博罗哈他瓦、哈洗录一带）；台口取巴兰旷野示意。",
+        "stage": {
+          "lat": 29.85,
+          "lon": 34.15,
+          "label": "巴兰 → 迦南",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 26,
+        "to": 33,
+        "title": "探子回加低斯报恶信",
+        "event": "探子回到巴兰旷野的加低斯汇报迦南流奶与蜜却城坚人伟；迦勒力主上去得地，其余探子却报恶信。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "加低斯",
+        "placeRef": "民 13:26",
+        "cast": [
+          "moses",
+          "aaron",
+          "caleb",
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 13:26"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "加低斯",
+          "clearKm": 5
+        }
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 38,
+        "title": "百姓哭号叛逆被判漂流四十年",
+        "event": "全会众彻夜哭号欲立首领回埃及，约书亚与迦勒撕裂衣服力劝；神判二十岁以上发怨言者必倒毙旷野四十年。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "加低斯",
+        "placeRef": "民 14:1",
+        "cast": [
+          "moses",
+          "aaron",
+          "joshua",
+          "caleb"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 14:1"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 14:10"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "加低斯",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 39,
+        "to": 45,
+        "title": "擅自上山迎战亚玛力人败退",
+        "event": "百姓不听摩西劝阻擅自上山顶进攻，约柜与摩西未出营，结果被亚玛力人和迦南人杀退直到何珥玛。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "加低斯北山",
+        "placeRef": "民 14:44",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 14:45"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 14:44"
+          }
+        ],
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "加低斯北山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 41,
+        "title": "进迦南后献祭与衣繸纪念例",
+        "event": "晓谕进应许地后同献素祭奠祭、误犯与擅敢犯罪的分别，以及在衣服边上做繸子佩蓝细带子以记念诫命。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "旷野营地",
+        "placeRef": "民 15:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "approx": true,
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 15:24"
+          }
+        ],
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "旷野营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "可拉一党叛变地裂吞灭",
+        "event": "可拉、大坍、亚比兰与二百五十首领攻击摩西、亚伦；地开口吞灭叛党帐棚与家眷，火烧灭献香二百五十人。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "旷野营地",
+        "placeRef": "民 16:1",
+        "cast": [
+          "moses",
+          "aaron",
+          "korah",
+          "dathan",
+          "abiram"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "民 16:26"
+          },
+          {
+            "kind": "men",
+            "ref": "民 16:19"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 16:18"
+          }
+        ],
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "旷野营地",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 36,
+        "to": 50,
+        "title": "瘟疫起与亚伦拿香炉止灾",
+        "event": "全会众次日怨恨摩西、亚伦，瘟疫在营中发作；亚伦照摩西话拿盛火香炉站在活人与死人中间，瘟疫止住。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "旷野营地",
+        "placeRef": "民 16:46",
+        "cast": [
+          "moses",
+          "aaron",
+          "eleazar"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 16:41"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 16:42"
+          },
+          {
+            "kind": "altar",
+            "ref": "民 16:46"
+          }
+        ],
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "旷野营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "亚伦的杖发芽开花结熟杏",
+        "event": "十二支派首领各拿一杖放法柜前；次日亚伦的杖竟发芽、生苞、开花并结熟杏，留作警戒背叛之人的记号。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "旷野会幕",
+        "placeRef": "民 17:7",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 17:4"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 17:4"
+          },
+          {
+            "kind": "almond",
+            "ref": "民 17:8"
+          }
+        ],
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "旷野会幕",
+          "clearKm": 5
+        }
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 32,
+        "title": "祭司与利未人的职分和供给",
+        "event": "神晓谕亚伦和子孙担当圣所罪孽、利未人辅佐服事，并在以色列中无分地业，专以十一奉献与举祭为产业。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "旷野会幕",
+        "placeRef": "民 18:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "approx": true,
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 18:2"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "民 18:2"
+          },
+          {
+            "kind": "altar",
+            "ref": "民 18:17"
+          }
+        ],
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "旷野会幕",
+          "clearKm": 5
+        }
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 22,
+        "title": "红母牛灰除污秽之水的条例",
+        "event": "晓谕以利亚撒牵无残疾纯红母牛在营外宰杀烧灰，调成除污秽的水，用以洁净摸过死尸与骨骸的人。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "旷野营地",
+        "placeRef": "民 19:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "approx": true,
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 19:4"
+          },
+          {
+            "kind": "tent",
+            "ref": "民 19:14"
+          }
+        ],
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "旷野营地",
+          "clearKm": 5
+        }
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "米利暗离世与击打磐石出水",
+        "event": "全会众到寻的旷野加低斯，米利暗死并葬在那里；百姓争闹缺水，摩西两次击打磐石出水，因未尊神为圣受责。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "加低斯",
+        "placeRef": "民 20:1",
+        "cast": [
+          "moses",
+          "aaron",
+          "miriam"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 20:2"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 20:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "加低斯",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 14,
+        "to": 21,
+        "title": "以东王拒绝以色列人借道",
+        "event": "摩西从加低斯差使者请求以东王准许走大道过境，承诺不走田地葡萄园也不喝井水；以东王率重兵强硬拒绝。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "加低斯",
+        "placeRef": "民 20:14",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "加低斯",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 22,
+        "to": 29,
+        "title": "往何珥山与亚伦交衣离世",
+        "event": "会众从加低斯起行到何珥山；摩西与亚伦、以利亚撒上山顶，将大祭司圣衣脱给以利亚撒穿上，亚伦死在山顶。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "加低斯 → 何珥山",
+        "placeRef": "民 20:22",
+        "cast": [
+          "moses",
+          "aaron",
+          "eleazar"
+        ],
+        "toPlaceId": "ex_mount_hor",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 20:22"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在加低斯（寻的旷野）；台口取加低斯绿洲旷野营地示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "加低斯 → 何珥山",
+          "clearKm": 5
+        }
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "败亚拉得王并起名何珥玛",
+        "event": "南地迦南人亚拉得王截击以色列人并掳去几人，以色列人向神许愿后打败他们、毁灭其城，起名何珥玛。",
+        "placeId": "ex_kadesh",
+        "placeLabel": "南地边境",
+        "placeRef": "民 21:1",
+        "cast": [],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 21:1"
+          },
+          {
+            "kind": "city",
+            "ref": "民 21:2"
+          }
+        ],
+        "placeNote": "经文记在南地边境（亚他林路至何珥玛）；台口暂借加低斯一带示意。",
+        "stage": {
+          "lat": 30.65,
+          "lon": 34.42,
+          "label": "南地边境",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 4,
+        "to": 9,
+        "title": "绕以东地与举起铜蛇",
+        "event": "百姓从何珥山走红海路绕过以东地，因烦躁埋怨遭火蛇咬伤；摩西祷告后依命造铜蛇挂在杆上，望者得活。",
+        "placeId": "ex_ezion_geber",
+        "placeLabel": "绕以东旷野路",
+        "placeRef": "民 21:4",
+        "cast": [
+          "moses"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 21:6"
+          },
+          {
+            "kind": "serpent",
+            "ref": "民 21:6"
+          }
+        ],
+        "placeNote": "经文记绕以东地往红海的路旷野中；台口取以旬迦别北侧干地旷野示意。",
+        "stage": {
+          "lat": 29.62,
+          "lon": 35.02,
+          "label": "绕以东旷野路",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 10,
+        "to": 20,
+        "title": "经亚嫩谷北上与比珥井之歌",
+        "event": "以色列人经阿伯、以耶亚巴琳、撒烈谷与亚嫩河，在比珥井欢唱涌水之歌，经玛他拿与毗斯迦山顶前。",
+        "placeId": "ex_arnon",
+        "placeLabel": "亚嫩河谷",
+        "placeRef": "民 21:13",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "民 21:16"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在亚嫩河谷北上旷野；台口取亚嫩河谷示意。",
+        "stage": {
+          "lat": 31.46,
+          "lon": 35.74,
+          "label": "亚嫩河谷",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 21,
+        "to": 32,
+        "title": "败亚摩利王西宏夺取希实本",
+        "event": "以色列人差使者求亚摩利王西宏准许借王道，西宏不肯反在雅杂交战；以色列人用刀杀败他，夺取希实本和属下城邑。",
+        "placeId": "ex_heshbon",
+        "placeLabel": "希实本",
+        "placeRef": "民 21:25",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 21:23"
+          },
+          {
+            "kind": "city",
+            "ref": "民 21:25"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在亚摩利王西宏所据希实本一带；台口取希实本干地高台示意。",
+        "stage": {
+          "lat": 31.8,
+          "lon": 35.81,
+          "label": "希实本",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 33,
+        "to": 35,
+        "title": "在以得来败巴珊王噩",
+        "event": "以色列人转回向巴珊去，在以得来与巴珊王噩交战，击杀他与众民，得了巴珊全地。",
+        "placeId": "ex_edrei",
+        "placeLabel": "以得来",
+        "placeRef": "民 21:33",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 21:33"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在巴珊以得来；台口取以得来平原示意。",
+        "stage": {
+          "lat": 32.62,
+          "lon": 36.1,
+          "label": "以得来",
+          "clearKm": 5
+        }
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 21,
+        "title": "摩押王巴勒重金召巴兰咒诅",
+        "event": "以色列人在摩押平原安营，巴勒畏惧并两次差使臣往大河边毗夺召巴兰来咒诅以色列；神准巴兰随行但须听命。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 22:1",
+        "cast": [
+          "balak",
+          "balaam"
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 22,
+        "to": 41,
+        "title": "驴开口责巴兰与巴勒相迎",
+        "event": "巴兰骑驴前往途中，使者拔刀阻路，驴开口说话责问巴兰；巴兰至亚嫩边界见巴勒，次晨同上巴力高处看营。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押",
+        "placeRef": "民 22:36",
+        "cast": [
+          "balaam",
+          "balak"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "count": 1,
+            "ref": "民 22:23"
+          },
+          {
+            "kind": "vineyard",
+            "ref": "民 22:24"
+          },
+          {
+            "kind": "city",
+            "ref": "民 22:36"
+          },
+          {
+            "kind": "cattle",
+            "ref": "民 22:40"
+          },
+          {
+            "kind": "sheep",
+            "ref": "民 22:40"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押",
+          "clearKm": 5
+        }
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 26,
+        "title": "巴兰前两次筑坛反为以色列祝福",
+        "event": "巴勒带巴兰先后在巴力高处与琐腓田毗斯迦山顶各筑七座坛献公牛公羊；巴兰受神感化，两次开口反祝福以色列。",
+        "placeId": "ex_nebo",
+        "placeLabel": "毗斯迦山顶",
+        "placeRef": "民 23:14",
+        "cast": [
+          "balak",
+          "balaam"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "count": 7,
+            "ref": "民 23:1"
+          },
+          {
+            "kind": "cattle",
+            "count": 7,
+            "ref": "民 23:1"
+          },
+          {
+            "kind": "sheep",
+            "count": 7,
+            "ref": "民 23:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在毗斯迦山顶或毗珥山顶下望旷野；台口取尼波山脊高处示意。",
+        "stage": {
+          "lat": 31.767,
+          "lon": 35.725,
+          "label": "毗斯迦山顶",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 27,
+        "to": 30,
+        "title": "巴勒领巴兰上毗珥山顶再筑坛",
+        "event": "巴勒又领巴兰到毗珥山顶筑七座坛，在每座坛上献一只公牛和一只公羊。",
+        "placeId": "ex_nebo",
+        "placeLabel": "毗珥山顶",
+        "placeRef": "民 23:28",
+        "cast": [
+          "balak",
+          "balaam"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "count": 7,
+            "ref": "民 23:29"
+          },
+          {
+            "kind": "cattle",
+            "count": 7,
+            "ref": "民 23:30"
+          },
+          {
+            "kind": "sheep",
+            "count": 7,
+            "ref": "民 23:30"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在毗斯迦山顶或毗珥山顶下望旷野；台口取尼波山脊高处示意。",
+        "stage": {
+          "lat": 31.767,
+          "lon": 35.725,
+          "label": "毗珥山顶",
+          "clearKm": 5
+        }
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 25,
+        "title": "巴兰再祝与雅各之星预言",
+        "event": "巴兰面向旷野见以色列安营，受圣灵感动歌颂雅各帐棚之美，预言有星出于雅各、有杖兴于以色列，后各自回去。",
+        "placeId": "ex_nebo",
+        "placeLabel": "毗珥山顶",
+        "placeRef": "民 24:1",
+        "cast": [
+          "balaam",
+          "balak"
+        ],
+        "scene": [
+          {
+            "kind": "tent",
+            "ref": "民 24:5"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在毗斯迦山顶或毗珥山顶下望旷野；台口取尼波山脊高处示意。",
+        "stage": {
+          "lat": 31.767,
+          "lon": 35.725,
+          "label": "毗珥山顶",
+          "clearKm": 5
+        }
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 18,
+        "title": "什亭拜巴力毗珥与非尼哈刺人",
+        "event": "百姓在什亭与摩押女子行淫并拜巴力毗珥惹神降瘟疫；亚伦孙非尼哈拿枪刺死犯淫行者止息瘟疫，得永远祭司约。",
+        "placeId": "ex_nebo",
+        "placeLabel": "什亭（摩押平原）",
+        "placeRef": "民 25:1",
+        "cast": [
+          "moses",
+          "phinehas"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 25:6"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 25:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "什亭（摩押平原）",
+          "clearKm": 5
+        }
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 65,
+        "title": "摩押平原第二次数点民数",
+        "event": "瘟疫后神命摩西与以利亚撒在摩押平原数点二十岁以上男丁共六十万零一千七百三十名，上一代唯存迦勒与约书亚。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 26:3",
+        "cast": [
+          "moses",
+          "eleazar"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 26:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "西罗非哈五女求分产业",
+        "event": "玛拿西支派西罗非哈五个女儿向摩西与全会众恳求父亲无子时由女儿承受产业，神准她们的请求立为律例。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原会幕前",
+        "placeRef": "民 27:2",
+        "cast": [
+          "moses",
+          "eleazar",
+          "zelophehad_daughters"
+        ],
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 27:2"
+          },
+          {
+            "kind": "men",
+            "ref": "民 27:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原会幕前",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 12,
+        "to": 23,
+        "title": "亚巴琳山望地与按手立约书亚",
+        "event": "神命摩西上亚巴琳山望应许地并预告归列祖，随后按摩西所求在祭司以利亚撒与会众前按手立约书亚作接班人。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 27:18",
+        "cast": [
+          "moses",
+          "eleazar",
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 27:22"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "28": [
+      {
+        "from": 1,
+        "to": 31,
+        "title": "常献、安息日、月朔与初春节祭",
+        "event": "神重新晓谕每日早晚常献燔祭、每安息日双倍献祭、每月朔献祭，以及正月逾越节与七七节的定例。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 28:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "29": [
+      {
+        "from": 1,
+        "to": 40,
+        "title": "七月吹角、赎罪与住棚节祭",
+        "event": "晓谕七月初一吹角节、初十赎罪日以及十五日起连守七日住棚节加第八日严肃会所当献的各样祭物。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 29:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "shofar",
+            "ref": "民 29:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "30": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "男许愿必行与女许愿父夫废立例",
+        "event": "摩西晓谕各支派首领关于许愿与起誓的条例，男子当照口所出而行，幼女与已嫁妇人的愿由父或夫当日定准。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 30:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "31": [
+      {
+        "from": 1,
+        "to": 54,
+        "title": "派兵讨伐米甸并与军民分战利品",
+        "event": "每支派出一千人随非尼哈出征米甸，杀五王及巴兰、烧毁城邑并夺大量牲畜金器；摩西与以利亚撒按例平分献神。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 31:12",
+        "cast": [
+          "moses",
+          "eleazar",
+          "phinehas"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 31:5"
+          },
+          {
+            "kind": "sheep",
+            "ref": "民 31:32"
+          },
+          {
+            "kind": "cattle",
+            "ref": "民 31:33"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "民 31:34"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "民 31:54"
+          },
+          {
+            "kind": "shofar",
+            "ref": "民 31:6"
+          },
+          {
+            "kind": "city",
+            "ref": "民 31:10"
+          },
+          {
+            "kind": "fortress",
+            "ref": "民 31:10"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "32": [
+      {
+        "from": 1,
+        "to": 42,
+        "title": "流便迦得求分河东雅谢基列地",
+        "event": "流便、迦得两支派因牲畜众多求分约旦河东地，摩西责后见其愿带兵器先行过河助战，便连同玛拿西半支派一并受地。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 32:2",
+        "cast": [
+          "moses",
+          "eleazar",
+          "joshua"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "民 32:1"
+          },
+          {
+            "kind": "sheep",
+            "ref": "民 32:24"
+          },
+          {
+            "kind": "city",
+            "ref": "民 32:33"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "33": [
+      {
+        "from": 1,
+        "to": 49,
+        "title": "重述出埃及至摩押四十二站路程",
+        "event": "摩西遵神命记下以色列人从兰塞起行、经红海边、西奈与寻的旷野直到摩押平原亚伯什亭的全程站口。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原（回顾行程）",
+        "placeRef": "民 33:48",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "民 33:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原（回顾行程）",
+          "clearKm": 5
+        }
+      },
+      {
+        "from": 50,
+        "to": 56,
+        "title": "嘱咐过河赶出居民毁偶像分地",
+        "event": "神在摩押平原约旦河边吩咐过河后要赶出迦南一切居民、毁尽偶像丘坛，并按拈阄与宗族大小分地。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 33:50",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "34": [
+      {
+        "from": 1,
+        "to": 29,
+        "title": "划定迦南四境与分地十族首领",
+        "event": "神划定迦南地东西南北四界，并指定祭司以利亚撒、约书亚与每支派各一位首领负责替以色列人分地为业。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 34:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "35": [
+      {
+        "from": 1,
+        "to": 34,
+        "title": "划出利未四十八城与六座逃城",
+        "event": "晓谕从各支派产业中拨四十八座城连郊野给利未人居住，其中河东河西各设三座逃城，使误杀人者可逃往保全性命。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 35:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ],
+    "36": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "承受产业女子只嫁本支派条例",
+        "event": "基列族长反映女子外嫁会使产业归入别支派，摩西遂定例凡承受产业的女子须嫁本宗族支派人，西罗非哈诸女照行。",
+        "placeId": "ex_nebo",
+        "placeLabel": "摩押平原",
+        "placeRef": "民 36:1",
+        "cast": [
+          "moses",
+          "zelophehad_daughters"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在约旦河东摩押平原（什亭、耶利哥对面）；台口取河东干地平原示意。",
+        "stage": {
+          "lat": 31.835,
+          "lon": 35.635,
+          "label": "摩押平原",
+          "clearKm": 5
+        }
+      }
+    ]
+  }
+}

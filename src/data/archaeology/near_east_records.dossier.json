@@ -1,0 +1,1696 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "near_east_records",
+  "tier": "A",
+  "kind": "theme",
+  "exhibitsOnly": true,
+  "nameZh": "古近东碑铭与泥版",
+  "nameEn": "Ancient Near Eastern Inscriptions and Tablets",
+  "decisionRef": "D-558",
+  "anchor": {
+    "lat": 33.5,
+    "lon": 42.5,
+    "elevationM": 0,
+    "climateZone": "出土地遍及伊拉克、伊朗、叙利亚、以色列与埃及"
+  },
+  "frozenSourceManifest": "docs/sources-frozen/near_east_records/manifest.json",
+  "museumProfile": {
+    "summaryZh": "37 件两河流域、叙利亚、迦南与埃及的碑刻、泥版和浮雕。它们不是圣经的一部分，却写着圣经里出现的国王、城邑、神明和法律习惯，让人看到经文当时的世界。每件写明怎么发现、现藏哪里、与经文的关系，也写明学者还在争论什么。",
+    "historicalArcSummary": "这些文物是旁证：能说明圣经提到的人、地、事所处的时代和环境，也能让人看到相似的故事和法律怎样在近东流传；它们不能代替经文，也不能证明经文的每个细节。相似不等于抄袭，证据不足的地方照实写不确定。",
+    "eraOverviews": {
+      "n_early": {
+        "titleZh": "列祖时代的两河与迦南",
+        "periodLabel": "约前 18–前 13 世纪",
+        "summaryZh": "汉谟拉比的法律、洪水的传说，以及乌加列的巴力神话。",
+        "keyScriptures": [
+          "创 6:14",
+          "出 21:23",
+          "士 2:13"
+        ],
+        "certainty": "主流拟定"
+      },
+      "n_assyria": {
+        "titleZh": "列王时代与亚述兴起",
+        "periodLabel": "约前 10–前 7 世纪",
+        "summaryZh": "基色历法石片，非利士城邑以革伦的铭文、亚兰王的石碑、亚述王提革拉毗列色的浮雕，以及古实王特哈加。",
+        "keyScriptures": [
+          "撒上 5:10",
+          "王下 13:24",
+          "王下 16:9",
+          "王下 19:9"
+        ],
+        "certainty": "考古确凿"
+      },
+      "n_babylon": {
+        "titleZh": "巴比伦与波斯",
+        "periodLabel": "约前 6 世纪",
+        "summaryZh": "巴比伦人画的世界地图，和记下巴比伦怎样落入居鲁士手里的编年泥版。",
+        "keyScriptures": [
+          "创 8:4",
+          "但 5:30"
+        ],
+        "certainty": "考古确凿"
+      }
+    },
+    "cards": [
+      {
+        "id": "code_of_hammurabi",
+        "nameZh": "汉谟拉比法典石碑",
+        "nameEn": "Code of Hammurabi",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Hammurabi",
+          "transliteration": "Hammurabi",
+          "meaningZh": "汉谟拉比"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "玄武岩石碑，高约 2.25 米，刻 282 条法律"
+        },
+        "scriptureRefs": [
+          "出 21:23",
+          "出 21:24",
+          "申 19:21"
+        ],
+        "ancientTextRefs": [
+          "汉谟拉比法典"
+        ],
+        "keyVerse": {
+          "ref": "出 21:24",
+          "textZh": "以眼还眼，以牙还牙，以手还手，以脚还脚，"
+        },
+        "archaeologySummary": "巴比伦王汉谟拉比（约前 1792–前 1750 年在位）刻的法律石碑，顶上浮雕是王站在太阳与公义之神沙玛什面前，下面是用阿卡德文楔形字刻的序言、法条和结语。",
+        "discovery": "石碑后来被埃兰王掠到书珊（苏撒）。1901 年 12 月至 1902 年 1 月，法国考古队（雅克·德·摩根主持）在书珊卫城的土丘上找到碎块，由神父舍伊尔（Jean-Vincent Scheil）整理发表。",
+        "nowAt": "法国卢浮宫（Sb 8）",
+        "scriptureLink": "法条里有“以眼还眼”一类的同态复仇（第 196–200 条）；摩西律法里也有同样的句子（出 21:23–25；申 19:21）。可见这种写法在近东的法律传统里早已通行。",
+        "debate": "两部法律在体例和个别条文上相近，但内容和立法的神学背景不同：圣经的律法立在与神的盟约上。学者一般认为是共同的近东法律传统，而不是以色列人抄了汉谟拉比。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.19,
+          "lon": 48.2578
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "exod",
+          "chapter": 21,
+          "eraLabel": "书珊（苏撒）卫城遗址"
+        },
+        "sourceIds": [
+          "src_ne_code_of_hammurabi",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "gilgamesh_flood_tablet",
+        "nameZh": "吉尔伽美什史诗洪水泥版（第十一块）",
+        "nameEn": "Gilgamesh Flood Tablet (Tablet XI)",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Gilgameš",
+          "transliteration": "Gilgameš",
+          "meaningZh": "吉尔伽美什"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "泥版，两栏楔形字，字迹细密"
+        },
+        "scriptureRefs": [
+          "创 6:14",
+          "创 8:4",
+          "创 8:8"
+        ],
+        "ancientTextRefs": [
+          "吉尔伽美什史诗第十一块泥版（大英博物馆 K.3375）"
+        ],
+        "keyVerse": {
+          "ref": "创 8:8",
+          "textZh": "他又放出一只鸽子去，要看看水从地上退了没有。"
+        },
+        "archaeologySummary": "亚述巴尼拔王宫图书馆里的一块阿卡德文泥版，约前 7 世纪抄写。上面是乌特那庇什提姆讲洪水的故事：神要毁灭人类，他造船带着家人和各样活物躲避，船停在山上，他先后放出鸽子、燕子和乌鸦。",
+        "discovery": "一般认为是 1850 年代前后在尼尼微（库云吉克）的亚述巴尼拔图书馆遗址出土，经拉萨姆（Hormuzd Rassam）等人的发掘送到伦敦。1872 年大英博物馆的乔治·史密斯（George Smith）读出洪水故事，当年底向公众宣布。",
+        "nowAt": "大英博物馆（K.3375）",
+        "scriptureLink": "故事里的造船、停在山上、放鸟探水，与创世记 6–8 章的洪水记载有相似之处，例如放出鸽子（创 8:8–12）。两河流域还有更早的洪水故事版本。",
+        "debate": "相似是共同的古老传说，还是一方影响了另一方，学者看法不一。两者的神学差别很大：创世记只有一位神，以人的败坏为洪水的原因；史诗里是众神争吵。泥版不能证明洪水的范围与年代。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 36.3594,
+          "lon": 43.1525
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 8,
+          "eraLabel": "尼尼微库云吉克遗址"
+        },
+        "sourceIds": [
+          "src_ne_gilgamesh_flood_tablet",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "baal_thunderbolt_stele",
+        "nameZh": "手持雷霆的巴力石碑（乌加列）",
+        "nameEn": "Baal with Thunderbolt Stele",
+        "originalTerm": {
+          "lang": "ugaritic",
+          "script": "Baʿlu",
+          "transliteration": "Baʿlu",
+          "meaningZh": "巴力，主、风暴之神"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "石灰岩石碑，高约 1.4 米"
+        },
+        "scriptureRefs": [
+          "士 2:13",
+          "王上 18:21",
+          "诗 29:3"
+        ],
+        "ancientTextRefs": [
+          "乌加列巴力神话（KTU 1.1–1.6）"
+        ],
+        "keyVerse": {
+          "ref": "士 2:13",
+          "textZh": "并离弃耶和华，去事奉巴力和亚斯他录。"
+        },
+        "archaeologySummary": "叙利亚北部乌加列古城出土的石灰岩浮雕，约前 14 至前 13 世纪。刻着风暴之神巴力一手举着木棒，一手握着长出枝叶的雷电，脚下是海浪和山。",
+        "discovery": "1932 年法国考古学家舍费尔（Claude Schaeffer）在乌加列（今叙利亚拉斯沙姆拉）的巴力神庙一带发掘出来。",
+        "nowAt": "法国卢浮宫（AO 15775）",
+        "scriptureLink": "圣经说以色列人离弃耶和华去侍奉巴力（士 2:13），以利亚在迦密山与巴力的先知对质（王上 18:21）。这块石碑让人看到巴力在迦南周边是怎样被描绘的：执掌雷雨、降雨丰收的神。",
+        "debate": "石碑上的神叫巴力还是哈达德（同是风暴之神），学者有不同称呼，一般仍称“巴力”。乌加列在圣经地域之外，不是以色列人当时敬拜的实物，只是同一文化圈的参照。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 35.6019,
+          "lon": 35.7867
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "judg",
+          "chapter": 2,
+          "eraLabel": "乌加列（拉斯沙姆拉）遗址"
+        },
+        "sourceIds": [
+          "src_ne_baal_thunderbolt_stele",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "ugaritic_baal_tablet",
+        "nameZh": "乌加列文巴力神话泥版",
+        "nameEn": "Ugaritic Baal Cycle Tablet",
+        "originalTerm": {
+          "lang": "ugaritic",
+          "script": "lšn ugrt",
+          "transliteration": "lšn ugrt",
+          "meaningZh": "乌加列语"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "泥版，用 30 个字母的楔形字母书写"
+        },
+        "scriptureRefs": [
+          "王上 18:21",
+          "诗 104:3",
+          "士 2:13"
+        ],
+        "ancientTextRefs": [
+          "乌加列神话诗（KTU 1.1–1.6）"
+        ],
+        "keyVerse": {
+          "ref": "诗 104:3",
+          "textZh": "在水中立楼阁的栋梁，用云彩为车辇，借着风的翅膀而行，"
+        },
+        "archaeologySummary": "叙利亚乌加列出土的泥版，约前 14 世纪，用楔形字母写成的迦南神话诗。讲风暴之神巴力战胜海神、建成宫殿、又败给死神莫特后复活。",
+        "discovery": "1929 年起，法国考古队在乌加列（拉斯沙姆拉）的宫殿和神庙区陆续发掘出数以千计的泥版，从此人们才有了迦南宗教的原始文献。",
+        "nowAt": "法国卢浮宫等处（大马士革国家博物馆也有）",
+        "scriptureLink": "圣经说耶和华“用云彩为车辇”（诗 104:3），而“云上驾车者”在乌加列文献里正是巴力的称号；以利亚与巴力先知的对质（王上 18 章）也发生在这样的信仰背景里。",
+        "debate": "诗篇与乌加列文的相似是共用古迦南语的诗歌形式，还是直接借用，学者看法不一；不能由此推出以色列的信仰来自迦南神话。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 35.6019,
+          "lon": 35.7867
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1kgs",
+          "chapter": 18,
+          "eraLabel": "乌加列（拉斯沙姆拉）遗址"
+        },
+        "sourceIds": [
+          "src_ne_ugaritic_baal_tablet",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "ekron_inscription",
+        "nameZh": "以革伦王室奉献铭文",
+        "nameEn": "Ekron Royal Dedicatory Inscription",
+        "originalTerm": {
+          "lang": "phoenician",
+          "script": "עקרן",
+          "transliteration": "ʿAqron",
+          "meaningZh": "以革伦"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "石灰岩残石，5 行腓尼基文刻字"
+        },
+        "scriptureRefs": [
+          "撒上 5:10",
+          "撒上 6:17",
+          "书 13:3"
+        ],
+        "ancientTextRefs": [
+          "以革伦铭文（Ekron 1996）"
+        ],
+        "keyVerse": {
+          "ref": "撒上 5:10",
+          "textZh": "他们就把神的约柜送到以革伦。神的约柜到了，以革伦人就喊嚷起来说：「他们将以色列神的约柜运到我们这里，要害我们和我们的众民！」"
+        },
+        "archaeologySummary": "非利士城邑以革伦的石灰岩铭文，约前 7 世纪前半，写的是以革伦王亚库斯（Ikausu，Padi 之子）为女神修建神庙而立的奉献文，列出了历代的王。",
+        "discovery": "1996 年，以色列与美国联合考古队（特鲁德·多森与西摩·吉廷主持）在今特尔米克尼（Tel Miqne）一座神庙的废墟里发现。",
+        "nowAt": "以色列博物馆（耶路撒冷）",
+        "scriptureLink": "铭文里写着“以革伦”之名，证实特尔米克尼就是圣经里的非利士城邑以革伦（撒上 5:10；6:17）。以革伦是非利士五城之一，约柜曾被送到这里。",
+        "debate": "铭文里的王名亚库斯（Ikausu）与撒母耳记里的迦特王亚吉（撒上 21:10）名字相近，有人认为是同一个名字的不同写法；两人相隔三百多年，不是同一个人。女神名字的读法也有不同意见。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 31.778,
+          "lon": 34.845
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1sam",
+          "chapter": 5,
+          "eraLabel": "特尔米克尼（以革伦）"
+        },
+        "sourceIds": [
+          "src_ne_ekron_inscription",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "zakkur_stele",
+        "nameZh": "撒迦石碑（哈马王撒迦的亚兰文碑）",
+        "nameEn": "Stele of Zakkur",
+        "originalTerm": {
+          "lang": "aramaic",
+          "script": "זכר",
+          "transliteration": "Zakkur",
+          "meaningZh": "撒迦（人名）"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "玄武岩石碑，亚兰文铭文，下部残损"
+        },
+        "scriptureRefs": [
+          "王下 13:24",
+          "王下 13:25",
+          "王下 13:3"
+        ],
+        "ancientTextRefs": [
+          "撒迦石碑（卢浮宫）"
+        ],
+        "keyVerse": {
+          "ref": "王下 13:25",
+          "textZh": "从前哈薛和约阿施的父亲约哈斯争战，攻取了些城邑，现在约哈斯的儿子约阿施三次打败哈薛的儿子便哈达，就收回了以色列的城邑。"
+        },
+        "archaeologySummary": "叙利亚北部哈马与拉乌什王撒迦的亚兰文石碑，约前 8 世纪初。写他被亚兰王便哈达（Bar-Hadad，哈薛之子）带着联军围困在哈兹拉克，向神祷告后得救，立碑还愿。",
+        "discovery": "1903 年法国领事波尼翁（Henri Pognon）在叙利亚阿勒颇西南约 45 公里的阿菲斯土丘（一般认为是古哈兹拉克）发现，1907 年发表。",
+        "nowAt": "法国卢浮宫",
+        "scriptureLink": "碑文提到“哈薛的儿子便哈达”，与圣经里亚兰王哈薛死后儿子便哈达接续作王（王下 13:24–25）相合，也说明亚兰在以色列北面的势力。",
+        "debate": "碑上的“便哈达”是否就是列王纪里的便哈达三世，学者多数认同；碑上记的拯救出自哈马的神，不是以色列的神。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_zakkur_stele",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "tiglath_pileser_iii_relief",
+        "nameZh": "提革拉毗列色三世浮雕（尼姆鲁德）",
+        "nameEn": "Tiglath-Pileser III Relief from Nimrud",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Tukultī-apil-Ešarra",
+          "transliteration": "Tukultī-apil-Ešarra",
+          "meaningZh": "我的信靠是埃沙拉的继承者"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "雪花石膏浮雕，来自尼姆鲁德中央宫殿"
+        },
+        "scriptureRefs": [
+          "王下 15:19",
+          "王下 15:29",
+          "王下 16:9"
+        ],
+        "ancientTextRefs": [
+          "提革拉毗列色三世年代记"
+        ],
+        "keyVerse": {
+          "ref": "王下 16:9",
+          "textZh": "亚述王应允了他，就上去攻打大马色，将城攻取，杀了利汛，把居民掳到吉珥。"
+        },
+        "archaeologySummary": "亚述王提革拉毗列色三世（前 745–前 727 年在位）在尼姆鲁德（古迦拉）王宫墙上的雪花石膏浮雕，刻他戴着冠、站在战车里撑伞举手。",
+        "discovery": "19 世纪中叶英国考古学家莱亚德（Austen Henry Layard）在尼姆鲁德（今伊拉克北部）的中央宫殿发掘出来。",
+        "nowAt": "大英博物馆",
+        "scriptureLink": "圣经里称他“普勒”和“提革拉毗列色”：以色列王米拿现向他进贡（王下 15:19），他后来夺取加利利和基列（王下 15:29），应亚哈斯之求攻取大马士革（王下 16:9）。",
+        "debate": "巴比伦的王表称这位王为“普鲁”（Pulu），与圣经里的“普勒”相合；学者多数认为是同一人，也有人讨论列王纪与亚述年代的几年误差。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 36.0992,
+          "lon": 43.3275
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 16,
+          "eraLabel": "尼姆鲁德（古迦拉）"
+        },
+        "sourceIds": [
+          "src_ne_tiglath_pileser_iii_relief",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "taharqa_menat",
+        "nameZh": "塔哈尔卡的门那特护符（特哈加）",
+        "nameEn": "Menat of Taharqa",
+        "originalTerm": {
+          "lang": "egyptian",
+          "script": "tꜣ-hr-k",
+          "transliteration": "Taharqa",
+          "meaningZh": "塔哈尔卡（圣经称特哈加）"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "小型仪式护符（门那特），刻着王被狮首女神哺育"
+        },
+        "scriptureRefs": [
+          "王下 19:9",
+          "赛 37:9"
+        ],
+        "ancientTextRefs": [
+          "塔哈尔卡铭文"
+        ],
+        "keyVerse": {
+          "ref": "王下 19:9",
+          "textZh": "亚述王听见人论古实王特哈加说：「他出来要与你争战。」于是亚述王又打发使者去见希西家，吩咐他们说："
+        },
+        "archaeologySummary": "古实（努比亚）王塔哈尔卡（约前 690–前 664 年在位，第二十五王朝法老）的仪式护符，刻着他被狮首女神巴斯泰特哺育的形象。",
+        "discovery": "出土经过没有可核对的记录。编号 41.160.104，按编号于 1941 年进入大都会艺术博物馆的藏品。",
+        "nowAt": "美国纽约大都会艺术博物馆（编号 41.160.104，公开授权图片）",
+        "scriptureLink": "亚述王西拿基立围攻耶路撒冷时，听见人论古实王特哈加说：“他出来要与你争战。”（王下 19:9；赛 37:9）。特哈加就是塔哈尔卡，这件护符让人看到当时统治埃及的努比亚王的形象。",
+        "debate": "列王纪里西拿基立此次出征发生时塔哈尔卡年纪尚轻、是否已即位，学者有讨论。护符的出土地不明，不能由它判断圣经里的事件。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_taharqa_menat",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "babylonian_world_map",
+        "nameZh": "巴比伦世界地图泥版",
+        "nameEn": "Babylonian Map of the World",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "imago mundi",
+          "transliteration": "imago mundi",
+          "meaningZh": "世界图"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_babylon"
+        ],
+        "dimensions": {
+          "approxMeters": "泥版，长宽约 12 × 8 厘米，正面圆形图配楔形字说明"
+        },
+        "scriptureRefs": [
+          "创 8:4",
+          "创 10:10",
+          "创 11:9"
+        ],
+        "ancientTextRefs": [
+          "巴比伦世界地图（BM 92687）"
+        ],
+        "keyVerse": {
+          "ref": "创 8:4",
+          "textZh": "七月十七日，方舟停在亚拉腊山上。"
+        },
+        "archaeologySummary": "约前 6 世纪的巴比伦泥版，圆形的世界以巴比伦为中心，周围是“苦海”，海外有八块三角形的地方；泥版背面和正面的楔形字说明其中的城邑与国家。",
+        "discovery": "1881–1882 年，拉萨姆（Hormuzd Rassam）在巴比伦城以北约 60 公里的西帕尔（今阿布哈巴）发掘出来，1882 年入藏大英博物馆。",
+        "nowAt": "大英博物馆（BM 92687）",
+        "scriptureLink": "地图上标出了亚述、埃兰、巴比伦和乌拉尔图（Urartu）。乌拉尔图一般认为就是圣经里的“亚拉腊”（创 8:4），挪亚的方舟停在那一带的山上。图上的巴比伦也是创世记里示拿地的巴别（创 10:10；11:9）。",
+        "debate": "地图画的是巴比伦人想象的世界，不是按比例的地图；“乌拉尔图即亚拉腊”是一般的看法，学者多数这样认为，但与方舟停在哪座山无关。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 33.0575,
+          "lon": 44.25
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 11,
+          "eraLabel": "西帕尔（阿布哈巴）遗址"
+        },
+        "sourceIds": [
+          "src_ne_babylonian_world_map",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "nabonidus_chronicle",
+        "nameZh": "拿波尼度编年史泥版（居鲁士攻取巴比伦）",
+        "nameEn": "Nabonidus Chronicle",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Nabû-naʾid",
+          "transliteration": "Nabû-naʾid",
+          "meaningZh": "拿波尼度（巴比伦末代王）"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_babylon"
+        ],
+        "dimensions": {
+          "approxMeters": "残泥版，楔形字分栏书写"
+        },
+        "scriptureRefs": [
+          "但 5:30",
+          "但 5:31",
+          "但 5:1"
+        ],
+        "ancientTextRefs": [
+          "拿波尼度编年史（BM 35382）"
+        ],
+        "keyVerse": {
+          "ref": "但 5:30",
+          "textZh": "当夜，迦勒底王伯沙撒被杀。"
+        },
+        "archaeologySummary": "巴比伦的编年泥版，记前 556 年至前 539 年以后的事：拿波尼度王长年住在提玛、不在巴比伦，居鲁士的军队前 539 年没有交战就进了巴比伦。",
+        "discovery": "19 世纪晚期（约 1879 年）入藏大英博物馆，出土地没有可靠记录。",
+        "nowAt": "大英博物馆（BM 35382）",
+        "scriptureLink": "编年史记载了巴比伦怎样落入居鲁士手中，与但以理书 5 章“当夜，迦勒底王伯沙撒被杀”（但 5:30）所写的历史时刻相合。它提到王子留在国中带兵，一般认为就是圣经里的伯沙撒。",
+        "debate": "编年史里没有出现“伯沙撒”这个名字，也没有“玛代人大流士”；两者与历史人物怎样对应，学者有不同看法。泥版残缺严重，许多句子是补读的。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_nabonidus_chronicle",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "gezer_calendar",
+        "nameZh": "基色历法石片",
+        "nameEn": "Gezer Calendar",
+        "originalTerm": {
+          "lang": "hebrew",
+          "script": "גזר",
+          "transliteration": "Gezer",
+          "meaningZh": "基色"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "小石灰岩片，刻 7 行古希伯来文"
+        },
+        "scriptureRefs": [
+          "出 23:16",
+          "出 34:22",
+          "申 16:9"
+        ],
+        "ancientTextRefs": [
+          "基色历法"
+        ],
+        "keyVerse": {
+          "ref": "出 23:16",
+          "textZh": "又要守收割节，所收的是你田间所种、劳碌得来初熟之物。并在年底收藏，要守收藏节。"
+        },
+        "archaeologySummary": "约前 10 世纪的古希伯来文石片，用简短的诗句按月份写一年的农事：收橄榄、播种、晚种、砍亚麻、收大麦、收割并欢庆、修剪葡萄、收夏果。是已知较早的希伯来文字之一。",
+        "discovery": "1908 年英国考古学家马卡利斯特（R. A. S. Macalister）在基色（Tel Gezer）遗址发掘时发现。",
+        "nowAt": "土耳其伊斯坦布尔考古博物馆",
+        "scriptureLink": "圣经把一年的节期与农事连在一起：“收割节”“收藏节”（出 23:16）。这块石片让人看到当时以色列一带人怎样按农事数月份。",
+        "debate": "用的是希伯来文还是腓尼基文，学者有争论；它是真正的历书，还是学童的习字或背诵的口诀，也没有定论。石片出自没有分层记录的早期发掘，年代靠字体判断。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 31.8586,
+          "lon": 34.9217
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "1kgs",
+          "chapter": 9,
+          "eraLabel": "基色（Tel Gezer）遗址"
+        },
+        "sourceIds": [
+          "src_ne_gezer_calendar",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "kadesh_treaty",
+        "nameZh": "埃及—赫梯和约（卡迭石条约）",
+        "nameEn": "Egyptian–Hittite Peace Treaty (Treaty of Kadesh)",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Akkadian cuneiform / Egyptian hieroglyphs",
+          "transliteration": "Rameses–Ḫattušili treaty",
+          "meaningZh": "拉美西斯二世与赫梯王哈图西利三世的和约"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "赫梯文泥板与埃及文神庙墙面两种文本"
+        },
+        "scriptureRefs": [
+          "创 23:10",
+          "书 1:4",
+          "王下 7:6"
+        ],
+        "ancientTextRefs": [
+          "永久和约",
+          "银版和约"
+        ],
+        "keyVerse": {
+          "ref": "书 1:4",
+          "textZh": "从旷野和这利巴嫩，直到伯拉大河，赫人的全地，又到大海日落之处，都要作你们的境界。"
+        },
+        "archaeologySummary": "约前 1259 年，埃及法老拉美西斯二世与赫梯王哈图西利三世订立的和约，是现存较早的国际条约文本。同一份条约有两种文本：赫梯人用阿卡德语写在泥板上，埃及人刻在卡纳克神庙墙上。",
+        "discovery": "赫梯文泥板 1906 年起在土耳其中部的赫梯都城哈图沙（今博阿兹柯伊）出土；埃及文本早就刻在卡纳克神庙的墙面上，可读。",
+        "nowAt": "伊斯坦布尔考古博物馆（泥板）；埃及卢克索卡纳克神庙（墙面刻文，原地）",
+        "scriptureLink": "圣经里的“赫人”（创 23:10 的以弗仑、书 1:4 的“赫人的全地”）是否就是安纳托利亚的赫梯帝国，学界没有定论。可以肯定的是，赫梯曾是与埃及并列的大国，和约是同一时代的背景。",
+        "debate": "圣经里的“赫人”（希伯来文 Ḥittim）多半是迦南的一支居民，与安纳托利亚的赫梯人同名但是否同族，各家看法不一，不能直接画等号。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 40.0167,
+          "lon": 34.6167
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "josh",
+          "chapter": 1,
+          "eraLabel": "哈图沙（博阿兹柯伊，赫梯都城）"
+        },
+        "sourceIds": [
+          "src_ne_kadesh_treaty",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "famine_stela",
+        "nameZh": "七年饥荒石刻（塞赫勒岛）",
+        "nameEn": "Famine Stela (Sehel Island)",
+        "originalTerm": {
+          "lang": "egyptian",
+          "script": "hieroglyphs",
+          "transliteration": "Sehel（塞赫勒）",
+          "meaningZh": "饥荒石碑"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "花岗岩崖面上的铭文"
+        },
+        "scriptureRefs": [
+          "创 41:30",
+          "创 41:29"
+        ],
+        "ancientTextRefs": [
+          "饥荒石碑"
+        ],
+        "keyVerse": {
+          "ref": "创 41:30",
+          "textZh": "随后又要来七个荒年，甚至在埃及地都忘了先前的丰收，全地必被饥荒所灭。"
+        },
+        "archaeologySummary": "尼罗河阿斯旺附近塞赫勒岛上的石刻，讲法老左塞尔时代尼罗河连续七年不涨水、闹饥荒，法老向神庙求问、得到解答。",
+        "discovery": "1889 年美国学者威尔班在岛上岩石上发现。铭文落款托名第三王朝法老左塞尔，实际是托勒密时代（约前 3–前 2 世纪）的神庙祭司所写。",
+        "nowAt": "埃及阿斯旺塞赫勒岛，原地崖面",
+        "scriptureLink": "它与约瑟解梦（创 41:29–30）里“七个丰年、七个荒年”的结构相似，常被拿来对照。",
+        "debate": "铭文写成的年代（托勒密时代）比约瑟晚得多，不能当作约瑟时代的证据，只能说明埃及人也有“七年饥荒”的传说；两者是否有联系，学界不下定论。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 24.0833,
+          "lon": 32.8833
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 41,
+          "eraLabel": "阿斯旺塞赫勒岛"
+        },
+        "sourceIds": [
+          "src_ne_famine_stela",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "amenemope_ostracon",
+        "nameZh": "阿门尼莫普智慧书（石灰岩片抄本）",
+        "nameEn": "Instruction of Amenemope (limestone ostracon)",
+        "originalTerm": {
+          "lang": "egyptian",
+          "script": "hieratic",
+          "transliteration": "sbꜣyt n Jmn-m-jp.t",
+          "meaningZh": "阿门尼莫普的教训"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "石灰岩片，僧侣体墨书，约前 525–前 404 年"
+        },
+        "scriptureRefs": [
+          "箴 22:20",
+          "箴 22:17",
+          "箴 23:10"
+        ],
+        "ancientTextRefs": [
+          "阿门尼莫普教训",
+          "大英博物馆纸草 EA 10474"
+        ],
+        "keyVerse": {
+          "ref": "箴 22:20",
+          "textZh": "谋略和知识的美事，我岂没有写给你吗？"
+        },
+        "archaeologySummary": "古埃及的智慧文学，传统上归于一位叫阿门尼莫普的官员，一般认为约成于前 12–前 10 世纪。石灰岩片上抄着开头一段。",
+        "discovery": "完整的文本在一卷纸草上（现藏大英博物馆）。图中是抄有开头一段的石灰岩片，大都会博物馆记其年代为波斯时期（约前 525–前 404 年），晚于原作成书的时代。",
+        "nowAt": "纽约大都会艺术博物馆（石灰岩片，馆藏号 26.3.165）",
+        "scriptureLink": "箴言 22:17–24:22 的“智慧人的言语”与它的三十章在主题和次序上多处平行；箴 22:20 里一个词（shilshom），有学者读作“三十”，与它的三十章对应。",
+        "debate": "是以色列人借用了埃及文本，还是两者出自共同的近东智慧传统，学者看法不一。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_amenemope_ostracon",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "aten_hymn_tomb_ay",
+        "nameZh": "阿吞大颂诗（阿玛尔纳亚伊墓）",
+        "nameEn": "Great Hymn to the Aten (Tomb of Ay, Amarna)",
+        "originalTerm": {
+          "lang": "egyptian",
+          "script": "hieroglyphs",
+          "transliteration": "Great Hymn to the Aten",
+          "meaningZh": "阿吞大颂诗"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "墓室墙面刻文"
+        },
+        "scriptureRefs": [
+          "诗 104:20",
+          "诗 104:24"
+        ],
+        "ancientTextRefs": [
+          "阿吞大颂诗"
+        ],
+        "keyVerse": {
+          "ref": "诗 104:24",
+          "textZh": "耶和华啊，你所造的何其多！都是你用智慧造成的；遍地满了你的丰富。"
+        },
+        "archaeologySummary": "法老埃赫那吞（约前 14 世纪）崇拜太阳圆盘阿吞的赞美诗，保存较长的一篇刻在阿玛尔纳贵族亚伊墓的墙上。",
+        "discovery": "刻在埃及阿玛尔纳（埃赫那吞新都）的亚伊墓（编号 25）里，墓在尼罗河东岸的山边。",
+        "nowAt": "埃及阿玛尔纳（原地）",
+        "scriptureLink": "诗篇 104 篇讲日落夜来、野兽出来，日出又回窝（诗 104:20–23），与这篇颂诗的几节在意象上相近，常被拿来对照。",
+        "debate": "诗篇作者是否读过它，是不是通过迦南的中介接触到，学者没有一致意见；有人认为只是近东共有的自然颂诗的写法。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 27.64,
+          "lon": 30.9
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "ps",
+          "chapter": 104,
+          "eraLabel": "阿玛尔纳（亚伊墓）"
+        },
+        "sourceIds": [
+          "src_ne_aten_hymn_tomb_ay",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "behistun_inscription",
+        "nameZh": "贝希斯敦铭文（大流士一世）",
+        "nameEn": "Behistun Inscription of Darius I",
+        "originalTerm": {
+          "lang": "old_persian",
+          "script": "Bagastāna（古波斯文）",
+          "transliteration": "Bagastāna",
+          "meaningZh": "神所在之地"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_babylon"
+        ],
+        "dimensions": {
+          "approxMeters": "崖壁浮雕与三种文字的铭文"
+        },
+        "scriptureRefs": [
+          "拉 4:24",
+          "拉 6:1",
+          "拉 6:12"
+        ],
+        "ancientTextRefs": [
+          "贝希斯敦铭文"
+        ],
+        "keyVerse": {
+          "ref": "拉 6:1",
+          "textZh": "于是大利乌王降旨，要寻察典籍库内，就是在巴比伦藏宝物之处；"
+        },
+        "archaeologySummary": "波斯王大流士一世约前 520 年刻在伊朗西部崖壁上的纪功铭文，用古波斯文、埃兰文和巴比伦阿卡德文三种文字写成，附浮雕。",
+        "discovery": "它在山崖高处一直可见。19 世纪英国军官罗林森冒险攀崖抄录，据此破译了楔形文字。",
+        "nowAt": "伊朗克尔曼沙赫省贝希斯敦（原地，联合国教科文组织世界遗产）",
+        "scriptureLink": "大流士是以斯拉记里下令查档案、让圣殿工程继续的那位王（拉 4:24；6:1，12）。铭文记他平定叛乱、巩固统治的经过，也是同一时期的背景。",
+        "debate": "铭文本身没有提到犹大或圣殿；与圣经的联系在于大流士这个人和他的时代。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 34.3888,
+          "lon": 47.4361
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "ezra",
+          "chapter": 6,
+          "eraLabel": "贝希斯敦崖壁"
+        },
+        "sourceIds": [
+          "src_ne_behistun_inscription",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "mari_zimri_lim_tablet",
+        "nameZh": "马里王兹姆利利姆的泥板",
+        "nameEn": "Tablet of Zimri-Lim of Mari",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "cuneiform",
+          "transliteration": "Zimri-Lim",
+          "meaningZh": "兹姆利利姆（马里王）"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "烧制泥板，约前 1780 年"
+        },
+        "scriptureRefs": [
+          "创 11:31",
+          "创 12:4",
+          "创 29:4"
+        ],
+        "ancientTextRefs": [
+          "马里文书"
+        ],
+        "keyVerse": {
+          "ref": "创 11:31",
+          "textZh": "他拉带着他儿子亚伯兰和他孙子哈兰的儿子罗得，并他儿妇亚伯兰的妻子撒莱，出了迦勒底的吾珥，要往迦南地去；他们走到哈兰，就住在那里。"
+        },
+        "archaeologySummary": "马里王兹姆利利姆（前 1779–前 1757 年在位）下令在泰尔卡建冰窖的记事泥板，约前 1780 年。马里出土的数以千计的泥板，记着两河北部亚摩利人的城邦、外交和宗教。",
+        "discovery": "1933 年起，法国考古队在叙利亚的马里遗址（今哈里利丘）发掘出王宫档案，兹姆利利姆的王宫就在那里。",
+        "nowAt": "巴黎卢浮宫（AO 20161）",
+        "scriptureLink": "马里文书里有哈兰、拿鹤等与列祖故事同名的地名和人名，以及先知式的神谕信件。它们是列祖时代两河北部社会的背景，不是亚伯拉罕的直接记载。",
+        "debate": "文书里的人名地名与创世记相似，不等于同一个人物。“先知”神谕与以色列先知的相似程度，学者的看法各异。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 34.5483,
+          "lon": 40.8883
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 11,
+          "eraLabel": "马里（哈里利丘）"
+        },
+        "sourceIds": [
+          "src_ne_mari_zimri_lim_tablet",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "hyksos_scarabs",
+        "nameZh": "喜克索斯王的圣甲虫印章（哈扬与舍西）",
+        "nameEn": "Hyksos Scarabs of Khayan and Sheshi",
+        "originalTerm": {
+          "lang": "egyptian",
+          "script": "hieroglyphs",
+          "transliteration": "Ḫyan; Ššy",
+          "meaningZh": "哈扬；舍西（喜克索斯诸王）"
+        },
+        "category": "small_find",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "圣甲虫形印章，底面刻王名"
+        },
+        "scriptureRefs": [
+          "创 41:41",
+          "出 1:8"
+        ],
+        "ancientTextRefs": [
+          "喜克索斯王"
+        ],
+        "keyVerse": {
+          "ref": "出 1:8",
+          "textZh": "有不认识约瑟的新王起来，治理埃及，"
+        },
+        "archaeologySummary": "刻着喜克索斯诸王哈扬与舍西名字的圣甲虫印章，皂石质，各长约 2–3 厘米。大都会博物馆的记录把哈扬印章定在约前 1620–前 1581 年，舍西印章定在约前 1700 年。喜克索斯是约前 1650–前 1550 年统治下埃及的来自亚洲的诸王（各家年代略有出入）。",
+        "discovery": "这类印章在埃及和迦南各地出土；喜克索斯的都城在尼罗河三角洲东部的阿瓦利斯（今达巴丘）。",
+        "nowAt": "纽约大都会艺术博物馆（哈扬印章 30.8.457，舍西印章 30.8.459）",
+        "scriptureLink": "约瑟在埃及做宰相（创 41:41），出埃及记 1:8 说“有不认识约瑟的新王兴起”。有人把约瑟放在喜克索斯时期，有人放在更早或更晚，学界没有定论。",
+        "debate": "约瑟与喜克索斯的关系是常见的一种推测；因为喜克索斯王是亚洲人，较容易接纳一个外来的宰相。但经文没有写出法老的名字，也无法确定。",
+        "certainty": "两说并陈",
+        "sourceIds": [
+          "src_ne_hyksos_scarabs",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "nebuchadnezzar_brick",
+        "nameZh": "尼布甲尼撒二世的刻字砖",
+        "nameEn": "Inscribed Brick of Nebuchadnezzar II",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Nabû-kudurrī-uṣur",
+          "transliteration": "Nabû-kudurrī-uṣur",
+          "meaningZh": "尼布甲尼撒：愿尼波护佑我的继承人"
+        },
+        "category": "inscription",
+        "eraPhases": [
+          "n_babylon"
+        ],
+        "dimensions": {
+          "approxMeters": "烧制泥砖，7 行铭文"
+        },
+        "scriptureRefs": [
+          "但 4:30",
+          "王下 24:1",
+          "王下 25:8"
+        ],
+        "ancientTextRefs": [
+          "尼布甲尼撒的砖"
+        ],
+        "keyVerse": {
+          "ref": "但 4:30",
+          "textZh": "他说：「这大巴比伦不是我用大能大力建为京都，要显我威严的荣耀吗？」"
+        },
+        "archaeologySummary": "新巴比伦王尼布甲尼撒二世（前 604–前 562 年在位）时期烧制的泥砖，印有 7 行楔形文字，说明是王的工程所用的砖。",
+        "discovery": "这块砖出自今伊拉克南部的阿布哈巴（古西帕尔），1825 年入藏大英博物馆。",
+        "nowAt": "大英博物馆（编号 90081）",
+        "scriptureLink": "但以理书 4:30 记尼布甲尼撒说：“这岂不是我用大能大力建为京都、显我威严的巴比伦大城吗？”巴比伦城里大量的砖都印着他的名字，是他大兴土木的实物。",
+        "debate": "砖上只写王名和工程，与但以理书的叙述没有直接对应；这是同一位王的物证。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 33.0667,
+          "lon": 44.2667
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "dan",
+          "chapter": 4,
+          "eraLabel": "阿布哈巴（古西帕尔）"
+        },
+        "sourceIds": [
+          "src_ne_nebuchadnezzar_brick",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "taharqa_sphinx",
+        "nameZh": "塔哈尔卡王的狮身人面像（卡瓦神庙）",
+        "nameEn": "Sphinx of Taharqo from Kawa",
+        "originalTerm": {
+          "lang": "egyptian",
+          "script": "Tꜣ-hr-q",
+          "transliteration": "Tꜣ-hr-q",
+          "meaningZh": "塔哈尔卡"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "花岗岩（可能是花岗片麻岩）雕像，高 40.6 厘米，约前 680 年"
+        },
+        "scriptureRefs": [
+          "王下 19:9",
+          "赛 37:9"
+        ],
+        "ancientTextRefs": [
+          "提哈加（塔哈尔卡）"
+        ],
+        "keyVerse": {
+          "ref": "王下 19:9",
+          "textZh": "亚述王听见人论古实王特哈加说：「他出来要与你争战。」于是亚述王又打发使者去见希西家，吩咐他们说："
+        },
+        "archaeologySummary": "古实（库施）第 25 王朝法老塔哈尔卡的狮身人面像，戴无边帽与双蛇冠，胸前有王名圈。约前 680 年，出自今苏丹的卡瓦神庙。",
+        "discovery": "由格里菲斯等在苏丹卡瓦的 T 号神庙发掘出来，位置在神庙东南部以东。",
+        "nowAt": "大英博物馆（编号 EA 1770）",
+        "scriptureLink": "列王纪下 19:9 说亚述王西拿基立听到“古实王特哈加”出来要与他争战。特哈加就是塔哈尔卡。",
+        "debate": "塔哈尔卡与西拿基立交战的年份，与他何时登基有争论（前 701 年时他可能还是王子或年轻的将领）；经文称他为王，是写作时的称呼。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 19.1,
+          "lon": 30.5
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 19,
+          "eraLabel": "卡瓦（苏丹）"
+        },
+        "sourceIds": [
+          "src_ne_taharqa_sphinx",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "ashurbanipal_lion_hunt_return",
+        "nameZh": "亚述巴尼拔狩猎归来浮雕（尼尼微北宫）",
+        "nameEn": "Return from the Lion Hunt, North Palace of Ashurbanipal",
+        "originalTerm": {
+          "lang": "akkadian",
+          "script": "Aššur-bāni-apli",
+          "transliteration": "Aššur-bāni-apli",
+          "meaningZh": "亚述巴尼拔：亚述神创造了继承人"
+        },
+        "category": "relief",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "石膏石（gypsum）墙板浮雕，约前 645–前 635 年"
+        },
+        "scriptureRefs": [
+          "鸿 2:11",
+          "鸿 2:12",
+          "拉 4:10"
+        ],
+        "ancientTextRefs": [
+          "尼尼微北宫"
+        ],
+        "keyVerse": {
+          "ref": "鸿 2:11",
+          "textZh": "狮子的洞和少壮狮子喂养之处在那里呢？公狮母狮小狮游行、无人惊吓之地在那里呢？"
+        },
+        "archaeologySummary": "亚述王亚述巴尼拔北宫通向东门的走廊墙上的浮雕，画狩猎归来：随从抬着死狮，旁边有持弓的人。",
+        "discovery": "19 世纪中叶由英国的拉萨姆等人在尼尼微（今伊拉克摩苏尔对岸的库云吉克丘）北宫 R 室发掘，板号第 27 块。",
+        "nowAt": "大英博物馆（编号 124891）",
+        "scriptureLink": "那鸿书 2:11–12 用“狮子的洞穴在哪里”描写尼尼微的覆亡；亚述王自比猎狮人，是宫殿浮雕常见的题材。以斯拉记 4:10 的“亚斯那巴”，一般认为就是亚述巴尼拔。",
+        "debate": "以斯拉记里的“亚斯那巴”是否就是亚述巴尼拔，是常见的辨认；那鸿书的狮子比喻与狩猎浮雕之间没有直接引用关系，只是同一时代的意象。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 36.3593,
+          "lon": 43.1527
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "ezra",
+          "chapter": 4,
+          "eraLabel": "尼尼微北宫（库云吉克）"
+        },
+        "sourceIds": [
+          "src_ne_ashurbanipal_lion_hunt_return",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "woman_at_window_ivory",
+        "nameZh": "“窗边妇人”象牙板（亚述帝国时期）",
+        "nameEn": "Ivory plaque of a \"woman at the window\"",
+        "category": "small_find",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "象牙镶玻璃，高 6.4、宽 4.5、厚 1.2 厘米，约前 9–前 8 世纪；藏品号 57.80.12"
+        },
+        "scriptureRefs": [
+          "王下 9:30",
+          "王上 22:39",
+          "摩 3:15"
+        ],
+        "ancientTextRefs": [
+          "耶洗别"
+        ],
+        "keyVerse": {
+          "ref": "王下 9:30",
+          "textZh": "耶户到了耶斯列；耶洗别听见就擦粉、梳头，从窗户里往外观看。"
+        },
+        "archaeologySummary": "一块家具上的象牙镶板，分上下两层，中间隔着一条彩色玻璃镶嵌带：上层是一位女子的头，从镶框的窗洞里探出来；下层是一排带涡卷柱头的小立柱。馆方说，长卷发等细节来自埃及，大耳朵、小嘴巴和后缩的下巴则是北叙利亚的特点，整块属“南叙利亚风格”。同类“窗边妇人”象牙板在亚述王宫遗址里出土很多，撒玛利亚也出过类似的象牙板。",
+        "discovery": "馆方记为叙利亚，很可能出自阿尔斯兰塔什（Arslan Tash，古名哈杜图）：1928 年法国考古队在那里靠近王宫的一座建筑里，发现了一百多件南叙利亚与腓尼基风格的象牙家具镶嵌，其中一件刻着献给大马士革王哈薛（Hazael，见王下 8 章起）的亚兰文献辞，所以馆方说这批象牙可能是亚述国从大马士革取走的贡品或战利品。这一件 1957 年由大都会购入（弗莱彻基金）。",
+        "nowAt": "纽约大都会艺术博物馆（藏品号 57.80.12，Open Access）",
+        "scriptureLink": "耶户进了耶斯列，耶洗别“擦粉、梳头，从窗户里往外观看”（王下 9:30）。这块象牙板画的不是耶洗别，却是同一时代、同一地区“妇人倚窗”的实物图像。阿摩司预言“象牙的房屋也必毁灭”（摩 3:15；王上 22:39 说亚哈造了象牙宫），撒玛利亚出土的象牙板正是这类陈设。",
+        "debate": "“窗边妇人”这一母题画的是谁，学者没有定论：有些学者把她和黎凡特的女神阿斯塔特（Astarte，经文里的亚斯他录）联系起来，也有说是神庙里的女子，或只是常见的装饰图样。把它和耶洗别联系起来只是背景对照，经文没有说她的窗户有这样的雕饰。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 36.0986,
+          "lon": 43.3282
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 9,
+          "eraLabel": "尼姆鲁德（同类象牙板的主要出土地，这一件的出土地不详）"
+        },
+        "sourceIds": [
+          "src_ne_woman_at_window_ivory",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "atrahasis_tablet",
+        "nameZh": "阿特拉哈西斯洪水泥版残块（新巴比伦或波斯时期抄本）",
+        "nameEn": "Atra-hasis flood tablet",
+        "category": "inscription",
+        "eraPhases": [
+          "n_babylon"
+        ],
+        "dimensions": {
+          "approxMeters": "泥版残块，高 6.35、宽 5.72、厚 2.54 厘米，约前 7–前 6 世纪；藏品号 86.11.378a"
+        },
+        "scriptureRefs": [
+          "创 6:5",
+          "创 6:14",
+          "创 8:20"
+        ],
+        "ancientTextRefs": [
+          "阿特拉哈西斯史诗"
+        ],
+        "keyVerse": {
+          "ref": "创 6:14",
+          "textZh": "你要用歌斐木造一只方舟，分一间一间的造，里外抹上松香。"
+        },
+        "archaeologySummary": "一块残缺的楔形文字泥版，馆方定为“阿特拉哈西斯，巴比伦洪水神话”。《阿特拉哈西斯》是两河流域讲人类起源与大洪水的长篇史诗，原作约成于前 18 世纪，后世不断抄写；这一件是前 7–前 6 世纪的抄本。泥版正面写诸神嫌人类吵闹、决定降下洪水；背面是故事的结尾：诸神许诺不再降洪水，还写着洪水幸存者的名字（此处作乌特纳皮什提）。",
+        "discovery": "泥版 1886 年由大都会博物馆购入，馆方只记「美索不达米亚」，没有具体出土地。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "史诗说众神因人类喧闹不得安睡而降洪水，智者阿特拉哈西斯得神指点造船，保全生灵，洪水后献祭。创世记 6–9 章同样讲洪水、造船、洪水后献祭（创 8:20），但把原因写成人的败坏、把救人的主角写成挪亚，神只有一位。两者的情节次序有明显相似。",
+        "debate": "学者普遍认为两者共享古近东的洪水传统，但谁影响了谁、经过什么渠道，有不同看法；相似不等于创世记抄自史诗。圣经的神学立场（罪与审判、立约）与史诗不同。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 32.5355,
+          "lon": 44.4275
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 6,
+          "eraLabel": "两河流域（出土地不详，图钉放在巴比伦）"
+        },
+        "sourceIds": [
+          "src_ne_atrahasis_tablet",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "lamassu_nimrud",
+        "nameZh": "尼姆鲁德的人面有翼公牛（亚述纳西尔帕二世王宫）",
+        "nameEn": "Human-headed winged bull (lamassu), Nimrud",
+        "category": "relief",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "石膏雪花石（石膏岩），高约 3.14、长约 3.10、厚约 0.67 米，重约 7.3 吨，约前 883–前 859 年；藏品号 32.143.1"
+        },
+        "scriptureRefs": [
+          "创 10:11",
+          "创 10:12",
+          "拿 3:3"
+        ],
+        "ancientTextRefs": [
+          "迦拉"
+        ],
+        "keyVerse": {
+          "ref": "创 10:11",
+          "textZh": "他从那地出来往亚述去，建造尼尼微、利河伯、迦拉，"
+        },
+        "archaeologySummary": "亚述王宫门口的守护神兽，人头、公牛身、鹰翼，从正面看站立、从侧面看行走，所以有五条腿。它立在亚述纳西尔帕二世（前 883–前 859 年在位）在新都迦拉（今尼姆鲁德）建的西北王宫入口。",
+        "discovery": "尼姆鲁德的西北王宫从 19 世纪中叶起由英美等国的人陆续发掘，这类神兽与浮雕后来分藏各国博物馆。这一件由小约翰·D·洛克菲勒 1932 年捐给大都会博物馆。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "创世记 10:11–12 记亚述从示拿地出来，建造尼尼微、利河伯城、迦拉和利鲜。迦拉就是尼姆鲁德，亚述纳西尔帕二世在前 9 世纪把王都迁到这里。约拿书里“这尼尼微是极大的城”（拿 3:3），说的是同一个帝国，这对神兽就是它的王宫门面。",
+        "debate": "“尼姆鲁德”这个现代地名来自地方传说里创世记的宁录（创 10:8–9），但没有证据说宁录建了这座城；创世记的“他”指宁录还是亚述，译者与学者都有不同读法。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 36.0986,
+          "lon": 43.3282
+        },
+        "mapFocus": {
+          "eraId": "genesis",
+          "bookId": "gen",
+          "chapter": 10,
+          "eraLabel": "尼姆鲁德（古迦拉，今伊拉克）"
+        },
+        "sourceIds": [
+          "src_ne_lamassu_nimrud",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "esarhaddon_prism",
+        "nameZh": "以撒哈顿重建巴比伦的泥棱柱残块",
+        "nameEn": "Clay prism of Esarhaddon on the rebuilding of Babylon",
+        "category": "inscription",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "泥棱柱残块，高 7.3、宽 11.3、厚 10.8 厘米，约前 676–前 672 年；藏品号 86.11.283"
+        },
+        "scriptureRefs": [
+          "王下 19:37",
+          "赛 37:38",
+          "拉 4:2"
+        ],
+        "ancientTextRefs": [
+          "以撒哈顿铭文"
+        ],
+        "keyVerse": {
+          "ref": "王下 19:37",
+          "textZh": "一日在他的神尼斯洛庙里叩拜，他儿子亚得米勒和沙利色用刀杀了他，就逃到亚拉腊地。他儿子以撒哈顿接续他作王。"
+        },
+        "archaeologySummary": "亚述王以撒哈顿（前 681–前 669 年在位）的泥棱柱（残存一块），用楔形文字刻着他重建巴比伦的功绩。他的父亲西拿基立在前 689 年毁了巴比伦，他即位后下令重建城和神庙。棱柱的底部有一组图画符号（一棵树、一头狮子、一座山、一把犁、一棵枣椰树），一般认为是用图形密写的以撒哈顿的名字和头衔。",
+        "discovery": "1886 年由大都会博物馆购入，馆方记为美索不达米亚，可能出自巴比伦（今希拉）。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "西拿基立在尼斯洛庙里敬拜时被两个儿子杀死，“他儿子以撒哈顿接续他作王”（王下 19:37）。拉 4:2 里的敌人也说是“亚述王以撒哈顿”把他们带到这地方来的。以撒哈顿在位时，犹大王玛拿西是向亚述进贡的属国君主，亚述的另一些棱柱记了他的名字（不是这一件）。",
+        "debate": "历代志下 33:11 说亚述的军长把玛拿西“用钩钩住”带到巴比伦，究竟是以撒哈顿还是亚述巴尼拔的时候，经文没有写，学者有两种推测。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.5355,
+          "lon": 44.4275
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 19,
+          "eraLabel": "巴比伦（铭文内容所指，实际出土地不详）"
+        },
+        "sourceIds": [
+          "src_ne_esarhaddon_prism",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "necho_ii_objects",
+        "nameZh": "法老尼哥二世名字的小器物（护身符与小狮）",
+        "nameEn": "Small objects naming Pharaoh Necho II",
+        "category": "small_find",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "釉面石灰岩护身符，高 10.5 厘米；皂石上釉小狮，长 5.6 厘米；约前 610–前 595 年；藏品号 10.130.1695、2019.259"
+        },
+        "scriptureRefs": [
+          "王下 23:29",
+          "代下 35:20",
+          "耶 46:2"
+        ],
+        "ancientTextRefs": [
+          "尼哥"
+        ],
+        "keyVerse": {
+          "ref": "王下 23:29",
+          "textZh": "约西亚年间，埃及王法老尼哥上到伯拉河攻击亚述王；约西亚王去抵挡他。埃及王遇见约西亚在米吉多，就杀了他。"
+        },
+        "archaeologySummary": "两件刻着埃及第 26 王朝法老尼哥二世（前 610–前 595 年在位）名字的小器物：一件是釉面石灰岩的“门纳特”（哈托尔女神的项链配重，用作护身符），一件是上釉皂石雕的小狮子。",
+        "discovery": "大都会博物馆分别在 1910 年（捐赠）和 2019 年（购入）入藏，馆方记「埃及」，没有写具体出土地。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "约西亚在位的末年，“法老尼哥”上到幼发拉底河去，约西亚在米吉多迎战，被杀（王下 23:29；代下 35:20–24）。耶利米书 46:2 记尼哥的军队后来在迦基米施被巴比伦王尼布甲尼撒打败。这两件小物上的名字，就是这位法老的王名圈。",
+        "debate": "王下 23:29 的“攻击亚述王”，有的译本写“去帮助亚述王”，因为当时亚述已被巴比伦逼得很紧，埃及是去支援它。约西亚为什么要拦截他，经文没有交代。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.585,
+          "lon": 35.185
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "2kgs",
+          "chapter": 23,
+          "eraLabel": "米吉多（经文所记约西亚迎战之地；这两件的出土地不详）"
+        },
+        "sourceIds": [
+          "src_ne_necho_ii_objects",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "persian_guard_head",
+        "nameZh": "波斯卫兵头像（薛西斯一世时期的王宫浮雕）",
+        "nameEn": "Head of a Persian guard",
+        "category": "relief",
+        "eraPhases": [
+          "n_babylon"
+        ],
+        "dimensions": {
+          "approxMeters": "石灰岩浮雕，高约 54、宽约 62 厘米，约前 486–前 465 年；藏品号 55.121.3"
+        },
+        "scriptureRefs": [
+          "斯 1:1",
+          "斯 1:2",
+          "拉 4:6"
+        ],
+        "ancientTextRefs": [
+          "亚哈随鲁"
+        ],
+        "keyVerse": {
+          "ref": "斯 1:1",
+          "textZh": "亚哈随鲁作王，从印度直到古实，统管一百二十七省。"
+        },
+        "archaeologySummary": "波斯王宫浮雕上的一名卫兵头像，馆方称他是一名弓箭手：戴一顶带竖纹的高冠，留着卷曲的长须，肩上露出箭囊和弓，弓的末端雕成鸭头。大都会把它定在前 486–前 465 年，正好是薛西斯一世的在位年代。",
+        "discovery": "1955 年大都会博物馆购入（普利策遗赠基金），馆方记为伊朗波斯波利斯。同类的卫兵浮雕在波斯波利斯的台阶两侧成排出现，馆方说它的画法与苏萨宫的“弓箭手行列”浮雕（现藏卢浮宫）相同。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "以斯帖记 1:1 说“亚哈随鲁作王，从印度直到古实，统管一百二十七省”，他的宝座在书珊城（斯 1:2）。亚哈随鲁一般认为就是薛西斯一世（希腊名）。以斯拉记 4:6 也提到他即位之初有人上告犹大人。这一件浮雕的年代与他重合，可以看到当时波斯王宫卫兵的样子。",
+        "debate": "“亚哈随鲁”等于薛西斯一世，主要依据是名字的对音（波斯语 Khshayarsha）和年代，学界多数接受，但也有人提别的波斯王。这块浮雕馆方记为出自波斯波利斯，不是以斯帖故事发生的书珊（苏萨）宫；馆方只说画法与苏萨宫的弓箭手浮雕相同。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 29.9355,
+          "lon": 52.8916
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "esth",
+          "chapter": 1,
+          "eraLabel": "波斯波利斯一带（馆方记伊朗，具体宫殿未写）"
+        },
+        "sourceIds": [
+          "src_ne_persian_guard_head",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "babylon_lion_panel",
+        "nameZh": "巴比伦游行大道的釉砖狮子（尼布甲尼撒二世时期）",
+        "nameEn": "Panel with striding lion, Babylon",
+        "category": "relief",
+        "eraPhases": [
+          "n_babylon"
+        ],
+        "dimensions": {
+          "approxMeters": "釉面砖拼成的整幅壁面，高约 97、宽约 227 厘米，约前 604–前 562 年；藏品号 31.13.1"
+        },
+        "scriptureRefs": [
+          "但 4:30",
+          "但 4:29",
+          "耶 51:44"
+        ],
+        "ancientTextRefs": [
+          "尼布甲尼撒二世的建筑铭文"
+        ],
+        "keyVerse": {
+          "ref": "但 4:30",
+          "textZh": "他说：「这大巴比伦不是我用大能大力建为京都，要显我威严的荣耀吗？」"
+        },
+        "archaeologySummary": "一头迈步前行的狮子，用蓝绿底色、白色与黄色的釉面砖拼成。尼布甲尼撒二世（前 604–前 562 年在位）把通往伊什塔尔门的游行大道两旁的墙都贴满这样的狮子，狮子是女神伊什塔尔的象征。",
+        "discovery": "德国人柯德威 1899 年起在巴比伦发掘出大量釉砖；一部分砖与残片分给各国博物馆，大都会博物馆 1931 年购入这一幅。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "尼布甲尼撒在王宫平顶上说：“这大巴比伦不是我用大能大力建为京都，要显我威严的荣耀吗？”（但 4:30）。釉砖狮子是这座城市的门面之一。请注意：它不是但以理书里的“狮子坑”（但 6 章），那是另一回事。",
+        "debate": "釉砖上的狮子、龙与公牛是尼布甲尼撒时期的建造，与但以理书的叙事相合，但砖上没有关于但以理、金像或火窑的任何记载。",
+        "certainty": "考古确凿",
+        "coordinates": {
+          "lat": 32.5355,
+          "lon": 44.4275
+        },
+        "mapFocus": {
+          "eraId": "kingdom_exile",
+          "bookId": "dan",
+          "chapter": 4,
+          "eraLabel": "巴比伦（今伊拉克希拉市北）"
+        },
+        "sourceIds": [
+          "src_ne_babylon_lion_panel",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "egyptian_stamped_brick",
+        "nameZh": "盖着王名的埃及泥砖（阿蒙霍特普三世时期）",
+        "nameEn": "Mud brick stamped with the names of Amenhotep III",
+        "category": "small_find",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "晒干泥砖，长 31.3、宽 18.4、高 9.8 厘米，约前 1386–前 1347 年；藏品号 11.215.455"
+        },
+        "scriptureRefs": [
+          "出 1:14",
+          "出 5:7",
+          "出 5:16"
+        ],
+        "ancientTextRefs": [
+          "砖"
+        ],
+        "keyVerse": {
+          "ref": "出 5:7",
+          "textZh": "「你们不可照常把草给百姓作砖，叫他们自己去捡草。"
+        },
+        "archaeologySummary": "一块晒干的泥砖，砖面盖着法老阿蒙霍特普三世的两个王名圈（本名与登基名）。埃及官府作坊成批制作的砖，常在砖面盖王名或机构名。",
+        "discovery": "大都会博物馆 1910–1911 年在底比斯马尔卡塔（Malqata，阿蒙霍特普三世的节庆城）王宫的发掘中得到，1911 年入藏。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "出埃及记写以色列人在埃及做苦工，“和泥，是做砖”（出 1:14），法老又说“不可照常把草给百姓做砖”，叫他们自己去捡草（出 5:7）；他们每天要交一样的砖数（出 5:16）。这块砖是同类工程的真实样品。",
+        "debate": "这块砖属于前 14 世纪的阿蒙霍特普三世，与学者推算的以色列人在埃及做工的年代（前 15 世纪或前 13 世纪，各有一说）都对不上；砖上的王不是出埃及记里的法老，它不能证明以色列人做过砖，只能说明经文里“泥砖、草、定额”的做法与埃及的实际相合。",
+        "certainty": "主流拟定",
+        "coordinates": {
+          "lat": 25.7,
+          "lon": 32.6
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "exod",
+          "chapter": 5,
+          "eraLabel": "底比斯一带（今卢克索）"
+        },
+        "sourceIds": [
+          "src_ne_egyptian_stamped_brick",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "apis_bull_ivory",
+        "nameZh": "阿庇斯公牛象牙小像（埃及晚期）",
+        "nameEn": "Apis bull statuette, ivory",
+        "category": "small_find",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "象牙，长 9.2、宽 4、高 6.9 厘米，约前 664–前 343 年；藏品号 17.190.62"
+        },
+        "scriptureRefs": [
+          "出 32:4",
+          "王上 12:28",
+          "诗 106:19"
+        ],
+        "ancientTextRefs": [
+          "金牛犊"
+        ],
+        "keyVerse": {
+          "ref": "出 32:4",
+          "textZh": "亚伦从他们手里接过来，铸了一只牛犊，用雕刻的器具作成。他们就说：「以色列啊，这是领你出埃及地的神。」"
+        },
+        "archaeologySummary": "一只站立的小公牛，用象牙雕成。阿庇斯是埃及孟菲斯崇拜的圣牛，被看作卜塔神的化身，活着的圣牛在神庙里养着，死后做成木乃伊。这一件的年代属埃及晚期，比出埃及的年代晚得多。",
+        "discovery": "1917 年由摩根赠给大都会博物馆，馆方只记「埃及」。",
+        "nowAt": "纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "亚伦在西奈山下用金子铸了牛犊（出 32:4）；耶罗波安后来在伯特利和但各立一只金牛犊（王上 12:28）。圣经的作者把这些牛犊与埃及和迦南的牛崇拜放在同一背景里看。这一件说明古近东把牛当作神的象征很普遍。",
+        "debate": "金牛犊的原型有不同说法：埃及的圣牛（阿庇斯、哈托尔的牛），或是迦南的巴力、埃勒的公牛底座。这件象牙小像年代偏晚，不能证明亚伦的牛犊就是仿造阿庇斯。",
+        "certainty": "两说并陈",
+        "coordinates": {
+          "lat": 29.871,
+          "lon": 31.216
+        },
+        "mapFocus": {
+          "eraId": "exodus_conquest",
+          "bookId": "exod",
+          "chapter": 32,
+          "eraLabel": "孟菲斯与萨卡拉（阿庇斯崇拜中心；这一件出土地不详）"
+        },
+        "sourceIds": [
+          "src_ne_apis_bull_ivory",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "cleveland_shedsunefertem_stele",
+        "nameZh": "孟斐斯大祭司谢德孙内菲尔泰姆石碑（克利夫兰）",
+        "nameEn": "Stele of the High Priest of Ptah, Shedsunefertem",
+        "category": "relief",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "石灰岩，原有彩绘与贴金，高 86.8、宽 78.5 厘米，约前 945–前 924 年（第二十二王朝，示撒一世在位时）；藏品号 1914.669"
+        },
+        "scriptureRefs": [
+          "王上 14:25",
+          "王上 14:26",
+          "王上 11:40"
+        ],
+        "ancientTextRefs": [
+          "示撒",
+          "埃及第二十二王朝"
+        ],
+        "keyVerse": {
+          "ref": "王上 14:25",
+          "textZh": "罗波安王第五年，埃及王示撒上来攻取耶路撒冷，"
+        },
+        "archaeologySummary": "一块埃及石碑，属于孟斐斯神普塔的大祭司谢德孙内菲尔泰姆。碑顶是日轮与新月（原先贴过金），两侧各有一只举起双臂的狒狒，在向太阳神敬拜；中层是坐在莲花上的孩童神，两边是长着翅膀的真理女神玛亚特；右端穿着豹皮、戴着颈圈的是大祭司本人（已残损），他在向普塔神敬拜，神的配偶狮首女神塞赫美特站在旁边。",
+        "discovery": "没有科学发掘记录，出土地不详。1913 年 4 月，露西·奥尔科特·珀金斯通过亨利·肯特，从开罗的哈瓦姆兄弟（Khawam Brothers）手里买下，后由约翰·亨廷顿艺术与工艺信托捐给克利夫兰艺术博物馆。",
+        "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+        "scriptureLink": "“罗波安王第五年，埃及王示撒上来攻取耶路撒冷，夺了耶和华殿和王宫里的宝物，尽都带走，又夺去所罗门制造的金盾牌。”（王上 14:25–26）圣经里的“示撒”通常被认为就是埃及第二十二王朝的创立者舍顺克一世；所罗门在位末年，耶罗波安逃到埃及，也是投奔示撒（王上 11:40）。这块石碑是那个王朝同一时期的物件，碑上并没有提到示撒或以色列。",
+        "debate": "石碑的年代是馆方按风格和制作时期判断的，只能确定属于示撒（舍顺克一世）在位的那几十年。示撒是否就是舍顺克一世，学界大体接受，但个别细节仍有讨论；碑文本身和圣经事件没有直接关系。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_cleveland_shedsunefertem_stele",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "cleveland_nimrud_phoenician_ivories",
+        "nameZh": "尼姆鲁德出土的腓尼基风格象牙板（克利夫兰）",
+        "nameEn": "Phoenician-style Ivory Plaques from Nimrud",
+        "category": "small_find",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "象牙板，约前 900–前 800 年；藏品号 1968.45–.48（同批共 5 块，1968.45–.49，本卡配图 4 块；1968.47 高 15.1、宽 9、厚 1.1 厘米）"
+        },
+        "scriptureRefs": [
+          "王上 22:39",
+          "摩 3:15",
+          "摩 6:4"
+        ],
+        "ancientTextRefs": [
+          "象牙宫",
+          "象牙床"
+        ],
+        "keyVerse": {
+          "ref": "王上 22:39",
+          "textZh": "亚哈其余的事，凡他所行的和他所修造的象牙宫，并所建筑的一切城邑，都写在以色列诸王记上。"
+        },
+        "archaeologySummary": "四块小象牙板，雕的是公羊头狮身像守着圣树、母牛喂小牛、长翅膀的狮身像，还有人与鹰头狮搏斗。馆方说，这种构图对称、人物细长、题材来自埃及的风格是“腓尼基风格”，在中东各地都有出土，仅尼姆鲁德就有几千件。它们是镶在家具上的装饰板。",
+        "discovery": "多数出自尼姆鲁德一座军械库的库房；亚述王撒缦以色（前 858–前 824 年在位，不是王下 17 章围攻撒玛利亚的那位五世）建了这座库房。前 7 世纪尼姆鲁德被攻陷时，这些象牙被扔进一口井里，1951 年由马洛温爵士发现。1968 年克利夫兰艺术博物馆从英国伊拉克考古学院购入。",
+        "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+        "scriptureLink": "“亚哈其余的事，凡他所行的和他所修造的象牙宫……”（王上 22:39）；阿摩司责备那些“躺卧在象牙床上”的人（摩 6:4），又预言“象牙的房屋也必毁灭”（摩 3:15）。这批象牙板让人看到当时北国以色列一带富人家具上的象牙装饰是什么样子。",
+        "debate": "腓尼基风格的象牙板在撒玛利亚也有出土，但克利夫兰这几块出自尼姆鲁德，可能是亚述人征服后的战利品，也可能是工匠送去的贡品，来历没有定论。把它们和亚哈的“象牙宫”相提并论，只是说风格相近，没有直接证据。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_cleveland_nimrud_phoenician_ivories",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "cleveland_nimrud_protective_spirit",
+        "nameZh": "尼姆鲁德西北宫“致敬的守护神”浮雕（克利夫兰）",
+        "nameEn": "Saluting Protective Spirit, Northwest Palace at Nimrud",
+        "category": "relief",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "石膏岩浮雕，高 229.9、宽 137 厘米，前 883–前 859 年（亚述纳西尔帕二世在位）；藏品号 1943.246"
+        },
+        "scriptureRefs": [
+          "创 10:11",
+          "创 10:12",
+          "王下 17:6"
+        ],
+        "ancientTextRefs": [
+          "迦拉",
+          "亚述"
+        ],
+        "keyVerse": {
+          "ref": "创 10:11",
+          "textZh": "他从那地出来往亚述去，建造尼尼微、利河伯、迦拉，"
+        },
+        "archaeologySummary": "亚述王宫殿墙上的整面浮雕：一位长着翅膀的守护神大步向前，一手作致意的手势，一手拿着象征丰收的物件。浮雕上刻着亚述王亚述纳西尔帕二世征战与胜利的铭文，原来和几百块同样的浮雕一起装饰这座宫殿。",
+        "discovery": "19 世纪中叶莱亚德（Austen Henry Layard）在尼姆鲁德（古名迦拉）的亚述纳西尔帕二世宫殿发掘。后来先捐给美国阿默斯特学院，几经转手，1943 年由克利夫兰艺术博物馆从纽约布鲁默画廊买下。",
+        "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+        "scriptureLink": "“从那地出来往亚述去，建造尼尼微、利河伯、迦拉，和尼尼微、迦拉中间的利鲜；这就是那大城。”（创 10:11–12）尼姆鲁德就是圣经里的迦拉，亚述帝国后来的都城之一；后来亚述攻陷撒玛利亚、把以色列人掳到亚述（王下 17:6），就是这个帝国。",
+        "debate": "尼姆鲁德就是圣经的“迦拉”，学界公认；但这座宫殿是亚述纳西尔帕二世所建，早于圣经里首次提到的亚述王，浮雕与圣经事件没有直接对应。",
+        "certainty": "考古确凿",
+        "sourceIds": [
+          "src_ne_cleveland_nimrud_protective_spirit",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "cleveland_xerxes_guardsman",
+        "nameZh": "薛西斯宫殿“卫兵”浮雕残块（克利夫兰）",
+        "nameEn": "Fragment of a Wall Decoration from the Palace of Xerxes: Guardsman",
+        "category": "relief",
+        "eraPhases": [
+          "n_babylon"
+        ],
+        "dimensions": {
+          "approxMeters": "灰色石灰岩，高 53、宽 43.6 厘米，前 486–前 465 年；藏品号 1943.279"
+        },
+        "scriptureRefs": [
+          "斯 1:1",
+          "斯 1:2",
+          "拉 4:6"
+        ],
+        "ancientTextRefs": [
+          "亚哈随鲁",
+          "波斯"
+        ],
+        "keyVerse": {
+          "ref": "斯 1:1",
+          "textZh": "亚哈随鲁作王，从印度直到古实，统管一百二十七省。"
+        },
+        "archaeologySummary": "一块浮雕残块，雕的是一名卫兵，在行进的队伍里。馆方说它很可能来自波斯波利斯薛西斯宫殿的西面台阶。前 486 年薛西斯继承大流士一世的王位，他的帝国东西从利比亚到印度西部，南北从埃塞俄比亚到阿富汗。",
+        "discovery": "没有登记出土经过，馆方只说“可能来自”波斯波利斯。1943 年由克利夫兰艺术博物馆购入。",
+        "nowAt": "美国克利夫兰艺术博物馆（Open Access）",
+        "scriptureLink": "“亚哈随鲁作王，从印度直到古实，统管一百二十七省。”（斯 1:1）一般认为，以斯帖记里的亚哈随鲁就是薛西斯一世；以斯拉记也提到他刚登基时，有人写本上告犹大人（拉 4:6）。以斯帖住的王宫在书珊（斯 1:2），波斯波利斯是另一座礼仪性的都城。",
+        "debate": "“亚哈随鲁”是薛西斯的希伯来文写法，学界大多认同，但极少数学者主张另有其人。这块浮雕来自波斯波利斯，不是以斯帖所在的书珊。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_cleveland_xerxes_guardsman",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "walters_phoenician_bowl",
+        "nameZh": "腓尼基狩猎纹镀金银碗（沃尔特斯）",
+        "nameEn": "Phoenician Bowl with Hunting Scene",
+        "category": "small_find",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "镀金银碗，高约 3 厘米、直径约 24.6 厘米，约前 7 世纪；沃尔特斯艺术博物馆编号 57.705"
+        },
+        "scriptureRefs": [
+          "王上 5:1",
+          "王上 5:6",
+          "王上 7:13"
+        ],
+        "ancientTextRefs": [
+          "推罗王希兰",
+          "腓尼基"
+        ],
+        "keyVerse": {
+          "ref": "王上 5:6",
+          "textZh": "所以求你吩咐你的仆人在利巴嫩为我砍伐香柏木，我的仆人也必帮助他们，我必照你所定的，给你仆人的工价；因为你知道，在我们中间没有人像西顿人善于砍伐树木。」"
+        },
+        "archaeologySummary": "一只浅碗，捶揲并刻出图案：碗心是武士与狮子相搏，挤在空隙里的一只秃鹫，也许暗示搏斗的结果；外面一圈是奔马与飞鸟，再外一圈是出发打猎的弓箭手、骑马的持矛者和战车，外沿绕着一条有鳞纹的蛇。馆方把它归入铺展在意大利半岛精英墓葬里的一类贵金属器皿，这类器皿也见于塞浦路斯、希腊和亚述。",
+        "discovery": "馆方登记的发现地是意大利伊特鲁里亚；传世经过：巴尔贝里尼（Barberini）收藏，后经塞利格曼（Arnold Seligmann）之手，1925 年由亨利·沃尔特斯（Henry Walters）购入，具体出土经过没有记载。",
+        "nowAt": "美国巴尔的摩沃尔特斯艺术博物馆（Walters Art Museum）",
+        "scriptureLink": "“推罗王希兰……就差遣臣仆来见他。”（王上 5:1）所罗门对希兰说：“你知道，在我们中间没有人像西顿人善于砍伐树木。”（王上 5:6）所罗门建殿时，又从推罗请来铜匠户兰（有的译本作希兰；与推罗王希兰是两个人），“户兰满有智慧、聪明、技能，善于各样铜作”（王上 7:13–14）。这只碗约晚于所罗门时代两三百年，不是那个时期的实物，只能让人看到腓尼基工匠后来的金属工艺水平。",
+        "debate": "这类“腓尼基碗”在地中海各地都有发现，常被认为它们的流行与宴饮风气的传播有关，真正的产地（腓尼基本土、塞浦路斯或其他地方）学界仍有讨论；碗上图案是否讲一个具体的故事，没有定论。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_walters_phoenician_bowl",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "met_assyrian_siege_relief",
+        "nameZh": "亚述军攻城浮雕（大都会）",
+        "nameEn": "Battle Scene of Assyrians Storming a Citadel",
+        "category": "relief",
+        "eraPhases": [
+          "n_assyria"
+        ],
+        "dimensions": {
+          "approxMeters": "石膏岩（雪花石膏类）浮雕，两块拼合，高 124、宽 84.8、厚 10.4 厘米，约前 704–前 681 年；藏品号 55.121.4a, b"
+        },
+        "scriptureRefs": [
+          "王下 18:13",
+          "王下 18:17",
+          "王下 19:35"
+        ],
+        "ancientTextRefs": [
+          "西拿基立",
+          "亚述"
+        ],
+        "keyVerse": {
+          "ref": "王下 18:13",
+          "textZh": "希西家王十四年，亚述王西拿基立上来攻击犹大的一切坚固城，将城攻取。"
+        },
+        "archaeologySummary": "一块亚述宫殿的石浮雕残片，画的是亚述军队攻打一座设防的大城：左边跪着的弓箭手向城头射箭，右边弓箭手沿着攻城坡道向上推进，后面有投石手和戴顶饰头盔的矛兵；画面下方有人背着修坡道用的石板，也有人铺棕榈叶当垫层。馆方说这是已知唯一一幅表现正在修筑攻城坡道的浮雕。大都会把它定在前 704–前 681 年，也就是亚述王西拿基立在位的年代。",
+        "discovery": "馆方记为美索不达米亚尼尼微，说明里写着它出自西拿基立的西南宫（他称之为“无与伦比之宫”）；1955 年由大都会用约瑟夫·普利策遗赠基金购入。",
+        "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "“希西家王十四年，亚述王西拿基立上来攻击犹大的一切坚固城，将城攻取。”（王下 18:13）亚述王又派使者在耶路撒冷城外喊话劝降（王下 18:17–37）；后来“耶和华的使者出去，在亚述营中杀了十八万五千人”（王下 19:35）。这块浮雕让人看到亚述人攻城、修筑坡道的做法，但画的不一定是犹大的城。",
+        "debate": "浮雕里攻打的是哪一座城，馆方没有指明；馆方说画里用棕榈叶铺坡道，可能表示这次战役在有枣椰树的南方，另一块表现攻打埃兰（今伊朗西南）的浮雕上有同样的棕榈叶坡道，两块很可能原属同一组。所以它不一定与犹大有关，也不是西拿基立著名的拉吉攻城浮雕（那组在大英博物馆）；与圣经只有“同一时代、同一种战争方式”的对应。",
+        "certainty": "主流拟定",
+        "sourceIds": [
+          "src_ne_met_assyrian_siege_relief",
+          "src_ne_primary_texts"
+        ]
+      },
+      {
+        "id": "met_canaanite_enthroned_deity",
+        "nameZh": "迦南“坐像神”铜像（大都会）",
+        "nameEn": "Enthroned Deity (Canaanite)",
+        "category": "small_find",
+        "eraPhases": [
+          "n_early"
+        ],
+        "dimensions": {
+          "approxMeters": "铜，贴金箔，高 13.7、宽 3.7、深 4.3 厘米，约前 14–前 13 世纪；藏品号 32.161.45"
+        },
+        "scriptureRefs": [
+          "创 14:18",
+          "创 14:19",
+          "士 2:13"
+        ],
+        "ancientTextRefs": [
+          "迦南诸神",
+          "至高的神"
+        ],
+        "keyVerse": {
+          "ref": "创 14:19",
+          "textZh": "他为亚伯兰祝福，说：「愿天地的主、至高的神赐福与亚伯兰！"
+        },
+        "archaeologySummary": "一尊小铜像：一位神明坐着，穿长袍，戴着顶端有小圆钮的圆锥形高帽；馆方说它原来坐在另做的椅子或凳子上（脚和臀部各有一根榫头）。铜身外面包着相当厚的一层金箔，现在已斑驳；一条手臂缺失，原来两臂都在肘部弯曲，双手向前，像是和平的手势。大都会标明是迦南的制品，时间在青铜时代晚期（前 14–前 13 世纪）。",
+        "discovery": "公开记录没有写出土地点，只标“黎凡特”；1932 年由乔治·普拉特捐给大都会。",
+        "nowAt": "美国纽约大都会艺术博物馆（Open Access）",
+        "scriptureLink": "“撒冷王麦基洗德带着饼和酒出来迎接；他是至高神的祭司。他为亚伯兰祝福，说：愿天地的主、至高的神赐福与亚伯兰。”（创 14:18–19）圣经里的迦南人敬拜许多神明，如巴力和亚斯他录（士 2:13）。这尊坐像是迦南诸神形象的一例。",
+        "debate": "坐像是否表示迦南主神伊勒（El），研究者常这么推测，但像上没有铭文，大都会只称“坐像神”。创世记里“至高的神”（El Elyon）是否与迦南的伊勒有关，学界有讨论，没有结论。",
+        "certainty": "两说并陈",
+        "sourceIds": [
+          "src_ne_met_canaanite_enthroned_deity",
+          "src_ne_primary_texts"
+        ]
+      }
+    ]
+  }
+}

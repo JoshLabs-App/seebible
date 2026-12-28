@@ -1,0 +1,255 @@
+{
+  "book": "2kgs",
+  "chapter": 17,
+  "status": "reviewed",
+  "description": "以色列王何细亚在撒玛利亚作王九年；亚述王撒缦以色上来攻击，何细亚就服事他进贡，后来背叛，差人去见埃及王梭，亚述王知道了，就把他锁禁在监里，又上来围困撒玛利亚三年，攻取了城，将以色列人掳到亚述，安置在哈腊与歌散的哈博河边并玛代人的城邑。记者陈述以色列人得罪耶和华的缘由：建筑邱坛、立柱像和木偶、铸了两个牛犊的像，虽有先知劝戒仍不听从。亚述王又从巴比伦、古他、亚瓦、哈马和西法瓦音迁移人来安置在撒玛利亚的城邑，耶和华叫狮子进入他们中间咬死些人；亚述王吩咐叫所掳去的一个祭司回来住在伯特利指教他们，各族之人仍各自制造神像，又惧怕耶和华，又事奉自己的神。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "撒玛利亚",
+    "ref": "王下 17:1"
+  },
+  "time": {
+    "zh": "何细亚年间至以色列亡国之后",
+    "ref": "王下 17:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "samaria_city",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.8
+      ],
+      "action": "被亚述王围困三年后攻取的撒玛利亚",
+      "ref": "王下 17:5",
+      "verses": "5-6",
+      "registered": true
+    },
+    {
+      "id": "hoshea",
+      "asset": "person.hoshea.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.3
+      ],
+      "action": "在撒玛利亚作王，服事亚述王进贡，后来背叛，被锁禁囚在监里",
+      "ref": "王下 17:1",
+      "verses": "1-4",
+      "registered": true,
+      "label": "何细亚"
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.9
+      ],
+      "action": "亚述王把何细亚锁禁的铁链",
+      "ref": "王下 17:4",
+      "verses": "4",
+      "registered": true
+    },
+    {
+      "id": "envoy_so",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.7,
+        0.5
+      ],
+      "action": "何细亚差去见埃及王梭的人",
+      "ref": "王下 17:4",
+      "verses": "4",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "shalmaneser",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.2
+      ],
+      "action": "上来攻击何细亚、围困撒玛利亚的亚述王撒缦以色",
+      "ref": "王下 17:3",
+      "verses": "3-6",
+      "registered": true,
+      "label": "亚述王"
+    },
+    {
+      "id": "assyrian_army",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        2.6,
+        0.7
+      ],
+      "action": "围困撒玛利亚的亚述军（小群示意）",
+      "ref": "王下 17:5",
+      "verses": "5",
+      "registered": true,
+      "label": "亚述军",
+      "count": 8,
+      "spread": 0.8
+    },
+    {
+      "id": "exiles",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.9
+      ],
+      "action": "被掳到亚述去的以色列人（小群示意）",
+      "ref": "王下 17:6",
+      "verses": "6",
+      "registered": true,
+      "label": "被掳民",
+      "count": 10,
+      "spread": 0.9
+    },
+    {
+      "id": "high_place",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.8
+      ],
+      "action": "以色列人在城邑建筑的邱坛",
+      "ref": "王下 17:9",
+      "verses": "9-11",
+      "registered": true
+    },
+    {
+      "id": "calves",
+      "asset": "prop.golden_calf",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.4
+      ],
+      "action": "以色列人为自己铸的两个牛犊的像",
+      "ref": "王下 17:16",
+      "verses": "16",
+      "registered": true,
+      "count": 2,
+      "spread": 0.5
+    },
+    {
+      "id": "prophets",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.6
+      ],
+      "action": "耶和华借他们劝戒以色列人的先知",
+      "ref": "王下 17:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "先知"
+    },
+    {
+      "id": "settlers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.6
+      ],
+      "action": "亚述王从巴比伦、古他、亚瓦、哈马、西法瓦音迁来、安置在撒玛利亚城邑的人（小群示意）",
+      "ref": "王下 17:24",
+      "verses": "24-41",
+      "registered": true,
+      "label": "迁来民",
+      "count": 12,
+      "spread": 0.9
+    },
+    {
+      "id": "lions",
+      "asset": "fauna.lion",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.5
+      ],
+      "action": "耶和华叫进入他们中间咬死些人的狮子",
+      "ref": "王下 17:25",
+      "verses": "25-26",
+      "registered": true,
+      "count": 2,
+      "spread": 0.6
+    },
+    {
+      "id": "returned_priest",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        2.5,
+        0.4
+      ],
+      "action": "亚述王吩咐回来、指教他们怎样敬畏耶和华的祭司",
+      "ref": "王下 17:27",
+      "verses": "27-28",
+      "registered": true,
+      "label": "祭司"
+    },
+    {
+      "id": "shrine_altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.3
+      ],
+      "action": "有邱坛的殿，各族人在其中献祭",
+      "ref": "王下 17:29",
+      "verses": "29-33",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "何细亚被囚撒玛利亚陷落",
+      "focus": [
+        "samaria_city",
+        "hoshea",
+        "chains",
+        "envoy_so",
+        "shalmaneser",
+        "assyrian_army",
+        "exiles"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-23",
+      "title": "以色列亡国缘由",
+      "focus": [
+        "high_place",
+        "calves",
+        "prophets"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "24-41",
+      "title": "外邦人迁入撒玛利亚狮子咬人",
+      "focus": [
+        "settlers",
+        "lions",
+        "returned_priest",
+        "shrine_altar"
+      ]
+    }
+  ]
+}

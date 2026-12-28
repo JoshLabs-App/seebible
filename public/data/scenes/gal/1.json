@@ -1,0 +1,65 @@
+{
+  "book": "gal",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "非由人乃借耶稣基督作使徒的保罗同众弟兄致信加拉太各教会；惊奇他们这么快离弃基督之恩转向搅扰人的别样福音，严正宣告纵是天上使者传别样福音也当受咒诅。申明所传福音直接来自耶稣基督启示，追述昔日在犹太教中极力逼迫教会，蒙神呼召后往亚拉伯与大马色，三年后上耶路撒冷见矶法与主兄弟雅各，后往叙利亚基利家。",
+  "place": {
+    "id": "ap_antioch_syria",
+    "zh": "叙利亚安提阿（拟）",
+    "ref": "加 1:2"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "加 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "加 1:2",
+      "verses": "1-24",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "加 1:1",
+      "verses": "1-24",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "问安并斥责快从别的福音",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-24",
+      "title": "福音得自启示与早年行踪",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

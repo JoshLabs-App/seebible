@@ -1,0 +1,205 @@
+{
+ "book": "2sam",
+ "chapter": 21,
+ "status": "reviewed",
+ "description": "大卫年间连续三年饥荒，求问得知因扫罗曾杀基遍人；大卫爱惜米非波设，遂交扫罗七子孙予基遍人在基比亚山上行刑。利斯巴用麻布在磐石上搭棚，从割大麦直到天降雨日夜守尸，不容飞鸟走兽近前；王乃搬回扫罗与约拿单骸骨葬在洗拉基士坟墓。其后非利士再战，大卫疲乏遇险得亚比筛救护杀以实比诺，众臣起誓不许王再亲征，众勇士在歌伯与迦特再杀三名伟人。",
+ "place": {
+  "id": "ke_gibeah",
+  "zh": "基比亚 · 洗拉 · 歌伯与迦特",
+  "ref": "撒下 21:6"
+ },
+ "time": {
+  "zh": "动手割大麦的时候至天降雨",
+  "ref": "撒下 21:9",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "david",
+   "asset": "person.david.elder",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.4
+   ],
+   "action": "因饥荒求问耶和华交七人予基遍人，迁葬扫罗骸骨，后出战疲乏被众臣劝止",
+   "ref": "撒下 21:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      1.4,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gibeonites",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.4
+   ],
+   "action": "应大卫王召来，要求交出扫罗后裔七人在基比亚行刑",
+   "ref": "撒下 21:4",
+   "verses": "2-9",
+   "registered": true,
+   "label": "基遍人"
+  },
+  {
+   "id": "barley_field",
+   "asset": "prop.field_machpelah",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.9
+   ],
+   "action": "动手割大麦收割时节的田野",
+   "ref": "撒下 21:9",
+   "verses": "9",
+   "registered": true
+  },
+  {
+   "id": "rizpah_booth",
+   "asset": "building.booth.field",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.4
+   ],
+   "action": "利斯巴用麻布在磐石上搭起的守望棚",
+   "ref": "撒下 21:10",
+   "verses": "10",
+   "registered": true
+  },
+  {
+   "id": "rizpah",
+   "asset": "person.rizpah",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.6
+   ],
+   "action": "用麻布搭棚日夜守护，不容空中雀鸟与田野走兽糟践",
+   "ref": "撒下 21:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "利斯巴"
+  },
+  {
+   "id": "kish_tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    -1.7
+   ],
+   "action": "便雅悯洗拉扫罗父亲基士的坟墓",
+   "ref": "撒下 21:14",
+   "verses": "12-14",
+   "registered": true
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    2,
+    -0.5
+   ],
+   "action": "帮助疲乏的大卫击杀非利士伟人以实比诺",
+   "ref": "撒下 21:17",
+   "verses": "17",
+   "registered": true,
+   "label": "亚比筛"
+  },
+  {
+   "id": "israel_soldiers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.5
+   ],
+   "action": "起誓不许大卫再出战，并在歌伯与迦特击杀另外三个伟人",
+   "ref": "撒下 21:17",
+   "verses": "17-22",
+   "registered": true,
+   "label": "随军勇士"
+  },
+  {
+   "id": "philistine_giants",
+   "asset": "person.rephite.giant",
+   "anchor": "center",
+   "at": [
+    2.9,
+    -0.3
+   ],
+   "action": "以实比诺等四个迦特伟人的后裔",
+   "ref": "撒下 21:16",
+   "verses": "16-22",
+   "registered": true,
+   "label": "迦特伟人"
+  },
+  {
+   "id": "philistine_army",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    3.4,
+    0.6
+   ],
+   "action": "在歌伯与迦特与以色列人交战的非利士军兵",
+   "ref": "撒下 21:15",
+   "verses": "15-22",
+   "registered": true,
+   "label": "非利士军"
+  },
+  {
+   "id": "giant_spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    2.5,
+    0.4
+   ],
+   "action": "伟人重三百舍客勒的铜枪与粗如织布机轴的枪杆",
+   "ref": "撒下 21:16",
+   "verses": "16-19",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "三年饥荒利斯巴守尸与葬骸骨",
+   "focus": [
+    "david",
+    "gibeonites",
+    "barley_field",
+    "rizpah_booth",
+    "rizpah",
+    "kish_tomb"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-22",
+   "title": "与非利士伟人四度交战获胜",
+   "focus": [
+    "david",
+    "abishai",
+    "israel_soldiers",
+    "philistine_giants",
+    "philistine_army",
+    "giant_spear"
+   ]
+  }
+ ]
+}

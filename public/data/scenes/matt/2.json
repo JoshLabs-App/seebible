@@ -1,0 +1,232 @@
+{
+ "book": "matt",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "希律王时耶稣生在犹太的伯利恒，几个博士从东方到耶路撒冷寻找新生王，希律召问祭司长和文士查明当生在伯利恒后差博士前往。那星引博士到小孩子上头停住，他们进房子拜小孩子和母亲马利亚并献黄金、乳香、没药，后受梦中指示从别路回本地。约瑟遵梦中指示连夜带母子逃往埃及；希律大怒杀尽伯利恒并四境两岁以里的男孩；希律死后约瑟带母子回以色列地，因畏惧亚基老且梦中受指示，往加利利的拿撒勒住下。",
+ "place": {
+  "id": "gp_bethlehem",
+  "zh": "耶路撒冷与伯利恒",
+  "ref": "太 2:1"
+ },
+ "time": {
+  "zh": "夜间（连夜往埃及去）",
+  "ref": "太 2:14",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "herod",
+   "asset": "person.herod_great.king",
+   "anchor": "left",
+   "at": [
+    -2.8,
+    -0.5
+   ],
+   "action": "召问祭司长文士、密召博士寻访、后下令杀尽伯利恒两岁以里男孩",
+   "ref": "太 2:3",
+   "verses": "1-18",
+   "registered": true,
+   "label": "希律王"
+  },
+  {
+   "id": "priests_scribes",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "back-left",
+   "at": [
+    -3.8,
+    0.2
+   ],
+   "count": 1,
+   "action": "查考经书回答基督当生在犹太的伯利恒",
+   "ref": "太 2:4",
+   "verses": "4-6",
+   "registered": true,
+   "label": "祭司文士"
+  },
+  {
+   "id": "magi",
+   "asset": "person.group_magi",
+   "anchor": "front-right",
+   "at": [
+    -1.8,
+    0.2
+   ],
+   "count": 1,
+   "action": "自东方来见希律，后随星至伯利恒进房子俯伏献礼，从别路回本地",
+   "ref": "太 2:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "东方博士",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      1.1,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "star",
+   "asset": "prop.star_of_bethlehem",
+   "anchor": "far",
+   "at": [
+    0.0,
+    -2.8
+   ],
+   "action": "在博士前头行，直行到小孩子的地方停在上头",
+   "ref": "太 2:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.8
+   ],
+   "action": "伯利恒的房子，博士进去看见小孩子和他母亲马利亚",
+   "ref": "太 2:11",
+   "verses": "9-12",
+   "registered": true
+  },
+  {
+   "id": "mary",
+   "asset": "person.mary.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.4
+   ],
+   "action": "同小孩子在伯利恒房子，后随约瑟夜间逃往埃及并归回拿撒勒",
+   "ref": "太 2:11",
+   "verses": "11-23",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      2.2,
+      0.2
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      3.3,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.infant",
+   "anchor": "center",
+   "at": [
+    0.35,
+    -0.3
+   ],
+   "action": "受博士俯伏敬拜献礼，后随父母避难埃及并定居拿撒勒",
+   "ref": "太 2:11",
+   "verses": "11-23",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      2.75,
+      0.3
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      3.85,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joseph",
+   "asset": "person.joseph_gospel.adult",
+   "anchor": "front-left",
+   "at": [
+    1.5,
+    0.1
+   ],
+   "action": "夜间带小孩子和母亲逃往埃及，希律死后带回以色列地往拿撒勒住下",
+   "ref": "太 2:14",
+   "verses": "13-23",
+   "registered": true,
+   "label": "约瑟",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      2.6,
+      -0.4
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "博士至耶路撒冷 · 希律召问",
+   "focus": [
+    "herod",
+    "priests_scribes",
+    "magi"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-12",
+   "title": "星停伯利恒 · 俯伏献礼",
+   "focus": [
+    "star",
+    "house",
+    "magi",
+    "mary",
+    "jesus"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-15",
+   "title": "连夜带母子逃往埃及",
+   "focus": [
+    "joseph",
+    "mary",
+    "jesus"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "16-18",
+   "title": "希律大怒 · 伯利恒哀哭",
+   "focus": [
+    "herod"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "19-23",
+   "title": "归回以色列 · 定居拿撒勒",
+   "focus": [
+    "joseph",
+    "mary",
+    "jesus"
+   ]
+  }
+ ]
+}

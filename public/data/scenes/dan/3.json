@@ -1,0 +1,221 @@
+{
+ "book": "dan",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "尼布甲尼撒王在巴比伦省杜拉平原立起高六十肘的金像，召众官俯伏敬拜。沙得拉、米煞、亚伯尼歌坚拒拜金像，王怒命将烈火窑烧热七倍捆绑三人扔入窑中；火未伤三人毫发，王见火中行游无伤便召他们出来，下旨称颂三友的神并高升他们。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦杜拉平原",
+  "ref": "但 3:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "但 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "gold_statue",
+   "asset": "prop.nebuchadnezzar_statue",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -2.2
+   ],
+   "action": "立在杜拉平原高六十肘的金像",
+   "ref": "但 3:1",
+   "verses": "1-30",
+   "registered": true,
+   "scale": 1.8
+  },
+  {
+   "id": "furnace",
+   "asset": "building.babylon_fiery_furnace",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.8
+   ],
+   "action": "烧热七倍的烈火窑",
+   "ref": "但 3:6",
+   "verses": "6-30",
+   "registered": true,
+   "scale": 1.5
+  },
+  {
+   "id": "nebuchadnezzar",
+   "asset": "person.nebuchadnezzar.king",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.4
+   ],
+   "action": "立金像审问三友，后惊见三人无伤出窑",
+   "ref": "但 3:1",
+   "verses": "1-30",
+   "registered": true,
+   "label": "巴比伦王",
+   "walk": [
+    {
+     "from": 26,
+     "at": [
+      1.0,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "official",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.7
+   ],
+   "action": "前来参加开光礼并控告三友的迦勒底大臣",
+   "ref": "但 3:2",
+   "verses": "1-18",
+   "registered": true,
+   "label": "迦勒底官"
+  },
+  {
+   "id": "shadrach",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.5
+   ],
+   "action": "沙得拉坚拒拜金像，入火窑蒙保守无伤走出",
+   "ref": "但 3:12",
+   "verses": "8-30",
+   "registered": true,
+   "label": "沙得拉",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      1.8,
+      -0.5
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      0.5,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meshach",
+   "asset": "person.mishael.prime",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.7
+   ],
+   "action": "米煞坚拒拜金像，火中蒙护无伤出窑",
+   "ref": "但 3:12",
+   "verses": "8-30",
+   "registered": true,
+   "label": "米煞",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      2.4,
+      -0.4
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      1.2,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abednego",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    2.0,
+    0.6
+   ],
+   "action": "亚伯尼歌坚拒拜金像，火中无伤出窑",
+   "ref": "但 3:12",
+   "verses": "8-30",
+   "registered": true,
+   "label": "亚伯尼歌",
+   "walk": [
+    {
+     "from": 21,
+     "at": [
+      2.9,
+      -0.6
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      1.9,
+      0.4
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "杜拉平原立金像召众官敬拜",
+   "focus": [
+    "gold_statue",
+    "nebuchadnezzar",
+    "official"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-18",
+   "title": "三友被控不拜金像在王前坚拒",
+   "focus": [
+    "gold_statue",
+    "nebuchadnezzar",
+    "shadrach",
+    "meshach",
+    "abednego"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-25",
+   "title": "火窑烧热七倍三友被扔蒙护",
+   "focus": [
+    "furnace",
+    "nebuchadnezzar",
+    "shadrach",
+    "meshach",
+    "abednego"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "26-30",
+   "title": "三友无伤出火窑王下旨称颂神",
+   "focus": [
+    "furnace",
+    "nebuchadnezzar",
+    "shadrach",
+    "meshach",
+    "abednego"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 107,
+  "status": "reviewed",
+  "description": "诗人呼召从东从西从南从北召聚而来的赎民称谢耶和华，分述旷野迷途寻城者、囚困破铜门铁闩者、愚妄病痛近死门者、海上坐船遇狂风巨浪后风息浪静归海口者，并神使旱地变水泉、栽种葡萄园与使家属多如羊群。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 107:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 107:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 107:1",
+      "verses": "1-43",
+      "registered": true,
+      "label": "会众诗班"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-43",
+      "title": "四大获救群体当以感谢献祭",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

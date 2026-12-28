@@ -1,0 +1,70 @@
+{
+ "book": "exo",
+ "chapter": 31,
+ "status": "reviewed",
+ "description": "耶和华在西奈山晓谕摩西题名选召犹大支派比撒列与但支派亚何利亚伯满有神的灵督造会幕，重申守安息日为世世代代证据，并将神指头写的两块石法版交给摩西。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山顶",
+  "ref": "出 31:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 31:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-18",
+   "id": "sinai_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.9
+   ],
+   "action": "西奈山顶笼罩摩西的耶和华荣光云彩",
+   "ref": "出 31:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-18",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.3
+   ],
+   "action": "在西奈山顶云中领受圣所样式指示",
+   "ref": "出 31:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "18-18",
+   "id": "tablets",
+   "asset": "prop.ten_commandments_tablets",
+   "at": [
+    1.5,
+    0.1
+   ],
+   "action": "耶和华用指头写的两块石法版交给摩西",
+   "ref": "出 31:18",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-18",
+   "title": "选召巧匠与赐下两块法版",
+   "focus": [
+    "sinai_cloud",
+    "moses",
+    "tablets"
+   ]
+  }
+ ]
+}

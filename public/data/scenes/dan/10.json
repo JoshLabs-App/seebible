@@ -1,0 +1,90 @@
+{
+ "book": "dan",
+ "chapter": 10,
+ "status": "reviewed",
+ "description": "波斯王古列第三年正月二十四日，但以理悲伤禁食三个七日后站在希底结大河（底格里斯河）边见大异象；同在的人虽未见异象却大大战兢逃跑隐藏，只剩但以理一人浑身无力，蒙安慰刚强听闻波斯希腊属灵争战。（荣光使者按规则不立像。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "希底结大河边",
+  "ref": "但 10:4"
+ },
+ "time": {
+  "zh": "古列王三年正月二十四日",
+  "ref": "但 10:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "daniel",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "在希底结大河边悲伤禁食后独自领受大异象",
+   "ref": "但 10:4",
+   "verses": "1-21",
+   "registered": true,
+   "label": "但以理"
+  },
+  {
+   "id": "companion_a",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.5
+   ],
+   "action": "与但以理同在河边却大大战兢逃跑隐藏的同行者",
+   "ref": "但 10:7",
+   "verses": "1-7",
+   "registered": true,
+   "label": "同行者",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      3.5,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "companion_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.2
+   ],
+   "action": "同在河边因战兢而逃跑隐藏的随从",
+   "ref": "但 10:7",
+   "verses": "1-7",
+   "registered": true,
+   "label": "随从",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      4.2,
+      0.8
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-21",
+   "title": "希底结河边同行逃散独领启示",
+   "focus": [
+    "daniel",
+    "companion_a",
+    "companion_b"
+   ]
+  }
+ ]
+}

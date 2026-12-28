@@ -21,12 +21,12 @@ ROOT = Path(__file__).resolve().parent.parent
 # 原片目录搬过家（02selah.my 现在在「商用软件」下），两处都认
 SELAH_SCENES = next(
     (p for p in (
-        Path('/Users/you/Desktop/APP/商用软件/02selah.my/apps/selah-mobile/assets/audio/scenes'),
-        Path('/Users/you/Desktop/APP/02selah.my/apps/selah-mobile/assets/audio/scenes'),
+        Path('/Users/joshua/Desktop/APP/商用软件/02selah.my/apps/selah-mobile/assets/audio/scenes'),
+        Path('/Users/joshua/Desktop/APP/02selah.my/apps/selah-mobile/assets/audio/scenes'),
     ) if p.exists()),
-    Path('/Users/you/Desktop/APP/02selah.my/apps/selah-mobile/assets/audio/scenes'),
+    Path('/Users/joshua/Desktop/APP/02selah.my/apps/selah-mobile/assets/audio/scenes'),
 )
-SELAH_NIGHT = Path('/Users/you/Desktop/APP/02selah.my/content/ambient/src/pixabay-sounds-of-the-forest-night-31858.mp3')
+SELAH_NIGHT = Path('/Users/joshua/Desktop/APP/02selah.my/content/ambient/src/pixabay-sounds-of-the-forest-night-31858.mp3')
 
 FFMPEG = '/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg'
 if not Path(FFMPEG).exists():

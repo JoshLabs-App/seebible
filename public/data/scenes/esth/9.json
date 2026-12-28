@@ -1,0 +1,206 @@
+{
+ "book": "esth",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "十二月十三日，各省首领总督因惧怕末底改而助犹大人；犹大人在各省城聚集制伏仇敌却未夺财。王允准以斯帖所求传旨书珊，十四日后各省与书珊犹大人得享平安；乡村犹大人以十四日为吉日，书珊以十五日为设筵欢乐之日。末底改与以斯帖写信定立每年守亚达月十四、十五两日为「普珥日」，设筵欢乐、馈送礼物、周济穷人。",
+ "place": {
+  "id": "ke_susa",
+  "zh": "书珊城与王各省",
+  "ref": "斯 9:2-6"
+ },
+ "time": {
+  "zh": "亚达月十三至十五日",
+  "ref": "斯 9:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "king_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.5
+   ],
+   "action": "书珊城与各省城门",
+   "ref": "斯 9:6",
+   "verses": "1-32",
+   "registered": true
+  },
+  {
+   "id": "susa_palace",
+   "asset": "building.susa_persian_palace",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -2.4
+   ],
+   "action": "书珊城王宫",
+   "ref": "斯 9:12",
+   "verses": "11-32",
+   "registered": true
+  },
+  {
+   "id": "purim_feast",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    1.1
+   ],
+   "action": "亚达月十四、十五日安息设筵欢乐、彼此馈送礼物",
+   "ref": "斯 9:17",
+   "verses": "17-22",
+   "registered": true
+  },
+  {
+   "id": "purim_letters",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.2
+   ],
+   "action": "末底改与以斯帖写信定立普珥日永例并记录在书上",
+   "ref": "斯 9:20",
+   "verses": "20-32",
+   "registered": true
+  },
+  {
+   "id": "mordecai",
+   "asset": "person.mordecai.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.6
+   ],
+   "action": "在朝中为大、名声传遍各省，写信定立普珥日",
+   "ref": "斯 9:4",
+   "verses": "3-32",
+   "registered": true,
+   "label": "末底改",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.1,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "officials",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.1
+   ],
+   "action": "各省首领、总督、省长因惧怕末底改而帮助犹大人",
+   "ref": "斯 9:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "各省总督"
+  },
+  {
+   "id": "ahasuerus",
+   "asset": "person.ahasuerus.king",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -1.2
+   ],
+   "action": "闻呈报后问以斯帖所求，允准续行旨意",
+   "ref": "斯 9:12",
+   "verses": "11-15",
+   "registered": true,
+   "label": "亚哈随鲁"
+  },
+  {
+   "id": "esther",
+   "asset": "person.esther.queen",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.9
+   ],
+   "action": "求王允准次日行旨，后与末底改写第二封信坚立普珥日",
+   "ref": "斯 9:13",
+   "verses": "12-32",
+   "registered": true,
+   "label": "以斯帖",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      0.9,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jews_crowd",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.8
+   ],
+   "action": "在各省与书珊聚集脱离仇敌得平安，守吉日设筵周济穷人",
+   "ref": "斯 9:2",
+   "verses": "1-32",
+   "registered": true,
+   "label": "犹大人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "亚达月十三日犹大人制伏仇敌",
+   "focus": [
+    "king_gate",
+    "mordecai",
+    "officials",
+    "jews_crowd"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-15",
+   "title": "书珊续行王旨脱离仇敌",
+   "focus": [
+    "king_gate",
+    "susa_palace",
+    "ahasuerus",
+    "esther",
+    "jews_crowd"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-19",
+   "title": "各省得享平安设筵安息",
+   "focus": [
+    "king_gate",
+    "jews_crowd",
+    "purim_feast"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "20-32",
+   "title": "末底改与以斯帖定立普珥日",
+   "focus": [
+    "susa_palace",
+    "mordecai",
+    "esther",
+    "purim_letters",
+    "purim_feast",
+    "jews_crowd"
+   ]
+  }
+ ]
+}

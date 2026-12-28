@@ -1,0 +1,472 @@
+{
+ "book": "luke",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "耶稣进了迦百农，百夫长托犹太长老与朋友求救患病垂危的仆人并信主一句话就必好了，主希奇以色列中未遇这么大的信心，托来的人回到家看见仆人已好。往拿因城去将近城门遇寡妇独生子出殡，主怜悯按杠叫少年人坐起说话交给母亲。施洗约翰差两个门徒来问主身份，主即场治好许多病患瞎子叫他们回报并向众人见证约翰。在法利赛人西门家坐席时，城里罪女拿着盛香膏的玉瓶哭湿主脚、头发擦干并抹香膏，主借两债户比喻赦免她的罪。",
+ "place": {
+  "id": "gp_nain",
+  "zh": "迦百农、拿因城门与法利赛人西门家",
+  "ref": "路 7:1, 11, 36"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus_capernaum",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.6
+   ],
+   "action": "进了迦百农，听百夫长托人传话并称赞其信心",
+   "ref": "路 7:9",
+   "verses": "1-10",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "centurion_capernaum",
+   "asset": "person.centurion_capernaum.prime",
+   "anchor": "right",
+   "at": [
+    2.3,
+    -1.3
+   ],
+   "action": "留在家里托长老与朋友向主求医仆人",
+   "ref": "路 7:2",
+   "verses": "2-10",
+   "registered": true,
+   "label": "百夫长"
+  },
+  {
+   "id": "jewish_elders",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-left",
+   "at": [
+    1.1,
+    -1.0
+   ],
+   "action": "受百夫长所托到耶稣那里切切求救仆人",
+   "ref": "路 7:3",
+   "verses": "3-6",
+   "registered": true,
+   "label": "犹太长老",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      0.3,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "centurion_friends",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    1.5,
+    -0.3
+   ],
+   "action": "代百夫长前来请主不必劳动、只要说一句话",
+   "ref": "路 7:6",
+   "verses": "6-10",
+   "registered": true,
+   "label": "朋友",
+   "walk": [
+    {
+     "from": 6,
+     "at": [
+      0.7,
+      -0.1
+     ]
+    },
+    {
+     "from": 10,
+     "at": [
+      1.8,
+      -1.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd_capernaum",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -1.7,
+    0.1
+   ],
+   "count": 1,
+   "action": "跟随耶稣听见赞百夫长信心的话",
+   "ref": "路 7:9",
+   "verses": "6-10",
+   "registered": true,
+   "label": "跟随众人"
+  },
+  {
+   "id": "gate_nain",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.5
+   ],
+   "action": "拿因城门，寡妇独生子从门内被抬出",
+   "ref": "路 7:12",
+   "verses": "11-17",
+   "registered": true
+  },
+  {
+   "id": "jesus_nain",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.5
+   ],
+   "action": "怜悯寡妇，进前按杠叫少年人从死里起来",
+   "ref": "路 7:14",
+   "verses": "11-17",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_capernaum",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      -0.3,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "widow_nain",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-right",
+   "at": [
+    1.0,
+    -0.6
+   ],
+   "action": "拿因寡妇哭泣送殡，从主手中领回复活独生子",
+   "ref": "路 7:13",
+   "verses": "12-17",
+   "registered": true,
+   "label": "拿因寡妇"
+  },
+  {
+   "id": "widow_son_nain",
+   "asset": "person.widow_son_nain.prime",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.9
+   ],
+   "action": "听主吩咐坐起并说话，交回母亲",
+   "ref": "路 7:15",
+   "verses": "12-17",
+   "registered": true,
+   "label": "少年人"
+  },
+  {
+   "id": "disciples_nain",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -2.0,
+    -0.2
+   ],
+   "count": 1,
+   "action": "随耶稣往拿因城同行",
+   "ref": "路 7:11",
+   "verses": "11-17",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd_nain",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.9,
+    -0.2
+   ],
+   "action": "同寡妇送殡并因复活神迹惊奇归荣耀与神",
+   "ref": "路 7:16",
+   "verses": "11-17",
+   "registered": true,
+   "label": "送殡众人"
+  },
+  {
+   "id": "jesus_s3",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.6
+   ],
+   "action": "治好病患并答复约翰门徒，随后向众人讲论约翰",
+   "ref": "路 7:22",
+   "verses": "18-35",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_nain"
+  },
+  {
+   "id": "john_disciple_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-right",
+   "at": [
+    0.7,
+    -0.5
+   ],
+   "action": "约翰打发来询问耶稣身份的门徒之一，24节回报离去",
+   "ref": "路 7:19",
+   "verses": "19-24",
+   "registered": true,
+   "label": "约徒甲",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      3.3,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "john_disciple_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.3,
+    -0.3
+   ],
+   "action": "约翰打发来询问耶稣身份的门徒之二，24节回报离去",
+   "ref": "路 7:20",
+   "verses": "19-24",
+   "registered": true,
+   "label": "约徒乙",
+   "walk": [
+    {
+     "from": 24,
+     "at": [
+      3.9,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sick_healed",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.2,
+    -0.3
+   ],
+   "action": "正当那时得主医治的疾病、灾患、被鬼附和瞎眼人",
+   "ref": "路 7:21",
+   "verses": "21-22",
+   "registered": true,
+   "label": "得医众人"
+  },
+  {
+   "id": "crowd_s3",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -2.1,
+    0.2
+   ],
+   "count": 1,
+   "action": "受过约翰的洗的众百姓和税吏听道以神为义",
+   "ref": "路 7:29",
+   "verses": "24-35",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "pharisees_s3",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.9,
+    -0.9
+   ],
+   "count": 1,
+   "action": "未受约翰的洗的法利赛人和律法师",
+   "ref": "路 7:30",
+   "verses": "30-35",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "house_simon",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "法利赛人西门的家",
+   "ref": "路 7:36",
+   "verses": "36-50",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.7
+   ],
+   "action": "耶稣在法利赛人西门家里坐席的餐桌",
+   "ref": "路 7:36",
+   "verses": "36-50",
+   "registered": true
+  },
+  {
+   "id": "jesus_s4",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.6
+   ],
+   "action": "在西门家坐席，借两债户比喻赦免罪女",
+   "ref": "路 7:48",
+   "verses": "36-50",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_s3"
+  },
+  {
+   "id": "simon_pharisee",
+   "asset": "person.simon_pharisee.prime",
+   "anchor": "right",
+   "at": [
+    0.9,
+    -0.8
+   ],
+   "action": "法利赛人西门请耶稣吃饭，心中暗暗议论",
+   "ref": "路 7:40",
+   "verses": "36-50",
+   "registered": true,
+   "label": "西门"
+  },
+  {
+   "id": "sinful_woman",
+   "asset": "person.sinful_woman.prime",
+   "anchor": "front-left",
+   "at": [
+    -1.6,
+    -0.1
+   ],
+   "action": "拿着盛香膏的玉瓶前来，站在耶稣背后哭湿抹膏主脚",
+   "ref": "路 7:38",
+   "verses": "37-50",
+   "registered": true,
+   "label": "罪女",
+   "walk": [
+    {
+     "from": 38,
+     "at": [
+      -0.3,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alabaster_jar",
+   "asset": "prop.alabaster_jar",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.15
+   ],
+   "action": "罪女所拿盛香膏的玉瓶",
+   "ref": "路 7:37",
+   "verses": "37-50",
+   "registered": true
+  },
+  {
+   "id": "table_guests",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    1.7,
+    -0.3
+   ],
+   "action": "同席的人心里议论这是谁竟赦免人的罪",
+   "ref": "路 7:49",
+   "verses": "49-50",
+   "registered": true,
+   "label": "同席的人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "迦百农医罗马百夫长仆人",
+   "focus": [
+    "jesus_capernaum",
+    "centurion_capernaum",
+    "jewish_elders",
+    "centurion_friends",
+    "crowd_capernaum"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-17",
+   "title": "拿因城门复活寡妇独生子",
+   "focus": [
+    "gate_nain",
+    "jesus_nain",
+    "widow_nain",
+    "widow_son_nain",
+    "disciples_nain",
+    "crowd_nain"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-35",
+   "title": "施洗约翰差门徒问主身份",
+   "focus": [
+    "jesus_s3",
+    "john_disciple_a",
+    "john_disciple_b",
+    "sick_healed",
+    "crowd_s3",
+    "pharisees_s3"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "36-50",
+   "title": "西门家罪女眼泪香膏抹脚",
+   "focus": [
+    "house_simon",
+    "dining_table",
+    "jesus_s4",
+    "simon_pharisee",
+    "sinful_woman",
+    "alabaster_jar",
+    "table_guests"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+  "book": "gen",
+  "chapter": 24,
+  "status": "reviewed",
+  "description": "亚伯拉罕年纪老迈，叫管理他全业最老的仆人起誓，往他本地本族去，为儿子以撒娶一个妻子。仆人带着十匹骆驼和主人各样的财物，到了拿鹤的城，天将晚在城外的水井旁祷告；利百加出来打水，给他喝，又为他的骆驼打水，他就低头向耶和华下拜，给了她金环金镯。拉班接仆人进家，仆人述说来意，拉班和彼土利说这事乃出于耶和华，利百加说愿意去，家人给她祝福后打发她和仆人同去。天将晚，以撒在田间默想，举目看见骆驼来了；利百加见他，就下骆驼蒙上帕子。以撒领她进了他母亲撒拉的帐棚，娶了她为妻，并且爱她。",
+  "place": {
+    "id": "gen_haran",
+    "zh": "拿鹤的城 · 城外水井",
+    "ref": "创 24:10"
+  },
+  "time": {
+    "zh": "天将晚",
+    "ref": "创 24:11,63",
+    "sun": "dusk"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-9",
+      "id": "abraham",
+      "asset": "person.abraham_elder_tent_mamre",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "年纪老迈，叫老仆人起誓，为以撒往本地本族娶妻",
+      "ref": "创 24:1",
+      "label": "亚伯拉罕",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "1-67",
+      "id": "servant",
+      "asset": "person.servant_abraham.elder",
+      "at": [
+        0.8,
+        0.6
+      ],
+      "action": "管理亚伯拉罕全业最老的仆人；在井旁祷告，遇见利百加，说明来意，领她回去",
+      "ref": "创 24:2",
+      "label": "老仆人",
+      "walk": [
+        {
+          "from": 28,
+          "at": [
+            0.4,
+            0.4
+          ]
+        },
+        {
+          "from": 61,
+          "at": [
+            1.4,
+            0.6
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-60",
+      "id": "camels",
+      "asset": "fauna.camel",
+      "at": [
+        3.2,
+        0.5
+      ],
+      "action": "仆人带去的十匹骆驼",
+      "ref": "创 24:10",
+      "count": 10,
+      "spread": 0.5,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "11-27",
+      "id": "well",
+      "asset": "prop.well_stone",
+      "at": [
+        1.9,
+        -0.8
+      ],
+      "action": "城外的水井",
+      "ref": "创 24:11",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-20",
+      "id": "jar",
+      "asset": "prop.stone_jar",
+      "at": [
+        -1.4,
+        1.0
+      ],
+      "action": "利百加肩上的水瓶",
+      "ref": "创 24:15",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-67",
+      "id": "rebekah",
+      "asset": "person.rebekah.young",
+      "at": [
+        -0.5,
+        0.7
+      ],
+      "action": "出来打水，给仆人和骆驼喝，答应同去，见以撒便蒙上帕子",
+      "ref": "创 24:15",
+      "label": "利百加",
+      "walk": [
+        {
+          "from": 28,
+          "at": [
+            -1.0,
+            0.9
+          ]
+        },
+        {
+          "from": 61,
+          "at": [
+            -0.2,
+            0.7
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "29-60",
+      "id": "laban",
+      "asset": "person.laban.young",
+      "at": [
+        -2.0,
+        0.6
+      ],
+      "action": "利百加的哥哥，跑到井旁迎接仆人，接进家中",
+      "ref": "创 24:29",
+      "label": "拉班",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "50-60",
+      "id": "bethuel",
+      "asset": "person.bethuel.elder",
+      "at": [
+        -3.0,
+        0.9
+      ],
+      "action": "与拉班同答说这事乃出于耶和华",
+      "ref": "创 24:50",
+      "label": "彼土利",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "31-60",
+      "id": "house",
+      "asset": "building.house_nomad",
+      "at": [
+        2.8,
+        -0.9
+      ],
+      "action": "拉班收拾出来的房屋",
+      "ref": "创 24:31",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "61-67",
+      "id": "camels_b",
+      "asset": "fauna.camel",
+      "at": [
+        3.0,
+        0.6
+      ],
+      "action": "利百加骑上的骆驼",
+      "ref": "创 24:61",
+      "count": 3,
+      "spread": 0.6,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "62-67",
+      "id": "isaac",
+      "asset": "person.isaac.adult",
+      "at": [
+        -2.4,
+        0.6
+      ],
+      "action": "在田间默想，举目见骆驼来了，领利百加进入母亲撒拉的帐棚",
+      "ref": "创 24:63",
+      "label": "以撒",
+      "walk": [
+        {
+          "from": 66,
+          "at": [
+            -1.0,
+            0.5
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "67",
+      "id": "tent",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        -3.6,
+        -0.8
+      ],
+      "action": "他母亲撒拉的帐棚",
+      "ref": "创 24:67",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "老仆人起誓",
+      "focus": [
+        "abraham",
+        "servant"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "10-27",
+      "title": "井旁遇见利百加",
+      "focus": [
+        "servant",
+        "rebekah",
+        "camels",
+        "well",
+        "jar"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "28-60",
+      "title": "在拿鹤城提亲",
+      "focus": [
+        "servant",
+        "rebekah",
+        "laban",
+        "bethuel",
+        "house",
+        "camels"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "61-67",
+      "title": "以撒迎娶利百加",
+      "focus": [
+        "isaac",
+        "rebekah",
+        "servant",
+        "camels_b",
+        "tent"
+      ]
+    }
+  ]
+}

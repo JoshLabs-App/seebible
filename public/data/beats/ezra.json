@@ -1,0 +1,636 @@
+{
+ "version": 1,
+ "bookId": "ezra",
+ "people": {
+  "cyrus": {
+   "zh": "古列王"
+  },
+  "mithredath": {
+   "zh": "米提利达"
+  },
+  "sheshbazzar": {
+   "zh": "设巴萨"
+  },
+  "zerubbabel": {
+   "zh": "所罗巴伯",
+   "figureId": "zerubbabel"
+  },
+  "jeshua": {
+   "zh": "耶书亚",
+   "figureId": "joshua-the-high-priest"
+  },
+  "rehum": {
+   "zh": "利宏"
+  },
+  "shimshai": {
+   "zh": "伸帅"
+  },
+  "artaxerxes": {
+   "zh": "亚达薛西王"
+  },
+  "haggai": {
+   "zh": "哈该",
+   "figureId": "haggai"
+  },
+  "zechariah": {
+   "zh": "撒迦利亚",
+   "figureId": "zechariah-prophet"
+  },
+  "tattenai": {
+   "zh": "达乃"
+  },
+  "shethar_bozenai": {
+   "zh": "示他波斯乃"
+  },
+  "darius": {
+   "zh": "大利乌王"
+  },
+  "ezra": {
+   "zh": "以斯拉",
+   "figureId": "ezra"
+  },
+  "shecaniah": {
+   "zh": "示迦尼"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 4,
+    "title": "古列王下诏准建耶路撒冷殿",
+    "event": "波斯王古列元年，耶和华激动他的心，下诏通告全国，准以色列民上犹大的耶路撒冷重建圣殿，并嘱四围之人用金银财物牲畜相助。",
+    "placeId": null,
+    "placeLabel": "波斯帝国境内",
+    "placeRef": "拉 1:1",
+    "placeNote": "经文只记波斯王古列元年通告全国，未指明具体颁诏城市",
+    "cast": [
+     "cyrus"
+    ]
+   },
+   {
+    "from": 5,
+    "to": 11,
+    "title": "携圣殿器皿从巴比伦归回",
+    "event": "犹大便雅悯族长与祭司利未人起身预备上耶路撒冷；古列王命库官米提利达取出尼布甲尼撒所掠五千四百件金银器皿，交设巴萨带回。",
+    "placeId": "ke_babylon",
+    "toPlaceId": "ke_jerusalem_temple",
+    "placeLabel": "巴比伦至耶路撒冷",
+    "placeRef": "拉 1:11",
+    "cast": [
+     "cyrus",
+     "mithredath",
+     "sheshbazzar"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 1:5"
+     }
+    ]
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 67,
+    "title": "首批被掳归回人丁与牲畜录",
+    "event": "同着所罗巴伯、耶书亚等首批从巴比伦归回耶路撒冷和犹大各城之族长、祭司、利未人、歌唱守门与殿役名录，会众四万二千余名，另有骡马驼驴。",
+    "placeId": "ke_babylon",
+    "toPlaceId": "ke_jerusalem_temple",
+    "placeLabel": "巴比伦至耶路撒冷",
+    "placeRef": "拉 2:1",
+    "cast": [
+     "zerubbabel",
+     "jeshua"
+    ],
+    "quiet": true,
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 2:64"
+     }
+    ]
+   },
+   {
+    "from": 68,
+    "to": 70,
+    "title": "到耶路撒冷殿址乐意奉献",
+    "event": "部分族长抵达耶路撒冷耶和华殿址，量力捐入金银与祭司礼服入工程库，随后祭司、利未人及以色列众人各住本城。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷耶和华殿址",
+    "placeRef": "拉 2:68",
+    "cast": [],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 2:70"
+     },
+     {
+      "kind": "temple",
+      "ref": "拉 2:68"
+     }
+    ]
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 7,
+    "title": "筑坛献早晚燔祭并运香柏木",
+    "event": "七月众民如同一人聚集耶路撒冷，耶书亚与所罗巴伯在原基上筑坛献早晚燔祭并守住棚节，又按古列王所准给西顿推罗人银粮酒油以运香柏木。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "拉 3:1",
+    "cast": [
+     "jeshua",
+     "zerubbabel"
+    ],
+    "scene": [
+     {
+      "kind": "altar",
+      "ref": "拉 3:2"
+     },
+     {
+      "kind": "men",
+      "ref": "拉 3:1"
+     },
+     {
+      "kind": "booth",
+      "ref": "拉 3:4"
+     },
+     {
+      "kind": "cedar",
+      "ref": "拉 3:7"
+     }
+    ]
+   },
+   {
+    "from": 8,
+    "to": 13,
+    "title": "立圣殿根基众民欢呼与哭号",
+    "event": "次年二月所罗巴伯与耶书亚率众兴工立殿根基，祭司吹号、利未人敲钹赞美称谢；见过旧殿的老人大声哭号，众民大声欢呼，声闻远处。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷神殿址",
+    "placeRef": "拉 3:8",
+    "cast": [
+     "zerubbabel",
+     "jeshua"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 3:11"
+     },
+     {
+      "kind": "temple",
+      "ref": "拉 3:8"
+     },
+     {
+      "kind": "shofar",
+      "ref": "拉 3:10"
+     }
+    ]
+   }
+  ],
+  "4": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "敌人求合建被拒遂贿谋阻工",
+    "event": "敌人求与所罗巴伯及族长同建圣殿遭拒，遂扰乱犹大人手软，从古列年间直到大利乌登基时贿买谋士败坏其谋算。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "拉 4:1",
+    "cast": [
+     "zerubbabel",
+     "jeshua"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "拉 4:1"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 16,
+    "title": "撒玛利亚与河西官吏上本控告",
+    "event": "亚哈随鲁及亚达薛西年间，省长利宏、书记伸帅连同撒玛利亚并大河西诸族上本奏告亚达薛西王，诬指犹大重建叛城将使王亏损。",
+    "placeId": "ke_samaria",
+    "placeLabel": "撒玛利亚与大河西",
+    "placeRef": "拉 4:10",
+    "approx": true,
+    "placeNote": "撒玛利亚与大河西官吏联名上本，取撒玛利亚城作示意",
+    "cast": [
+     "rehum",
+     "shimshai"
+    ],
+    "scene": []
+   },
+   {
+    "from": 17,
+    "to": 22,
+    "title": "亚达薛西王谕覆命暂时停工",
+    "event": "亚达薛西王命人考查古来实录后，谕覆省长利宏与书记伸帅及撒玛利亚同党，命其出告示勒令这些人停工，等候降旨。",
+    "placeId": "ke_susa",
+    "placeLabel": "波斯王廷",
+    "placeRef": "拉 4:17",
+    "approx": true,
+    "placeNote": "经文未指明亚达薛西王降旨所在具体宫城，取波斯王廷书珊作示意",
+    "cast": [
+     "artaxerxes"
+    ]
+   },
+   {
+    "from": 23,
+    "to": 24,
+    "title": "强迫耶路撒冷停工至大利乌二年",
+    "event": "利宏与伸帅及同党宣读王谕后，急忙往耶路撒冷用势力强迫犹大人停工，神殿工程就此停顿直等到波斯王大利乌第二年。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷神殿",
+    "placeRef": "拉 4:23",
+    "cast": [
+     "rehum",
+     "shimshai"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "拉 4:24"
+     }
+    ]
+   }
+  ],
+  "5": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "先知劝勉后所罗巴伯复工建殿",
+    "event": "先知哈该与撒迦利亚奉神名劝勉犹大人，所罗巴伯与耶书亚遂复工建造神殿；总督达乃与示他波斯乃虽来盘问，因神眼目看顾而未停工。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷神殿",
+    "placeRef": "拉 5:2",
+    "cast": [
+     "haggai",
+     "zechariah",
+     "zerubbabel",
+     "jeshua",
+     "tattenai",
+     "shethar_bozenai"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "拉 5:2"
+     }
+    ]
+   },
+   {
+    "from": 6,
+    "to": 17,
+    "title": "达乃上本大利乌请求查古列诏",
+    "event": "河西总督达乃与示他波斯乃上本奏告大利乌王，陈明至大殿用大石梁木速建及长老答辩奉古列诏归还器皿立基之由，请王查察巴比伦府库。",
+    "placeId": null,
+    "placeLabel": "大河西境",
+    "placeRef": "拉 5:6",
+    "placeNote": "河西总督达乃在大河西境内具本上奏波斯王大利乌",
+    "quiet": true,
+    "cast": [
+     "tattenai",
+     "shethar_bozenai"
+    ],
+    "scene": []
+   }
+  ],
+  "6": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "玛代亚马他宫寻得古列王诏卷",
+    "event": "大利乌王命寻察巴比伦典籍库，终在玛代省亚马他城宫内寻得古列元年诏卷，载明允准重修殿高宽各六十肘、经费由王库支给并归还金银器皿。",
+    "placeId": "ke_ecbatana",
+    "placeLabel": "玛代省亚马他城",
+    "placeRef": "拉 6:2",
+    "cast": [
+     "darius"
+    ]
+   },
+   {
+    "from": 6,
+    "to": 12,
+    "title": "大利乌降旨勿阻工并拨贡银",
+    "event": "大利乌王严谕达乃等远离勿阻神殿工程，急速从河西款项拨贡银作经费，每日供应祭牲麦盐酒油为王与众子祈祷，违旨改令者必遭严惩。",
+    "placeId": "ke_susa",
+    "placeLabel": "波斯王廷",
+    "placeRef": "拉 6:6",
+    "approx": true,
+    "placeNote": "经文未指明大利乌王降旨所在具体宫城，取波斯王廷书珊作示意",
+    "quiet": true,
+    "cast": [
+     "darius"
+    ]
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "title": "圣殿在大利乌六年修成完毕",
+    "event": "达乃与示他波斯乃急速遵旨而行，犹大长老因先知哈该与撒迦利亚劝勉而凡事亨通，至大利乌王六年亚达月初三日圣殿修成。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷神殿",
+    "placeRef": "拉 6:14",
+    "cast": [
+     "tattenai",
+     "shethar_bozenai",
+     "haggai",
+     "zechariah"
+    ]
+   },
+   {
+    "from": 16,
+    "to": 22,
+    "title": "行奉献殿礼并欢喜守逾越节",
+    "event": "归回众人欢喜行奉献神殿之礼，献公牛百只与公羊羔羊数百及十二只赎罪公山羊，派定祭司利未人班次，并于正月十四日自洁守逾越节与除酵节。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷神殿",
+    "placeRef": "拉 6:18",
+    "cast": [],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 6:16"
+     },
+     {
+      "kind": "cattle",
+      "count": 100,
+      "ref": "拉 6:17"
+     },
+     {
+      "kind": "sheep",
+      "count": 612,
+      "ref": "拉 6:17"
+     },
+     {
+      "kind": "temple",
+      "ref": "拉 6:16"
+     },
+     {
+      "kind": "goat",
+      "ref": "拉 6:17"
+     },
+     {
+      "kind": "lamb",
+      "ref": "拉 6:17"
+     }
+    ]
+   }
+  ],
+  "7": [
+   {
+    "from": 1,
+    "to": 10,
+    "title": "文士以斯拉从巴比伦上耶路撒冷",
+    "event": "亚达薛西王七年，通达摩西律法的文士以斯拉定志考究遵行并教训以色列人；正月从巴比伦起行，蒙神施恩的手帮助，五月抵达耶路撒冷。",
+    "placeId": "ke_babylon",
+    "toPlaceId": "ke_jerusalem_temple",
+    "placeLabel": "巴比伦至耶路撒冷",
+    "placeRef": "拉 7:9",
+    "cast": [
+     "ezra"
+    ]
+   },
+   {
+    "from": 11,
+    "to": 26,
+    "title": "亚达薛西王赐以斯拉谕旨",
+    "event": "亚达薛西王赐以斯拉谕旨，准甘心归回的以色列人同行，带王与谋士所献金银器皿并准支河西库银麦酒油，免除殿役贡税且设士师教训律法。",
+    "placeId": "ke_susa",
+    "placeLabel": "波斯王廷",
+    "placeRef": "拉 7:11",
+    "approx": true,
+    "placeNote": "经文未指明亚达薛西王赐谕所在具体宫城，取波斯王廷书珊作示意",
+    "quiet": true,
+    "cast": [
+     "artaxerxes",
+     "ezra"
+    ]
+   },
+   {
+    "from": 27,
+    "to": 28,
+    "title": "以斯拉称颂神招聚首领同行",
+    "event": "以斯拉称颂耶和华激动王心修饰耶路撒冷的殿，并在王和谋士军长面前施恩，使他得以坚强招聚首领一同上来。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦",
+    "placeRef": "拉 7:28",
+    "approx": true,
+    "placeNote": "经文未细指招聚首领的具体处所，承上文取巴比伦作示意",
+    "cast": [
+     "ezra"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "from": 1,
+    "to": 14,
+    "title": "随以斯拉归回之族长家谱名录",
+    "event": "记述亚达薛西王年间同以斯拉从巴比伦上来之各宗族族长名号与男丁数目。",
+    "placeId": "ke_babylon",
+    "placeLabel": "巴比伦",
+    "placeRef": "拉 8:1",
+    "cast": [
+     "ezra"
+    ],
+    "quiet": true
+   },
+   {
+    "from": 15,
+    "to": 30,
+    "title": "亚哈瓦河边招利未人并禁食秤银",
+    "event": "众人在亚哈瓦河边住三日，见无利未人遂遣往迦西斐雅带回利未人与二百二十名殿役；以斯拉宣告禁食祈求平坦道路，并秤交巨额金银器皿。",
+    "placeId": "ke_babylon",
+    "placeLabel": "亚哈瓦河边",
+    "placeRef": "拉 8:15",
+    "approx": true,
+    "placeNote": "经文只记「流入亚哈瓦的河边」（拉 8:15），确址未定；按巴比伦西北幼发拉底河畔一带取露天集结台口作示意",
+    "stage": {
+     "lat": 32.85,
+     "lon": 44.12,
+     "label": "亚哈瓦河边",
+     "clearKm": 4
+    },
+    "cast": [
+     "ezra"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 8:15"
+     }
+    ]
+   },
+   {
+    "from": 31,
+    "to": 36,
+    "title": "安抵耶路撒冷过秤器皿并献祭",
+    "event": "正月十二日从亚哈瓦河边起行，蒙神手保佑脱离路上埋伏抵达耶路撒冷；第四日在殿里秤交金银器皿登记在册，献燔祭赎罪祭并将王谕交河西省长。",
+    "placeId": "ke_babylon",
+    "toPlaceId": "ke_jerusalem_temple",
+    "placeLabel": "亚哈瓦河边至耶路撒冷",
+    "placeRef": "拉 8:31",
+    "approx": true,
+    "placeNote": "从亚哈瓦河边起行安抵耶路撒冷（拉 8:31-32），起点亚哈瓦河确址未定，借巴比伦出发",
+    "cast": [
+     "ezra"
+    ],
+    "scene": [
+     {
+      "kind": "cattle",
+      "count": 12,
+      "ref": "拉 8:35"
+     },
+     {
+      "kind": "sheep",
+      "ref": "拉 8:35"
+     },
+     {
+      "kind": "temple",
+      "ref": "拉 8:33"
+     },
+     {
+      "kind": "goat",
+      "ref": "拉 8:35"
+     },
+     {
+      "kind": "lamb",
+      "ref": "拉 8:35"
+     }
+    ]
+   }
+  ],
+  "9": [
+   {
+    "from": 1,
+    "to": 4,
+    "title": "闻杂婚之罪以斯拉撕衣惊坐",
+    "event": "众首领禀报以色列民、祭司与利未人未离绝列邦反娶外邦女子，首领官长为罪魁；以斯拉听见即撕裂衣服外袍、拔去须发，惊惧忧闷而坐至晚祭。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "拉 9:4",
+    "approx": true,
+    "placeNote": "经文未明言第 9 章初段所在院落，承第 10:1「神殿前」取耶路撒冷圣殿区作示意",
+    "cast": [
+     "ezra"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 9:4"
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 15,
+    "title": "以斯拉晚祭时跪下认罪祷告",
+    "event": "献晚祭时以斯拉双膝跪下向神举手祷告，抱愧承认列祖及今人罪孽滔天、蒙神留余民复兴反又背命杂婚，承认神公义而己众无力站立。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "拉 9:5",
+    "approx": true,
+    "placeNote": "经文记于献晚祭时跪下向神举手祷告，承第 10:1「神殿前」取耶路撒冷圣殿区作示意",
+    "quiet": true,
+    "cast": [
+     "ezra"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "拉 9:9"
+     }
+    ]
+   }
+  ],
+  "10": [
+   {
+    "from": 1,
+    "to": 8,
+    "title": "会众痛哭立约通告三日内聚集",
+    "event": "以斯拉俯伏殿前哭泣祷告时，以色列男女孩童聚成大会痛哭；示迦尼倡议立约离绝外邦妻室，以斯拉使众人起誓并禁食悲伤，通告三日内齐聚耶路撒冷。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷神殿前",
+    "placeRef": "拉 10:1",
+    "cast": [
+     "ezra",
+     "shecaniah"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 10:1"
+     },
+     {
+      "kind": "house",
+      "ref": "拉 10:6"
+     },
+     {
+      "kind": "temple",
+      "ref": "拉 10:1"
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 17,
+    "title": "雨中聚集殿前认罪并派宗族查办",
+    "event": "九月二十日犹大便雅悯众人坐于殿前宽阔处因大雨与罪战兢，以斯拉起身责备令其认罪离绝；因人数众多乃派族长从十月查办至正月一日查清。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷神殿前宽阔处",
+    "placeRef": "拉 10:9",
+    "cast": [
+     "ezra"
+    ],
+    "scene": [
+     {
+      "kind": "men",
+      "ref": "拉 10:9"
+     },
+     {
+      "kind": "market",
+      "ref": "拉 10:9"
+     },
+     {
+      "kind": "temple",
+      "ref": "拉 10:9"
+     },
+     {
+      "kind": "city",
+      "ref": "拉 10:14"
+     }
+    ]
+   },
+   {
+    "from": 18,
+    "to": 44,
+    "title": "查出娶外邦女子者祭司民丁名录",
+    "event": "详录查出娶外邦女子之祭司、利未人、歌唱守门者及以色列各族男丁名单，其中祭司应许休妻并献公绵羊一只赎罪。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷",
+    "placeRef": "拉 10:9",
+    "approx": true,
+    "placeNote": "查办名录承上文「耶路撒冷神殿前」及各城查办之记载",
+    "quiet": true,
+    "cast": [],
+    "scene": [
+     {
+      "kind": "sheep",
+      "count": 1,
+      "ref": "拉 10:19"
+     }
+    ]
+   }
+  ]
+ }
+}

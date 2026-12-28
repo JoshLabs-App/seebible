@@ -1,0 +1,96 @@
+/pack-manifest.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/dlc-manifest.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/sw.js
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/route-shots/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/data/packs/archaeology/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=31536000, immutable
+
+/dem/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=31536000
+
+/dem-tiles/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/x-protobuf
+
+/sprites/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/cosmic/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=31536000
+
+/audio/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/audio-bank/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/downloads/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+
+/downloads/*.apk
+  Content-Type: application/vnd.android.package-archive
+  Content-Disposition: attachment; filename="SeeBible-Android.apk"
+
+/assetlib/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/assetlib/lib/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/models/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/basis/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/textures/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/banners/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/covers/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/manifest.webmanifest
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600

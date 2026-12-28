@@ -1,0 +1,125 @@
+{
+ "book": "num",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西吩咐亚伦把七盏灯点在精金灯台前，又行洁净礼将利未人分别出来、按手献为摇祭在会幕办事，定规二十五岁起办事、五十岁退任。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野会幕",
+  "ref": "民 8:9"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 8:9",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-26",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.3
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "民 8:9",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-4",
+   "id": "lampstand",
+   "asset": "prop.lampstand_gold",
+   "at": [
+    2.3,
+    -0.9
+   ],
+   "action": "亚伦点起七盏灯的精金灯台",
+   "ref": "民 8:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-26",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "行洁净礼并将利未人招聚会幕前",
+   "ref": "民 8:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-26",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "点灯台并将利未人奉为摇祭",
+   "ref": "民 8:3",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "5-26",
+   "id": "levites",
+   "asset": "person.levite_ephraim.prime",
+   "at": [
+    -2.1,
+    0.9
+   ],
+   "action": "洁净就职在会幕事奉的利未人",
+   "ref": "民 8:7",
+   "label": "利未人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "9-22",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2
+   ],
+   "action": "以色列全会众按手在利未人头上",
+   "ref": "民 8:9",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "亚伦点灯于精金灯台前",
+   "focus": [
+    "tabernacle",
+    "lampstand",
+    "moses",
+    "aaron"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-26",
+   "title": "洁净利未人就职会幕",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron",
+    "levites",
+    "congregation"
+   ]
+  }
+ ]
+}

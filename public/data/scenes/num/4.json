@@ -1,0 +1,99 @@
+{
+ "book": "num",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西、亚伦，数点三十岁至五十岁在会幕办事的哥辖、革顺、米拉利三族男丁，定规拔营时亚伦和儿子先遮盖约柜、陈设饼桌、金灯台与坛，再由利未人扛抬。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈旷野会幕",
+  "ref": "民 4:3"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 4:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-49",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.3
+   ],
+   "action": "会幕与圣所器皿",
+   "ref": "民 4:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-49",
+   "id": "ark_covenant",
+   "asset": "prop.ark_covenant",
+   "at": [
+    -2.4,
+    -0.8
+   ],
+   "action": "拔营时先用幔子海狗皮遮盖的法柜",
+   "ref": "民 4:5",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-49",
+   "id": "lampstand",
+   "asset": "prop.lampstand_gold",
+   "at": [
+    2.4,
+    -0.8
+   ],
+   "action": "精金灯台",
+   "ref": "民 4:9",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-49",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.9,
+    0.5
+   ],
+   "action": "按三族职任数点利未人",
+   "ref": "民 4:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-49",
+   "id": "aaron",
+   "asset": "person.aaron.elder",
+   "at": [
+    0.9,
+    0.5
+   ],
+   "action": "同摩西数点并督导遮盖圣物",
+   "ref": "民 4:1",
+   "label": "亚伦",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-49",
+   "title": "哥辖革顺米拉利三族职任",
+   "focus": [
+    "tabernacle",
+    "ark_covenant",
+    "lampstand",
+    "moses",
+    "aaron"
+   ]
+  }
+ ]
+}

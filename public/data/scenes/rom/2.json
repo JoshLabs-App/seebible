@@ -1,0 +1,65 @@
+{
+  "book": "rom",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "责备论断人却行同样恶事者必逃不过神照真理的审判，神不偏待人，没有律法的外邦人是非之心刻在心里，神必借耶稣基督审判人隐秘事。指出倚靠律法夸口却犯律法的犹太人反使神的名在外邦人中受亵渎；唯有里面作的才是真犹太人，真割礼也是心里的，在乎灵不在乎仪文。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "罗 2:1",
+      "verses": "1-29",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 2:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "神必照各人行为与真理审判",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "17-29",
+      "title": "真犹太人与心里的真割礼",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

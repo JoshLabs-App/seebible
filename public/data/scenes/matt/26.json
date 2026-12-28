@@ -1,0 +1,603 @@
+{
+ "book": "matt",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "耶稣预言过两天逾越节人子将被交钉十架；同时祭司长和长老聚集在大祭司该亚法院里商议拿住耶稣。在伯大尼长大麻疯的西门家里，一女人拿一玉瓶极贵香膏浇在耶稣头上为他安葬；犹大去见祭司长受三十块钱图谋卖主。除酵节第一天晚上耶稣与十二门徒在城内守逾越节筵席，指出犹大要卖他，并拿起饼和杯祝福立约。随后往橄榄山去，预言鸡叫以先彼得要三次不认他；在客西马尼主三次俯伏祷告顺服父旨，犹大领众人持刀棒前来亲嘴作号拿住耶稣，门徒都离开逃走。耶稣被解到该亚法那里受审定罪；彼得在院子三次发誓不认主，立时鸡叫，彼得出去痛哭。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "伯大尼、客西马尼与耶路撒冷大祭司院",
+  "ref": "太 26:3"
+ },
+ "time": {
+  "zh": "傍晚至夜里鸡叫时",
+  "ref": "太 26:20",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "courtyard_plot",
+   "asset": "building.caiaphas_courtyard_fire",
+   "anchor": "back-left",
+   "at": [
+    4.6,
+    -2.5
+   ],
+   "action": "大祭司该亚法聚集祭司长和长老商议的院子",
+   "ref": "太 26:3",
+   "verses": "3-5",
+   "registered": true
+  },
+  {
+   "id": "caiaphas_plot",
+   "asset": "person.caiaphas.elder",
+   "anchor": "right",
+   "at": [
+    4.2,
+    -1.4
+   ],
+   "action": "大祭司该亚法在院内同众人商议拿住耶稣",
+   "ref": "太 26:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "该亚法"
+  },
+  {
+   "id": "sanhedrin_plot",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    5.2,
+    -1.4
+   ],
+   "count": 1,
+   "action": "祭司长和民间长老聚集商议用诡计拿住耶稣",
+   "ref": "太 26:3",
+   "verses": "3-5",
+   "registered": true,
+   "label": "祭司长老"
+  },
+  {
+   "id": "bethany_house",
+   "asset": "building.hut_ancient",
+   "anchor": "left",
+   "at": [
+    -5.2,
+    -2.5
+   ],
+   "action": "伯大尼长大麻疯的西门的家",
+   "ref": "太 26:6",
+   "verses": "6-13",
+   "registered": true
+  },
+  {
+   "id": "dining_table_bethany",
+   "asset": "prop.dining_table",
+   "anchor": "left",
+   "at": [
+    -5.0,
+    -1.0
+   ],
+   "action": "伯大尼西门家坐席的餐桌",
+   "ref": "太 26:7",
+   "verses": "6-13",
+   "registered": true
+  },
+  {
+   "id": "alabaster_jar",
+   "asset": "prop.alabaster_jar",
+   "anchor": "left",
+   "at": [
+    -4.5,
+    -0.7
+   ],
+   "action": "女人拿来浇在耶稣头上的极贵玉瓶香膏",
+   "ref": "太 26:7",
+   "verses": "7-13",
+   "registered": true
+  },
+  {
+   "id": "jesus_bethany",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -5.4,
+    -1.4
+   ],
+   "action": "预言将要被交钉十架，在西门家坐席受香膏浇头",
+   "ref": "太 26:6",
+   "verses": "1-13",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "simon_leper",
+   "asset": "person.simon_leper.adult",
+   "anchor": "left",
+   "at": [
+    -6.1,
+    -1.1
+   ],
+   "action": "伯大尼长大麻疯的西门，在家中接待坐席",
+   "ref": "太 26:6",
+   "verses": "6-13",
+   "registered": true,
+   "label": "西门"
+  },
+  {
+   "id": "woman_ointment",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -4.4,
+    -1.3
+   ],
+   "action": "拿一玉瓶极贵的香膏趁坐席浇在耶稣头上",
+   "ref": "太 26:7",
+   "verses": "7-13",
+   "registered": true,
+   "label": "膏主妇人"
+  },
+  {
+   "id": "disciples_bethany",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -5.7,
+    -0.3
+   ],
+   "count": 1,
+   "action": "听主预言受难，见女人浇香膏嫌枉费",
+   "ref": "太 26:8",
+   "verses": "1-13",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "judas_betray_deal",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "front-left",
+   "at": [
+    -3.5,
+    1.5
+   ],
+   "action": "去见祭司长议价，受了三十块钱找机会卖主",
+   "ref": "太 26:14",
+   "verses": "14-16",
+   "registered": true,
+   "label": "犹大"
+  },
+  {
+   "id": "priests_deal",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-left",
+   "at": [
+    -2.5,
+    1.5
+   ],
+   "count": 1,
+   "action": "答应并给了犹大三十块钱",
+   "ref": "太 26:15",
+   "verses": "14-16",
+   "registered": true,
+   "label": "祭司长"
+  },
+  {
+   "id": "silver_coins",
+   "asset": "prop.thirty_silver_coins",
+   "anchor": "front-left",
+   "at": [
+    -3.0,
+    1.8
+   ],
+   "action": "祭司长给加略人犹大出卖耶稣的三十块钱",
+   "ref": "太 26:15",
+   "verses": "15-16",
+   "registered": true
+  },
+  {
+   "id": "upper_room",
+   "asset": "building.upper_room_jerusalem",
+   "anchor": "left",
+   "at": [
+    -2.2,
+    -2.5
+   ],
+   "action": "耶稣与门徒守逾越节筵席的城内楼房",
+   "ref": "太 26:18",
+   "verses": "17-30",
+   "registered": true
+  },
+  {
+   "id": "passover_bread_cup",
+   "asset": "prop.prop_passover_bread_cup_hd",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.9
+   ],
+   "action": "耶稣祝福擘开递给门徒的饼与立约之血的杯",
+   "ref": "太 26:26",
+   "verses": "20-30",
+   "registered": true
+  },
+  {
+   "id": "jesus_supper",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.5
+   ],
+   "action": "同十二门徒坐席，指出卖主者并拿起饼和杯设立圣餐",
+   "ref": "太 26:26",
+   "verses": "17-30",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_bethany"
+  },
+  {
+   "id": "disciples_supper",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    -1.2,
+    -0.9
+   ],
+   "count": 1,
+   "action": "预备并同吃逾越节筵席，忧愁问「主是我吗」",
+   "ref": "太 26:20",
+   "verses": "17-30",
+   "registered": true,
+   "label": "十二门徒",
+   "enterFrom": "disciples_bethany"
+  },
+  {
+   "id": "judas_supper",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "left",
+   "at": [
+    -3.1,
+    -0.9
+   ],
+   "action": "同蘸手在盘子里，问「拉比是我吗」",
+   "ref": "太 26:25",
+   "verses": "20-25",
+   "registered": true,
+   "label": "犹大",
+   "enterFrom": "judas_betray_deal"
+  },
+  {
+   "id": "gethsemane",
+   "asset": "building.gethsemane_olive_grove",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -2.5
+   ],
+   "action": "橄榄山上的客西马尼园",
+   "ref": "太 26:36",
+   "verses": "31-56",
+   "registered": true
+  },
+  {
+   "id": "sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.6
+   ],
+   "action": "跟随耶稣的一人拔出削掉大祭司仆人耳朵的刀",
+   "ref": "太 26:51",
+   "verses": "51-54",
+   "registered": true
+  },
+  {
+   "id": "jesus_gethsemane",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -1.1
+   ],
+   "action": "预言彼得三次不认主，三次俯伏祷告后从容被捉拿",
+   "ref": "太 26:39",
+   "verses": "31-56",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_supper",
+   "walk": [
+    {
+     "from": 39,
+     "at": [
+      0.8,
+      -1.6
+     ]
+    },
+    {
+     "from": 47,
+     "at": [
+      1.0,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter_gethsemane",
+   "asset": "person.peter.apostle",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.1
+   ],
+   "action": "誓言总不不认主，随主入客西马尼却困倦睡着",
+   "ref": "太 26:37",
+   "verses": "31-56",
+   "registered": true,
+   "label": "彼得",
+   "enterFrom": "disciples_supper"
+  },
+  {
+   "id": "james_gethsemane",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "西庇太的儿子雅各，随耶稣同去警醒却睡着",
+   "ref": "太 26:37",
+   "verses": "37-56",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "john_gethsemane",
+   "asset": "person.john.apostle",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.8
+   ],
+   "action": "西庇太的儿子约翰，随耶稣同去警醒却睡着",
+   "ref": "太 26:37",
+   "verses": "37-56",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "judas_gethsemane",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.4
+   ],
+   "action": "领众人来客西马尼与耶稣亲嘴作暗号",
+   "ref": "太 26:49",
+   "verses": "47-56",
+   "registered": true,
+   "label": "犹大",
+   "enterFrom": "judas_supper"
+  },
+  {
+   "id": "arrest_crowd",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "center",
+   "at": [
+    2.5,
+    0.3
+   ],
+   "count": 1,
+   "action": "从祭司长和民间长老那里带着刀棒同来拿住耶稣的众人",
+   "ref": "太 26:47",
+   "verses": "47-56",
+   "registered": true,
+   "label": "捉拿众人"
+  },
+  {
+   "id": "courtyard",
+   "asset": "building.caiaphas_courtyard_fire",
+   "anchor": "right",
+   "at": [
+    4.6,
+    -2.5
+   ],
+   "action": "大祭司该亚法审问耶稣与彼得不认主的院子",
+   "ref": "太 26:58",
+   "verses": "57-75",
+   "registered": true
+  },
+  {
+   "id": "rooster",
+   "asset": "fauna.rooster_peter",
+   "anchor": "front-right",
+   "at": [
+    6.0,
+    1.3
+   ],
+   "action": "彼得第三次发咒起誓不认主时立时啼叫的鸡",
+   "ref": "太 26:74",
+   "verses": "74-75",
+   "registered": true
+  },
+  {
+   "id": "jesus_trial",
+   "asset": "person.jesus.adult",
+   "anchor": "right",
+   "at": [
+    4.1,
+    -1.1
+   ],
+   "action": "在大祭司该亚法面前受审，起誓答认自己是神的儿子基督",
+   "ref": "太 26:64",
+   "verses": "57-68",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_gethsemane"
+  },
+  {
+   "id": "caiaphas",
+   "asset": "person.caiaphas.elder",
+   "anchor": "right",
+   "at": [
+    5.0,
+    -1.3
+   ],
+   "action": "站起来审问耶稣并撕开衣服宣告僭妄",
+   "ref": "太 26:63",
+   "verses": "57-68",
+   "registered": true,
+   "label": "该亚法"
+  },
+  {
+   "id": "sanhedrin",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "right",
+   "at": [
+    5.8,
+    -0.8
+   ],
+   "count": 1,
+   "action": "祭司长和全公会寻找假见证定耶稣该死并吐唾沫打他",
+   "ref": "太 26:59",
+   "verses": "59-68",
+   "registered": true,
+   "label": "公会"
+  },
+  {
+   "id": "peter_courtyard",
+   "asset": "person.peter.apostle",
+   "anchor": "front-right",
+   "at": [
+    4.1,
+    0.8
+   ],
+   "action": "远远跟着进院子坐着，三次发誓不认主后听鸡叫出去痛哭",
+   "ref": "太 26:58",
+   "verses": "58-75",
+   "registered": true,
+   "label": "彼得",
+   "enterFrom": "peter_gethsemane",
+   "walk": [
+    {
+     "from": 71,
+     "at": [
+      5.4,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maid_courtyard",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-right",
+   "at": [
+    3.3,
+    1.2
+   ],
+   "action": "院中与门口认出彼得同耶稣一伙的使女",
+   "ref": "太 26:69",
+   "verses": "69-72",
+   "registered": true,
+   "label": "使女"
+  },
+  {
+   "id": "bystander",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    4.7,
+    1.8
+   ],
+   "action": "院中旁边站着指出彼得口音露出来的人",
+   "ref": "太 26:73",
+   "verses": "73-75",
+   "registered": true,
+   "label": "旁人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "谋拿主与伯大尼玉瓶香膏膏主",
+   "focus": [
+    "courtyard_plot",
+    "caiaphas_plot",
+    "sanhedrin_plot",
+    "bethany_house",
+    "dining_table_bethany",
+    "alabaster_jar",
+    "jesus_bethany",
+    "simon_leper",
+    "woman_ointment",
+    "disciples_bethany"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-16",
+   "title": "犹大受三十块钱图谋出卖耶稣",
+   "focus": [
+    "judas_betray_deal",
+    "priests_deal",
+    "silver_coins"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-30",
+   "title": "逾越节楼房同席并设立圣餐",
+   "focus": [
+    "upper_room",
+    "passover_bread_cup",
+    "jesus_supper",
+    "disciples_supper",
+    "judas_supper"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "31-46",
+   "title": "往橄榄山与客西马尼三次祷告",
+   "focus": [
+    "gethsemane",
+    "jesus_gethsemane",
+    "peter_gethsemane",
+    "james_gethsemane",
+    "john_gethsemane"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "47-56",
+   "title": "犹大亲嘴作号众人拿住耶稣",
+   "focus": [
+    "gethsemane",
+    "sword",
+    "jesus_gethsemane",
+    "judas_gethsemane",
+    "arrest_crowd",
+    "peter_gethsemane"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "57-75",
+   "title": "该亚法府受审与彼得三次不认主",
+   "focus": [
+    "courtyard",
+    "rooster",
+    "jesus_trial",
+    "caiaphas",
+    "sanhedrin",
+    "peter_courtyard",
+    "maid_courtyard",
+    "bystander"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "width": 512,
+  "height": 320,
+  "lonMin": 35.2,
+  "lonMax": 35.82,
+  "latMin": 31.98,
+  "latMax": 32.32,
+  "minElevMeters": -373.0,
+  "maxElevMeters": 1239.79,
+  "sites": {
+    "shechem": {
+      "lat": 32.2136,
+      "lon": 35.2819,
+      "u": 0.1321,
+      "v": 0.3129,
+      "real_elev_m": 522.9
+    },
+    "mount_ebal": {
+      "lat": 32.233,
+      "lon": 35.274,
+      "u": 0.1194,
+      "v": 0.2559,
+      "real_elev_m": 928.8
+    },
+    "mount_gerizim": {
+      "lat": 32.1994,
+      "lon": 35.2728,
+      "u": 0.1174,
+      "v": 0.3547,
+      "real_elev_m": 875.5
+    },
+    "succoth": {
+      "lat": 32.1969,
+      "lon": 35.6214,
+      "u": 0.6797,
+      "v": 0.3621,
+      "real_elev_m": -226.2
+    },
+    "penuel_jabbok": {
+      "lat": 32.1869,
+      "lon": 35.6939,
+      "u": 0.7966,
+      "v": 0.3915,
+      "real_elev_m": -90.3
+    },
+    "jabbok_plain": {
+      "lat": 32.192,
+      "lon": 35.658,
+      "u": 0.7387,
+      "v": 0.3765,
+      "real_elev_m": -171.7
+    },
+    "seir_south_ridge": {
+      "lat": 32.025,
+      "lon": 35.685,
+      "u": 0.7823,
+      "v": 0.8676,
+      "real_elev_m": 824.8
+    }
+  }
+}

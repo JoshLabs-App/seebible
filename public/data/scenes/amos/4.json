@@ -1,0 +1,65 @@
+{
+ "book": "amos",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "称撒玛利亚欺负贫寒、呼喝饮酒的贵妇如巴珊母牛，预言必被钩去；反讽百姓往伯特利与吉甲加增罪过，虽勤献祭物却仍喜爱自夸。；历数神以缺粮、停雨、旱风剪虫、瘟疫刀剑及倾覆城邑警醒以色列，他们仍五次不归向；宣告以色列当预备迎见造山造风之万军之神。（非叙事神谕与异象章，安静宣讲背景，不将异象或比喻画成实物。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "撒玛利亚山",
+  "ref": "摩 4:1"
+ },
+ "time": {
+  "zh": "大地震前二年",
+  "ref": "摩 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "amos",
+   "asset": "person.amos.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "提哥亚牧人先知阿摩司宣讲神谕",
+   "ref": "摩 4:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "阿摩司"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录阿摩司所宣讲默示的书卷",
+   "ref": "摩 4:1",
+   "verses": "1-13",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "斥贵妇欺贫并讥伯特利吉甲祭",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-13",
+   "title": "五次降灾仍不归向当迎见神",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  }
+ ]
+}

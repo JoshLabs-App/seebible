@@ -1,0 +1,134 @@
+{
+ "book": "2sam",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "大卫王安住在香柏木的宫中，向先知拿单提起神的约柜反在幔子里、有意建殿。当夜耶和华的话临到拿单，明言神反要为大卫建立家室，其后裔必为神的名建造殿宇、国位永远坚立。大卫遂进去坐在耶和华约柜前谦卑感恩祈祷。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 王宫与约柜帐幕",
+  "ref": "撒下 7:1"
+ },
+ "time": {
+  "zh": "当夜（耶和华的话临到拿单）",
+  "ref": "撒下 7:4",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "palace_cedar",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -1.6
+   ],
+   "action": "大卫安靖所住的香柏木王宫",
+   "ref": "撒下 7:1",
+   "verses": "1-29",
+   "registered": true
+  },
+  {
+   "id": "tent_ark",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -1.5
+   ],
+   "action": "大卫城中安放约柜的帐幕幔子",
+   "ref": "撒下 7:2",
+   "verses": "2-29",
+   "registered": true
+  },
+  {
+   "id": "ark",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.7
+   ],
+   "action": "住在幔子里的神约柜",
+   "ref": "撒下 7:2",
+   "verses": "2-29",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    -0.3
+   ],
+   "action": "住香柏木宫中，听拿单夜间所传大卫之约神谕",
+   "ref": "撒下 7:1",
+   "verses": "1-17",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "nathan",
+   "asset": "person.nathan.prophet",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.1
+   ],
+   "action": "先知拿单夜间领受默示，按一切话告诉大卫",
+   "ref": "撒下 7:4",
+   "verses": "2-17",
+   "registered": true,
+   "label": "拿单",
+   "walk": [
+    {
+     "from": 17,
+     "at": [
+      1.1,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_prayer",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.3
+   ],
+   "action": "大卫王进去坐在耶和华面前谦卑感恩祈祷",
+   "ref": "撒下 7:18",
+   "verses": "18-29",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-17",
+   "title": "拿单夜间传神谕 · 应许坚定大卫家室",
+   "focus": [
+    "palace_cedar",
+    "tent_ark",
+    "ark",
+    "david",
+    "nathan"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "18-29",
+   "title": "大卫坐耶和华前 · 谦卑感恩祈祷",
+   "focus": [
+    "tent_ark",
+    "ark",
+    "david_prayer",
+    "palace_cedar"
+   ]
+  }
+ ]
+}

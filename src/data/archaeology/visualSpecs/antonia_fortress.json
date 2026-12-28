@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "1.0",
+  "id": "antonia_fortress",
+  "nameZh": "安东尼亚堡（罗马营楼）",
+  "cityId": "jerusalem",
+  "cardId": "antonia_fortress",
+  "era": "herod",
+  "monumentId": "her-antonia",
+  "decisionRef": "D-379",
+  "notes": "3D 安东尼亚堡的唯一标准（四步法第二批第二处，D-377 顺序）。高度以约瑟夫《犹太战记》5.238–246 为准（原文冻结在 docs/sources-frozen/jerusalem/josephus-war-5-walls-antonia.md），占地取 Ritmeyer 约 120×45 米（Vincent 旧说约 150×90 米，两说并陈，见规划 her-antonia），古籍没写的外观以以色列博物馆 1:50 模型照片为准。",
+  "cubitM": 0.525,
+  "certainty": "两说并陈",
+  "components": [
+    {
+      "id": "curtain_walls",
+      "zh": "四面堡墙（营房翼楼外墙）",
+      "sides": 4,
+      "heightCubits": 40,
+      "source": "约瑟夫 5.240：堡身整体建到 40 肘高"
+    },
+    {
+      "id": "open_court",
+      "zh": "中央露天院子（营房围合）",
+      "count": 1,
+      "wingRatio": 0.25,
+      "source": "约瑟夫 5.241：内有庭院、浴室、可驻营的宽阔场地；翼楼进深约占短边四分之一，按以色列博物馆模型照片"
+    },
+    {
+      "id": "corner_towers",
+      "zh": "四角塔楼",
+      "count": 4,
+      "heightCubits": 50,
+      "sizeRatio": 0.3,
+      "source": "约瑟夫 5.242：四角各一座塔，其余三座高 50 肘；塔宽约为短边三成，按模型照片"
+    },
+    {
+      "id": "se_tower",
+      "zh": "东南角高塔（俯瞰全殿）",
+      "count": 1,
+      "heightCubits": 70,
+      "corner": "southeast",
+      "source": "约瑟夫 5.242：东南角那座高 70 肘，从那里可以看见整个圣殿"
+    },
+    {
+      "id": "crenellation",
+      "zh": "墙头与塔顶垛口",
+      "source": "以色列博物馆 1:50 模型照片"
+    },
+    {
+      "id": "rock_facing",
+      "zh": "岩基光滑石板护坡",
+      "count": 1,
+      "material": "smooth",
+      "source": "约瑟夫 5.238–239：建在高 50 肘的岩石上，岩面从底到顶贴光滑石板，人上下都站不住脚；岩体本身由地形给，3D 只建贴石护坡"
+    },
+    {
+      "id": "outer_low_wall",
+      "zh": "堡前矮墙",
+      "sides": 4,
+      "heightCubits": 3,
+      "source": "约瑟夫 5.240：到堡楼本体之前，先有一道 3 肘高的矮墙"
+    },
+    {
+      "id": "stairs_to_cloisters",
+      "zh": "下到圣殿西廊、北廊的台阶",
+      "count": 2,
+      "side": "temple",
+      "source": "约瑟夫 5.243：在与圣殿两道柱廊相接的角上，有通道分别下到这两道廊；徒 21:35、40「到了台阶上」「站在台阶上」"
+    }
+  ],
+  "colorRef": {
+    "spec": "herod_temple",
+    "key": "limestone",
+    "note": "与圣殿、城墙同一张凿石贴图（antonia_fortress-1 本就在取色照片里）"
+  },
+  "referencePhotos": [
+    "/museum-refs/jerusalem/antonia_fortress-1.webp",
+    "/museum-refs/jerusalem/antonia_fortress-2.webp"
+  ],
+  "cameras": [
+    {
+      "id": "from_temple_se",
+      "zh": "从圣殿院东南看安东尼亚堡",
+      "lat": 31.7795,
+      "lon": 35.2358,
+      "zoom": 17.6,
+      "pitch": 60,
+      "bearing": -50,
+      "book": "acts",
+      "chapter": 22,
+      "cropRadiusM": 70,
+      "cropAt": [
+        35.2344,
+        31.7807
+      ]
+    },
+    {
+      "id": "close_stairs",
+      "zh": "营楼台阶近景（徒 21:35）",
+      "lat": 31.7801,
+      "lon": 35.2347,
+      "zoom": 18.4,
+      "pitch": 55,
+      "bearing": -20,
+      "book": "acts",
+      "chapter": 22,
+      "cropRadiusM": 70
+    }
+  ]
+}

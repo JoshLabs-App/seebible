@@ -1,0 +1,134 @@
+{
+ "book": "gen",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "天地万物都造齐了，到第七日神歇了他一切的工，赐福给第七日，定为圣日。耶和华神用地上的尘土造人，将生气吹在他鼻孔里，他就成了有灵的活人。耶和华神在东方的伊甸立了一个园子，把所造的人安置在那里，园子当中有生命树和分别善恶的树，神吩咐他不可吃分别善恶树上的果子。耶和华神把走兽飞鸟带到那人面前，那人都起了名，只是没有遇见配偶帮助他。神使那人沉睡，取下他的一条肋骨造成一个女人，领她到那人跟前。夫妻二人赤身露体，并不羞耻。",
+ "place": {
+  "id": "gen_edens",
+  "zh": "伊甸园",
+  "ref": "创 2:8"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 2:4",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "9-25",
+   "id": "tree_life",
+   "asset": "flora.tree_of_life",
+   "at": [
+    -0.6,
+    -0.9
+   ],
+   "action": "园子当中有生命树",
+   "ref": "创 2:9",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "9-25",
+   "id": "tree_knowledge",
+   "asset": "flora.tree_of_knowledge",
+   "at": [
+    1.0,
+    -0.9
+   ],
+   "action": "园子当中有分别善恶的树",
+   "ref": "创 2:9",
+   "scale": 1.2,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-25",
+   "id": "man",
+   "asset": "person.adam.prime",
+   "at": [
+    -1.2,
+    0.5
+   ],
+   "action": "用地上的尘土造成，安置在伊甸园里修理看守",
+   "ref": "创 2:7",
+   "label": "那人",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-25",
+   "id": "woman",
+   "asset": "person.eve.young",
+   "at": [
+    1.2,
+    0.5
+   ],
+   "action": "用那人身上取下的肋骨造成，被领到那人跟前",
+   "ref": "创 2:22",
+   "label": "女人",
+   "enterFrom": "man",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "19-20",
+   "id": "birds",
+   "asset": "fauna.bird",
+   "at": [
+    -2.8,
+    -0.2
+   ],
+   "action": "空中的飞鸟被带到那人面前，那人给它们起名",
+   "ref": "创 2:19",
+   "count": 2,
+   "spread": 0.7,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "19-20",
+   "id": "livestock",
+   "asset": "fauna.sheep",
+   "at": [
+    -2.6,
+    1.0
+   ],
+   "action": "牲畜被带到那人面前，那人给它们起名",
+   "ref": "创 2:20",
+   "count": 2,
+   "spread": 0.6,
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-3",
+   "title": "第七日 · 安息",
+   "focus": []
+  },
+  {
+   "id": "s2",
+   "verses": "4-17",
+   "title": "伊甸园中的吩咐",
+   "focus": [
+    "man",
+    "tree_life",
+    "tree_knowledge"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-25",
+   "title": "造女人 · 带到那人跟前",
+   "focus": [
+    "man",
+    "woman",
+    "birds",
+    "livestock"
+   ]
+  }
+ ]
+}

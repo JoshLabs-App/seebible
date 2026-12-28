@@ -1,0 +1,56 @@
+{
+ "book": "hos",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "责以法莲追赶东风与亚述立约又送油埃及，怀诡诈天平自夸富足；追述祖宗雅各与天使较力在伯特利遇见神，劝民谨守仁爱公平归向神。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 12:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 12:1",
+   "verses": "1-14",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 12:1",
+   "verses": "1-14",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "举雅各在伯特利遇神戒诡诈",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

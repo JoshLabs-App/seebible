@@ -1,0 +1,100 @@
+{
+  "book": "rev",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "命写信给以弗所教会使者，赞其劳碌忍耐并识破假使徒、恨尼哥拉党，然责备其离弃起初爱心当回想悔改，应许得胜者吃生命树果子。命写信给士每拿教会使者，知其患难贫穷实则富足及被冒称犹太者毁谤，安慰将受患难十日不用怕，勉至死忠心必得生命冠冕免二次死。命写信给别迦摩教会使者，赞在撒但座位之处与安提帕被杀时仍坚守主名，责备容忍巴兰与尼哥拉党教训当悔改，应许赐隐藏吗哪与白石新名。命写信给推雅推喇教会使者，赞其末后善事多过起初，严责容让自称先知妇人耶洗别引诱行淫拜偶像并预言其刑罚，勉其余持守直待主来赐晨星。",
+  "place": {
+    "id": "ap_patmos",
+    "zh": "拔摩海岛（致亚西亚七教会）",
+    "ref": "启 1:9"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "启 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "patmos_cliff",
+      "asset": "building.patmos_volcanic_cliff",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "爱琴海拔摩海岛火山岩岸地貌（启 1:9）",
+      "ref": "启 1:9",
+      "verses": "1-29",
+      "registered": true
+    },
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.5
+      ],
+      "action": "约翰奉命将所看见听见的写在书上所用的书卷与苇笔",
+      "ref": "启 2:1",
+      "verses": "1-29",
+      "registered": true
+    },
+    {
+      "id": "john",
+      "asset": "person.john_prime_ephesus_apostle",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "使徒约翰在拔摩海岛奉命将主的话写信致亚西亚教会",
+      "ref": "启 2:1",
+      "verses": "1-29",
+      "registered": true,
+      "label": "约翰"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "致以弗所 · 责离弃起初爱心",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "8-11",
+      "title": "致士每拿 · 至死忠心赐冠冕",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "12-17",
+      "title": "致别迦摩 · 撒但座位前坚守",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "18-29",
+      "title": "致推雅推喇 · 斥容让耶洗别",
+      "focus": [
+        "john",
+        "epistle_scroll",
+        "patmos_cliff"
+      ]
+    }
+  ]
+}

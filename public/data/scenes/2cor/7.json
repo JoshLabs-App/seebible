@@ -1,0 +1,71 @@
+{
+  "book": "2cor",
+  "chapter": 7,
+  "status": "reviewed",
+  "description": "述说到了马其顿外有争战内有惧怕时，神借提多带来哥林多人依神意思忧愁懊悔与恐惧战兢接待的好消息，使保罗心中欢喜并能凡事放心。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿（腓立比一带）",
+    "ref": "林后 7:6"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林后 7:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "林后 7:8",
+      "verses": "1-16",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.7,
+        -0.4
+      ],
+      "action": "保罗在马其顿因提多带来好消息得安慰",
+      "ref": "林后 7:6",
+      "verses": "1-16",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "titus",
+      "asset": "person.titus.young",
+      "anchor": "center",
+      "at": [
+        0.7,
+        -0.5
+      ],
+      "action": "提多从哥林多来到马其顿向保罗报信",
+      "ref": "林后 7:6",
+      "verses": "6-16",
+      "registered": true,
+      "label": "提多"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "马其顿遇提多报信大安慰",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "titus"
+      ]
+    }
+  ]
+}

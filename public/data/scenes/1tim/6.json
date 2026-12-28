@@ -1,0 +1,65 @@
+{
+  "book": "1tim",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "嘱咐作仆人者恭敬主人及更加意服事信道主人；斥责专好问难争辩并把敬虔当作得利门路者，阐明敬虔加知足便是大利，指出贪财乃万恶之根叫人离了真道被愁苦刺透。勉励属神的人追求公义敬虔信爱忍耐温柔，为真道打美好的仗持定永生直到主显；嘱咐今世富足人勿倚靠无定钱财而要甘心施舍积美好根基；再叮嘱提摩太保守所托躲避似是而非学问。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿一带（拟）",
+    "ref": "提前 1:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提前 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "提前 6:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "提前 6:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "仆人敬主人与戒贪财知足",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "11-21",
+      "title": "打美好仗与嘱富足人施舍",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

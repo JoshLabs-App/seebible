@@ -1,0 +1,84 @@
+{
+ "book": "luke",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "耶稣对门徒设不义管家减欠债人油麦账目结交朋友的比喻，教导人在最小的事上忠心、不能又事奉神又事奉玛门。贪爱钱财的法利赛人听见就嗤笑他，主指出神知道人心、律法一点一画不落空并重申不可休妻另娶。随后设财主与讨饭拉撒路的比喻，指出人若不听从摩西和先知的话，就是有一个从死里复活的也是不听劝。",
+ "place": {
+  "id": "gp_bethany_jordan",
+  "zh": "约旦河外往耶路撒冷途中（示意）",
+  "ref": "路 16:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "路 16:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.4
+   ],
+   "action": "对门徒设不义管家之喻，驳嗤笑的法利赛人并设财主与拉撒路之喻",
+   "ref": "路 16:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-left",
+   "at": [
+    -1.5,
+    0.2
+   ],
+   "count": 1,
+   "action": "听耶稣设不义管家之喻，领受在最小的事上忠心与不事奉玛门的教训",
+   "ref": "路 16:1",
+   "verses": "1-31",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "count": 1,
+   "action": "因贪爱钱财而嗤笑耶稣，随后听主论神鉴察人心与财主拉撒路之喻",
+   "ref": "路 16:14",
+   "verses": "14-31",
+   "registered": true,
+   "label": "法利赛人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-18",
+   "title": "不义管家之喻与论玛门律法",
+   "focus": [
+    "jesus",
+    "disciples",
+    "pharisees"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "19-31",
+   "title": "财主与讨饭拉撒路之喻",
+   "focus": [
+    "jesus",
+    "pharisees",
+    "disciples"
+   ]
+  }
+ ]
+}

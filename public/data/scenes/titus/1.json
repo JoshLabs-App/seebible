@@ -1,0 +1,56 @@
+{
+  "book": "titus",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "使徒保罗写信给共信之道真儿子提多，嘱把留他在革哩底未办完之事办整齐并在各城设立无可指责、坚守纯正道理的长老监督；痛斥本地先知所言革哩底人常说谎且有人为不义之财毁坏全家，吩咐严严责备。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "希腊一带（拟）",
+    "ref": "多 1:5"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "多 1:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "多 1:4",
+      "verses": "1-16",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "多 1:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "留革哩底立长老责欺哄者",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "book": "eccl",
+  "chapter": 9,
+  "status": "reviewed",
+  "description": "传道者考究义人与智慧人都在神手中，生人皆有同一结局，劝人欢喜吃喝、与所爱之妻快活度日，凡手所当做的事要尽力去做。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "传 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "传 9:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "preacher",
+      "asset": "person.solomon_elder_ecclesiastes",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧言语",
+      "ref": "传 9:1",
+      "verses": "1-18",
+      "registered": true,
+      "label": "传道者"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-18",
+      "title": "结局相同当喜乐与智慧胜兵",
+      "focus": [
+        "preacher"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "删去原文所无「凭信心」引申词"
+    ]
+  }
+}

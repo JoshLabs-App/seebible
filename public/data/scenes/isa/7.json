@@ -1,0 +1,121 @@
+{
+ "book": "isa",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "亚兰王利汛与以色列王比加合攻耶路撒冷，亚哈斯王与百姓心战兢；以赛亚奉命携子施亚雅述往耶路撒冷上池水沟头迎见亚哈斯，勉励其坚定相信，并赐下童女怀孕生子以马内利的兆头。（孩童施亚雅述按规则不上台，预言比喻不画实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷上池水沟头",
+  "ref": "赛 7:3"
+ },
+ "time": {
+  "zh": "亚哈斯王年间",
+  "ref": "赛 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jlm_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.4
+   ],
+   "action": "耶路撒冷城垣与上池水沟旁",
+   "ref": "赛 7:3",
+   "verses": "1-25",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "rezin",
+   "asset": "person.rezin.king",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.4
+   ],
+   "action": "率军合攻耶路撒冷的亚兰王利汛",
+   "ref": "赛 7:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "利汛"
+  },
+  {
+   "id": "pekah",
+   "asset": "person.pekah.king",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.5
+   ],
+   "action": "同攻耶路撒冷的以色列王比加",
+   "ref": "赛 7:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "比加"
+  },
+  {
+   "id": "ahaz",
+   "asset": "person.ahaz.king",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.2
+   ],
+   "action": "犹大王亚哈斯在上池水沟头巡视并听以赛亚赐兆",
+   "ref": "赛 7:1",
+   "verses": "1-25",
+   "registered": true,
+   "label": "亚哈斯"
+  },
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.2
+   ],
+   "action": "先知以赛亚赴上池水沟头劝勉亚哈斯并宣以马内利兆",
+   "ref": "赛 7:3",
+   "verses": "3-25",
+   "registered": true,
+   "label": "以赛亚"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "利汛与比加合攻耶路撒冷",
+   "focus": [
+    "jlm_wall",
+    "rezin",
+    "pekah",
+    "ahaz"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-9",
+   "title": "携施亚雅述往水沟头迎亚哈斯",
+   "focus": [
+    "jlm_wall",
+    "isaiah",
+    "ahaz"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "10-25",
+   "title": "童女怀孕以马内利兆与剃刀",
+   "focus": [
+    "jlm_wall",
+    "isaiah",
+    "ahaz"
+   ]
+  }
+ ]
+}

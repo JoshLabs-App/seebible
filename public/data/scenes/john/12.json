@@ -1,0 +1,444 @@
+{
+ "book": "john",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "逾越节前六日，耶稣来到伯大尼，有人预备筵席；马大伺候，拉撒路也在同坐席的人中；马利亚拿一斤极贵的真哪哒香膏抹耶稣的脚，又用自己头发去擦，屋里满了香气；加略人犹大质疑为何不卖三十两银子周济穷人，耶稣说她是为我安葬之日存留的。许多犹太人来看耶稣与复活的拉撒路，祭司长商议连拉撒路也要杀了。第二天许多上来过节的人拿棕树枝出去迎接耶稣喊和散那，耶稣得一个驴驹骑上进耶路撒冷。几个希利尼人见腓力求见耶稣，腓力同安得烈转告耶稣；耶稣论人子得荣耀的时候到了，天上有声音应答，又大声宣告自己到世上来乃是光。",
+ "place": {
+  "id": "gp_bethany_olives",
+  "zh": "伯大尼",
+  "ref": "约 12:1"
+ },
+ "time": {
+  "zh": "逾越节前六日至次日",
+  "ref": "约 12:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "bethany_house",
+   "asset": "building.hut_ancient",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -1.6
+   ],
+   "scale": 1.35,
+   "action": "伯大尼预备筵席之屋，屋里满了膏的香气",
+   "ref": "约 12:3",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    -2.7,
+    -0.3
+   ],
+   "action": "筵席餐桌",
+   "ref": "约 12:2",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "alabaster_jar",
+   "asset": "prop.alabaster_jar",
+   "anchor": "center",
+   "at": [
+    -2.35,
+    0.15
+   ],
+   "action": "一斤极贵的真哪哒香膏",
+   "ref": "约 12:3",
+   "verses": "3-8",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    -0.75
+   ],
+   "action": "在伯大尼坐席，言马利亚所作是为安葬之日存留",
+   "ref": "约 12:7",
+   "verses": "1-11",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "lazarus",
+   "asset": "person.lazarus.adult",
+   "anchor": "front-left",
+   "at": [
+    -3.65,
+    -0.45
+   ],
+   "action": "同耶稣坐席，因他的缘故有好些犹太人信了耶稣",
+   "ref": "约 12:2",
+   "verses": "1-11",
+   "registered": true,
+   "label": "拉撒路"
+  },
+  {
+   "id": "martha",
+   "asset": "person.martha.adult",
+   "anchor": "front-left",
+   "at": [
+    -3.55,
+    0.3
+   ],
+   "action": "在筵席上伺候",
+   "ref": "约 12:2",
+   "verses": "1-11",
+   "registered": true,
+   "label": "马大"
+  },
+  {
+   "id": "mary_bethany",
+   "asset": "person.mary_bethany.adult",
+   "anchor": "front-right",
+   "at": [
+    -2.1,
+    -0.25
+   ],
+   "action": "拿真哪哒香膏抹耶稣的脚，又用自己头发去擦",
+   "ref": "约 12:3",
+   "verses": "3-8",
+   "registered": true,
+   "label": "马利亚"
+  },
+  {
+   "id": "judas_iscariot",
+   "asset": "person.judas_iscariot.adult",
+   "anchor": "right",
+   "at": [
+    -1.95,
+    -0.95
+   ],
+   "action": "质疑香膏为何不卖三十两银子周济穷人",
+   "ref": "约 12:4",
+   "verses": "4-8",
+   "registered": true,
+   "label": "犹大"
+  },
+  {
+   "id": "jews_bethany",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -1.15,
+    0.55
+   ],
+   "action": "许多犹太人知道耶稣在伯大尼，来看他和复活的拉撒路",
+   "ref": "约 12:9",
+   "verses": "9-11",
+   "registered": true,
+   "label": "犹太人"
+  },
+  {
+   "id": "chief_priests",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "far",
+   "at": [
+    -0.4,
+    0.85
+   ],
+   "count": 1,
+   "action": "祭司长商议连拉撒路也要杀了",
+   "ref": "约 12:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "祭司长"
+  },
+  {
+   "id": "jesus_entry",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.35,
+    0.1
+   ],
+   "action": "第二天往耶路撒冷去，得了一个驴驹就骑上进城",
+   "ref": "约 12:14",
+   "verses": "12-19",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      0.7,
+      0.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donkey",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "at": [
+    0.7,
+    0.5
+   ],
+   "count": 1,
+   "action": "耶稣得了一个驴驹骑上进耶路撒冷",
+   "ref": "约 12:14",
+   "verses": "14-19",
+   "registered": true
+  },
+  {
+   "id": "palm_branch",
+   "asset": "flora.palm_branch",
+   "anchor": "front-right",
+   "at": [
+    1.45,
+    0.55
+   ],
+   "action": "许多上来过节的人拿着棕树枝出去迎接",
+   "ref": "约 12:13",
+   "verses": "12-18",
+   "registered": true
+  },
+  {
+   "id": "crowd_entry_a",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    1.4,
+    -0.25
+   ],
+   "action": "拿着棕树枝出去迎接耶稣，喊着和散那",
+   "ref": "约 12:12",
+   "verses": "12-18",
+   "registered": true,
+   "label": "迎主众人"
+  },
+  {
+   "id": "crowd_entry_b",
+   "asset": "person.woman.placeholder",
+   "anchor": "right",
+   "at": [
+    2.1,
+    0.05
+   ],
+   "action": "同在那里见证拉撒路复活并出去迎接耶稣",
+   "ref": "约 12:17",
+   "verses": "12-18",
+   "registered": true,
+   "label": "过节众人"
+  },
+  {
+   "id": "disciples_entry",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -0.1,
+    0.9
+   ],
+   "count": 1,
+   "action": "门徒起先不明白，等到耶稣得荣耀以后才想起这话",
+   "ref": "约 12:16",
+   "verses": "16",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "pharisees_entry",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "far",
+   "at": [
+    2.3,
+    -0.85
+   ],
+   "count": 1,
+   "action": "法利赛人彼此说世人都随从他去了",
+   "ref": "约 12:19",
+   "verses": "19",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "temple_jerusalem",
+   "asset": "building.temple_herod_hd",
+   "anchor": "far",
+   "at": [
+    3.2,
+    -2.0
+   ],
+   "scale": 1.35,
+   "action": "耶路撒冷圣殿，众人上来过节礼拜之处",
+   "ref": "约 12:20",
+   "verses": "20-50",
+   "registered": true
+  },
+  {
+   "id": "jesus_discourse",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    2.5,
+    -0.4
+   ],
+   "action": "论人子得荣耀的时候到了，天上发声，后大声宣告信他即信差他来的父",
+   "ref": "约 12:23",
+   "verses": "20-50",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_entry"
+  },
+  {
+   "id": "philip",
+   "asset": "person.philip.apostle",
+   "anchor": "left",
+   "at": [
+    1.8,
+    0.35
+   ],
+   "action": "加利利伯赛大的腓力，希利尼人来见他，他去告诉安得烈",
+   "ref": "约 12:21",
+   "verses": "21-22",
+   "registered": true,
+   "label": "腓力"
+  },
+  {
+   "id": "andrew",
+   "asset": "person.andrew.apostle",
+   "anchor": "left",
+   "at": [
+    2.5,
+    0.45
+   ],
+   "action": "安得烈同腓力去告诉耶稣",
+   "ref": "约 12:22",
+   "verses": "22",
+   "registered": true,
+   "label": "安得烈"
+  },
+  {
+   "id": "greek_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-left",
+   "at": [
+    1.1,
+    0.6
+   ],
+   "action": "上来过节礼拜的希利尼人之一，求腓力见耶稣",
+   "ref": "约 12:20",
+   "verses": "20-22",
+   "registered": true,
+   "label": "希利尼人"
+  },
+  {
+   "id": "greek_b",
+   "asset": "person.prophet.placeholder",
+   "anchor": "front-left",
+   "at": [
+    1.75,
+    1.05
+   ],
+   "action": "上来过节礼拜的希利尼人之二，求见耶稣",
+   "ref": "约 12:21",
+   "verses": "20-22",
+   "registered": true,
+   "label": "希利尼人"
+  },
+  {
+   "id": "crowd_temple_a",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    3.3,
+    0.15
+   ],
+   "action": "站在旁边的众人听见天上声音，以为打雷或天使说话",
+   "ref": "约 12:29",
+   "verses": "29-36",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "crowd_temple_b",
+   "asset": "person.woman.placeholder",
+   "anchor": "right",
+   "at": [
+    4.0,
+    0.35
+   ],
+   "action": "与众人同问这人子是谁",
+   "ref": "约 12:34",
+   "verses": "29-36",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "伯大尼坐席 · 马利亚香膏抹主",
+   "focus": [
+    "bethany_house",
+    "dining_table",
+    "alabaster_jar",
+    "jesus",
+    "lazarus",
+    "martha",
+    "mary_bethany",
+    "judas_iscariot",
+    "jews_bethany",
+    "chief_priests"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-19",
+   "title": "众持棕枝喊和散那 · 骑驴入京",
+   "focus": [
+    "jesus_entry",
+    "donkey",
+    "palm_branch",
+    "crowd_entry_a",
+    "crowd_entry_b",
+    "disciples_entry",
+    "pharisees_entry"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "20-36",
+   "title": "希利尼人求见 · 天上有声音应答",
+   "focus": [
+    "temple_jerusalem",
+    "jesus_discourse",
+    "philip",
+    "andrew",
+    "greek_a",
+    "greek_b",
+    "crowd_temple_a",
+    "crowd_temple_b"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "37-50",
+   "title": "众人不信 · 主宣告是光",
+   "focus": [
+    "temple_jerusalem",
+    "jesus_discourse"
+   ]
+  }
+ ],
+ "qwenReview": {
+  "fixes": [
+   "place.id 由不存在的 gp_bethany 改为 gp_bethany_olives，与分幕第1、2幕一致",
+   "12:1-11 补全 prop.alabaster_jar 玉瓶香膏与 prop.dining_table 餐桌；12:14 donkey 改用注册资产 fauna.donkey",
+   "12:20-22 拆分 philip_andrew（原错误对单人资产写 count:2）为 person.philip.apostle 与 person.andrew.apostle，并为希利尼人配两款不同通用像",
+   "严禁绘制一粒麦子比喻实物，删除所有比喻意象"
+  ]
+ }
+}

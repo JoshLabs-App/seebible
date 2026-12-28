@@ -1,0 +1,65 @@
+{
+  "book": "rom",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "驳斥在罪中叫恩典显多的谬想，指明受洗归入基督的死与埋葬者旧人已同钉十架，向罪当看自己是死的，在恩典之下将肢体献给神作义的器具。劝勉在恩典之下不可犯罪反要顺服真道成为义与神的奴仆结成圣果子；总结罪的工价乃是死，唯有神的恩赐在主基督耶稣里乃是永生。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 1:7"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "罗 6:1",
+      "verses": "1-23",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "罗 6:1",
+      "verses": "1-23",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-14",
+      "title": "受洗归入基督的死与复活向神活",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "15-23",
+      "title": "脱离罪作义的奴仆与罪工价对比",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

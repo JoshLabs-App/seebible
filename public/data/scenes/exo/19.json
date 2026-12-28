@@ -1,0 +1,118 @@
+{
+ "book": "exo",
+ "chapter": 19,
+ "status": "reviewed",
+ "description": "出埃及满三个月以色列人安营西奈山下，神立约呼召他们作祭司的国度、圣洁的国民，百姓同声应承，摩西命百姓洗濯衣服自洁三天并为山设界限。第三天早晨山上有雷轰、闪电、密云、高声角响与冒烟火降，百姓在山下发颤站立，神召摩西上山顶警戒百姓不可闯过界限。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山",
+  "ref": "出 19:2"
+ },
+ "time": {
+  "zh": "第三天早晨雷轰闪电密云降临",
+  "ref": "出 19:16",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "16-25",
+   "id": "sinai_glory",
+   "asset": "prop.sinai_thunder_fire_cloud",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈山上雷轰、闪电、密云与冒烟火焰",
+   "ref": "出 19:16",
+   "scale": 1.4,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3.2,
+    0.4
+   ],
+   "action": "西奈山下以色列营帐",
+   "ref": "出 19:2",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -0.4,
+    0.5
+   ],
+   "action": "往返上山传神言并领百姓出营迎接神",
+   "ref": "出 19:3",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      0,
+      -0.7
+     ]
+    },
+    {
+     "from": 14,
+     "at": [
+      -0.4,
+      0.8
+     ]
+    },
+    {
+     "from": 20,
+     "at": [
+      0,
+      -0.9
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-25",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0,
+    2.1
+   ],
+   "action": "以色列百姓自洁三日并站在西奈山下发颤",
+   "ref": "出 19:8",
+   "label": "百姓",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "西奈山下立约与三日洗濯自洁",
+   "focus": [
+    "camp_tent",
+    "moses",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-25",
+   "title": "第三日早晨雷轰密云火降西奈",
+   "focus": [
+    "sinai_glory",
+    "moses",
+    "israelites"
+   ]
+  }
+ ]
+}

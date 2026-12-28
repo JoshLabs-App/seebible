@@ -1,0 +1,146 @@
+{
+ "book": "exo",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "以色列人在埃及生养众多极为强盛。不认识约瑟的新王兴起，派督工苦害他们建造比东和兰塞两座积货城，和泥作砖；法老又命希伯来收生婆施弗拉、普阿杀男孩，二人敬畏神存留男孩性命。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及 · 比东与兰塞",
+  "ref": "出 1:11"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 1:11",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "8-14",
+   "id": "granary",
+   "asset": "building.granary_egyptian",
+   "at": [
+    -2.6,
+    -1.7
+   ],
+   "action": "以色列人所建比东与兰塞积货城",
+   "ref": "出 1:11",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-14",
+   "id": "brick_kiln",
+   "asset": "building.goshen_brick_kiln",
+   "at": [
+    2.6,
+    -1.5
+   ],
+   "action": "和泥作砖的苦工窑场",
+   "ref": "出 1:14",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-22",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_oppression.prime",
+   "at": [
+    0,
+    -0.5
+   ],
+   "action": "不认识约瑟的新王下令苦害并吩咐收生婆",
+   "ref": "出 1:8",
+   "label": "埃及新王",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "11-14",
+   "id": "taskmaster",
+   "asset": "person.egyptian.placeholder",
+   "at": [
+    1.6,
+    0.3
+   ],
+   "action": "辖制以色列人的埃及督工",
+   "ref": "出 1:11",
+   "label": "埃及督工",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-21",
+   "id": "shiphrah",
+   "asset": "person.shiphrah.elder",
+   "at": [
+    -0.9,
+    0.8
+   ],
+   "action": "敬畏神存留男孩的希伯来收生婆施弗拉",
+   "ref": "出 1:15",
+   "label": "施弗拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "15-21",
+   "id": "puah",
+   "asset": "person.puah.elder",
+   "at": [
+    0.8,
+    0.8
+   ],
+   "action": "敬畏神存留男孩的希伯来收生婆普阿",
+   "ref": "出 1:15",
+   "label": "普阿",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-22",
+   "id": "israelites",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    -1.4,
+    1.9
+   ],
+   "action": "以色列人在埃及生养众多并受苦工重担",
+   "ref": "出 1:7",
+   "label": "以色列人",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "以色列人在埃及繁茂强盛",
+   "focus": [
+    "israelites"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-14",
+   "title": "新王苦害造比东兰塞积货城",
+   "focus": [
+    "pharaoh",
+    "granary",
+    "brick_kiln",
+    "taskmaster",
+    "israelites"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "15-22",
+   "title": "施弗拉普阿敬畏神存留男孩",
+   "focus": [
+    "pharaoh",
+    "shiphrah",
+    "puah"
+   ]
+  }
+ ]
+}

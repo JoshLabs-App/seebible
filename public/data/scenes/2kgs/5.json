@@ -1,0 +1,443 @@
+{
+  "book": "2kgs",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "亚兰王的元帅乃缦是大能的勇士，只是长了大麻风；掳来服事他妻子的以色列小女子说撒玛利亚的先知必能治好他。乃缦带银子、金子、衣裳和亚兰王的信去见以色列王，以色列王撕裂衣服，以利沙打发人说让那人到我这里来。乃缦带着车马站在以利沙的门前，以利沙打发使者吩咐他在约旦河沐浴七回，乃缦发怒要走，仆人劝他，他便下去沐浴七回，肉就复原洁净。乃缦回到神人那里，不受推辞的礼物，求两骡子驮的土，以利沙说平平安安回去。基哈西追上乃缦谎称要银子两套衣裳，带回藏在屋里，以利沙说出他所行的，宣告乃缦的大麻风必沾染他，基哈西就长了大麻风。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "亚兰 · 撒玛利亚 · 约旦河",
+    "ref": "王下 5:1"
+  },
+  "time": {
+    "zh": "乃缦求医前后（经文未记具体日期）",
+    "ref": "王下 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "naaman1",
+      "asset": "person.naaman.prime",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.1
+      ],
+      "action": "亚兰王的元帅，大能的勇士，长了大麻风，带礼物和信出发",
+      "ref": "王下 5:1",
+      "verses": "1-6",
+      "registered": true,
+      "label": "乃缦"
+    },
+    {
+      "id": "girl",
+      "asset": "person.child.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.3
+      ],
+      "action": "从以色列掳来服事乃缦妻的小女子",
+      "ref": "王下 5:2",
+      "verses": "2-4",
+      "registered": true,
+      "label": "小女子"
+    },
+    {
+      "id": "wife",
+      "asset": "person.abram_wife",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "乃缦的妻，听小女子说话",
+      "ref": "王下 5:2",
+      "verses": "2-3",
+      "registered": true,
+      "label": "乃缦妻"
+    },
+    {
+      "id": "letter1",
+      "asset": "prop.sealed_scroll",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "乃缦带去给以色列王的信",
+      "ref": "王下 5:6",
+      "verses": "5-6",
+      "registered": true
+    },
+    {
+      "id": "silver",
+      "asset": "prop.thirty_silver_coins",
+      "anchor": "center",
+      "at": [
+        1.7,
+        0.1
+      ],
+      "action": "乃缦带的银子十他连得与金子",
+      "ref": "王下 5:5",
+      "verses": "5",
+      "registered": true
+    },
+    {
+      "id": "joram",
+      "asset": "person.joram_israel.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.1
+      ],
+      "action": "看了信就撕裂衣服",
+      "ref": "王下 5:7",
+      "verses": "7-8",
+      "registered": true,
+      "label": "约兰"
+    },
+    {
+      "id": "letter2",
+      "asset": "prop.sealed_scroll",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.1
+      ],
+      "action": "亚兰王写给以色列王的信",
+      "ref": "王下 5:7",
+      "verses": "7",
+      "registered": true
+    },
+    {
+      "id": "naaman2",
+      "asset": "person.naaman.prime",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.1
+      ],
+      "action": "带着车马站在以利沙的门前，发怒要走",
+      "ref": "王下 5:9",
+      "verses": "9-13",
+      "registered": true,
+      "label": "乃缦"
+    },
+    {
+      "id": "chariot1",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.1
+      ],
+      "action": "乃缦带来的车马",
+      "ref": "王下 5:9",
+      "verses": "9-13",
+      "registered": true
+    },
+    {
+      "id": "house1",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "以利沙的家，乃缦站在门前",
+      "ref": "王下 5:9",
+      "verses": "9-10",
+      "registered": true
+    },
+    {
+      "id": "msg",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.1
+      ],
+      "action": "以利沙打发的使者，吩咐乃缦去沐浴",
+      "ref": "王下 5:10",
+      "verses": "10",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "servants",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.4
+      ],
+      "action": "进前劝乃缦的仆人",
+      "ref": "王下 5:13",
+      "verses": "13",
+      "registered": true,
+      "label": "仆人",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "bank",
+      "asset": "building.jordan_river_bank",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -1.4
+      ],
+      "action": "约旦河渡口",
+      "ref": "王下 5:10",
+      "verses": "10-14",
+      "registered": true
+    },
+    {
+      "id": "naaman3",
+      "asset": "person.naaman.prime",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.2
+      ],
+      "action": "照神人的话在约旦河沐浴七回，肉复原",
+      "ref": "王下 5:14",
+      "verses": "14",
+      "registered": true,
+      "label": "乃缦",
+      "enterFrom": "naaman2"
+    },
+    {
+      "id": "naaman4",
+      "asset": "person.naaman.prime",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.0
+      ],
+      "action": "回到神人面前认耶和华，坚求赠礼被拒",
+      "ref": "王下 5:15",
+      "verses": "15-19",
+      "registered": true,
+      "label": "乃缦",
+      "enterFrom": "naaman3"
+    },
+    {
+      "id": "elisha1",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.0
+      ],
+      "action": "不受礼物，说你可以平平安安的回去",
+      "ref": "王下 5:15",
+      "verses": "15-19",
+      "registered": true,
+      "label": "以利沙"
+    },
+    {
+      "id": "house2",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "以利沙的家",
+      "ref": "王下 5:15",
+      "verses": "15-19",
+      "registered": true
+    },
+    {
+      "id": "gehazi1",
+      "asset": "person.gehazi.prime",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.2
+      ],
+      "action": "心里想要乃缦的礼物，追赶上去",
+      "ref": "王下 5:20",
+      "verses": "20-24",
+      "registered": true,
+      "label": "基哈西",
+      "walk": [
+        {
+          "from": 21,
+          "at": [
+            0.4,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naaman5",
+      "asset": "person.naaman.prime",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.1
+      ],
+      "action": "急忙下车迎着基哈西，说都平安吗",
+      "ref": "王下 5:21",
+      "verses": "21-23",
+      "registered": true,
+      "label": "乃缦"
+    },
+    {
+      "id": "chariot2",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -0.2
+      ],
+      "action": "乃缦的车",
+      "ref": "王下 5:21",
+      "verses": "21",
+      "registered": true
+    },
+    {
+      "id": "silver2",
+      "asset": "prop.thirty_silver_coins",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.5
+      ],
+      "action": "二他连得银子，装在两个口袋里",
+      "ref": "王下 5:23",
+      "verses": "22-24",
+      "registered": true
+    },
+    {
+      "id": "bearers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.5
+      ],
+      "action": "抬着银子与衣裳走在基哈西前头的两个仆人",
+      "ref": "王下 5:23",
+      "verses": "23-24",
+      "registered": true,
+      "label": "仆人",
+      "count": 2,
+      "spread": 0.5
+    },
+    {
+      "id": "house3",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.3
+      ],
+      "action": "基哈西到山岗，将银子衣裳放在屋里",
+      "ref": "王下 5:24",
+      "verses": "24",
+      "registered": true
+    },
+    {
+      "id": "gehazi2",
+      "asset": "person.gehazi.prime",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "站在主人面前说没有往那里去，随后长了大麻风",
+      "ref": "王下 5:25",
+      "verses": "24-27",
+      "registered": true,
+      "label": "基哈西"
+    },
+    {
+      "id": "elisha2",
+      "asset": "person.elisha.prophet",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.0
+      ],
+      "action": "问基哈西从那里来，宣告乃缦的大麻风必沾染他",
+      "ref": "王下 5:25",
+      "verses": "25-27",
+      "registered": true,
+      "label": "以利沙"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "乃缦长大麻风带礼物往以色列",
+      "focus": [
+        "naaman1",
+        "girl",
+        "wife",
+        "letter1",
+        "silver"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-8",
+      "title": "以色列王撕裂衣服",
+      "focus": [
+        "joram",
+        "letter2"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "9-13",
+      "title": "乃缦站在以利沙门前发怒",
+      "focus": [
+        "naaman2",
+        "chariot1",
+        "house1",
+        "msg",
+        "servants",
+        "bank"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "14-14",
+      "title": "乃缦在约旦河沐浴七回",
+      "focus": [
+        "bank",
+        "naaman3"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "15-19",
+      "title": "乃缦认耶和华并求土",
+      "focus": [
+        "naaman4",
+        "elisha1",
+        "house2"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "20-27",
+      "title": "基哈西贪财长大麻风",
+      "focus": [
+        "gehazi1",
+        "naaman5",
+        "chariot2",
+        "silver2",
+        "bearers",
+        "house3",
+        "gehazi2",
+        "elisha2"
+      ]
+    }
+  ]
+}

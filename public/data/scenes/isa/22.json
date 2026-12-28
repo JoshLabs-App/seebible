@@ -1,0 +1,94 @@
+{
+ "book": "isa",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "前十四节为论异象谷的默示，责备圣城居民在危难中未仰望造城之主反而纵饮作乐；十五至二十五节以赛亚奉命往见家宰舍伯那，在其凿于高处磐石的坟墓旁责备其自高，宣告神必革去其职、另立希勒家的儿子以利亚敬。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷高处磐石墓旁",
+  "ref": "赛 22:16"
+ },
+ "time": {
+  "zh": "希西家年间",
+  "ref": "赛 22:15",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "rock_tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -2.0
+   ],
+   "action": "家宰舍伯那在磐石中为自己凿出的高处坟墓",
+   "ref": "赛 22:16",
+   "verses": "15-25",
+   "registered": true
+  },
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "宣讲异象谷默示并往见舍伯那宣告撤职改立以利亚敬",
+   "ref": "赛 22:15",
+   "verses": "1-25",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "shebna",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.2
+   ],
+   "action": "在磐石凿墓自高受责的家宰舍伯那",
+   "ref": "赛 22:15",
+   "verses": "15-25",
+   "registered": true,
+   "label": "舍伯那"
+  },
+  {
+   "id": "eliakim",
+   "asset": "person.eliakim.prime",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.5
+   ],
+   "action": "蒙神预立承接大卫家钥匙的以利亚敬",
+   "ref": "赛 22:20",
+   "verses": "20-25",
+   "registered": true,
+   "label": "以利亚敬"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "论异象谷修墙储水却宴乐不仰神",
+   "focus": [
+    "isaiah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-25",
+   "title": "往见舍伯那责之并预立以利亚敬",
+   "focus": [
+    "rock_tomb",
+    "isaiah",
+    "shebna",
+    "eliakim"
+   ]
+  }
+ ]
+}

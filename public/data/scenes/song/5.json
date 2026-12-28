@@ -1,0 +1,63 @@
+{
+  "book": "song",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "新娘夜间开门寻良人不遇，在城墙处遇看守的人，随后向耶路撒冷众女子极力赞美良人。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "歌 5:8"
+  },
+  "time": {
+    "zh": "夜间",
+    "ref": "歌 5:2",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "shulammite",
+      "asset": "person.shulammite.young",
+      "anchor": "center",
+      "at": [
+        -1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中述说对良人的爱情",
+      "ref": "歌 5:2",
+      "verses": "1-16",
+      "registered": true,
+      "label": "书拉密女"
+    },
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.1,
+        -0.4
+      ],
+      "action": "在抒情对吟中赞美佳偶",
+      "ref": "歌 5:1",
+      "verses": "1-16",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "夜叩迟开寻良人与赞良人",
+      "focus": [
+        "shulammite",
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "按和合本精准对齐shulammite发言节号至歌 5:2"
+    ]
+  }
+}

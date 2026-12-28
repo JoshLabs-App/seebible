@@ -1,0 +1,150 @@
+{
+ "book": "neh",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "城墙修完安了门扇并派定守门、歌唱与利未人，尼希米派弟兄哈拿尼和营楼宰官哈拿尼雅管理耶路撒冷，嘱太阳上升方开城门、早闭上闩；因城广大民稀，尼希米照神感动招聚众人按家谱计算，找着同所罗巴伯首批归回者的家谱名录与捐输记录。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷城门",
+  "ref": "尼 7:1"
+ },
+ "time": {
+  "zh": "等到太阳上升才可开城门",
+  "ref": "尼 7:3",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "city_wall",
+   "asset": "building.jerusalem_wall",
+   "anchor": "center",
+   "at": [
+    1.2,
+    -2.2
+   ],
+   "action": "修完并分班看守的耶路撒冷城墙",
+   "ref": "尼 7:1",
+   "verses": "1-73",
+   "registered": true,
+   "scale": 1.3
+  },
+  {
+   "id": "city_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -2,
+    -1.6
+   ],
+   "action": "安立门扇并定时开闭守卫的耶路撒冷城门",
+   "ref": "尼 7:1",
+   "verses": "1-73",
+   "registered": true
+  },
+  {
+   "id": "genealogy_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "找着的同所罗巴伯首批归回者家谱名录",
+   "ref": "尼 7:5",
+   "verses": "5-73",
+   "registered": true
+  },
+  {
+   "id": "nehemiah",
+   "asset": "person.nehemiah.governor",
+   "anchor": "center",
+   "at": [
+    -1,
+    0.4
+   ],
+   "action": "派定守卫管理耶路撒冷，并招聚众人照家谱计算",
+   "ref": "尼 7:2",
+   "verses": "1-73",
+   "registered": true,
+   "label": "尼希米",
+   "walk": [
+    {
+     "from": 5,
+     "at": [
+      -0.2,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hanani",
+   "asset": "person.hanani.adult",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "尼希米的弟兄哈拿尼，受派管理耶路撒冷",
+   "ref": "尼 7:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "哈拿尼"
+  },
+  {
+   "id": "hananiah",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.6
+   ],
+   "action": "营楼的宰官哈拿尼雅，受派共同管理耶路撒冷",
+   "ref": "尼 7:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "哈拿尼雅"
+  },
+  {
+   "id": "gatekeepers",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -3.7,
+    0.1
+   ],
+   "action": "派定按班次看守城门的守门人",
+   "ref": "尼 7:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "守门人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-5",
+   "title": "安立门扇派亲弟守卫并查家谱",
+   "focus": [
+    "city_gate",
+    "city_wall",
+    "nehemiah",
+    "hanani",
+    "hananiah",
+    "gatekeepers",
+    "genealogy_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "6-73",
+   "title": "寻得首批归回者家谱与捐输数",
+   "focus": [
+    "city_gate",
+    "city_wall",
+    "nehemiah",
+    "genealogy_scroll"
+   ]
+  }
+ ]
+}

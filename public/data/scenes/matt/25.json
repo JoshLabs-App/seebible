@@ -1,0 +1,76 @@
+{
+ "book": "matt",
+ "chapter": 25,
+ "status": "reviewed",
+ "description": "耶稣继续在橄榄山向门徒讲论天国，先后设聪明与愚拙十个童女拿灯迎新郎、主人往外国按各人才干给仆人五千、二千、一千银子随后算账的比喻，劝勉门徒警醒忠心。随后宣讲人子在荣耀里同着众天使降临坐宝座，把万民分别出来好像牧羊的分别绵羊山羊一般，按待这弟兄中最小者的所行定往永刑或永生。",
+ "place": {
+  "id": "gp_bethany_olives",
+  "zh": "橄榄山",
+  "ref": "太 25:1"
+ },
+ "time": {
+  "zh": "白天（橄榄山讲论）",
+  "ref": "太 25:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -0.2
+   ],
+   "action": "在橄榄山上向门徒设十童女、按才干受托与分别绵羊山羊之喻",
+   "ref": "太 25:1",
+   "verses": "1-46",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-right",
+   "at": [
+    0.65,
+    0.2
+   ],
+   "count": 1,
+   "action": "在橄榄山上聆听警醒、忠心与万民受审的教训",
+   "ref": "太 25:13",
+   "verses": "1-46",
+   "registered": true,
+   "label": "门徒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "十童女迎新郎喻 · 警醒等候",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-30",
+   "title": "按才干托付银子喻 · 良善忠心",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "31-46",
+   "title": "论人子审判分别绵羊与山羊",
+   "focus": [
+    "jesus",
+    "disciples"
+   ]
+  }
+ ]
+}

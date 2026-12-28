@@ -1,0 +1,259 @@
+{
+ "book": "1sam",
+ "chapter": 26,
+ "status": "reviewed",
+ "description": "西弗人再告密，扫罗带三千精兵到哈基拉山道路安营。大卫与亚比筛夜间潜入睡在辎重营的扫罗身旁，拦阻亚比筛用枪刺杀，只从头旁取走插在地上的枪和水瓶，过到对面山顶呼叫押尼珥与扫罗。扫罗听出声音认错，吩咐仆人取回王枪并祝福大卫后各自回去。",
+ "place": {
+  "id": "sam_ziph",
+  "zh": "西弗旷野 · 哈基拉山",
+  "ref": "撒上 26:1"
+ },
+ "time": {
+  "zh": "夜间潜入营盘，黎明对面山顶呼叫",
+  "ref": "撒上 26:7",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "saul_camp",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -2.6
+   ],
+   "action": "扫罗在哈基拉山道路上所安的辎重营",
+   "ref": "撒上 26:3",
+   "verses": "3-25",
+   "registered": true
+  },
+  {
+   "id": "ziphites",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -2.4
+   ],
+   "action": "到基比亚向扫罗告密大卫藏身哈基拉山的西弗人",
+   "ref": "撒上 26:1",
+   "verses": "1",
+   "registered": true,
+   "label": "西弗人"
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.0
+   ],
+   "action": "带领三千精兵睡在辎重营里，后听大卫呼叫认罪回本处",
+   "ref": "撒上 26:7",
+   "verses": "1-25",
+   "registered": true,
+   "label": "扫罗"
+  },
+  {
+   "id": "abner",
+   "asset": "person.abner.commander",
+   "anchor": "center",
+   "at": [
+    3.3,
+    -0.8
+   ],
+   "action": "元帅押尼珥睡在扫罗周围，听山顶大卫责问护主不力",
+   "ref": "撒上 26:5",
+   "verses": "5-16",
+   "registered": true,
+   "label": "押尼珥"
+  },
+  {
+   "id": "saul_troops",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    3.9,
+    -1.8
+   ],
+   "action": "沉沉睡在扫罗周围的以色列三千精兵",
+   "ref": "撒上 26:2",
+   "verses": "2-16",
+   "registered": true,
+   "label": "三千精兵"
+  },
+  {
+   "id": "spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    2.0,
+    -0.9
+   ],
+   "action": "插在扫罗头旁的王枪，被大卫取走又差仆人拿回",
+   "ref": "撒上 26:7",
+   "verses": "7-22",
+   "registered": true,
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -3.0,
+      0.3
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      1.4,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water_jug",
+   "asset": "prop.skin_bottle",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.5
+   ],
+   "action": "扫罗头旁的水瓶，连枪一起被取至山顶",
+   "ref": "撒上 26:11",
+   "verses": "11-16",
+   "registered": true,
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -2.7,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.6
+   ],
+   "action": "与亚比筛夜间潜入营中，禁杀受膏者，过到对面山顶呼叫扫罗",
+   "ref": "撒上 26:5",
+   "verses": "3-25",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      1.5,
+      -0.3
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      -3.4,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abishai",
+   "asset": "person.abishai.warrior",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.9
+   ],
+   "action": "随大卫夜入扫罗营，欲拿枪刺扫罗被拦，遂取枪和水瓶离营",
+   "ref": "撒上 26:6",
+   "verses": "6-13",
+   "registered": true,
+   "label": "亚比筛",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      1.8,
+      -0.1
+     ]
+    },
+    {
+     "from": 12,
+     "at": [
+      -2.6,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ahimelech_hittite",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.5,
+    1.0
+   ],
+   "action": "大卫征询谁同下扫罗营时在场的赫人亚希米勒",
+   "ref": "撒上 26:6",
+   "verses": "6",
+   "registered": true,
+   "label": "亚希米勒"
+  },
+  {
+   "id": "saul_servant",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    1.0,
+    -0.4
+   ],
+   "action": "奉扫罗所差过来取回王枪的仆人",
+   "ref": "撒上 26:22",
+   "verses": "22",
+   "registered": true,
+   "label": "扫罗仆人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "哈基拉山夜潜 · 留命只取枪与水瓶",
+   "focus": [
+    "saul_camp",
+    "ziphites",
+    "saul",
+    "abner",
+    "saul_troops",
+    "spear",
+    "water_jug",
+    "david",
+    "abishai",
+    "ahimelech_hittite"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-25",
+   "title": "对面山顶呼叫 · 扫罗认错归还王枪",
+   "focus": [
+    "saul_camp",
+    "david",
+    "spear",
+    "water_jug",
+    "saul",
+    "abner",
+    "saul_servant"
+   ]
+  }
+ ]
+}

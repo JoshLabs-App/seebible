@@ -1,0 +1,65 @@
+{
+  "book": "gal",
+  "chapter": 4,
+  "status": "reviewed",
+  "description": "比喻承受产业孩童时期如奴仆在师傅下，及至时候满足神差儿子生在律法下赎出人得儿子名分，圣灵呼叫阿爸父；责问为何又转回懦弱小学，为他们再受生产之苦。引亚伯拉罕二子比方两约：使女夏甲代表亚拉伯西乃山与属血气为奴的今世耶路撒冷，自主妇人撒拉代表在上的耶路撒冷与凭应许生的以撒，信徒乃是自主妇人的儿女。",
+  "place": {
+    "id": "ap_antioch_syria",
+    "zh": "叙利亚安提阿（拟）",
+    "ref": "加 4:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "加 4:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "加 4:1",
+      "verses": "1-31",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "加 4:1",
+      "verses": "1-31",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "神差儿子赎人得儿子名分",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "21-31",
+      "title": "夏甲撒拉两约喻自主儿女",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

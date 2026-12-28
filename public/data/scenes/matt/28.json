@@ -1,0 +1,206 @@
+{
+ "book": "matt",
+ "chapter": 28,
+ "status": "reviewed",
+ "description": "安息日将尽、七日的头一日天快亮的时候，抹大拉的马利亚和那个马利亚来看坟墓；忽然地大震动石头滚开，看守的人吓得浑身乱战。妇女们急忙离开坟墓跑去报信，途中遇见复活的耶稣，上前抱住他的脚拜他，耶稣嘱去告诉门徒往加利利相见。看守的兵有几个进城报给祭司长，祭司长和长老拿许多银钱嘱兵丁谎称夜间门徒偷尸。十一个门徒往加利利到了耶稣约定的山上拜他，主宣告天上地下所有的权柄都赐给他了，差派他们使万民作门徒、奉父子圣灵的名施洗并应许常同在直到世界的末了。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷坟墓与加利利约定的山上",
+  "ref": "太 28:1"
+ },
+ "time": {
+  "zh": "七日的头一日天快亮的时候",
+  "ref": "太 28:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "left",
+   "at": [
+    -3.2,
+    -1.6
+   ],
+   "action": "石头已滚开的园中空坟墓",
+   "ref": "太 28:1",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "mary_magdalene",
+   "asset": "person.mary_magdalene",
+   "anchor": "front-left",
+   "at": [
+    -3.8,
+    -0.1
+   ],
+   "action": "天快亮时来看坟墓，跑去报信途中遇见复活的耶稣抱脚拜他",
+   "ref": "太 28:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "抹大拉",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -2.2,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary_james",
+   "asset": "person.mary_james.adult",
+   "anchor": "left",
+   "at": [
+    -2.8,
+    -0.1
+   ],
+   "action": "那个马利亚，同来看坟墓并遇见复活的主抱脚拜他",
+   "ref": "太 28:1",
+   "verses": "1-10",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -1.4,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soldiers_tomb",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "left",
+   "at": [
+    -4.2,
+    -0.9
+   ],
+   "count": 1,
+   "action": "看守坟墓吓得浑身乱战，后进城禀报祭司长并受银钱散布谣言",
+   "ref": "太 28:4",
+   "verses": "4-15",
+   "registered": true,
+   "label": "看守兵丁",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -0.2,
+      -0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus_appear",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -0.2
+   ],
+   "action": "向跑去报信的妇女显现说「愿你们平安」，嘱叫弟兄往加利利相见",
+   "ref": "太 28:9",
+   "verses": "9-10",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "chief_priests",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "center",
+   "at": [
+    0.8,
+    -0.4
+   ],
+   "count": 1,
+   "action": "祭司长和长老聚集商议，拿许多银钱给兵丁嘱谎称门徒偷尸",
+   "ref": "太 28:12",
+   "verses": "11-15",
+   "registered": true,
+   "label": "祭司长老"
+  },
+  {
+   "id": "mount_galilee",
+   "asset": "building.mount_of_beatitudes",
+   "anchor": "right",
+   "at": [
+    3.6,
+    -1.6
+   ],
+   "action": "加利利耶稣与十一个门徒约定的山上",
+   "ref": "太 28:16",
+   "verses": "16-20",
+   "registered": true
+  },
+  {
+   "id": "jesus_commission",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -0.3
+   ],
+   "action": "在加利利约定的山上宣告天上地下一切权柄并颁布大使命",
+   "ref": "太 28:18",
+   "verses": "16-20",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_appear"
+  },
+  {
+   "id": "eleven_disciples",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "front-right",
+   "at": [
+    4.2,
+    0.2
+   ],
+   "count": 1,
+   "action": "十一个门徒往加利利约定的山上拜主并领受使万民作门徒的使命",
+   "ref": "太 28:16",
+   "verses": "16-20",
+   "registered": true,
+   "label": "十一门徒"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "空坟墓主向二马利亚显现",
+   "focus": [
+    "tomb",
+    "mary_magdalene",
+    "mary_james",
+    "soldiers_tomb",
+    "jesus_appear"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-15",
+   "title": "祭司长贿赂兵丁散布偷尸谣言",
+   "focus": [
+    "soldiers_tomb",
+    "chief_priests"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-20",
+   "title": "加利利山上向十一门徒颁大使命",
+   "focus": [
+    "mount_galilee",
+    "jesus_commission",
+    "eleven_disciples"
+   ]
+  }
+ ]
+}

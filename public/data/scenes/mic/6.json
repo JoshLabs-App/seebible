@@ -1,0 +1,50 @@
+{
+ "book": "mic",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "召山岭听神与以色列争辩，追述出埃及并摩西、亚伦、米利暗及巴勒巴兰之事；明示神向世人所要的是行公义、好怜悯、存谦卑的心与神同行。；斥城中富户行强暴说谎言、家藏小升斗与诡诈法码；宣告必击打使之吃不饱、撒种不收，因守暗利恶规行亚哈家所行必担当羞辱。（非叙事神谕章，安静宣讲背景，不将比喻与未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "弥 6:1"
+ },
+ "time": {
+  "zh": "约坦亚哈斯希西家年间",
+  "ref": "弥 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "micah",
+   "asset": "person.micah.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "摩利沙先知弥迦宣讲默示",
+   "ref": "弥 6:1",
+   "verses": "1-16",
+   "registered": true,
+   "label": "弥迦"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "向山岭争辩行公义好怜悯谦卑",
+   "focus": [
+    "micah"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "9-16",
+   "title": "斥诡诈法码与效法暗利家恶规",
+   "focus": [
+    "micah"
+   ]
+  }
+ ]
+}

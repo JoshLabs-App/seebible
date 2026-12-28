@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西对邻舍行诡诈的赔还条例，并吩咐亚伦和众子守燔祭、素祭与赎罪祭之例：坛上的火要常常烧着不可熄灭，祭司当在会幕院子圣处吃所剩素祭。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 6:16"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 6:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 6:16",
+   "verses": "1-30",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 6:1",
+   "verses": "1-30",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "坛上的火从晚上到早晨常常烧着",
+   "ref": "利 6:9",
+   "verses": "8-30",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-30",
+   "title": "赎愆祭与祭司献祭例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "altar_burnt"
+   ]
+  }
+ ]
+}

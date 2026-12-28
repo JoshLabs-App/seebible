@@ -1,0 +1,125 @@
+{
+  "book": "acts",
+  "chapter": 22,
+  "status": "reviewed",
+  "description": "保罗在台阶用希伯来话追述在迦玛列门下受教、昔日逼迫信徒、大马色遇主大光归主，及圣殿祷告中领受往外邦传道之差遣。百姓听见差往外邦之言高喊除掉他，千夫长欲用鞭拷问；保罗表明生来就是罗马人使之惧怕停刑，次日千夫长带他下到公会前。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷 · 营楼台阶与营楼",
+    "ref": "徒 22:1,24"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 22:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "temple",
+      "asset": "building.temple_herod_hd",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -2.2
+      ],
+      "action": "圣殿旁安东尼亚营楼台阶与营楼",
+      "ref": "徒 22:1",
+      "verses": "1-30",
+      "registered": true
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.7
+      ],
+      "action": "保罗被捆绑后因罗马公民身份解开",
+      "ref": "徒 22:29",
+      "verses": "25-30",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -0.5,
+        -0.2
+      ],
+      "action": "站在营楼台阶用希伯来话述说归主蒙差见证，后声明罗马公民权",
+      "ref": "徒 22:1",
+      "verses": "1-30",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "lysias",
+      "asset": "person.claudius_lysias.commander",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.2
+      ],
+      "action": "千夫长闻保罗是生来罗马人就害怕，次日解绑带见公会",
+      "ref": "徒 22:24",
+      "verses": "24-30",
+      "registered": true,
+      "label": "千夫长"
+    },
+    {
+      "id": "soldiers",
+      "asset": "person.group_roman_soldiers_cohort",
+      "anchor": "center",
+      "at": [
+        1.9,
+        0.3
+      ],
+      "action": "营楼里的罗马百夫长与兵丁",
+      "ref": "徒 22:25",
+      "verses": "24-30",
+      "registered": true,
+      "label": "罗马兵丁"
+    },
+    {
+      "id": "crowd",
+      "asset": "person.group_early_church_believers",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "action": "台阶下听保罗分诉后喧嚷扬尘的百姓",
+      "ref": "徒 22:2",
+      "verses": "1-23",
+      "registered": true,
+      "label": "众百姓"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-21",
+      "title": "台阶上用希伯来话分诉蒙召经过",
+      "focus": [
+        "temple",
+        "paul",
+        "crowd"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "22-30",
+      "title": "众喧嚷保罗明罗马籍免受鞭拷",
+      "focus": [
+        "temple",
+        "chains",
+        "paul",
+        "lysias",
+        "soldiers",
+        "crowd"
+      ]
+    }
+  ]
+}

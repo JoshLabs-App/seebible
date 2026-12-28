@@ -1,0 +1,2209 @@
+{
+  "version": 1,
+  "bookId": "1sam",
+  "people": {
+    "elkanah": {
+      "zh": "以利加拿"
+    },
+    "hannah": {
+      "zh": "哈拿"
+    },
+    "peninnah": {
+      "zh": "毗尼拿"
+    },
+    "eli": {
+      "zh": "以利"
+    },
+    "hophni": {
+      "zh": "何弗尼"
+    },
+    "phinehas_eli": {
+      "zh": "非尼哈"
+    },
+    "samuel": {
+      "zh": "撒母耳",
+      "figureId": "samuel"
+    },
+    "saul": {
+      "zh": "扫罗",
+      "figureId": "saul"
+    },
+    "kish": {
+      "zh": "基士"
+    },
+    "nahash": {
+      "zh": "拿辖"
+    },
+    "jonathan": {
+      "zh": "约拿单",
+      "figureId": "jonathan"
+    },
+    "agag": {
+      "zh": "亚甲"
+    },
+    "jesse": {
+      "zh": "耶西"
+    },
+    "eliab": {
+      "zh": "以利押"
+    },
+    "david": {
+      "zh": "大卫",
+      "figureId": "david"
+    },
+    "goliath": {
+      "zh": "歌利亚"
+    },
+    "abner": {
+      "zh": "押尼珥"
+    },
+    "michal": {
+      "zh": "米甲"
+    },
+    "ahimelech": {
+      "zh": "亚希米勒"
+    },
+    "achish": {
+      "zh": "亚吉"
+    },
+    "gad": {
+      "zh": "迦得"
+    },
+    "doeg": {
+      "zh": "多益"
+    },
+    "abiathar": {
+      "zh": "亚比亚他"
+    },
+    "nabal": {
+      "zh": "拿八"
+    },
+    "abigail": {
+      "zh": "亚比该"
+    },
+    "abishai": {
+      "zh": "亚比筛"
+    },
+    "endor_medium": {
+      "zh": "隐多珥交鬼妇人"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "以利加拿上示罗献祭",
+        "event": "以法莲山地拉玛琐非人以利加拿有两个妻哈拿和毗尼拿；他每年从本城上到示罗敬拜祭祀万军之耶和华。",
+        "placeId": "ex_ramah",
+        "toPlaceId": "ex_shiloh",
+        "placeLabel": "拉玛至示罗",
+        "placeRef": "撒上 1:3",
+        "cast": [
+          "elkanah",
+          "hannah",
+          "peninnah"
+        ]
+      },
+      {
+        "from": 4,
+        "to": 18,
+        "title": "哈拿在示罗流泪祷告许愿",
+        "event": "哈拿因不生育被毗尼拿激动，在示罗殿门框旁痛哭默祷，许愿若得子必使他终身归神；祭司以利先疑她醉酒，后为她祝福。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗耶和华殿",
+        "placeRef": "撒上 1:9",
+        "cast": [
+          "elkanah",
+          "hannah",
+          "peninnah",
+          "eli"
+        ]
+      },
+      {
+        "from": 19,
+        "to": 23,
+        "title": "撒母耳出生与在家乳养",
+        "event": "全家敬拜后回拉玛，神顾念哈拿使她怀孕生子，起名撒母耳；哈拿留在家里乳养儿子直到断奶。",
+        "placeId": "ex_ramah",
+        "placeLabel": "拉玛",
+        "placeRef": "撒上 1:19",
+        "cast": [
+          "elkanah",
+          "hannah"
+        ]
+      },
+      {
+        "from": 24,
+        "to": 28,
+        "title": "哈拿带撒母耳到示罗归神",
+        "event": "孩子断奶后，哈拿带撒母耳并三只公牛、细面和酒上示罗耶和华的殿，宰牛献祭，将撒母耳领到以利面前终身归与神。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗耶和华殿",
+        "placeRef": "撒上 1:24",
+        "cast": [
+          "hannah",
+          "eli",
+          "samuel"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "count": 3,
+            "ref": "撒上 1:24"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "撒上 1:24"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "哈拿欢欣祷告赞美神",
+        "event": "哈拿祷告称颂唯有耶和华为圣，神使人贫穷也使人富足，从灰尘里抬举贫寒人，并将力量赐与所立的王。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗",
+        "placeRef": "撒上 2:1",
+        "cast": [
+          "hannah"
+        ],
+        "quiet": true
+      },
+      {
+        "from": 11,
+        "to": 26,
+        "title": "撒母耳事奉与以利二子行恶",
+        "event": "以利加拿回拉玛，童子撒母耳穿细麻布以弗得在以利面前事奉；以利二子何弗尼、非尼哈抢夺祭肉与妇人苟合，不听父劝。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗",
+        "placeRef": "撒上 2:11",
+        "cast": [
+          "elkanah",
+          "hannah",
+          "samuel",
+          "eli",
+          "hophni",
+          "phinehas_eli"
+        ],
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "撒上 2:22"
+          }
+        ]
+      },
+      {
+        "from": 27,
+        "to": 36,
+        "title": "神人警戒以利家将受降罚",
+        "event": "有神人来见以利，责备他尊重儿子过于尊重神、践踏祭物，宣告何弗尼和非尼哈必一日同死，神要另立忠心的祭司。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗",
+        "placeRef": "撒上 2:27",
+        "cast": [
+          "eli"
+        ],
+        "approx": true,
+        "quiet": true
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "耶和华夜间三呼撒母耳",
+        "event": "夜间神的灯还未熄灭，耶和华三次呼唤撒母耳，他都跑到以利处；以利明白后教他回应，神便向撒母耳宣告必降罚以利家。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗耶和华殿",
+        "placeRef": "撒上 3:3",
+        "cast": [
+          "samuel",
+          "eli"
+        ],
+        "scene": [
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 3:3"
+          }
+        ]
+      },
+      {
+        "from": 15,
+        "to": 21,
+        "title": "撒母耳据实转告并立为先知",
+        "event": "天亮后撒母耳开了殿门，在以利追问下将神的默示全部说出；撒母耳渐渐长大，从但到别是巴都知道神立他为先知。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗",
+        "placeRef": "撒上 3:21",
+        "cast": [
+          "samuel",
+          "eli"
+        ],
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "撒上 3:15"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "亚弗战败与神约柜被掳",
+        "event": "以色列人与非利士人在以便以谢和亚弗交战先败四千人，长老遂从示罗抬来约柜；再战以色列步兵仆倒三万，约柜被掳，以利二子被杀。",
+        "placeId": "sam_aphek",
+        "placeLabel": "以便以谢与亚弗",
+        "placeRef": "撒上 4:1",
+        "cast": [
+          "hophni",
+          "phinehas_eli"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 4:2"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 4:3"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 32.092,
+          "lon": 34.948,
+          "label": "以便以谢与亚弗营地",
+          "clearKm": 4
+        },
+        "placeNote": "经文记以色列人安营在以便以谢，非利士人安营在亚弗（撒上 4:1），以便以谢今址多拟于亚弗东侧山坡，设露天营地台口示意。"
+      },
+      {
+        "from": 12,
+        "to": 22,
+        "title": "报信至示罗以利跌死",
+        "event": "便雅悯人逃回示罗报信；九十八岁的以利听见约柜被掳，从位上往后跌倒在门旁折断颈项而死；非尼哈妻临产起名以迦博。",
+        "placeId": "ex_shiloh",
+        "placeLabel": "示罗",
+        "placeRef": "撒上 4:12",
+        "cast": [
+          "eli"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "撒上 4:18"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "约柜入亚实突大衮仆倒",
+        "event": "非利士人将约柜抬进亚实突大衮庙；次日大衮仆倒，再日头和两手在门槛折断；耶和华使亚实突人及四境生痔疮。",
+        "placeId": "ex_ashdod",
+        "placeLabel": "亚实突大衮庙",
+        "placeRef": "撒上 5:1",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒上 5:2"
+          },
+          {
+            "kind": "men",
+            "ref": "撒上 5:3"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 5:1"
+          }
+        ]
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "title": "约柜运往迦特生痔疮之灾",
+        "event": "非利士众首领商议将以色列神的约柜运到迦特；约柜运到后，神的手攻击那城，城里人无论大小都生痔疮，大大惊慌。",
+        "placeId": "ke_gath",
+        "placeLabel": "迦特",
+        "placeRef": "撒上 5:8",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 5:9"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 5:8"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 12,
+        "title": "约柜送至以革伦合城呼号",
+        "event": "约柜又被送到以革伦，城中人有因惊慌而死的，未死的都生了痔疮；合城呼号，请求首领将约柜送回原处。",
+        "placeId": "ex_ashdod",
+        "placeLabel": "以革伦",
+        "placeRef": "撒上 5:10",
+        "cast": [],
+        "placeNote": "以革伦与亚实突共用同一地标",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 5:10"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 5:10"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "非利士人造新车送回约柜",
+        "event": "约柜在非利士七个月后，祭司与占卜的指示备五个金痔疮和五个金老鼠作赔罪礼，用两只有乳母牛套新车将约柜直送伯示麦。",
+        "placeId": "ex_ashdod",
+        "placeLabel": "非利士地",
+        "placeRef": "撒上 6:1",
+        "cast": [],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "cattle",
+            "count": 2,
+            "ref": "撒上 6:7"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 6:1"
+          },
+          {
+            "kind": "wagon",
+            "count": 1,
+            "ref": "撒上 6:7"
+          }
+        ],
+        "stage": {
+          "lat": 31.768,
+          "lon": 34.81,
+          "label": "非利士归途大道",
+          "clearKm": 4
+        },
+        "placeNote": "经文记牛车从非利士地直行大道往伯示麦去（撒上 6:12），以革伦向东至伯示麦大道作露天台口示意。"
+      },
+      {
+        "from": 13,
+        "to": 21,
+        "title": "约柜抵伯示麦后迎往基列耶琳",
+        "event": "牛车停在伯示麦约书亚田间大磐石旁，利未人取下约柜，百姓劈车宰牛献祭；后因擅观约柜七十人遭击杀，遂请基列耶琳人来接。",
+        "placeId": "sam_bethshemesh",
+        "placeLabel": "伯示麦",
+        "placeRef": "撒上 6:13",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "cattle",
+            "count": 2,
+            "ref": "撒上 6:14"
+          },
+          {
+            "kind": "men",
+            "ref": "撒上 6:13"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 6:13"
+          },
+          {
+            "kind": "wheat",
+            "ref": "撒上 6:13"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.753,
+          "lon": 34.968,
+          "label": "伯示麦麦田磐石",
+          "clearKm": 4
+        },
+        "placeNote": "经文记伯示麦人在平原收割麦子，牛车停在约书亚田间大磐石旁（撒上 6:13-14），设麦田台口示意。"
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "约柜安放基列耶琳二十年",
+        "event": "基列耶琳人将约柜接上山放在亚比拿达家中，分派他儿子以利亚撒看守；过了二十年，撒母耳劝以色列人除掉巴力和亚斯他录。",
+        "placeId": "ex_kiriath_jearim",
+        "placeLabel": "基列耶琳",
+        "placeRef": "撒上 7:1",
+        "cast": [
+          "samuel"
+        ],
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒上 7:1"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 7:1"
+          }
+        ]
+      },
+      {
+        "from": 5,
+        "to": 14,
+        "title": "米斯巴聚集悔改大败非利士",
+        "event": "百姓在米斯巴打水浇在神前禁食认罪；非利士人上来攻打时，撒母耳献羊羔呼求，神大发雷声惊乱敌军，撒母耳立石起名以便以谢。",
+        "placeId": "ex_mizpah",
+        "placeLabel": "米斯巴",
+        "placeRef": "撒上 7:5",
+        "cast": [
+          "samuel"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 7:6"
+          },
+          {
+            "kind": "lamb",
+            "count": 1,
+            "ref": "撒上 7:9"
+          },
+          {
+            "kind": "stone_heap",
+            "count": 1,
+            "ref": "撒上 7:12"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.832,
+          "lon": 35.172,
+          "label": "米斯巴与以便以谢石",
+          "clearKm": 4
+        },
+        "placeNote": "经文记百姓在米斯巴聚集，败退非利士后撒母耳在米斯巴和善中间立石以便以谢（撒上 7:5-12），设露天坡地台口示意。"
+      },
+      {
+        "from": 15,
+        "to": 17,
+        "title": "撒母耳巡行四城并在拉玛筑坛",
+        "event": "撒母耳平生作以色列士师，每年巡行伯特利、吉甲、米斯巴审判百姓，随后回拉玛本家并在那里为耶和华筑坛。",
+        "placeId": "ex_ramah",
+        "placeLabel": "伯特利、吉甲、米斯巴、拉玛",
+        "placeRef": "撒上 7:17",
+        "cast": [
+          "samuel"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "撒上 7:17"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 3,
+        "title": "撒母耳二子在别是巴屈枉",
+        "event": "撒母耳年老，立长子约珥、次子亚比亚在别是巴作士师；二人贪图财利、收受贿赂，屈枉正直。",
+        "placeId": "ke_ziklag",
+        "placeLabel": "别是巴",
+        "placeRef": "撒上 8:2",
+        "cast": [
+          "samuel"
+        ],
+        "quiet": true,
+        "approx": true,
+        "stage": {
+          "lat": 31.252,
+          "lon": 34.791,
+          "label": "别是巴",
+          "clearKm": 4
+        },
+        "placeNote": "经文记约珥、亚比亚在别是巴作士师（撒上 8:2），地标取同时代最近的南地洗革拉，台口取别是巴一带干地示意。"
+      },
+      {
+        "from": 4,
+        "to": 22,
+        "title": "长老到拉玛求立王撒母耳警戒",
+        "event": "以色列长老聚到拉玛见撒母耳，求立王像列国一样；神嘱依从他们并警戒那王必征用儿女田产牛羊十分之一，百姓仍执意立王。",
+        "placeId": "ex_ramah",
+        "placeLabel": "拉玛",
+        "placeRef": "撒上 8:4",
+        "cast": [
+          "samuel"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 8:4"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 14,
+        "title": "扫罗寻驴遇少女往见先见",
+        "event": "便雅悯人基士丢了驴，打发儿子扫罗带仆人寻找，走过四地未见；到了苏弗地，仆人提议持银子去问城里的先见。",
+        "placeId": "ex_ramah",
+        "placeLabel": "苏弗地神人所住之城",
+        "placeRef": "撒上 9:10",
+        "cast": [
+          "saul",
+          "kish"
+        ],
+        "approx": true,
+        "placeNote": "扫罗从便雅悯地寻驴至苏弗地拉玛城外上坡遇打水女子（撒上 9:3-14），设城外山坡道路台口示意。",
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "撒上 9:3"
+          }
+        ],
+        "stage": {
+          "lat": 31.859,
+          "lon": 35.222,
+          "label": "苏弗地山坡城道",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 15,
+        "to": 27,
+        "title": "撒母耳迎见扫罗并留同席",
+        "event": "神前一日已指示撒母耳，这日撒母耳在城门遇见扫罗，邀他上邱坛同席并留予祭肉腿；次日清晨送到城角将神的话传给他。",
+        "placeId": "ex_ramah",
+        "placeLabel": "拉玛邱坛与城中",
+        "placeRef": "撒上 9:18",
+        "cast": [
+          "samuel",
+          "saul"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "撒上 9:18"
+          },
+          {
+            "kind": "men",
+            "ref": "撒上 9:22"
+          },
+          {
+            "kind": "house",
+            "ref": "撒上 9:25"
+          }
+        ],
+        "stage": {
+          "lat": 31.855,
+          "lon": 35.234,
+          "label": "拉玛邱坛与城角",
+          "clearKm": 4
+        },
+        "placeNote": "经文记撒母耳与扫罗上邱坛献祭设席，次日清晨下到城角（撒上 9:19-27），取拉玛高地作邱坛台口示意。"
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "撒母耳膏扫罗并预言三兆头",
+        "event": "撒母耳拿瓶膏油倒在扫罗头上与他亲嘴，膏他作君王，并预言路上必遇三样兆头，嘱他先下吉甲等候七日。",
+        "placeId": "ex_ramah",
+        "placeLabel": "城角",
+        "placeRef": "撒上 10:1",
+        "cast": [
+          "samuel",
+          "saul"
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.85,
+          "lon": 35.229,
+          "label": "拉玛城角",
+          "clearKm": 4
+        },
+        "placeNote": "经文记二人下到城角，撒母耳倒膏油在扫罗头上（撒上 9:27-10:1），取拉玛南侧城外坡道台口示意。"
+      },
+      {
+        "from": 9,
+        "to": 16,
+        "title": "三兆头应验扫罗在先知中受感",
+        "event": "扫罗离别撒母耳后神赐他新心，一路所遇兆头尽应验；到了神的山遇见一班先知，神的灵感动他一同受感说话，国事却未告叔叔。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "神的山",
+        "placeRef": "撒上 10:10",
+        "cast": [
+          "saul"
+        ],
+        "approx": true,
+        "placeNote": "经文记扫罗到神的山遇见从邱坛下来的先知（撒上 10:5, 10），以基比亚旁高坡作露天台口示意。",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 10:10"
+          }
+        ],
+        "stage": {
+          "lat": 31.827,
+          "lon": 35.236,
+          "label": "神的山邱坛",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 17,
+        "to": 27,
+        "title": "米斯巴掣签立扫罗为王",
+        "event": "撒母耳招聚百姓到米斯巴，按支派宗族掣签掣出藏在器具中的扫罗；众民欢呼愿王万岁，撒母耳将国法记在书上后各自回家。",
+        "placeId": "ex_mizpah",
+        "placeLabel": "米斯巴",
+        "placeRef": "撒上 10:17",
+        "cast": [
+          "samuel",
+          "saul"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 10:24"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "扫罗吹角招聚解基列雅比之围",
+        "event": "亚扪王拿辖围攻基列雅比欲剜众人右眼；使者报信到基比亚，扫罗将一对牛切块传遍全境，在比色招聚三十三万人破晓解围。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "基比亚与基列雅比",
+        "placeRef": "撒上 11:4",
+        "cast": [
+          "saul",
+          "nahash"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "count": 2,
+            "ref": "撒上 11:5"
+          },
+          {
+            "kind": "men",
+            "ref": "撒上 11:8"
+          }
+        ],
+        "approx": true,
+        "placeNote": "亚扪王拿辖围攻基列雅比，使者到基比亚报信，扫罗在比色点兵破晓解围（撒上 11:1-11）。"
+      },
+      {
+        "from": 12,
+        "to": 15,
+        "title": "吉甲重申国权立扫罗为王",
+        "event": "扫罗免杀曾藐视他的人；撒母耳领众百姓往吉甲去，在耶和华面前立扫罗为王，献平安祭，众人大欢喜。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "吉甲",
+        "placeRef": "撒上 11:15",
+        "cast": [
+          "samuel",
+          "saul"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 11:15"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        },
+        "placeNote": "经文记众人到吉甲在耶和华面前立扫罗为王（撒上 11:14-15），地标取同时代最近的基比亚，台口取耶利哥东边吉甲营地示意。"
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "撒母耳在吉甲临别自证清白",
+        "event": "年老发白的撒母耳请众民在神与受膏者前见证他从未贪贿欺压，并追述出埃及与士师时代拯救之史，劝君民顺从耶和华。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "吉甲",
+        "placeRef": "撒上 12:1",
+        "cast": [
+          "samuel",
+          "saul"
+        ],
+        "approx": true,
+        "quiet": true,
+        "placeNote": "撒母耳在吉甲当众自证清白并警戒百姓（撒上 12:1-25），地标取同时代最近的基比亚，台口取耶利哥东边吉甲营地示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 16,
+        "to": 25,
+        "title": "求告打雷降雨警戒百姓",
+        "event": "正值割麦时节，撒母耳求告神打雷降雨，众民惧怕认罪；撒母耳安慰他们不可偏离神，断不停止为他们祷告并以正道指教。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "吉甲",
+        "placeRef": "撒上 12:18",
+        "cast": [
+          "samuel"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 12:19"
+          }
+        ],
+        "placeNote": "撒母耳在吉甲当众自证清白并警戒百姓（撒上 12:1-25），地标取同时代最近的基比亚，台口取耶利哥东边吉甲营地示意。",
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        }
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "约拿单攻迦巴非利士军压境",
+        "event": "扫罗作王二年拣选三千人，约拿单攻击迦巴非利士防营；非利士人率三万辆战车、六千马兵安营密抹，百姓惊惶躲藏，扫罗仍在吉甲。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "基比亚与吉甲",
+        "placeRef": "撒上 13:4",
+        "cast": [
+          "saul",
+          "jonathan"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 13:5"
+          },
+          {
+            "kind": "shofar",
+            "ref": "撒上 13:3"
+          },
+          {
+            "kind": "fortress",
+            "ref": "撒上 13:3"
+          },
+          {
+            "kind": "horse",
+            "ref": "撒上 13:5"
+          },
+          {
+            "kind": "cave",
+            "ref": "撒上 13:6"
+          },
+          {
+            "kind": "pit",
+            "ref": "撒上 13:6"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        },
+        "placeNote": "扫罗聚众于吉甲，在吉甲等候七日并献祭受责（撒上 13:4-15），地标取同时代最近的基比亚，台口取耶利哥东边吉甲营地示意。"
+      },
+      {
+        "from": 8,
+        "to": 15,
+        "title": "扫罗在吉甲越分献祭受责",
+        "event": "扫罗在吉甲等七日未见撒母耳、百姓散去，便勉强献燔祭；撒母耳随即来到责他未守命令，宣告王位必不长久，随后上基比亚。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "吉甲",
+        "placeRef": "撒上 13:8",
+        "cast": [
+          "saul",
+          "samuel"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "count": 1,
+            "ref": "撒上 13:9"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        },
+        "placeNote": "扫罗聚众于吉甲，在吉甲等候七日并献祭受责（撒上 13:4-15），地标取同时代最近的基比亚，台口取耶利哥东边吉甲营地示意。"
+      },
+      {
+        "from": 16,
+        "to": 23,
+        "title": "以色列无铁匠与密抹对峙",
+        "event": "扫罗和约拿单带约六百人驻便雅悯的迦巴；非利士人分三队掠夺，当时以色列全地无铁匠，惟独扫罗与约拿单有刀有枪。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "便雅悯的迦巴",
+        "placeRef": "撒上 13:16",
+        "cast": [
+          "saul",
+          "jonathan"
+        ],
+        "approx": true,
+        "placeNote": "扫罗与约拿单驻便雅悯的迦巴，非利士防兵驻密抹隘口（撒上 13:16, 23），设露天险隘台口示意。",
+        "stage": {
+          "lat": 31.864,
+          "lon": 35.272,
+          "label": "迦巴与密抹隘口",
+          "clearKm": 4
+        }
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "约拿单携少年人攀岩破防营",
+        "event": "扫罗坐在基比亚尽边石榴树下时，约拿单与拿兵器的少年人攀过隘口两峰，凭耶和华的征兆杀倒二十个非利士防兵，使敌营震动。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "迦巴与密抹隘口",
+        "placeRef": "撒上 14:4",
+        "cast": [
+          "jonathan",
+          "saul"
+        ],
+        "approx": true,
+        "placeNote": "约拿单与拿兵器的少年攀过播薛与西尼两峰之间隘口突袭非利士防营（撒上 14:4-15），设密抹险隘台口示意。",
+        "scene": [
+          {
+            "kind": "fortress",
+            "ref": "撒上 14:1"
+          },
+          {
+            "kind": "pomegranate",
+            "ref": "撒上 14:2"
+          },
+          {
+            "kind": "cave",
+            "ref": "撒上 14:11"
+          }
+        ],
+        "stage": {
+          "lat": 31.868,
+          "lon": 35.274,
+          "label": "密抹险隘",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 16,
+        "to": 23,
+        "title": "非利士营大乱以色列人追杀",
+        "event": "基比亚守望兵见敌军溃散，扫罗率众赶赴战场见敌军自相击杀，先前逃躲或从敌营转回的希伯来人一齐追杀直到伯亚文。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "基比亚至伯亚文",
+        "placeRef": "撒上 14:16",
+        "cast": [
+          "saul",
+          "jonathan"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 14:20"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "撒上 14:18"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.86,
+          "lon": 35.255,
+          "label": "密抹至伯亚文战地",
+          "clearKm": 4
+        },
+        "placeNote": "非利士营大乱溃散，扫罗率众赶赴战场追杀直到伯亚文（撒上 14:16-23），设山谷追击战地台口示意。"
+      },
+      {
+        "from": 24,
+        "to": 35,
+        "title": "严誓累军与扫罗初次筑坛",
+        "event": "扫罗严誓晚前不可进食致百姓困惫，不知情的约拿单在树林以杖蘸蜜尝之；晚间百姓急宰牛羊吃带血肉，扫罗滚大石并在那里初次筑坛。",
+        "placeId": null,
+        "placeLabel": "树林至亚雅仑",
+        "placeRef": "撒上 14:31",
+        "placeNote": "战线从密抹延至树林与亚雅仑谷，扫罗在此滚大石初次筑坛（撒上 14:25-35），设露天河谷台口示意。",
+        "cast": [
+          "saul",
+          "jonathan"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "撒上 14:25"
+          },
+          {
+            "kind": "cattle",
+            "ref": "撒上 14:32"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒上 14:32"
+          },
+          {
+            "kind": "altar",
+            "ref": "撒上 14:35"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.852,
+          "lon": 35.12,
+          "label": "树林与亚雅仑谷",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 36,
+        "to": 46,
+        "title": "掣签查出约拿单百姓救之",
+        "event": "扫罗欲夜追敌军却未获神回应，便掣签查罪，掣出约拿单蘸蜜之事；扫罗执意处死，百姓起誓拦阻救出约拿单。",
+        "placeId": null,
+        "placeLabel": "以色列营地",
+        "placeRef": "撒上 14:40",
+        "placeNote": "紧接追击后夜晚停营掣签之处（撒上 14:36-46），设露天营地台口示意。",
+        "cast": [
+          "saul",
+          "jonathan"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 14:45"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.845,
+          "lon": 35.14,
+          "label": "以色列夜营",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 47,
+        "to": 52,
+        "title": "扫罗执掌国权与家室将领",
+        "event": "记扫罗执掌国权攻击四围列敌，以及其儿女、妻亚希暖与元帅押尼珥，并常招募勇士跟随。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "以色列境内",
+        "placeRef": "撒上 14:47",
+        "cast": [
+          "saul",
+          "jonathan",
+          "abner"
+        ],
+        "approx": true,
+        "quiet": true,
+        "placeNote": "记扫罗执掌国权与家室将领总览（撒上 14:47-52），以基比亚一带作承接示意。"
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "击打亚玛力却怜惜亚甲与牛羊",
+        "event": "撒母耳奉命吩咐扫罗灭尽亚玛力人一切所有；扫罗在提拉因点兵二十一万击破敌军，却生擒亚甲王并爱惜上好牛羊未灭。",
+        "placeId": null,
+        "placeLabel": "提拉因至亚玛力京城",
+        "placeRef": "撒上 15:4",
+        "placeNote": "经文记扫罗在提拉因点兵，攻打亚玛力京城并击打至哈腓拉与书珥（撒上 15:4-9），取南地旷野战地作露天台口示意。",
+        "cast": [
+          "samuel",
+          "saul",
+          "agag"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 15:4"
+          },
+          {
+            "kind": "cattle",
+            "ref": "撒上 15:9"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒上 15:9"
+          },
+          {
+            "kind": "lamb",
+            "ref": "撒上 15:9"
+          },
+          {
+            "kind": "city",
+            "ref": "撒上 15:5"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 30.88,
+          "lon": 34.48,
+          "label": "亚玛力战地",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 10,
+        "to": 33,
+        "title": "吉甲斥责扫罗听命胜于献祭",
+        "event": "撒母耳终夜哀求后到吉甲责问牛羊叫声，宣告听命胜于献祭，神已厌弃扫罗作王；扫罗扯断撒母耳衣襟求陪敬拜，撒母耳在吉甲杀死亚甲。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "吉甲",
+        "placeRef": "撒上 15:12",
+        "cast": [
+          "samuel",
+          "saul",
+          "agag"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "撒上 15:14"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒上 15:14"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.87,
+          "lon": 35.51,
+          "label": "吉甲营地",
+          "clearKm": 4
+        },
+        "placeNote": "撒母耳在吉甲斥责扫罗并杀死亚甲（撒上 15:12-33），地标取同时代最近的基比亚，台口取耶利哥东边吉甲营地示意。"
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "title": "撒母耳回拉玛与扫罗分离",
+        "event": "撒母耳回拉玛，扫罗上基比亚；撒母耳直到死日再没有见扫罗，却为他悲伤。",
+        "placeId": "ex_ramah",
+        "placeLabel": "拉玛与基比亚",
+        "placeRef": "撒上 15:34",
+        "cast": [
+          "samuel",
+          "saul"
+        ]
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "撒母耳往伯利恒膏大卫",
+        "event": "撒母耳带牛犊到伯利恒请耶西众子自洁赴席，神不选貌美的以利押等七子，乃召正在放羊的小儿子大卫，撒母耳在诸兄中膏他。",
+        "placeId": "ke_tekoa",
+        "placeLabel": "伯利恒",
+        "placeRef": "撒上 16:4",
+        "cast": [
+          "samuel",
+          "jesse",
+          "eliab",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "count": 1,
+            "ref": "撒上 16:2"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒上 16:11"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.704,
+          "lon": 35.206,
+          "label": "伯利恒",
+          "clearKm": 4
+        },
+        "placeNote": "经文记撒母耳到伯利恒请耶西父子吃祭肉并膏大卫（撒上 16:4-13），地标取同时代最近的提哥亚，台口取伯利恒城外干地示意。"
+      },
+      {
+        "from": 14,
+        "to": 23,
+        "title": "大卫奉召在扫罗前弹琴驱魔",
+        "event": "神的灵离开扫罗，有恶魔扰乱他；大卫受荐带饼酒山羊羔侍立扫罗前作拿兵器的人，每当恶魔临到就弹琴使扫罗舒畅爽快。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "扫罗王宫",
+        "placeRef": "撒上 16:21",
+        "cast": [
+          "saul",
+          "david"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "撒上 16:20"
+          },
+          {
+            "kind": "goat",
+            "count": 1,
+            "ref": "撒上 16:20"
+          }
+        ],
+        "placeNote": "扫罗在基比亚王宫召大卫弹琴驱魔（撒上 16:14-23）。"
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "以拉谷对峙与歌利亚骂阵",
+        "event": "非利士人安营以弗大悯，以色列人安营以拉谷；迦特巨人歌利亚身披重铠出阵讨战，令扫罗和众军极其害怕。",
+        "placeId": "ke_adullam",
+        "placeLabel": "以拉谷",
+        "placeRef": "撒上 17:2",
+        "placeNote": "经文记两军对峙于梭哥与亚西加中间的以拉谷（撒上 17:1-2），地标挂就近犹大低地亚杜兰，台口取以拉谷实地示意。",
+        "cast": [
+          "saul",
+          "goliath"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 17:2"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.689,
+          "lon": 34.953,
+          "label": "以拉谷",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 12,
+        "to": 30,
+        "title": "大卫受父差遣送粮到军营",
+        "event": "大卫奉父耶西命带穗子、饼和奶饼到以拉谷慰问出征三兄；他听见歌利亚骂阵义愤询问赏格，虽遭长兄以利押责备仍转问别人。",
+        "placeId": "ke_adullam",
+        "placeLabel": "以拉谷战场",
+        "placeRef": "撒上 17:19",
+        "placeNote": "经文记两军对峙于梭哥与亚西加中间的以拉谷（撒上 17:1-2），地标挂就近犹大低地亚杜兰，台口取以拉谷实地示意。",
+        "cast": [
+          "jesse",
+          "david",
+          "eliab",
+          "goliath"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 17:21"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.689,
+          "lon": 34.953,
+          "label": "以拉谷",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 31,
+        "to": 40,
+        "title": "大卫辞去铠甲拣石迎战",
+        "event": "大卫在扫罗前述说牧羊时借神打死狮熊，穿扫罗战衣铠甲因未穿惯而脱下，遂手拿杖在溪中挑五块光滑石子、握机弦出战。",
+        "placeId": "ke_adullam",
+        "placeLabel": "以拉谷",
+        "placeRef": "撒上 17:31",
+        "placeNote": "经文记两军对峙于梭哥与亚西加中间的以拉谷（撒上 17:1-2），地标挂就近犹大低地亚杜兰，台口取以拉谷实地示意。",
+        "cast": [
+          "saul",
+          "david"
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.689,
+          "lon": 34.953,
+          "label": "以拉谷",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 41,
+        "to": 58,
+        "title": "机弦甩石击杀歌利亚追败敌军",
+        "event": "大卫奉万军之耶和华的名迎战，用机弦甩石打中歌利亚额头，拔他的刀割其首级；以军追敌至迦特和以革伦，大卫提首级见扫罗。",
+        "placeId": "ke_adullam",
+        "placeLabel": "以拉谷与追击路",
+        "placeRef": "撒上 17:52",
+        "placeNote": "经文记两军对峙于梭哥与亚西加中间的以拉谷（撒上 17:1-2），地标挂就近犹大低地亚杜兰，台口取以拉谷实地示意。",
+        "cast": [
+          "david",
+          "goliath",
+          "saul",
+          "abner"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 17:52"
+          },
+          {
+            "kind": "tent",
+            "ref": "撒上 17:54"
+          },
+          {
+            "kind": "gate",
+            "ref": "撒上 17:52"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.689,
+          "lon": 34.953,
+          "label": "以拉谷",
+          "clearKm": 4
+        }
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "约拿单与大卫结盟扫罗起妒",
+        "event": "约拿单与大卫深相契合，脱下外袍战衣刀弓相赠结盟；众人凯旋时妇女歌唱「扫罗杀死千千，大卫杀死万万」，扫罗从此怒视大卫。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "扫罗处",
+        "placeRef": "撒上 18:2",
+        "cast": [
+          "david",
+          "jonathan",
+          "saul"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 18:6"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 16,
+        "title": "扫罗抡枪刺大卫并外派领兵",
+        "event": "恶魔降临扫罗，他两次抡枪欲将弹琴的大卫钉在墙上，大卫躲避；扫罗惧怕大卫，遂立他为千夫长领兵出入。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "扫罗家中",
+        "placeRef": "撒上 18:10",
+        "cast": [
+          "saul",
+          "david"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒上 18:10"
+          }
+        ]
+      },
+      {
+        "from": 17,
+        "to": 30,
+        "title": "大卫交二百阳皮娶米甲",
+        "event": "扫罗先悔婚长女米拉，后闻次女米甲爱大卫，遂以一百非利士人阳皮为聘欲借敌害他；大卫却杀二百人交足数娶得米甲。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "扫罗王宫",
+        "placeRef": "撒上 18:27",
+        "cast": [
+          "saul",
+          "david",
+          "michal"
+        ],
+        "approx": true
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 7,
+        "title": "约拿单进言劝止扫罗杀大卫",
+        "event": "扫罗明言要杀大卫，约拿单先嘱大卫藏身田野，再向父进言述说大卫功劳；扫罗起誓不杀，大卫仍侍立面前。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "基比亚田野与王宫",
+        "placeRef": "撒上 19:3",
+        "cast": [
+          "saul",
+          "jonathan",
+          "david"
+        ],
+        "approx": true
+      },
+      {
+        "from": 8,
+        "to": 17,
+        "title": "米甲缒大卫出窗躲避追杀",
+        "event": "大卫再胜非利士后，扫罗又抡枪刺之入墙；夜里王兵围屋，米甲从窗户缒下大卫，并用神像与羊毛枕头盖被瞒过使者。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "大卫房屋",
+        "placeRef": "撒上 19:11",
+        "cast": [
+          "saul",
+          "david",
+          "michal"
+        ],
+        "approx": true,
+        "scene": [
+          {
+            "kind": "house",
+            "ref": "撒上 19:11"
+          },
+          {
+            "kind": "goat",
+            "ref": "撒上 19:13"
+          }
+        ]
+      },
+      {
+        "from": 18,
+        "to": 24,
+        "title": "大卫逃往拉玛拿约扫罗亦受感",
+        "event": "大卫逃到拉玛与撒母耳同住拿约；扫罗三次派人捉拿皆受感说话，最后亲自经西沽大井到拿约，也脱衣受感一昼一夜。",
+        "placeId": "ex_ramah",
+        "placeLabel": "拉玛的拿约",
+        "placeRef": "撒上 19:18",
+        "cast": [
+          "david",
+          "samuel",
+          "saul"
+        ],
+        "scene": [
+          {
+            "kind": "well",
+            "ref": "撒上 19:22"
+          },
+          {
+            "kind": "men",
+            "ref": "撒上 19:20"
+          }
+        ]
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 23,
+        "title": "约拿单与大卫在田野立约",
+        "event": "大卫逃回向约拿单诉危，二人往田野约定初一借席试探王意、并以三日后射箭为暗号，在神前立约彼此恩待后裔。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "基比亚附近田野",
+        "placeRef": "撒上 20:11",
+        "cast": [
+          "david",
+          "jonathan"
+        ],
+        "approx": true
+      },
+      {
+        "from": 24,
+        "to": 34,
+        "title": "初二席上扫罗向约拿单抡枪",
+        "event": "初二王席见大卫位仍空设，约拿单照计称其回伯利恒献祭；扫罗暴怒辱骂约拿单并抡枪要刺他，约拿单气愤离席。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "扫罗王宫",
+        "placeRef": "撒上 20:25",
+        "cast": [
+          "saul",
+          "jonathan",
+          "abner"
+        ],
+        "approx": true
+      },
+      {
+        "from": 35,
+        "to": 42,
+        "title": "射箭为号与约拿单含泪道别",
+        "event": "次日早晨约拿单带童子出到田野，将箭射在童子前头并支走童子；大卫从磐石南边出来拜三拜，二人相抱恸哭作别。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "田野以色磐石旁",
+        "placeRef": "撒上 20:35",
+        "cast": [
+          "jonathan",
+          "david"
+        ],
+        "approx": true
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "大卫逃至挪伯取陈设饼与巨刀",
+        "event": "大卫独至挪伯见祭司亚希米勒，托言奉王密差，求得陈设饼和曾杀歌利亚的刀；扫罗的以东籍司牧长多益在场看见。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "挪伯",
+        "placeRef": "撒上 21:1",
+        "cast": [
+          "david",
+          "ahimelech",
+          "doeg"
+        ],
+        "scene": [
+          {
+            "kind": "showbread",
+            "count": 1,
+            "ref": "撒上 21:6"
+          }
+        ]
+      },
+      {
+        "from": 10,
+        "to": 15,
+        "title": "大卫逃至迦特在亚吉前装疯",
+        "event": "大卫逃到迦特王亚吉处被臣仆认出，惧怕之下在城门门扇上胡写乱画、使唾沫流在胡子上假装疯癫，得以脱身。",
+        "placeId": "ke_gath",
+        "placeLabel": "迦特",
+        "placeRef": "撒上 21:10",
+        "cast": [
+          "david",
+          "achish"
+        ],
+        "scene": [
+          {
+            "kind": "gate",
+            "ref": "撒上 21:13"
+          }
+        ]
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 5,
+        "title": "大卫避难亚杜兰洞并托亲摩押",
+        "event": "大卫逃到亚杜兰洞，父兄与受窘迫欠债的约四百人来聚集；大卫先将父母托付摩押王，后听先知迦得劝进犹大哈列树林。",
+        "placeId": "ke_adullam",
+        "placeLabel": "亚杜兰洞",
+        "placeRef": "撒上 22:1",
+        "cast": [
+          "david",
+          "gad"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 22:2"
+          },
+          {
+            "kind": "cave",
+            "count": 1,
+            "ref": "撒上 22:1"
+          },
+          {
+            "kind": "fortress",
+            "count": 1,
+            "ref": "撒上 22:4"
+          },
+          {
+            "kind": "tree",
+            "ref": "撒上 22:5"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记大卫逃到亚杜兰洞（撒上 22:1），取亚杜兰山丘岩洞一带作露天台口。",
+        "stage": {
+          "lat": 31.648,
+          "lon": 34.999,
+          "label": "亚杜兰洞山地",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 6,
+        "to": 19,
+        "title": "扫罗怒杀挪伯祭司八十五人",
+        "event": "扫罗在基比亚拉玛垂丝柳树下听多益告密，召来亚希米勒质问后命杀之；众臣不肯下手，多益遂杀祭司八十五人并屠挪伯城。",
+        "placeId": "ke_gibeah",
+        "placeLabel": "基比亚的拉玛",
+        "placeRef": "撒上 22:6",
+        "cast": [
+          "saul",
+          "doeg",
+          "ahimelech"
+        ],
+        "scene": [
+          {
+            "kind": "tree",
+            "ref": "撒上 22:6"
+          },
+          {
+            "kind": "men",
+            "ref": "撒上 22:18"
+          },
+          {
+            "kind": "cattle",
+            "ref": "撒上 22:19"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒上 22:19"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "撒上 22:19"
+          }
+        ]
+      },
+      {
+        "from": 20,
+        "to": 23,
+        "title": "亚比亚他独自逃出投奔大卫",
+        "event": "亚希米勒的儿子亚比亚他独自逃到大卫处报知惨案；大卫痛悔因自己连累其父全家，应许他在自己这里必得保全。",
+        "placeId": "ke_adullam",
+        "placeLabel": "大卫所在山地",
+        "placeRef": "撒上 22:20",
+        "cast": [
+          "david",
+          "abiathar"
+        ],
+        "approx": true
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "大卫救基伊拉后率六百人离城",
+        "event": "大卫求问耶和华后击退抢夺基伊拉禾场的非利士人；亚比亚他携以弗得来会，求问得知基伊拉人必交出自己，遂率六百人离城。",
+        "placeId": "sam_keilah",
+        "placeLabel": "基伊拉",
+        "placeRef": "撒上 23:1",
+        "cast": [
+          "david",
+          "abiathar",
+          "saul"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 23:13"
+          },
+          {
+            "kind": "wheat",
+            "ref": "撒上 23:1"
+          }
+        ]
+      },
+      {
+        "from": 14,
+        "to": 18,
+        "title": "约拿单往西弗树林坚固大卫",
+        "event": "大卫住在西弗旷野山地树林，约拿单起身前来探望，使他倚靠神得以坚固，二人在耶和华面前立约后各自返回。",
+        "placeId": "sam_ziph",
+        "placeLabel": "西弗旷野树林",
+        "placeRef": "撒上 23:15",
+        "cast": [
+          "david",
+          "jonathan"
+        ],
+        "scene": [
+          {
+            "kind": "fortress",
+            "count": 1,
+            "ref": "撒上 23:14"
+          },
+          {
+            "kind": "tree",
+            "ref": "撒上 23:15"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记大卫住在西弗旷野山地与树林（撒上 23:14-15），取犹大旷野西缘山坡作示意。",
+        "stage": {
+          "lat": 31.445,
+          "lon": 35.135,
+          "label": "西弗旷野树林",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 19,
+        "to": 29,
+        "title": "玛云旷野险被围后上隐基底",
+        "event": "西弗人向扫罗报信，扫罗在玛云旷野四面围追大卫；忽闻非利士人犯境，扫罗退兵回击，大卫遂上住隐基底山寨。",
+        "placeId": "ke_engedi",
+        "placeLabel": "玛云旷野至隐基底",
+        "placeRef": "撒上 23:29",
+        "cast": [
+          "saul",
+          "david"
+        ],
+        "approx": true,
+        "placeNote": "自玛云旷野脱围后上至隐基底山寨",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 23:26"
+          },
+          {
+            "kind": "fortress",
+            "count": 1,
+            "ref": "撒上 23:19"
+          },
+          {
+            "kind": "tree",
+            "ref": "撒上 23:19"
+          }
+        ],
+        "stage": {
+          "lat": 31.458,
+          "lon": 35.378,
+          "label": "隐基底山寨",
+          "clearKm": 4
+        }
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 15,
+        "title": "隐基底洞中割衣襟不害扫罗",
+        "event": "扫罗率三千精兵寻至隐基底，独自进羊圈洞中大解；藏在深处的大卫拦阻随从加害受膏者，仅悄悄割下他外袍衣襟，出洞呼叫表白清白。",
+        "placeId": "ke_engedi",
+        "placeLabel": "隐基底旷野",
+        "placeRef": "撒上 24:1",
+        "cast": [
+          "saul",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 24:2"
+          },
+          {
+            "kind": "cave",
+            "count": 1,
+            "ref": "撒上 24:3"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒上 24:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记扫罗在隐基底野羊磐石一带寻大卫，入路旁羊圈洞（撒上 24:2-3），取隐基底西侧崖壁干地作示意。",
+        "stage": {
+          "lat": 31.458,
+          "lon": 35.378,
+          "label": "隐基底野羊磐石洞",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 16,
+        "to": 22,
+        "title": "扫罗听声痛哭认大卫公义",
+        "event": "扫罗听出大卫声音就放声大哭，承认大卫以善报恶更公义，请大卫指神起誓日后不剪除他的后裔，随后各自回家上山寨。",
+        "placeId": "ke_engedi",
+        "placeLabel": "隐基底",
+        "placeRef": "撒上 24:16",
+        "cast": [
+          "saul",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "fortress",
+            "count": 1,
+            "ref": "撒上 24:22"
+          }
+        ]
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 13,
+        "title": "撒母耳葬拉玛与拿八辱骂使者",
+        "event": "撒母耳去世葬在拉玛；大卫下到巴兰旷野，差十仆向正在迦密剪羊毛的富户拿八问安求馈，反遭辱骂，遂佩刀带四百人上去报复。",
+        "placeId": "sam_ziph",
+        "placeLabel": "巴兰旷野与迦密",
+        "placeRef": "撒上 25:2",
+        "placeNote": "经文记大卫在巴兰旷野遣使往玛云与犹大迦密（撒上 25:1-2），地标挂紧邻的西弗与玛云旷野，台口取犹大迦密一带示意。",
+        "cast": [
+          "david",
+          "nabal"
+        ],
+        "scene": [
+          {
+            "kind": "sheep",
+            "ref": "撒上 25:2"
+          },
+          {
+            "kind": "men",
+            "ref": "撒上 25:13"
+          },
+          {
+            "kind": "goat",
+            "ref": "撒上 25:2"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.422,
+          "lon": 35.133,
+          "label": "玛云与迦密",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 14,
+        "to": 35,
+        "title": "亚比该携礼迎劝大卫免流血",
+        "event": "拿八之妻亚比该得仆报信，急将饼酒五羊与果饼驮在驴上暗自下山迎接，伏地恳言劝阻大卫亲手报仇；大卫称颂神受礼允平。",
+        "placeId": "sam_ziph",
+        "placeLabel": "迦密山坡",
+        "placeRef": "撒上 25:20",
+        "placeNote": "经文记大卫在巴兰旷野遣使往玛云与犹大迦密（撒上 25:1-2），地标挂紧邻的西弗与玛云旷野，台口取犹大迦密一带示意。",
+        "cast": [
+          "abigail",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "撒上 25:18"
+          },
+          {
+            "kind": "sheep",
+            "count": 5,
+            "ref": "撒上 25:18"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.422,
+          "lon": 35.133,
+          "label": "玛云与迦密",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 36,
+        "to": 44,
+        "title": "拿八受惊身亡大卫娶亚比该",
+        "event": "亚比该待拿八酒醒相告，拿八魂不附体十日后被神击打而死；大卫遂遣使迎娶亚比该，此前又娶亚希暖，扫罗则将米甲另嫁帕提。",
+        "placeId": "sam_ziph",
+        "placeLabel": "迦密",
+        "placeRef": "撒上 25:40",
+        "placeNote": "经文记大卫在巴兰旷野遣使往玛云与犹大迦密（撒上 25:1-2），地标挂紧邻的西弗与玛云旷野，台口取犹大迦密一带示意。",
+        "cast": [
+          "nabal",
+          "abigail",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "donkeys",
+            "ref": "撒上 25:42"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.422,
+          "lon": 35.133,
+          "label": "玛云与迦密",
+          "clearKm": 4
+        }
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 12,
+        "title": "西弗哈基拉山夜取枪与水瓶",
+        "event": "西弗人再告密，扫罗率三千精兵驻哈基拉山；大卫与亚比筛夜入沉睡的辎重营，大卫仍不许杀受膏者，只取走扫罗头旁的枪和水瓶。",
+        "placeId": "sam_ziph",
+        "placeLabel": "西弗旷野哈基拉山",
+        "placeRef": "撒上 26:3",
+        "placeNote": "经文记扫罗驻西弗旷野哈基拉山（撒上 26:1-3），地标挂西弗与玛云旷野，台口取哈基拉山坡示意。",
+        "cast": [
+          "saul",
+          "abner",
+          "david",
+          "abishai"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 26:2"
+          },
+          {
+            "kind": "stone_jar",
+            "count": 1,
+            "ref": "撒上 26:11"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.485,
+          "lon": 35.145,
+          "label": "西弗哈基拉山",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 13,
+        "to": 25,
+        "title": "山顶呼叫扫罗归还王枪",
+        "event": "大卫站到对面山顶呼叫押尼珥未尽护王之责；扫罗听声认错并祝大卫必作大事，大卫让人取回王枪，二人各自起行。",
+        "placeId": "sam_ziph",
+        "placeLabel": "哈基拉山对面山顶",
+        "placeRef": "撒上 26:13",
+        "placeNote": "经文记扫罗驻西弗旷野哈基拉山（撒上 26:1-3），地标挂西弗与玛云旷野，台口取哈基拉山坡示意。",
+        "cast": [
+          "david",
+          "abner",
+          "saul"
+        ],
+        "scene": [
+          {
+            "kind": "stone_jar",
+            "count": 1,
+            "ref": "撒上 26:16"
+          }
+        ],
+        "approx": true,
+        "stage": {
+          "lat": 31.485,
+          "lon": 35.145,
+          "label": "西弗哈基拉山",
+          "clearKm": 4
+        }
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 4,
+        "title": "大卫率六百人投奔迦特王亚吉",
+        "event": "大卫恐终死在扫罗手下，率六百人连同两妻及眷属逃奔迦特王亚吉；扫罗闻讯不再寻索。",
+        "placeId": "ke_gath",
+        "placeLabel": "迦特",
+        "placeRef": "撒上 27:2",
+        "cast": [
+          "david",
+          "achish"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 27:2"
+          }
+        ]
+      },
+      {
+        "from": 5,
+        "to": 12,
+        "title": "获赐洗革拉居一年零四个月",
+        "event": "亚吉将洗革拉赐大卫居住；大卫在非利士住一年零四个月，常侵夺基述、基色、亚玛力之地不留活口，回报亚吉却称攻打犹大南方。",
+        "placeId": "ke_ziklag",
+        "placeLabel": "洗革拉",
+        "placeRef": "撒上 27:6",
+        "cast": [
+          "david",
+          "achish"
+        ],
+        "scene": [
+          {
+            "kind": "cattle",
+            "ref": "撒上 27:9"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒上 27:9"
+          },
+          {
+            "kind": "camels",
+            "ref": "撒上 27:9"
+          },
+          {
+            "kind": "donkeys",
+            "ref": "撒上 27:9"
+          },
+          {
+            "kind": "city",
+            "ref": "撒上 27:5"
+          }
+        ]
+      }
+    ],
+    "28": [
+      {
+        "from": 1,
+        "to": 2,
+        "title": "亚吉命大卫随同出战",
+        "event": "非利士人聚集要攻打以色列，亚吉要大卫与随从同行出战，并立大卫永远作他的护卫长。",
+        "placeId": "ke_gath",
+        "placeLabel": "非利士地",
+        "placeRef": "撒上 28:1",
+        "cast": [
+          "achish",
+          "david"
+        ],
+        "approx": true
+      },
+      {
+        "from": 3,
+        "to": 7,
+        "title": "基利波对峙扫罗夜访隐多珥",
+        "event": "非利士人安营书念，扫罗聚集以色列人安营基利波；扫罗见敌军惊恐发颤，求问耶和华不得回应，便叫臣仆寻找隐多珥交鬼妇人。",
+        "placeId": "ke_gilboa",
+        "placeLabel": "基利波",
+        "placeRef": "撒上 28:4",
+        "cast": [
+          "saul"
+        ]
+      },
+      {
+        "from": 8,
+        "to": 25,
+        "title": "隐多珥妇人招撒母耳预言败亡",
+        "event": "扫罗改装夜访隐多珥妇人招出撒母耳；撒母耳宣告神已夺国权赐大卫，明日扫罗与众子必死；扫罗惊恐扑倒，妇人宰牛犊烤饼劝食。",
+        "placeId": "sam_endor",
+        "placeLabel": "隐多珥",
+        "placeRef": "撒上 28:8",
+        "cast": [
+          "saul",
+          "endor_medium"
+        ],
+        "approx": false,
+        "scene": [
+          {
+            "kind": "cattle",
+            "count": 1,
+            "ref": "撒上 28:24"
+          }
+        ]
+      }
+    ],
+    "29": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "非利士首领疑心辞退大卫回营",
+        "event": "非利士军聚在亚弗，众首领见大卫随亚吉跟在后边便发怒，恐他阵上反戈；亚吉虽信他正直，仍劝他天亮带人回往非利士地。",
+        "placeId": "sam_aphek",
+        "placeLabel": "亚弗",
+        "placeRef": "撒上 29:1",
+        "cast": [
+          "achish",
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 29:2"
+          }
+        ]
+      }
+    ],
+    "30": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "洗革拉被焚大卫求问追敌",
+        "event": "大卫第三日回到洗革拉，见城已烧毁、两妻及众家眷全被亚玛力人掳去，众民痛哭甚至要用石头打他；大卫靠神坚固，借以弗得求问获准追击。",
+        "placeId": "ke_ziklag",
+        "placeLabel": "洗革拉",
+        "placeRef": "撒上 30:1",
+        "cast": [
+          "david",
+          "abiathar"
+        ],
+        "scene": [
+          {
+            "kind": "ruins",
+            "ref": "撒上 30:3"
+          },
+          {
+            "kind": "men",
+            "ref": "撒上 30:4"
+          }
+        ]
+      },
+      {
+        "from": 9,
+        "to": 20,
+        "title": "越比梭溪破亚玛力全数夺回",
+        "event": "六百人至比梭溪留二百疲乏者，大卫率四百人救活被撇的埃及奴仆引路，连战破敌，只四百骑骆驼人逃脱，救回所有眷属并获牛羊。",
+        "placeId": "ke_ziklag",
+        "placeLabel": "比梭溪以南",
+        "placeRef": "撒上 30:9",
+        "cast": [
+          "david"
+        ],
+        "approx": true,
+        "placeNote": "自洗革拉出发过比梭溪追击亚玛力人",
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 30:9"
+          },
+          {
+            "kind": "camels",
+            "count": 4,
+            "ref": "撒上 30:17"
+          },
+          {
+            "kind": "cattle",
+            "ref": "撒上 30:20"
+          },
+          {
+            "kind": "sheep",
+            "ref": "撒上 30:20"
+          }
+        ],
+        "stage": {
+          "lat": 31.345,
+          "lon": 34.62,
+          "label": "比梭溪南旷野",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 21,
+        "to": 31,
+        "title": "定例平分掠物并分赠犹大长老",
+        "event": "大卫归来拒匪类私议，定例上阵的与看守器具的平分掠物；回洗革拉后，将部分掠物分赠希伯仑等犹大各城长老。",
+        "placeId": "ke_ziklag",
+        "placeLabel": "洗革拉",
+        "placeRef": "撒上 30:26",
+        "cast": [
+          "david"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 30:21"
+          }
+        ]
+      }
+    ],
+    "31": [
+      {
+        "from": 1,
+        "to": 10,
+        "title": "基利波山败亡扫罗伏刀自尽",
+        "event": "以色列人在基利波山败逃，约拿单等三子阵亡；扫罗重伤求侍卫刺死遭拒，遂伏刀自尽；次日非利士人割他首级，将尸身钉在伯珊城墙。",
+        "placeId": "ke_gilboa",
+        "placeLabel": "基利波山",
+        "placeRef": "撒上 31:1",
+        "cast": [
+          "saul",
+          "jonathan"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 31:1"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记非利士人与以色列人在基利波山争战（撒上 31:1），取基利波山脊干地作示意。",
+        "stage": {
+          "lat": 32.495,
+          "lon": 35.418,
+          "label": "基利波山战场",
+          "clearKm": 4
+        }
+      },
+      {
+        "from": 11,
+        "to": 13,
+        "title": "基列雅比勇士夜取骸骨安葬",
+        "event": "基列雅比勇士听闻此事，走了一夜从伯珊城墙取下扫罗和他儿子的尸身，送到雅比火化后将骸骨葬在垂丝柳树下，禁食七日。",
+        "placeId": "sam_jabesh",
+        "placeLabel": "伯珊城墙至基列雅比",
+        "placeRef": "撒上 31:12",
+        "placeNote": "基列雅比勇士夜至伯珊取回尸身，安葬于基列雅比垂丝柳树下（撒上 31:11-13）。",
+        "cast": [],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "撒上 31:12"
+          },
+          {
+            "kind": "tree",
+            "ref": "撒上 31:13"
+          }
+        ],
+        "approx": true
+      }
+    ]
+  }
+}

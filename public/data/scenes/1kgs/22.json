@@ -1,0 +1,531 @@
+{
+  "book": "1kgs",
+  "chapter": 22,
+  "status": "reviewed",
+  "description": "亚兰与以色列三年没有争战，犹大王约沙法下去见亚哈，二王在撒玛利亚城门前空场上各穿朝服坐在位上，约四百先知都说可以上去攻取基列的拉末，西底家造铁角预言；约沙法求问耶和华的先知，召来米该雅，他说见以色列众民散在山上如同没有牧人的羊群，被西底家打脸并下在监里。二王上基列的拉末，亚哈改装上阵，有人随便开弓射入甲缝，晚上死在车上，送回撒玛利亚埋葬，有人在池旁洗车，狗来舔血。后记约沙法行正道、他施船只在以旬迦别破坏、与列祖同睡，约兰接位；亚哈谢在撒玛利亚作王事奉巴力。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "撒玛利亚 · 基列的拉末",
+    "ref": "王上 22:10"
+  },
+  "time": {
+    "zh": "日间（亚哈战死约在日落）",
+    "ref": "王上 22:35",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "gate",
+      "asset": "building.gate_city",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.9
+      ],
+      "action": "撒玛利亚城门前的空场",
+      "ref": "王上 22:10",
+      "verses": "1-28",
+      "registered": true
+    },
+    {
+      "id": "ahab_a",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.0
+      ],
+      "action": "问约沙法肯同去攻取基列的拉末么，穿朝服坐在位上",
+      "ref": "王上 22:3",
+      "verses": "1-28",
+      "registered": true,
+      "label": "亚哈"
+    },
+    {
+      "id": "jehoshaphat_a",
+      "asset": "person.jehoshaphat.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.0
+      ],
+      "action": "下去见以色列王，请先求问耶和华，穿朝服坐在位上",
+      "ref": "王上 22:2",
+      "verses": "2-28",
+      "registered": true,
+      "label": "约沙法"
+    },
+    {
+      "id": "throne_a",
+      "asset": "prop.throne_royal",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.7
+      ],
+      "action": "以色列王在城门前空场上所坐的位",
+      "ref": "王上 22:10",
+      "verses": "10-28",
+      "registered": true
+    },
+    {
+      "id": "throne_b",
+      "asset": "prop.throne_royal",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.7
+      ],
+      "action": "犹大王在城门前空场上所坐的位",
+      "ref": "王上 22:10",
+      "verses": "10-28",
+      "registered": true
+    },
+    {
+      "id": "prophets",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.6
+      ],
+      "count": 12,
+      "spread": 0.35,
+      "action": "招聚来、齐声说可以上去的约四百先知（摆列代表）",
+      "ref": "王上 22:6",
+      "verses": "6-28",
+      "registered": true,
+      "label": "众先知"
+    },
+    {
+      "id": "envoy",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.7
+      ],
+      "action": "奉召去叫米该雅、劝他说吉言的太监",
+      "ref": "王上 22:9",
+      "verses": "9-13",
+      "registered": true,
+      "label": "太监"
+    },
+    {
+      "id": "zedekiah",
+      "asset": "person.zedekiah_chenaanah.prophet",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.6
+      ],
+      "action": "造铁角说要抵触亚兰人，又打米该雅的脸",
+      "ref": "王上 22:11",
+      "verses": "11-28",
+      "registered": true,
+      "label": "西底家"
+    },
+    {
+      "id": "micaiah",
+      "asset": "person.micaiah.prophet",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "独传实言的先知，被打脸并下在监里",
+      "ref": "王上 22:13",
+      "verses": "13-28",
+      "registered": true,
+      "label": "米该雅"
+    },
+    {
+      "id": "ahab_b",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "改装上阵，被人随便开弓射入甲缝，晚上死在车上",
+      "ref": "王上 22:30",
+      "verses": "29-36",
+      "registered": true,
+      "label": "亚哈"
+    },
+    {
+      "id": "jehoshaphat_b",
+      "asset": "person.jehoshaphat.king",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.4
+      ],
+      "action": "仍穿王服，被车兵长误认为以色列王而呼喊",
+      "ref": "王上 22:30",
+      "verses": "29-36",
+      "registered": true,
+      "label": "约沙法",
+      "enterFrom": "jehoshaphat_a"
+    },
+    {
+      "id": "aram_captains",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.0,
+        0.5
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "亚兰王所吩咐、只与以色列王争战的车兵长",
+      "ref": "王上 22:31",
+      "verses": "31-33",
+      "registered": true,
+      "label": "车兵长"
+    },
+    {
+      "id": "aram_chariots",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        2.8,
+        -0.5
+      ],
+      "count": 2,
+      "spread": 0.6,
+      "action": "亚兰的战车（摆列代表）",
+      "ref": "王上 22:31",
+      "verses": "31-33",
+      "registered": true
+    },
+    {
+      "id": "archer",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.7
+      ],
+      "action": "随便开弓、射入甲缝的一人",
+      "ref": "王上 22:34",
+      "verses": "34",
+      "registered": true,
+      "label": "弓手"
+    },
+    {
+      "id": "bow",
+      "asset": "prop.bow_arrows",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.8
+      ],
+      "action": "那人开的弓",
+      "ref": "王上 22:34",
+      "verses": "34",
+      "registered": true
+    },
+    {
+      "id": "ahab_chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -0.5
+      ],
+      "action": "亚哈站在其上、血流在车中的车",
+      "ref": "王上 22:34",
+      "verses": "34-36",
+      "registered": true
+    },
+    {
+      "id": "charioteer",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.7
+      ],
+      "action": "被亚哈吩咐转过车来的赶车的",
+      "ref": "王上 22:34",
+      "verses": "34-35",
+      "registered": true,
+      "label": "赶车的"
+    },
+    {
+      "id": "ahab_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        2.0,
+        -0.6
+      ],
+      "action": "亚哈葬在撒玛利亚的坟墓",
+      "ref": "王上 22:37",
+      "verses": "37",
+      "registered": true
+    },
+    {
+      "id": "washed_chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        -0.4
+      ],
+      "action": "洗在撒玛利亚池旁的亚哈的车",
+      "ref": "王上 22:38",
+      "verses": "38",
+      "registered": true
+    },
+    {
+      "id": "dogs",
+      "asset": "fauna.dog",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.4
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "来舔亚哈的血的狗",
+      "ref": "王上 22:38",
+      "verses": "38",
+      "registered": true
+    },
+    {
+      "id": "ahaziah_a",
+      "asset": "person.ahaziah_israel.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.4
+      ],
+      "action": "接续亚哈作以色列王的儿子亚哈谢",
+      "ref": "王上 22:40",
+      "verses": "40",
+      "registered": true,
+      "label": "亚哈谢"
+    },
+    {
+      "id": "jehoshaphat_c",
+      "asset": "person.jehoshaphat.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "在耶路撒冷作王二十五年，行耶和华眼中看为正的事",
+      "ref": "王上 22:41",
+      "verses": "41-47",
+      "registered": true,
+      "label": "约沙法",
+      "enterFrom": "jehoshaphat_b"
+    },
+    {
+      "id": "palace_j",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "约沙法在耶路撒冷作王的宫",
+      "ref": "王上 22:41",
+      "verses": "41-47",
+      "registered": true
+    },
+    {
+      "id": "jehoshaphat_d",
+      "asset": "person.jehoshaphat.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.4
+      ],
+      "action": "制造他施船只要往俄斐去，不肯让亚哈谢的仆人同去",
+      "ref": "王上 22:48",
+      "verses": "48-49",
+      "registered": true,
+      "label": "约沙法"
+    },
+    {
+      "id": "tarshish_ship",
+      "asset": "prop.tarshish_ship",
+      "anchor": "center",
+      "at": [
+        1.4,
+        -0.8
+      ],
+      "action": "约沙法制造、在以旬迦别破坏的他施船只",
+      "ref": "王上 22:48",
+      "verses": "48-49",
+      "registered": true
+    },
+    {
+      "id": "city_of_david",
+      "asset": "building.city_of_david",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "约沙法葬在其中的大卫城",
+      "ref": "王上 22:50",
+      "verses": "50",
+      "registered": true
+    },
+    {
+      "id": "jehoshaphat_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.4
+      ],
+      "action": "约沙法葬在他列祖的坟地",
+      "ref": "王上 22:50",
+      "verses": "50",
+      "registered": true
+    },
+    {
+      "id": "jehoram",
+      "asset": "person.jehoram_judah.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "接续约沙法作犹大王的儿子约兰",
+      "ref": "王上 22:50",
+      "verses": "50",
+      "registered": true,
+      "label": "约兰"
+    },
+    {
+      "id": "samaria_palace",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -1.6
+      ],
+      "action": "亚哈谢在撒玛利亚作王的宫",
+      "ref": "王上 22:51",
+      "verses": "51-53",
+      "registered": true
+    },
+    {
+      "id": "ahaziah_b",
+      "asset": "person.ahaziah_israel.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "在撒玛利亚作以色列王，事奉敬拜巴力",
+      "ref": "王上 22:51",
+      "verses": "51-53",
+      "registered": true,
+      "label": "亚哈谢",
+      "enterFrom": "ahaziah_a"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "撒玛利亚城门前亚哈与约沙法求问众先知",
+      "focus": [
+        "gate",
+        "ahab_a",
+        "jehoshaphat_a",
+        "throne_a",
+        "throne_b",
+        "prophets",
+        "envoy",
+        "zedekiah"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-28",
+      "title": "米该雅直言被下监",
+      "focus": [
+        "gate",
+        "ahab_a",
+        "jehoshaphat_a",
+        "throne_a",
+        "throne_b",
+        "prophets",
+        "envoy",
+        "zedekiah",
+        "micaiah"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "29-36",
+      "title": "基列的拉末亚哈中箭死在车上",
+      "focus": [
+        "ahab_b",
+        "jehoshaphat_b",
+        "aram_captains",
+        "aram_chariots",
+        "archer",
+        "bow",
+        "ahab_chariot",
+        "charioteer"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "37-40",
+      "title": "亚哈葬在撒玛利亚洗车舔血",
+      "focus": [
+        "ahab_tomb",
+        "washed_chariot",
+        "dogs",
+        "ahaziah_a"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "41-47",
+      "title": "约沙法在犹大行正道",
+      "focus": [
+        "jehoshaphat_c",
+        "palace_j"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "48-49",
+      "title": "他施船只在以旬迦别破坏",
+      "focus": [
+        "jehoshaphat_d",
+        "tarshish_ship"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "50-50",
+      "title": "约沙法与列祖同睡约兰接位",
+      "focus": [
+        "city_of_david",
+        "jehoshaphat_tomb",
+        "jehoram"
+      ]
+    },
+    {
+      "id": "s8",
+      "verses": "51-53",
+      "title": "亚哈谢在撒玛利亚作王事奉巴力",
+      "focus": [
+        "samaria_palace",
+        "ahaziah_b"
+      ]
+    }
+  ]
+}

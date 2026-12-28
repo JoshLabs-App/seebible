@@ -1,0 +1,526 @@
+{
+  "book": "1kgs",
+  "chapter": 2,
+  "status": "reviewed",
+  "description": "大卫嘱咐所罗门刚强遵守律法，论到约押、巴西莱的众子与示每，随后逝世，葬在大卫城。亚多尼雅托拔示巴求亚比煞为妻，所罗门以为他是自己送命，差比拿雅杀之；革除亚比亚他，约押逃到帐幕抓住祭坛的角，被比拿雅杀死，比拿雅作元帅、撒督代替亚比亚他；示每受命住耶路撒冷，三年后往迦特寻仆人回来，违誓被杀。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷大卫城与所罗门王宫",
+    "ref": "王上 2:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 2:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "大卫王的宫，大卫在此嘱咐所罗门",
+      "ref": "王上 2:1",
+      "verses": "1-9",
+      "registered": true
+    },
+    {
+      "id": "david",
+      "asset": "person.david.elder",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.1
+      ],
+      "action": "死期临近，嘱咐儿子所罗门",
+      "ref": "王上 2:2",
+      "verses": "1-9",
+      "registered": true,
+      "label": "大卫"
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.youth",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.3
+      ],
+      "action": "受父亲嘱咐的儿子",
+      "ref": "王上 2:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "city_of_david",
+      "asset": "building.city_of_david",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "大卫城，大卫葬在其中",
+      "ref": "王上 2:10",
+      "verses": "10-12",
+      "registered": true
+    },
+    {
+      "id": "david_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        -0.2
+      ],
+      "action": "大卫与列祖同睡所葬之处",
+      "ref": "王上 2:10",
+      "verses": "10-12",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "坐父亲大卫的位，国甚坚固",
+      "ref": "王上 2:12",
+      "verses": "11-12",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "palace_b",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门的宫，王母来见",
+      "ref": "王上 2:19",
+      "verses": "13-25",
+      "registered": true
+    },
+    {
+      "id": "throne",
+      "asset": "prop.throne_royal",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.3
+      ],
+      "action": "王坐在位上，又为王母设一座位",
+      "ref": "王上 2:19",
+      "verses": "13-25",
+      "registered": true
+    },
+    {
+      "id": "solomon_c",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.2
+      ],
+      "action": "起来迎接王母，坐在位上并起誓治死亚多尼雅",
+      "ref": "王上 2:19",
+      "verses": "13-25",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_b"
+    },
+    {
+      "id": "bathsheba",
+      "asset": "person.bathsheba.young",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.5
+      ],
+      "action": "为亚多尼雅向王提说，坐在王的右边",
+      "ref": "王上 2:13",
+      "verses": "13-21",
+      "registered": true,
+      "label": "拔示巴"
+    },
+    {
+      "id": "adonijah",
+      "asset": "person.adonijah.prime",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.4
+      ],
+      "action": "去见拔示巴求亚比煞为妻，后被治死",
+      "ref": "王上 2:13",
+      "verses": "13-24",
+      "registered": true,
+      "label": "亚多尼雅"
+    },
+    {
+      "id": "benaiah_a",
+      "asset": "person.benaiah.warrior",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.7
+      ],
+      "action": "奉王命杀死亚多尼雅",
+      "ref": "王上 2:25",
+      "verses": "25",
+      "registered": true,
+      "label": "比拿雅"
+    },
+    {
+      "id": "solomon_d",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.2
+      ],
+      "action": "革除亚比亚他不许作耶和华的祭司",
+      "ref": "王上 2:26",
+      "verses": "26-27",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "abiathar",
+      "asset": "person.abiathar.young",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.4
+      ],
+      "action": "被革除、回亚拿突归自己田地的祭司",
+      "ref": "王上 2:26",
+      "verses": "26-27",
+      "registered": true,
+      "label": "亚比他"
+    },
+    {
+      "id": "tent",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -1.4
+      ],
+      "action": "耶和华的帐幕",
+      "ref": "王上 2:28",
+      "verses": "28-35",
+      "registered": true
+    },
+    {
+      "id": "altar",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        0.6,
+        -0.4
+      ],
+      "action": "约押抓住其角的祭坛",
+      "ref": "王上 2:28",
+      "verses": "28-34",
+      "registered": true
+    },
+    {
+      "id": "joab",
+      "asset": "person.joab.commander",
+      "anchor": "center",
+      "at": [
+        0.2,
+        0.1
+      ],
+      "action": "逃到帐幕抓住祭坛的角，说我要死在这里",
+      "ref": "王上 2:28",
+      "verses": "28-34",
+      "registered": true,
+      "label": "约押"
+    },
+    {
+      "id": "benaiah_b",
+      "asset": "person.benaiah.warrior",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.5
+      ],
+      "action": "奉王命到帐幕杀约押，后被立为元帅",
+      "ref": "王上 2:30",
+      "verses": "30-35",
+      "registered": true,
+      "label": "比拿雅",
+      "enterFrom": "benaiah_a"
+    },
+    {
+      "id": "joab_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        2.6,
+        -0.9
+      ],
+      "action": "约押在旷野自己的坟墓",
+      "ref": "王上 2:34",
+      "verses": "34",
+      "registered": true
+    },
+    {
+      "id": "zadok",
+      "asset": "person.zadok.priest",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.4
+      ],
+      "action": "代替亚比亚他的祭司",
+      "ref": "王上 2:35",
+      "verses": "35",
+      "registered": true,
+      "label": "撒督"
+    },
+    {
+      "id": "palace_c",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门召示每所在的宫",
+      "ref": "王上 2:36",
+      "verses": "36-38",
+      "registered": true
+    },
+    {
+      "id": "solomon_e",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "吩咐示每在耶路撒冷建造房屋居住",
+      "ref": "王上 2:36",
+      "verses": "36-38",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "shimei_a",
+      "asset": "person.shimei.benjamin",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.5
+      ],
+      "action": "受命不可出耶路撒冷的便雅悯人",
+      "ref": "王上 2:36",
+      "verses": "36-38",
+      "registered": true,
+      "label": "示每"
+    },
+    {
+      "id": "gath",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "示每仆人逃往的迦特城",
+      "ref": "王上 2:39",
+      "verses": "39-40",
+      "registered": true
+    },
+    {
+      "id": "achish",
+      "asset": "person.achish.king",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.2
+      ],
+      "action": "迦特王玛迦的儿子亚吉",
+      "ref": "王上 2:39",
+      "verses": "39-40",
+      "registered": true,
+      "label": "亚吉"
+    },
+    {
+      "id": "shimei_b",
+      "asset": "person.shimei.benjamin",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "备上驴往迦特找仆人并带回",
+      "ref": "王上 2:40",
+      "verses": "39-40",
+      "registered": true,
+      "label": "示每",
+      "enterFrom": "shimei_a"
+    },
+    {
+      "id": "donkey",
+      "asset": "fauna.donkey",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.7
+      ],
+      "action": "示每备上的驴",
+      "ref": "王上 2:40",
+      "verses": "40",
+      "registered": true
+    },
+    {
+      "id": "palace_d",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门召示每责问的宫",
+      "ref": "王上 2:42",
+      "verses": "41-46",
+      "registered": true
+    },
+    {
+      "id": "solomon_f",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.2
+      ],
+      "action": "召示每责问并吩咐比拿雅杀他",
+      "ref": "王上 2:42",
+      "verses": "41-46",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "shimei_c",
+      "asset": "person.shimei.benjamin",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.5
+      ],
+      "action": "违背所起的誓被杀",
+      "ref": "王上 2:42",
+      "verses": "41-46",
+      "registered": true,
+      "label": "示每"
+    },
+    {
+      "id": "benaiah_c",
+      "asset": "person.benaiah.warrior",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.8
+      ],
+      "action": "奉王命杀死示每",
+      "ref": "王上 2:46",
+      "verses": "46",
+      "registered": true,
+      "label": "比拿雅"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "大卫嘱咐所罗门并逝世",
+      "focus": [
+        "palace",
+        "david",
+        "solomon_a",
+        "city_of_david",
+        "david_tomb",
+        "solomon_b"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-25",
+      "title": "亚多尼雅求亚比煞被杀",
+      "focus": [
+        "palace_b",
+        "throne",
+        "solomon_c",
+        "bathsheba",
+        "adonijah",
+        "benaiah_a"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "26-27",
+      "title": "亚比亚他被革回亚拿突",
+      "focus": [
+        "solomon_d",
+        "abiathar"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "28-35",
+      "title": "约押抓祭坛的角被比拿雅所杀",
+      "focus": [
+        "tent",
+        "altar",
+        "joab",
+        "benaiah_b",
+        "joab_tomb",
+        "zadok"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "36-38",
+      "title": "示每受命住耶路撒冷",
+      "focus": [
+        "palace_c",
+        "solomon_e",
+        "shimei_a"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "39-40",
+      "title": "示每往迦特寻回仆人",
+      "focus": [
+        "gath",
+        "achish",
+        "shimei_b",
+        "donkey"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "41-46",
+      "title": "示每违誓被杀",
+      "focus": [
+        "palace_d",
+        "solomon_f",
+        "shimei_c",
+        "benaiah_c"
+      ]
+    }
+  ]
+}

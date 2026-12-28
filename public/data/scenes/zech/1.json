@@ -1,0 +1,74 @@
+{
+ "book": "zech",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "大利乌王二年八月，神的话临到撒迦利亚，呼召以色列人莫效法列祖，当回头离开恶道恶行转向神，重申众先知所传言语律例已然临到列祖。；十一月二十四日夜间，撒迦利亚见红黄白马在番石榴树间回禀全地平静，神发出安慰话宣告为耶路撒冷火热，必施怜悯重建圣殿、拉准绳兴盛城邑。；撒迦利亚举目见打散犹大、以色列和耶路撒冷的四角，神又指示四个匠人前来威吓列国、打掉举起打散犹大地的角。（夜间异象章，按规则不将异象景物画成实物，保持先知领受默示的安静背景。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 1:1"
+ },
+ "time": {
+  "zh": "大利乌王二年夜间异象",
+  "ref": "亚 1:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 1:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 1:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "大利乌二年八月呼召百姓转向神",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-17",
+   "title": "番石榴树骑马者异象应许建殿",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-21",
+   "title": "四角与四匠人异象",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

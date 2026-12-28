@@ -1,0 +1,116 @@
+{
+ "book": "2chr",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "所罗门说耶和华曾说他必住在幽暗之处，如今建了殿宇作永远的住处；他转脸为以色列会众祝福，述说耶和华向大卫的应许已经成就，约柜已安置在殿中。他站在耶和华的坛前，当着会众跪下，向天举手祈祷：求神信守应许，垂听向此殿祷告的人，在得罪邻舍、败于仇敌、天不下雨、饥荒瘟疫、外邦人祈求、出战得胜、被掳归服等各样情形下听而赦免。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿",
+  "ref": "代下 6:12"
+ },
+ "time": {
+  "zh": "所罗门献殿的祈祷",
+  "ref": "代下 6:12",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -1.3
+   ],
+   "action": "所罗门建造作耶和华居所的殿宇",
+   "ref": "代下 6:2",
+   "verses": "1-42",
+   "registered": true
+  },
+  {
+   "id": "assembly",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    0.6
+   ],
+   "action": "以色列会众都站立，听王祝福并祈祷",
+   "ref": "代下 6:3",
+   "verses": "3-42",
+   "registered": true,
+   "label": "会众"
+  },
+  {
+   "id": "solomon_bless",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.3
+   ],
+   "action": "转脸为以色列会众祝福",
+   "ref": "代下 6:3",
+   "verses": "1-11",
+   "registered": true,
+   "label": "所罗门"
+  },
+  {
+   "id": "altar_court",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.3
+   ],
+   "action": "耶和华的坛，所罗门站在坛前",
+   "ref": "代下 6:12",
+   "verses": "12-42",
+   "registered": true
+  },
+  {
+   "id": "solomon_prayer",
+   "asset": "person.solomon.king",
+   "anchor": "center",
+   "at": [
+    1.0,
+    0.6
+   ],
+   "action": "当着会众跪下，向天举手祈祷",
+   "ref": "代下 6:13",
+   "verses": "12-42",
+   "registered": true,
+   "label": "所罗门",
+   "enterFrom": "solomon_bless"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "所罗门转脸为会众祝福",
+   "focus": [
+    "temple",
+    "assembly",
+    "solomon_bless"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-42",
+   "title": "所罗门在坛前跪下举手祈祷",
+   "focus": [
+    "temple",
+    "assembly",
+    "altar_court",
+    "solomon_prayer"
+   ]
+  }
+ ],
+ "aiReview": {
+  "checkedAgainst": "cuv",
+  "fixes": [
+   "按约 21 样板重写分幕、逐节 verses/ref、人物名牌与走位，对照和合本逐节核对"
+  ]
+ }
+}

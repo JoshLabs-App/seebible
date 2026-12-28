@@ -1,0 +1,62 @@
+{
+  "book": "job",
+  "chapter": 40,
+  "status": "reviewed",
+  "description": "耶和华问强辩者可敢与全能者争论；约伯自认卑贱，用手捂口不再回答。耶和华再次从旋风中回答，问约伯岂可废其公义，并指神所造的河马（比希莫特），力在腰间、摇尾如香柏树、卧于芦苇与溪柳荫下。",
+  "place": {
+    "id": "gen_seir",
+    "zh": "乌斯地",
+    "ref": "伯 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "伯 40:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "job",
+      "asset": "person.job.elder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "掩口不敢再言，聆听耶和华从旋风中发问",
+      "ref": "伯 40:4",
+      "verses": "1-24",
+      "registered": true,
+      "label": "约伯"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-2",
+      "title": "耶和华问强辩者可敢争论",
+      "focus": [
+        "job"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "3-5",
+      "title": "约伯自认卑贱用手捂口不再作声",
+      "focus": [
+        "job"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "6-24",
+      "title": "耶和华论公义并指河马之能",
+      "focus": [
+        "job"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -1,0 +1,392 @@
+{
+ "book": "luke",
+ "chapter": 23,
+ "status": "reviewed",
+ "description": "众人解耶稣到彼拉多面前，彼拉多查无罪而送到正在耶路撒冷的希律那里；希律和兵丁戏弄穿华丽衣服送回；彼拉多三次欲释，终顺众人所求释放巴拉巴、将耶稣交去钉十字架。出城时抓住古利奈人西门背十字架跟随，主劝痛哭的耶路撒冷女子当为自己哭。到了髑髅地与二犯人同钉十架，主求父赦免并应许悔改犯人今日同在乐园；午正遍地黑暗至申初殿幔裂开，主喊将灵魂交父手里气就断了，百夫长归荣耀与神。亚利马太议士约瑟求来身体，用细麻布裹好安放石凿新坟墓，加利利妇女观看后按诫命安息。",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 巡抚府、髑髅地与石凿坟墓",
+  "ref": "路 23:1"
+ },
+ "time": {
+  "zh": "早晨受审至午正黑暗、安息日前",
+  "ref": "路 23:44",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "judgment_seat",
+   "asset": "building.judgment_seat_pilate_hd",
+   "anchor": "left",
+   "at": [
+    -3.6,
+    -1.8
+   ],
+   "action": "彼拉多坐堂审问与定案之处",
+   "ref": "路 23:1",
+   "verses": "1-25",
+   "registered": true
+  },
+  {
+   "id": "jesus_trial",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -3.4,
+    -0.3
+   ],
+   "action": "在彼拉多面前认犹太人的王，被送往希律前一言不答后送回",
+   "ref": "路 23:3",
+   "verses": "1-25",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -2.5,
+      -0.4
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      -3.4,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pilate_trial",
+   "asset": "person.pilate.prime",
+   "anchor": "left",
+   "at": [
+    -4.2,
+    -0.7
+   ],
+   "action": "在巡抚衙门审问耶稣，释放巴拉巴",
+   "ref": "路 23:1",
+   "verses": "1-25",
+   "registered": true,
+   "label": "彼拉多"
+  },
+  {
+   "id": "pilate_burial",
+   "asset": "person.pilate.prime",
+   "anchor": "left",
+   "at": [
+    -4.2,
+    -0.7
+   ],
+   "action": "准许亚利马太人约瑟领耶稣的身体",
+   "ref": "路 23:52",
+   "verses": "50-52",
+   "registered": true,
+   "label": "彼拉多"
+  },
+  {
+   "id": "herod",
+   "asset": "person.herod_antipas.king",
+   "anchor": "left",
+   "at": [
+    -2.1,
+    -1.0
+   ],
+   "action": "正在耶路撒冷，欢喜见耶稣问话，戏弄穿华丽衣服送回彼拉多",
+   "ref": "路 23:8",
+   "verses": "7-12",
+   "registered": true,
+   "label": "希律"
+  },
+  {
+   "id": "barabbas",
+   "asset": "person.barabbas.prime",
+   "anchor": "front-left",
+   "at": [
+    -4.5,
+    0.3
+   ],
+   "action": "因作乱杀人下监，众人求而获彼拉多释放",
+   "ref": "路 23:25",
+   "verses": "18-25",
+   "registered": true,
+   "label": "巴拉巴"
+  },
+  {
+   "id": "priests_trial",
+   "asset": "person.group_sanhedrin_elders",
+   "anchor": "front-left",
+   "at": [
+    -3.5,
+    0.8
+   ],
+   "count": 1,
+   "action": "祭司长、官府和百姓极力告耶稣并喊钉他十字架",
+   "ref": "路 23:10",
+   "verses": "1-23",
+   "registered": true,
+   "label": "祭司众人"
+  },
+  {
+   "id": "soldiers_herod",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "left",
+   "at": [
+    -1.7,
+    -0.2
+   ],
+   "count": 1,
+   "action": "希律的兵丁藐视戏弄耶稣",
+   "ref": "路 23:11",
+   "verses": "11",
+   "registered": true,
+   "label": "希律兵丁"
+  },
+  {
+   "id": "cross",
+   "asset": "building.cross.golgotha",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.5
+   ],
+   "action": "古利奈人西门背出并立于髑髅地的十字架",
+   "ref": "路 23:33",
+   "verses": "26-49",
+   "registered": true
+  },
+  {
+   "id": "temple_veil",
+   "asset": "prop.temple_veil_torn",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -1.9
+   ],
+   "action": "日头变黑时圣殿里从当中裂为两半的幔子",
+   "ref": "路 23:45",
+   "verses": "45-49",
+   "registered": true
+  },
+  {
+   "id": "jesus_cross",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.6
+   ],
+   "action": "往各各他路上劝哀哭女子，钉十架祷求赦免、许诺乐园并交魂气断",
+   "ref": "路 23:33",
+   "verses": "26-49",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_trial"
+  },
+  {
+   "id": "simon_cyrene",
+   "asset": "person.simon_cyrene.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.8,
+    0.0
+   ],
+   "action": "从乡下来被抓住，背着十字架跟随耶稣",
+   "ref": "路 23:26",
+   "verses": "26-31",
+   "registered": true,
+   "label": "西门"
+  },
+  {
+   "id": "criminal_penitent",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -0.6
+   ],
+   "action": "同钉十架认罪责备同伴，求主得国降临记念并蒙应许今日同在乐园",
+   "ref": "路 23:42",
+   "verses": "32-46",
+   "registered": true,
+   "label": "悔改犯人"
+  },
+  {
+   "id": "criminal_mocking",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    1.0,
+    -0.6
+   ],
+   "action": "同钉十架的另一犯人讥诮耶稣",
+   "ref": "路 23:39",
+   "verses": "32-46",
+   "registered": true,
+   "label": "另一犯人"
+  },
+  {
+   "id": "centurion",
+   "asset": "person.centurion_cross.prime",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.2
+   ],
+   "action": "看见所成的事就归荣耀与神，称赞耶稣真是个义人",
+   "ref": "路 23:47",
+   "verses": "36-47",
+   "registered": true,
+   "label": "百夫长"
+  },
+  {
+   "id": "soldiers_cross",
+   "asset": "person.group_roman_soldiers_cohort",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.3
+   ],
+   "count": 1,
+   "action": "钉十架、拈阄分衣并戏弄送醋",
+   "ref": "路 23:34",
+   "verses": "34-47",
+   "registered": true,
+   "label": "兵丁",
+   "enterFrom": "soldiers_herod"
+  },
+  {
+   "id": "spectators",
+   "asset": "person.royal_official.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.2,
+    1.1
+   ],
+   "action": "官府与百姓观看嗤笑，见所成事捶胸回去",
+   "ref": "路 23:27",
+   "verses": "27-48",
+   "registered": true,
+   "label": "官府百姓"
+  },
+  {
+   "id": "women_followers",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.0,
+    1.0
+   ],
+   "action": "号咷痛哭跟随出城，远远看十架又跟至坟墓预备香料香膏",
+   "ref": "路 23:49",
+   "verses": "27-56",
+   "registered": true,
+   "label": "妇女们",
+   "walk": [
+    {
+     "from": 55,
+     "at": [
+      3.0,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "right",
+   "at": [
+    3.8,
+    -1.5
+   ],
+   "action": "石头凿成从未葬过人的坟墓",
+   "ref": "路 23:53",
+   "verses": "50-56",
+   "registered": true
+  },
+  {
+   "id": "linen",
+   "asset": "prop.linen_wrapping",
+   "anchor": "right",
+   "at": [
+    3.8,
+    -0.3
+   ],
+   "action": "亚利马太人约瑟裹耶稣身体的细麻布",
+   "ref": "路 23:53",
+   "verses": "53-56",
+   "registered": true
+  },
+  {
+   "id": "joseph_arimathea",
+   "asset": "person.joseph_arimathea.mid",
+   "anchor": "right",
+   "at": [
+    3.0,
+    0.2
+   ],
+   "action": "向彼拉多求耶稣身体，用细麻布裹好安放石凿坟墓",
+   "ref": "路 23:50",
+   "verses": "50-56",
+   "registered": true,
+   "label": "约瑟"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-25",
+   "title": "彼拉多与希律前受审定案",
+   "focus": [
+    "judgment_seat",
+    "jesus_trial",
+    "pilate_trial",
+    "herod",
+    "barabbas",
+    "priests_trial",
+    "soldiers_herod"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "26-31",
+   "title": "古利奈西门背十架出城",
+   "focus": [
+    "cross",
+    "jesus_cross",
+    "simon_cyrene",
+    "women_followers"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "32-49",
+   "title": "髑髅地钉十架与气断幔裂",
+   "focus": [
+    "cross",
+    "temple_veil",
+    "jesus_cross",
+    "criminal_penitent",
+    "criminal_mocking",
+    "soldiers_cross",
+    "centurion",
+    "spectators",
+    "women_followers"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "50-56",
+   "title": "亚利马太约瑟安葬石凿墓",
+   "focus": [
+    "tomb",
+    "linen",
+    "joseph_arimathea",
+    "pilate_burial",
+    "women_followers"
+   ]
+  }
+ ]
+}

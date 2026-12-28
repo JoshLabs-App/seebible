@@ -1,0 +1,23 @@
+{
+  "cityId": "jerusalem",
+  "decisionRef": "D-360",
+  "reviewDate": "2026-12-08",
+  "reviewerRole": "耶路撒冷历史考古独立盲审官（物理隔离只读子代理 + D-360 联合校验）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话",
+  "verdict": "PASS",
+  "bundleSha256": "d33701c77a6f6a5256bbf256210f2ace2d8cbc5c6b79a38afb9e54aa78d0d1ac",
+  "perFileSha256": {
+    "src/data/archaeology/jerusalem.dossier.json": "181a3cd8865cc41aa0ec5cdbc4d7524d46babf1e85ecec9f09fdc7ac4bda8e0f",
+    "public/models/solomon-temple.glb": "c822b4a621bc1cdc102e7103f1d2c3354a826aa4f6321fb45d70a5947243d9cd",
+    "public/models/solomon-bronze-altar.glb": "5a3c7694536f3f6546f9fefb5bf9c5f01e368da294a3ebd6c617ff91942071e0",
+    "public/models/zerubbabel-temple.glb": "7e0e3200b661e48af540b7ea2ab4bc60a12d3420872814ed5a8660e55c33308f",
+    "public/models/second-temple-stone-altar.glb": "050878c0ed61d992246ac57dab0babb8389ddd655fe41c6f192b7abee1646521"
+  },
+  "summary": "在 origin/main (realJerusalem 1:1 城邑由 check:real-jlm 守护) 上完成耶路撒冷 S 级定案卡（D-360）、三份冻结史料 SHA-256、四套去重圣殿/祭坛 GLB（第一殿固定 20x20 铜坛、波斯归回所罗巴伯简朴殿、32x32 未动铁器白石坛含南斜坡）与 14 件博物馆展品卡联合锁定验收。（2026-12-12 D-396 增补第 14 件「第二圣殿时期城墙与城门」，出处限于冻结的约瑟夫与经文，哈希已随定案卡重算，增补条目由脚本逐项核对，未另做独立盲审）（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 13 处文字改动，不沿用改动者结论。全部通过，没有改动。详见 docs/museum-wording-D534.md 第三轮）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/jerusalem/ 三份一手与考古基准 SHA-256 100% 匹配",
+    "圣殿与祭坛 GLB 去重 PASS：solomon-temple 剥离重复铜海坛块、禁用扛杠坛、补齐归回殿与白石坛斜坡",
+    "博物馆资料库静态微包 PASS：public/data/packs/archaeology/index.json 与 jerusalem.json 14 张卡片完备",
+    "realJerusalem 1:1 主城兼容 PASS：保留 origin/main 真比例城邑与 check:real-jlm 全部几何时序检查",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 13 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

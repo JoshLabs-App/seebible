@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 29,
+ "status": "reviewed",
+ "description": "耶利米从耶路撒冷托使臣寄信与被掳到巴比伦的众民长老祭司，嘱其盖屋栽园生养为所居城求平安，因七十年满后神必眷顾领回，并严斥巴比伦假先知亚哈、西底家与示玛雅。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷（寄信往巴比伦）",
+  "ref": "耶 29:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 29:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 29:1",
+   "verses": "1-32",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 29:1",
+   "verses": "1-32",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-32",
+   "title": "寄信劝被掳巴比伦之民安居",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

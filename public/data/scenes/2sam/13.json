@@ -1,0 +1,322 @@
+{
+ "book": "2sam",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "耶路撒冷王宫中，暗嫩听从约拿达之计装病，大卫前来探视，暗嫩请他玛来屋里作饼，众人退出后强行欺凌她并将她赶出；他玛撕裂彩衣、灰尘覆头哭喊，胞兄押沙龙默默怀恨。两年后，押沙龙在靠近以法莲的巴力夏琐剪羊毛，宴请王众子，趁暗嫩饮酒畅快命仆人杀之，王的众子各骑骡子逃回城中。大卫闻耗撕衣躺地，约拿达说明唯暗嫩被杀；押沙龙逃往基述外祖达买处住了三年，大卫王切切想念他。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 王宫 · 巴力夏琐",
+  "ref": "撒下 13:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -2
+   ],
+   "action": "耶路撒冷王宫与暗嫩的屋舍",
+   "ref": "撒下 13:7",
+   "verses": "1-39",
+   "registered": true
+  },
+  {
+   "id": "amnon",
+   "asset": "person.amnon.prince",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    -0.5
+   ],
+   "action": "听约拿达计装病卧床，欺凌他玛后赴巴力夏琐筵席遇害",
+   "ref": "撒下 13:4",
+   "verses": "1-29",
+   "registered": true,
+   "label": "暗嫩",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      1.8,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jonadab",
+   "asset": "person.jonadab.cunning",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "向暗嫩献装病之计，后向大卫禀明唯暗嫩一人被杀",
+   "ref": "撒下 13:5",
+   "verses": "3-35",
+   "registered": true,
+   "label": "约拿达",
+   "walk": [
+    {
+     "from": 30,
+     "at": [
+      -0.8,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -0.2,
+    -0.8
+   ],
+   "action": "探视装病的暗嫩，后闻凶信撕衣哀哭并切切想念押沙龙",
+   "ref": "撒下 13:6",
+   "verses": "6-39",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "tamar",
+   "asset": "person.tamar.young",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.3
+   ],
+   "action": "奉命入暗嫩屋作饼，遭欺凌赶出后撕裂彩衣抱头哭喊",
+   "ref": "撒下 13:8",
+   "verses": "1-20",
+   "registered": true,
+   "label": "他玛",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      0.4,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amnon_servant",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    0.8
+   ],
+   "action": "奉暗嫩命将他玛赶出并关门上闩",
+   "ref": "撒下 13:17",
+   "verses": "9-18",
+   "registered": true,
+   "label": "暗嫩仆人"
+  },
+  {
+   "id": "absalom",
+   "asset": "person.absalom.prince",
+   "anchor": "center",
+   "at": [
+    1,
+    0.2
+   ],
+   "action": "收留他玛怀恨在心，二年后在巴力夏琐杀暗嫩并逃往基述",
+   "ref": "撒下 13:20",
+   "verses": "1-38",
+   "registered": true,
+   "label": "押沙龙",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      2.4,
+      -0.7
+     ]
+    },
+    {
+     "from": 34,
+     "at": [
+      3.8,
+      -1.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baal_hazor_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -1.9
+   ],
+   "action": "靠近以法莲的巴力夏琐剪羊毛庄园",
+   "ref": "撒下 13:23",
+   "verses": "23-29",
+   "registered": true
+  },
+  {
+   "id": "shearing_sheep",
+   "asset": "fauna.sheep",
+   "anchor": "center",
+   "count": 6,
+   "at": [
+    3.6,
+    -1.3
+   ],
+   "action": "巴力夏琐被剪羊毛的羊群",
+   "ref": "撒下 13:23",
+   "verses": "23-24",
+   "registered": true
+  },
+  {
+   "id": "banquet_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.1
+   ],
+   "action": "巴力夏琐剪羊毛筵席酒桌",
+   "ref": "撒下 13:28",
+   "verses": "27-29",
+   "registered": true
+  },
+  {
+   "id": "kings_sons",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    1.2,
+    0.7
+   ],
+   "action": "赴押沙龙筵席，事变后各骑骡子逃回耶路撒冷放声大哭",
+   "ref": "撒下 13:29",
+   "verses": "23-36",
+   "registered": true,
+   "label": "王的众子",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      0.2,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "absalom_servants",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    3.1,
+    0.2
+   ],
+   "action": "奉押沙龙吩咐趁暗嫩饮酒畅快时将他杀死",
+   "ref": "撒下 13:28",
+   "verses": "28-29",
+   "registered": true,
+   "label": "押沙龙仆"
+  },
+  {
+   "id": "mules",
+   "asset": "fauna.donkey",
+   "anchor": "center",
+   "count": 4,
+   "at": [
+    1.5,
+    1.4
+   ],
+   "action": "王的众子起行逃跑所骑的骡子",
+   "ref": "撒下 13:29",
+   "verses": "29",
+   "registered": true
+  },
+  {
+   "id": "watchman",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -1.2
+   ],
+   "action": "举目看见王的众子从山坡路上哭着归来",
+   "ref": "撒下 13:34",
+   "verses": "34",
+   "registered": true,
+   "label": "守望少年"
+  },
+  {
+   "id": "royal_servants",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.9
+   ],
+   "action": "撕裂衣服站在大卫旁边一同哭得甚恸",
+   "ref": "撒下 13:31",
+   "verses": "31-36",
+   "registered": true,
+   "label": "王的臣仆"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-22",
+   "title": "暗嫩装病欺凌他玛押沙龙怀恨",
+   "focus": [
+    "palace",
+    "amnon",
+    "jonadab",
+    "david",
+    "tamar",
+    "amnon_servant",
+    "absalom"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "23-29",
+   "title": "巴力夏琐剪羊毛筵上杀暗嫩",
+   "focus": [
+    "baal_hazor_house",
+    "shearing_sheep",
+    "banquet_table",
+    "absalom",
+    "amnon",
+    "kings_sons",
+    "absalom_servants",
+    "mules"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "30-39",
+   "title": "王闻耗哀恸押沙龙逃往基述",
+   "focus": [
+    "palace",
+    "david",
+    "jonadab",
+    "watchman",
+    "kings_sons",
+    "royal_servants",
+    "absalom"
+   ]
+  }
+ ]
+}

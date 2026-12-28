@@ -1,0 +1,288 @@
+{
+ "book": "judg",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "大能勇士耶弗他曾被弟兄赶逐居陀伯，亚扪攻来时基列长老往请他回任元帅，指神起誓并在米斯巴陈明神前。耶弗他遣使反驳亚扪王索地，述说以色列三百年前击败西宏取得亚嫩河至雅博河全地；亚扪王不听。耶弗他许愿得胜后献上首出家门迎接者，连破亚扪二十城归来，不料独生女持鼓跳舞相迎，哀哭两月后照愿而行。",
+ "place": {
+  "id": "ke_mahanaim",
+  "zh": "陀伯 · 基列米斯巴 · 亚扪地",
+  "ref": "士 11:11"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 11:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jephthah_s1",
+   "asset": "person.jephthah.prime",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.1
+   ],
+   "action": "避居陀伯，应基列长老之邀回到米斯巴立为领袖元帅",
+   "ref": "士 11:3",
+   "verses": "1-11",
+   "registered": true,
+   "label": "耶弗他",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -0.4,
+      -0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gilead_elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "基列长老往陀伯请回耶弗他，指耶和华为见证起誓",
+   "ref": "士 11:5",
+   "verses": "5-11",
+   "registered": true,
+   "label": "基列长老"
+  },
+  {
+   "id": "jephthah_s2",
+   "asset": "person.jephthah.prime",
+   "anchor": "center",
+   "at": [
+    -1,
+    -0.1
+   ],
+   "action": "遣使向亚扪王申明三百年来所持亚嫩河至雅博河地界史实",
+   "ref": "士 11:12",
+   "verses": "12-28",
+   "registered": true,
+   "label": "耶弗他",
+   "enterFrom": "jephthah_s1"
+  },
+  {
+   "id": "messengers",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    0.3,
+    0.2
+   ],
+   "action": "往返向亚扪王传递耶弗他话语的使者",
+   "ref": "士 11:12",
+   "verses": "12-28",
+   "registered": true,
+   "label": "使者",
+   "walk": [
+    {
+     "from": 14,
+     "at": [
+      1,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ammon_king",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2,
+    -0.3
+   ],
+   "action": "索讨亚嫩河至雅博河之地，不肯听耶弗他的话",
+   "ref": "士 11:13",
+   "verses": "12-28",
+   "registered": true,
+   "label": "亚扪王"
+  },
+  {
+   "id": "jephthah_war",
+   "asset": "person.jephthah.prime",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0
+   ],
+   "action": "许愿后出征破亚扪二十城，归回米斯巴家门见独生女撕衣",
+   "ref": "士 11:32",
+   "verses": "29-39",
+   "registered": true,
+   "label": "耶弗他",
+   "enterFrom": "jephthah_s2",
+   "walk": [
+    {
+     "from": 32,
+     "at": [
+      1.4,
+      -0.3
+     ]
+    },
+    {
+     "from": 34,
+     "at": [
+      -0.8,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.5
+   ],
+   "action": "随耶弗他经过基列与玛拿西出征杀败亚扪人",
+   "ref": "士 11:32",
+   "verses": "29-33",
+   "registered": true,
+   "label": "基列兵",
+   "walk": [
+    {
+     "from": 32,
+     "at": [
+      1.8,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ammon_army",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -0.3
+   ],
+   "action": "从亚罗珥到米匿被大大杀败并被制伏的亚扪军",
+   "ref": "士 11:32",
+   "verses": "32-33",
+   "registered": true,
+   "label": "亚扪军"
+  },
+  {
+   "id": "ammon_cities",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -1.9
+   ],
+   "count": 4,
+   "action": "攻取的亚扪二十座城（摆列代表）",
+   "ref": "士 11:33",
+   "verses": "33",
+   "registered": true
+  },
+  {
+   "id": "house_mizpah",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    -2,
+    -1.7
+   ],
+   "action": "耶弗他回米斯巴到了自己的家",
+   "ref": "士 11:34",
+   "verses": "34-39",
+   "registered": true
+  },
+  {
+   "id": "daughter",
+   "asset": "person.jephthah_daughter.prime",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.4
+   ],
+   "action": "独生女拿着鼓跳舞出来迎接父亲，在山上哀哭两月后归回",
+   "ref": "士 11:34",
+   "verses": "34-40",
+   "registered": true,
+   "label": "女儿",
+   "walk": [
+    {
+     "from": 34,
+     "at": [
+      -1.3,
+      0.4
+     ]
+    },
+    {
+     "from": 37,
+     "at": [
+      -2.8,
+      -0.4
+     ]
+    },
+    {
+     "from": 39,
+     "at": [
+      -1.4,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "companions",
+   "asset": "person.abram_wife",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    0.2
+   ],
+   "action": "与耶弗他女儿同在山上哀哭的女同伴",
+   "ref": "士 11:37",
+   "verses": "37-40",
+   "registered": true,
+   "label": "女同伴"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "基列长老往陀伯请回耶弗他立帅",
+   "focus": [
+    "jephthah_s1",
+    "gilead_elders"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-28",
+   "title": "耶弗他遣使与亚扪王申明史实",
+   "focus": [
+    "jephthah_s2",
+    "messengers",
+    "ammon_king"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "29-40",
+   "title": "破亚扪二十城与独生女持鼓迎父",
+   "focus": [
+    "jephthah_war",
+    "israel_warriors",
+    "ammon_army",
+    "ammon_cities",
+    "house_mizpah",
+    "daughter",
+    "companions"
+   ]
+  }
+ ]
+}

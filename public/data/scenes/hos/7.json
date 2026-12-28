@@ -1,0 +1,56 @@
+{
+ "book": "hos",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "指斥撒玛利亚内盗外扰、君王首领宴乐埋伏心如火炉；责以法莲如未翻过的饼、如愚蠢鸽子求告埃及投奔亚述，首领必因舌狂傲倒在刀下。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "撒玛利亚",
+  "ref": "何 7:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 7:1",
+   "verses": "1-16",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 7:1",
+   "verses": "1-16",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "斥宫廷奸恶投埃及与亚述",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

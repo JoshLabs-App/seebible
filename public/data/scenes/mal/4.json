@@ -1,0 +1,56 @@
+{
+ "book": "mal",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "玛拉基宣告耶和华大而可畏之日临近，敬畏神名的人必有公义日头出现，吩咐记念摩西的律法，并应许在耶和华大日未到以前必差遣先知以利亚使父亲的心转向儿女。（非叙事终末神谕，安静背景，不画比喻肥犊。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大耶路撒冷",
+  "ref": "玛 4:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "玛 4:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "malachi",
+   "asset": "person.malachi.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知玛拉基宣告耶和华大日与记念摩西律法",
+   "ref": "玛 4:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "玛拉基"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "所当记念的摩西律法书卷",
+   "ref": "玛 4:4",
+   "verses": "4-6",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "公义日头出现记念摩西律法",
+   "focus": [
+    "malachi",
+    "scroll"
+   ]
+  }
+ ]
+}

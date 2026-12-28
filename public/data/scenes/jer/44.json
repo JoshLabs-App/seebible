@@ -1,0 +1,72 @@
+{
+ "book": "jer",
+ "chapter": 44,
+ "status": "reviewed",
+ "description": "耶利米在埃及密夺、答比匿、挪弗与巴忒罗责备侨居的犹大男女向别神与天后烧香；众男妇硬着颈项争辩执意向天后烧香奠祭，耶利米遂以法老合弗拉必交仇敌之手为记号宣告审判。",
+ "place": {
+  "id": "ke_lachish",
+  "zh": "埃及答比匿与诸城",
+  "ref": "耶 44:1"
+ },
+ "time": {
+  "zh": "侨居埃及时期",
+  "ref": "耶 44:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "向侨居埃及的犹大男女力斥拜天后之罪",
+   "ref": "耶 44:1",
+   "verses": "1-30",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "judean_man",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.2
+   ],
+   "action": "与耶利米争辩执意烧香的侨居犹大人",
+   "ref": "耶 44:15",
+   "verses": "15-30",
+   "registered": true,
+   "label": "犹大男子"
+  },
+  {
+   "id": "judean_woman",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "center",
+   "at": [
+    1.9,
+    0.3
+   ],
+   "action": "在巴忒罗聚会坚称要向天后烧香的妇女",
+   "ref": "耶 44:15",
+   "verses": "15-30",
+   "registered": true,
+   "label": "犹大妇女"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-30",
+   "title": "责居埃及犹大人拜天后并争辩",
+   "focus": [
+    "jeremiah",
+    "judean_man",
+    "judean_woman"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "book": "1sam",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "扫罗率三千精兵往隐基底野羊磐石寻索大卫，进路旁羊圈的洞大解。大卫与跟随的人正藏洞深处，大卫拦住众人不许害耶和华受膏者，只悄悄割下扫罗外袍衣襟而心中自责。扫罗出洞行路后，大卫出洞下拜喊话，举衣襟自证无恶意；扫罗放声大哭认大卫公义，请他起誓不灭己裔，各回本处与山寨。",
+ "place": {
+  "id": "ke_engedi",
+  "zh": "隐基底",
+  "ref": "撒上 24:1"
+ },
+ "time": {
+  "zh": "洞中相遇与洞外起誓归去",
+  "ref": "撒上 24:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "engedi_cave",
+   "asset": "building.engedi_oasis_cave",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -2.6
+   ],
+   "action": "路旁羊圈处的隐基底深洞",
+   "ref": "撒上 24:3",
+   "verses": "3-22",
+   "registered": true
+  },
+  {
+   "id": "sheepfold",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    -1.6
+   ],
+   "action": "隐基底洞口路旁的石垒羊圈",
+   "ref": "撒上 24:3",
+   "verses": "3",
+   "registered": true
+  },
+  {
+   "id": "david_cave",
+   "asset": "person.david_prime_adullam_fugitive",
+   "anchor": "center",
+   "at": [
+    -2.0,
+    -0.6
+   ],
+   "action": "藏在洞深处，悄悄割下扫罗外袍衣襟，出洞屈身下拜喊话",
+   "ref": "撒上 24:4",
+   "verses": "3-22",
+   "registered": true,
+   "label": "大卫",
+   "walk": [
+    {
+     "from": 4,
+     "at": [
+      -0.9,
+      -0.5
+     ]
+    },
+    {
+     "from": 8,
+     "at": [
+      -0.1,
+      0.3
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      -2.3,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_men",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.9,
+    -0.2
+   ],
+   "action": "藏在洞深处欲下手却被大卫拦住的跟随之人",
+   "ref": "撒上 24:4",
+   "verses": "3-22",
+   "registered": true,
+   "label": "跟随的人"
+  },
+  {
+   "id": "saul",
+   "asset": "person.saul.young",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.8
+   ],
+   "action": "进洞大解被割衣襟，出洞听见大卫喊话后放声大哭并回家去",
+   "ref": "撒上 24:3",
+   "verses": "1-22",
+   "registered": true,
+   "label": "扫罗",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      1.5,
+      0.2
+     ]
+    },
+    {
+     "from": 22,
+     "at": [
+      3.2,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saul_troops",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.0,
+    -1.6
+   ],
+   "action": "扫罗挑选同往野羊磐石寻索大卫的三千精兵",
+   "ref": "撒上 24:2",
+   "verses": "2-22",
+   "registered": true,
+   "label": "以色列兵"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "隐基底洞割衣襟 · 出洞举襟申冤",
+   "focus": [
+    "engedi_cave",
+    "sheepfold",
+    "david_cave",
+    "david_men",
+    "saul",
+    "saul_troops"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-22",
+   "title": "扫罗痛哭认义 · 起誓各归本处",
+   "focus": [
+    "engedi_cave",
+    "david_cave",
+    "saul",
+    "david_men"
+   ]
+  }
+ ]
+}

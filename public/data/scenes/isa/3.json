@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "宣告主必从耶路撒冷和犹大除掉粮食水浆与各等领袖，使孩童辖管、百姓彼此欺压；主起来辩论审问吞吃贫穷人的长老首领。；斥锡安女子挺项卖弄，宣告主必除尽一切首饰华服以麻衣绳子代替，男丁倒于刀下、锡安城门悲伤荒凉坐于地上。（非叙事神谕与列国预言章，安静宣讲背景，不将比喻、诗歌意象或未来预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 3:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 3:1",
+   "verses": "1-26",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 3:1",
+   "verses": "1-26",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "除所倚靠并审问长老首领",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-26",
+   "title": "责锡安女子狂傲必遭荒凉",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

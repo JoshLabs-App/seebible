@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 72,
+  "status": "reviewed",
+  "description": "所罗门为王求神赐下判断权柄与公义以拯救困苦穷乏人，愿王执掌权柄从这海直到那海、从大河直到地极，他施、海岛、示巴和西巴诸王进贡金子，山顶五谷茂盛响动如利巴嫩树林；篇末附记耶西的儿子大卫的祈祷完毕。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 72:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 72:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "所罗门的诗：祈求公义和平的国度",
+      "ref": "诗 72:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "为王与公义国度兴盛祈祷",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

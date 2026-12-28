@@ -1,0 +1,56 @@
+{
+ "book": "nah",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "那鸿宣告流血之城尼尼微因强暴与邪术必蒙羞荒凉，虽如挪亚们有大河环绕仍必被掳毁灭，无一哀哭者。（非叙事神谕，不将比喻画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "犹大（论尼尼微默示，示意）",
+  "ref": "鸿 3:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "鸿 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "nahum",
+   "asset": "person.nahum.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知那鸿宣讲并记下论尼尼微的默示",
+   "ref": "鸿 3:1",
+   "verses": "1-19",
+   "registered": true,
+   "label": "那鸿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "那鸿所得默示的书卷",
+   "ref": "鸿 3:1",
+   "verses": "1-19",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-19",
+   "title": "斥流血之城尼尼微必彻底荒凉",
+   "focus": [
+    "nahum",
+    "scroll"
+   ]
+  }
+ ]
+}

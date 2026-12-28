@@ -1,0 +1,70 @@
+{
+ "book": "num",
+ "chapter": 28,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西重申每日早晚常献燔祭、安息日、月朔、逾越节与七七节的定时献祭条例。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原会幕",
+  "ref": "民 28:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 28:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.2
+   ],
+   "action": "摩押平原会幕",
+   "ref": "民 28:7",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "at": [
+    -2.4,
+    -0.5
+   ],
+   "action": "每日早晚常献燔祭之坛",
+   "ref": "民 28:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "领受定时节期献祭条例",
+   "ref": "民 28:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "常献、安息日、月朔与初春节祭",
+   "focus": [
+    "tabernacle",
+    "altar_burnt",
+    "moses"
+   ]
+  }
+ ]
+}

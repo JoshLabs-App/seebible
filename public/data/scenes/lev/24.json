@@ -1,0 +1,172 @@
+{
+ "book": "lev",
+ "chapter": 24,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西，吩咐以色列人拿清橄榄油使精金灯台从晚上到早晨常明，又烤十二个无酵饼摆列两行在精金桌上作陈设饼归亚伦和子孙。其后以色列妇人示罗密之子在营里争斗时亵渎咒诅圣名，被带到摩西那里收监求问耶和华；摩西遵命晓谕全会众，众人将他带到营外用石头打死。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕与营外",
+  "ref": "利 24:3"
+ },
+ "time": {
+  "zh": "未明示（提及从晚上到早晨经理灯台）",
+  "ref": "利 24:3",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2.5
+   ],
+   "action": "西奈山会幕",
+   "ref": "利 24:3",
+   "verses": "1-23",
+   "registered": true
+  },
+  {
+   "id": "lampstand",
+   "asset": "prop.lampstand_gold",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    -0.8
+   ],
+   "action": "法柜幔子外的精金灯台",
+   "ref": "利 24:4",
+   "verses": "1-9",
+   "registered": true
+  },
+  {
+   "id": "showbread",
+   "asset": "prop.showbread",
+   "anchor": "center",
+   "at": [
+    2.2,
+    -0.8
+   ],
+   "action": "摆列十二个饼的精金陈设饼桌",
+   "ref": "利 24:6",
+   "verses": "5-9",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    0.4
+   ],
+   "action": "领受圣所灯饼条例，后求问耶和华并晓谕会众处置咒诅圣名者",
+   "ref": "利 24:1",
+   "verses": "1-23",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "blasphemer",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.8
+   ],
+   "action": "示罗密之子（父为埃及人）争斗咒诅圣名，被带到摩西前并带出营外",
+   "ref": "利 24:11",
+   "verses": "10-23",
+   "label": "咒诅者",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      0.4,
+      0.7
+     ]
+    },
+    {
+     "from": 23,
+     "at": [
+      3.6,
+      1.5
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    1.2,
+    2.1
+   ],
+   "action": "以色列全会众听见晓谕，将那人带到营外照命行刑",
+   "ref": "利 24:23",
+   "verses": "11-23",
+   "label": "全会众",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      2.8,
+      2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "id": "stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    4.2,
+    1.6
+   ],
+   "action": "营外行刑的石头",
+   "ref": "利 24:23",
+   "verses": "14-23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "精金灯台与十二陈设饼",
+   "focus": [
+    "tabernacle",
+    "lampstand",
+    "showbread",
+    "moses"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-16",
+   "title": "营中咒诅圣名收监求问",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "blasphemer",
+    "congregation"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "17-23",
+   "title": "带出营外照命以石打死",
+   "focus": [
+    "moses",
+    "blasphemer",
+    "congregation",
+    "stones"
+   ]
+  }
+ ]
+}

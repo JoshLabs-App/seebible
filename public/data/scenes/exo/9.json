@@ -1,0 +1,133 @@
+{
+ "book": "exo",
+ "chapter": 9,
+ "status": "reviewed",
+ "description": "神降第五灾重瘟疫击杀埃及田间牲畜，以色列牲畜一无所死；摩西向天扬炉灰降第六灾起泡的疮，行法术的站立不住；清早摩西向天伸杖降第七灾空前雷轰、火与冰雹毁击埃及田间，惟歌珊地无雹，法老认罪后复又硬心。",
+ "place": {
+  "id": "ex_rameses",
+  "zh": "埃及王宫与田间",
+  "ref": "出 9:3"
+ },
+ "time": {
+  "zh": "清早站立在法老面前",
+  "ref": "出 9:13",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.1,
+    0.3
+   ],
+   "action": "宣告畜疫、扬灰降疮并向天伸杖降雷轰冰雹",
+   "ref": "出 9:1",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "8-35",
+   "id": "aaron",
+   "asset": "person.aaron_prime_egypt_spokesman",
+   "at": [
+    -0.1,
+    0.4
+   ],
+   "action": "同摩西取炉灰并在法老前站立",
+   "ref": "出 9:8",
+   "label": "亚伦",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "pharaoh",
+   "asset": "person.pharaoh_exodus.prime",
+   "at": [
+    1.5,
+    -0.1
+   ],
+   "action": "听见雷轰冰雹一时认罪旋即刚硬的法老",
+   "ref": "出 9:7",
+   "label": "法老",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-7",
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "at": [
+    -2.6,
+    1
+   ],
+   "action": "埃及田间遭重瘟疫之牲畜（歌珊地蒙保守）",
+   "ref": "出 9:3",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "13-35",
+   "id": "staff",
+   "asset": "prop.moses_staff",
+   "at": [
+    -0.6,
+    -0.3
+   ],
+   "action": "摩西向天伸出招雷轰冰雹的杖",
+   "ref": "出 9:23",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "22-33",
+   "id": "storm_cloud",
+   "asset": "prop.sinai_thunder_fire_cloud",
+   "at": [
+    0.3,
+    -1.6
+   ],
+   "action": "天降雷轰、火与极重的冰雹",
+   "ref": "出 9:23",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "第五灾埃及田间畜疫分别歌珊",
+   "focus": [
+    "moses",
+    "pharaoh",
+    "cattle"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-12",
+   "title": "第六灾向天扬炉灰起泡生疮",
+   "focus": [
+    "moses",
+    "aaron",
+    "pharaoh"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-35",
+   "title": "第七灾雷轰火雹毁击埃及",
+   "focus": [
+    "moses",
+    "aaron",
+    "pharaoh",
+    "staff",
+    "storm_cloud"
+   ]
+  }
+ ]
+}

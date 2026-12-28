@@ -1,0 +1,133 @@
+{
+ "book": "josh",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "摩西死后，耶和华在约旦河东什亭营地晓谕嫩的儿子约书亚，吩咐他率众过约旦河得应许之地，勉励他刚强壮胆、昼夜思想谨守律法书。约书亚命官长走遍营中传令预备食物三日内过河，又嘱流便、迦得与玛拿西半支派大能的勇士带兵器在前助战，众人矢言听从。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "什亭营地（约旦河东）",
+  "ref": "书 1:2"
+ },
+ "time": {
+  "zh": "摩西死后（时刻未明示）",
+  "ref": "书 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "camp_tents",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -3.2,
+    -1.6
+   ],
+   "action": "约旦河东什亭以色列营地，百姓预备食物待三日内过河",
+   "ref": "书 1:11",
+   "verses": "1-18",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    0,
+    -0.4
+   ],
+   "action": "领受耶和华晓谕，吩咐官长备粮过河并嘱河东支派勇士在前助战",
+   "ref": "书 1:1",
+   "verses": "1-18",
+   "registered": true,
+   "label": "约书亚"
+  },
+  {
+   "id": "law_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.7
+   ],
+   "action": "摩西所吩咐的律法书（耶和华命约书亚昼夜思想谨守）",
+   "ref": "书 1:8",
+   "verses": "7-8",
+   "registered": true
+  },
+  {
+   "id": "officers",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.7
+   ],
+   "action": "走遍营中吩咐百姓预备食物，三日内过约旦河",
+   "ref": "书 1:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "官长",
+   "walk": [
+    {
+     "from": 11,
+     "at": [
+      -2.4,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transjordan_warriors",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    1.8,
+    0.6
+   ],
+   "action": "流便、迦得与玛拿西半支派大能的勇士，带兵器立誓在弟兄前面助战",
+   "ref": "书 1:14",
+   "verses": "12-18",
+   "registered": true,
+   "label": "河东勇士"
+  },
+  {
+   "id": "elders_people",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.4,
+    1.4
+   ],
+   "action": "以色列众人矢言凡约书亚所吩咐的都必行",
+   "ref": "书 1:16",
+   "verses": "10-18",
+   "registered": true,
+   "label": "众民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "耶和华晓谕约书亚刚强壮胆",
+   "focus": [
+    "camp_tents",
+    "joshua",
+    "law_scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-18",
+   "title": "官长传令备粮与河东支派同往",
+   "focus": [
+    "camp_tents",
+    "joshua",
+    "officers",
+    "transjordan_warriors",
+    "elders_people"
+   ]
+  }
+ ]
+}

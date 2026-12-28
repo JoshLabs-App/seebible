@@ -1,0 +1,328 @@
+{
+  "book": "1kgs",
+  "chapter": 3,
+  "status": "reviewed",
+  "description": "所罗门与埃及王法老结亲，娶法老的女儿接进大卫城，百姓与所罗门仍在邱坛献祭。所罗门上基遍献一千牺牲作燔祭，夜间梦中求智慧蒙悦，神又应许富足尊荣；醒后回耶路撒冷，在约柜前献祭并设宴。两个妓女来争一个活孩子，所罗门吩咐拿刀将孩子劈成两半，真母亲急痛求给那妇人，王断定她是母亲，以色列众人敬畏王。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷 · 基遍",
+    "ref": "王上 3:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 3:4",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "city",
+      "asset": "building.city_of_david",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门接法老的女儿进入的大卫城",
+      "ref": "王上 3:1",
+      "verses": "1-3",
+      "registered": true
+    },
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "与埃及王法老结亲，爱耶和华，仍在邱坛献祭烧香",
+      "ref": "王上 3:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "pharaoh_daughter",
+      "asset": "person.pharaoh_daughter.prime",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.4
+      ],
+      "action": "所罗门娶的法老的女儿",
+      "ref": "王上 3:1",
+      "verses": "1-3",
+      "registered": true,
+      "label": "法老女"
+    },
+    {
+      "id": "gibeon_altar",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -0.4
+      ],
+      "action": "基遍邱坛上献一千牺牲的燔祭坛",
+      "ref": "王上 3:4",
+      "verses": "4-14",
+      "registered": true
+    },
+    {
+      "id": "solomon_b",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "上基遍献祭，夜间梦中求智慧",
+      "ref": "王上 3:4",
+      "verses": "4-14",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_a"
+    },
+    {
+      "id": "ark",
+      "asset": "prop.ark_covenant",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.6
+      ],
+      "action": "所罗门站在其前献祭的耶和华约柜",
+      "ref": "王上 3:15",
+      "verses": "15",
+      "registered": true
+    },
+    {
+      "id": "ark_altar",
+      "asset": "prop.altar_burnt",
+      "anchor": "center",
+      "at": [
+        1.6,
+        -0.2
+      ],
+      "action": "献燔祭和平安祭",
+      "ref": "王上 3:15",
+      "verses": "15",
+      "registered": true
+    },
+    {
+      "id": "solomon_c",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "站在约柜前献燔祭和平安祭",
+      "ref": "王上 3:15",
+      "verses": "15",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_b"
+    },
+    {
+      "id": "servants",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.6
+      ],
+      "action": "受王设摆筵席的众臣仆",
+      "ref": "王上 3:15",
+      "verses": "15",
+      "registered": true,
+      "label": "众臣仆"
+    },
+    {
+      "id": "feast",
+      "asset": "prop.dining_table",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        -0.3
+      ],
+      "action": "为众臣仆设摆的筵席",
+      "ref": "王上 3:15",
+      "verses": "15",
+      "registered": true
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "所罗门坐堂断案的宫",
+      "ref": "王上 3:16",
+      "verses": "16-28",
+      "registered": true
+    },
+    {
+      "id": "throne",
+      "asset": "prop.throne_royal",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.3
+      ],
+      "action": "王断案坐的位",
+      "ref": "王上 3:16",
+      "verses": "16-28",
+      "registered": true
+    },
+    {
+      "id": "solomon_d",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.2
+      ],
+      "action": "听两个妓女争讼，吩咐拿刀来并断定真母亲",
+      "ref": "王上 3:16",
+      "verses": "16-28",
+      "registered": true,
+      "label": "所罗门",
+      "enterFrom": "solomon_c"
+    },
+    {
+      "id": "woman_a",
+      "asset": "person.abram_wife",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.5
+      ],
+      "action": "说活孩子是她的、为孩子急痛求王不要杀的妇人",
+      "ref": "王上 3:17",
+      "verses": "16-27",
+      "registered": true,
+      "label": "妇人甲"
+    },
+    {
+      "id": "woman_b",
+      "asset": "person.concubine.prime",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.6
+      ],
+      "action": "说死孩子是你的、说把孩子劈了的妇人",
+      "ref": "王上 3:22",
+      "verses": "16-27",
+      "registered": true,
+      "label": "妇人乙"
+    },
+    {
+      "id": "child",
+      "asset": "person.child.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.2
+      ],
+      "action": "王吩咐劈成两半的活孩子",
+      "ref": "王上 3:25",
+      "verses": "25-27",
+      "registered": true,
+      "label": "孩子"
+    },
+    {
+      "id": "guard",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.8,
+        0.5
+      ],
+      "action": "奉命拿刀来的人",
+      "ref": "王上 3:24",
+      "verses": "24-27",
+      "registered": true,
+      "label": "侍卫"
+    },
+    {
+      "id": "sword",
+      "asset": "prop.sword_bronze",
+      "anchor": "center",
+      "at": [
+        2.3,
+        0.7
+      ],
+      "action": "王吩咐拿来的刀",
+      "ref": "王上 3:24",
+      "verses": "24-27",
+      "registered": true
+    },
+    {
+      "id": "people",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        0.6
+      ],
+      "action": "听见这样判断就敬畏王的以色列众人",
+      "ref": "王上 3:28",
+      "verses": "28",
+      "registered": true,
+      "label": "众人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "所罗门娶法老女仍在邱坛献祭",
+      "focus": [
+        "city",
+        "solomon_a",
+        "pharaoh_daughter"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "4-14",
+      "title": "基遍献燔祭夜梦求智慧",
+      "focus": [
+        "gibeon_altar",
+        "solomon_b"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "15-15",
+      "title": "回耶路撒冷站在约柜前献祭",
+      "focus": [
+        "ark",
+        "ark_altar",
+        "solomon_c",
+        "servants",
+        "feast"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "16-28",
+      "title": "所罗门断明活孩子的母亲",
+      "focus": [
+        "palace",
+        "throne",
+        "solomon_d",
+        "woman_a",
+        "woman_b",
+        "child",
+        "guard",
+        "sword",
+        "people"
+      ]
+    }
+  ]
+}

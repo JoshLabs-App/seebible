@@ -1,0 +1,366 @@
+{
+ "book": "josh",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "约书亚夜间派伏兵埋伏在伯特利与艾城之间（艾城西边），清早率全军在城北安营并诈败诱使艾城王倾城追赶；约书亚伸出手里的短枪，伏兵夺城放火并前后夹击歼敌一万二千，擒杀艾城王挂树至日落，埋于城门口石堆下。随后约书亚在以巴路山用整石筑坛献祭、抄写律法在石头上，对着基利心与以巴路两山向全会众宣读祝福咒诅。",
+ "place": {
+  "id": "ex_ai",
+  "zh": "艾城 · 以巴路山",
+  "ref": "书 8:11"
+ },
+ "time": {
+  "zh": "夜间设伏至清早交战，日落埋王",
+  "ref": "书 8:10",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "city_ai",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -2.2
+   ],
+   "action": "艾城，约书亚率全军在城北山谷安营并在城西设伏",
+   "ref": "书 8:11",
+   "verses": "1-27",
+   "registered": true
+  },
+  {
+   "id": "ai_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -1.6
+   ],
+   "action": "敞开的艾城城门，日落时艾城王尸首丢在城门口",
+   "ref": "书 8:29",
+   "verses": "17-29",
+   "registered": true
+  },
+  {
+   "id": "ai_ruins",
+   "asset": "building.ruins",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -2.2
+   ],
+   "action": "伏兵放火焚烧后的艾城，永为高堆荒场",
+   "ref": "书 8:28",
+   "verses": "19-29",
+   "registered": true
+  },
+  {
+   "id": "fire_torch",
+   "asset": "prop.torch_fire",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -1.5
+   ],
+   "action": "伏兵夺城后放火焚烧，城中烟气冲天",
+   "ref": "书 8:19",
+   "verses": "19-28",
+   "registered": true
+  },
+  {
+   "id": "joshua",
+   "asset": "person.joshua_prime_jericho_spear",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    0.2
+   ],
+   "action": "夜间设伏，清早驻营城北并向艾城伸出短枪，直到将城中居民尽行杀灭",
+   "ref": "书 8:18",
+   "verses": "1-29",
+   "registered": true,
+   "label": "约书亚",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      -0.2,
+      0.6
+     ]
+    },
+    {
+     "from": 18,
+     "at": [
+      -0.6,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spear",
+   "asset": "prop.spear",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.3
+   ],
+   "action": "约书亚向艾城伸出手里的短枪，没有收回",
+   "ref": "书 8:18",
+   "verses": "18-26",
+   "registered": true
+  },
+  {
+   "id": "ambush_team",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -0.8
+   ],
+   "action": "伏兵埋伏在伯特利与艾城之间，见约书亚伸枪便急忙起来夺城放火迎击",
+   "ref": "书 8:9",
+   "verses": "3-22",
+   "registered": true,
+   "label": "城西伏兵",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      -1.2,
+      -1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_main",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.9
+   ],
+   "action": "在艾城人面前装败往旷野逃跑，见城中烟起便转身前后夹击",
+   "ref": "书 8:15",
+   "verses": "10-29",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      -2.6,
+      1.3
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      -0.4,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "king_ai",
+   "asset": "person.king_ai.prime",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -0.5
+   ],
+   "action": "清早率全城出击中伏，被生擒解到约书亚前杀灭并挂树至晚",
+   "ref": "书 8:14",
+   "verses": "14-29",
+   "registered": true,
+   "label": "艾城王",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      0.8,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai_army",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    2.6,
+    0.3
+   ],
+   "action": "艾城和伯特利城居民倾城追赶，被围困歼灭（连男带女共一万二千人）",
+   "ref": "书 8:16",
+   "verses": "14-25",
+   "registered": true,
+   "label": "艾城民兵",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      1.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tree",
+   "asset": "flora.oak.mamre",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -1.4
+   ],
+   "action": "将艾城王挂在其上直到晚上的树",
+   "ref": "书 8:29",
+   "verses": "29",
+   "registered": true
+  },
+  {
+   "id": "gate_stone_heap",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    2.1,
+    -1.2
+   ],
+   "action": "在艾城门口艾城王尸首上堆成的一大堆石头",
+   "ref": "书 8:29",
+   "verses": "29",
+   "registered": true
+  },
+  {
+   "id": "ebal_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    0,
+    -1.2
+   ],
+   "action": "以巴路山上用没有动过铁器的整石头筑的坛，献燔祭和平安祭",
+   "ref": "书 8:30",
+   "verses": "30-35",
+   "registered": true
+  },
+  {
+   "id": "law_stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    1,
+    -0.9
+   ],
+   "action": "约书亚当着以色列人面前抄写摩西律法的石头",
+   "ref": "书 8:32",
+   "verses": "32",
+   "registered": true
+  },
+  {
+   "id": "joshua_ebal",
+   "asset": "person.joshua.prime",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    -0.2
+   ],
+   "action": "在以巴路山筑坛抄写律法，向全会众宣读祝福咒诅的话",
+   "ref": "书 8:34",
+   "verses": "30-35",
+   "registered": true,
+   "label": "约书亚",
+   "enterFrom": "joshua"
+  },
+  {
+   "id": "priests_ebal",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -0.5
+   ],
+   "action": "抬耶和华约柜的祭司利未人站在两山之间",
+   "ref": "书 8:33",
+   "verses": "33-35",
+   "registered": true,
+   "label": "抬柜祭司"
+  },
+  {
+   "id": "ark_ebal",
+   "asset": "prop.ark_covenant",
+   "anchor": "center",
+   "count": 1,
+   "at": [
+    -1.1,
+    -0.7
+   ],
+   "action": "耶和华的约柜，以色列众人站在约柜两旁",
+   "ref": "书 8:33",
+   "verses": "33-35",
+   "registered": true
+  },
+  {
+   "id": "elders_congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    0.5,
+    0.9
+   ],
+   "action": "以色列众人、长老、官长、审判官与妇女孩子一半对基利心山、一半对以巴路山",
+   "ref": "书 8:33",
+   "verses": "33-35",
+   "registered": true,
+   "label": "全会众"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "夜遣伏兵于艾城西城北安营",
+   "focus": [
+    "city_ai",
+    "joshua",
+    "ambush_team",
+    "israel_main"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-29",
+   "title": "诈败诱敌伸出短枪火烧艾城",
+   "focus": [
+    "city_ai",
+    "ai_gate",
+    "ai_ruins",
+    "fire_torch",
+    "joshua",
+    "spear",
+    "ambush_team",
+    "israel_main",
+    "king_ai",
+    "ai_army",
+    "tree",
+    "gate_stone_heap"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "30-35",
+   "title": "以巴路山筑坛宣读律法书",
+   "focus": [
+    "ebal_altar",
+    "law_stones",
+    "joshua_ebal",
+    "priests_ebal",
+    "ark_ebal",
+    "elders_congregation"
+   ]
+  }
+ ]
+}

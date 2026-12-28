@@ -1,0 +1,95 @@
+{
+ "book": "isa",
+ "chapter": 8,
+ "status": "reviewed",
+ "description": "神命以赛亚取大牌写上「玛黑珥沙拉勒哈施巴斯」，请诚实见证人祭司乌利亚和耶比利家的儿子撒迦利亚作见证，随后次子出生以此命名预告亚述将掳大马色与撒玛利亚；下文勉励百姓敬畏万军之耶和华、仰望训诲与法度。（婴孩不上台。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 8:1"
+ },
+ "time": {
+  "zh": "亚哈斯王年间",
+  "ref": "赛 8:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah.prophet",
+   "anchor": "center",
+   "at": [
+    -1.2,
+    0.2
+   ],
+   "action": "以赛亚取大牌立见证并教导门徒仰望训诲法度",
+   "ref": "赛 8:1",
+   "verses": "1-22",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "tablet",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.5
+   ],
+   "action": "以通俗之字写上「玛黑珥沙拉勒哈施巴斯」的大牌与卷轴",
+   "ref": "赛 8:1",
+   "verses": "1-22",
+   "registered": true
+  },
+  {
+   "id": "urijah",
+   "asset": "person.urijah_priest.priest",
+   "anchor": "center",
+   "at": [
+    1.1,
+    0.2
+   ],
+   "action": "诚实见证人祭司乌利亚",
+   "ref": "赛 8:2",
+   "verses": "1-4",
+   "registered": true,
+   "label": "乌利亚"
+  },
+  {
+   "id": "zechariah_wit",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.3
+   ],
+   "action": "诚实见证人耶比利家的儿子撒迦利亚",
+   "ref": "赛 8:2",
+   "verses": "1-4",
+   "registered": true,
+   "label": "撒迦利亚"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-4",
+   "title": "写大牌立见证与次子出生取名",
+   "focus": [
+    "isaiah",
+    "tablet",
+    "urijah",
+    "zechariah_wit"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "5-22",
+   "title": "厌缓水招大河溢漫与封存训诲",
+   "focus": [
+    "isaiah",
+    "tablet"
+   ]
+  }
+ ]
+}

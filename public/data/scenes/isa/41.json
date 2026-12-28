@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 41,
+ "status": "reviewed",
+ "description": "召海岛辩论谁从东方兴起公义得胜者管辖列国；坚固仆人以色列即虫雅各勿惧因神搀扶右手，使成打粮新器，并在净光高处沙漠开泉栽树。；挑战假神声明先前与将来之事好显为神，揭示偶像皆虚空；宣告神从北方日出之地兴起一人践踏掌权者如泥，并先赐报好信息者给锡安。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 41:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 41:1",
+   "verses": "1-29",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 41:1",
+   "verses": "1-29",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-20",
+   "title": "东方兴起征服者与扶持虫雅各",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "21-29",
+   "title": "挑战假神言未来并从北兴起一人",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

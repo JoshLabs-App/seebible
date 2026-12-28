@@ -1,0 +1,128 @@
+{
+  "book": "acts",
+  "chapter": 26,
+  "status": "reviewed",
+  "description": "保罗获准伸手分诉，自陈严紧法利赛出身与昔日逼迫教会，述大马色晌午遇主大光差遣开外邦人眼，见证基督受害复活照亮万民。非斯都大声称保罗学问大至癫狂，保罗反问亚基帕王可信先知；王与巡抚退入商议，均认保罗未犯该死罪，若未上告该撒本可释放。",
+  "place": {
+    "id": "ap_caesarea",
+    "zh": "该撒利亚 · 亚基帕王公厅",
+    "ref": "徒 26:1,30"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 26:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "caesarea",
+      "asset": "building.caesarea_harbor_theater",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.2
+      ],
+      "action": "该撒利亚公厅",
+      "ref": "徒 26:1",
+      "verses": "1-32",
+      "registered": true
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        0.7
+      ],
+      "action": "保罗举手所带锁链（「除了这些锁链」）",
+      "ref": "徒 26:29",
+      "verses": "1-32",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1,
+        0.1
+      ],
+      "action": "保罗伸手分诉，在亚基帕王与非斯都面前见证大马士革归主",
+      "ref": "徒 26:1",
+      "verses": "1-32",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "agrippa",
+      "asset": "person.agrippa.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -0.6
+      ],
+      "action": "亚基帕王准保罗分诉，退席后说若不上告该撒就可释放",
+      "ref": "徒 26:1",
+      "verses": "1-32",
+      "registered": true,
+      "label": "亚基帕王"
+    },
+    {
+      "id": "bernice",
+      "asset": "person.bernice.queen",
+      "anchor": "center",
+      "at": [
+        1.7,
+        -0.5
+      ],
+      "action": "百尼基同坐听审并随王起身退席",
+      "ref": "徒 26:30",
+      "verses": "1-32",
+      "registered": true,
+      "label": "百尼基"
+    },
+    {
+      "id": "festus",
+      "asset": "person.festus.governor",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -0.7
+      ],
+      "action": "巡抚非斯都大声称保罗学问太大反叫他癫狂",
+      "ref": "徒 26:24",
+      "verses": "1-32",
+      "registered": true,
+      "label": "非斯都"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-23",
+      "title": "保罗在亚基帕王前申述蒙召",
+      "focus": [
+        "caesarea",
+        "chains",
+        "paul",
+        "agrippa",
+        "bernice",
+        "festus"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "24-32",
+      "title": "非斯都称狂亚基帕言本可释放",
+      "focus": [
+        "caesarea",
+        "chains",
+        "paul",
+        "agrippa",
+        "bernice",
+        "festus"
+      ]
+    }
+  ]
+}

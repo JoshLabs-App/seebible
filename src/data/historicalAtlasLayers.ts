@@ -399,7 +399,7 @@ export const JERUSALEM_TIMELAPSE: JerusalemTimelapseSlice[] = [
     keyStructure: '52 日修成之城墙与所罗巴伯第二圣殿',
     structureHeightM: 15,
     scriptureRef: '尼 2:17; 6:15',
-    historicalFact: '归回犹太人以远逊于希西家时期的窄城墙守护家园，在波斯护卫下延续敬拜并迎向两约之间。',
+    historicalFact: '归回犹太人以远逊于希西家时期的窄城墙守望家园，在波斯护卫下延续敬拜并迎向两约之间。',
     certainty: 'certain',
     focusLatLon: [31.775, 35.236, 0.08],
   },

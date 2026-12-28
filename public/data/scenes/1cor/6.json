@@ -1,0 +1,65 @@
+{
+  "book": "1cor",
+  "chapter": 6,
+  "status": "reviewed",
+  "description": "责备弟兄彼此告状竟告在不义之人面前而宁可亏损；列举不义者不能承受神的国，提醒他们既已奉主名并借圣灵洗净成义，不可再行不义。阐明凡事都可行但不都有益，身子不是为淫乱乃为主，人不可与娼妓联合使基督肢体污秽；申明信徒身子是重价买来圣灵的殿，当在身子上荣耀神。",
+  "place": {
+    "id": "ap_ephesus",
+    "zh": "以弗所",
+    "ref": "林前 16:8"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "林前 6:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "林前 6:1",
+      "verses": "1-20",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "林前 6:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-11",
+      "title": "斥弟兄在不信者前告状求审",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "12-20",
+      "title": "身子是圣灵的殿当荣耀神",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+ "book": "john",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "第三日在加利利的迦拿有娶亲的筵席，耶稣的母亲在那里，耶稣和他的门徒也被请去赴席。酒用尽了，耶稣对用人说把六口石缸倒满水，舀出来送给管筵席的，管筵席的尝了水变的酒便叫新郎来；这是耶稣行的头一件神迹，门徒就信了他。这事以后，耶稣与母亲、弟兄和门徒下迦百农住了不多几日。逾越节近了，耶稣上耶路撒冷，见殿里有卖牛、羊、鸽子的和兑换银钱的人，就拿绳子作鞭把牛羊赶出殿去，倒出银钱推翻桌子；又对犹太人说「你们拆毁这殿，我三日内要再建立起来」，过节时许多人看见神迹信他的名。",
+ "place": {
+  "id": "gp_cana",
+  "zh": "加利利 · 迦拿",
+  "ref": "约 2:1"
+ },
+ "time": {
+  "zh": "第三日",
+  "ref": "约 2:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "cana_house",
+   "asset": "building.cana_stone_house",
+   "anchor": "back-left",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "action": "加利利迦拿娶亲筵席之处",
+   "ref": "约 2:1",
+   "verses": "1-11",
+   "registered": true
+  },
+  {
+   "id": "jars",
+   "asset": "prop.stone_jar",
+   "anchor": "front-left",
+   "at": [
+    -2.4,
+    -0.6
+   ],
+   "count": 6,
+   "spread": 0.7,
+   "action": "照犹太人洁净规矩摆着的六口石缸，倒满水变成酒",
+   "ref": "约 2:6",
+   "verses": "6-10",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.3,
+    -0.3
+   ],
+   "action": "在迦拿婚筵以水变酒，后下迦百农，再上耶路撒冷洁净圣殿",
+   "ref": "约 2:2",
+   "verses": "2-25",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      0.0,
+      0.2
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      0.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mary",
+   "asset": "person.mary.adult",
+   "anchor": "left",
+   "at": [
+    -1.1,
+    -0.3
+   ],
+   "action": "耶稣的母亲，在迦拿婚筵嘱用人照他话行，后同下迦百农",
+   "ref": "约 2:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "马利亚",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -0.8,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "right",
+   "at": [
+    1.3,
+    -0.4
+   ],
+   "action": "同赴迦拿筵席，随耶稣下迦百农并上耶路撒冷",
+   "ref": "约 2:2",
+   "verses": "2-22",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      1.0,
+      0.2
+     ]
+    },
+    {
+     "from": 17,
+     "at": [
+      1.5,
+      -0.3
+     ]
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "servant_a",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-left",
+   "at": [
+    -1.7,
+    0.3
+   ],
+   "action": "依耶稣吩咐将石缸倒满水的用人",
+   "ref": "约 2:7",
+   "verses": "5-9",
+   "registered": true,
+   "label": "用人"
+  },
+  {
+   "id": "servant_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-left",
+   "at": [
+    -0.9,
+    0.6
+   ],
+   "action": "舀出水变之酒送给管筵席的用人",
+   "ref": "约 2:8",
+   "verses": "5-9",
+   "registered": true,
+   "label": "用人",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      0.0,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steward",
+   "asset": "person.pharisee.adult",
+   "anchor": "front-right",
+   "at": [
+    0.8,
+    0.6
+   ],
+   "action": "尝了水变的酒并叫新郎来的管筵席的",
+   "ref": "约 2:9",
+   "verses": "8-10",
+   "registered": true,
+   "label": "管筵席",
+   "walk": [
+    {
+     "from": 9,
+     "at": [
+      1.2,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bridegroom",
+   "asset": "person.prophet.placeholder",
+   "anchor": "right",
+   "at": [
+    2.0,
+    0.5
+   ],
+   "action": "被管筵席的叫来的新郎",
+   "ref": "约 2:9",
+   "verses": "9-10",
+   "registered": true,
+   "label": "新郎"
+  },
+  {
+   "id": "brother",
+   "asset": "person.apostle.placeholder",
+   "anchor": "left",
+   "at": [
+    -1.6,
+    0.3
+   ],
+   "action": "耶稣的弟兄，同往迦百农去",
+   "ref": "约 2:12",
+   "verses": "12",
+   "registered": true,
+   "label": "弟兄"
+  },
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.5
+   ],
+   "scale": 1.4,
+   "action": "耶路撒冷圣殿",
+   "ref": "约 2:14",
+   "verses": "13-25",
+   "registered": true
+  },
+  {
+   "id": "money_table",
+   "asset": "prop.dining_table",
+   "anchor": "front-left",
+   "at": [
+    -1.6,
+    0.2
+   ],
+   "action": "兑换银钱之人的桌子，被耶稣推翻",
+   "ref": "约 2:15",
+   "verses": "13-16",
+   "registered": true
+  },
+  {
+   "id": "money_changer",
+   "asset": "person.pharisee.adult",
+   "anchor": "front-left",
+   "at": [
+    -2.3,
+    0.3
+   ],
+   "action": "坐在殿里兑换银钱的人",
+   "ref": "约 2:14",
+   "verses": "13-16",
+   "registered": true,
+   "label": "换银人"
+  },
+  {
+   "id": "dove_seller",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    2.2,
+    0.3
+   ],
+   "action": "在殿里卖鸽子的人",
+   "ref": "约 2:16",
+   "verses": "13-16",
+   "registered": true,
+   "label": "卖鸽人"
+  },
+  {
+   "id": "cattle",
+   "asset": "fauna.calf",
+   "anchor": "front-left",
+   "at": [
+    -3.2,
+    -0.4
+   ],
+   "action": "殿里卖的牛，被赶出殿去",
+   "ref": "约 2:14",
+   "verses": "13-16",
+   "registered": true
+  },
+  {
+   "id": "sheep",
+   "asset": "fauna.sheep",
+   "anchor": "front-right",
+   "at": [
+    2.9,
+    -0.5
+   ],
+   "action": "殿里卖的羊，被赶出殿去",
+   "ref": "约 2:14",
+   "verses": "13-16",
+   "registered": true
+  },
+  {
+   "id": "doves",
+   "asset": "fauna.turtledove_pair",
+   "anchor": "right",
+   "at": [
+    2.5,
+    -0.2
+   ],
+   "action": "殿里卖的鸽子",
+   "ref": "约 2:16",
+   "verses": "13-16",
+   "registered": true
+  },
+  {
+   "id": "jews",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    1.8,
+    0.5
+   ],
+   "action": "问耶稣显什么神迹的犹太人",
+   "ref": "约 2:18",
+   "verses": "18-22",
+   "registered": true,
+   "label": "犹太人",
+   "count": 1
+  },
+  {
+   "id": "crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    -1.8,
+    -0.9
+   ],
+   "action": "在耶路撒冷过节见神迹信他名的众人",
+   "ref": "约 2:23",
+   "verses": "23-25",
+   "registered": true,
+   "label": "众人",
+   "count": 1
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "迦拿婚筵以水变酒",
+   "focus": [
+    "cana_house",
+    "jars",
+    "jesus",
+    "mary",
+    "disciples",
+    "servant_a",
+    "servant_b",
+    "steward",
+    "bridegroom"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12",
+   "title": "下迦百农小住",
+   "focus": [
+    "jesus",
+    "mary",
+    "brother",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-17",
+   "title": "耶路撒冷洁净圣殿",
+   "focus": [
+    "temple",
+    "jesus",
+    "money_table",
+    "money_changer",
+    "dove_seller",
+    "cattle",
+    "sheep",
+    "doves"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "18-25",
+   "title": "论三日重建之殿",
+   "focus": [
+    "temple",
+    "jesus",
+    "jews",
+    "crowd"
+   ]
+  }
+ ]
+}

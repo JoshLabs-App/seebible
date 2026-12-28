@@ -1,0 +1,14 @@
+{
+  "cityId": "manuscripts_codices",
+  "decisionRef": "D-558",
+  "reviewDate": "2026-12-23",
+  "reviewerRole": "收集工人自审（逐件核对，不是独立审稿人；待独立复审，见 HANDOFF）",
+  "verdict": "PASS",
+  "bundleSha256": "ac1b78bf67eaa3946bdcb36c417c58b0d9266dcfc69e8e80fced5c2e60dd7076",
+  "perFileSha256": {
+    "src/data/archaeology/manuscripts_codices.dossier.json": "4c421927c15ec48bfac7b2d1acddf2f9bc92997a76f4100231f08cada29e0429",
+    "docs/sources-frozen/manuscripts_codices/manifest.json": "823445f76b048e32178860b00ea5d3d000d253c3e38bb70817bffd364b2c1628"
+  },
+  "summary": "来源页逐张核对：说明里的材质、年代、出处地、数字、馆藏号、署名授权对照 Commons 文件页、馆方或图书馆页面，错的已改，不确定的加「一般认为」",
+  "checklist": []
+}

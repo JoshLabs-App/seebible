@@ -1,0 +1,108 @@
+{
+ "book": "matt",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "耶稣在山上继续教训门徒与众人，提醒施舍、祷告和禁食不可像假冒为善的人故意叫人看见，乃要行在暗中让暗中察看的天父报答；亲自教导主祷文并嘱咐饶恕人的过犯。随后教导不要积攒财宝在地上、要积攒财宝在天上，不能又事奉神又事奉玛门；以天上的飞鸟与野地里的百合花为例，劝勉不要为吃穿或明天忧虑，要先求神的国和他的义。",
+ "place": {
+  "id": "gp_magdala",
+  "zh": "加利利 · 山上",
+  "ref": "太 5:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 6:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "mount",
+   "asset": "building.mount_of_beatitudes",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -2.2
+   ],
+   "scale": 1.5,
+   "action": "加利利山坡，耶稣继续宣讲登山宝训",
+   "ref": "太 6:1",
+   "verses": "1-34",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -0.5
+   ],
+   "action": "教导暗中施舍祷告禁食、主祷文及先求神的国",
+   "ref": "太 6:1",
+   "verses": "1-34",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "front-left",
+   "at": [
+    -1.1,
+    0.2
+   ],
+   "count": 1,
+   "action": "聆听主祷文与积财于天的教训",
+   "ref": "太 6:1",
+   "verses": "1-34",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    1.3,
+    0.5
+   ],
+   "action": "在山上聚听教训的众人",
+   "ref": "太 6:1",
+   "verses": "1-34",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-15",
+   "title": "暗中施舍祷告 · 教导主祷文",
+   "focus": [
+    "mount",
+    "jesus",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "16-24",
+   "title": "暗中禁食 · 积财在天",
+   "focus": [
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "25-34",
+   "title": "莫为明天忧虑 · 先求神的国",
+   "focus": [
+    "mount",
+    "jesus",
+    "disciples",
+    "crowd"
+   ]
+  }
+ ]
+}

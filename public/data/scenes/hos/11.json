@@ -1,0 +1,65 @@
+{
+ "book": "hos",
+ "chapter": 11,
+ "status": "reviewed",
+ "description": "述神从以色列年幼爱他、从埃及召出、用慈绳爱索牵引并抱行医治，他们却越发离神向巴力献祭，因此亚述人必作王辖制、刀剑临城。；神不忍舍弃以法莲如押玛洗扁，怜爱发动不发猛烈怒气；将来神如狮子吼叫，子民必如雀鸟鸽子从埃及与亚述急速归回安居房屋。（非叙事神谕章，采用安静宣讲背景，不具象化比喻意象。）",
+ "place": {
+  "id": "ke_samaria",
+  "zh": "以色列北国",
+  "ref": "何 11:1"
+ },
+ "time": {
+  "zh": "北国宣讲时期",
+  "ref": "何 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "hosea",
+   "asset": "person.hosea.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知何西阿向北国以色列宣讲神谕",
+   "ref": "何 11:1",
+   "verses": "1-12",
+   "registered": true,
+   "label": "何西阿"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕的书卷",
+   "ref": "何 11:1",
+   "verses": "1-12",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "慈绳牵引却背道将属亚述",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-12",
+   "title": "怜爱发动不尽毁必召归回",
+   "focus": [
+    "hosea",
+    "scroll"
+   ]
+  }
+ ]
+}

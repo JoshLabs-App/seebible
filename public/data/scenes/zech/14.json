@@ -1,0 +1,65 @@
+{
+ "book": "zech",
+ "chapter": 14,
+ "status": "reviewed",
+ "description": "耶和华之日万国攻城一半被掳，神出去站在橄榄山使山分裂成谷；那日到晚才有光明，活水从耶路撒冷冬夏流向东西海，神作全地独一之王。；攻城列国遭灾殃彼此扰乱，剩余之人必年年上耶路撒冷敬拜万军之耶和华并守住棚节，不上者地无雨；那日马铃与殿锅皆归耶和华为圣。（非叙事复兴与末世神谕章，安静宣讲背景，不将比喻与预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷橄榄山",
+  "ref": "亚 14:1"
+ },
+ "time": {
+  "zh": "大利乌王年间",
+  "ref": "亚 14:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 14:1",
+   "verses": "1-21",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 14:1",
+   "verses": "1-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "耶和华立橄榄山活水自圣城流出",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-21",
+   "title": "列国余民年年上圣城守住棚节",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

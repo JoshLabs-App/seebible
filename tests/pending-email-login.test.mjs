@@ -1,4 +1,4 @@
-/** 邮箱登录守护与登录回跳（D-525）：领到的会话不丢、后台不问、过期会提示、回跳不换页。 */
+/** 邮箱登录守望与登录回跳（D-525）：领到的会话不丢、后台不问、过期会提示、回跳不换页。 */
 import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -31,7 +31,7 @@ const save = () => mod.savePendingEmailLogin({ pendingId: 'p1', pick: 42, email:
 
 beforeEach(() => { store.clear(); visibility = 'visible'; location.replaced = undefined; });
 
-test('等待期间守护者被停掉（重绘），领到的会话照样交出', async () => {
+test('等待期间守望者被停掉（重绘），领到的会话照样交出', async () => {
   save();
   let release;
   const got = [];
@@ -104,8 +104,8 @@ test('页面整页重载后，接着原来那次登录等', async () => {
   assert.deepEqual(got, [session]);
 });
 
-// 会话只发一次：谁都不许绕开守护者自己去领，登录抽屉里再写轮询就会重演「点了邮件没登进」
-test('只有 pendingEmailLogin 能去领邮件登录的会话，且页面级挂着守护', () => {
+// 会话只发一次：谁都不许绕开守望者自己去领，登录抽屉里再写轮询就会重演「点了邮件没登进」
+test('只有 pendingEmailLogin 能去领邮件登录的会话，且页面级挂着守望', () => {
   const src = fileURLToPath(new URL('../src/', import.meta.url));
   const read = (f) => readFileSync(src + f, 'utf8');
   const users = readdirSync(src, { recursive: true })

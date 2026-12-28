@@ -1,0 +1,954 @@
+{
+  "version": 1,
+  "bookId": "lev",
+  "people": {
+    "moses": {
+      "zh": "摩西",
+      "figureId": "moses"
+    },
+    "aaron": {
+      "zh": "亚伦",
+      "figureId": "aaron"
+    },
+    "nadab": {
+      "zh": "拿答"
+    },
+    "abihu": {
+      "zh": "亚比户"
+    },
+    "eleazar": {
+      "zh": "以利亚撒"
+    },
+    "ithamar": {
+      "zh": "以他玛"
+    },
+    "mishael": {
+      "zh": "米沙利"
+    },
+    "elzaphan": {
+      "zh": "以利撒反"
+    }
+  },
+  "chapters": {
+    "1": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "燔祭的条例",
+        "event": "耶和华从会幕中呼叫摩西，晓谕献牛、羊、斑鸠或雏鸽为燔祭的礼仪与献祭之法。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 1:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 1:1"
+          },
+          {
+            "kind": "altar",
+            "ref": "利 1:5"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "2": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "素祭的条例",
+        "event": "耶和华晓谕献细面、烤饼与初熟之物为素祭之例，须浇油加乳香并配盐，不可有酵和蜜。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 2:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 2:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "3": [
+      {
+        "from": 1,
+        "to": 17,
+        "title": "平安祭的条例",
+        "event": "晓谕从牛群或羊群中献无残疾牲畜为平安祭之例，脂油归耶和华，不可吃血与脂油。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 3:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 3:2"
+          },
+          {
+            "kind": "altar",
+            "ref": "利 3:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "4": [
+      {
+        "from": 1,
+        "to": 35,
+        "title": "赎罪祭的条例",
+        "event": "耶和华晓谕受膏祭司、以色列全会众、官长与平民误犯诫命时，各按等次献赎罪祭之法。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 4:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 4:4"
+          },
+          {
+            "kind": "bronze_altar",
+            "ref": "利 4:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "5": [
+      {
+        "from": 1,
+        "to": 19,
+        "title": "赎愆祭的条例",
+        "event": "晓谕作见证不言、摸不洁之物、冒失起誓及在圣物上误犯等罪，当认罪并献赎罪祭与赎愆祭。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 5:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 5:12"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "6": [
+      {
+        "from": 1,
+        "to": 30,
+        "title": "赎愆祭与祭司献祭例",
+        "event": "晓谕于邻舍物上行诡诈当赔还本数另加五分之一；并吩咐亚伦和子孙守坛上火永不熄灭。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 6:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 6:9"
+          },
+          {
+            "kind": "tabernacle",
+            "ref": "利 6:16"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "7": [
+      {
+        "from": 1,
+        "to": 38,
+        "title": "各祭礼仪与祭司所得",
+        "event": "补充赎愆祭、平安祭的献法与感恩祭饼食限，重申禁吃脂油与血，并定摇祭胸与举祭腿归祭司。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 7:38",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 7:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "8": [
+      {
+        "from": 1,
+        "to": 36,
+        "title": "亚伦与众子受膏承接圣职",
+        "event": "摩西招聚会众在会幕门口，替亚伦和儿子洗身、穿圣衣、抹膏油并献祭，七日不出会幕门口。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕门口",
+        "placeRef": "利 8:3",
+        "cast": [
+          "moses",
+          "aaron",
+          "nadab",
+          "abihu",
+          "eleazar",
+          "ithamar"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 8:11"
+          },
+          {
+            "kind": "men",
+            "ref": "利 8:3"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "利 8:3"
+          },
+          {
+            "kind": "sheep",
+            "ref": "利 8:2"
+          },
+          {
+            "kind": "cattle",
+            "count": 1,
+            "ref": "利 8:2"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕门口"
+        }
+      }
+    ],
+    "9": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "亚伦初献祭与神火降临",
+        "event": "第八天亚伦按摩西吩咐为自己和百姓献祭，摩西与亚伦为民祝福；有火从耶和华面前烧尽祭物。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕坛前",
+        "placeRef": "利 9:1",
+        "cast": [
+          "moses",
+          "aaron",
+          "nadab",
+          "abihu",
+          "eleazar",
+          "ithamar"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 9:7"
+          },
+          {
+            "kind": "men",
+            "ref": "利 9:24"
+          },
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "利 9:5"
+          },
+          {
+            "kind": "sheep",
+            "ref": "利 9:2"
+          },
+          {
+            "kind": "lamb",
+            "ref": "利 9:3"
+          },
+          {
+            "kind": "cattle",
+            "count": 1,
+            "ref": "利 9:2"
+          },
+          {
+            "kind": "goat",
+            "count": 1,
+            "ref": "利 9:3"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕坛前"
+        }
+      }
+    ],
+    "10": [
+      {
+        "from": 1,
+        "to": 11,
+        "title": "拿答亚比户献凡火而死",
+        "event": "拿答和亚比户献耶和华未吩咐的凡火，有火出来烧灭他们；摩西命米沙利与以利撒反抬出营外。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕前",
+        "placeRef": "利 10:1",
+        "cast": [
+          "moses",
+          "aaron",
+          "nadab",
+          "abihu",
+          "eleazar",
+          "ithamar",
+          "mishael",
+          "elzaphan"
+        ],
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "利 10:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕前"
+        }
+      },
+      {
+        "from": 12,
+        "to": 20,
+        "title": "祭司圣物之争与体恤",
+        "event": "摩西吩咐亚伦与剩下的两子以利亚撒、以他玛在圣处吃素祭；亚伦以当日遭忧难解释未吃赎罪祭肉。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 10:12",
+        "cast": [
+          "moses",
+          "aaron",
+          "eleazar",
+          "ithamar"
+        ],
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 10:12"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "11": [
+      {
+        "from": 1,
+        "to": 47,
+        "title": "洁净与不洁净的活物",
+        "event": "耶和华向摩西、亚伦分别地上走兽、水中鱼类、空中飞鸟与地上爬物中可吃与不可吃的定例。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 11:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "12": [
+      {
+        "from": 1,
+        "to": 8,
+        "title": "妇人产后洁净条例",
+        "event": "晓谕妇人生产男孩或女孩后居家的洁净日数，满了之后当带羊羔或斑鸠雏鸽到会幕门口献祭。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 12:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 12:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "13": [
+      {
+        "from": 1,
+        "to": 59,
+        "title": "察验大麻风灾病的条例",
+        "event": "耶和华晓谕摩西、亚伦察验皮肤灾病、头癣与衣物发霉之法，定明何时隔离与何时判为不洁净。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 13:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "14": [
+      {
+        "from": 1,
+        "to": 57,
+        "title": "大麻风得洁净与房屋灾病",
+        "event": "晓谕患大麻风者得痊愈后取两只洁净鸟行洁净礼并献祭，以及察验房屋墙垣发霉洁净之法。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 14:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 14:11"
+          },
+          {
+            "kind": "altar",
+            "ref": "利 14:20"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "15": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "漏症与男女不洁条例",
+        "event": "耶和华晓谕摩西、亚伦有关男女患漏症、梦遗与经期不洁净及事后洗身献祭得洁净的定例。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 15:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 15:14"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "16": [
+      {
+        "from": 1,
+        "to": 34,
+        "title": "一年一次赎罪日的定例",
+        "event": "亚伦两子死后，神吩咐大祭司唯独七月初十赎罪日方可进至圣所，献赎罪祭并以阿撒泻勒羊担罪。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 16:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 16:7"
+          },
+          {
+            "kind": "ark_covenant",
+            "ref": "利 16:13"
+          },
+          {
+            "kind": "altar",
+            "ref": "利 16:12"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "17": [
+      {
+        "from": 1,
+        "to": 16,
+        "title": "宰杀地点与严禁吃血",
+        "event": "晓谕牛羊须牵到会幕门口献祭不可在田野献给鬼魔，并严禁以色列人与寄居者吃血，因生命在血中。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 17:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 17:4"
+          },
+          {
+            "kind": "altar",
+            "ref": "利 17:6"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      }
+    ],
+    "18": [
+      {
+        "from": 1,
+        "to": 30,
+        "title": "不可效法外邦恶俗与乱伦",
+        "event": "神警戒以色列人不可效法埃及与迦南地的恶俗，严禁近亲相奸、拜摩洛焚烧儿女与一切可憎之事。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 18:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "19": [
+      {
+        "from": 1,
+        "to": 37,
+        "title": "你们要圣洁与爱人如己",
+        "event": "重申孝敬父母、守安息日、留地角拾穗顾念穷人、不可欺压寄居者与不可报仇，当爱人如己。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 19:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "ref": "利 19:21"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "20": [
+      {
+        "from": 1,
+        "to": 27,
+        "title": "干犯圣洁与治罪条例",
+        "event": "晓谕将儿女献给摩洛、交鬼行巫术、咒骂父母与行奸淫乱伦者的刑罚，呼召百姓归耶和华为圣。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 20:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "21": [
+      {
+        "from": 1,
+        "to": 24,
+        "title": "祭司与大祭司的圣洁条例",
+        "event": "晓谕亚伦子孙作祭司不可沾染死尸、婚姻须守圣洁，大祭司与有生理残疾者服事圣所的规例。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 21:1",
+        "cast": [
+          "moses",
+          "aaron"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 21:23"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "22": [
+      {
+        "from": 1,
+        "to": 33,
+        "title": "吃圣物与献无残疾祭牲",
+        "event": "吩咐亚伦和子孙洁净方吃圣物，凡献给耶和华的牛羊皆须无残疾，并定母畜与子不可同日宰杀。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 22:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "altar",
+            "ref": "利 22:22"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "23": [
+      {
+        "from": 1,
+        "to": 44,
+        "title": "耶和华的七大节期",
+        "event": "晓谕安息日、逾越节、无酵节、初熟节、五旬节、吹角节、赎罪日与住棚节的圣会与献祭定例。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 23:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "shofar",
+            "ref": "利 23:24"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "24": [
+      {
+        "from": 1,
+        "to": 9,
+        "title": "圣所灯台橄榄油与陈设饼",
+        "event": "吩咐百姓拿清橄榄油使灯常明，并每安息日更换十二个陈设饼摆在耶和华面前，归祭司在圣处吃。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山会幕",
+        "placeRef": "利 24:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "tabernacle",
+            "count": 1,
+            "ref": "利 24:3"
+          },
+          {
+            "kind": "ark_covenant",
+            "count": 1,
+            "ref": "利 24:3"
+          },
+          {
+            "kind": "menorah",
+            "count": 1,
+            "ref": "利 24:4"
+          },
+          {
+            "kind": "showbread",
+            "count": 1,
+            "ref": "利 24:6"
+          },
+          {
+            "kind": "frankincense",
+            "ref": "利 24:7"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山会幕"
+        }
+      },
+      {
+        "from": 10,
+        "to": 23,
+        "title": "咒诅圣名者被带出营外打死",
+        "event": "一以色列妇人之子与人争斗时亵渎圣名，被押至营外，照耶和华吩咐众人用石头将他打死。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山营外",
+        "placeRef": "利 24:14",
+        "cast": [
+          "moses"
+        ],
+        "scene": [
+          {
+            "kind": "men",
+            "ref": "利 24:23"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山以色列营外；台口取会幕营地西北外缘示意。",
+        "stage": {
+          "lat": 28.562,
+          "lon": 33.956,
+          "label": "西奈山营外",
+          "clearKm": 5
+        }
+      }
+    ],
+    "25": [
+      {
+        "from": 1,
+        "to": 55,
+        "title": "安息年与五十年禧年条例",
+        "event": "耶和华在西奈山晓谕每七年守安息年、第五十年吹角宣告禧年，各归产业与释奴，并顾念贫乏弟兄。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 25:1",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "scene": [
+          {
+            "kind": "shofar",
+            "ref": "利 25:9"
+          }
+        ],
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "26": [
+      {
+        "from": 1,
+        "to": 46,
+        "title": "遵命蒙福与悖逆遭灾之约",
+        "event": "重申禁拜偶像、守安息日，宣告顺服必赐雨水丰收平安，悖逆则遭刀剑饥荒被掳，仍念列祖之约。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 26:46",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ],
+    "27": [
+      {
+        "from": 1,
+        "to": 34,
+        "title": "还愿估价与十一奉献条例",
+        "event": "晓谕人许特愿将人、牲畜、房屋或田地归耶和华时的估价与赎回定例，并地上出产与牛羊十分之一归神。",
+        "placeId": "ex_sinai",
+        "placeLabel": "西奈山",
+        "placeRef": "利 27:34",
+        "cast": [
+          "moses"
+        ],
+        "quiet": true,
+        "approx": true,
+        "placeNote": "经文记在西奈山（西奈旷野）会幕营地，未记精确经纬度；台口取传统西奈山北侧拉哈平原，只作示意。",
+        "stage": {
+          "lat": 28.556,
+          "lon": 33.962,
+          "clearKm": 5,
+          "label": "西奈山"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+ "book": "mark",
+ "chapter": 13,
+ "status": "reviewed",
+ "description": "耶稣从殿里出来时，门徒赞叹石头和殿宇的宏伟，主预言将来没有一块石头留在石头上不被拆毁。随后在橄榄山上对圣殿而坐，彼得、雅各、约翰和安得烈暗暗问预兆；主劝勉谨慎免受迷惑，讲论打仗、在公会君王前圣灵赐话、大灾难、人子驾云有大能力大荣耀降临与无花果树的比方，最后吩咐众人警醒祈祷。",
+ "place": {
+  "id": "gp_bethany_olives",
+  "zh": "圣殿与橄榄山",
+  "ref": "可 13:1"
+ },
+ "time": {
+  "zh": "日间",
+  "ref": "可 13:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "temple",
+   "asset": "building.temple_herod_hd",
+   "anchor": "back-left",
+   "at": [
+    -2.8,
+    -2.0
+   ],
+   "scale": 1.4,
+   "action": "希律大殿宇与巨石，耶稣出殿预言其必被拆毁，又在橄榄山对圣殿而坐",
+   "ref": "可 13:1",
+   "verses": "1-37",
+   "registered": true
+  },
+  {
+   "id": "olive_grove",
+   "asset": "flora.olive_leaf",
+   "anchor": "right",
+   "at": [
+    2.6,
+    -1.6
+   ],
+   "action": "橄榄山上的橄榄林",
+   "ref": "可 13:3",
+   "verses": "3-37",
+   "registered": true
+  },
+  {
+   "id": "jesus_temple",
+   "asset": "person.jesus.adult",
+   "anchor": "left",
+   "at": [
+    -2.4,
+    -0.3
+   ],
+   "action": "从殿里出来，预言将来没有一块石头留在石头上不被拆毁",
+   "ref": "可 13:2",
+   "verses": "1-2",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciple_temple",
+   "asset": "person.apostle.placeholder",
+   "anchor": "left",
+   "at": [
+    -1.5,
+    0.1
+   ],
+   "action": "从殿里出来时赞叹这是何等的石头、何等的殿宇",
+   "ref": "可 13:1",
+   "verses": "1-2",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.4
+   ],
+   "action": "在橄榄山上对圣殿而坐，论末期预兆与警醒祈祷",
+   "ref": "可 13:3",
+   "verses": "3-37",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_temple"
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -0.6,
+    0.4
+   ],
+   "action": "与雅各、约翰、安得烈暗暗问主预兆并静听讲论",
+   "ref": "可 13:3",
+   "verses": "3-37",
+   "registered": true,
+   "label": "彼得"
+  },
+  {
+   "id": "james_zebedee",
+   "asset": "person.james_zebedee.apostle",
+   "anchor": "center",
+   "at": [
+    0.1,
+    0.7
+   ],
+   "action": "暗暗问主预兆并静听橄榄山讲论",
+   "ref": "可 13:3",
+   "verses": "3-37",
+   "registered": true,
+   "label": "雅各"
+  },
+  {
+   "id": "john",
+   "asset": "person.john.apostle",
+   "anchor": "front-right",
+   "at": [
+    0.85,
+    0.6
+   ],
+   "action": "暗暗问主预兆并静听橄榄山讲论",
+   "ref": "可 13:3",
+   "verses": "3-37",
+   "registered": true,
+   "label": "约翰"
+  },
+  {
+   "id": "andrew",
+   "asset": "person.andrew.apostle",
+   "anchor": "right",
+   "at": [
+    1.5,
+    0.2
+   ],
+   "action": "暗暗问主预兆并静听橄榄山讲论",
+   "ref": "可 13:3",
+   "verses": "3-37",
+   "registered": true,
+   "label": "安得烈"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "出殿预言大殿石头不被留块",
+   "focus": [
+    "temple",
+    "jesus_temple",
+    "disciple_temple"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-23",
+   "title": "橄榄山对圣殿而坐论灾难预兆",
+   "focus": [
+    "temple",
+    "olive_grove",
+    "jesus",
+    "peter",
+    "james_zebedee",
+    "john",
+    "andrew"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "24-37",
+   "title": "人子降临与嘱咐众人警醒",
+   "focus": [
+    "jesus",
+    "peter",
+    "james_zebedee",
+    "john",
+    "andrew",
+    "olive_grove"
+   ]
+  }
+ ]
+}

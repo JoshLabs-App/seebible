@@ -509,7 +509,7 @@ export function buildTabernacleMuseum3D(pal: ArchColorPalette): BuiltBiblicalStr
 
   buildPriest(18.5, 4.2, true); // 大祭司行于铜洗濯盆与祭坛旁
   buildPriest(27.0, 5.0, false); // 祭司在铜祭坛前事奉
-  buildPriest(55.5, 5.5, false); // 东门外守护祭司（比例参照）
+  buildPriest(55.5, 5.5, false); // 东门外守望祭司（比例参照）
 
   // 拆解模式黄铜导引杆
   const guideGroup = new THREE.Group();

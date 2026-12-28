@@ -1,0 +1,49 @@
+{
+  "book": "heb",
+  "chapter": 8,
+  "status": "reviewed",
+  "description": "指我们的大祭司坐天上至大者宝座右边，在主所支真帐幕作执事；摩西造幕乃照山上样式，耶稣凭更美应许作更美之约中保。引经指前约有缺欠，主另与以色列和犹大家立新约，将律法放在里面写在心上、宽恕不义不再记念罪愆，使渐旧前约快归无有。",
+  "place": {
+    "id": "ap_jerusalem",
+    "zh": "耶路撒冷一带（拟）",
+    "ref": "来 1:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "来 8:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        0,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "来 8:1",
+      "verses": "1-13",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "天上真帐幕更美之约中保",
+      "focus": [
+        "epistle_scroll"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-13",
+      "title": "另立新约将律法写在心上",
+      "focus": [
+        "epistle_scroll"
+      ]
+    }
+  ]
+}

@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFont
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_OUT = Path("/Users/you/.gemini/antigravity/brain/cfa74327-a981-405b-8445-b667e93046dd/qa-sheets/jerusalem_living_audit.jpg")
+DEFAULT_OUT = Path("/Users/joshua/.gemini/antigravity/brain/cfa74327-a981-405b-8445-b667e93046dd/qa-sheets/jerusalem_living_audit.jpg")
 
 VIEWS = [
     ("1_macro", "1. 宏观全城 · 护坡接地/无现代路网", "book=1kgs&ch=8&tab=read", 31.7780, 35.2354, 13.4, 54, -22),

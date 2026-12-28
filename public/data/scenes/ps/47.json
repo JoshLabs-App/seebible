@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 47,
+  "status": "reviewed",
+  "description": "可拉后裔呼召万民拍掌、用夸胜声音向神呼喊，称颂可畏的至高耶和华是治理全地的大君王；在喊声与角声相送中神上升坐圣宝座，治理万国，连列邦的君王也聚集作亚伯拉罕之神的民。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 47:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 47:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 47:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "可拉后裔"
+    },
+    {
+      "id": "shofar",
+      "asset": "prop.shofar",
+      "anchor": "front-right",
+      "at": [
+        1.5,
+        0.5
+      ],
+      "action": "经文提及吹角赞美或节期角声",
+      "ref": "诗 47:5",
+      "verses": "5-9",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "万民拍掌颂赞治理全地大君王",
+      "focus": [
+        "korah_sons",
+        "shofar"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

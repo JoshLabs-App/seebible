@@ -1,0 +1,65 @@
+{
+ "book": "amos",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "犹大王乌西雅、以色列王耶罗波安在位时，大地震前二年，提哥亚牧人中的阿摩司得默示论以色列，宣告耶和华必从锡安吼叫发声。；接连宣告大马色、迦萨、推罗、以东、亚扪三番四次犯罪行残暴、卖民或剖孕妇，神必降火烧灭其宫殿，使王和首领一同被掳。（非叙事神谕与异象章，安静宣讲背景，不将异象或比喻画成实物。）",
+ "place": {
+  "id": "ke_tekoa",
+  "zh": "提哥亚",
+  "ref": "摩 1:1"
+ },
+ "time": {
+  "zh": "大地震前二年",
+  "ref": "摩 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "amos",
+   "asset": "person.amos.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "提哥亚牧人先知阿摩司宣讲神谕",
+   "ref": "摩 1:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "阿摩司"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录阿摩司所宣讲默示的书卷",
+   "ref": "摩 1:1",
+   "verses": "1-15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-2",
+   "title": "提哥亚牧人阿摩司得默示",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "3-15",
+   "title": "宣判大马色等五国残暴之罪",
+   "focus": [
+    "amos",
+    "scroll"
+   ]
+  }
+ ]
+}

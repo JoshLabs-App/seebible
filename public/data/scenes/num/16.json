@@ -1,0 +1,303 @@
+{
+ "book": "num",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "可拉与大坍、亚比兰并二百五十首领攻击摩西、亚伦，次日各拿香炉站在会幕门前；摩西领长老到大坍、亚比兰帐棚前吩咐众人离开，话音刚落脚下地裂吞灭叛党家眷，又有火从耶和华出来烧灭献香二百五十人。以利亚撒捡铜香炉锤片包坛；次日会众发怨言遭瘟疫，亚伦照摩西命急拿盛火炭加香的香炉跑到会中赎罪，瘟疫止住。",
+ "place": {
+  "id": "ex_kadesh",
+  "zh": "旷野营地会幕前",
+  "ref": "民 16:18"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 16:18",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-50",
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "at": [
+    0,
+    -2.5
+   ],
+   "action": "会幕门前，云彩遮盖荣光显现",
+   "ref": "民 16:18",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-50",
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "at": [
+    -2.4,
+    -0.7
+   ],
+   "action": "以铜香炉锤片包坛、亚伦取火炭之处",
+   "ref": "民 16:38",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "24-33",
+   "id": "rebel_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    3.2,
+    -0.8
+   ],
+   "action": "大坍、亚比兰的帐棚",
+   "ref": "民 16:26",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "17-39",
+   "id": "censers",
+   "asset": "prop.golden_censer",
+   "at": [
+    1.1,
+    -0.5
+   ],
+   "count": 2,
+   "spread": 0.6,
+   "action": "可拉一党献香的铜香炉（经文共二百五十个）",
+   "ref": "民 16:17",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "35-35",
+   "id": "fire_judgment",
+   "asset": "prop.pillar_of_fire",
+   "at": [
+    1.1,
+    -1.1
+   ],
+   "action": "有火从耶和华那里出来烧灭献香二百五十人",
+   "ref": "民 16:35",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "42-45",
+   "id": "pillar_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.7
+   ],
+   "action": "次日云彩遮盖会幕、荣光显现",
+   "ref": "民 16:42",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-50",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    -1.1,
+    0.4
+   ],
+   "action": "俯伏在地、往大坍亚比兰帐棚宣告并命亚伦速去赎罪",
+   "ref": "民 16:4",
+   "label": "摩西",
+   "walk": [
+    {
+     "from": 25,
+     "at": [
+      1.5,
+      0
+     ]
+    },
+    {
+     "from": 43,
+     "at": [
+      -1,
+      -0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-45",
+   "id": "aaron_early",
+   "asset": "person.aaron.elder",
+   "at": [
+    -0.2,
+    0.4
+   ],
+   "action": "同摩西站在会幕门前俯伏代求",
+   "ref": "民 16:18",
+   "label": "亚伦",
+   "walk": [
+    {
+     "from": 43,
+     "at": [
+      -0.1,
+      -0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "46-50",
+   "id": "aaron_censer",
+   "asset": "person.aaron_elder_censer_atonement",
+   "at": [
+    -1.8,
+    -0.3
+   ],
+   "action": "拿盛坛火加香的香炉跑到会中为民赎罪止瘟疫",
+   "ref": "民 16:47",
+   "label": "亚伦",
+   "enterFrom": "aaron_early",
+   "walk": [
+    {
+     "from": 47,
+     "at": [
+      0.2,
+      1.5
+     ]
+    },
+    {
+     "from": 50,
+     "at": [
+      -0.3,
+      -0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-35",
+   "id": "korah",
+   "asset": "person.levite_ephraim.prime",
+   "at": [
+    1,
+    0.5
+   ],
+   "action": "可拉聚众拿香炉攻击摩西亚伦（缺单人专属像，暂用利未人像）",
+   "ref": "民 16:1",
+   "label": "可拉",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-33",
+   "id": "dathan",
+   "asset": "person.dathan.reubenite",
+   "at": [
+    2.7,
+    0.2
+   ],
+   "action": "流便子孙大坍站在帐棚门口被地裂吞灭（缺像，暂用通用像）",
+   "ref": "民 16:27",
+   "label": "大坍",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-33",
+   "id": "abiram",
+   "asset": "person.abiram.reubenite",
+   "at": [
+    3.5,
+    0.3
+   ],
+   "action": "流便子孙亚比兰站在帐棚门口被地裂吞灭（缺像，暂用通用像）",
+   "ref": "民 16:27",
+   "label": "亚比兰",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "37-40",
+   "id": "eleazar",
+   "asset": "person.eleazar.prime",
+   "at": [
+    -1.9,
+    0.6
+   ],
+   "action": "从火中捡起铜香炉令人锤片包坛",
+   "ref": "民 16:37",
+   "label": "以利亚撒",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-50",
+   "id": "congregation",
+   "asset": "person.group_israel_tribes_elders",
+   "at": [
+    0.2,
+    2.2
+   ],
+   "action": "全会众先远离叛党帐棚，次日怨言遇瘟疫蒙赎罪止息",
+   "ref": "民 16:19",
+   "label": "全会众",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-22",
+   "title": "可拉一党持香炉聚集攻讦",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "aaron_early",
+    "korah",
+    "censers",
+    "congregation"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "23-35",
+   "title": "地裂吞灭大坍亚比兰与天火烧党",
+   "focus": [
+    "rebel_tent",
+    "moses",
+    "dathan",
+    "abiram",
+    "korah",
+    "fire_judgment"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "36-40",
+   "title": "以利亚撒捡铜香炉锤片包坛",
+   "focus": [
+    "altar_burnt",
+    "eleazar",
+    "censers"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "41-50",
+   "title": "瘟疫发作与亚伦持香炉止灾",
+   "focus": [
+    "tabernacle",
+    "pillar_cloud",
+    "altar_burnt",
+    "moses",
+    "aaron_censer",
+    "congregation"
+   ]
+  }
+ ]
+}

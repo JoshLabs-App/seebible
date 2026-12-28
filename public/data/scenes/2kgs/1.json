@@ -1,0 +1,306 @@
+{
+  "book": "2kgs",
+  "chapter": 1,
+  "status": "reviewed",
+  "description": "亚哈死后摩押背叛。亚哈谢在撒玛利亚从楼上栏杆掉下病了，差使者去问以革伦神巴力西卜；以利亚迎着使者责问，使者回禀王，王知道是身穿毛衣、腰束皮带的提斯比人以利亚。王连差两队五十夫长带五十人上山捉拿坐在山顶的以利亚，皆被天火烧灭；第三位五十夫长双膝跪求，以利亚随他下去对王宣告必死，亚哈谢果然死了，因没有儿子，兄弟约兰接续作王。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "撒玛利亚 · 境内山顶",
+    "ref": "王下 1:2"
+  },
+  "time": {
+    "zh": "亚哈谢卧病至死（经文未记具体日期）",
+    "ref": "王下 1:2",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "palace",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -1.6
+      ],
+      "action": "亚哈谢在撒玛利亚王宫楼上栏杆掉下来",
+      "ref": "王下 1:2",
+      "verses": "2-8",
+      "registered": true
+    },
+    {
+      "id": "ahaziah",
+      "asset": "person.ahaziah_israel.king",
+      "anchor": "center",
+      "at": [
+        -1.5,
+        -0.5
+      ],
+      "action": "跌伤卧病，差使者去问巴力西卜",
+      "ref": "王下 1:2",
+      "verses": "2-8",
+      "registered": true,
+      "label": "亚哈谢"
+    },
+    {
+      "id": "msg_road",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "奉王命去问以革伦神巴力西卜的使者，在路上被以利亚拦住",
+      "ref": "王下 1:2",
+      "verses": "2-4",
+      "registered": true,
+      "label": "使者",
+      "count": 3,
+      "spread": 0.6
+    },
+    {
+      "id": "elijah_road",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        1.9,
+        0.2
+      ],
+      "action": "迎着撒玛利亚王的使者责问",
+      "ref": "王下 1:3",
+      "verses": "3-4",
+      "registered": true,
+      "label": "以利亚"
+    },
+    {
+      "id": "msg_back",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "使者回来见王，转述迎面之人的话",
+      "ref": "王下 1:5",
+      "verses": "5-8",
+      "registered": true,
+      "label": "使者",
+      "count": 3,
+      "spread": 0.6,
+      "enterFrom": "msg_road"
+    },
+    {
+      "id": "elijah_hill",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -0.8
+      ],
+      "action": "正坐在山顶上",
+      "ref": "王下 1:9",
+      "verses": "9-14",
+      "registered": true,
+      "label": "以利亚"
+    },
+    {
+      "id": "cap1",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.1
+      ],
+      "action": "第一位五十夫长上山，说王吩咐你下来",
+      "ref": "王下 1:9",
+      "verses": "9-10",
+      "registered": true,
+      "label": "五十夫长"
+    },
+    {
+      "id": "men1",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.4
+      ],
+      "action": "五十夫长带领的五十人（小群示意）",
+      "ref": "王下 1:9",
+      "verses": "9-10",
+      "registered": true,
+      "label": "五十人",
+      "count": 10,
+      "spread": 0.6
+    },
+    {
+      "id": "fire1",
+      "asset": "prop.carmel_fire_from_heaven",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.2
+      ],
+      "action": "火从天上降下来，烧灭五十夫长和他那五十人",
+      "ref": "王下 1:10",
+      "verses": "10",
+      "registered": true
+    },
+    {
+      "id": "cap2",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        1.4,
+        0.1
+      ],
+      "action": "第二位五十夫长上山，说王吩咐你快快下来",
+      "ref": "王下 1:11",
+      "verses": "11-12",
+      "registered": true,
+      "label": "五十夫长"
+    },
+    {
+      "id": "men2",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.4
+      ],
+      "action": "第二队五十人（小群示意）",
+      "ref": "王下 1:11",
+      "verses": "11-12",
+      "registered": true,
+      "label": "五十人",
+      "count": 10,
+      "spread": 0.6
+    },
+    {
+      "id": "fire2",
+      "asset": "prop.carmel_fire_from_heaven",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.2
+      ],
+      "action": "神的火从天上降下来，烧灭五十夫长和他那五十人",
+      "ref": "王下 1:12",
+      "verses": "12",
+      "registered": true
+    },
+    {
+      "id": "cap3",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.2
+      ],
+      "action": "第三位五十夫长双膝跪在以利亚面前哀求",
+      "ref": "王下 1:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "五十夫长"
+    },
+    {
+      "id": "men3",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.4
+      ],
+      "action": "第三队五十人（小群示意）",
+      "ref": "王下 1:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "五十人",
+      "count": 10,
+      "spread": 0.6
+    },
+    {
+      "id": "cap3_down",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "同以利亚下去见王",
+      "ref": "王下 1:15",
+      "verses": "15",
+      "registered": true,
+      "label": "五十夫长",
+      "enterFrom": "cap3"
+    },
+    {
+      "id": "elijah_king",
+      "asset": "person.elijah.prophet",
+      "anchor": "center",
+      "at": [
+        0.0,
+        0.0
+      ],
+      "action": "起来同着他下去见王，对王宣告必不下所上的床",
+      "ref": "王下 1:15",
+      "verses": "15-16",
+      "registered": true,
+      "label": "以利亚",
+      "enterFrom": "elijah_hill"
+    },
+    {
+      "id": "ahaziah_end",
+      "asset": "person.ahaziah_israel.king",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        -0.6
+      ],
+      "action": "听以利亚宣告后果然死了",
+      "ref": "王下 1:16",
+      "verses": "16-17",
+      "registered": true,
+      "label": "亚哈谢"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-8",
+      "title": "亚哈谢跌伤差人问巴力西卜",
+      "focus": [
+        "palace",
+        "ahaziah",
+        "msg_road",
+        "elijah_road",
+        "msg_back"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "9-14",
+      "title": "两队五十人被天火烧灭",
+      "focus": [
+        "elijah_hill",
+        "cap1",
+        "men1",
+        "fire1",
+        "cap2",
+        "men2",
+        "fire2",
+        "cap3",
+        "men3"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "15-18",
+      "title": "以利亚下见王宣告必死",
+      "focus": [
+        "cap3_down",
+        "elijah_king",
+        "ahaziah_end"
+      ]
+    }
+  ]
+}

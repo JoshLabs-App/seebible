@@ -1,0 +1,70 @@
+{
+ "book": "lev",
+ "chapter": 27,
+ "status": "reviewed",
+ "description": "耶和华在西奈山对摩西晓谕许愿估价、赎回分别为圣之物、永献之物与地上出产并牛羊十分之一归耶和华为圣的条例。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 27:34"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 27:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 27:34",
+   "verses": "1-34",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 27:1",
+   "verses": "1-34",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.8,
+    -0.5
+   ],
+   "action": "西奈山营地",
+   "ref": "利 27:34",
+   "verses": "1-34",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-34",
+   "title": "还愿估价与十一奉献条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "camp_tent"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,534 @@
+{
+ "book": "mark",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "耶稣来到家乡拿撒勒在安息日会堂教训人，却被乡人厌弃，就往周围乡村去。随即两个两个差遣十二个门徒出去传道赶鬼。希律王听见耶稣名声疑为他所斩的施洗约翰复活，记叙希律生日筵上希罗底女儿跳舞悦王起誓，护卫兵遂在监里斩了约翰。使徒聚集回来后，耶稣带他们坐船往野地，众人步行先到；天晚时拿五个饼、两条鱼望天祝福擘开喂饱五千男人，余碎装满十二篮子。夜里约有四更天在海面上走向摇橹甚苦的门徒，上船风就住了，随后靠岸革尼撒勒，摸主衣䍁的病人都好了。",
+ "place": {
+  "id": "gp_bethsaida",
+  "zh": "拿撒勒、伯赛大野地与革尼撒勒海边",
+  "ref": "可 6:1, 32, 53"
+ },
+ "time": {
+  "zh": "安息日至夜里四更天",
+  "ref": "可 6:2, 48",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "synagogue_nazareth",
+   "asset": "building.synagogue",
+   "anchor": "left",
+   "at": [
+    -3.6,
+    -2.5
+   ],
+   "scale": 1.3,
+   "action": "拿撒勒会堂",
+   "ref": "可 6:2",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "jesus_nazareth",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -3.6,
+    -1.1
+   ],
+   "action": "安息日在拿撒勒会堂教训人，后往周围乡村并差遣十二门徒",
+   "ref": "可 6:2",
+   "verses": "1-13",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -2.6,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_nazareth",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -4.6,
+    -1.2
+   ],
+   "count": 1,
+   "action": "跟从耶稣来到家乡拿撒勒",
+   "ref": "可 6:1",
+   "verses": "1-6",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd_nazareth",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "far",
+   "at": [
+    -2.6,
+    -1.6
+   ],
+   "action": "会堂众人听见希奇却厌弃耶稣，另有几个病人得按手医治",
+   "ref": "可 6:2",
+   "verses": "2-5",
+   "registered": true,
+   "label": "乡人"
+  },
+  {
+   "id": "twelve_send",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.5,
+    -0.9
+   ],
+   "count": 1,
+   "action": "奉差遣两个两个轻装出去传悔改、赶鬼并用油抹病人治好许多",
+   "ref": "可 6:7",
+   "verses": "7-13",
+   "registered": true,
+   "label": "十二门徒",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      -0.3,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "herod_palace",
+   "asset": "building.palace_rock",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -2.6
+   ],
+   "scale": 1.3,
+   "action": "希律王摆设生日筵席的王宫",
+   "ref": "可 6:21",
+   "verses": "14-29",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "right",
+   "at": [
+    3.2,
+    -1.3
+   ],
+   "action": "希律生日摆设筵席",
+   "ref": "可 6:21",
+   "verses": "21-28",
+   "registered": true
+  },
+  {
+   "id": "herod",
+   "asset": "person.herod_antipas.king",
+   "anchor": "right",
+   "at": [
+    2.3,
+    -1.4
+   ],
+   "action": "听见耶稣名声疑约翰复活，生日筵席起誓下令斩施洗约翰",
+   "ref": "可 6:21",
+   "verses": "14-28",
+   "registered": true,
+   "label": "希律王"
+  },
+  {
+   "id": "herodias",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "right",
+   "at": [
+    4.1,
+    -1.5
+   ],
+   "action": "怀恨施洗约翰，教唆女儿求取约翰的头",
+   "ref": "可 6:19",
+   "verses": "17-28",
+   "registered": true,
+   "label": "希罗底"
+  },
+  {
+   "id": "herodias_daughter",
+   "asset": "person.herodias_daughter.young",
+   "anchor": "front-right",
+   "at": [
+    3.2,
+    -0.5
+   ],
+   "action": "进来跳舞使希律与同席人欢喜，求将约翰的头放在盘子里给她",
+   "ref": "可 6:22",
+   "verses": "22-28",
+   "registered": true,
+   "label": "希罗底女"
+  },
+  {
+   "id": "herod_guests",
+   "asset": "person.royal_official.adult",
+   "anchor": "right",
+   "at": [
+    1.8,
+    -2.1
+   ],
+   "action": "同席的大臣、千夫长并加利利作首领的",
+   "ref": "可 6:21",
+   "verses": "21-26",
+   "registered": true,
+   "label": "大臣首领"
+  },
+  {
+   "id": "herod_guard",
+   "asset": "person.centurion_roman.adult",
+   "anchor": "right",
+   "at": [
+    4.6,
+    -1.9
+   ],
+   "action": "奉王命去在监里斩了约翰，把头放在盘子里拿来给女子",
+   "ref": "可 6:27",
+   "verses": "27-28",
+   "registered": true,
+   "label": "护卫兵",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      5.0,
+      -2.2
+     ]
+    },
+    {
+     "from": 28,
+     "at": [
+      3.9,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prison_chains",
+   "asset": "prop.prison_chains",
+   "anchor": "right",
+   "at": [
+    5.6,
+    -2.4
+   ],
+   "action": "施洗约翰被锁在监里的链锁",
+   "ref": "可 6:17",
+   "verses": "17-27",
+   "registered": true
+  },
+  {
+   "id": "john_baptist",
+   "asset": "person.john_baptist.adult",
+   "anchor": "back-left",
+   "at": [
+    5.8,
+    -1.7
+   ],
+   "action": "因指斥希律娶兄弟之妻被锁在监里，后在监里被斩",
+   "ref": "可 6:18",
+   "verses": "17-29",
+   "registered": true,
+   "label": "施洗约翰"
+  },
+  {
+   "id": "john_disciples",
+   "asset": "person.apostle.placeholder",
+   "anchor": "right",
+   "at": [
+    5.0,
+    -1.0
+   ],
+   "action": "听见就来把施洗约翰的尸首领去，葬在坟墓里",
+   "ref": "可 6:29",
+   "verses": "29",
+   "registered": true,
+   "label": "约翰门徒"
+  },
+  {
+   "id": "john_tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "right",
+   "at": [
+    6.2,
+    -2.6
+   ],
+   "action": "安葬施洗约翰尸首的坟墓",
+   "ref": "可 6:29",
+   "verses": "29",
+   "registered": true
+  },
+  {
+   "id": "boat_wilderness",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    2.0
+   ],
+   "scale": 1.6,
+   "action": "载耶稣和使徒暗暗往伯赛大旷野野地的小船（紧贴岸边）",
+   "ref": "可 6:32",
+   "verses": "32-44",
+   "registered": true
+  },
+  {
+   "id": "jesus_feeding",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.7
+   ],
+   "action": "怜悯众人开口教训许多道理，拿五个饼两条鱼望天祝福擘开",
+   "ref": "可 6:41",
+   "verses": "30-44",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "twelve_feeding",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-left",
+   "at": [
+    -1.5,
+    -0.9
+   ],
+   "count": 1,
+   "action": "聚集汇报后分饼和鱼给众人，收拾碎饼碎鱼装满十二个篮子",
+   "ref": "可 6:30",
+   "verses": "30-44",
+   "registered": true,
+   "label": "十二使徒",
+   "enterFrom": "twelve_send"
+  },
+  {
+   "id": "bread_fish",
+   "asset": "prop.bread_wine",
+   "anchor": "front-right",
+   "at": [
+    0.1,
+    -0.4
+   ],
+   "action": "五个饼与两条鱼，分给五千男人吃饱，余碎装满十二个篮子",
+   "ref": "可 6:38",
+   "verses": "38-43",
+   "registered": true
+  },
+  {
+   "id": "crowd_feeding",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    1.4,
+    -0.9
+   ],
+   "count": 1,
+   "action": "从各城步行先赶到，一排一排坐在青草地上吃饱",
+   "ref": "可 6:39",
+   "verses": "33-44",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "boat_gennesaret",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    1.2,
+    2.0
+   ],
+   "scale": 1.6,
+   "action": "门徒夜间摇橹逆风之船，耶稣上船风住后靠岸革尼撒勒（紧贴岸边）",
+   "ref": "可 6:45",
+   "verses": "45-56",
+   "registered": true
+  },
+  {
+   "id": "jesus_night",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -1.8
+   ],
+   "action": "辞别众人上山祷告，四更天履海走向门徒上船，靠岸革尼撒勒治病",
+   "ref": "可 6:48",
+   "verses": "45-56",
+   "registered": true,
+   "label": "耶稣",
+   "enterFrom": "jesus_feeding",
+   "walk": [
+    {
+     "from": 48,
+     "at": [
+      0.8,
+      -0.4
+     ]
+    },
+    {
+     "from": 53,
+     "at": [
+      0.0,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disciples_boat",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "left",
+   "at": [
+    1.6,
+    -0.3
+   ],
+   "count": 1,
+   "action": "上船渡海逆风摇橹惊慌，见主上船风住十分惊奇，随后靠岸革尼撒勒",
+   "ref": "可 6:48",
+   "verses": "45-56",
+   "registered": true,
+   "label": "门徒",
+   "enterFrom": "twelve_feeding",
+   "walk": [
+    {
+     "from": 53,
+     "at": [
+      -0.9,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bed_mat",
+   "asset": "prop.bed_mat_paralytic",
+   "anchor": "front-right",
+   "at": [
+    1.2,
+    -0.9
+   ],
+   "action": "众人用褥子抬到耶稣那里的病人褥子",
+   "ref": "可 6:55",
+   "verses": "55-56",
+   "registered": true
+  },
+  {
+   "id": "sick_crowd",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-right",
+   "at": [
+    1.0,
+    -1.2
+   ],
+   "action": "在革尼撒勒街市被用褥子抬来，摸主衣裳䍁子就都好了",
+   "ref": "可 6:55",
+   "verses": "54-56",
+   "registered": true,
+   "label": "病人"
+  },
+  {
+   "id": "gennesaret_crowd",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    2.2,
+    -1.1
+   ],
+   "count": 1,
+   "action": "认得是耶稣，跑遍那一带地方将病人抬来求摸衣䍁",
+   "ref": "可 6:54",
+   "verses": "54-56",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "家乡拿撒勒会堂被厌弃",
+   "focus": [
+    "synagogue_nazareth",
+    "jesus_nazareth",
+    "disciples_nazareth",
+    "crowd_nazareth"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-13",
+   "title": "差遣十二门徒两两轻装出去",
+   "focus": [
+    "jesus_nazareth",
+    "twelve_send"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "14-29",
+   "title": "希律生日筵席斩施洗约翰",
+   "focus": [
+    "herod_palace",
+    "dining_table",
+    "herod",
+    "herodias",
+    "herodias_daughter",
+    "herod_guests",
+    "herod_guard",
+    "prison_chains",
+    "john_baptist",
+    "john_disciples",
+    "john_tomb"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "30-44",
+   "title": "伯赛大野地五饼二鱼饱五千人",
+   "focus": [
+    "boat_wilderness",
+    "jesus_feeding",
+    "twelve_feeding",
+    "bread_fish",
+    "crowd_feeding"
+   ]
+  },
+  {
+   "id": "s5",
+   "verses": "45-52",
+   "title": "夜间履海走向门徒风浪止息",
+   "focus": [
+    "boat_gennesaret",
+    "jesus_night",
+    "disciples_boat"
+   ]
+  },
+  {
+   "id": "s6",
+   "verses": "53-56",
+   "title": "靠岸革尼撒勒摸主衣䍁痊愈",
+   "focus": [
+    "boat_gennesaret",
+    "jesus_night",
+    "disciples_boat",
+    "bed_mat",
+    "sick_crowd",
+    "gennesaret_crowd"
+   ]
+  }
+ ]
+}

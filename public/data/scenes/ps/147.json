@@ -1,0 +1,60 @@
+{
+  "book": "ps",
+  "chapter": 147,
+  "status": "reviewed",
+  "description": "诗人呼召用琴向耶和华歌唱赞美，称颂神建造耶路撒冷、坚固门闩、聚集被赶散之人并医好伤心人；赞叹神一一数点星宿之名，赐雨雪冰雹使山草生长、赏上好麦子，不喜悦马的力大，独将律例典章指示雅各与以色列。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 147:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 147:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "会众同声向耶和华献上赞美与祈祷",
+      "ref": "诗 147:1",
+      "verses": "1-20",
+      "registered": true,
+      "label": "会众诗班"
+    },
+    {
+      "id": "harp",
+      "asset": "prop.david_kinnor_harp",
+      "anchor": "front-left",
+      "at": [
+        -1.4,
+        0.5
+      ],
+      "action": "经文提及以琴瑟丝弦赞美神",
+      "ref": "诗 147:7",
+      "verses": "7-20",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-20",
+      "title": "建造耶路撒冷并医好伤心人",
+      "focus": [
+        "psalmist",
+        "harp"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

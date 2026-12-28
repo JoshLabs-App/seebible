@@ -1,6 +1,6 @@
 /**
  * 邮箱识别码登录抽屉（iPhone 原生底部抽屉样式）
- * 发送邮件后展示配对识别码，确认由 utils/pendingEmailLogin 守护（关掉抽屉、重载都不丢）；仅服务端未返回识别码时兜底 6 位验证码。
+ * 发送邮件后展示配对识别码，确认由 utils/pendingEmailLogin 守望（关掉抽屉、重载都不丢）；仅服务端未返回识别码时兜底 6 位验证码。
  */
 
 import { useCallback, useEffect, useRef, useState } from 'preact/hooks';
@@ -77,7 +77,7 @@ export function AskBibleLoginSheet({
     void sendOtp(email);
   };
 
-  // 邮件确认由页面级守护者等（useAskBibleSync）：登录落地就收起抽屉，过期就提示
+  // 邮件确认由页面级守望者等（useAskBibleSync）：登录落地就收起抽屉，过期就提示
   useEffect(() => {
     if (session && wasSignedOut.current) {
       triggerHaptic('light');

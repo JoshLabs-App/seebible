@@ -1,0 +1,56 @@
+{
+ "book": "jer",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "神命耶利米站在耶和华殿门口宣告若不改正作为就不可倚靠这是耶和华殿的谎言，使圣殿成贼窝必如示罗被毁，并斥在欣嫩子谷陀斐特焚烧儿女之罪。（非叙事神谕/哀叹/列国预言章，安静宣讲背景，不将比喻、异象或预言画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷圣殿门口",
+  "ref": "耶 7:1"
+ },
+ "time": {
+  "zh": "犹大末年宣讲时期",
+  "ref": "耶 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jeremiah",
+   "asset": "person.jeremiah_elder_lamenting",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知耶利米宣讲并记录耶和华的话",
+   "ref": "耶 7:1",
+   "verses": "1-34",
+   "registered": true,
+   "label": "耶利米"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与哀叹的书卷",
+   "ref": "耶 7:1",
+   "verses": "1-34",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-34",
+   "title": "立殿门口宣讲莫仗圣殿虚言",
+   "focus": [
+    "jeremiah",
+    "scroll"
+   ]
+  }
+ ]
+}

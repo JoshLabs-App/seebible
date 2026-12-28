@@ -1,0 +1,398 @@
+{
+ "book": "2chr",
+ "chapter": 34,
+ "status": "reviewed",
+ "description": "约西亚八岁登基，在耶路撒冷作王三十一年，行耶和华眼中看为正的事。他作王第八年寻求神，十二年洁净犹大和耶路撒冷，拆毁巴力的坛，打碎木偶和雕刻、铸造的像。十八年他差遣沙番等人去修理耶和华的殿，把银子交给大祭司希勒家，转交督工的和工匠；运银子出来时，祭司希勒家得了摩西所传耶和华的律法书，递给沙番，沙番念给王听，王听见就撕裂衣服。王吩咐希勒家等人去求问耶和华，他们去见住在耶路撒冷第二区的女先知户勒大，她说灾祸必降在这地，但约西亚因自卑，必平安归到坟墓。王召聚犹大和耶路撒冷的众长老，上到耶和华的殿，把约书念给众人听，在耶和华面前立约，约西亚在世的日子百姓总不离开耶和华。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "代下 34:1-33"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "代下 34:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "josiah",
+   "asset": "person.josiah.prime",
+   "anchor": "center",
+   "at": [
+    0.2,
+    0.4
+   ],
+   "action": "八岁登基、寻求神的约西亚",
+   "ref": "代下 34:1",
+   "verses": "1-33",
+   "registered": true,
+   "label": "约西亚"
+  },
+  {
+   "id": "demolishers",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "在王面前拆毁巴力的坛的众人",
+   "ref": "代下 34:4",
+   "verses": "4",
+   "registered": true,
+   "label": "众人",
+   "count": 5,
+   "spread": 0.9
+  },
+  {
+   "id": "baal_altar",
+   "asset": "building.altar_stone",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "被拆毁的巴力的坛",
+   "ref": "代下 34:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "idol_tombs",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "祭偶像人的坟",
+   "ref": "代下 34:4",
+   "verses": "4",
+   "registered": true
+  },
+  {
+   "id": "shaphan",
+   "asset": "person.shaphan.prime",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "奉差去修殿的书记沙番",
+   "ref": "代下 34:8",
+   "verses": "8-21",
+   "registered": true,
+   "label": "沙番"
+  },
+  {
+   "id": "maaseiah",
+   "asset": "person.royal_official.adult",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "奉差同去修殿的邑宰玛西雅",
+   "ref": "代下 34:8",
+   "verses": "8",
+   "registered": true,
+   "label": "玛西雅"
+  },
+  {
+   "id": "joah",
+   "asset": "person.eliab.adult",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "奉差同去修殿的史官约亚",
+   "ref": "代下 34:8",
+   "verses": "8",
+   "registered": true,
+   "label": "约亚"
+  },
+  {
+   "id": "hilkiah",
+   "asset": "person.hilkiah.priest",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "收银子并得了律法书的大祭司希勒家",
+   "ref": "代下 34:9",
+   "verses": "9-22",
+   "registered": true,
+   "label": "希勒家"
+  },
+  {
+   "id": "silver",
+   "asset": "prop.balance_scales",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "交给希勒家的银子",
+   "ref": "代下 34:9",
+   "verses": "9-10",
+   "registered": true
+  },
+  {
+   "id": "craftsmen",
+   "asset": "person.egyptian.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "修理殿的木匠、石匠",
+   "ref": "代下 34:10",
+   "verses": "10-11",
+   "registered": true,
+   "label": "工匠",
+   "count": 4,
+   "spread": 0.8
+  },
+  {
+   "id": "stones",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "买来的凿成的石头",
+   "ref": "代下 34:11",
+   "verses": "11",
+   "registered": true
+  },
+  {
+   "id": "overseers",
+   "asset": "person.jonathan_levite.prime",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "督工办事诚实的利未人",
+   "ref": "代下 34:12",
+   "verses": "12-13",
+   "registered": true,
+   "label": "督工"
+  },
+  {
+   "id": "musicians",
+   "asset": "person.group_korah_sons",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.5
+   ],
+   "action": "善于作乐的利未人",
+   "ref": "代下 34:12",
+   "verses": "12",
+   "registered": true,
+   "label": "作乐者"
+  },
+  {
+   "id": "temple",
+   "asset": "building.jachin_boaz_bronze_pillars",
+   "anchor": "center",
+   "at": [
+    0.2,
+    -0.85
+   ],
+   "action": "被修理的耶和华的殿",
+   "ref": "代下 34:8",
+   "verses": "8-13",
+   "registered": true
+  },
+  {
+   "id": "law_book",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "希勒家得的摩西所传耶和华的律法书",
+   "ref": "代下 34:15",
+   "verses": "14-18",
+   "registered": true
+  },
+  {
+   "id": "ahikam",
+   "asset": "person.eliakim.prime",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "奉差去求问耶和华的沙番的儿子亚希甘",
+   "ref": "代下 34:20",
+   "verses": "20-22",
+   "registered": true,
+   "label": "亚希甘"
+  },
+  {
+   "id": "delegates",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    2.9,
+    0.5
+   ],
+   "action": "奉差同去求问耶和华的亚比顿和亚撒雅",
+   "ref": "代下 34:20",
+   "verses": "20-22",
+   "registered": true,
+   "label": "王的臣仆",
+   "count": 2,
+   "spread": 0.7
+  },
+  {
+   "id": "huldah",
+   "asset": "person.huldah.prophet",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "住在耶路撒冷第二区的女先知户勒大",
+   "ref": "代下 34:22",
+   "verses": "22-28",
+   "registered": true,
+   "label": "户勒大"
+  },
+  {
+   "id": "elders",
+   "asset": "person.group_israel_tribes_elders",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.4
+   ],
+   "action": "被王招聚的犹大和耶路撒冷的众长老",
+   "ref": "代下 34:29",
+   "verses": "29-30",
+   "registered": true,
+   "label": "众长老"
+  },
+  {
+   "id": "priests",
+   "asset": "person.ahimelech.priest",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.4
+   ],
+   "action": "上到耶和华殿的祭司",
+   "ref": "代下 34:30",
+   "verses": "30",
+   "registered": true,
+   "label": "祭司"
+  },
+  {
+   "id": "people",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.6,
+    0.5
+   ],
+   "action": "无论大小一同上到耶和华殿的百姓",
+   "ref": "代下 34:30",
+   "verses": "30",
+   "registered": true,
+   "label": "百姓",
+   "count": 10,
+   "spread": 1.0
+  },
+  {
+   "id": "covenant_book",
+   "asset": "prop.sealed_scroll",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.75
+   ],
+   "action": "王念给众人听的殿里所得的约书",
+   "ref": "代下 34:30",
+   "verses": "30-31",
+   "registered": true
+  },
+  {
+   "id": "temple_b",
+   "asset": "building.jachin_boaz_bronze_pillars",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.75
+   ],
+   "action": "众人一同上到的耶和华的殿",
+   "ref": "代下 34:30",
+   "verses": "30-32",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-7",
+   "title": "约西亚寻求神，洁净犹大",
+   "focus": [
+    "josiah",
+    "demolishers",
+    "baal_altar",
+    "idol_tombs"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "8-13",
+   "title": "约西亚修理殿，督工办事",
+   "focus": [
+    "josiah",
+    "shaphan",
+    "maaseiah",
+    "joah",
+    "hilkiah",
+    "silver",
+    "craftsmen",
+    "stones",
+    "overseers",
+    "musicians",
+    "temple"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "14-28",
+   "title": "希勒家得律法书，户勒大预言",
+   "focus": [
+    "josiah",
+    "shaphan",
+    "hilkiah",
+    "law_book",
+    "ahikam",
+    "delegates",
+    "huldah"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "29-33",
+   "title": "约西亚在殿里立约",
+   "focus": [
+    "josiah",
+    "elders",
+    "priests",
+    "people",
+    "covenant_book",
+    "temple_b"
+   ]
+  }
+ ]
+}

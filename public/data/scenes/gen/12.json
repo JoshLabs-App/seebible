@@ -1,0 +1,399 @@
+{
+  "book": "gen",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "亚伯兰七十五岁蒙耶和华吩咐，带着撒莱、侄儿罗得和在哈兰所积蓄的财物、所得的人口出哈兰往迦南地去。他经过示剑摩利橡树那里筑坛，又迁到伯特利东边的山支搭帐棚、筑坛，渐渐迁往南地。因饥荒下埃及，称撒莱为妹子，撒莱被带进法老的宫，亚伯兰得了牛羊骆驼驴和仆婢；耶和华降大灾与法老全家，法老便将亚伯兰和他妻子并所有的都送走。",
+  "place": {
+    "id": "gen_haran",
+    "zh": "哈兰 · 示剑 · 伯特利 · 埃及",
+    "ref": "创 12:4"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "创 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "anchor": "center",
+      "verses": "1-5",
+      "id": "abram_h",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.8,
+        0.4
+      ],
+      "action": "蒙耶和华吩咐，七十五岁出哈兰，往迦南地去",
+      "ref": "创 12:1",
+      "label": "亚伯兰",
+      "walk": [
+        {
+          "from": 4,
+          "at": [
+            1.4,
+            0.5
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "4-5",
+      "id": "sarai_h",
+      "asset": "person.sarah_prime_haran",
+      "at": [
+        -2.0,
+        0.8
+      ],
+      "action": "亚伯兰的妻子，随夫出哈兰往迦南",
+      "ref": "创 12:5",
+      "label": "撒莱",
+      "walk": [
+        {
+          "from": 5,
+          "at": [
+            0.2,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "4-5",
+      "id": "lot_h",
+      "asset": "person.lot.young",
+      "at": [
+        -3.0,
+        0.5
+      ],
+      "action": "亚伯兰的侄儿，和他同去",
+      "ref": "创 12:4",
+      "label": "罗得",
+      "walk": [
+        {
+          "from": 5,
+          "at": [
+            2.6,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5",
+      "id": "goods_h",
+      "asset": "prop.caravan_packs",
+      "at": [
+        3.8,
+        0.4
+      ],
+      "action": "他们在哈兰所积蓄的财物",
+      "ref": "创 12:5",
+      "scale": 1.1,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "5",
+      "id": "people_h",
+      "asset": "person.nations.placeholder",
+      "at": [
+        -4.2,
+        1.2
+      ],
+      "action": "在哈兰所得的人口，一同带往迦南地",
+      "ref": "创 12:5",
+      "label": "仆众",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-7",
+      "id": "abram_s",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.8,
+        0.7
+      ],
+      "action": "经过那地，到了示剑摩利橡树那里；耶和华显现后，在那里筑坛",
+      "ref": "创 12:6",
+      "label": "亚伯兰",
+      "enterFrom": "abram_h",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "6-7",
+      "id": "oak_s",
+      "asset": "flora.oak.mamre",
+      "at": [
+        1.6,
+        -0.9
+      ],
+      "action": "示剑地方的摩利橡树",
+      "ref": "创 12:6",
+      "scale": 1.2,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "7",
+      "id": "altar_s",
+      "asset": "building.altar_stone",
+      "at": [
+        1.0,
+        0.2
+      ],
+      "action": "亚伯兰为向他显现的耶和华所筑的坛",
+      "ref": "创 12:7",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-9",
+      "id": "abram_b",
+      "asset": "person.abram.prime",
+      "at": [
+        -0.4,
+        0.8
+      ],
+      "action": "迁到伯特利东边的山，支搭帐棚，筑坛求告耶和华的名，后来渐渐往南地去",
+      "ref": "创 12:8",
+      "label": "亚伯兰",
+      "enterFrom": "abram_s",
+      "walk": [
+        {
+          "from": 9,
+          "at": [
+            1.0,
+            3.8
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-9",
+      "id": "tent_b",
+      "asset": "building.tent.nomad_black",
+      "at": [
+        -2.2,
+        -0.5
+      ],
+      "action": "亚伯兰在伯特利东边的山支搭的帐棚",
+      "ref": "创 12:8",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "8-9",
+      "id": "altar_b",
+      "asset": "building.altar_stone",
+      "at": [
+        1.8,
+        0.0
+      ],
+      "action": "亚伯兰在伯特利东边的山为耶和华所筑的第二座坛",
+      "ref": "创 12:8",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "10-20",
+      "id": "abram_e",
+      "asset": "person.abram.prime",
+      "at": [
+        -1.8,
+        0.6
+      ],
+      "action": "因饥荒下埃及暂居，称撒莱为妹子，被法老召去责问后送走",
+      "ref": "创 12:10",
+      "label": "亚伯兰",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "11-20",
+      "id": "sarai_e",
+      "asset": "person.sarah_prime_haran",
+      "at": [
+        -0.6,
+        0.8
+      ],
+      "action": "容貌俊美，被带进法老的宫，后由法老交还",
+      "ref": "创 12:11",
+      "label": "撒莱",
+      "walk": [
+        {
+          "from": 15,
+          "at": [
+            2.2,
+            -0.4
+          ]
+        },
+        {
+          "from": 19,
+          "at": [
+            -0.2,
+            0.9
+          ]
+        }
+      ],
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-20",
+      "id": "palace_e",
+      "asset": "building.palace.gerarian",
+      "at": [
+        3.4,
+        -1.4
+      ],
+      "action": "法老的宫",
+      "ref": "创 12:15",
+      "scale": 1.3,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15-20",
+      "id": "pharaoh_e",
+      "asset": "person.pharaoh_abram.royal",
+      "at": [
+        2.2,
+        0.3
+      ],
+      "action": "召亚伯兰来责问，吩咐人把他和妻子并所有的都送走",
+      "ref": "创 12:18",
+      "label": "法老",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "15",
+      "id": "courtier_e",
+      "asset": "person.egyptian.placeholder",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "action": "法老的臣宰，看见撒莱就在法老面前夸奖她",
+      "ref": "创 12:15",
+      "label": "臣宰",
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-20",
+      "id": "sheep_e",
+      "asset": "fauna.sheep",
+      "at": [
+        -4.4,
+        1.2
+      ],
+      "action": "法老厚待亚伯兰所给的羊",
+      "ref": "创 12:16",
+      "count": 3,
+      "spread": 0.5,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-20",
+      "id": "cattle_e",
+      "asset": "fauna.calf",
+      "at": [
+        -3.4,
+        2.0
+      ],
+      "action": "法老厚待亚伯兰所给的牛",
+      "ref": "创 12:16",
+      "count": 2,
+      "spread": 0.5,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-20",
+      "id": "camel_e",
+      "asset": "fauna.camel",
+      "at": [
+        -5.4,
+        0.6
+      ],
+      "action": "法老厚待亚伯兰所给的骆驼",
+      "ref": "创 12:16",
+      "count": 2,
+      "spread": 0.5,
+      "registered": true
+    },
+    {
+      "anchor": "center",
+      "verses": "16-20",
+      "id": "donkey_e",
+      "asset": "fauna.donkey",
+      "at": [
+        -2.4,
+        2.2
+      ],
+      "action": "法老厚待亚伯兰所给的公驴母驴",
+      "ref": "创 12:16",
+      "count": 2,
+      "spread": 0.5,
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "蒙召离开哈兰",
+      "focus": [
+        "abram_h",
+        "sarai_h",
+        "lot_h",
+        "goods_h",
+        "people_h"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-7",
+      "title": "示剑摩利橡树下筑坛",
+      "focus": [
+        "abram_s",
+        "oak_s",
+        "altar_s"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "8-9",
+      "title": "伯特利东边山上筑坛",
+      "focus": [
+        "abram_b",
+        "tent_b",
+        "altar_b"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "10-20",
+      "title": "下埃及，法老送走亚伯兰",
+      "focus": [
+        "abram_e",
+        "sarai_e",
+        "pharaoh_e",
+        "courtier_e",
+        "palace_e"
+      ]
+    }
+  ]
+}

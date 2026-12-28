@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 44,
+  "status": "reviewed",
+  "description": "可拉后裔追忆列祖传述神古时赶出外邦人、以右手与亮光栽培以色列；痛陈如今军兵受辱退后、百姓如将宰的羊群分散列邦受嗤笑作笑谈，虽遭野狗之处压伤却未曾背约或向别神举手，哀求主醒起凭慈爱救赎。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 44:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 44:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 44:1",
+      "verses": "1-26",
+      "registered": true,
+      "label": "可拉后裔"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-26",
+      "title": "追忆列祖得胜哀诉今遭抛弃",
+      "focus": [
+        "korah_sons"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

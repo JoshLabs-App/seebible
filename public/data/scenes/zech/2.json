@@ -1,0 +1,56 @@
+{
+ "book": "zech",
+ "chapter": 2,
+ "status": "reviewed",
+ "description": "撒迦利亚见一人手拿准绳去量耶路撒冷，宣告城必人畜甚多如无墙乡村，神必作四围火城并住其中；呼召与巴比伦人同住的锡安民逃回。（夜间异象章，按规则不将异象景物画成实物，保持先知领受默示的安静背景。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "亚 2:1"
+ },
+ "time": {
+  "zh": "大利乌王二年夜间异象",
+  "ref": "亚 2:1",
+  "sun": "night"
+ },
+ "elements": [
+  {
+   "id": "zechariah",
+   "asset": "person.prophet.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知撒迦利亚在耶路撒冷领受并传讲神谕",
+   "ref": "亚 2:1",
+   "verses": "1-13",
+   "registered": true,
+   "label": "撒迦利亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知所见异象与默示的书卷",
+   "ref": "亚 2:1",
+   "verses": "1-13",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "准绳量城异象呼召巴比伦民逃回",
+   "focus": [
+    "zechariah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "book": "judg",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "以色列人与迦南通婚拜偶像，被交于米所波大米亚王古珊利萨田手下八年，呼求神后兴起俄陀聂击败敌军，国中太平四十年。后摩押王伊矶伦占棕树城压制十八年，左手便利的以笏借献礼之机在凉楼刺死肥王，吹角率民扼守约旦河渡口歼敌约万；其后珊迦用赶牛棍打死六百非利士人。",
+ "place": {
+  "id": "ex_jericho",
+  "zh": "棕树城与约旦河渡口",
+  "ref": "士 3:13"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "士 3:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "othniel",
+   "asset": "person.othniel.prime",
+   "anchor": "center",
+   "at": [
+    -0.9,
+    -0.2
+   ],
+   "action": "圣灵降在他身上作士师，击败古珊利萨田",
+   "ref": "士 3:9",
+   "verses": "9-11",
+   "registered": true,
+   "label": "俄陀聂"
+  },
+  {
+   "id": "israel_s1",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.3,
+    0.3
+   ],
+   "action": "服事仇敌八年后呼求耶和华",
+   "ref": "士 3:9",
+   "verses": "5-9",
+   "registered": true,
+   "label": "以色列人"
+  },
+  {
+   "id": "enemies_meso",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.4
+   ],
+   "action": "米所波大米亚王古珊利萨田军兵",
+   "ref": "士 3:8",
+   "verses": "8-10",
+   "registered": true,
+   "label": "敌军"
+  },
+  {
+   "id": "palace_roof",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -1.8
+   ],
+   "action": "摩押王伊矶伦独自坐着的凉楼",
+   "ref": "士 3:20",
+   "verses": "20-25",
+   "registered": true
+  },
+  {
+   "id": "eglon",
+   "asset": "person.eglon.prime",
+   "anchor": "center",
+   "at": [
+    1.4,
+    -0.5
+   ],
+   "action": "占棕树城十八年，在凉楼受礼后被剑刺死",
+   "ref": "士 3:17",
+   "verses": "12-25",
+   "registered": true,
+   "label": "伊矶伦"
+  },
+  {
+   "id": "ehud_palace",
+   "asset": "person.ehud.prime",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    0.2
+   ],
+   "action": "献礼后从凿石之地折回入凉楼刺死伊矶伦，锁门逃往西伊拉",
+   "ref": "士 3:15",
+   "verses": "15-26",
+   "registered": true,
+   "label": "以笏",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      0.4,
+      -0.4
+     ]
+    },
+    {
+     "from": 26,
+     "at": [
+      -2.6,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sword",
+   "asset": "prop.sword_bronze",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.1
+   ],
+   "action": "一肘两刃的剑，以笏左手从右腿拔出",
+   "ref": "士 3:16",
+   "verses": "16-22",
+   "registered": true
+  },
+  {
+   "id": "ehud_ford",
+   "asset": "person.ehud.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    0.6
+   ],
+   "action": "在以法莲山地吹角，率众下到把守约旦河渡口",
+   "ref": "士 3:27",
+   "verses": "27-30",
+   "registered": true,
+   "label": "以笏",
+   "enterFrom": "ehud_palace",
+   "walk": [
+    {
+     "from": 28,
+     "at": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shofar",
+   "asset": "prop.shofar",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.8
+   ],
+   "action": "以笏在以法莲山地所吹的角",
+   "ref": "士 3:27",
+   "verses": "27",
+   "registered": true
+  },
+  {
+   "id": "israel_ford",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.9,
+    1.2
+   ],
+   "action": "随以笏下山把守约旦河渡口，击杀摩押万人",
+   "ref": "士 3:27",
+   "verses": "27-29",
+   "registered": true,
+   "label": "以色列兵"
+  },
+  {
+   "id": "jordan_bank",
+   "asset": "building.jordan_river_bank",
+   "anchor": "center",
+   "at": [
+    1.6,
+    1.4
+   ],
+   "action": "约旦河的渡口",
+   "ref": "士 3:28",
+   "verses": "28-29",
+   "registered": true
+  },
+  {
+   "id": "moab_enemies",
+   "asset": "person.visitor.placeholder",
+   "anchor": "center",
+   "at": [
+    2.4,
+    0.5
+   ],
+   "action": "在约旦河渡口被击杀的摩押强壮勇士",
+   "ref": "士 3:29",
+   "verses": "12-29",
+   "registered": true,
+   "label": "摩押人"
+  },
+  {
+   "id": "shamgar",
+   "asset": "person.shamgar.prime",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0
+   ],
+   "action": "用赶牛的棍子打死六百非利士人",
+   "ref": "士 3:31",
+   "verses": "31",
+   "registered": true,
+   "label": "珊迦"
+  },
+  {
+   "id": "philistines_s3",
+   "asset": "person.group_philistine_warriors",
+   "anchor": "center",
+   "at": [
+    1.5,
+    -0.2
+   ],
+   "action": "被珊迦打死的六百非利士人",
+   "ref": "士 3:31",
+   "verses": "31",
+   "registered": true,
+   "label": "非利士人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-11",
+   "title": "俄陀聂击败古珊利萨田",
+   "focus": [
+    "othniel",
+    "israel_s1",
+    "enemies_meso"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "12-30",
+   "title": "以笏左手刺死伊矶伦扼守渡口",
+   "focus": [
+    "palace_roof",
+    "eglon",
+    "ehud_palace",
+    "sword",
+    "ehud_ford",
+    "shofar",
+    "israel_ford",
+    "jordan_bank",
+    "moab_enemies"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "31",
+   "title": "珊迦赶牛棍击杀六百非利士人",
+   "focus": [
+    "shamgar",
+    "philistines_s3"
+   ]
+  }
+ ]
+}

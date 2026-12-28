@@ -1,0 +1,236 @@
+{
+ "book": "john",
+ "chapter": 20,
+ "status": "reviewed",
+ "description": "七日的第一日清早，天还黑的时候，抹大拉的马利亚来到坟墓，见石头挪开便跑报西门彼得和耶稣所爱的那门徒；二人同跑到坟墓，看见细麻布还放在那里，裹头巾另在一处卷着，那门徒看见就信了。马利亚站在坟墓外面哭，转过身来见复活的耶稣呼唤她的名，便去告诉门徒「我已经看见了主」。当晚门徒所在的地方门都关了，耶稣来站在当中愿他们平安，把手和肋旁指给他们看，向他们吹气说「你们受圣灵」；过了八日多马也同在，主叫他伸指摸手探入肋旁，多马认信「我的主！我的神！」",
+ "place": {
+  "id": "gp_jerusalem",
+  "zh": "耶路撒冷 · 园子坟墓与门徒聚处",
+  "ref": "约 20:1"
+ },
+ "time": {
+  "zh": "七日的第一日清早天黑至当晚、过了八日",
+  "ref": "约 20:1",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "tomb",
+   "asset": "building.tomb_rock_cut",
+   "anchor": "left",
+   "at": [
+    -1.8,
+    -1.4
+   ],
+   "action": "石头已从墓门挪开的园子坟墓",
+   "ref": "约 20:1",
+   "verses": "1-18",
+   "registered": true
+  },
+  {
+   "id": "linen",
+   "asset": "prop.linen_wrapping",
+   "anchor": "left",
+   "at": [
+    -1.8,
+    -0.3
+   ],
+   "action": "放在坟墓里的细麻布与另在一处卷着的裹头巾",
+   "ref": "约 20:5",
+   "verses": "5-18",
+   "registered": true
+  },
+  {
+   "id": "mary_magdalene",
+   "asset": "person.mary_magdalene",
+   "anchor": "front-left",
+   "at": [
+    -2.8,
+    0.2
+   ],
+   "action": "见墓石挪开跑报彼得和那门徒，后在坟墓外哭见复活的主",
+   "ref": "约 20:1",
+   "verses": "1-18",
+   "registered": true,
+   "label": "抹大拉",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      -3.8,
+      1.0
+     ]
+    },
+    {
+     "from": 11,
+     "at": [
+      -2.3,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    -4.0,
+    0.2
+   ],
+   "action": "同那门徒跑往坟墓，进坟墓里看见细麻布和裹头巾",
+   "ref": "约 20:6",
+   "verses": "2-10",
+   "registered": true,
+   "label": "彼得",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      -2.3,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beloved_disciple",
+   "asset": "person.john.apostle",
+   "anchor": "left",
+   "at": [
+    -3.3,
+    0.1
+   ],
+   "action": "比彼得跑得快先到坟墓，低头往里看，进去看见就信了",
+   "ref": "约 20:4",
+   "verses": "2-10",
+   "registered": true,
+   "label": "那门徒",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      -1.2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus_tomb",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "center",
+   "at": [
+    -1.1,
+    0.6
+   ],
+   "action": "站在坟墓外向抹大拉的马利亚显现，呼唤她的名并嘱往报门徒",
+   "ref": "约 20:14",
+   "verses": "14-17",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "upper_room",
+   "asset": "building.upper_room_jerusalem",
+   "anchor": "right",
+   "at": [
+    2.6,
+    -1.4
+   ],
+   "action": "门徒所在因怕犹太人而关了门的屋子",
+   "ref": "约 20:19",
+   "verses": "19-31",
+   "registered": true
+  },
+  {
+   "id": "jesus_room",
+   "asset": "person.jesus.post_resurrect",
+   "anchor": "right",
+   "at": [
+    2.0,
+    0.1
+   ],
+   "action": "门关时站在当中愿平安，示手和肋旁并呼召多马不要疑惑总要信",
+   "ref": "约 20:19",
+   "verses": "19-29",
+   "registered": true,
+   "label": "耶稣"
+  },
+  {
+   "id": "disciples_room",
+   "asset": "person.group_eleven_apostles",
+   "anchor": "right",
+   "at": [
+    3.3,
+    0.1
+   ],
+   "count": 1,
+   "action": "聚在关门的屋里，看见主就喜乐并受圣灵差遣",
+   "ref": "约 20:19",
+   "verses": "19-31",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "thomas",
+   "asset": "person.thomas.apostle",
+   "anchor": "front-right",
+   "at": [
+    2.6,
+    1.0
+   ],
+   "action": "过了八日同在屋里，见主手和肋旁认信「我的主！我的神！」",
+   "ref": "约 20:26",
+   "verses": "24-29",
+   "registered": true,
+   "label": "多马"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "空坟墓与彼得那门徒同跑查看",
+   "focus": [
+    "tomb",
+    "linen",
+    "mary_magdalene",
+    "peter",
+    "beloved_disciple"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-18",
+   "title": "向抹大拉的马利亚显现",
+   "focus": [
+    "tomb",
+    "linen",
+    "mary_magdalene",
+    "jesus_tomb"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "19-23",
+   "title": "七日第一日晚间向门徒显现",
+   "focus": [
+    "upper_room",
+    "jesus_room",
+    "disciples_room"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "24-31",
+   "title": "过了八日多马凭信认主",
+   "focus": [
+    "upper_room",
+    "jesus_room",
+    "thomas",
+    "disciples_room"
+   ]
+  }
+ ]
+}

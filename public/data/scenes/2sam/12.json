@@ -1,0 +1,324 @@
+{
+ "book": "2sam",
+ "chapter": 12,
+ "status": "reviewed",
+ "description": "耶和华差先知拿单来见大卫，借富户夺穷人小母羊羔的比喻直指「你就是那人」，大卫认罪蒙赦但所生之子必死。孩子病逝七日后大卫起来沐浴，进耶和华约柜帐幕敬拜后回宫用饭，安慰拔示巴生所罗门，神借拿单赐名耶底底亚。后约押取拉巴水城请大卫亲至攻取全城，大卫戴上重一他连得金冠冕回京。",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷 · 亚扪拉巴",
+  "ref": "撒下 12:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "撒下 12:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -1.8,
+    -1.7
+   ],
+   "action": "耶路撒冷大卫王宫",
+   "ref": "撒下 12:1",
+   "verses": "1-25",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    -0.3
+   ],
+   "action": "听拿单讲富户与穷人比喻后恼怒定罪，闻「你就是那人」遂向神认罪",
+   "ref": "撒下 12:13",
+   "verses": "1-14",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "nathan",
+   "asset": "person.nathan.prophet",
+   "anchor": "center",
+   "at": [
+    1.4,
+    0.2
+   ],
+   "action": "奉耶和华差遣来见大卫，用比喻责备并宣告神谕",
+   "ref": "撒下 12:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "拿单",
+   "walk": [
+    {
+     "from": 1,
+     "at": [
+      0.4,
+      -0.1
+     ]
+    },
+    {
+     "from": 15,
+     "at": [
+      2.4,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tent_worship",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -1.5
+   ],
+   "action": "耶路撒冷安放约柜的帐幕（经文称耶和华的殿），大卫起来进内敬拜",
+   "ref": "撒下 12:20",
+   "verses": "20",
+   "registered": true
+  },
+  {
+   "id": "dining_table",
+   "asset": "prop.dining_table",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    -1.0
+   ],
+   "action": "大卫回宫吩咐人摆饭用膳之席",
+   "ref": "撒下 12:20",
+   "verses": "20-23",
+   "registered": true
+  },
+  {
+   "id": "david_fast",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -1.4,
+    0.2
+   ],
+   "action": "为重病孩子禁食躺地七日；闻死讯后起来沐浴抹膏进帐幕敬拜并回宫吃饭",
+   "ref": "撒下 12:20",
+   "verses": "15-24",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david",
+   "walk": [
+    {
+     "from": 20,
+     "at": [
+      1.4,
+      -0.4
+     ]
+    },
+    {
+     "from": 21,
+     "at": [
+      -0.5,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palace_elders",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.5,
+    0.6
+   ],
+   "action": "家中老臣与臣仆劝大卫起来吃饭，惊奇他闻死讯后反倒用膳",
+   "ref": "撒下 12:17",
+   "verses": "17-23",
+   "registered": true,
+   "label": "家中老臣"
+  },
+  {
+   "id": "bathsheba",
+   "asset": "person.bathsheba.young",
+   "anchor": "center",
+   "at": [
+    0.6,
+    0.6
+   ],
+   "action": "丧子后得大卫安慰，生儿子所罗门（注：新生婴孩不上成人像）",
+   "ref": "撒下 12:24",
+   "verses": "24",
+   "registered": true,
+   "label": "拔示巴"
+  },
+  {
+   "id": "nathan_jedidiah",
+   "asset": "person.nathan.prophet",
+   "anchor": "center",
+   "at": [
+    1.6,
+    0.5
+   ],
+   "action": "先知拿单奉神命为大卫之子赐名耶底底亚",
+   "ref": "撒下 12:25",
+   "verses": "25",
+   "registered": true,
+   "label": "拿单",
+   "enterFrom": "nathan"
+  },
+  {
+   "id": "rabbah_city",
+   "asset": "building.akkad_city",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.8
+   ],
+   "action": "亚扪人的京城拉巴及其水城",
+   "ref": "撒下 12:26",
+   "verses": "26-31",
+   "registered": true
+  },
+  {
+   "id": "joab",
+   "asset": "person.joab.commander",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "攻打拉巴取其水城，打发使者请大卫聚集余军亲来取城",
+   "ref": "撒下 12:26",
+   "verses": "26-29",
+   "registered": true,
+   "label": "约押"
+  },
+  {
+   "id": "joab_messenger",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.3
+   ],
+   "action": "约押打发去见大卫报捷请王亲征的使者",
+   "ref": "撒下 12:27",
+   "verses": "27-28",
+   "registered": true,
+   "label": "约押使者",
+   "walk": [
+    {
+     "from": 27,
+     "at": [
+      -3.4,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_rabbah",
+   "asset": "person.david.king",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    -0.2
+   ],
+   "action": "聚集众军往拉巴亲征攻城，戴上重一他连得嵌宝石金冠冕后回京",
+   "ref": "撒下 12:29",
+   "verses": "28-31",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david_fast",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      0.5,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "israel_army",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.8
+   ],
+   "action": "随大卫往拉巴攻城夺取财物的以色列众军",
+   "ref": "撒下 12:29",
+   "verses": "29-31",
+   "registered": true,
+   "label": "以色列军",
+   "walk": [
+    {
+     "from": 29,
+     "at": [
+      1.3,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crown_ammon",
+   "asset": "prop.crown_nezer",
+   "anchor": "center",
+   "at": [
+    0.5,
+    -1.1
+   ],
+   "action": "重一他连得嵌着宝石的亚扪王金冠冕，戴在大卫头上",
+   "ref": "撒下 12:30",
+   "verses": "30-31",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-14",
+   "title": "拿单喻责大卫 · 「你就是那人」",
+   "focus": [
+    "palace",
+    "david",
+    "nathan"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "15-25",
+   "title": "禁食敬拜 · 安慰拔示巴生所罗门",
+   "focus": [
+    "palace",
+    "tent_worship",
+    "dining_table",
+    "david_fast",
+    "palace_elders",
+    "bathsheba",
+    "nathan_jedidiah"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "26-31",
+   "title": "约押取水城 · 大卫亲征攻取拉巴",
+   "focus": [
+    "rabbah_city",
+    "joab",
+    "joab_messenger",
+    "david_rabbah",
+    "israel_army",
+    "crown_ammon"
+   ]
+  }
+ ]
+}

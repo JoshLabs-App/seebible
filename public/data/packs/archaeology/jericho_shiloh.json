@@ -1,0 +1,645 @@
+{
+  "schemaVersion": "1.0",
+  "cityId": "jericho_shiloh",
+  "cityNameZh": "耶利哥与示罗",
+  "cityNameEn": "Jericho & Shiloh",
+  "tier": "S",
+  "decisionRef": "D-362",
+  "centerLatLon": [
+    31.87,
+    35.4435
+  ],
+  "elevationM": -220,
+  "climateZone": "约旦河谷绿洲与撒玛利亚—以法莲山地过渡带（低谷绿洲配石护泥砖城防）",
+  "heroImageUrl": "/sprites/buildings/jericho_double_walls.webp",
+  "heroImageCaption": "耶利哥斜坡土垣泥砖双重城防复原示意",
+  "heroImageSource": {
+    "creditZh": "生成的示意图",
+    "basisZh": "按「耶利哥双重城墙」和经文出处（书6:1）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+  },
+  "summaryZh": "串联《约书亚记》渡约旦河进迦南与《士师记》《撒上》示罗会幕时期：涵盖拥有深厚石砌护壁与泥砖斜坡城垣的约旦谷耶利哥古城、吉甲十二石纪念区、以利沙泉、约书亚筑于以巴路山的矩形原石坛，以及会幕安放数百年的以法莲山地中心示罗。",
+  "historicalArcSummary": "耶利哥石护墙+泥砖墙垣与焚毁焦麦层为「考古确凿」，毁城绝对年代与征服年表的分歧列「两说并陈」；示罗的储藏建筑与焚毁灰层，与经文所记前 11 世纪圣所衰落相符。",
+  "review": {
+    "verdict": "PASS",
+    "reviewDate": "2026-12-09",
+    "reviewerRole": "旧约前三馆独立盲审官（只读子代理 ad74ed4f 二轮复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）；D-545 底稿同步与迦百农尺寸独立盲审：未参与改动的独立只读会话（task_aa38288a3290）",
+    "bundleSha256Short": "a3ea6e3af6eb"
+  },
+  "sources": [
+    {
+      "id": "src_jericho_shiloh_openbible_geo",
+      "title": "OpenBible.info 耶利哥、吉甲、示罗与示剑地理基准",
+      "authority": "OpenBible.info + Tell es-Sultan & Tel Shiloh Surveys",
+      "url": "https://www.openbible.info/geo/",
+      "file": "openbible-geo.json",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "e23708e275a1"
+    },
+    {
+      "id": "src_jericho_shiloh_primary_texts",
+      "title": "进入迦南与士师时期一手原典（约书亚记 2–24 / 撒上 1–4）",
+      "authority": "圣经和合本 + Tell es-Sultan Excavations",
+      "url": "https://www.sefaria.org/Joshua",
+      "file": "primary-texts.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "46c19c0a422a"
+    },
+    {
+      "id": "src_jericho_shiloh_arch_benchmarks",
+      "title": "耶利哥泥砖土垣争议分级、示罗与以巴路山考古基准",
+      "authority": "Kenyon / Nigro / Finkelstein / Zertal / Wright",
+      "url": "https://www.biblicalarchaeology.org/",
+      "file": "archaeology-benchmarks.md",
+      "frozenDate": "2026-12-09",
+      "sha256Short": "85c7f62a46ec"
+    }
+  ],
+  "eras": [
+    {
+      "id": "conquest_jordan_jericho",
+      "titleZh": "渡约旦河、耶利哥与以巴路山立约",
+      "periodLabel": "约书亚记时期（青铜末/铁器初交界争议带）",
+      "summaryZh": "约旦谷绿洲绿水耶利哥采用外石护墙、斜坡土垣（Glacis）与泥砖墙双防城垣；后于示剑北以巴路山筑未动铁器原石坛，宣读律法祝福与咒诅。",
+      "keyScriptures": [
+        "书 2:15",
+        "书 4:20",
+        "书 6:20–24",
+        "书 8:30–35"
+      ],
+      "certainty": "两说并陈"
+    },
+    {
+      "id": "shiloh_tabernacle_judges",
+      "titleZh": "示罗山地会幕中心（士师至以利时代）",
+      "periodLabel": "铁器时代 I（约前 12–前 11 世纪中期）",
+      "summaryZh": "以色列全会众立会幕于以法莲山地示罗（Tel Shiloh）；遗址周边出土成排储藏建筑、大量领口缘陶瓮（collared-rim jar）与牛羊骨骸，并于前 11 世纪中焚毁。",
+      "keyScriptures": [
+        "书 18:1",
+        "书 24:26",
+        "撒上 1:9",
+        "撒上 3:3",
+        "撒上 4:10–11"
+      ],
+      "certainty": "主流拟定"
+    }
+  ],
+  "cards": [
+    {
+      "id": "jericho_stone_revetment_mudbrick",
+      "nameZh": "耶利哥石护壁、斜坡土垣与泥砖双重墙",
+      "nameEn": "Jericho Stone Revetment, Glacis & Mudbrick Walls",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "חוֹמַת יְרִיחוֹ",
+        "transliteration": "Chomat Yericho",
+        "meaningZh": "耶利哥城墙——外石护壁接陡坡土垣与泥砖上墙"
+      },
+      "category": "wall_gate",
+      "eraPhases": [
+        "conquest_jordan_jericho"
+      ],
+      "dimensions": {
+        "approxMeters": "外脚石筑护壁（Revetment Wall）高约 4–5 m，上托泥砖外墙（厚约 2 m、高约 6–8 m）及更内侧高坡泥砖主墙",
+        "note": "发掘出外墙向外坍塌成斜坡与厚逾 1 m 焦黑炭层；但毁城碳-14/陶器断代（约前 1550 年 vs 前 1400/1200 年）学界争议极深，如实标两说"
+      },
+      "scriptureRefs": [
+        "书 6:20, 24",
+        "民 13:28"
+      ],
+      "ancientTextRefs": [
+        "Kathleen Kenyon 耶利哥发掘报告",
+        "Lorenzo Nigro Tell es-Sultan 报告"
+      ],
+      "archaeologySummary": "Tell es-Sultan 底层石护墙、土垣、泥砖墙外倒堆积与装满焦炭大麦的储藏罐均为实测遗存；但主流学者断定「City IV」毁于公元前 1550 年前后（早于常见出埃及年表），另一派主张层位晚出，诚实列「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 31.8705,
+        "lon": 35.4435
+      },
+      "sourceIds": [
+        "src_jericho_shiloh_openbible_geo",
+        "src_jericho_shiloh_primary_texts",
+        "src_jericho_shiloh_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/jericho_double_walls.webp",
+      "imageCaption": "耶利哥底层石护墙、斜坡土垣与泥砖双防",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「耶利哥双重城墙」和经文出处（书6:1）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/jericho_shiloh/jericho_stone_revetment_mudbrick-1.webp",
+          "captionZh": "耶利哥出土城墙",
+          "author": "Daniel Case",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Excavated_walls_of_Jericho.jpg"
+        },
+        {
+          "url": "/museum-refs/jericho_shiloh/jericho_stone_revetment_mudbrick-2.webp",
+          "captionZh": "苏丹丘远眺",
+          "author": "Davide Mauro",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jericho_from_Tell_es-Sultan_03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jericho_city_gate_rahab",
+      "nameZh": "耶利哥城垣夹室与城门边窗构造",
+      "nameEn": "City Wall Houses & Gate Context (Rahab)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "בְּקִיר הַחוֹמָה",
+        "transliteration": "BeQir haChomah",
+        "meaningZh": "夹筑在城墙边上的居室房屋（书 2:15）"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "conquest_jordan_jericho"
+      ],
+      "dimensions": {
+        "approxMeters": "德国发掘团队于北坡内外双墙之间测得宽约 3–4 m 的砌石夹室房屋层",
+        "note": "房舍背靠或骑跨外护墙上方，窗户正朝斜坡城外，与书 2:15 用绳子从窗户把人缒下去的记载相合（书 2:15）"
+      },
+      "scriptureRefs": [
+        "书 2:1, 15",
+        "书 6:22–25"
+      ],
+      "ancientTextRefs": [
+        "Sellin & Watzinger (1913) 耶利哥北坡发掘报告"
+      ],
+      "archaeologySummary": "早期德国学者在耶利哥北段坡脚石护墙与坡顶城墙之间的斜坡上发现一排靠着护墙而建的民居室——既省料又能贴墙开窗面向坡外，为理解喇合「住在城墙上」提供了建筑上的参照。这些遗存属于哪个年代有争议：发掘者后来把所见城墙改定在中青铜时代，凯尼恩把该城毁灭定在约前 1550 年，Bryant Wood 则主张约前 1400 年，所以不能直接当作约书亚时代的房屋。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 31.8698,
+        "lon": 35.4442
+      },
+      "sourceIds": [
+        "src_jericho_shiloh_openbible_geo",
+        "src_jericho_shiloh_primary_texts",
+        "src_jericho_shiloh_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/jericho_fallen_walls.webp",
+      "imageCaption": "耶利哥城墙夹室窗景与攻破焚毁层示意",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「耶利哥坍塌城墙」和经文出处（书6:20）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/jericho_shiloh/jericho_city_gate_rahab-1.webp",
+          "captionZh": "苏丹丘中青铜II 城墙与建筑",
+          "author": "Deror_avi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tell_Es_Sultan_Area_A_-_Middle_Bronze_II_period,_City_walls_and_Buildings_P1190790.JPG"
+        },
+        {
+          "url": "/museum-refs/jericho_shiloh/jericho_city_gate_rahab-2.webp",
+          "captionZh": "耶利哥更早的早青铜时代城墙（不是约书亚时代）",
+          "author": "Deror_avi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tell_Es_Sultan_Early_Bronze_II_period_City_walls_P1190773.JPG"
+        }
+      ]
+    },
+    {
+      "id": "jericho_tell_el_sultan_spring",
+      "nameZh": "苏丹泉 / 以利沙甘泉（Ein es-Sultan）",
+      "nameEn": "Spring of Elisha / Ein es-Sultan",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מוֹצָא הַמַּיִם",
+        "transliteration": "Motza haMayim",
+        "meaningZh": "耶利哥荒漠谷底自古长涌的淡水泉源（王下 2:21）"
+      },
+      "category": "water",
+      "eraPhases": [
+        "conquest_jordan_jericho",
+        "shiloh_tabernacle_judges"
+      ],
+      "dimensions": {
+        "approxMeters": "流量丰沛稳定的天然岩隙涌泉，造就低地约 220 m 以下茂密绿洲与棕榈城风貌",
+        "note": "紧贴 Tell es-Sultan 古丘东麓，支撑此处长达近万年的定居人类遗址"
+      },
+      "scriptureRefs": [
+        "王下 2:19–22",
+        "申 34:3"
+      ],
+      "ancientTextRefs": [
+        "约瑟夫斯《犹太战记》4.459–475（耶利哥甘泉记载）"
+      ],
+      "archaeologySummary": "耶利哥之所以称「棕树城」，全赖断层带东麓的丰沛甘泉滋润干旱约旦谷。遗址东侧水池与水道历经千年沿用至今日。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 31.8712,
+        "lon": 35.4448
+      },
+      "sourceIds": [
+        "src_jericho_shiloh_openbible_geo",
+        "src_jericho_shiloh_primary_texts",
+        "src_jericho_shiloh_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/genesis/stone_well.webp",
+      "imageCaption": "苏丹丘以利沙常流甘泉与绿洲水源",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/jericho_shiloh/jericho_tell_el_sultan_spring-1.webp",
+          "captionZh": "以利沙泉",
+          "author": "Immanuel Giel",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elisha_Spring_Fountain_05.jpg"
+        },
+        {
+          "url": "/museum-refs/jericho_shiloh/jericho_tell_el_sultan_spring-2.webp",
+          "captionZh": "旧书插图里的苏丹泉",
+          "author": "Scan by NYPL",
+          "license": "公有领域",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ain-es-Sultan,_the_Sultan%27s_Spring,_commonly_called_the_Fountain_of_Elisha,_or_the_Prophet%27s_Fountain_(NYPL_b10607452-80364).jpg"
+        }
+      ]
+    },
+    {
+      "id": "gilgal_twelve_stones",
+      "nameZh": "吉甲营地与脚印形围石遗址考",
+      "nameEn": "Gilgal Camp & Foot-Shaped Enclosures",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "הַגִּלְגָּל",
+        "transliteration": "HaGilgal",
+        "meaningZh": "石圈 / 滚去（渡约旦河后于河西岸、耶利哥东边安营与守逾越节之处）"
+      },
+      "category": "site_outside",
+      "eraPhases": [
+        "conquest_jordan_jericho"
+      ],
+      "dimensions": {
+        "approxMeters": "亚当·泽塔尔于约旦河谷测得多处铁器 I 早期大型双线石圈（长逾 100–200 m，形如脚印）",
+        "note": "遗址未发现对应吉甲或十二支派文字碑刻，确址存在多种方案"
+      },
+      "scriptureRefs": [
+        "书 4:19–24",
+        "书 5:9–10",
+        "撒上 11:14–15"
+      ],
+      "ancientTextRefs": [
+        "Adam Zertal *The Manasseh Hill Country Survey*"
+      ],
+      "archaeologySummary": "书 4 章约书亚立十二石于吉甲。尽管约旦河西岸发现了前 12–11 世纪特有的集会型「脚印形」大型石圈，其是否就是圣经吉甲或仅系早期以色列聚落祭仪围场，学界尚无单一定论，诚实标「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 31.855,
+        "lon": 35.475
+      },
+      "sourceIds": [
+        "src_jericho_shiloh_openbible_geo",
+        "src_jericho_shiloh_primary_texts",
+        "src_jericho_shiloh_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/genesis/covenant_stone_heap.webp",
+      "imageCaption": "约旦河西岸吉甲十二纪念石与营盘遗址考",
+      "imageSource": {
+        "creditZh": "示意图 · 来源未记录",
+        "basisZh": "不是遗址照片；出图工具、提示词和参考图都没有留下记录。库里这张图最近一次入库或更换在2026-12-04。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/jericho_shiloh/gilgal_twelve_stones-1.webp",
+          "captionZh": "吉甲勒法音（Rujm el-Hiri）石圈",
+          "author": "אסף.צ",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gilgal_Refa%27im_-_Rujm_el-Hiri.JPG"
+        },
+        {
+          "url": "/museum-refs/jericho_shiloh/gilgal_twelve_stones-2.webp",
+          "captionZh": "石圈近景",
+          "author": "Bukvoed",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rujm-el-Hiri-862.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shiloh_tabernacle_platform",
+      "nameZh": "示罗山丘会幕圣域与北缘城垣",
+      "nameEn": "Shiloh Tabernacle Precinct (Tel Shiloh)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "שִׁלוֹ / מִשְׁכַּן שִׁלוֹ",
+        "transliteration": "Shiloh / Mishkan Shiloh",
+        "meaningZh": "士师至以利年间常置约柜与会幕的以法莲山地总圣所"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "shiloh_tabernacle_judges"
+      ],
+      "dimensions": {
+        "approxMeters": "山顶北侧有一片约 45 m × 25 m 凿平裸岩平台带，南面及西面环列中青铜巨石基垣（Area C）",
+        "note": "撒上 1:9 已出现石木门框结构与常年点灯的祭司圣域"
+      },
+      "scriptureRefs": [
+        "书 18:1",
+        "撒上 1:3, 9",
+        "撒上 3:3",
+        "耶 7:12"
+      ],
+      "ancientTextRefs": [
+        "Israel Finkelstein《Shiloh》发掘总报告（1993）"
+      ],
+      "archaeologySummary": "学界普遍认定 Khirbet Seilun 就是圣经的示罗。遗址山巅因后期拜占庭叠建尚未见清晰会幕柱孔实证，但北坡平岩区及整个铁器 I 期的宗教遗址规模使会幕所在山头定位为「主流拟定」。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 32.0558,
+        "lon": 35.2895
+      },
+      "sourceIds": [
+        "src_jericho_shiloh_openbible_geo",
+        "src_jericho_shiloh_primary_texts",
+        "src_jericho_shiloh_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/shiloh_tabernacle_court.webp",
+      "imageCaption": "以法莲山地示罗会幕圣域与山丘平台示意",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「示罗会幕院」和经文出处（书18:1; 撒上1:3）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/jericho_shiloh/shiloh_tabernacle_platform-1.webp",
+          "captionZh": "示罗遗址",
+          "author": "Deg777",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Shiloh_(biblical_site)_2017.jpg"
+        },
+        {
+          "url": "/museum-refs/jericho_shiloh/shiloh_tabernacle_platform-2.webp",
+          "captionZh": "示罗遗址发掘区",
+          "author": "Deror Avi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Shiloh_IMG_2924.JPG"
+        }
+      ]
+    },
+    {
+      "id": "shiloh_storage_rooms_pottery",
+      "nameZh": "示罗储藏建筑、大陶瓮与焚毁层",
+      "nameEn": "Shiloh Priestly Storerooms & Destruction Layer",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "כְּלֵי שִׁלוֹ",
+        "transliteration": "Klei Shiloh",
+        "meaningZh": "示罗圣所收储十一奉献谷油的领口缘大陶瓮"
+      },
+      "category": "palace_quarter",
+      "eraPhases": [
+        "shiloh_tabernacle_judges"
+      ],
+      "dimensions": {
+        "approxMeters": "C 区的柱式建筑里出土成排的领口缘大陶瓮（collared-rim pithoi）",
+        "note": "上覆前 11 世纪中剧烈焚毁灰烬层；另外，示罗 D 区有一处骨骸堆积，出自右侧的略多：1993 年发掘报告统计约 53%，并把这层定在晚青铜时代；近年续掘统计约 55%（羊类 57%，正式的动物骨骸报告尚未发表），主持续掘的 Scott Stripling 认为它属以色列人时期，并联系到利 7:32 祭司得右腿的条例。1993 年报告里铁器一期的骨骸右侧并不占多"
+      },
+      "scriptureRefs": [
+        "撒上 2:13–17",
+        "撒上 4:10–11",
+        "诗 78:60",
+        "耶 7:12"
+      ],
+      "ancientTextRefs": [
+        "Finkelstein Area C 发掘报告",
+        "耶 7:12 先知回忆示罗荒凉"
+      ],
+      "archaeologySummary": "大规模集中储藏建筑群与公元前 1050 年左右突发大火废墟，与圣经所记非利士人亚弗之役后示罗圣所沦为废墟相符（诗 78:60；耶 7:12）。",
+      "certainty": "考古确凿",
+      "coordinates": {
+        "lat": 32.0552,
+        "lon": 35.289
+      },
+      "sourceIds": [
+        "src_jericho_shiloh_primary_texts",
+        "src_jericho_shiloh_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/jericho_shiloh/shiloh_storage_rooms_pottery-1.webp",
+      "imageCaption": "领口大陶瓮，和示罗储藏室出土的是同一类，海法大学藏",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/jericho_shiloh/shiloh_storage_rooms_pottery-1.webp",
+          "captionZh": "领口大陶瓮，和示罗储藏室出土的是同一类，海法大学藏",
+          "author": "Hanay",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%A0%D7%A7%D7%9F_%D7%A9%D7%A4%D7%AA_%D7%A6%D7%95%D7%95%D7%90%D7%A8%D7%95%D7%9F.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ebal_gerizim_stone_altar",
+      "nameZh": "以巴路山铁器 I 矩形原石坛考",
+      "nameEn": "Mount Ebal Iron Age I Structure (El-Burnat)",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "מִזְבֵּחַ אֲבָנִים שְׁלֵמוֹת",
+        "transliteration": "Mizbeach Avanim Shelemot",
+        "meaningZh": "用未动铁器之整石砌筑的盟约燔祭坛（书 8:31）"
+      },
+      "category": "site_outside",
+      "eraPhases": [
+        "conquest_jordan_jericho"
+      ],
+      "dimensions": {
+        "approxMeters": "底座实测约 9 m × 7 m、高约 3 m，连一条缓斜坡道而非台阶，填满年轻洁净祭牲烧骨",
+        "note": "Zertal 团队 1982–1989 发掘，内出土埃及新王国拉美西斯二世时期圣甲虫印章"
+      },
+      "scriptureRefs": [
+        "书 8:30–35",
+        "申 27:4–6",
+        "出 20:25–26"
+      ],
+      "ancientTextRefs": [
+        "Adam Zertal *Tel Aviv* Vol. 14 发掘报告（1987）"
+      ],
+      "archaeologySummary": "位于以巴路山北坡而非示剑正对面，石坛无台阶而设坡道、未琢整石混灰骨，且无猪骨等不洁兽骨；但另有考古学家怀疑其系早铁器时代孤立岗哨塔，诚实定为「两说并陈」。",
+      "certainty": "两说并陈",
+      "coordinates": {
+        "lat": 32.233,
+        "lon": 35.272
+      },
+      "sourceIds": [
+        "src_jericho_shiloh_openbible_geo",
+        "src_jericho_shiloh_primary_texts",
+        "src_jericho_shiloh_arch_benchmarks"
+      ],
+      "imageUrl": "/sprites/buildings/bethel_stone_altar.webp",
+      "imageCaption": "以巴路山未动铁器整石矩形盟约坛与斜坡",
+      "imageSource": {
+        "creditZh": "生成的示意图",
+        "basisZh": "按「伯特利石坛」和经文出处（创28:18; 35:7）写成的英文描述生成；没有用参考图、遗址照片或考古报告。"
+      },
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/jericho_shiloh/ebal_gerizim_stone_altar-1.webp",
+          "captionZh": "以巴路山",
+          "author": "Daniel Ventura",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Ebal_789.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shechem_oak_well",
+      "nameZh": "示剑古城土垣城门与盟约大石",
+      "nameEn": "Shechem (Tell Balata) Gate & Covenant Pillar",
+      "originalTerm": {
+        "lang": "hebrew",
+        "script": "שְׁכֶם / אֶבֶן גְּדוֹלָה",
+        "transliteration": "Shekhem / Even Gedolah",
+        "meaningZh": "两山隘口间的古都示剑与约书亚重立盟约所设的大石头"
+      },
+      "category": "temple",
+      "eraPhases": [
+        "conquest_jordan_jericho",
+        "shiloh_tabernacle_judges"
+      ],
+      "dimensions": {
+        "approxMeters": "三重挟室东门楼及高达 26 m × 21 m 巨壁圣所（Migdal），前庭立宽逾 1.5 m 平滑白石灰岩立柱",
+        "note": "控制基利心山与以巴路山之间南北走廊"
+      },
+      "scriptureRefs": [
+        "书 24:1, 25–27",
+        "士 9:4, 6"
+      ],
+      "ancientTextRefs": [
+        "G. E. Wright *Shechem: The Biography of a Biblical City* (1965)"
+      ],
+      "archaeologySummary": "Tell Balata 发掘出青铜时代的城门与神庙前庭的大立石座（*matzevah*），至今仍可见断立的大白石柱与神庙基址；有学者把这块立石与约书亚记 24:26「立在橡树下耶和华的圣所旁边」的大石头联系起来。",
+      "certainty": "主流拟定",
+      "coordinates": {
+        "lat": 32.213,
+        "lon": 35.282
+      },
+      "sourceIds": [
+        "src_jericho_shiloh_openbible_geo",
+        "src_jericho_shiloh_primary_texts",
+        "src_jericho_shiloh_arch_benchmarks"
+      ],
+      "imageUrl": "/museum-refs/jericho_shiloh/shechem_oak_well-1.webp",
+      "imageCaption": "示剑（Tell Balata）遗址",
+      "leadIsPhoto": true,
+      "referencePhotos": [
+        {
+          "url": "/museum-refs/jericho_shiloh/shechem_oak_well-1.webp",
+          "captionZh": "示剑（Tell Balata）遗址",
+          "author": "TrickyH",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tell_Balata.jpg"
+        },
+        {
+          "url": "/museum-refs/jericho_shiloh/shechem_oak_well-2.webp",
+          "captionZh": "示剑遗址近年照片",
+          "author": "NaturalSoundsYEAH!",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tel_Balata_in_2022.jpg"
+        }
+      ]
+    }
+  ],
+  "imageSizes": {
+    "/museum-refs/jericho_shiloh/ebal_gerizim_stone_altar-1.webp": [
+      720,
+      482
+    ],
+    "/museum-refs/jericho_shiloh/gilgal_twelve_stones-1.webp": [
+      720,
+      472
+    ],
+    "/museum-refs/jericho_shiloh/gilgal_twelve_stones-2.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/jericho_shiloh/jericho_city_gate_rahab-1.webp": [
+      720,
+      960
+    ],
+    "/museum-refs/jericho_shiloh/jericho_city_gate_rahab-2.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/jericho_shiloh/jericho_stone_revetment_mudbrick-1.webp": [
+      490,
+      653
+    ],
+    "/museum-refs/jericho_shiloh/jericho_stone_revetment_mudbrick-2.webp": [
+      720,
+      311
+    ],
+    "/museum-refs/jericho_shiloh/jericho_tell_el_sultan_spring-1.webp": [
+      720,
+      540
+    ],
+    "/museum-refs/jericho_shiloh/jericho_tell_el_sultan_spring-2.webp": [
+      720,
+      803
+    ],
+    "/museum-refs/jericho_shiloh/shechem_oak_well-1.webp": [
+      720,
+      480
+    ],
+    "/museum-refs/jericho_shiloh/shechem_oak_well-2.webp": [
+      720,
+      405
+    ],
+    "/museum-refs/jericho_shiloh/shiloh_storage_rooms_pottery-1.webp": [
+      626,
+      1100
+    ],
+    "/museum-refs/jericho_shiloh/shiloh_tabernacle_platform-1.webp": [
+      720,
+      482
+    ],
+    "/museum-refs/jericho_shiloh/shiloh_tabernacle_platform-2.webp": [
+      720,
+      480
+    ],
+    "/sprites/buildings/bethel_stone_altar.webp": [
+      756,
+      768
+    ],
+    "/sprites/buildings/jericho_double_walls.webp": [
+      632,
+      768
+    ],
+    "/sprites/buildings/jericho_fallen_walls.webp": [
+      612,
+      768
+    ],
+    "/sprites/buildings/shiloh_tabernacle_court.webp": [
+      768,
+      564
+    ],
+    "/sprites/genesis/covenant_stone_heap.webp": [
+      512,
+      512
+    ],
+    "/sprites/genesis/stone_well.webp": [
+      512,
+      512
+    ]
+  }
+}

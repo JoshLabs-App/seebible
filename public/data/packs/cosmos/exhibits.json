@@ -1,0 +1,1288 @@
+{
+ "schemaVersion": 1,
+ "note": "宇宙天文馆图集记录。图片在 https://dl.askbible.me/seebible/cosmos/img/ 下，tiles 指向 info.json，块地址 = info.json 同目录/{level}/{col}_{row}.webp；每条 files 里是字节数。status=hold 的不显示、不上线。",
+ "items": [
+  {
+   "id": "roman-galactic-center",
+   "no": 1,
+   "officialId": null,
+   "sourceGroup": "NASA 罗曼（STScI 处理）",
+   "pageUrl": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "releaseUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "sourceFileUrl": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/galactic-center/GalaxyCenter.jpg",
+   "officialTitle": "NASA's Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+   "title": {
+    "zh": "银河系核心拼图",
+    "en": "Milky Way Galactic Center Mosaic"
+   },
+   "object": {
+    "zh": "银河系中心区域",
+    "en": "Milky Way galactic centre"
+   },
+   "category": "星系",
+   "type": "实拍",
+   "processing": {
+    "zh": "罗曼的红外广域相机拼图，颜色是科学家按波长配的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "A mosaic from Roman's infrared Wide Field Instrument; colours are assigned by wavelength. We only resized, converted and tiled it, with no colour changes."
+   },
+   "releaseDate": "2026-12-07",
+   "latest": true,
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+   "license": {
+    "name": "NASA",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+   },
+   "thirdParty": false,
+   "ra": 266.41683,
+   "dec": -29.00781,
+   "raText": "17h 45m 40.04s（人马座 A* 的射电位置，Reid 与 Brunthaler 2004；这是天体位置，不是画面中心）",
+   "decText": "-29° 00′ 28.1″",
+   "galLon": 359.94,
+   "galLat": -0.05,
+   "fovArcmin": null,
+   "orientation": null,
+   "distanceLy": 26700,
+   "distanceSource": "GRAVITY 合作组 2019（A&A 625, L10）：太阳到银心 R0 = 8178 ± 13（统计）± 22（系统）pc，约 26 700 光年；罗曼发布页没写距离。太空段银河模型里取 2.6 万光年的通行约数摆太阳，与这个值相差不到 3%",
+   "distanceNote": "到银心（人马座 A*）：GRAVITY 合作组 2019 的几何测距，约 8178 秒差距",
+   "constellation": {
+    "en": "Sagittarius",
+    "zh": "人马座"
+   },
+   "original": {
+    "width": 8550,
+    "height": 4812,
+    "bytes": 60479720,
+    "sha256": "3af42038da55880cd521d1f40e4a2b49f2bd055fc2aa0ca6f62fd5c790f696d9"
+   },
+   "unverified": [
+    "fov",
+    "orientation"
+   ],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/roman-galactic-center/thumb.8de55037.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/roman-galactic-center/screen.6f64f048.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/roman-galactic-center/tiles-3af42038/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "这张拼图含约 3 亿颗恒星，是罗曼首批照片之一。",
+     "它由罗曼的 28 个视场拼成，对准银河系最拥挤的核心区；罗曼之后会反复回来看这一带。",
+     "银河系的正中心藏着一个看不见的超大质量黑洞，周围是翻滚的星海。"
+    ],
+    "en": [
+     "This mosaic holds about 300 million stars and is one of Roman's first released images.",
+     "It stitches together 28 Roman fields of view of the crowded core of the Milky Way, a region Roman will revisit again and again.",
+     "At the very centre of our galaxy sits an unseen supermassive black hole, surrounded by a churning sea of stars."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 20838,
+     "width": 320,
+     "height": 180
+    },
+    "screen": {
+     "bytes": 932042,
+     "width": 2048,
+     "height": 1153
+    },
+    "tiles": {
+     "infoBytes": 442,
+     "count": 217,
+     "totalBytes": 13618382,
+     "width": 8192,
+     "height": 4611,
+     "levels": 5,
+     "tileSize": 512
+    },
+    "totalBytes": 14571704
+   },
+   "journey": {
+    "level": 3.45,
+    "from": 3.37,
+    "to": 3.47
+   }
+  },
+  {
+   "id": "roman-fornax-a",
+   "no": 2,
+   "officialId": "STScI-01M90ZZTSTZEH4SZN6SVCJZVN4",
+   "sourceGroup": "NASA 罗曼（STScI 处理）",
+   "pageUrl": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux",
+   "releaseUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "sourceFileUrl": "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg",
+   "officialTitle": "In Single New Image, NASA's Roman Captures Galaxy in Flux",
+   "title": {
+    "zh": "天炉座 A 与 NGC 1317",
+    "en": "Fornax A and NGC 1317"
+   },
+   "object": {
+    "zh": "NGC 1316（天炉座 A）与 NGC 1317",
+    "en": "NGC 1316 (Fornax A) and NGC 1317"
+   },
+   "category": "星系",
+   "type": "实拍",
+   "processing": {
+    "zh": "罗曼的红外广域相机拍摄，颜色是科学家按波长配的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Taken by Roman's infrared Wide Field Instrument; colours are assigned by wavelength. We only resized, converted and tiled it, with no colour changes."
+   },
+   "releaseDate": "2026-12-07",
+   "latest": true,
+   "credit": "NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+   "license": {
+    "name": "NASA",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+   },
+   "thirdParty": false,
+   "ra": 50.67375,
+   "dec": -37.20794,
+   "raText": "03h 22m 41.7s（NGC 1316 的位置，NED；这是天体位置，不是画面中心）",
+   "decText": "-37° 12′ 29″",
+   "galLon": 240.16,
+   "galLat": -56.69,
+   "fovArcmin": null,
+   "orientation": null,
+   "distanceLy": 65000000,
+   "distanceSource": "NASA 发布页：约 6500 万光年",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Fornax",
+    "zh": "天炉座"
+   },
+   "original": {
+    "width": 7559,
+    "height": 4994,
+    "bytes": 37841875,
+    "sha256": "d553f5b4998f69224242c05937ad526152d7a6e81f521a445dab6f8cb57c7b5e"
+   },
+   "unverified": [
+    "fov",
+    "orientation"
+   ],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/roman-fornax-a/thumb.fe73a319.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/roman-fornax-a/screen.16e2058b.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/roman-fornax-a/tiles-d553f5b4/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "这对星系约在 6500 万光年外：左边是教科书般的旋涡星系 NGC 1317，右边是透镜状星系 NGC 1316，也就是天炉座 A。",
+     "罗曼一张图就拍下整个星系；换成别的望远镜，要拼 100 多张图才有类似的画质。",
+     "天炉座 A 周围的薄雾和环状结构，是它与别的星系并合留下的痕迹，右侧还能看到被撕成一圈的矮星系残骸。"
+    ],
+    "en": [
+     "The pair lies about 65 million light-years away: the textbook spiral NGC 1317 on the left and the lenticular galaxy NGC 1316, known as Fornax A, beside it.",
+     "Roman captures the whole galaxy in one frame; matching that quality would otherwise mean stitching together more than 100 images.",
+     "The faint haze and loops around Fornax A are traces of past mergers, including the torn remains of a dwarf galaxy on the right."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 8844,
+     "width": 320,
+     "height": 211
+    },
+    "screen": {
+     "bytes": 272166,
+     "width": 2048,
+     "height": 1353
+    },
+    "tiles": {
+     "infoBytes": 441,
+     "count": 207,
+     "totalBytes": 7555122,
+     "width": 7559,
+     "height": 4994,
+     "levels": 5,
+     "tileSize": 512
+    },
+    "totalBytes": 7836573
+   }
+  },
+  {
+   "id": "roman-abell-3128",
+   "no": 3,
+   "officialId": "STScI-01M8YEM6DKGDVYNZAXYC0F3DBX",
+   "sourceGroup": "NASA 罗曼（STScI 处理）",
+   "pageUrl": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "releaseUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "sourceFileUrl": "https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg",
+   "officialTitle": "NASA's Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "title": {
+    "zh": "艾贝尔 3128 星系团深场",
+    "en": "Abell 3128 Galaxy Cluster Deep Field"
+   },
+   "object": {
+    "zh": "艾贝尔 3128 星系团",
+    "en": "Abell 3128 galaxy cluster"
+   },
+   "category": "深空",
+   "type": "实拍",
+   "processing": {
+    "zh": "罗曼的红外广域相机拍摄，颜色是科学家按波长配的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Taken by Roman's infrared Wide Field Instrument; colours are assigned by wavelength. We only resized, converted and tiled it, with no colour changes."
+   },
+   "releaseDate": "2026-12-07",
+   "latest": true,
+   "credit": "NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)",
+   "license": {
+    "name": "NASA",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+   },
+   "thirdParty": false,
+   "ra": 52.5,
+   "dec": -52.5,
+   "raText": "约 03h 30m（近似值）",
+   "decText": "约 -52.5°（近似值）",
+   "galLon": 264.66,
+   "galLat": -51.17,
+   "fovArcmin": null,
+   "orientation": null,
+   "distanceLy": 800000000,
+   "distanceSource": "NASA 发布页：约 8 亿光年",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Horologium",
+    "zh": "时钟座"
+   },
+   "original": {
+    "width": 7750,
+    "height": 5250,
+    "bytes": 39949857,
+    "sha256": "48c59fc2df44cae588873e12e98477aae1de2073df3ac6cc92029575b305c8ba"
+   },
+   "unverified": [
+    "ra",
+    "dec",
+    "fov",
+    "orientation",
+    "constellation"
+   ],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/roman-abell-3128/thumb.dfa2a173.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/roman-abell-3128/screen.423bb75e.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/roman-abell-3128/tiles-48c59fc2/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "画面里的小亮点是后面的星系，像撒了一把彩纸屑；前景只有少数我们银河系里的恒星。",
+     "图正中有一个琥珀色的椭圆星系，它在星团后很远的地方，引力把更远星系的光扭成了蓝色弧线，这叫引力透镜。",
+     "艾贝尔 3128 星系团约在 8 亿光年外，有几百个成员；NASA 页面还附了一张光谱图，把每个天体的光拆开。"
+    ],
+    "en": [
+     "The specks scattered across the frame are distant galaxies, like confetti; only a few Milky Way stars sit in front.",
+     "An amber elliptical galaxy, far behind the cluster, bends the light of an even more distant galaxy into a blue arc, an effect called gravitational lensing.",
+     "The Abell 3128 cluster lies about 800 million light-years away and has a few hundred members; NASA's page also adds a spectrum image that splits each object's light."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 12582,
+     "width": 320,
+     "height": 217
+    },
+    "screen": {
+     "bytes": 298762,
+     "width": 2048,
+     "height": 1387
+    },
+    "tiles": {
+     "infoBytes": 441,
+     "count": 241,
+     "totalBytes": 5294984,
+     "width": 7750,
+     "height": 5250,
+     "levels": 5,
+     "tileSize": 512
+    },
+    "totalBytes": 5606769
+   }
+  },
+  {
+   "id": "weic2216b",
+   "no": 4,
+   "officialId": "weic2216b",
+   "sourceGroup": "ESA/Webb",
+   "pageUrl": "https://esawebb.org/images/weic2216b/",
+   "releaseUrl": "https://esawebb.org/news/weic2216/",
+   "sourceFileUrl": "https://cdn.esawebb.org/archives/images/publicationjpg/weic2216b.jpg",
+   "officialTitle": "Webb Takes a Stunning, Star-Filled Portrait of the Pillars of Creation (Full View)",
+   "title": {
+    "zh": "创生之柱（韦伯版）",
+    "en": "Pillars of Creation (Webb)"
+   },
+   "object": {
+    "zh": "鹰状星云 M16",
+    "en": "Eagle Nebula, Messier 16"
+   },
+   "category": "星云",
+   "type": "实拍",
+   "processing": {
+    "zh": "红外光人眼看不见，画面颜色是科学家按波长配上去的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Infrared light is invisible to the eye; scientists assign the colours by wavelength. We only resized, converted and tiled the image, with no colour changes."
+   },
+   "releaseDate": "2022-10-19",
+   "latest": false,
+   "credit": "NASA, ESA, CSA, STScI; J. DePasquale, A. Koekemoer, A. Pagan (STScI).",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 274.72992,
+   "dec": -13.85174,
+   "raText": "18h 18m 55.18s",
+   "decText": "-13° 51′ 6.26″",
+   "galLon": 16.93,
+   "galLat": 0.75,
+   "fovArcmin": {
+    "w": 4.21,
+    "h": 7.3
+   },
+   "orientation": {
+    "text": "North is 2.6° right of vertical",
+    "deg": 2.6
+   },
+   "distanceLy": 6500,
+   "distanceSource": "ESA/Webb 图片页与新闻稿：6500 光年",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Serpens Cauda",
+    "zh": "巨蛇座（蛇尾）"
+   },
+   "original": {
+    "width": 2309,
+    "height": 4000,
+    "bytes": 4437889,
+    "sha256": "b6e90e538df619cefec8bcffed9357f7d56d9a0aaefe2f16359651e26131bfae"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/weic2216b/thumb.31eb4813.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/weic2216b/screen.3058a8c5.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/weic2216b/tiles-b6e90e53/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "画面里发亮的红色圆点是原恒星：刚在柱子里聚拢成形、正开始发光的婴儿恒星。",
+     "柱子边缘像熔岩一样的波浪线，是还在形成的年轻恒星喷出的物质，这些恒星只有几十万岁。",
+     "看起来像是韦伯穿透了云层，其实柱子前面的星际气体像半透明的窗帘，所以图里几乎看不到远处的星系。"
+    ],
+    "en": [
+     "The glowing red dots are protostars: infant stars collapsing inside the pillars and just beginning to shine.",
+     "The wavy, lava-like lines along the pillars' edges are material thrown out by young stars that are still forming, only a few hundred thousand years old.",
+     "It may look as if Webb pierces the clouds, but the gas in front stays semi-transparent like a curtain, so almost no distant galaxies show up."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 55158,
+     "width": 320,
+     "height": 554
+    },
+    "screen": {
+     "bytes": 594272,
+     "width": 1182,
+     "height": 2048
+    },
+    "tiles": {
+     "infoBytes": 383,
+     "count": 57,
+     "totalBytes": 2831162,
+     "width": 2309,
+     "height": 4000,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 3480975
+   }
+  },
+  {
+   "id": "weic2205a",
+   "no": 5,
+   "officialId": "weic2205a",
+   "sourceGroup": "ESA/Webb",
+   "pageUrl": "https://esawebb.org/images/weic2205a/",
+   "releaseUrl": "https://esawebb.org/news/weic2205/",
+   "sourceFileUrl": "https://cdn.esawebb.org/archives/images/publicationjpg/weic2205a.jpg",
+   "officialTitle": "NIRCam Image of the “Cosmic Cliffs” in Carina",
+   "title": {
+    "zh": "船底座「宇宙悬崖」",
+    "en": "Cosmic Cliffs in Carina"
+   },
+   "object": {
+    "zh": "船底座星云 NGC 3324",
+    "en": "Carina Nebula, NGC 3324"
+   },
+   "category": "星云",
+   "type": "实拍",
+   "processing": {
+    "zh": "红外光人眼看不见，画面颜色是科学家按波长配上去的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Infrared light is invisible to the eye; scientists assign the colours by wavelength. We only resized, converted and tiled the image, with no colour changes."
+   },
+   "releaseDate": "2022-07-12",
+   "latest": false,
+   "credit": "NASA, ESA, CSA, and STScI",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 159.21263,
+   "dec": -58.62002,
+   "raText": "10h 36m 51.03s",
+   "decText": "-58° 37′ 12.06″",
+   "galLon": 286.16,
+   "galLat": -0.2,
+   "fovArcmin": {
+    "w": 7.29,
+    "h": 4.22
+   },
+   "orientation": {
+    "text": "North is 103.0° right of vertical",
+    "deg": 103.0
+   },
+   "distanceLy": 7600,
+   "distanceSource": "ESA/Webb 图片页：7600 光年",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Carina",
+    "zh": "船底座"
+   },
+   "original": {
+    "width": 4000,
+    "height": 2317,
+    "bytes": 2433041,
+    "sha256": "0c36eb0d1d7ccb097652895e9597cc0678a35148ab494697a387f1a55889230f"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/weic2205a/thumb.4c7dde54.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/weic2205a/screen.5370a835.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/weic2205a/tiles-0c36eb0d/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "看着像月夜下的山崖，其实是年轻恒星形成区 NGC 3324 边缘的一面气体空腔内壁，约 7600 光年远。",
+     "空腔是中央上方那些极热、极重的年轻恒星用紫外线和星风一点点蚀出来的。",
+     "韦伯在这里露出了数百颗原先被遮住的恒星和许多背景星系；「山顶冒的烟」是被辐射吹走的炽热气体和尘埃。"
+    ],
+    "en": [
+     "It looks like moonlit cliffs, but it is the wall of a huge gas cavity in the young star-forming region NGC 3324, about 7,600 light-years away.",
+     "The cavity was carved by ultraviolet light and winds from extremely hot, massive young stars above the frame.",
+     "Webb reveals hundreds of previously hidden stars and many background galaxies; the \"steam\" is hot ionised gas and dust blown off by radiation."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 16738,
+     "width": 320,
+     "height": 185
+    },
+    "screen": {
+     "bytes": 279356,
+     "width": 2048,
+     "height": 1186
+    },
+    "tiles": {
+     "infoBytes": 383,
+     "count": 57,
+     "totalBytes": 1321356,
+     "width": 4000,
+     "height": 2317,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 1617833
+   }
+  },
+  {
+   "id": "weic2207b",
+   "no": 6,
+   "officialId": "weic2207b",
+   "sourceGroup": "ESA/Webb",
+   "pageUrl": "https://esawebb.org/images/weic2207b/",
+   "releaseUrl": "https://esawebb.org/news/weic2207/",
+   "sourceFileUrl": "https://cdn.esawebb.org/archives/images/publicationjpg/weic2207b.jpg",
+   "officialTitle": "Southern Ring Nebula (NIRCam Image)",
+   "title": {
+    "zh": "南环状星云（近红外）",
+    "en": "Southern Ring Nebula (near-infrared)"
+   },
+   "object": {
+    "zh": "南环状星云 NGC 3132",
+    "en": "Southern Ring Nebula, NGC 3132"
+   },
+   "category": "星云",
+   "type": "实拍",
+   "processing": {
+    "zh": "红外光人眼看不见，画面颜色是科学家按波长配上去的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Infrared light is invisible to the eye; scientists assign the colours by wavelength. We only resized, converted and tiled the image, with no colour changes."
+   },
+   "releaseDate": "2022-07-12",
+   "latest": false,
+   "credit": "NASA, ESA, CSA, STScI, and the Webb ERO Production Team",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 151.75704,
+   "dec": -40.43643,
+   "raText": "10h 07m 1.69s",
+   "decText": "-40° 26′ 11.16″",
+   "galLon": 272.11,
+   "galLat": 12.4,
+   "fovArcmin": {
+    "w": 2.42,
+    "h": 2.25
+   },
+   "orientation": {
+    "text": "North is 112.0° right of vertical",
+    "deg": 112.0
+   },
+   "distanceLy": 2500,
+   "distanceSource": "ESA/Webb 图片页：2500 光年",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Vela",
+    "zh": "船帆座"
+   },
+   "original": {
+    "width": 4000,
+    "height": 3725,
+    "bytes": 2253092,
+    "sha256": "568ff9f513bf20f4640bd5f7b1c23d19543cf5f319fc2964e1c5d135842ae267"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/weic2207b/thumb.be266f14.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/weic2207b/screen.ea278388.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/weic2207b/tiles-568ff9f5/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "行星状星云是垂死恒星抛出的气体和尘埃壳，这一团约在 2500 光年外。",
+     "中心有两颗互相绕转的星，较暗的那颗被尘埃裹着，几千年来一直向四面八方吹出一圈圈气体。",
+     "图里大多数彩色小点其实是背景星系，不是恒星。"
+    ],
+    "en": [
+     "A planetary nebula is the shell of gas and dust shed by a dying star; this one lies about 2,500 light-years away.",
+     "Two stars orbit at its centre; the dimmer one is cloaked in dust and has been sending rings of gas outward for thousands of years.",
+     "Most of the multi-coloured points in the picture are background galaxies, not stars."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 12982,
+     "width": 320,
+     "height": 298
+    },
+    "screen": {
+     "bytes": 154542,
+     "width": 2048,
+     "height": 1907
+    },
+    "tiles": {
+     "infoBytes": 383,
+     "count": 85,
+     "totalBytes": 913982,
+     "width": 4000,
+     "height": 3725,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 1081889
+   }
+  },
+  {
+   "id": "weic2316a",
+   "no": 7,
+   "officialId": "weic2316a",
+   "sourceGroup": "ESA/Webb",
+   "pageUrl": "https://esawebb.org/images/weic2316a/",
+   "releaseUrl": "https://esawebb.org/news/weic2316/",
+   "sourceFileUrl": "https://cdn.esawebb.org/archives/images/publicationjpg/weic2316a.jpg",
+   "officialTitle": "Rho Ophiuchi cloud complex",
+   "title": {
+    "zh": "蛇夫座 ρ 云",
+    "en": "Rho Ophiuchi Cloud Complex"
+   },
+   "object": {
+    "zh": "蛇夫座 ρ 云复合体",
+    "en": "Rho Ophiuchi cloud complex"
+   },
+   "category": "星云",
+   "type": "实拍",
+   "processing": {
+    "zh": "红外光人眼看不见，画面颜色是科学家按波长配上去的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Infrared light is invisible to the eye; scientists assign the colours by wavelength. We only resized, converted and tiled the image, with no colour changes."
+   },
+   "releaseDate": "2023-07-12",
+   "latest": false,
+   "credit": "NASA, ESA, CSA, STScI, K. Pontoppidan (STScI), A. Pagan (STScI)",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 246.62733,
+   "dec": -24.38539,
+   "raText": "16h 26m 30.56s",
+   "decText": "-24° 23′ 7.40″",
+   "galLon": 353.09,
+   "galLat": 16.91,
+   "fovArcmin": {
+    "w": 6.65,
+    "h": 6.23
+   },
+   "orientation": {
+    "text": "North is 80.6° left of vertical",
+    "deg": -80.6
+   },
+   "distanceLy": 460,
+   "distanceSource": "维基百科信息框的 460 光年（140 秒差距）引自 Bontemps 等 2001（A&A 372, 173），文中采用 d = 140 ± 10 pc；后来 VLBA 与 Gaia 测得 137 到 138 pc（Ortiz-León 等 2017、2018）与之相符。ESA/Webb 发布页写约 390 光年（约 120 pc，数值上与 Loinard 等 2008 的 VLBA 测值同量级，页面没写出处）。两个数都列在「图片与数据来源」页",
+   "distanceNote": "ESA/Webb 发布页写约 390 光年（约 120 秒差距）；本馆取 460 光年（约 140 秒差距，Bontemps 等 2001 的采用值，后来的视差测量相符）",
+   "constellation": {
+    "en": "Ophiuchus",
+    "zh": "蛇夫座"
+   },
+   "original": {
+    "width": 4000,
+    "height": 3746,
+    "bytes": 2092108,
+    "sha256": "ec5077f5e8cd17823d0519f96398be85fba50555920db0a818f7498b0b7bd27f"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/weic2316a/thumb.47b5b2e6.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/weic2316a/screen.1b5b3a68.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/weic2316a/tiles-ec5077f5/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "这是离我们最近的恒星形成区之一，近到画面里没有前景恒星，细节非常清楚。",
+     "这一块约有 50 颗年轻恒星，质量都跟太阳差不多或更小；红色的巨大喷流是新生恒星冲破尘埃外壳时喷出的分子氢。",
+     "最重的一颗星 S1 在下半部，用星风在尘埃里挖出一个发光的洞穴。"
+    ],
+    "en": [
+     "This is one of the nearest star-forming regions to us, so close that no foreground stars intrude and fine detail shows.",
+     "The region holds about 50 young stars, similar to the Sun in mass or smaller; the red jets are molecular hydrogen thrown out as newborn stars burst from their dusty cocoons.",
+     "The most massive star, S1, in the lower half, has carved a glowing cave in the dust with its winds."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 12320,
+     "width": 320,
+     "height": 300
+    },
+    "screen": {
+     "bytes": 132090,
+     "width": 2048,
+     "height": 1918
+    },
+    "tiles": {
+     "infoBytes": 383,
+     "count": 85,
+     "totalBytes": 831036,
+     "width": 4000,
+     "height": 3746,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 975829
+   },
+   "journey": {
+    "level": 3.02,
+    "from": 2.97,
+    "to": 3.07
+   }
+  },
+  {
+   "id": "weic2601a",
+   "no": 8,
+   "officialId": "weic2601a",
+   "sourceGroup": "ESA/Webb",
+   "pageUrl": "https://esawebb.org/images/weic2601a/",
+   "releaseUrl": "https://esawebb.org/news/weic2601/",
+   "sourceFileUrl": "https://cdn.esawebb.org/archives/images/publicationjpg/weic2601a.jpg",
+   "officialTitle": "Helix Nebula (NIRCam image)",
+   "title": {
+    "zh": "螺旋星云",
+    "en": "Helix Nebula"
+   },
+   "object": {
+    "zh": "螺旋星云 NGC 7293",
+    "en": "Helix Nebula, NGC 7293"
+   },
+   "category": "星云",
+   "type": "实拍",
+   "processing": {
+    "zh": "红外光人眼看不见，画面颜色是科学家按波长配上去的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Infrared light is invisible to the eye; scientists assign the colours by wavelength. We only resized, converted and tiled the image, with no colour changes."
+   },
+   "releaseDate": "2026-01-20",
+   "latest": true,
+   "credit": "NASA, ESA, CSA, STScI, A. Pagan (STScI)",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 337.35167,
+   "dec": -20.87202,
+   "raText": "22h 29m 24.40s",
+   "decText": "-20° 52′ 19.26″",
+   "galLon": 36.07,
+   "galLat": -57.08,
+   "fovArcmin": {
+    "w": 5.81,
+    "h": 4.21
+   },
+   "orientation": {
+    "text": "North is 63.6° right of vertical",
+    "deg": 63.6
+   },
+   "distanceLy": 650,
+   "distanceSource": "ESA/Webb 新闻稿 weic2601：650 光年",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Aquarius",
+    "zh": "宝瓶座"
+   },
+   "original": {
+    "width": 4000,
+    "height": 2900,
+    "bytes": 2930644,
+    "sha256": "e6d39bb196b55fc5abc753ba0c66869167c144c8f8c8e9a9734283c8baf811b3"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/weic2601a/thumb.af32eaf1.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/weic2601a/screen.1b7a11fc.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/weic2601a/tiles-e6d39bb1/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "螺旋星云在 1800 年代初就被发现，是天上最著名的行星状星云之一，只有约 650 光年远。",
+     "图中沿内圈排开的无数「彗星」状柱子，是垂死恒星的热风撞上之前抛出的冷气壳，被雕出来的。",
+     "中心的白矮星在画面之外；由内向外是炽热的电离气体、较冷的分子氢和尘埃，让我们看到太阳系远期的可能结局。"
+    ],
+    "en": [
+     "First spotted in the early 1800s, the Helix is one of the sky's most famous planetary nebulae, only about 650 light-years away.",
+     "The comet-like pillars lining the inner ring are sculpted where hot winds from the dying star hit the cooler shell it shed earlier.",
+     "The white dwarf sits just outside the frame; hot ionised gas, cooler molecular hydrogen and dust nest outward from it, a preview of our Sun's distant fate."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 28208,
+     "width": 320,
+     "height": 232
+    },
+    "screen": {
+     "bytes": 365514,
+     "width": 2048,
+     "height": 1485
+    },
+    "tiles": {
+     "infoBytes": 383,
+     "count": 65,
+     "totalBytes": 1609652,
+     "width": 4000,
+     "height": 2900,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 2003757
+   }
+  },
+  {
+   "id": "weic2624a",
+   "no": 9,
+   "officialId": "weic2624a",
+   "sourceGroup": "ESA/Webb",
+   "pageUrl": "https://esawebb.org/images/weic2624a/",
+   "releaseUrl": "https://esawebb.org/news/weic2624/",
+   "sourceFileUrl": "https://cdn.esawebb.org/archives/images/large/weic2624a.jpg",
+   "officialTitle": "Cassiopeia A (MIRI image)",
+   "title": {
+    "zh": "仙后座 A（中红外）",
+    "en": "Cassiopeia A (mid-infrared)"
+   },
+   "object": {
+    "zh": "仙后座 A 超新星遗迹",
+    "en": "Cassiopeia A supernova remnant"
+   },
+   "category": "星云",
+   "type": "实拍",
+   "processing": {
+    "zh": "中红外光人眼看不见，画面颜色是科学家按波长配的；原图只有约 290 万像素宽，本馆只转格式、切块，没有放大、调色。",
+    "en": "Mid-infrared light is invisible to the eye; scientists assign the colours by wavelength. The source is only about 2,900 px wide, so we only converted and tiled it, with no enlarging or colour changes."
+   },
+   "releaseDate": "2026-11-23",
+   "latest": true,
+   "credit": "NASA, ESA, CSA, T. Temim (Columbia University), R. Arendt (UMBC), D. Milisavljevic (Purdue University). Image Processing: J. DePasquale (STScI).",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 350.85825,
+   "dec": 58.81754,
+   "raText": "23h 23m 25.98s",
+   "decText": "+58° 49′ 3.13″",
+   "galLon": 111.74,
+   "galLat": -2.13,
+   "fovArcmin": {
+    "w": 5.38,
+    "h": 4.91
+   },
+   "orientation": {
+    "text": "North is 41.2° right of vertical",
+    "deg": 41.2
+   },
+   "distanceLy": 11000,
+   "distanceSource": "ESA/Webb weic2311 新闻稿（2023）：11 000 光年；本次 weic2624 页没重写",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Cassiopeia",
+    "zh": "仙后座"
+   },
+   "original": {
+    "width": 2898,
+    "height": 2645,
+    "bytes": 1553088,
+    "sha256": "6bdb747576a432e53acd4b3bf765576f7929fc39a9960c27bf5223038bd3c3a2"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/weic2624a/thumb.397626fd.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/weic2624a/screen.2f2113dc.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/weic2624a/tiles-6bdb7475/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "仙后座 A 是一颗大质量恒星爆炸后留下的云，约在 11 000 光年外，直径约 10 光年。",
+     "韦伯用中红外光给它的热尘埃分了类：有的主要是硅尘，有的主要是碳尘；还有一处叫「绿怪物」，是韦伯首先发现的，富含镁硅酸盐。",
+     "元素的分布显示，这颗星在爆炸前不久，内部各层可能已经混合（壳层合并），为理解大质量恒星怎么死亡提供了新线索。"
+    ],
+    "en": [
+     "Cassiopeia A is the cloud left by a massive star's explosion, about 11,000 light-years away and roughly 10 light-years across.",
+     "Webb's mid-infrared view sorts its hot dust: some regions are mostly silicate dust, others carbon; a structure called the Green Monster, first found by Webb, is rich in magnesium silicates.",
+     "How the elements are spread suggests the star's inner layers mixed shortly before it exploded (a shell merger), a new clue to how massive stars die."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 26094,
+     "width": 320,
+     "height": 292
+    },
+    "screen": {
+     "bytes": 282842,
+     "width": 2048,
+     "height": 1869
+    },
+    "tiles": {
+     "infoBytes": 382,
+     "count": 50,
+     "totalBytes": 912236,
+     "width": 2898,
+     "height": 2645,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 1221554
+   }
+  },
+  {
+   "id": "weic2208a",
+   "no": 10,
+   "officialId": "weic2208a",
+   "sourceGroup": "ESA/Webb",
+   "pageUrl": "https://esawebb.org/images/weic2208a/",
+   "releaseUrl": "https://esawebb.org/news/weic2208/",
+   "sourceFileUrl": "https://cdn.esawebb.org/archives/images/publicationjpg/weic2208a.jpg",
+   "officialTitle": "Stephan’s Quintet (NIRCam + MIRI Imaging)",
+   "title": {
+    "zh": "斯蒂芬五重星系",
+    "en": "Stephan's Quintet"
+   },
+   "object": {
+    "zh": "斯蒂芬五重星系",
+    "en": "Stephan's Quintet"
+   },
+   "category": "星系",
+   "type": "实拍",
+   "processing": {
+    "zh": "红外光人眼看不见，画面颜色是科学家按波长配上去的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Infrared light is invisible to the eye; scientists assign the colours by wavelength. We only resized, converted and tiled the image, with no colour changes."
+   },
+   "releaseDate": "2022-07-12",
+   "latest": false,
+   "credit": "NASA, ESA, CSA, and STScI",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 338.99821,
+   "dec": 33.9584,
+   "raText": "22h 35m 59.57s",
+   "decText": "+33° 57′ 30.24″",
+   "galLon": 93.26,
+   "galLat": -20.99,
+   "fovArcmin": {
+    "w": 6.34,
+    "h": 6.08
+   },
+   "orientation": {
+    "text": "North is 62.0° right of vertical",
+    "deg": 62.0
+   },
+   "distanceLy": 290000000,
+   "distanceSource": "ESA/Webb 新闻稿 weic2208：四个星系约 2.9 亿光年",
+   "distanceNote": "NGC 7320 在前景，约 4000 万光年；其余四个约 2.9 亿光年",
+   "constellation": {
+    "en": "Pegasus",
+    "zh": "飞马座"
+   },
+   "original": {
+    "width": 4000,
+    "height": 3835,
+    "bytes": 2841574,
+    "sha256": "ba26460b73810f1158cbaf5ae9cdaa91375c049a986dba7d63066784461c0998"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/weic2208a/thumb.37a789ca.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/weic2208a/screen.b2eb062f.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/weic2208a/tiles-ba26460b/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "这是韦伯当时最大的一张图，超过 1.5 亿像素，由近 1000 个图像文件拼成。",
+     "画面里有数百万颗年轻恒星组成的星团，和刚爆发的恒星诞生区。",
+     "最上面的 NGC 7319 中心有一个质量约 2400 万倍太阳的超大黑洞，正在吞噬物质，释放的能量相当于 400 亿个太阳。"
+    ],
+    "en": [
+     "This mosaic was Webb's largest image at release, over 150 million pixels, built from almost 1,000 separate image files.",
+     "It shows young star clusters of millions of stars and fresh bursts of star formation.",
+     "NGC 7319, at the top, hosts a supermassive black hole 24 million times the Sun's mass that is pulling in matter and putting out energy equal to 40 billion Suns."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 15362,
+     "width": 320,
+     "height": 307
+    },
+    "screen": {
+     "bytes": 224660,
+     "width": 2048,
+     "height": 1964
+    },
+    "tiles": {
+     "infoBytes": 383,
+     "count": 85,
+     "totalBytes": 1347194,
+     "width": 4000,
+     "height": 3835,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 1587599
+   }
+  },
+  {
+   "id": "heic0406a",
+   "no": 11,
+   "officialId": "heic0406a",
+   "sourceGroup": "ESA/Hubble",
+   "pageUrl": "https://esahubble.org/images/heic0406a/",
+   "releaseUrl": "https://esahubble.org/news/heic0406/",
+   "sourceFileUrl": "https://cdn.esahubble.org/archives/images/publicationjpg/heic0406a.jpg",
+   "officialTitle": "Hubble sees galaxies galore",
+   "title": {
+    "zh": "哈勃超深场",
+    "en": "Hubble Ultra Deep Field"
+   },
+   "object": {
+    "zh": "哈勃超深场",
+    "en": "Hubble Ultra Deep Field (HUDF)"
+   },
+   "category": "深空",
+   "type": "实拍",
+   "processing": {
+    "zh": "合成自哈勃的可见光与近红外观测，颜色是按波长配的；本馆只缩放、转格式、切块，没有调色。",
+    "en": "Combined from Hubble visible and near-infrared exposures; colours are assigned by wavelength. We only resized, converted and tiled it, with no colour changes."
+   },
+   "releaseDate": "2004-03-09",
+   "latest": false,
+   "credit": "NASA, ESA, and S. Beckwith (STScI) and the HUDF Team",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 53.16212,
+   "dec": -27.79139,
+   "raText": "03h 32m 38.91s",
+   "decText": "-27° 47′ 29.01″",
+   "galLon": 223.55,
+   "galLat": -54.4,
+   "fovArcmin": {
+    "w": 3.1,
+    "h": 3.1
+   },
+   "orientation": {
+    "text": "North is 46.5° left of vertical",
+    "deg": -46.5
+   },
+   "distanceLy": null,
+   "distanceSource": "发布页没给单一距离：图中星系远近不一，最远的在宇宙诞生后约 4 亿到 8 亿年",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Fornax",
+    "zh": "天炉座"
+   },
+   "original": {
+    "width": 4000,
+    "height": 4000,
+    "bytes": 9447246,
+    "sha256": "e753d42fa9e5aabb807d5dba74b9d88205c4ce007f9c5ad106c0d9cb6f81fc59"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/heic0406a/thumb.6b83279b.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/heic0406a/screen.790f8780.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/heic0406a/tiles-e753d42f/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "这是哈勃当时拍到的最深的宇宙一角，估计图中约有 1 万个星系。",
+     "这块天区只有满月直径的十分之一，用地面望远镜看几乎是空的。",
+     "目标是找到宇宙最早期的星系，看那时的宇宙和现在有什么不同。"
+    ],
+    "en": [
+     "It was the deepest view of the Universe Hubble had taken, holding an estimated 10,000 galaxies.",
+     "The patch of sky is only a tenth of the Moon's diameter and looks nearly empty to ground-based telescopes.",
+     "The aim was to find the earliest galaxies and compare that young Universe with the later one."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 16124,
+     "width": 320,
+     "height": 320
+    },
+    "screen": {
+     "bytes": 250926,
+     "width": 2048,
+     "height": 2048
+    },
+    "tiles": {
+     "infoBytes": 384,
+     "count": 85,
+     "totalBytes": 3081718,
+     "width": 4000,
+     "height": 4000,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 3349152
+   }
+  },
+  {
+   "id": "heic1502a",
+   "no": 12,
+   "officialId": "heic1502a",
+   "sourceGroup": "ESA/Hubble",
+   "pageUrl": "https://esahubble.org/images/heic1502a/",
+   "releaseUrl": "https://esahubble.org/news/heic1502/",
+   "sourceFileUrl": "https://cdn.esahubble.org/archives/images/publicationjpg/heic1502a.jpg",
+   "officialTitle": "Sharpest ever view of the Andromeda Galaxy",
+   "title": {
+    "zh": "仙女座星系（PHAT）",
+    "en": "Andromeda Galaxy (PHAT)"
+   },
+   "object": {
+    "zh": "仙女座星系 M31",
+    "en": "Andromeda Galaxy, M 31"
+   },
+   "category": "星系",
+   "type": "实拍",
+   "processing": {
+    "zh": "合成自哈勃的多波段观测，颜色是按波长配的；本期只用 4000 像素级的出版版，本馆只转格式、切块，没有调色。",
+    "en": "Combined from multi-band Hubble observations; colours are assigned by wavelength. This phase uses only the ~4,000 px publication version; we only converted and tiled it, with no colour changes."
+   },
+   "releaseDate": "2015-01-05",
+   "latest": false,
+   "credit": "NASA, ESA, J. Dalcanton (University of Washington, USA), B. F. Williams (University of Washington, USA), L. C. Johnson (University of Washington, USA), the PHAT team, and R. Gendler.",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "thirdParty": false,
+   "ra": 11.15413,
+   "dec": 41.59273,
+   "raText": "00h 44m 36.99s",
+   "decText": "+41° 35′ 33.81″",
+   "galLon": 121.56,
+   "galLat": -21.26,
+   "fovArcmin": {
+    "w": 57.98,
+    "h": 18.54
+   },
+   "orientation": {
+    "text": "North is 123.5° right of vertical",
+    "deg": 123.5
+   },
+   "distanceLy": 2500000,
+   "distanceSource": "ESA/Hubble 新闻稿 heic1502：250 万光年（图片页物体栏写 200 万）",
+   "distanceNote": null,
+   "constellation": {
+    "en": "Andromeda",
+    "zh": "仙女座"
+   },
+   "original": {
+    "width": 4000,
+    "height": 1279,
+    "bytes": 5600934,
+    "sha256": "303609ae6a414fdd3381bc5bb62ba06388782f9f28a82b77c0f9cd4ac72ab38a"
+   },
+   "unverified": [],
+   "images": {
+    "thumb": "https://dl.askbible.me/seebible/cosmos/img/heic1502a/thumb.df26f4ae.webp",
+    "screen": "https://dl.askbible.me/seebible/cosmos/img/heic1502a/screen.14a1645f.webp",
+    "tiles": "https://dl.askbible.me/seebible/cosmos/img/heic1502a/tiles-303609ae/info.json"
+   },
+   "edits": {
+    "zh": "已缩放、转格式（WebP）、切块；没有调色、加锐、裁剪，也没有用 AI。",
+    "en": "Resized, converted to WebP and cut into tiles; no colour changes, sharpening, cropping or AI."
+   },
+   "facts": {
+    "zh": [
+     "这张全景有 15 亿像素，要 600 多块高清电视才能显示完整张。",
+     "它由哈勃的 411 张图拼成，包含 1 亿多颗恒星和数千个星团，横跨星系盘超过 4 万光年。",
+     "蓝色成团处是星团和恒星诞生区，暗影是尘埃，底下平滑的红色是几十亿年积累的老恒星。"
+    ],
+    "en": [
+     "This panorama holds 1.5 billion pixels; it would take more than 600 HD television screens to show it whole.",
+     "Assembled from 411 Hubble images, it shows over 100 million stars and thousands of star clusters across more than 40,000 light-years of the disc.",
+     "Blue clumps are star clusters and star-forming regions, dark lanes are dust, and the smooth red glow is stars built up over billions of years."
+    ]
+   },
+   "verses": null,
+   "status": "published",
+   "checkedOn": "2026-12-25",
+   "files": {
+    "thumb": {
+     "bytes": 6520,
+     "width": 320,
+     "height": 102
+    },
+    "screen": {
+     "bytes": 247010,
+     "width": 2048,
+     "height": 655
+    },
+    "tiles": {
+     "infoBytes": 382,
+     "count": 35,
+     "totalBytes": 1828434,
+     "width": 4000,
+     "height": 1279,
+     "levels": 4,
+     "tileSize": 512
+    },
+    "totalBytes": 2082346
+   },
+   "reviewNote": "署名含个人 R. Gendler（图像处理者）；ESA/Hubble 版权页统一 CC BY 4.0、无第三方例外；统筹 2026-12-25 核对放行",
+   "journey": {
+    "level": 4.25,
+    "from": 4.07,
+    "to": 4.27
+   }
+  }
+ ]
+}

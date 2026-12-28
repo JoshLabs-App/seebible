@@ -1,0 +1,56 @@
+{
+ "book": "ezek",
+ "chapter": 15,
+ "status": "reviewed",
+ "description": "神问以西结葡萄树枝既不能作工用又不能作钉子，经火烧两头中间也焦了还能有何用，以此比喻必使干犯神的耶路撒冷居民在火中遭烧、地土荒凉。（非叙事神谕/异象章，安静宣讲背景，不具象化比喻、预言或异象景物。）",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "迦巴鲁河边提勒亚毕",
+  "ref": "结 15:1"
+ },
+ "time": {
+  "zh": "被掳巴比伦时期",
+  "ref": "结 15:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "ezekiel",
+   "asset": "person.ezekiel_elder_temple_vision",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以西结在被掳之地领受并传讲神的话",
+   "ref": "结 15:1",
+   "verses": "1-8",
+   "registered": true,
+   "label": "以西结"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录先知神谕与异象的书卷",
+   "ref": "结 15:1",
+   "verses": "1-8",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-8",
+   "title": "无用葡萄树枝投火喻耶路撒冷",
+   "focus": [
+    "ezekiel",
+    "scroll"
+   ]
+  }
+ ]
+}

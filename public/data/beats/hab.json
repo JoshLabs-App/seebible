@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "bookId": "hab",
+ "people": {
+  "habakkuk": {
+   "zh": "哈巴谷",
+   "figureId": "habakkuk"
+  }
+ },
+ "chapters": {
+  "1": [
+   {
+    "from": 1,
+    "to": 11,
+    "title": "初问奸恶神示必兴起迦勒底人",
+    "event": "先知哈巴谷哀求神为何看着奸恶强暴公理颠倒而不拯救；神回应必兴起残忍暴躁、马兵如豹如鹰飞跑的迦勒底人攻取列邦保障，以己力为神。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "哈 1:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "habakkuk"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 12,
+    "to": 17,
+    "title": "再问何以静观恶人吞灭公义者",
+    "event": "哈巴谷认神亘古永存、眼目清洁，质疑神既派定迦勒底人为刑杖，何以静默看着恶人吞灭比自己公义的，用钩网捕杀列国毫不顾惜。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "哈 1:12",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "habakkuk"
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "scene": [],
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "2": [
+   {
+    "from": 1,
+    "to": 5,
+    "title": "立望楼等候默示义人因信得生",
+    "event": "先知站在守望所望楼上观看；神命将默示明写版上使随跑随读，言虽迟延必然临到；指迦勒底人狂傲心不正直，惟义人因信得生。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷望楼",
+    "placeRef": "哈 2:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "habakkuk"
+    ],
+    "scene": [
+     {
+      "kind": "tower",
+      "ref": "哈 2:1"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 6,
+    "to": 20,
+    "title": "宣告五祸全地在圣殿前肃敬静默",
+    "event": "连续向抢夺、积不义之财、以血建城、灌酒羞辱及拜哑巴偶像者宣告五祸；宣示认识神荣耀的知识必如水充满洋海，全地当在圣殿前肃敬静默。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "耶路撒冷圣殿",
+    "placeRef": "哈 2:20",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "habakkuk"
+    ],
+    "scene": [
+     {
+      "kind": "temple",
+      "ref": "哈 2:20"
+     }
+    ],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ],
+  "3": [
+   {
+    "from": 1,
+    "to": 15,
+    "title": "流离歌颂赞神荣光临到拯救民",
+    "event": "哈巴谷作流离歌祷告，求神复兴作为并在发怒时以怜悯为念；颂赞神从提幔与巴兰山带荣光而来，山崩水开、日月停住，拯救百姓与受膏者。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "哈 3:1",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "habakkuk"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   },
+   {
+    "from": 16,
+    "to": 19,
+    "title": "虽全地绝收仍因神喜乐行高处",
+    "event": "先知听神声战兢等候灾难；宣告即使无花果葡萄橄榄不结实、田地无粮圈棚无牛羊，仍要因耶和华欢欣喜乐，使脚快如母鹿稳行高处。",
+    "placeId": "ke_jerusalem_temple",
+    "placeLabel": "犹大耶路撒冷",
+    "placeRef": "哈 3:17",
+    "approx": true,
+    "quiet": true,
+    "cast": [
+     "habakkuk"
+    ],
+    "scene": [],
+    "stage": {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "犹大耶路撒冷",
+     "clearKm": 2
+    },
+    "placeNote": "台口落于「犹大耶路撒冷」示意点，并清出周边自动村落以保持经文现场清净。"
+   }
+  ]
+ }
+}

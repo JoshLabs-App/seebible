@@ -1,0 +1,258 @@
+{
+  "book": "1kgs",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "推罗王希兰平素爱大卫，听见所罗门接续作王就差臣仆来见；所罗门差人求希兰在利巴嫩砍伐香柏木建殿，希兰喜悦应允，供给香柏木和松木，所罗门每年给他麦子与清油，二人立约。所罗门从以色列挑取三万服苦的人轮流上利巴嫩，亚多尼兰掌管，又用扛抬的、凿石的和督工，所罗门与希兰的匠人并迦巴勒人凿石预备木料建殿。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷 · 推罗 · 利巴嫩",
+    "ref": "王上 5:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon_a",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.1
+      ],
+      "action": "差人去见希兰，说定意为耶和华的名建殿",
+      "ref": "王上 5:2",
+      "verses": "1-6",
+      "registered": true,
+      "label": "所罗门"
+    },
+    {
+      "id": "hiram_servants",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        0.5
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "希兰差来见所罗门的臣仆",
+      "ref": "王上 5:1",
+      "verses": "1",
+      "registered": true,
+      "label": "希兰臣仆"
+    },
+    {
+      "id": "envoys",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        1.8,
+        0.5
+      ],
+      "action": "所罗门差去见希兰的人",
+      "ref": "王上 5:2",
+      "verses": "2-6",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "hiram",
+      "asset": "person.hiram.king",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.1
+      ],
+      "action": "听见所罗门的话甚喜悦，答应供给香柏木和松木，与所罗门和好立约",
+      "ref": "王上 5:7",
+      "verses": "7-12",
+      "registered": true,
+      "label": "希兰"
+    },
+    {
+      "id": "envoys_b",
+      "asset": "person.royal_official.adult",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.5
+      ],
+      "action": "带所罗门的话来见希兰的使者",
+      "ref": "王上 5:8",
+      "verses": "7-9",
+      "registered": true,
+      "label": "使者",
+      "enterFrom": "envoys"
+    },
+    {
+      "id": "cedar_logs",
+      "asset": "flora.cedar",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.6
+      ],
+      "count": 3,
+      "action": "希兰给所罗门的香柏木和松木",
+      "ref": "王上 5:10",
+      "verses": "10",
+      "registered": true
+    },
+    {
+      "id": "wheat",
+      "asset": "prop.field_machpelah",
+      "anchor": "center",
+      "at": [
+        -2.6,
+        -0.8
+      ],
+      "action": "所罗门给希兰作食物的麦子",
+      "ref": "王上 5:11",
+      "verses": "11",
+      "registered": true
+    },
+    {
+      "id": "oil",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        -0.2
+      ],
+      "count": 2,
+      "action": "所罗门给希兰的清油",
+      "ref": "王上 5:11",
+      "verses": "11",
+      "registered": true
+    },
+    {
+      "id": "adoram",
+      "asset": "person.adoram.official",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.6
+      ],
+      "action": "掌管服苦的人的亚多尼兰",
+      "ref": "王上 5:14",
+      "verses": "14-18",
+      "registered": true,
+      "label": "亚多尼兰"
+    },
+    {
+      "id": "laborers",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.5
+      ],
+      "count": 8,
+      "spread": 0.5,
+      "action": "所罗门挑取、轮流上利巴嫩的服苦的人",
+      "ref": "王上 5:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "服苦的人"
+    },
+    {
+      "id": "overseers",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.6
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "监管工人的督工",
+      "ref": "王上 5:16",
+      "verses": "16",
+      "registered": true,
+      "label": "督工"
+    },
+    {
+      "id": "craftsmen",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.4
+      ],
+      "count": 4,
+      "spread": 0.5,
+      "action": "所罗门和希兰的匠人并迦巴勒人，凿好石头预备木料",
+      "ref": "王上 5:18",
+      "verses": "18",
+      "registered": true,
+      "label": "匠人"
+    },
+    {
+      "id": "stones",
+      "asset": "prop.stone_heap",
+      "anchor": "center",
+      "at": [
+        0.8,
+        -0.6
+      ],
+      "action": "凿出来立殿根基的又大又宝贵的石头",
+      "ref": "王上 5:17",
+      "verses": "17-18",
+      "registered": true
+    },
+    {
+      "id": "timber",
+      "asset": "flora.cedar",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        -0.8
+      ],
+      "count": 2,
+      "action": "预备建殿的木料",
+      "ref": "王上 5:18",
+      "verses": "18",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-6",
+      "title": "希兰与所罗门互遣使者",
+      "focus": [
+        "solomon_a",
+        "hiram_servants",
+        "envoys"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "7-12",
+      "title": "希兰供给香柏木与松木",
+      "focus": [
+        "hiram",
+        "envoys_b",
+        "cedar_logs",
+        "wheat",
+        "oil"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "13-18",
+      "title": "征服苦的人上利巴嫩伐木凿石",
+      "focus": [
+        "adoram",
+        "laborers",
+        "overseers",
+        "craftsmen",
+        "stones",
+        "timber"
+      ]
+    }
+  ]
+}

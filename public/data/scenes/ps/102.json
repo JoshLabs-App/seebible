@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 102,
+  "status": "reviewed",
+  "description": "困苦人在年日如烟云、心被伤如草枯干之急难中向耶和华吐露苦情，自比旷野鹈鹕、荒场鸮鸟与房顶上孤单的麻雀；转而确信耶和华从至高圣所垂看，必起来怜恤建造锡安，天地虽灭主永不变。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 102:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 102:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 102:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-28",
+      "title": "困苦发昏中盼主兴起建造锡安",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

@@ -17,7 +17,7 @@ from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
 CROWD_DIR = ROOT / "public" / "sprites" / "crowd"
-SCRATCH = Path("/Users/you/.gemini/antigravity/brain/b0ce5587-a1d0-4d8c-8d83-0cb89cddd999/scratch/walk8dir")
+SCRATCH = Path("/Users/joshua/.gemini/antigravity/brain/b0ce5587-a1d0-4d8c-8d83-0cb89cddd999/scratch/walk8dir")
 ORIG_BACKUP = SCRATCH / "orig_1row"
 
 

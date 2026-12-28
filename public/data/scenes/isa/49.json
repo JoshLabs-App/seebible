@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 49,
+ "status": "reviewed",
+ "description": "仆人述说从母腹蒙召口如快刀，虽劳碌似徒然仍信主赏赐；神定其不仅使雅各复兴，更作外邦人的光施行救恩到地极，使众山成大道无饥渴归回。；回应锡安哀叹被忘，神言己名铭刻掌上、墙垣常在眼前，岂能忘吃奶婴孩；众子女急速归回令荒地显窄，列国怀抱扛抬，勇士所掳必被耶和华夺回。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 49:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 49:1",
+   "verses": "1-26",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 49:1",
+   "verses": "1-26",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "仆人作外邦人光施救恩",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-26",
+   "title": "铭刻锡安于掌上与列王作养父母",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

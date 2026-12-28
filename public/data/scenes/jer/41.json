@@ -1,0 +1,142 @@
+{
+ "book": "jer",
+ "chapter": 41,
+ "status": "reviewed",
+ "description": "七月间，尼探雅的儿子以实玛利带十人在米斯巴趁同席吃饭杀害省长基大利及同在的犹大人与迦勒底人，并将余民掳走；军长约哈难在基遍大水旁追上以实玛利夺回被掳众人，以实玛利逃往亚扪，约哈难带众民退驻靠近伯利恒的金罕寓预备下埃及。",
+ "place": {
+  "id": "ex_mizpah",
+  "zh": "米斯巴至基遍大水旁",
+  "ref": "耶 41:1"
+ },
+ "time": {
+  "zh": "七月间",
+  "ref": "耶 41:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "mizpah_gate",
+   "asset": "building.gate_city",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -2.3
+   ],
+   "action": "米斯巴城发生刺杀省长之变",
+   "ref": "耶 41:1",
+   "verses": "1-10",
+   "registered": true
+  },
+  {
+   "id": "gibeon_pool",
+   "asset": "building.pool_gibeon",
+   "anchor": "center",
+   "at": [
+    1.8,
+    -2.0
+   ],
+   "action": "约哈难追上以实玛利夺回众民的基遍大水旁",
+   "ref": "耶 41:12",
+   "verses": "11-15",
+   "registered": true
+  },
+  {
+   "id": "gedaliah",
+   "asset": "person.gedaliah.prime",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.2
+   ],
+   "action": "省长基大利在米斯巴同席吃饭时遇刺",
+   "ref": "耶 41:2",
+   "verses": "1-3",
+   "registered": true,
+   "label": "基大利"
+  },
+  {
+   "id": "ishmael",
+   "asset": "person.ishmael_nethaniah.prime",
+   "anchor": "center",
+   "at": [
+    0.4,
+    0.2
+   ],
+   "action": "以实玛利杀基大利掳众民，在基遍大水旁败逃亚扪",
+   "ref": "耶 41:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "以实玛利",
+   "walk": [
+    {
+     "from": 12,
+     "at": [
+      2.2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "johanan",
+   "asset": "person.johanan.commander",
+   "anchor": "center",
+   "at": [
+    0.9,
+    0.4
+   ],
+   "action": "约哈难在基遍大水旁追回众民并领往伯利恒旁金罕寓",
+   "ref": "耶 41:11",
+   "verses": "11-18",
+   "registered": true,
+   "label": "约哈难"
+  },
+  {
+   "id": "captives",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    0.8
+   ],
+   "action": "被夺回后因畏迦勒底人随约哈难退驻金罕寓的余民",
+   "ref": "耶 41:10",
+   "verses": "10-18",
+   "registered": true,
+   "label": "犹大余民"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "以实玛利在米斯巴杀基大利",
+   "focus": [
+    "mizpah_gate",
+    "gedaliah",
+    "ishmael",
+    "captives"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-15",
+   "title": "约哈难基遍大水旁追夺回众人",
+   "focus": [
+    "gibeon_pool",
+    "johanan",
+    "ishmael",
+    "captives"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "16-18",
+   "title": "畏迦勒底人众退驻伯利恒旁",
+   "focus": [
+    "johanan",
+    "captives"
+   ]
+  }
+ ]
+}

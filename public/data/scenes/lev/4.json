@@ -1,0 +1,84 @@
+{
+ "book": "lev",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "耶和华对摩西晓谕误犯罪时献赎罪祭的条例：按受膏祭司、全会众、官长与平民分别献祭，抹血在会幕内香坛四角及门口燔祭坛，其余搬到营外洁净之地焚烧。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山会幕",
+  "ref": "利 4:4"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "利 4:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "tabernacle",
+   "asset": "building.tabernacle_curtain_entrance",
+   "anchor": "center",
+   "at": [
+    0,
+    -2
+   ],
+   "action": "西奈旷野会幕",
+   "ref": "利 4:4",
+   "verses": "1-35",
+   "registered": true
+  },
+  {
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "anchor": "center",
+   "at": [
+    0,
+    0.5
+   ],
+   "action": "在西奈山领受并传讲耶和华的律例",
+   "ref": "利 4:1",
+   "verses": "1-35",
+   "label": "摩西",
+   "registered": true
+  },
+  {
+   "id": "altar_burnt",
+   "asset": "prop.altar_burnt",
+   "anchor": "center",
+   "at": [
+    -2.4,
+    -0.4
+   ],
+   "action": "会幕门口的燔祭坛",
+   "ref": "利 4:7",
+   "verses": "1-35",
+   "registered": true
+  },
+  {
+   "id": "incense_altar",
+   "asset": "prop.golden_incense_altar",
+   "anchor": "center",
+   "at": [
+    2.4,
+    -0.4
+   ],
+   "action": "会幕内耶和华面前的香坛",
+   "ref": "利 4:7",
+   "verses": "5-21",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-35",
+   "title": "赎罪祭的条例",
+   "focus": [
+    "tabernacle",
+    "moses",
+    "altar_burnt",
+    "incense_altar"
+   ]
+  }
+ ]
+}

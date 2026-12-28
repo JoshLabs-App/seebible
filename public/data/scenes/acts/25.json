@@ -1,0 +1,134 @@
+{
+  "book": "acts",
+  "chapter": 25,
+  "status": "reviewed",
+  "description": "非斯都到任三日上耶路撒冷，祭司长和首领求提保罗上来欲在路上埋伏杀害；非斯都推辞不允，令有权势者随他下该撒利亚控告。非斯都回该撒利亚坐堂，犹太人所告无实；非斯都欲讨好问可愿赴圣城听审，保罗断然拒绝并正式声明上告于该撒，非斯都准行。亚基帕王与百尼基来问安，非斯都言解囚上告却无确罪可奏；次日王与百尼基大张威势进公厅，非斯都带出保罗请王查问。",
+  "place": {
+    "id": "ap_caesarea",
+    "zh": "该撒利亚 · 巡抚公堂与公厅",
+    "ref": "徒 25:6,23"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "徒 25:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "caesarea",
+      "asset": "building.caesarea_harbor_theater",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.2
+      ],
+      "action": "该撒利亚公堂与大张威势进入的公厅",
+      "ref": "徒 25:6",
+      "verses": "6-27",
+      "registered": true
+    },
+    {
+      "id": "festus",
+      "asset": "person.festus.governor",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -0.7
+      ],
+      "action": "新任巡抚非斯都坐堂审讯并向亚基帕王陈明保罗案情",
+      "ref": "徒 25:1",
+      "verses": "1-27",
+      "registered": true,
+      "label": "非斯都"
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.2
+      ],
+      "action": "保罗站在该撒堂前申明无罪并正式上告于该撒",
+      "ref": "徒 25:6",
+      "verses": "6-27",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "agrippa",
+      "asset": "person.agrippa.king",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.7
+      ],
+      "action": "亚基帕王到该撒利亚问安并愿亲自听保罗申诉",
+      "ref": "徒 25:13",
+      "verses": "13-27",
+      "registered": true,
+      "label": "亚基帕王"
+    },
+    {
+      "id": "bernice",
+      "asset": "person.bernice.queen",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.6
+      ],
+      "action": "百尼基随亚基帕王大张威势进入公厅",
+      "ref": "徒 25:13",
+      "verses": "13-27",
+      "registered": true,
+      "label": "百尼基"
+    },
+    {
+      "id": "soldiers",
+      "asset": "person.group_roman_soldiers_cohort",
+      "anchor": "center",
+      "at": [
+        2.3,
+        0.4
+      ],
+      "action": "众千夫长与城中尊贵人齐聚公厅",
+      "ref": "徒 25:23",
+      "verses": "23-27",
+      "registered": true,
+      "label": "罗马兵丁"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "非斯都上耶路撒冷拒提保罗同返",
+      "focus": [
+        "festus"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-12",
+      "title": "非斯都坐堂保罗声明上告于该撒",
+      "focus": [
+        "caesarea",
+        "festus",
+        "paul"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "13-27",
+      "title": "亚基帕与百尼基进公厅听取案情",
+      "focus": [
+        "caesarea",
+        "festus",
+        "paul",
+        "agrippa",
+        "bernice",
+        "soldiers"
+      ]
+    }
+  ]
+}

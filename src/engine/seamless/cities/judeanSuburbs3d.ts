@@ -2,7 +2,7 @@
  * 大耶路撒冷 5km 城郊生活圈真 3D 地形贴合构建器（仅 4 个 DrawCall + 实时 30m DEM 高程吸附）
  *
  * - DrawCall 1 (`jerusalem-suburban-roads`)：四向辐射石缘古道与环村街巷丝带网格，逐截面贴合 30m DEM 山谷起伏；
- * - DrawCall 2 (`jerusalem-suburban-stone`)：60 处郊野平顶石屋、拱院农庄、葡萄园守护楼、干砌梯田石墙、汲沦溪石拱桥与石圈古井（含 2.8m 护坡基座防悬空）；
+ * - DrawCall 2 (`jerusalem-suburban-stone`)：60 处郊野平顶石屋、拱院农庄、葡萄园守望楼、干砌梯田石墙、汲沦溪石拱桥与石圈古井（含 2.8m 护坡基座防悬空）；
  * - DrawCall 3 (`jerusalem-suburban-accents`)：雪松凉棚、关厢集市彩织布篷、暗门窗洞、金色圆形打麦禾场与王园灌溉蓄水池；
  * - DrawCall 4 (`jerusalem-suburban-shadows`)：全员接地软阴影 InstancedMesh，随 DEM 地形同步起伏。
  */

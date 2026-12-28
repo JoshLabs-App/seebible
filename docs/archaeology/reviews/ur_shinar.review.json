@@ -1,0 +1,21 @@
+{
+  "cityId": "ur_shinar",
+  "decisionRef": "D-362",
+  "reviewDate": "2026-12-09",
+  "reviewerRole": "旧约前三馆独立盲审官（只读子代理 ad74ed4f 首轮 PASS + 笔误修复复审 PASS）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话",
+  "verdict": "PASS",
+  "bundleSha256": "075a44dabde3409c9b86c1d3f67a17c4cf953d9ac4a3238161650844dfb744a4",
+  "perFileSha256": {
+    "src/data/archaeology/ur_shinar.dossier.json": "6c65fd41ae0fa0d9508f52bf0f1a42409760c447d218de2231fd4b8a17cdc947",
+    "public/models/ur-ziggurat.glb": "16603b8180215dd783df9cc032939464acec923d0dee9b7a2cd3ce2d743cbebc",
+    "public/models/noah-ark-hull.glb": "f8d990ca53b772e7b3745d64de5ef44e8ae227dbe82ae18e3997c08d2d7cc395"
+  },
+  "summary": "完成吾珥与示拿（方舟 Tebah 尺规、亚拉腊群山两说并陈、乌尔大塔庙/王陵/列祖合院、哈兰与大马士革）S 级定案卡、冻结清单 SHA-256、2 个权威 GLB 与 8 张展品卡联合锁定。（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 7 处文字改动，不沿用改动者结论。全部通过，没有改动。详见 docs/museum-wording-D534.md 第三轮）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/ur_shinar/ 三份基准文件 SHA-256 100% 匹配",
+    "反穿越与诚实分级 PASS：创 6–24 时代零越代，方舟作长方平顶木箱 Tebah 禁弯首楼船，亚拉腊与吾珥确址诚实分级",
+    "原典与原文对齐 PASS：创 6:14–16 300×50×30 肘（约 135×22.5×13.5 m）及阿卡德/希伯来原词经独立盲审 PASS",
+    "博物馆静态微包与 GLB PASS：ur_shinar.json 8 张展品卡与 2 个 GLB 全部通过校验",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 7 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

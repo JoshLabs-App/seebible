@@ -1,0 +1,157 @@
+{
+ "book": "2sam",
+ "chapter": 1,
+ "status": "reviewed",
+ "description": "洗革拉，大卫击杀亚玛力人回来第三天。一亚玛力少年人从扫罗营逃来，衣服撕裂、头蒙灰尘，伏地报丧并带来扫罗头上的冠冕与臂上的镯子，自称亲手杀死扫罗。大卫与随从撕衣禁食哭号至晚，命少年人处决报信者，随后作弓歌哀悼扫罗与约拿单。",
+ "place": {
+  "id": "ke_ziklag",
+  "zh": "洗革拉",
+  "ref": "撒下 1:1"
+ },
+ "time": {
+  "zh": "第三天至晚上",
+  "ref": "撒下 1:2",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "tent_ziklag",
+   "asset": "building.tent.nomad_black",
+   "anchor": "center",
+   "at": [
+    -3.0,
+    -1.6
+   ],
+   "action": "大卫在洗革拉的营帐驻地",
+   "ref": "撒下 1:1",
+   "verses": "1-27",
+   "registered": true
+  },
+  {
+   "id": "david",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "听报扫罗与约拿单死讯，撕衣禁食哭号并命少年人处决报信者",
+   "ref": "撒下 1:11",
+   "verses": "1-16",
+   "registered": true,
+   "label": "大卫"
+  },
+  {
+   "id": "amalekite",
+   "asset": "person.warrior.placeholder",
+   "anchor": "center",
+   "at": [
+    2.8,
+    0.8
+   ],
+   "action": "从扫罗营逃来，衣服撕裂头蒙灰尘，向大卫俯伏叩拜呈上冠冕",
+   "ref": "撒下 1:2",
+   "verses": "2-16",
+   "registered": true,
+   "label": "亚玛力人",
+   "walk": [
+    {
+     "from": 2,
+     "at": [
+      0.7,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crown_saul",
+   "asset": "prop.crown_nezer",
+   "anchor": "center",
+   "at": [
+    0.0,
+    0.3
+   ],
+   "action": "亚玛力人从扫罗头上拿来的冠冕（连同臂上镯子）",
+   "ref": "撒下 1:10",
+   "verses": "10-16",
+   "registered": true
+  },
+  {
+   "id": "followers",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -2.1,
+    0.6
+   ],
+   "action": "跟随大卫的人一同撕裂衣服，悲哀哭号禁食到晚上",
+   "ref": "撒下 1:11",
+   "verses": "11-16",
+   "registered": true,
+   "label": "随从众人"
+  },
+  {
+   "id": "young_executioner",
+   "asset": "person.soldier.israelite",
+   "anchor": "center",
+   "at": [
+    -1.6,
+    -1.0
+   ],
+   "action": "奉大卫命令上前击杀报信的亚玛力少年人",
+   "ref": "撒下 1:15",
+   "verses": "15-16",
+   "registered": true,
+   "label": "少年人",
+   "walk": [
+    {
+     "from": 15,
+     "at": [
+      0.2,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "david_lament",
+   "asset": "person.david.prime",
+   "anchor": "center",
+   "at": [
+    -0.8,
+    -0.4
+   ],
+   "action": "作弓歌哀悼扫罗和他儿子约拿单",
+   "ref": "撒下 1:17",
+   "verses": "17-27",
+   "registered": true,
+   "label": "大卫",
+   "enterFrom": "david"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-16",
+   "title": "洗革拉闻讣 · 处决报信亚玛力人",
+   "focus": [
+    "tent_ziklag",
+    "david",
+    "amalekite",
+    "crown_saul",
+    "followers",
+    "young_executioner"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "17-27",
+   "title": "大卫作弓歌 · 哀悼扫罗约拿单",
+   "focus": [
+    "tent_ziklag",
+    "david_lament"
+   ]
+  }
+ ]
+}

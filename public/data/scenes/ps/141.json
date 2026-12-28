@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 141,
+  "status": "reviewed",
+  "description": "大卫求告神快快临到，愿祷告如香陈列、举手祈求如献晚祭；求神把守他的口嘴不偏向邪恶，情愿领受义人责备视作头上膏油，眼目仰望主求保护脱离恶人网罗与圈套。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 141:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 141:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 141:1",
+      "verses": "1-10",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-10",
+      "title": "愿祷告如香陈列如献晚祭",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

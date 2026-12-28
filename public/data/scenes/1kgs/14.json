@@ -1,0 +1,455 @@
+{
+  "book": "1kgs",
+  "chapter": 14,
+  "status": "reviewed",
+  "description": "耶罗波安的儿子亚比雅病了，耶罗波安叫妻改装带饼和蜜往示罗问先知亚希雅；亚希雅虽眼目发直看不见，认出她并宣告耶罗波安的家必被除尽，她刚到得撒门槛儿子就死了，以色列众人为他哀哭安葬。罗波安作犹大王，犹大人在高冈青翠树下筑坛；罗波安第五年埃及王示撒攻取耶路撒冷，夺走宝物和金盾牌，罗波安造铜盾牌代替；罗波安与列祖同睡，葬在大卫城，亚比央接位。",
+  "place": {
+    "id": "ex_shiloh",
+    "zh": "示罗 · 得撒 · 耶路撒冷",
+    "ref": "王上 14:4"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 14:4",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "jeroboam",
+      "asset": "person.jeroboam.prime",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "吩咐妻改装往示罗去问先知",
+      "ref": "王上 14:2",
+      "verses": "1-3",
+      "registered": true,
+      "label": "耶罗波安"
+    },
+    {
+      "id": "wife_a",
+      "asset": "person.jeroboam_wife.prime",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.5
+      ],
+      "action": "受命改装、带礼物往示罗去的耶罗波安的妻",
+      "ref": "王上 14:2",
+      "verses": "1-3",
+      "registered": true,
+      "label": "王妻"
+    },
+    {
+      "id": "gift_bread",
+      "asset": "prop.bread_wine",
+      "anchor": "center",
+      "at": [
+        -1.6,
+        0.7
+      ],
+      "action": "带去见先知的十个饼和薄饼",
+      "ref": "王上 14:3",
+      "verses": "3",
+      "registered": true
+    },
+    {
+      "id": "honey_jar",
+      "asset": "prop.stone_jar",
+      "anchor": "center",
+      "at": [
+        -2.2,
+        0.5
+      ],
+      "action": "带去的一瓶蜜",
+      "ref": "王上 14:3",
+      "verses": "3",
+      "registered": true
+    },
+    {
+      "id": "ahijah_house",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.8
+      ],
+      "action": "示罗亚希雅的家",
+      "ref": "王上 14:4",
+      "verses": "4-16",
+      "registered": true
+    },
+    {
+      "id": "ahijah",
+      "asset": "person.ahijah.prophet",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "年老眼目发直不能看见，听见脚步声就识破她",
+      "ref": "王上 14:4",
+      "verses": "4-16",
+      "registered": true,
+      "label": "亚希雅"
+    },
+    {
+      "id": "wife_b",
+      "asset": "person.jeroboam_wife.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.5
+      ],
+      "action": "装作别的妇人进亚希雅的家",
+      "ref": "王上 14:4",
+      "verses": "4-16",
+      "registered": true,
+      "label": "王妻",
+      "enterFrom": "wife_a"
+    },
+    {
+      "id": "tirzah_house",
+      "asset": "building.house_nomad",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -1.6
+      ],
+      "action": "耶罗波安的妻回到得撒、刚到的门槛",
+      "ref": "王上 14:17",
+      "verses": "17",
+      "registered": true
+    },
+    {
+      "id": "wife_c",
+      "asset": "person.jeroboam_wife.prime",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.4
+      ],
+      "action": "回到得撒刚到门槛、儿子就死了的妇人",
+      "ref": "王上 14:17",
+      "verses": "17",
+      "registered": true,
+      "label": "王妻",
+      "enterFrom": "wife_b"
+    },
+    {
+      "id": "mourners",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.7
+      ],
+      "count": 5,
+      "spread": 0.5,
+      "action": "将耶罗波安的儿子葬埋、为他哀哭的以色列众人",
+      "ref": "王上 14:18",
+      "verses": "18",
+      "registered": true,
+      "label": "以色列人"
+    },
+    {
+      "id": "son_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.6
+      ],
+      "action": "以色列众人安葬耶罗波安儿子的坟墓",
+      "ref": "王上 14:18",
+      "verses": "18",
+      "registered": true
+    },
+    {
+      "id": "rehoboam_a",
+      "asset": "person.rehoboam.king",
+      "anchor": "center",
+      "at": [
+        0.6,
+        0.3
+      ],
+      "action": "作犹大王，在耶路撒冷作王十七年",
+      "ref": "王上 14:21",
+      "verses": "21-24",
+      "registered": true,
+      "label": "罗波安"
+    },
+    {
+      "id": "high_altars",
+      "asset": "building.altar_stone",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        -0.8
+      ],
+      "count": 2,
+      "spread": 1.0,
+      "action": "犹大人在各高冈上筑的坛",
+      "ref": "王上 14:23",
+      "verses": "23",
+      "registered": true
+    },
+    {
+      "id": "green_tree",
+      "asset": "flora.oak.mamre",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        -0.9
+      ],
+      "action": "犹大人在其下筑坛的青翠树",
+      "ref": "王上 14:23",
+      "verses": "23",
+      "registered": true
+    },
+    {
+      "id": "temple",
+      "asset": "building.temple",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.8
+      ],
+      "action": "示撒夺了宝物的耶和华殿",
+      "ref": "王上 14:26",
+      "verses": "25-28",
+      "registered": true
+    },
+    {
+      "id": "palace",
+      "asset": "building.palace_roof",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -1.6
+      ],
+      "action": "示撒夺了宝物的王宫",
+      "ref": "王上 14:26",
+      "verses": "25-28",
+      "registered": true
+    },
+    {
+      "id": "shishak",
+      "asset": "person.shishak.prime",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.4
+      ],
+      "action": "上来攻取耶路撒冷的埃及王示撒",
+      "ref": "王上 14:25",
+      "verses": "25-26",
+      "registered": true,
+      "label": "示撒"
+    },
+    {
+      "id": "egypt_soldiers",
+      "asset": "person.egyptian.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        0.6
+      ],
+      "count": 4,
+      "spread": 0.4,
+      "action": "随示撒上来的埃及兵（摆列代表）",
+      "ref": "王上 14:25",
+      "verses": "25-26",
+      "registered": true,
+      "label": "埃及兵"
+    },
+    {
+      "id": "rehoboam_b",
+      "asset": "person.rehoboam.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "制造铜盾牌代替金盾牌，每逢进殿护卫兵就拿盾牌",
+      "ref": "王上 14:27",
+      "verses": "25-28",
+      "registered": true,
+      "label": "罗波安",
+      "enterFrom": "rehoboam_a"
+    },
+    {
+      "id": "gold_shields",
+      "asset": "prop.round_shield",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        -0.5
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "被示撒夺去的所罗门制造的金盾牌",
+      "ref": "王上 14:26",
+      "verses": "26",
+      "registered": true
+    },
+    {
+      "id": "bronze_shields",
+      "asset": "prop.round_shield",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.4
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "罗波安制造代替金盾牌的铜盾牌",
+      "ref": "王上 14:27",
+      "verses": "27-28",
+      "registered": true
+    },
+    {
+      "id": "guards",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.4,
+        0.6
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "拿着盾牌随王进耶和华殿的护卫兵",
+      "ref": "王上 14:28",
+      "verses": "27-28",
+      "registered": true,
+      "label": "护卫兵"
+    },
+    {
+      "id": "city_of_david",
+      "asset": "building.city_of_david",
+      "anchor": "center",
+      "at": [
+        0,
+        -2.1
+      ],
+      "action": "罗波安葬在其中的大卫城",
+      "ref": "王上 14:31",
+      "verses": "29-31",
+      "registered": true
+    },
+    {
+      "id": "rehoboam_tomb",
+      "asset": "building.tomb_rock_cut",
+      "anchor": "center",
+      "at": [
+        -1.0,
+        -0.4
+      ],
+      "action": "罗波安与列祖同睡所葬的坟地",
+      "ref": "王上 14:31",
+      "verses": "31",
+      "registered": true
+    },
+    {
+      "id": "rehoboam_c",
+      "asset": "person.rehoboam.king",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.4
+      ],
+      "action": "与耶罗波安时常争战，后与列祖同睡",
+      "ref": "王上 14:31",
+      "verses": "29-31",
+      "registered": true,
+      "label": "罗波安",
+      "enterFrom": "rehoboam_b"
+    },
+    {
+      "id": "abijah",
+      "asset": "person.abijah_judah.king",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.3
+      ],
+      "action": "接续罗波安作王的儿子亚比央",
+      "ref": "王上 14:31",
+      "verses": "31",
+      "registered": true,
+      "label": "亚比央"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-3",
+      "title": "耶罗波安差妻改装往示罗",
+      "focus": [
+        "jeroboam",
+        "wife_a",
+        "gift_bread",
+        "honey_jar"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "4-16",
+      "title": "示罗亚希雅向耶罗波安之妻宣告凶事",
+      "focus": [
+        "ahijah_house",
+        "ahijah",
+        "wife_b"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "17-20",
+      "title": "得撒儿子死去耶罗波安作王二十二年",
+      "focus": [
+        "tirzah_house",
+        "wife_c",
+        "mourners",
+        "son_tomb"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "21-24",
+      "title": "犹大人在罗波安时行恶",
+      "focus": [
+        "rehoboam_a",
+        "high_altars",
+        "green_tree"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "25-28",
+      "title": "示撒攻取耶路撒冷夺走金盾牌",
+      "focus": [
+        "temple",
+        "palace",
+        "shishak",
+        "egypt_soldiers",
+        "rehoboam_b",
+        "gold_shields",
+        "bronze_shields",
+        "guards"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "29-31",
+      "title": "罗波安与列祖同睡亚比央接位",
+      "focus": [
+        "city_of_david",
+        "rehoboam_tomb",
+        "rehoboam_c",
+        "abijah"
+      ]
+    }
+  ]
+}

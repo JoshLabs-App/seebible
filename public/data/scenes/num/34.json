@@ -1,0 +1,56 @@
+{
+ "book": "num",
+ "chapter": 34,
+ "status": "reviewed",
+ "description": "耶和华晓谕摩西迦南应许地的南、西、北、东四面边界，并提名祭司以利亚撒、嫩的儿子约书亚及河西九支派半各一位首领负责日后在迦南分地。",
+ "place": {
+  "id": "ex_nebo",
+  "zh": "摩押平原",
+  "ref": "民 34:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "民 34:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "camp_tent",
+   "asset": "building.tent.nomad_black",
+   "at": [
+    -3,
+    -1.5
+   ],
+   "action": "摩押平原营地",
+   "ref": "民 34:15",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-29",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.4
+   ],
+   "action": "领受迦南四境疆界与分地首领名单",
+   "ref": "民 34:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-29",
+   "title": "划定迦南四境与分地十族首领",
+   "focus": [
+    "camp_tent",
+    "moses"
+   ]
+  }
+ ]
+}

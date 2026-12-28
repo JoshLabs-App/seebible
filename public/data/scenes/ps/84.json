@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 84,
+  "status": "reviewed",
+  "description": "可拉后裔渴慕万军之耶和华可爱的居所与院宇，羡慕麻雀和燕子在祭坛旁找着房屋抱雏之窝，赞美经过流泪谷力上加力到锡安朝见神的人，并宣告在神殿中看门胜过住在恶人帐棚里。",
+  "place": {
+    "id": "ps_unspecified",
+    "zh": "写作地未明记",
+    "ref": "诗 84:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 84:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "korah_sons",
+      "asset": "person.group_korah_sons",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "可拉后裔诗班向神献上训诲与赞美诗",
+      "ref": "诗 84:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "可拉后裔"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "渴想万军之耶和华殿宇院宇",
+      "focus": [
+        "korah_sons"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

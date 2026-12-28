@@ -1,0 +1,165 @@
+{
+ "book": "matt",
+ "chapter": 16,
+ "status": "reviewed",
+ "description": "法利赛人和撒都该人来试探耶稣求天上神迹，耶稣指明除了约拿的神迹再没有神迹可看便离开；门徒渡海忘了带饼，主提醒防备法利赛人和撒都该人的酵乃是指其教训。到了该撒利亚腓立比境内，耶稣问门徒人子是谁，西门彼得认信「你是基督，是永生神的儿子」；主赞他有福并将教会建在这磐石上、赐天国钥匙。从此主初次明言必须上耶路撒冷受苦被杀并第三日复活，彼得劝阻受斥，主教导当舍己背十字架跟从他。",
+ "place": {
+  "id": "gp_caesarea_philippi",
+  "zh": "马加丹海边与该撒利亚腓立比境内",
+  "ref": "太 16:1,13"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "太 16:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.6
+   ],
+   "action": "拒显神迹、渡海嘱防酵、在该撒利亚腓立比问认信并初次预言受难复活",
+   "ref": "太 16:2",
+   "verses": "1-28",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      0.8,
+      -0.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharisees_sadducees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    -1.5,
+    -0.3
+   ],
+   "count": 1,
+   "action": "来试探耶稣求从天上显神迹的法利赛人",
+   "ref": "太 16:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "sadducees",
+   "asset": "person.royal_official.adult",
+   "anchor": "right",
+   "at": [
+    -2.1,
+    -0.5
+   ],
+   "action": "与法利赛人同来试探耶稣的撒都该人",
+   "ref": "太 16:1",
+   "verses": "1-4",
+   "registered": true,
+   "label": "撒都该人"
+  },
+  {
+   "id": "boat",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "back-left",
+   "at": [
+    -0.5,
+    1.8
+   ],
+   "scale": 1.7,
+   "action": "门徒渡海到那边所乘的小船（紧贴岸边）",
+   "ref": "太 16:5",
+   "verses": "5-12",
+   "registered": true
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "front-right",
+   "at": [
+    0.4,
+    -0.2
+   ],
+   "count": 1,
+   "action": "渡海忘了带饼彼此议论，后在该撒利亚腓立比回答主问并聆听受难教训",
+   "ref": "太 16:5",
+   "verses": "5-28",
+   "registered": true,
+   "label": "门徒",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      1.8,
+      -0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "front-left",
+   "at": [
+    0.1,
+    -0.3
+   ],
+   "action": "认信耶稣是基督、永生神的儿子，22节拉住劝阻主受难反受斥责",
+   "ref": "太 16:16",
+   "verses": "13-28",
+   "registered": true,
+   "label": "彼得",
+   "walk": [
+    {
+     "from": 22,
+     "at": [
+      0.2,
+      -0.5
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "拒求神迹并嘱防法利赛人酵",
+   "focus": [
+    "jesus",
+    "pharisees_sadducees",
+    "sadducees",
+    "boat",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-20",
+   "title": "该撒利亚腓立比彼得认基督",
+   "focus": [
+    "jesus",
+    "peter",
+    "disciples"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "21-28",
+   "title": "预言受难复活与舍己跟从主",
+   "focus": [
+    "jesus",
+    "peter",
+    "disciples"
+   ]
+  }
+ ]
+}

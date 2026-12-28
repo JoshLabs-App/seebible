@@ -1,0 +1,46 @@
+{
+  "book": "ps",
+  "chapter": 52,
+  "status": "reviewed",
+  "description": "以东人多益向扫罗告发大卫到了亚希米勒家。大卫作训诲诗斥责恶人以作恶自夸、舌头快利如剃头刀，宣告神必从帐棚中抽出恶人，而自己犹如神殿中的青橄榄树，永永远远倚靠神的慈爱。",
+  "place": {
+    "id": "ke_adullam",
+    "zh": "犹大逃亡地一带（推拟）",
+    "ref": "诗 52:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 52:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "david",
+      "asset": "person.david_prime_adullam_fugitive",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "向耶和华吟咏祈祷与赞美",
+      "ref": "诗 52:1",
+      "verses": "1-9",
+      "registered": true,
+      "label": "大卫"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-9",
+      "title": "多益告密后大卫斥恶人夸耀",
+      "focus": [
+        "david"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

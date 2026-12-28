@@ -1,0 +1,543 @@
+{
+  "book": "1kgs",
+  "chapter": 20,
+  "status": "reviewed",
+  "description": "亚兰王便哈达聚集全军，率领三十二个王带着车马围攻撒玛利亚，要亚哈的金银妻子儿女；亚哈不能依从第二次所要的，便哈达和诸王在帐幕里喝酒时先知传话，亚哈率跟从省长的少年人和七千众兵出城，大大击杀亚兰人。先知嘱咐亚哈防备，次年亚兰人上亚弗，以色列人杀了亚兰步兵十万，城墙塌倒压死余下的人；便哈达束麻布投降，亚哈与他立约放他去。先知的门徒蒙眼拦着王，宣告亚哈放去该灭绝的人必以命代命，亚哈闷闷不乐回到撒玛利亚进宫。",
+  "place": {
+    "id": "ke_samaria",
+    "zh": "撒玛利亚 · 亚弗",
+    "ref": "王上 20:1"
+  },
+  "time": {
+    "zh": "日间",
+    "ref": "王上 20:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "samaria_city",
+      "asset": "building.akkad_city",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        -1.9
+      ],
+      "action": "被围攻的撒玛利亚城",
+      "ref": "王上 20:1",
+      "verses": "1-21",
+      "registered": true
+    },
+    {
+      "id": "ahab_a",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.2
+      ],
+      "action": "对使者说依着王的话我与我所有的都归你，后不能依从第二次所要的",
+      "ref": "王上 20:4",
+      "verses": "1-12",
+      "registered": true,
+      "label": "亚哈"
+    },
+    {
+      "id": "elders",
+      "asset": "person.group_israel_tribes_elders",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.7
+      ],
+      "action": "被亚哈召来、劝他不要听从便哈达的长老",
+      "ref": "王上 20:7",
+      "verses": "7-8",
+      "registered": true,
+      "label": "长老"
+    },
+    {
+      "id": "messengers",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.6
+      ],
+      "count": 2,
+      "spread": 0.5,
+      "action": "便哈达差进城见亚哈的使者",
+      "ref": "王上 20:2",
+      "verses": "2-10",
+      "registered": true,
+      "label": "使者"
+    },
+    {
+      "id": "aram_army",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        2.2,
+        0.6
+      ],
+      "count": 10,
+      "spread": 0.4,
+      "action": "便哈达聚集来围攻撒玛利亚的亚兰全军（摆列代表）",
+      "ref": "王上 20:1",
+      "verses": "1-12",
+      "registered": true,
+      "label": "亚兰兵"
+    },
+    {
+      "id": "aram_chariots",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        3.0,
+        -0.4
+      ],
+      "count": 3,
+      "spread": 0.6,
+      "action": "便哈达带来的车马（摆列代表）",
+      "ref": "王上 20:1",
+      "verses": "1-12",
+      "registered": true
+    },
+    {
+      "id": "aram_tent",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -1.4
+      ],
+      "action": "便哈达和诸王喝酒的帐幕",
+      "ref": "王上 20:12",
+      "verses": "12-21",
+      "registered": true
+    },
+    {
+      "id": "benhadad_a",
+      "asset": "person.benhadad_aram",
+      "anchor": "center",
+      "at": [
+        1.2,
+        0.1
+      ],
+      "action": "率三十二个王围攻撒玛利亚，正在帐幕里喝酒",
+      "ref": "王上 20:1",
+      "verses": "1-21",
+      "registered": true,
+      "label": "便哈达",
+      "walk": [
+        {
+          "from": 20,
+          "at": [
+            3.3,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aram_kings",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        0.2,
+        -0.5
+      ],
+      "count": 4,
+      "spread": 0.5,
+      "action": "同便哈达在帐幕里喝酒的诸王（摆列代表）",
+      "ref": "王上 20:12",
+      "verses": "12-16",
+      "registered": true,
+      "label": "诸王"
+    },
+    {
+      "id": "wine_cup",
+      "asset": "prop.silver_cup",
+      "anchor": "center",
+      "at": [
+        1.0,
+        -0.7
+      ],
+      "action": "帐幕里喝酒的杯",
+      "ref": "王上 20:12",
+      "verses": "12-16",
+      "registered": true
+    },
+    {
+      "id": "prophet_a",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -1.4,
+        0.6
+      ],
+      "action": "来见亚哈，传耶和华的话的先知",
+      "ref": "王上 20:13",
+      "verses": "13-14",
+      "registered": true,
+      "label": "先知"
+    },
+    {
+      "id": "ahab_b",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.3
+      ],
+      "action": "亲自率领少年人和众兵出城，大大击杀亚兰人",
+      "ref": "王上 20:14",
+      "verses": "13-21",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_a"
+    },
+    {
+      "id": "youths",
+      "asset": "person.soldier.israelite",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.5
+      ],
+      "count": 8,
+      "spread": 0.4,
+      "action": "跟从省长的少年人（摆列代表）",
+      "ref": "王上 20:15",
+      "verses": "15-21",
+      "registered": true,
+      "label": "少年人",
+      "walk": [
+        {
+          "from": 19,
+          "at": [
+            -0.6,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel_troops",
+      "asset": "person.warrior.placeholder",
+      "anchor": "center",
+      "at": [
+        -3.0,
+        0.7
+      ],
+      "count": 10,
+      "spread": 0.4,
+      "action": "跟随少年人出城的以色列众兵（摆列代表）",
+      "ref": "王上 20:15",
+      "verses": "15-21",
+      "registered": true,
+      "label": "以色列兵",
+      "walk": [
+        {
+          "from": 19,
+          "at": [
+            -1.6,
+            0.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ahab_c",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        0.3
+      ],
+      "action": "听先知嘱咐当自强，留心防备",
+      "ref": "王上 20:22",
+      "verses": "22-25",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_b"
+    },
+    {
+      "id": "prophet_b",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.4
+      ],
+      "action": "来对亚哈说明年亚兰王必上来攻击",
+      "ref": "王上 20:22",
+      "verses": "22-25",
+      "registered": true,
+      "label": "先知",
+      "enterFrom": "prophet_a"
+    },
+    {
+      "id": "israel_camp",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        -1.2
+      ],
+      "action": "以色列人在亚弗对着亚兰人所安的营",
+      "ref": "王上 20:29",
+      "verses": "27-30",
+      "registered": true
+    },
+    {
+      "id": "aram_camp",
+      "asset": "building.tent.nomad_black",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -1.2
+      ],
+      "count": 3,
+      "spread": 0.8,
+      "action": "亚兰人满了地面所安的营",
+      "ref": "王上 20:29",
+      "verses": "27-30",
+      "registered": true
+    },
+    {
+      "id": "ahab_d",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        0.3
+      ],
+      "action": "点齐军兵、预备食物，迎着亚兰人出去",
+      "ref": "王上 20:26",
+      "verses": "26-34",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_c"
+    },
+    {
+      "id": "man_of_god",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.6
+      ],
+      "action": "来见以色列王的神人",
+      "ref": "王上 20:28",
+      "verses": "28",
+      "registered": true,
+      "label": "神人"
+    },
+    {
+      "id": "aphek_ruins",
+      "asset": "building.ruins",
+      "anchor": "center",
+      "at": [
+        2.2,
+        -0.6
+      ],
+      "action": "塌倒压死二万七千人的亚弗城墙",
+      "ref": "王上 20:30",
+      "verses": "30",
+      "registered": true
+    },
+    {
+      "id": "benhadad_b",
+      "asset": "person.benhadad_aram",
+      "anchor": "center",
+      "at": [
+        1.0,
+        0.3
+      ],
+      "action": "点齐亚兰人上亚弗，战败后逃入城藏起来，后出来见亚哈",
+      "ref": "王上 20:26",
+      "verses": "26-34",
+      "registered": true,
+      "label": "便哈达",
+      "enterFrom": "benhadad_a"
+    },
+    {
+      "id": "surrender_envoys",
+      "asset": "person.visitor.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.6,
+        0.8
+      ],
+      "count": 3,
+      "spread": 0.5,
+      "action": "腰束麻布头套绳索去见以色列王的便哈达的臣仆",
+      "ref": "王上 20:31",
+      "verses": "31-32",
+      "registered": true,
+      "label": "亚兰臣仆"
+    },
+    {
+      "id": "ahab_chariot",
+      "asset": "fauna.horse.chariot",
+      "anchor": "center",
+      "at": [
+        0.0,
+        -0.3
+      ],
+      "action": "亚哈请便哈达上的车",
+      "ref": "王上 20:33",
+      "verses": "33",
+      "registered": true
+    },
+    {
+      "id": "disciple",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        -0.8,
+        0.4
+      ],
+      "action": "奉耶和华的命叫同伴打他，后蒙眼在路旁等候王的先知门徒",
+      "ref": "王上 20:35",
+      "verses": "35-42",
+      "registered": true,
+      "label": "先知门徒"
+    },
+    {
+      "id": "companion",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        -2.0,
+        0.6
+      ],
+      "action": "不肯打先知门徒、一离开就被狮子咬死的同伴",
+      "ref": "王上 20:35",
+      "verses": "35-36",
+      "registered": true,
+      "label": "同伴"
+    },
+    {
+      "id": "lion",
+      "asset": "fauna.lion",
+      "anchor": "center",
+      "at": [
+        -2.8,
+        0.2
+      ],
+      "action": "咬死那同伴的狮子",
+      "ref": "王上 20:36",
+      "verses": "36",
+      "registered": true
+    },
+    {
+      "id": "ahab_e",
+      "asset": "person.ahab.king",
+      "anchor": "center",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "action": "从路旁经过，听蒙眼的先知门徒说话，闷闷不乐回撒玛利亚",
+      "ref": "王上 20:39",
+      "verses": "38-43",
+      "registered": true,
+      "label": "亚哈",
+      "enterFrom": "ahab_d"
+    },
+    {
+      "id": "samaria_palace",
+      "asset": "building.samaria_ivory_palace",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -1.6
+      ],
+      "action": "亚哈闷闷不乐进去的撒玛利亚王宫",
+      "ref": "王上 20:43",
+      "verses": "43",
+      "registered": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-12",
+      "title": "便哈达率三十二王围攻撒玛利亚",
+      "focus": [
+        "samaria_city",
+        "ahab_a",
+        "elders",
+        "messengers",
+        "aram_army",
+        "aram_chariots",
+        "aram_tent",
+        "benhadad_a",
+        "aram_kings",
+        "wine_cup"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "13-21",
+      "title": "跟从省长的少年人出城击败亚兰",
+      "focus": [
+        "samaria_city",
+        "aram_tent",
+        "benhadad_a",
+        "aram_kings",
+        "wine_cup",
+        "prophet_a",
+        "ahab_b",
+        "youths",
+        "israel_troops"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "22-25",
+      "title": "先知嘱咐亚哈防备明年",
+      "focus": [
+        "ahab_c",
+        "prophet_b"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "26-30",
+      "title": "亚弗之战亚兰人十万步兵被杀",
+      "focus": [
+        "israel_camp",
+        "aram_camp",
+        "ahab_d",
+        "man_of_god",
+        "aphek_ruins",
+        "benhadad_b"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "31-34",
+      "title": "便哈达束麻布投降亚哈与他立约",
+      "focus": [
+        "ahab_d",
+        "benhadad_b",
+        "surrender_envoys",
+        "ahab_chariot"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "35-43",
+      "title": "先知门徒蒙眼拦王宣告亚哈当死",
+      "focus": [
+        "disciple",
+        "companion",
+        "lion",
+        "ahab_e",
+        "samaria_palace"
+      ]
+    }
+  ]
+}

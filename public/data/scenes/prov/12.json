@@ -1,0 +1,46 @@
+{
+  "book": "prov",
+  "chapter": 12,
+  "status": "reviewed",
+  "description": "论喜爱管教就是喜爱知识、才德妇人是丈夫冠冕；对比义人顾惜牲畜、耕种自己田地得饱食与恶人谋诈，指出浮躁话如刀刺人而智慧舌头为良药，公义之道上并无死亡。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷",
+    "ref": "箴 10:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "箴 12:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "solomon",
+      "asset": "person.solomon.king",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "在耶路撒冷宣讲智慧箴言",
+      "ref": "箴 12:1",
+      "verses": "1-28",
+      "registered": true,
+      "label": "所罗门"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-28",
+      "title": "爱管教得知识与良言能医人",
+      "focus": [
+        "solomon"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": []
+  }
+}

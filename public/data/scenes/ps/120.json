@@ -1,0 +1,48 @@
+{
+  "book": "ps",
+  "chapter": 120,
+  "status": "reviewed",
+  "description": "上行之诗首篇，朝圣者在急难中求告耶和华救他脱离说谎嘴唇和诡诈舌头，论其当受勇士的利箭与罗腾木炭火；感叹久寄居在米设与基达帐棚之中，自己愿和睦而发言时对方却要争战。",
+  "place": {
+    "id": "ke_jerusalem_temple",
+    "zh": "耶路撒冷朝圣路",
+    "ref": "诗 120:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "诗 120:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "psalmist",
+      "asset": "person.prophet.placeholder",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "诗人向耶和华倾心祈祷与颂赞",
+      "ref": "诗 120:1",
+      "verses": "1-7",
+      "registered": true,
+      "label": "诗人"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-7",
+      "title": "急难中厌倦寄居争战之地的祈祷",
+      "focus": [
+        "psalmist"
+      ]
+    }
+  ],
+  "aiReview": {
+    "checkedAgainst": "cuv",
+    "fixes": [
+      "移除耶路撒冷真3D活主城内冗余2D城墙/廊院纸片"
+    ]
+  }
+}

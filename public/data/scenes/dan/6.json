@@ -1,0 +1,232 @@
+{
+ "book": "dan",
+ "chapter": 6,
+ "status": "reviewed",
+ "description": "玛代王大利乌立总长总督，但以理灵性超群招致群臣嫉妒，谋诱王立三十日禁祷令。但以理照常回家楼上开窗向耶路撒冷一日三次跪祷，被控告后王忍痛下令将他扔入狮子坑并搬石封口；王终夜难眠，次日黎明急往坑边呼叫，神差使者封住狮口救出但以理，王降旨万民敬畏活神。",
+ "place": {
+  "id": "ke_babylon",
+  "zh": "巴比伦王宫 · 但以理家与狮子坑",
+  "ref": "但 6:16"
+ },
+ "time": {
+  "zh": "日落终夜至次日黎明",
+  "ref": "但 6:19",
+  "sun": "dawn"
+ },
+ "elements": [
+  {
+   "id": "palace",
+   "asset": "building.palace_roof",
+   "anchor": "center",
+   "at": [
+    -2.8,
+    -2.3
+   ],
+   "action": "玛代波斯朝廷王宫",
+   "ref": "但 6:1",
+   "verses": "1-28",
+   "registered": true,
+   "scale": 1.2
+  },
+  {
+   "id": "daniel_house",
+   "asset": "building.house_nomad",
+   "anchor": "center",
+   "at": [
+    2.6,
+    -2.0
+   ],
+   "action": "但以理楼上窗户开向耶路撒冷的家",
+   "ref": "但 6:10",
+   "verses": "10-15",
+   "registered": true
+  },
+  {
+   "id": "lions_den",
+   "asset": "building.babylon_lions_den",
+   "anchor": "center",
+   "at": [
+    0.0,
+    -1.6
+   ],
+   "action": "巴比伦狮子坑",
+   "ref": "但 6:16",
+   "verses": "16-28",
+   "registered": true,
+   "scale": 1.4
+  },
+  {
+   "id": "lions",
+   "asset": "fauna.lion",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -0.8
+   ],
+   "action": "口被神封住不伤但以理的狮子",
+   "ref": "但 6:22",
+   "verses": "16-24",
+   "registered": true,
+   "count": 2,
+   "spread": 0.6
+  },
+  {
+   "id": "seal_stone",
+   "asset": "prop.stone_heap",
+   "anchor": "center",
+   "at": [
+    -0.7,
+    -1.1
+   ],
+   "action": "搬来放在坑口并盖玉玺封闭的大石",
+   "ref": "但 6:17",
+   "verses": "17-23",
+   "registered": true
+  },
+  {
+   "id": "darius",
+   "asset": "person.servant_abraham.elder",
+   "anchor": "center",
+   "at": [
+    -2.2,
+    0.2
+   ],
+   "action": "大利乌王受诱立令、终夜禁食，黎明急往坑边救出但以理",
+   "ref": "但 6:1",
+   "verses": "1-28",
+   "registered": true,
+   "label": "大利乌",
+   "walk": [
+    {
+     "from": 19,
+     "at": [
+      -1.1,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "satrap_a",
+   "asset": "person.nations.placeholder",
+   "anchor": "center",
+   "at": [
+    -1.0,
+    0.9
+   ],
+   "action": "嫉妒但以理谋立禁令并控告他的总长",
+   "ref": "但 6:4",
+   "verses": "1-24",
+   "registered": true,
+   "label": "总长"
+  },
+  {
+   "id": "satrap_b",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    1.0
+   ],
+   "action": "同谋控告但以理的总督",
+   "ref": "但 6:7",
+   "verses": "4-24",
+   "registered": true,
+   "label": "总督"
+  },
+  {
+   "id": "daniel_court",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    -1.3,
+    0.0
+   ],
+   "action": "在朝中灵性美好的总长但以理",
+   "ref": "但 6:2",
+   "verses": "1-9",
+   "registered": true,
+   "label": "但以理"
+  },
+  {
+   "id": "daniel_pray",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    2.1,
+    0.2
+   ],
+   "action": "回家开窗向耶路撒冷一日三次双膝跪祷",
+   "ref": "但 6:10",
+   "verses": "10-15",
+   "registered": true,
+   "label": "但以理",
+   "enterFrom": "daniel_court"
+  },
+  {
+   "id": "daniel_den",
+   "asset": "person.daniel_prime_window_prayer",
+   "anchor": "center",
+   "at": [
+    0.1,
+    0.2
+   ],
+   "action": "被扔入狮坑蒙神封狮口毫发无伤出坑",
+   "ref": "但 6:16",
+   "verses": "16-28",
+   "registered": true,
+   "label": "但以理",
+   "enterFrom": "daniel_pray",
+   "walk": [
+    {
+     "from": 23,
+     "at": [
+      -0.3,
+      0.6
+     ]
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-9",
+   "title": "群臣嫉妒诱王立三十日禁祷令",
+   "focus": [
+    "palace",
+    "darius",
+    "daniel_court",
+    "satrap_a",
+    "satrap_b"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "10-17",
+   "title": "开窗跪祷被控扔进封口狮子坑",
+   "focus": [
+    "daniel_house",
+    "daniel_pray",
+    "daniel_den",
+    "lions_den",
+    "lions",
+    "seal_stone",
+    "darius"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "18-28",
+   "title": "黎明救出但以理降旨敬畏活神",
+   "focus": [
+    "lions_den",
+    "lions",
+    "darius",
+    "daniel_den",
+    "satrap_a",
+    "satrap_b"
+   ]
+  }
+ ]
+}

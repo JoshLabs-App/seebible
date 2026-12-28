@@ -1,0 +1,65 @@
+{
+ "book": "isa",
+ "chapter": 52,
+ "status": "reviewed",
+ "description": "唤锡安耶路撒冷兴起披华衣抖尘解锁链，宣告既无价被掳亦必无银被赎；赞美登山报神作王佳音之脚，命令扛抬神圣器皿者自洁从容出离巴比伦。；宣告神仆人行事有智慧必被高举至高；他面貌比人憔悴枯槁令多人惊奇，却要洗净许多国民，令列王闭口并看见前所未传之事。（非叙事安慰/仆人之歌/新天新地神谕章，安静宣讲背景，不将诗歌比喻与未来异象画成实物。）",
+ "place": {
+  "id": "ke_jerusalem_temple",
+  "zh": "耶路撒冷",
+  "ref": "赛 52:1"
+ },
+ "time": {
+  "zh": "犹大诸王年间",
+  "ref": "赛 1:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "isaiah",
+   "asset": "person.isaiah_elder_hezekiah_counsel",
+   "anchor": "center",
+   "at": [
+    -0.6,
+    0.2
+   ],
+   "action": "先知以赛亚在耶路撒冷宣讲并记录神的话",
+   "ref": "赛 52:1",
+   "verses": "1-15",
+   "registered": true,
+   "label": "以赛亚"
+  },
+  {
+   "id": "scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    0.8,
+    0.3
+   ],
+   "action": "记录以赛亚神谕与诗歌的书卷",
+   "ref": "赛 52:1",
+   "verses": "1-15",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-12",
+   "title": "锡安披华衣报佳音出巴比伦",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "13-15",
+   "title": "仆人枯槁被高举洗净万民",
+   "focus": [
+    "isaiah",
+    "scroll"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "cityId": "babylon",
+  "decisionRef": "D-361",
+  "reviewDate": "2026-12-09",
+  "reviewerRole": "巴比伦与迦百农独立盲审官（物理隔离只读子代理二轮复审 PASS + D-361 联合校验）；D-537 文字改动独立盲审：未参与 D-534 / D-536 改动的独立会话；D-543 文字改动独立盲审：未参与改动的独立只读会话（task_1b147bfb4b6c）",
+  "verdict": "PASS",
+  "bundleSha256": "5c1360865884cb8ae2d37f913977480af50430eeba15352fae3464446015198c",
+  "perFileSha256": {
+    "src/data/archaeology/babylon.dossier.json": "e7a46e91fd7107a944522ce8e6d5a3d384f7890d67e6e020d37e34029c76865d",
+    "public/models/ishtar-gate.glb": "397fd32ef03ef3749bfeb8ec0ca87f1fd3d6f83bc837dee3d5c40f90544a120d",
+    "public/models/babel-tower.glb": "2ca1e9e2f51426cbc73f34cdf2d44d96253704a87f562b267a276251b9681e63"
+  },
+  "summary": "完成巴比伦 S 级定案卡（D-361）、三份冻结史料 SHA-256、2 个权威 GLB（ishtar-gate.glb / babel-tower.glb）与 9 件博物馆展品卡联合锁定；示拿巴别塔与新巴比伦埃特曼安吉分期解绑并诚实分级，和合本引文及阿卡德原词经独立盲审复核全数 PASS。（2026-12-19 D-534 展品说明只改措辞：去掉夸张、绝对化的说法，年代、尺寸、经文出处与确定度分级都没动；哈希已随定案卡重算，改动逐句清单见 docs/museum-wording-D534.md，未另做独立盲审）（2026-12-19 D-536 从读者文字里拿掉内部制作用语，制作要求挪到 docs/archaeology/MUSEUM-PRODUCTION-NOTES.md；依据见 docs/museum-wording-D534.md 第二轮；哈希已重算，未另做独立盲审）（2026-12-19 D-537 补做独立盲审：由未参与改动的独立会话逐句复核 D-534、D-536 在本馆的 10 处文字改动，不沿用改动者结论。全部通过，没有改动。详见 docs/museum-wording-D534.md 第三轮）（2026-12-19 D-543 追出处核定 D-537 留下的拿不准条目，只改文字；独立盲审逐处自查出处，本馆被指出的问题已照改，哈希已重算，逐条依据见 docs/museum-wording-D534.md 第四轮。）",
+  "checklist": [
+    "冻结史料与 SHA-256 存证 PASS：docs/sources-frozen/babylon/ 三份一手与考古基准 SHA-256 100% 匹配",
+    "反穿越与诚实分级 PASS：示拿早期使用 open_mudbrick_settlement 且禁琉璃门，埃特曼安吉与巴别塔标两说并陈、迦巴鲁河标主流拟定",
+    "原典与原文对齐 PASS：结 1:1, 3 与拉 1:1, 3 对齐和合本，Abullu Ištar 与 Kuraš šar māt Anšan 原词准确",
+    "博物馆资料库静态微包与 GLB PASS：public/data/packs/archaeology/babylon.json 9 张展品卡及 2 个 GLB 节点全部通过校验",
+    "D-534 / D-536 文字改动独立盲审 PASS（D-537，2026-12-19）：本馆 10 处逐句复核，问题与拿不准项见 docs/museum-wording-D534.md 第三轮"
+  ]
+}

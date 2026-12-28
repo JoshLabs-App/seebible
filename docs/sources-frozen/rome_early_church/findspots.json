@@ -1,0 +1,45 @@
+{
+  "note": "出土地坐标（WGS84，定位到遗址或现址，不是发掘坑位）",
+  "spots": {
+    "nero_agrippina_relief": {
+      "nameZh": "阿弗罗狄西亚遗址",
+      "lat": 37.7081,
+      "lon": 28.7236
+    },
+    "pergamon_altar": {
+      "nameZh": "别迦摩（贝尔加马）卫城",
+      "lat": 39.1325,
+      "lon": 27.1844
+    },
+    "dura_house_church_fresco": {
+      "nameZh": "杜拉欧罗普遗址",
+      "lat": 34.7486,
+      "lon": 40.7294
+    },
+    "sinai_christ_pantocrator": {
+      "nameZh": "西奈圣加大肋纳修道院",
+      "lat": 28.5562,
+      "lon": 33.9757
+    },
+    "good_shepherd_priscilla": {
+      "nameZh": "罗马普里西拉地下墓穴",
+      "lat": 41.9255,
+      "lon": 12.5114
+    },
+    "anastasis_sarcophagus": {
+      "nameZh": "罗马托尔马兰奇亚",
+      "lat": 41.8403,
+      "lon": 12.5002
+    },
+    "hinton_st_mary_mosaic": {
+      "nameZh": "英格兰多塞特辛顿圣玛丽",
+      "lat": 50.96,
+      "lon": -2.31
+    },
+    "adam_eve_catacomb": {
+      "nameZh": "罗马马策利努斯与彼得地下墓穴",
+      "lat": 41.8836,
+      "lon": 12.5322
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+ "book": "luke",
+ "chapter": 4,
+ "status": "reviewed",
+ "description": "耶稣被圣灵引到旷野四十天受试探，事毕满有圣灵能力回加利利。安息日在家乡拿撒勒进会堂打开先知以赛亚书卷宣读并宣告今日应验；众人怒起撵他出城到山崖，他却直行过去。下到迦百农在会堂有权柄赶出污鬼；出堂进西门家斥退西门岳母热病，日落按手医治各样病人并赶鬼；天亮退往旷野，辞谢挽留继续往加利利各会堂传道。",
+ "place": {
+  "id": "gp_nazareth",
+  "zh": "犹大旷野 · 拿撒勒 · 迦百农",
+  "ref": "路 4:16"
+ },
+ "time": {
+  "zh": "日落的时候至天亮",
+  "ref": "路 4:40",
+  "sun": "dusk"
+ },
+ "elements": [
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -3.5,
+    0.2
+   ],
+   "action": "旷野禁食四十天胜试探，拿撒勒读以赛亚书，迦百农赶鬼医病",
+   "ref": "路 4:1",
+   "verses": "1-44",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 16,
+     "at": [
+      -0.5,
+      -0.3
+     ]
+    },
+    {
+     "from": 31,
+     "at": [
+      2.2,
+      -0.3
+     ]
+    },
+    {
+     "from": 38,
+     "at": [
+      4.2,
+      -0.2
+     ]
+    },
+    {
+     "from": 42,
+     "at": [
+      5.5,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synagogue_nazareth",
+   "asset": "building.synagogue",
+   "anchor": "center",
+   "at": [
+    -0.5,
+    -2.0
+   ],
+   "action": "拿撒勒会堂，耶稣安息日照平常规矩进去念圣经",
+   "ref": "路 4:16",
+   "verses": "16-28",
+   "registered": true
+  },
+  {
+   "id": "isaiah_scroll",
+   "asset": "prop.scroll_reed_pen",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    -0.6
+   ],
+   "action": "先知以赛亚的书卷，耶稣打开宣读后卷起交还执事",
+   "ref": "路 4:17",
+   "verses": "17-20",
+   "registered": true
+  },
+  {
+   "id": "attendant_nazareth",
+   "asset": "person.apostle.placeholder",
+   "anchor": "center",
+   "at": [
+    0.4,
+    -0.2
+   ],
+   "action": "拿撒勒会堂执事，从耶稣手中接回以赛亚书卷",
+   "ref": "路 4:20",
+   "verses": "20",
+   "registered": true,
+   "label": "执事"
+  },
+  {
+   "id": "crowd_nazareth",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "left",
+   "at": [
+    -1.4,
+    0.4
+   ],
+   "action": "拿撒勒会堂里定睛看他、后怒气满胸撵他出城到山崖的人",
+   "ref": "路 4:20",
+   "verses": "16-30",
+   "registered": true,
+   "label": "会堂众人"
+  },
+  {
+   "id": "synagogue_capernaum",
+   "asset": "building.synagogue",
+   "anchor": "right",
+   "at": [
+    2.2,
+    -2.0
+   ],
+   "action": "迦百农会堂，耶稣在安息日教训众人并赶出污鬼",
+   "ref": "路 4:33",
+   "verses": "31-37",
+   "registered": true
+  },
+  {
+   "id": "demoniac_capernaum",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "right",
+   "at": [
+    1.4,
+    0.1
+   ],
+   "action": "迦百农会堂中被污鬼精气附着的人，鬼出来却未害他",
+   "ref": "路 4:33",
+   "verses": "33-36",
+   "registered": true,
+   "label": "被鬼附人"
+  },
+  {
+   "id": "crowd_capernaum",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "right",
+   "at": [
+    3.0,
+    0.4
+   ],
+   "action": "迦百农会堂中希奇耶稣权柄与能力的众人",
+   "ref": "路 4:36",
+   "verses": "32-37",
+   "registered": true,
+   "label": "众人"
+  },
+  {
+   "id": "simons_house",
+   "asset": "building.house_nomad",
+   "anchor": "right",
+   "at": [
+    4.4,
+    -2.0
+   ],
+   "action": "迦百农西门的家",
+   "ref": "路 4:38",
+   "verses": "38-41",
+   "registered": true
+  },
+  {
+   "id": "peter",
+   "asset": "person.peter.apostle",
+   "anchor": "right",
+   "at": [
+    3.4,
+    -0.2
+   ],
+   "action": "耶稣出了会堂所进之家的主人西门",
+   "ref": "路 4:38",
+   "verses": "38-39",
+   "registered": true,
+   "label": "西门"
+  },
+  {
+   "id": "peters_mother_in_law",
+   "asset": "person.samaritan_woman.adult",
+   "anchor": "right",
+   "at": [
+    5.0,
+    -0.2
+   ],
+   "action": "害热病甚重，耶稣站在旁边斥责热退后立刻起来服事",
+   "ref": "路 4:38",
+   "verses": "38-39",
+   "registered": true,
+   "label": "西门岳母"
+  },
+  {
+   "id": "crowd_sick",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "front-right",
+   "at": [
+    4.2,
+    0.9
+   ],
+   "action": "日落带各样病人来求按手医治、天亮往旷野寻留耶稣的众人",
+   "ref": "路 4:40",
+   "verses": "40-43",
+   "registered": true,
+   "label": "众人"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-13",
+   "title": "旷野禁食四十日胜试探",
+   "focus": [
+    "jesus"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "14-30",
+   "title": "拿撒勒会堂读以赛亚书卷",
+   "focus": [
+    "jesus",
+    "synagogue_nazareth",
+    "isaiah_scroll",
+    "attendant_nazareth",
+    "crowd_nazareth"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "31-37",
+   "title": "迦百农会堂赶出污鬼",
+   "focus": [
+    "jesus",
+    "synagogue_capernaum",
+    "demoniac_capernaum",
+    "crowd_capernaum"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "38-44",
+   "title": "医西门岳母并加利利传道",
+   "focus": [
+    "jesus",
+    "simons_house",
+    "peter",
+    "peters_mother_in_law",
+    "crowd_sick"
+   ]
+  }
+ ]
+}

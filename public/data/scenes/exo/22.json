@@ -1,0 +1,56 @@
+{
+ "book": "exo",
+ "chapter": 22,
+ "status": "reviewed",
+ "description": "耶和华在西奈山向摩西颁布财物赔偿与社会公义典章：论偷窃赔还、田园火烧、寄托借贷、不可亏负寄居孤寡、借钱给穷人不可取利与头生初熟归神。",
+ "place": {
+  "id": "ex_sinai",
+  "zh": "西奈山",
+  "ref": "出 22:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "出 22:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "sinai_cloud",
+   "asset": "prop.pillar_of_cloud",
+   "at": [
+    0,
+    -1.8
+   ],
+   "action": "西奈山上神同在之云彩",
+   "ref": "出 22:1",
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-31",
+   "id": "moses",
+   "asset": "person.moses.elder",
+   "at": [
+    0,
+    0.4
+   ],
+   "action": "在西奈山领受耶和华典章",
+   "ref": "出 22:1",
+   "label": "摩西",
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-31",
+   "title": "财物赔偿与社会公义条例",
+   "focus": [
+    "sinai_cloud",
+    "moses"
+   ]
+  }
+ ]
+}

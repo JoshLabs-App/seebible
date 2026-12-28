@@ -1,0 +1,50 @@
+# 看到 · 圣经世界（SeeBible · 3D Bible Atlas）
+# 正式站域名：https://kd.askbible.me/
+# 部署：Cloudflare Workers Builds 自动发布（见 docs/CLOUD-DEPLOY.md）；本机备用 npm run deploy
+
+name = "kandao-web"
+main = "worker/index.js"
+compatibility_date = "2026-11-10"
+workers_dev = true
+preview_urls = true
+
+routes = [{ pattern = "kd.askbible.me", custom_domain = true }]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "none"
+run_worker_first = [
+  "/",
+  "/index.html",
+  "/web",
+  "/web/*",
+  "/download",
+  "/download/",
+  "/downloads/*",
+  "/privacy",
+  "/privacy/",
+  "/museum-assets.html",
+  "/warm.html",
+  "/robots.txt",
+  "/sitemap.xml",
+  "/llms.txt",
+  "/llms-full.txt",
+  "/.well-known/mcp.json",
+  "/mcp",
+  "/api/*",
+  "/dem-t/*",
+  "/healthz.txt",
+  "/endpoints.json",
+  "/pack-manifest.json",
+  "/pack-manifest-preview.json",
+  "/dlc-manifest.json",
+  # 首屏大文件：边缘服务回构建时预压的 brotli 最高档文件（worker/br-assets.js、scripts/precompress-assets.mjs；
+  # 只压这里列的前缀，所以加一个前缀只改这里；每多一行，打开页面就多一次边缘服务调用，只列大文件）
+  "/assets/vendor-maplibre-*",
+  "/assets/maplibre-gl-worker-*",
+  "/assets/SeamlessAtlasView-*",
+  "/assets/bibleAllRoutesData-*",
+  "/assets/app-*",
+]

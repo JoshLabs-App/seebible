@@ -1,0 +1,296 @@
+{
+  "book": "acts",
+  "chapter": 16,
+  "status": "reviewed",
+  "description": "保罗经特庇抵路司得，收获称赞的青年门徒提摩太同去并因当地犹太人给他行割礼，经过各城交付耶路撒冷所定条规坚固教会。圣灵与耶稣的灵先后不许往亚西亚与庇推尼，众人越过每西亚下到特罗亚；保罗夜间见马其顿人站着恳求过海相助的异象。众人既见异象认定神召传福音给马其顿人，便从特罗亚开船直行至撒摩特喇，第二天到达尼亚波利。众人到罗马驻防城腓立比，安息日出城门在河边祷告处向妇女讲道；卖紫色布匹的吕底亚领洗信主，强留众人住她家里。巫鬼所附使女多日跟从喊叫，保罗奉耶稣名逐出那鬼；使女主人因断财路揪保罗西拉见官长，二人受许多棍打下在内监上木狗。半夜保罗西拉祷告唱诗，地大震动监门全开、锁链松脱；保罗阻禁卒拔刀自杀并讲明主道，禁卒洗伤后与全家受洗摆饭欢喜。天亮官长派差役放人，保罗称身为罗马人未经定罪被打不可私下赶走；官长害怕亲来劝勉领出，二人往吕底亚家劝慰后离开。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "特罗亚 · 腓立比城外河边与石监",
+    "ref": "徒 16:12-13,23"
+  },
+  "time": {
+    "zh": "约在半夜至天亮",
+    "ref": "徒 16:25",
+    "sun": "night"
+  },
+  "elements": [
+    {
+      "id": "ship",
+      "asset": "prop.roman_grain_ship",
+      "anchor": "center",
+      "at": [
+        -2.4,
+        1.5
+      ],
+      "action": "从特罗亚开船经撒摩特喇至尼亚波利（船贴岸）",
+      "ref": "徒 16:11",
+      "verses": "11",
+      "registered": true,
+      "scale": 1.5
+    },
+    {
+      "id": "prison",
+      "asset": "building.philippi_stone_prison",
+      "anchor": "center",
+      "at": [
+        1.2,
+        -2.1
+      ],
+      "action": "腓立比内监石牢，半夜地大震动监门全开",
+      "ref": "徒 16:23",
+      "verses": "23-39",
+      "registered": true
+    },
+    {
+      "id": "chains",
+      "asset": "prop.prison_chains",
+      "anchor": "center",
+      "at": [
+        0.4,
+        0.7
+      ],
+      "action": "两脚上木狗与众囚犯锁链全都松开",
+      "ref": "徒 16:26",
+      "verses": "24-26",
+      "registered": true
+    },
+    {
+      "id": "lamp",
+      "asset": "prop.oil_lamp",
+      "anchor": "center",
+      "at": [
+        1.6,
+        0.7
+      ],
+      "action": "禁卒叫人拿灯来跳进内监俯伏",
+      "ref": "徒 16:29",
+      "verses": "29-34",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.2,
+        -0.2
+      ],
+      "action": "保罗在河边传道、在内监半夜祷告唱诗赞美神",
+      "ref": "徒 16:1",
+      "verses": "1-40",
+      "registered": true,
+      "label": "保罗",
+      "walk": [
+        {
+          "from": 23,
+          "at": [
+            0.8,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silas",
+      "asset": "person.silas.prime",
+      "anchor": "center",
+      "at": [
+        -0.4,
+        -0.3
+      ],
+      "action": "西拉同保罗被下内监半夜祷告唱诗",
+      "ref": "徒 16:19",
+      "verses": "1-40",
+      "registered": true,
+      "label": "西拉",
+      "walk": [
+        {
+          "from": 23,
+          "at": [
+            1.5,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        -2.1,
+        -0.4
+      ],
+      "action": "路司得门徒提摩太加入宣教团队",
+      "ref": "徒 16:1",
+      "verses": "1-15",
+      "registered": true,
+      "label": "提摩太"
+    },
+    {
+      "id": "luke",
+      "asset": "person.luke.adult",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.4
+      ],
+      "action": "路加自特罗亚同行渡爱琴海至腓立比",
+      "ref": "徒 16:10",
+      "verses": "10-17",
+      "registered": true,
+      "label": "路加"
+    },
+    {
+      "id": "lydia",
+      "asset": "person.lydia.merchant",
+      "anchor": "center",
+      "at": [
+        -0.5,
+        0.4
+      ],
+      "action": "卖紫色布匹的吕底亚在城外河边听道全家受洗",
+      "ref": "徒 16:14",
+      "verses": "12-15",
+      "registered": true,
+      "label": "吕底亚"
+    },
+    {
+      "id": "lydia_end",
+      "asset": "person.lydia.merchant",
+      "anchor": "center",
+      "at": [
+        -0.2,
+        0.3
+      ],
+      "action": "保罗西拉出监后往吕底亚家里见弟兄们",
+      "ref": "徒 16:40",
+      "verses": "40",
+      "registered": true,
+      "label": "吕底亚"
+    },
+    {
+      "id": "slave_girl",
+      "asset": "person.slave_girl_philippi.young",
+      "anchor": "center",
+      "at": [
+        0.4,
+        -0.7
+      ],
+      "action": "被巫鬼所附的使女蒙保罗奉主名赶出污鬼",
+      "ref": "徒 16:16",
+      "verses": "16-19",
+      "registered": true,
+      "label": "使女"
+    },
+    {
+      "id": "jailer",
+      "asset": "person.jailer_philippi.adult",
+      "anchor": "center",
+      "at": [
+        2.4,
+        -0.1
+      ],
+      "action": "腓立比禁卒听见当信主耶稣全家欢喜受洗",
+      "ref": "徒 16:23",
+      "verses": "23-36",
+      "registered": true,
+      "label": "禁卒",
+      "walk": [
+        {
+          "from": 29,
+          "at": [
+            1.9,
+            0.1
+          ]
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-5",
+      "title": "路司得选提摩太交条规予各城",
+      "focus": [
+        "paul",
+        "silas",
+        "timothy"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "6-10",
+      "title": "下特罗亚夜间见马其顿人异象",
+      "focus": [
+        "paul",
+        "silas",
+        "timothy",
+        "luke"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "11",
+      "title": "从特罗亚开船驶抵尼亚波利",
+      "focus": [
+        "ship",
+        "paul",
+        "silas",
+        "timothy",
+        "luke"
+      ]
+    },
+    {
+      "id": "s4",
+      "verses": "12-15",
+      "title": "腓立比河边吕底亚一家信主受洗",
+      "focus": [
+        "paul",
+        "silas",
+        "timothy",
+        "luke",
+        "lydia"
+      ]
+    },
+    {
+      "id": "s5",
+      "verses": "16-24",
+      "title": "逐出使女巫鬼遭官长棍打下监",
+      "focus": [
+        "prison",
+        "chains",
+        "paul",
+        "silas",
+        "luke",
+        "slave_girl",
+        "jailer"
+      ]
+    },
+    {
+      "id": "s6",
+      "verses": "25-34",
+      "title": "半夜唱诗地大震动禁卒全家受洗",
+      "focus": [
+        "prison",
+        "chains",
+        "lamp",
+        "paul",
+        "silas",
+        "jailer"
+      ]
+    },
+    {
+      "id": "s7",
+      "verses": "35-40",
+      "title": "官长闻罗马籍害怕亲来领出离城",
+      "focus": [
+        "prison",
+        "paul",
+        "silas",
+        "lydia_end",
+        "jailer"
+      ]
+    }
+  ]
+}

@@ -122,7 +122,7 @@ function addRectangularWalls(
       sourceRef: spec.sourceRef,
     });
   }
-  // 四隅外凸守护角楼（AoE2 设防城轮廓锚点，避开城门并受 ringOnly/陆地角度保护）
+  // 四隅外凸守望角楼（AoE2 设防城轮廓锚点，避开城门并受 ringOnly/陆地角度保护）
   const cornerOffsets: ReadonlyArray<number> = [
     Math.PI * 0.25,
     Math.PI * 0.75,

@@ -1,0 +1,209 @@
+{
+  "book": "rom",
+  "chapter": 16,
+  "status": "reviewed",
+  "description": "举荐坚革哩教会女执事非比请圣徒按体统接待帮助，逐一向百基拉亚居拉及家中教会、亲属同工与罗马众圣徒问安，嘱咐彼此亲嘴问安务要圣洁。警戒留心躲避离间众人、只服事自己肚腹而不服事基督的假师傅；勉励在善上聪明在恶上愚拙，祝愿赐平安的神快要将撒但践踏在他们脚下。同工提摩太、代笔写信的德丢、接待全教会的该犹及城内管银库的以拉都等问罗马圣徒安；颂赞那照永古隐藏奥秘借众先知指示万民信服的独一全智神。",
+  "place": {
+    "id": "ap_corinth",
+    "zh": "哥林多（致罗马教会）",
+    "ref": "罗 16:1"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "罗 16:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        0.55
+      ],
+      "action": "经文提及书写书信所用的书卷与苇笔",
+      "ref": "罗 16:22",
+      "verses": "1-27",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        -1.8,
+        -0.25
+      ],
+      "action": "保罗举荐非比并向罗马圣徒致问安",
+      "ref": "罗 16:1",
+      "verses": "1-27",
+      "registered": true,
+      "label": "保罗"
+    },
+    {
+      "id": "phoebe",
+      "asset": "person.phoebe.deaconess",
+      "anchor": "center",
+      "at": [
+        -0.9,
+        -0.25
+      ],
+      "action": "坚革哩教会女执事非比受举荐带信往罗马",
+      "ref": "罗 16:1",
+      "verses": "1-2",
+      "registered": true,
+      "label": "非比"
+    },
+    {
+      "id": "timothy",
+      "asset": "person.timothy.young",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.25
+      ],
+      "action": "与保罗同工的提摩太问安",
+      "ref": "罗 16:21",
+      "verses": "21-27",
+      "registered": true,
+      "label": "提摩太"
+    },
+    {
+      "id": "lucius",
+      "asset": "person.lucius.teacher",
+      "anchor": "center",
+      "at": [
+        0.9,
+        -0.25
+      ],
+      "action": "保罗的亲属路求问安",
+      "ref": "罗 16:21",
+      "verses": "21-27",
+      "registered": true,
+      "label": "路求"
+    },
+    {
+      "id": "jason",
+      "asset": "person.jason.adult",
+      "anchor": "center",
+      "at": [
+        1.8,
+        -0.25
+      ],
+      "action": "保罗的亲属耶孙问安",
+      "ref": "罗 16:21",
+      "verses": "21-27",
+      "registered": true,
+      "label": "耶孙"
+    },
+    {
+      "id": "sosipater",
+      "asset": "person.sopater.prime",
+      "anchor": "center",
+      "at": [
+        -1.9,
+        -1.2
+      ],
+      "action": "保罗的亲属所西巴德问安",
+      "ref": "罗 16:21",
+      "verses": "21-27",
+      "registered": true,
+      "label": "所西巴德"
+    },
+    {
+      "id": "tertius",
+      "asset": "person.tertius.scribe",
+      "anchor": "center",
+      "at": [
+        -0.95,
+        -1.2
+      ],
+      "action": "代笔写罗马书的德丢在主里问安",
+      "ref": "罗 16:22",
+      "verses": "22-27",
+      "registered": true,
+      "label": "德丢"
+    },
+    {
+      "id": "gaius",
+      "asset": "person.gaius.corinth",
+      "anchor": "center",
+      "at": [
+        0,
+        -1.2
+      ],
+      "action": "接待保罗和全教会的该犹问安",
+      "ref": "罗 16:23",
+      "verses": "23-27",
+      "registered": true,
+      "label": "该犹"
+    },
+    {
+      "id": "erastus",
+      "asset": "person.erastus.helper",
+      "anchor": "center",
+      "at": [
+        0.95,
+        -1.2
+      ],
+      "action": "城内管银库的以拉都问安",
+      "ref": "罗 16:23",
+      "verses": "23-27",
+      "registered": true,
+      "label": "以拉都"
+    },
+    {
+      "id": "quartus",
+      "asset": "person.nations.placeholder",
+      "anchor": "center",
+      "at": [
+        1.9,
+        -1.2
+      ],
+      "action": "兄弟括土同在场问安",
+      "ref": "罗 16:23",
+      "verses": "23-27",
+      "registered": true,
+      "label": "括土"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-16",
+      "title": "举荐女执事非比并问安",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "phoebe"
+      ]
+    },
+    {
+      "id": "s2",
+      "verses": "17-20",
+      "title": "防备离间背道者并赐平安的应许",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    },
+    {
+      "id": "s3",
+      "verses": "21-27",
+      "title": "同工与代笔者问安及荣耀颂赞",
+      "focus": [
+        "epistle_scroll",
+        "paul",
+        "timothy",
+        "lucius",
+        "jason",
+        "sosipater",
+        "tertius",
+        "gaius",
+        "erastus",
+        "quartus"
+      ]
+    }
+  ]
+}

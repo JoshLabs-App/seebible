@@ -1,0 +1,56 @@
+{
+  "book": "1tim",
+  "chapter": 5,
+  "status": "reviewed",
+  "description": "教导对待老年人如父母、少年如弟兄姐妹；定明救济真寡妇年满六十记册与劝年轻寡妇嫁人之规；嘱咐加倍敬奉善于管理及劳苦讲道长老，控告须有两三见证且不可急促按手。",
+  "place": {
+    "id": "ap_philippi",
+    "zh": "马其顿一带（拟）",
+    "ref": "提前 1:3"
+  },
+  "time": {
+    "zh": "未明示",
+    "ref": "提前 5:1",
+    "sun": "noon"
+  },
+  "elements": [
+    {
+      "id": "epistle_scroll",
+      "asset": "prop.scroll_reed_pen",
+      "anchor": "center",
+      "at": [
+        -1.75,
+        0.55
+      ],
+      "action": "书信正文书写中的书卷与苇笔",
+      "ref": "提前 5:1",
+      "verses": "1-25",
+      "registered": true
+    },
+    {
+      "id": "paul",
+      "asset": "person.paul.prime",
+      "anchor": "center",
+      "at": [
+        0,
+        -0.4
+      ],
+      "action": "保罗安静书写书信劝勉众圣徒",
+      "ref": "提前 5:1",
+      "verses": "1-25",
+      "registered": true,
+      "label": "保罗"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "verses": "1-25",
+      "title": "待老少寡妇规与长老供养",
+      "focus": [
+        "epistle_scroll",
+        "paul"
+      ]
+    }
+  ]
+}

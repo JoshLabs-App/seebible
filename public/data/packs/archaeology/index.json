@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "totalCards": 291,
+  "cities": [
+    {
+      "cityId": "jerusalem",
+      "cityNameZh": "耶路撒冷",
+      "cityNameEn": "Jerusalem",
+      "tier": "S",
+      "decisionRef": "D-360",
+      "cardCount": 14,
+      "certaintyCounts": {
+        "考古确凿": 9,
+        "主流拟定": 5,
+        "两说并陈": 0
+      },
+      "frozenSourceCount": 4,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        31.778,
+        35.2354
+      ],
+      "heroImageUrl": "/sprites/buildings/temple_herod.webp",
+      "packPath": "/data/packs/archaeology/jerusalem.json"
+    },
+    {
+      "cityId": "artifact_witness",
+      "cityNameZh": "文物印证圣经",
+      "cityNameEn": "Artifacts and the Bible",
+      "tier": "A",
+      "decisionRef": "D-521",
+      "cardCount": 27,
+      "certaintyCounts": {
+        "考古确凿": 22,
+        "主流拟定": 5,
+        "两说并陈": 0
+      },
+      "frozenSourceCount": 29,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        31.7767,
+        35.2345
+      ],
+      "heroImageUrl": "/museum-refs/artifact_witness/tel_dan_stele-1.webp",
+      "packPath": "/data/packs/archaeology/artifact_witness.json"
+    },
+    {
+      "cityId": "ur_shinar",
+      "cityNameZh": "吾珥与示拿",
+      "cityNameEn": "Ur & Shinar",
+      "tier": "S",
+      "decisionRef": "D-362",
+      "cardCount": 8,
+      "certaintyCounts": {
+        "考古确凿": 5,
+        "主流拟定": 2,
+        "两说并陈": 1
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        30.9625,
+        46.1031
+      ],
+      "heroImageUrl": "/sprites/genesis/ur_ziggurat.webp",
+      "packPath": "/data/packs/archaeology/ur_shinar.json"
+    },
+    {
+      "cityId": "egypt_goshen",
+      "cityNameZh": "埃及与歌珊",
+      "cityNameEn": "Egypt & Goshen",
+      "tier": "A",
+      "decisionRef": "D-521",
+      "cardCount": 10,
+      "certaintyCounts": {
+        "考古确凿": 7,
+        "主流拟定": 2,
+        "两说并陈": 1
+      },
+      "frozenSourceCount": 12,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        30.787,
+        31.821
+      ],
+      "heroImageUrl": "/museum-refs/egypt_goshen/rekhmire_brickmakers-1.webp",
+      "packPath": "/data/packs/archaeology/egypt_goshen.json"
+    },
+    {
+      "cityId": "ritual_traditions",
+      "cityNameZh": "礼仪与后世传统",
+      "cityNameEn": "Ritual Objects and Later Traditions",
+      "tier": "A",
+      "decisionRef": "D-558",
+      "cardCount": 18,
+      "certaintyCounts": {
+        "考古确凿": 0,
+        "主流拟定": 18,
+        "两说并陈": 0
+      },
+      "frozenSourceCount": 21,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        31.7784,
+        35.2296
+      ],
+      "heroImageUrl": "/museum-refs/ritual_traditions/gold_glass_bowl_menorah-1.webp",
+      "packPath": "/data/packs/archaeology/ritual_traditions.json"
+    },
+    {
+      "cityId": "byzantine_holy_land",
+      "cityNameZh": "拜占庭圣地与早期教会遗迹",
+      "cityNameEn": "Byzantine Holy Land and Early Church Remains",
+      "tier": "A",
+      "decisionRef": "D-558",
+      "cardCount": 14,
+      "certaintyCounts": {
+        "考古确凿": 1,
+        "主流拟定": 13,
+        "两说并陈": 0
+      },
+      "frozenSourceCount": 17,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        31.7167,
+        35.7933
+      ],
+      "heroImageUrl": "/museum-refs/byzantine_holy_land/madaba_map-1.webp",
+      "packPath": "/data/packs/archaeology/byzantine_holy_land.json"
+    },
+    {
+      "cityId": "sites_excavations",
+      "cityNameZh": "圣经遗址与发掘现场",
+      "cityNameEn": "Biblical Sites and Excavations",
+      "tier": "A",
+      "decisionRef": "D-558",
+      "cardCount": 15,
+      "certaintyCounts": {
+        "考古确凿": 3,
+        "主流拟定": 9,
+        "两说并陈": 3
+      },
+      "frozenSourceCount": 18,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        32,
+        35.3
+      ],
+      "heroImageUrl": "/museum-refs/sites_excavations/tel_dan_gate-1.webp",
+      "packPath": "/data/packs/archaeology/sites_excavations.json"
+    },
+    {
+      "cityId": "rome_early_church",
+      "cityNameZh": "罗马世界与早期教会",
+      "cityNameEn": "Roman World and the Early Church",
+      "tier": "A",
+      "decisionRef": "D-558",
+      "cardCount": 24,
+      "certaintyCounts": {
+        "考古确凿": 3,
+        "主流拟定": 18,
+        "两说并陈": 3
+      },
+      "frozenSourceCount": 27,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        41.8925,
+        12.4853
+      ],
+      "heroImageUrl": "/museum-refs/rome_early_church/junius_bassus_sarcophagus-1.webp",
+      "packPath": "/data/packs/archaeology/rome_early_church.json"
+    },
+    {
+      "cityId": "seals_coins_finds",
+      "cityNameZh": "钱币、印章与出土小物",
+      "cityNameEn": "Coins, Seals and Small Finds",
+      "tier": "A",
+      "decisionRef": "D-558",
+      "cardCount": 22,
+      "certaintyCounts": {
+        "考古确凿": 12,
+        "主流拟定": 8,
+        "两说并陈": 2
+      },
+      "frozenSourceCount": 25,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        31.7767,
+        35.2345
+      ],
+      "heroImageUrl": "/museum-refs/seals_coins_finds/agrippa_prutah-1.webp",
+      "packPath": "/data/packs/archaeology/seals_coins_finds.json"
+    },
+    {
+      "cityId": "near_east_records",
+      "cityNameZh": "古近东碑铭与泥版",
+      "cityNameEn": "Ancient Near Eastern Inscriptions and Tablets",
+      "tier": "A",
+      "decisionRef": "D-558",
+      "cardCount": 37,
+      "certaintyCounts": {
+        "考古确凿": 12,
+        "主流拟定": 20,
+        "两说并陈": 5
+      },
+      "frozenSourceCount": 40,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        33.5,
+        42.5
+      ],
+      "heroImageUrl": "/museum-refs/near_east_records/code_of_hammurabi-1.webp",
+      "packPath": "/data/packs/archaeology/near_east_records.json"
+    },
+    {
+      "cityId": "manuscripts_codices",
+      "cityNameZh": "古卷与抄本",
+      "cityNameEn": "Scrolls, Papyri and Codices",
+      "tier": "A",
+      "decisionRef": "D-558",
+      "cardCount": 36,
+      "certaintyCounts": {
+        "考古确凿": 23,
+        "主流拟定": 12,
+        "两说并陈": 1
+      },
+      "frozenSourceCount": 39,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        31.7767,
+        35.2345
+      ],
+      "heroImageUrl": "/museum-refs/manuscripts_codices/papyrus_1-1.webp",
+      "packPath": "/data/packs/archaeology/manuscripts_codices.json"
+    },
+    {
+      "cityId": "sinai_tabernacle",
+      "cityNameZh": "西奈与旷野会幕",
+      "cityNameEn": "Sinai & Wilderness Tabernacle",
+      "tier": "S",
+      "decisionRef": "D-362",
+      "cardCount": 8,
+      "certaintyCounts": {
+        "考古确凿": 0,
+        "主流拟定": 6,
+        "两说并陈": 2
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        28.5392,
+        33.975
+      ],
+      "heroImageUrl": "/sprites/world/sinai_tabernacle.webp",
+      "packPath": "/data/packs/archaeology/sinai_tabernacle.json"
+    },
+    {
+      "cityId": "jericho_shiloh",
+      "cityNameZh": "耶利哥与示罗",
+      "cityNameEn": "Jericho & Shiloh",
+      "tier": "S",
+      "decisionRef": "D-362",
+      "cardCount": 8,
+      "certaintyCounts": {
+        "考古确凿": 2,
+        "主流拟定": 2,
+        "两说并陈": 4
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        31.87,
+        35.4435
+      ],
+      "heroImageUrl": "/sprites/buildings/jericho_double_walls.webp",
+      "packPath": "/data/packs/archaeology/jericho_shiloh.json"
+    },
+    {
+      "cityId": "babylon",
+      "cityNameZh": "巴比伦",
+      "cityNameEn": "Babylon",
+      "tier": "S",
+      "decisionRef": "D-361",
+      "cardCount": 9,
+      "certaintyCounts": {
+        "考古确凿": 7,
+        "主流拟定": 1,
+        "两说并陈": 1
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        32.5352,
+        44.4192
+      ],
+      "heroImageUrl": "/sprites/world/babylon_ishtar_gate.webp",
+      "packPath": "/data/packs/archaeology/babylon.json"
+    },
+    {
+      "cityId": "nineveh_susa",
+      "cityNameZh": "尼尼微与书珊",
+      "cityNameEn": "Nineveh & Susa",
+      "tier": "S",
+      "decisionRef": "D-362",
+      "cardCount": 8,
+      "certaintyCounts": {
+        "考古确凿": 8,
+        "主流拟定": 0,
+        "两说并陈": 0
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        36.359,
+        43.153
+      ],
+      "heroImageUrl": "/sprites/buildings/nineveh_great_city.webp",
+      "packPath": "/data/packs/archaeology/nineveh_susa.json"
+    },
+    {
+      "cityId": "bethlehem_nazareth",
+      "cityNameZh": "伯利恒与拿撒勒",
+      "cityNameEn": "Bethlehem & Nazareth",
+      "tier": "S",
+      "decisionRef": "D-362",
+      "cardCount": 8,
+      "certaintyCounts": {
+        "考古确凿": 3,
+        "主流拟定": 3,
+        "两说并陈": 2
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        31.7044,
+        35.2075
+      ],
+      "heroImageUrl": "/sprites/buildings/bethlehem_manger_cave.webp",
+      "packPath": "/data/packs/archaeology/bethlehem_nazareth.json"
+    },
+    {
+      "cityId": "capernaum",
+      "cityNameZh": "迦百农",
+      "cityNameEn": "Capernaum",
+      "tier": "S",
+      "decisionRef": "D-361",
+      "cardCount": 9,
+      "certaintyCounts": {
+        "考古确凿": 5,
+        "主流拟定": 3,
+        "两说并陈": 1
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        32.8803,
+        35.5753
+      ],
+      "heroImageUrl": "/sprites/scenes/capernaum_basalt.webp",
+      "packPath": "/data/packs/archaeology/capernaum.json"
+    },
+    {
+      "cityId": "athens_ephesus",
+      "cityNameZh": "雅典与以弗所",
+      "cityNameEn": "Athens & Ephesus",
+      "tier": "S",
+      "decisionRef": "D-362",
+      "cardCount": 8,
+      "certaintyCounts": {
+        "考古确凿": 4,
+        "主流拟定": 2,
+        "两说并陈": 2
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        37.9715,
+        23.7267
+      ],
+      "heroImageUrl": "/sprites/world/athens_parthenon.webp",
+      "packPath": "/data/packs/archaeology/athens_ephesus.json"
+    },
+    {
+      "cityId": "rome_patmos",
+      "cityNameZh": "罗马与拔摩岛",
+      "cityNameEn": "Rome & Patmos",
+      "tier": "S",
+      "decisionRef": "D-362",
+      "cardCount": 8,
+      "certaintyCounts": {
+        "考古确凿": 5,
+        "主流拟定": 2,
+        "两说并陈": 1
+      },
+      "frozenSourceCount": 3,
+      "reviewVerdict": "PASS",
+      "centerLatLon": [
+        41.8925,
+        12.4853
+      ],
+      "heroImageUrl": "/sprites/buildings/rome_appian_way.webp",
+      "packPath": "/data/packs/archaeology/rome_patmos.json"
+    }
+  ]
+}

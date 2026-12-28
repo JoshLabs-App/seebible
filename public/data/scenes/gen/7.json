@@ -1,0 +1,219 @@
+{
+ "book": "gen",
+ "chapter": 7,
+ "status": "reviewed",
+ "description": "耶和华吩咐挪亚和他全家进入方舟：洁净的畜类带七公七母，不洁净的畜类带一公一母，空中的飞鸟也带七公七母。挪亚遵着耶和华所吩咐的行了，同他的妻和儿子儿妇都进入方舟，躲避洪水。过了那七天，洪水泛滥在地上。挪亚六百岁二月十七日那一天，大渊的泉源都裂开，天上的窗户也敞开，四十昼夜降大雨在地上。正当那日，挪亚和他三个儿子闪、含、雅弗，并妻子和三个儿妇，连同各样活物都进入方舟，耶和华就把他关在方舟里头。水势浩大，方舟漂在水面上，地上凡有气息的活物都死了，只留下挪亚和与他同在方舟里的，水势共一百五十天。",
+ "place": {
+  "id": "gen_ark_entry",
+  "zh": "洪水以前 · 方舟",
+  "ref": "创 7:1"
+ },
+ "time": {
+  "zh": "未明示",
+  "ref": "创 7:1",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "anchor": "center",
+   "verses": "1-24",
+   "id": "ark",
+   "asset": "building.ark_frame",
+   "at": [
+    0.6,
+    -0.9
+   ],
+   "action": "挪亚造成的方舟，全家与各样活物都进入其中",
+   "ref": "创 7:7",
+   "scale": 1.3,
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "1-16",
+   "id": "noah",
+   "asset": "person.noah.prime",
+   "at": [
+    -1.2,
+    0.6
+   ],
+   "action": "遵着耶和华所吩咐的，带全家进入方舟",
+   "ref": "创 7:1",
+   "label": "挪亚",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      -0.2,
+      -0.2
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-16",
+   "id": "shem",
+   "asset": "person.shem.prime",
+   "at": [
+    -0.2,
+    0.9
+   ],
+   "action": "挪亚的儿子闪，进入方舟",
+   "ref": "创 7:13",
+   "label": "闪",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      0.4,
+      -0.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-16",
+   "id": "ham",
+   "asset": "person.ham.prime",
+   "at": [
+    0.8,
+    0.9
+   ],
+   "action": "挪亚的儿子含，进入方舟",
+   "ref": "创 7:13",
+   "label": "含",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      1.0,
+      -0.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "7-16",
+   "id": "japheth",
+   "asset": "person.japheth.prime",
+   "at": [
+    1.8,
+    0.9
+   ],
+   "action": "挪亚的儿子雅弗，进入方舟",
+   "ref": "创 7:13",
+   "label": "雅弗",
+   "walk": [
+    {
+     "from": 13,
+     "at": [
+      1.6,
+      -0.1
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-9",
+   "id": "clean_beasts",
+   "asset": "fauna.sheep",
+   "at": [
+    -2.6,
+    0.8
+   ],
+   "action": "洁净的畜类带七公七母，一对一对进入方舟",
+   "ref": "创 7:2",
+   "count": 3,
+   "spread": 0.6,
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -0.8,
+      -0.3
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "2-9",
+   "id": "unclean_beast",
+   "asset": "fauna.camel",
+   "at": [
+    -3.2,
+    0.2
+   ],
+   "action": "不洁净的畜类带一公一母，进入方舟",
+   "ref": "创 7:2",
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -1.4,
+      -0.4
+     ]
+    }
+   ],
+   "registered": true
+  },
+  {
+   "anchor": "center",
+   "verses": "3-9",
+   "id": "birds",
+   "asset": "fauna.bird",
+   "at": [
+    -2.0,
+    -0.4
+   ],
+   "action": "空中的飞鸟也带七公七母",
+   "ref": "创 7:3",
+   "count": 2,
+   "spread": 0.7,
+   "walk": [
+    {
+     "from": 8,
+     "at": [
+      -0.6,
+      -0.6
+     ]
+    }
+   ],
+   "registered": true
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-10",
+   "title": "进入方舟",
+   "focus": [
+    "ark",
+    "noah",
+    "shem",
+    "ham",
+    "japheth",
+    "clean_beasts",
+    "unclean_beast",
+    "birds"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "11-24",
+   "title": "洪水泛滥",
+   "focus": [
+    "ark"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0",
+  "id": "judean_house",
+  "nameZh": "典型民居（犹大平顶石屋与合院）",
+  "cityId": "jerusalem",
+  "cardId": "iron_age_four_room_house",
+  "era": "all",
+  "decisionRef": "D-380",
+  "notes": "3D 民居的唯一形制标准（四步法第二批第三处，D-377 顺序）。耶路撒冷几千栋房共用 houseField.ts 的 7 个母版（单户屋 4、合院 2、市集 1），城外村落也用同一套套件，改这里一处全城生效。经文与考古给形制（平顶、栏杆、上房顶的梯、院子、层数），尺寸按 cityLayout.ts 的 SIZE_RANGE。颜色不另记：D-374 起墙面与城墙同一张凿石贴图，引用 herod_temple 的石灰岩色。",
+  "certainty": "考古确凿",
+  "storeyM": 3.5,
+  "storeyNote": "层高取 3.5 米上限（含护基另加 1.2 米、栏杆另加 0.75 米），门禁只防出现三层以上，不精确核层高",
+  "components": [
+    {
+      "id": "flat_roof",
+      "zh": "平顶（木梁铺泥，无坡顶）",
+      "source": "可 2:4「拆了房顶」、路 5:19；书 2:6 房顶晒麻秸、撒下 11:2 在王宫平顶上游行；archaeology-benchmarks.md 第三节：铁器时代犹大民居为平顶木泥屋面（第二圣殿期上城豪宅院内有拱廊，屋面仍为平顶）"
+    },
+    {
+      "id": "parapet",
+      "zh": "每块房顶四围栏杆",
+      "minHeightM": 0.6,
+      "source": "申 22:8「你若建造房屋，要在房上的四围安栏杆」"
+    },
+    {
+      "id": "roof_access_dwelling",
+      "zh": "单户屋外挂石梯上房顶（约一半人家）",
+      "minShare": 0.4,
+      "source": "太 24:17、可 13:15「在房上的，不要下来」——上下房顶不经屋内；四室屋模型照片外侧石梯"
+    },
+    {
+      "id": "roof_access_courtyard",
+      "zh": "合院院内石梯上房顶 / 楼上",
+      "count": 1,
+      "source": "可 14:66「彼得在下边院子里」（大祭司宅第有楼上楼下）；Avigad 上城「宫殿式宅第」「烧毁之屋」：围院而建、院内有梯上二层"
+    },
+    {
+      "id": "open_court",
+      "zh": "合院中央露天院子",
+      "count": 1,
+      "source": "可 14:54「彼得……进入大祭司的院里」、路 22:55「在院子里生了火」——院子露天；Avigad 上城宅第"
+    },
+    {
+      "id": "storeys",
+      "zh": "一至两层（含楼上小屋），不建三层以上",
+      "maxStoreys": 2,
+      "source": "王下 4:10「在墙上盖一间小楼」；徒 1:13、20:9 楼房与三层楼是少数例外；Avigad 上城宅第两层"
+    },
+    {
+      "id": "front_door",
+      "zh": "正门朝街（每栋一个）",
+      "source": "可 2:2「甚至连门前都没有空地」；cityLayout 让每栋房正面 +Z 朝最近的街"
+    }
+  ],
+  "colorRef": {
+    "spec": "herod_temple",
+    "key": "limestone",
+    "note": "D-374：民居墙面与城墙、圣殿同一张凿石贴图"
+  },
+  "referencePhotos": [
+    "/museum-refs/jerusalem/iron_age_four_room_house-1.webp",
+    "/museum-refs/jerusalem/iron_age_four_room_house-2.webp"
+  ],
+  "cameras": [
+    {
+      "id": "upper_city",
+      "zh": "上城合院区（今犹太区「烧毁之屋」一带）",
+      "lat": 31.7752,
+      "lon": 35.2318,
+      "zoom": 18.2,
+      "pitch": 58,
+      "bearing": 30,
+      "book": "mark",
+      "chapter": 14
+    },
+    {
+      "id": "lower_city",
+      "zh": "下城单户屋（泰罗平谷东坡）",
+      "lat": 31.7738,
+      "lon": 35.2338,
+      "zoom": 18.2,
+      "pitch": 58,
+      "bearing": -30,
+      "book": "mark",
+      "chapter": 13
+    }
+  ]
+}

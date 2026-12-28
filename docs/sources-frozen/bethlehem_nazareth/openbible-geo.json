@@ -1,0 +1,15 @@
+{
+  "cityId": "bethlehem_nazareth",
+  "sourceName": "OpenBible.info Bible Geocoding (CC-BY) & IAA Galilee/Judean Excavations",
+  "sourceUrl": "https://www.openbible.info/geo/",
+  "frozenDate": "2026-12-09",
+  "notes": "主降生与隐居加利利早期福音书遗址群：伯利恒（775 m）、希律堡、拿撒勒（350 m）、塞佛瑞斯、迦拿、约旦河约旦渡口。",
+  "locations": [
+    { "id": "bethlehem_judea", "nameZh": "犹大伯利恒", "nameEn": "Bethlehem of Judea", "lat": 31.704400, "lon": 35.207500, "elevationM": 775, "certainty": "考古确凿", "note": "耶路撒冷以南约 8 km 犹大山地小镇" },
+    { "id": "herodium_fortress", "nameZh": "希律堡（Herodium）", "nameEn": "Herodium", "lat": 31.665800, "lon": 35.241600, "elevationM": 758, "certainty": "考古确凿", "note": "大希律于伯利恒东南 5 km 修建之人工锥形要塞宫殿兼陵寝" },
+    { "id": "nazareth_galilee", "nameZh": "加利利拿撒勒（一世纪村落遗址）", "nameEn": "Nazareth", "lat": 32.702100, "lon": 35.297800, "elevationM": 350, "certainty": "考古确凿", "note": "下加利利山谷农耕小镇，2009 年发掘出一世纪典型石灰岩房屋、酒榨与石质洁净水缸" },
+    { "id": "sepphoris_tsippori", "nameZh": "塞佛瑞斯（Sepphoris）", "nameEn": "Sepphoris / Zippori", "lat": 32.753000, "lon": 35.280000, "elevationM": 285, "certainty": "考古确凿", "note": "距拿撒勒北约 6 km 之加利利希律安提帕首府，罗马大剧场与石工建筑林立" },
+    { "id": "cana_galilee", "nameZh": "加利利的迦拿（Khirbet Qana / Kafr Kanna）", "nameEn": "Cana of Galilee", "lat": 32.747000, "lon": 35.339000, "elevationM": 240, "certainty": "两说并陈", "note": "约 2:1 变水为酒之处，今学界在 Kafr Kanna 与北侧无人丘址 Khirbet Qana 之间两说并陈" },
+    { "id": "bethabara_al_maghtas", "nameZh": "约旦河下游伯大巴喇 / 约旦河外伯大尼", "nameEn": "Bethany beyond the Jordan", "lat": 31.837000, "lon": 35.547000, "elevationM": -390, "certainty": "主流拟定", "note": "耶利哥东侧约旦河下游古渡口施洗传统点（约 1:28）" }
+  ]
+}

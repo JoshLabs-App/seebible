@@ -1,0 +1,312 @@
+{
+ "book": "mark",
+ "chapter": 3,
+ "status": "reviewed",
+ "description": "耶稣在会堂里安息日医好枯干一只手的人，法利赛人出去同希律一党的人商议除灭他。耶稣和门徒退到海边，从四方来的许多人极多，便吩咐门徒叫一只小船伺候免得拥挤，并治好许多人。随后上了山设立十二个人为使徒，赐权柄传道赶鬼。进了一个屋子众人又聚集，亲属出来要拉住他，从耶路撒冷下来的文士诬他靠鬼王赶鬼，耶稣反驳并警诫亵渎圣灵的罪；他的母亲和弟兄站在外边找他，主环视周围坐着的人说凡遵行神旨意的就是他的亲属。",
+ "place": {
+  "id": "gp_capernaum",
+  "zh": "加利利会堂、海边、山上与屋里",
+  "ref": "可 3:1"
+ },
+ "time": {
+  "zh": "安息日至白昼聚会时",
+  "ref": "可 3:2",
+  "sun": "noon"
+ },
+ "elements": [
+  {
+   "id": "synagogue",
+   "asset": "building.synagogue",
+   "anchor": "back-left",
+   "at": [
+    -0.8,
+    -2.3
+   ],
+   "action": "耶稣安息日医好枯干一只手之人的会堂",
+   "ref": "可 3:1",
+   "verses": "1-6",
+   "registered": true
+  },
+  {
+   "id": "jesus",
+   "asset": "person.jesus.adult",
+   "anchor": "center",
+   "at": [
+    -0.4,
+    -0.8
+   ],
+   "action": "会堂医枯干手、海边治病、山上立十二使徒、屋里驳斥文士并论真亲属",
+   "ref": "可 3:5",
+   "verses": "1-35",
+   "registered": true,
+   "label": "耶稣",
+   "walk": [
+    {
+     "from": 7,
+     "at": [
+      0.0,
+      -0.4
+     ]
+    },
+    {
+     "from": 13,
+     "at": [
+      -0.3,
+      -1.6
+     ]
+    },
+    {
+     "from": 20,
+     "at": [
+      0.4,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "man_withered_hand",
+   "asset": "person.lame_man_gate.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.2,
+    -0.4
+   ],
+   "action": "枯干一只手的人，遵主命站在当中伸手复原",
+   "ref": "可 3:1",
+   "verses": "1-5",
+   "registered": true,
+   "label": "枯手之人",
+   "walk": [
+    {
+     "from": 3,
+     "at": [
+      -1.1,
+      -0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharisees",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "front-right",
+   "at": [
+    1.1,
+    -0.4
+   ],
+   "count": 1,
+   "action": "窥探安息日医治并出去同希律党人商议除灭耶稣的法利赛人",
+   "ref": "可 3:6",
+   "verses": "2-6",
+   "registered": true,
+   "label": "法利赛人"
+  },
+  {
+   "id": "herodians",
+   "asset": "person.royal_official.adult",
+   "anchor": "right",
+   "at": [
+    1.9,
+    -0.3
+   ],
+   "action": "同法利赛人商议除灭耶稣的希律一党之人",
+   "ref": "可 3:6",
+   "verses": "6",
+   "registered": true,
+   "label": "希律党人"
+  },
+  {
+   "id": "boat",
+   "asset": "prop.vessel_galilee_boat_sail_hd",
+   "anchor": "center",
+   "at": [
+    0.6,
+    2.2
+   ],
+   "scale": 1.6,
+   "action": "耶稣吩咐门徒叫来伺候以免众人拥挤的小船（紧贴岸边水面示意）",
+   "ref": "可 3:9",
+   "verses": "7-12",
+   "registered": true
+  },
+  {
+   "id": "disciples",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "left",
+   "at": [
+    -1.4,
+    -0.3
+   ],
+   "count": 1,
+   "action": "随耶稣退到海边并去叫小船伺候的门徒",
+   "ref": "可 3:7",
+   "verses": "7-12",
+   "registered": true,
+   "label": "门徒"
+  },
+  {
+   "id": "crowd_sea",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "far",
+   "at": [
+    1.6,
+    0.2
+   ],
+   "count": 1,
+   "action": "从加利利、犹太、耶路撒冷、以土买、约旦河外及推罗西顿来的众人",
+   "ref": "可 3:8",
+   "verses": "7-12",
+   "registered": true,
+   "label": "四方众人"
+  },
+  {
+   "id": "twelve_apostles",
+   "asset": "person.group_twelve_apostles",
+   "anchor": "center",
+   "at": [
+    0.6,
+    -1.4
+   ],
+   "count": 1,
+   "action": "在山上蒙设立传道赶鬼的十二使徒（彼得、雅各、约翰、安得烈、腓力、巴多罗买、马太、多马、亚勒腓之子雅各、达太、奋锐党西门、加略人犹大）",
+   "ref": "可 3:14",
+   "verses": "13-19",
+   "registered": true,
+   "label": "十二使徒"
+  },
+  {
+   "id": "house",
+   "asset": "building.cana_stone_house",
+   "anchor": "right",
+   "at": [
+    1.2,
+    -2.3
+   ],
+   "action": "耶稣进去后众人又聚集的屋子",
+   "ref": "可 3:20",
+   "verses": "20-35",
+   "registered": true
+  },
+  {
+   "id": "crowd_house",
+   "asset": "person.group_galilee_disciples",
+   "anchor": "center",
+   "at": [
+    -0.1,
+    0.2
+   ],
+   "count": 1,
+   "action": "在屋里周围坐着听耶稣讲论的众人",
+   "ref": "可 3:32",
+   "verses": "20-35",
+   "registered": true,
+   "label": "围坐众人"
+  },
+  {
+   "id": "relatives",
+   "asset": "person.jewish_listener.adult",
+   "anchor": "left",
+   "at": [
+    -1.4,
+    0.1
+   ],
+   "action": "听见而出来要拉住耶稣的亲属",
+   "ref": "可 3:21",
+   "verses": "21",
+   "registered": true,
+   "label": "亲属"
+  },
+  {
+   "id": "scribes",
+   "asset": "person.group_pharisees_scribes",
+   "anchor": "right",
+   "at": [
+    1.6,
+    -0.3
+   ],
+   "count": 1,
+   "action": "从耶路撒冷下来诬耶稣靠鬼王赶鬼的文士",
+   "ref": "可 3:22",
+   "verses": "22-30",
+   "registered": true,
+   "label": "文士"
+  },
+  {
+   "id": "mary_mother",
+   "asset": "person.mary.adult",
+   "anchor": "front-left",
+   "at": [
+    -1.8,
+    0.5
+   ],
+   "action": "站在屋子外边打发人叫耶稣的母亲马利亚",
+   "ref": "可 3:31",
+   "verses": "31-35",
+   "registered": true,
+   "label": "马利亚"
+  },
+  {
+   "id": "brothers",
+   "asset": "person.apostle.placeholder",
+   "anchor": "front-left",
+   "at": [
+    -2.6,
+    0.6
+   ],
+   "action": "同母亲站在屋子外边找耶稣的弟兄",
+   "ref": "可 3:31",
+   "verses": "31-35",
+   "registered": true,
+   "label": "弟兄"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "verses": "1-6",
+   "title": "会堂医好枯干一只手的人",
+   "focus": [
+    "synagogue",
+    "jesus",
+    "man_withered_hand",
+    "pharisees",
+    "herodians"
+   ]
+  },
+  {
+   "id": "s2",
+   "verses": "7-12",
+   "title": "退往海边备小船医治众人",
+   "focus": [
+    "jesus",
+    "boat",
+    "disciples",
+    "crowd_sea"
+   ]
+  },
+  {
+   "id": "s3",
+   "verses": "13-19",
+   "title": "山上设立十二使徒",
+   "focus": [
+    "jesus",
+    "twelve_apostles"
+   ]
+  },
+  {
+   "id": "s4",
+   "verses": "20-35",
+   "title": "屋里驳靠鬼王并论真亲属",
+   "focus": [
+    "house",
+    "jesus",
+    "crowd_house",
+    "relatives",
+    "scribes",
+    "mary_mother",
+    "brothers"
+   ]
+  }
+ ]
+}
