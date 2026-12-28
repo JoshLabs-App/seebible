@@ -100,7 +100,7 @@ test('经文字数表与经文原文一致（显示时长按它算；脚本不�
   assert.ok(!/import \{[^}]*JOURNEY_VERSES/.test(readFileSync(new URL('../src/data/cosmicJourney/script.ts', import.meta.url), 'utf8')), 'script.ts 不应引入经文全文（会被打进引擎的包）');
 });
 
-test('从半路接着飞：松手处在哪一级就从哪里接上；跳到下一站（含火星、木星等掠过点）', () => {
+test('从半路接着飞：松手处在哪一级就从哪里接上；跳到下一站只跳尺度层级（地月/太阳系/银河/星系群/无限）', () => {
   for (const lv of [1.7, 1.9, 2.12, 2.45, 3.0, 3.45, 4.6, 5.9, 7.0]) {
     const t = script.timeForLevel(lv);
     assert.ok(Math.abs(script.sampleJourney(t).level - lv) < 0.002, `层级 ${lv} 对位到 ${script.sampleJourney(t).level}`);
@@ -108,10 +108,11 @@ test('从半路接着飞：松手处在哪一级就从哪里接上；跳到下�
   assert.equal(script.timeForLevel(1.66), 0);
   const tl = script.JOURNEY_TIMELINE;
   const stopIds = tl.stops.map((s) => s.id);
-  for (const id of ['moon', 'mars', 'jupiter', 'saturn', 'uranus', 'neptune', 'solar', 'infinity']) assert.ok(stopIds.includes(id), `跳站里缺 ${id}`);
+  for (const id of ['moon', 'solar', 'milkyway', 'localgroup', 'galaxies', 'web', 'infinity']) assert.ok(stopIds.includes(id), `跳站里缺 ${id}`);
+  for (const id of ['mars', 'jupiter', 'saturn', 'uranus', 'neptune']) assert.ok(!stopIds.includes(id), `跳站里不该再有逐行星站 ${id}`);
   assert.equal(script.nextArrivalTime(0), tl.stops[1].t);
-  const jup = tl.stops.find((s) => s.id === 'jupiter');
-  assert.equal(script.nextArrivalTime(jup.t - 5), jup.t);
+  const solar = tl.stops.find((s) => s.id === 'solar');
+  assert.equal(script.nextArrivalTime(solar.t - 5), solar.t);
   assert.equal(script.nextArrivalTime(tl.totalSec - 1), tl.totalSec);
 });
 
@@ -235,18 +236,13 @@ test('仪表：距离随层级只增不减、数字连续；单位自动切换�
 });
 
 test('仪表：「前方」按路标依次换，到了就换下一个，剩余距离倒数', () => {
-  assert.equal(distance.aheadAt(1.72).nameZh, '月球');
-  assert.equal(distance.aheadAt(1.9).nameZh, '火星');
-  assert.equal(distance.aheadAt(2.08).nameZh, '木星');
-  assert.equal(distance.aheadAt(2.13).nameZh, '土星');
-  assert.equal(distance.aheadAt(2.6).nameZh, '比邻星');
-  assert.equal(distance.aheadAt(3.0).nameZh, '蛇夫座 ρ 云');
-  assert.equal(distance.aheadAt(3.03).nameZh, '心宿二');
-  assert.equal(distance.aheadAt(3.08).nameZh, '托勒密星团');
-  assert.equal(distance.aheadAt(3.15).nameZh, '礁湖星云与三叶星云');
-  assert.equal(distance.aheadAt(3.28).nameZh, '人马臂');
+  // 「前方」只报尺度层级，不再逐颗行星/星云报站
+  assert.equal(distance.aheadAt(1.72).nameZh, '地月系统');
+  assert.equal(distance.aheadAt(1.9).nameZh, '太阳系全景');
+  assert.equal(distance.aheadAt(2.08).nameZh, '太阳系全景');
+  assert.equal(distance.aheadAt(2.6).nameZh, '银河系全貌');
   assert.equal(distance.aheadAt(3.4).nameZh, '银河系全貌');
-  assert.equal(distance.aheadAt(4.0).nameZh, '仙女座星系');
+  assert.equal(distance.aheadAt(4.0).nameZh, '本星系群');
   assert.equal(distance.aheadAt(5.8).nameZh, '可观测宇宙的边缘');
   assert.equal(distance.aheadAt(6.31), null);
   assert.ok(distance.aheadAt(2.05).remainKm > distance.aheadAt(2.1).remainKm);
@@ -303,7 +299,7 @@ test('飞行路径：位置和朝向随层级连续（没有单帧跳变），�
   // 两端与全景镜头接上：权重在两端为 0，中段为 1，变化连续
   assert.equal(flight.flightWeight(1.9), 0);
   assert.equal(flight.flightWeight(2.45), 0);
-  assert.equal(flight.flightWeight(2.2), 1);
+  assert.equal(flight.flightWeight(2.2), 0, '太阳系段不再逐行星飞掠，镜头只做全景推拉');
   for (let L = 1.85; L < 2.5; L += 0.001) assert.ok(Math.abs(flight.flightWeight(L + 0.001) - flight.flightWeight(L)) < 0.04);
   // 远处的行星画小，到掠过点正好原大
   assert.equal(flight.approachScale('jupiter', flight.PASS_DISTANCE.jupiter), 1);
@@ -501,7 +497,7 @@ test('飞到这里：12 到 18 秒、缓加速缓减速、无跳变、到了不�
   let maxCurtain = 0;
   for (let i = 0; i < 60 * 6; i++) maxCurtain = Math.max(maxCurtain, dr.step(dt, { railHeld: false, reading: false, paused: false }).curtain);
   assert.ok(maxCurtain > 0.95, '减少动态没有淡到全黑再换位');
-  assert.ok(world.level > 2.5, `减少动态后没到目标：${world.level}`);
+  assert.ok(world.level >= 2.45, `减少动态后没到目标站：${world.level}`);
   assert.ok(RESUME_DELAY_SEC > 0);
 });
 

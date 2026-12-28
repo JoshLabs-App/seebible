@@ -9,7 +9,7 @@ import type { CosmicAnchorPin, CosmicUniverseSystem } from '../CosmicUniverseSys
 import { LOCAL_GROUP } from './DeepCosmosRenderer';
 import { EARTH_RADIUS, SOLAR_PLANET_LABELS, latLonToSphereVec3, smooth01 } from './cosmicShared';
 
-const MAX_LABELS = 8;
+const MAX_LABELS = 10; // 太阳系全景要同屏标太阳+八大行星
 
 interface Candidate extends CosmicAnchorPin {
   priority: number;

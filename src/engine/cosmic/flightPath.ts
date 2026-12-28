@@ -32,9 +32,13 @@ const smooth = (a: number, b: number, x: number) => {
   return t * t * (3 - 2 * t);
 };
 
-/** 飞行镜头占多少：0 = 原来的全景镜头，1 = 完全沿路径飞 */
-export function flightWeight(level: number): number {
-  return smooth(FLIGHT_START_LEVEL, 1.965, level) * (1 - smooth(2.383, FLIGHT_END_LEVEL, level));
+/**
+ * 飞行镜头占多少：0 = 全景推拉镜头。
+ * 2026-12-27 JOSHUA 定：不要逐颗行星近距离飞掠、运镜不要环绕摆动——太阳系段只做平稳拉远的全景，
+ * 看八大行星轨道整体运作；逐行星路径保留给「资料」选星体等旧入口的数据对齐，不再接管镜头。
+ */
+export function flightWeight(_level: number): number {
+  return 0;
 }
 
 /** 从多近的地方掠过（太阳系坐标的长度单位；木星半径 2.24、土星 1.89） */

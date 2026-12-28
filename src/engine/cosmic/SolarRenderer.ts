@@ -65,7 +65,8 @@ export const SOLAR_EARTH_ORBIT_R = 13.8;
 /**
  * 行星半径按真实比例（地球 = 0.2）：木星 11.2 倍、土星 9.45 倍、天王星 4.0 倍、海王星 3.9 倍、
  * 金星 0.95 倍、火星 0.53 倍、水星 0.38 倍（NASA 行星数据表）。
- * 太阳没有按比例（按比例是地球的 109 倍，画出来会把内行星轨道盖住），轨道间距也是压过的示意。
+ * 太阳没有按比例（按比例是地球的 109 倍，画出来会把内行星轨道盖住），轨道间距也是压过的示意（界面说明卡明示）。
+ * 公转速度按真实周期比（地球 0.068 为基准：水星 88 天 … 海王星 164.8 年），整体加速示意。
  */
 export const SOLAR_EARTH_RADIUS = 0.2;
 export const SOLAR_EARTH_PHASE = 0.42;
@@ -97,6 +98,8 @@ export class SolarRenderer {
   private earthHolder!: THREE.Group;
   private asteroidPoints!: THREE.Points<THREE.BufferGeometry, THREE.ShaderMaterial>;
   private glintPoints!: THREE.Points<THREE.BufferGeometry, THREE.ShaderMaterial>;
+  /** 日地连线（1 AU）：全景时把地球轨道与太阳的关系画出来 */
+  private auLine!: THREE.Line<THREE.BufferGeometry, THREE.LineBasicMaterial>;
   private selectedBodyId: string | null = null;
 
 
@@ -124,6 +127,12 @@ export class SolarRenderer {
     this.buildPlanets();
     this.buildAsteroidBelt();
     this.buildPlanetGlints();
+    const auGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
+    this.auLine = new THREE.Line(auGeo, new THREE.LineBasicMaterial({
+      color: this.palette.earthBlue, transparent: true, opacity: 0, depthWrite: false,
+    }));
+    this.auLine.frustumCulled = false;
+    this.group.add(this.auLine);
   }
 
   private detRand(seed: number): number {
@@ -341,8 +350,8 @@ export class SolarRenderer {
 
   private buildPlanets(): void {
     const specs: PlanetSpec[] = [
-      { id: 'mercury', orbitR: 6.4, radius: 0.077, speed: 0.24, phase: -0.48, axialTilt: 0.03, spinSpeed: 0.1 },
-      { id: 'venus', orbitR: 9.6, radius: 0.19, speed: 0.15, phase: -0.03, axialTilt: 0.05, spinSpeed: -0.06 },
+      { id: 'mercury', orbitR: 6.4, radius: 0.077, speed: 0.282, phase: -0.48, axialTilt: 0.03, spinSpeed: 0.1 },
+      { id: 'venus', orbitR: 9.6, radius: 0.19, speed: 0.110, phase: -0.03, axialTilt: 0.05, spinSpeed: -0.06 },
       {
         id: 'earth',
         orbitR: EARTH_ORBIT_R,
@@ -352,11 +361,11 @@ export class SolarRenderer {
         axialTilt: 0.409,
         spinSpeed: 0.32,
       },
-      { id: 'mars', orbitR: 18.0, radius: 0.106, speed: 0.095, phase: 0.77, axialTilt: 0.439, spinSpeed: 0.28 },
-      { id: 'jupiter', orbitR: 26.8, radius: 2.24, speed: 0.044, phase: 1.17, axialTilt: 0.054, spinSpeed: 0.52 },
-      { id: 'saturn', orbitR: 35.0, radius: 1.89, speed: 0.03, phase: 1.57, axialTilt: 0.466, spinSpeed: 0.46 },
-      { id: 'uranus', orbitR: 42.2, radius: 0.8, speed: 0.02, phase: 1.92, axialTilt: 1.38, spinSpeed: -0.34 },
-      { id: 'neptune', orbitR: 48.8, radius: 0.78, speed: 0.014, phase: 2.27, axialTilt: 0.494, spinSpeed: 0.36 },
+      { id: 'mars', orbitR: 18.0, radius: 0.106, speed: 0.0362, phase: 0.77, axialTilt: 0.439, spinSpeed: 0.28 },
+      { id: 'jupiter', orbitR: 26.8, radius: 2.24, speed: 0.00574, phase: 1.17, axialTilt: 0.054, spinSpeed: 0.52 },
+      { id: 'saturn', orbitR: 35.0, radius: 1.89, speed: 0.00231, phase: 1.57, axialTilt: 0.466, spinSpeed: 0.46 },
+      { id: 'uranus', orbitR: 42.2, radius: 0.8, speed: 0.00081, phase: 1.92, axialTilt: 1.38, spinSpeed: -0.34 },
+      { id: 'neptune', orbitR: 48.8, radius: 0.78, speed: 0.000413, phase: 2.27, axialTilt: 0.494, spinSpeed: 0.36 },
     ];
 
     for (const spec of specs) {
@@ -640,7 +649,7 @@ export class SolarRenderer {
       } else {
         p.orbitLine.material.color.copy(isEarth ? this.palette.earthBlue : this.palette.orbitLine);
         // 轨道线细而克制：地球的略亮一点，其余很淡
-        const baseOrbitAlpha = (isEarth ? 0.42 : 0.2) * orbitLineAlpha;
+        const baseOrbitAlpha = (isEarth ? 0.9 : 0.48) * orbitLineAlpha;
         p.orbitLine.material.opacity = isEarth
           ? Math.max(baseOrbitAlpha * clampedOpacity, 0.82 * earthOrbitBoost)
           : baseOrbitAlpha * clampedOpacity;
@@ -671,6 +680,10 @@ export class SolarRenderer {
     this.planets.forEach((p, i) => gp.setXYZ(i, p.holder.position.x, p.holder.position.y, p.holder.position.z));
     gp.needsUpdate = true;
     this.glintPoints.material.uniforms.uOpacity.value = clampedOpacity;
+    const auPos = this.auLine.geometry.getAttribute('position') as THREE.BufferAttribute;
+    auPos.setXYZ(1, this.earthHolder.position.x, this.earthHolder.position.y, this.earthHolder.position.z);
+    auPos.needsUpdate = true;
+    this.auLine.material.opacity = 0.55 * clampedOpacity * orbitLineAlpha;
     this.asteroidPoints.material.uniforms.uOpacity.value = clampedOpacity;
   }
 

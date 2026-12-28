@@ -19,7 +19,7 @@ import { JOURNEY_STRINGS } from '../../data/cosmicJourney/strings';
 import { layoutVerse } from '../../data/cosmicJourney/verseLayout';
 import { JOURNEY_VERSES } from '../../data/cosmicJourney/verses';
 import { appLocale, pickLocaleText } from '../../i18n';
-import { cosmicDetailsOpen, cosmicLabelFloorY, disarmJourney, isJourneyArmed, journeyFlyRequest, journeyRailHeld, journeyStartRequest, journeyStatus, setFlyLayerLive, takeJourneyFly, takeJourneyRequest, type JourneyFlyOptions } from '../../state/cosmicJourney';
+import { cosmicDetailsOpen, cosmicLabelFloorY, disarmJourney, isJourneyArmed, journeyFlyRequest, journeyRailHeld, journeyStartRequest, journeyStatus, requestJourneyReturnToScene, setFlyLayerLive, takeJourneyFly, takeJourneyRequest, type JourneyFlyOptions } from '../../state/cosmicJourney';
 import { RAIL_FLY_FROM_START, takeRailSpaceFly } from '../../state/scaleRailHandoff';
 import { triggerHaptic } from '../../utils/nativeBridge';
 import { JourneyDirector, type JourneyWorld } from './journeyDirector';
@@ -101,6 +101,18 @@ declare global {
     /** 配乐数值检查：离线渲染整段，只回数字，不保存音频 */
     __cosmicScoreCheck?: () => Promise<ScoreCheckResult>;
   }
+}
+
+/** 尺度说明卡：太阳系/银河系全景时讲清运作关系与比例标注（距离压缩、加速示意都明示） */
+function ScaleGuide({ level }: { level: number }) {
+  const kind = level >= 1.78 && level <= 2.05 ? 'earthMoon' : level >= 2.38 && level <= 2.58 ? 'solar' : level >= 3.28 && level <= 3.68 ? 'galaxy' : null;
+  if (!kind) return null;
+  return (
+    <aside className="cosmic-scale-guide" aria-label={tx(kind === 'earthMoon' ? 'earthMoonGuideTitle' : kind === 'solar' ? 'solarGuideTitle' : 'galaxyGuideTitle')}>
+      <strong>{tx(kind === 'earthMoon' ? 'earthMoonGuideTitle' : kind === 'solar' ? 'solarGuideTitle' : 'galaxyGuideTitle')}</strong>
+      <p>{tx(kind === 'earthMoon' ? 'earthMoonGuideBody' : kind === 'solar' ? 'solarGuideBody' : 'galaxyGuideBody')}</p>
+    </aside>
+  );
 }
 
 /** 一节经文加一行小字：自动飞行与手动模式共用这一个 */
@@ -218,6 +230,8 @@ export function CosmicJourneyLayer({ getWorld, cosmicLevel }: CosmicJourneyLayer
   const [Warp, setWarp] = useState<ComponentType<{ getAmount: () => number }> | null>(null);
   const [warpOn, setWarpOn] = useState(false);
   const flyJob = useRef<FlyJob | null>(null);
+  /** 正在慢速返回：'earth' 停在地球，'scene' 继续交回圣地现场 */
+  const returnMode = useRef<'earth' | 'scene' | null>(null);
   const [controlsAwake, setControlsAwake] = useState(true);
   const wakeTimer = useRef<number>(0);
   const fadeJob = useRef<number>(0);
@@ -378,6 +392,17 @@ export function CosmicJourneyLayer({ getWorld, cosmicLevel }: CosmicJourneyLayer
         const r = director.step(dt, { railHeld: journeyRailHeld.value, reading: cosmicDetailsOpen.value || journeyPhotoOpen.value, paused: st === 'paused' || document.hidden });
         if (reduced) setCurtain(r.curtain);
         done = st === 'playing' && r.done;
+        // 慢速返回到站：停在地球，或交回圣地现场（地图原状态）
+        if (returnMode.current && !director.warping && director.timeSec <= 0.5) {
+          const mode = returnMode.current;
+          returnMode.current = null;
+          if (mode === 'scene') {
+            journeyStatus.value = 'idle';
+            requestJourneyReturnToScene();
+          } else {
+            journeyStatus.value = 'paused';
+          }
+        }
       }
       const pose = world.getJourneyPose();
       // 飞行镜头要知道脚本此刻的方位（太阳系里的飞行一直到「无限」，即 1.85 以后），才能算出人转头看了多少
@@ -418,7 +443,7 @@ export function CosmicJourneyLayer({ getWorld, cosmicLevel }: CosmicJourneyLayer
         // 仪表：速度 = 距离读数每秒涨多少（对数域里稍作平滑，数字不闪）
         const km = distanceKmAt(pose.level);
         const moving = st === 'playing' && director.speedFactor > 0.02;
-        const raw = teleAt > 0 && moving ? Math.max(0, (km - teleKm) / uiDt) : 0;
+        const raw = teleAt > 0 && moving ? Math.abs(km - teleKm) / uiDt : 0;
         teleKm = km;
         teleAt = now;
         const target = moving ? Math.max(LAUNCH_SPEED_KM_S, raw) : 0;
@@ -567,18 +592,27 @@ export function CosmicJourneyLayer({ getWorld, cosmicLevel }: CosmicJourneyLayer
     triggerHaptic('selection');
     cosmicDetailsOpen.value = true;
   };
-  const backToEarth = () => {
+  /** 慢速演示回来：沿尺度层级反向平稳缩放（银河、太阳系、地月、地球），不跳切、不晃 */
+  const slowReturn = (mode: 'earth' | 'scene') => {
     triggerHaptic('light');
-    throughCurtain(() => {
-      const s = sampleJourney(0);
-      getWorld()?.resetJourneyStage();
-      getWorld()?.setJourneyPose(s.level, s.phi, s.az);
-      director.seek(0);
-      setTimeSec(0);
-      // 回到地球后停在这里，按「继续」再出发
-      journeyStatus.value = 'paused';
-    });
+    wakeControls();
+    const pose = getWorld()?.getJourneyPose();
+    if (!pose || pose.level <= 1.75) {
+      if (mode === 'scene') {
+        journeyStatus.value = 'idle';
+        requestJourneyReturnToScene();
+      } else {
+        journeyStatus.value = 'paused';
+      }
+      return;
+    }
+    returnMode.current = mode;
+    journeyStatus.value = 'playing';
+    director.flyTo(1.7, { minSec: 14, maxSec: 26 });
+    setTimeSec(director.timeSec);
   };
+  const backToEarth = () => slowReturn('earth');
+  const returnToScene = () => slowReturn('scene');
 
   void appLocale.value;
   const zh = appLocale.value === 'zh-CN';
@@ -591,6 +625,13 @@ export function CosmicJourneyLayer({ getWorld, cosmicLevel }: CosmicJourneyLayer
         {Warp && <Warp getAmount={() => director.warpAmount} />}
         <div className="cosmic-journey-curtain" style={{ opacity: curtain }} aria-hidden="true" />
         {still && <div className="cosmic-journey-shade" aria-hidden="true" />}
+        {still && <ScaleGuide level={cosmicLevel} />}
+        {still && (
+          <button type="button" className="cosmic-journey-return" onClick={returnToScene}>
+            <SfIcon name="globe" size={18} />
+            <span>{tx('returnToScene')}</span>
+          </button>
+        )}
         {still && (
           <div className="cosmic-journey-verse-wrap" aria-live="polite" aria-atomic="true" ref={wrapRef}>
             <JourneyVerse key={JOURNEY_SHOTS[stillIndex].id} shot={JOURNEY_SHOTS[stillIndex]} zh={zh} leaving={false} withCaption kind={cosmosKindAtLevel(cosmicLevel)} />
@@ -625,6 +666,11 @@ export function CosmicJourneyLayer({ getWorld, cosmicLevel }: CosmicJourneyLayer
       {Warp && <Warp getAmount={() => director.warpAmount} />}
       <div className="cosmic-journey-curtain" style={{ opacity: curtain }} aria-hidden="true" />
       <div className="cosmic-journey-shade" aria-hidden="true" />
+      <ScaleGuide level={cosmicLevel} />
+      <button type="button" className="cosmic-journey-return" onClick={returnToScene}>
+        <SfIcon name="globe" size={18} />
+        <span>{tx('returnToScene')}</span>
+      </button>
 
       <div className="cosmic-journey-verse-wrap" ref={wrapRef}>
         <div aria-live="polite" aria-atomic="true">
@@ -637,31 +683,23 @@ export function CosmicJourneyLayer({ getWorld, cosmicLevel }: CosmicJourneyLayer
       {status === 'ended' ? (
         <div className="cosmic-journey-end" role="group" aria-label={tx('controls')}>
           <button type="button" className="cosmic-journey-pill" onClick={replay}>
-            <SfIcon name="refresh" size={13} />
+            <SfIcon name="refresh" size={18} />
             <span>{tx('replayAgain')}</span>
           </button>
           <button type="button" className="cosmic-journey-pill" onClick={backToEarth}>
-            <SfIcon name="globe" size={13} />
+            <SfIcon name="globe" size={18} />
             <span>{tx('backToEarth')}</span>
+          </button>
+          <button type="button" className="cosmic-journey-pill" onClick={returnToScene}>
+            <SfIcon name="globe" size={18} />
+            <span>{tx('returnToScene')}</span>
           </button>
         </div>
       ) : (
         <div className="cosmic-journey-controls" role="group" aria-label={tx('controls')} onFocusCapture={wakeControls}>
           <div className="cosmic-journey-buttons">
             <button type="button" className="cosmic-journey-btn" aria-label={tx('replay')} title={tx('replay')} onClick={replay}>
-              <SfIcon name="refresh" size={14} />
-            </button>
-            {status === 'playing' ? (
-              <button type="button" className="cosmic-journey-btn is-main" aria-label={tx('pause')} title={tx('pause')} onClick={pause}>
-                <SfIcon name="pause" size={16} />
-              </button>
-            ) : (
-              <button type="button" className="cosmic-journey-btn is-main" aria-label={tx('resume')} title={tx('resume')} onClick={resume}>
-                <SfIcon name="play" size={16} />
-              </button>
-            )}
-            <button type="button" className="cosmic-journey-btn" aria-label={tx('skip')} title={tx('skip')} onClick={skip}>
-              <SfIcon name="forward-end" size={14} />
+              <SfIcon name="refresh" size={22} />
             </button>
             <button
               type="button"
@@ -672,10 +710,22 @@ export function CosmicJourneyLayer({ getWorld, cosmicLevel }: CosmicJourneyLayer
               title={soundOn ? tx('soundOff') : tx('soundOn')}
               onClick={toggleSound}
             >
-              <SfIcon name={soundOn ? 'volume' : 'volume-off'} size={14} />
+              <SfIcon name={soundOn ? 'volume' : 'volume-off'} size={22} />
+            </button>
+            {status === 'playing' ? (
+              <button type="button" className="cosmic-journey-btn is-main" aria-label={tx('pause')} title={tx('pause')} onClick={pause}>
+                <SfIcon name="pause" size={28} />
+              </button>
+            ) : (
+              <button type="button" className="cosmic-journey-btn is-main" aria-label={tx('resume')} title={tx('resume')} onClick={resume}>
+                <SfIcon name="play" size={28} />
+              </button>
+            )}
+            <button type="button" className="cosmic-journey-btn" aria-label={tx('skip')} title={tx('skip')} onClick={skip}>
+              <SfIcon name="forward-end" size={22} />
             </button>
             <button type="button" className="cosmic-journey-btn" data-testid="journey-details" aria-label={tx('details')} title={tx('details')} onClick={openDetails}>
-              <SfIcon name="text-lines" size={13} />
+              <SfIcon name="text-lines" size={20} />
             </button>
           </div>
           <div className="cosmic-journey-progress" aria-hidden="true">

@@ -80,6 +80,9 @@ export class MilkyWayRenderer {
   private readonly nebulaMesh: THREE.Mesh<THREE.InstancedBufferGeometry, THREE.ShaderMaterial>;
 
   private readonly sameStyleTwinMesh: THREE.Mesh<THREE.PlaneGeometry, THREE.ShaderMaterial>;
+  private spinAngle = 0;
+  private lastSpinElapsed = 0;
+  private sunMarker!: THREE.LineLoop<THREE.BufferGeometry, THREE.LineBasicMaterial>;
   private readonly tmpLocalCam = new THREE.Vector3();
   private readonly tmpWorldCam = new THREE.Vector3();
   private disposed = false;
@@ -176,6 +179,20 @@ export class MilkyWayRenderer {
     this.sameStyleTwinMesh = new THREE.Mesh(twinGeo, twinMat);
     this.sameStyleTwinMesh.renderOrder = 32;
     this.group.add(this.sameStyleTwinMesh);
+
+    // 太阳系位置标记圈（猎户臂）：银河全景时一眼找到我们在哪
+    const ringPts: THREE.Vector3[] = [];
+    for (let i = 0; i < 64; i++) {
+      const a = (i / 64) * Math.PI * 2;
+      ringPts.push(new THREE.Vector3(Math.cos(a) * 1.7, 0, Math.sin(a) * 1.7));
+    }
+    this.sunMarker = new THREE.LineLoop(
+      new THREE.BufferGeometry().setFromPoints(ringPts),
+      new THREE.LineBasicMaterial({ color: 0xffd98a, transparent: true, opacity: 0, depthWrite: false }),
+    );
+    this.sunMarker.position.copy(this.solarAnchorLocal);
+    this.sunMarker.renderOrder = 34;
+    this.group.add(this.sunMarker);
   }
 
   private buildVolumetricDiskSlices(): void {
@@ -538,9 +555,15 @@ export class MilkyWayRenderer {
     return { geometry, material };
   }
 
-  public update(elapsedSec: number, opacity: number, deepFadeFactor: number, camera: THREE.Camera): void {
+  public update(elapsedSec: number, opacity: number, deepFadeFactor: number, camera: THREE.Camera, spinRate = 0): void {
     const safeOpacity = clamp01(opacity);
     const safeDeep = clamp01(deepFadeFactor);
+    // 星盘缓慢旋转（调用方只在银河全景附近给转速）；太阳标记随盘一起走，关系不变
+    const spinDt = Math.max(0, Math.min(0.1, elapsedSec - this.lastSpinElapsed));
+    this.lastSpinElapsed = elapsedSec;
+    this.spinAngle += spinDt * spinRate;
+    this.group.rotation.y = this.spinAngle;
+    this.sunMarker.material.opacity = 0.85 * safeOpacity * clamp01(spinRate / 0.011);
 
     this.group.visible = safeOpacity > 0.003;
     if (!this.group.visible) return;

@@ -113,3 +113,16 @@ export function flyCosmicTo(world: { setCosmicLevel: (level: number, instant?: b
   if (flyLayerLive && level >= 1.69 && !urlFlag('embed', '1')) requestJourneyFlyTo(level);
   else world?.setCosmicLevel(level, false);
 }
+
+/** 返回现场请求：宇宙之旅慢速倒放回地球后，由遥测层交回无缝地图（圣地现场） */
+export const journeyReturnRequest = signal<number>(0);
+let pendingReturn = false;
+export function requestJourneyReturnToScene(): void {
+  pendingReturn = true;
+  journeyReturnRequest.value += 1;
+}
+export function takeJourneyReturnToScene(): boolean {
+  const p = pendingReturn;
+  pendingReturn = false;
+  return p;
+}

@@ -326,14 +326,14 @@ export function buildEarthAndMoonShell(this: CosmicUniverseSystem): void {
   const mOrbitPts: THREE.Vector3[] = [];
   for (let i = 0; i < 96; i++) {
     const a = (i / 96) * Math.PI * 2;
-    mOrbitPts.push(new THREE.Vector3(Math.cos(a) * 14.2, Math.sin(a) * 1.1, Math.sin(a) * 14.2));
+    mOrbitPts.push(new THREE.Vector3(Math.sin(a) * 20, 1.6, Math.cos(a) * 20));
   }
   this.moonOrbitLine = new THREE.LineLoop(
     new THREE.BufferGeometry().setFromPoints(mOrbitPts),
     new THREE.LineBasicMaterial({
       color: this.palette.orbitLine,
       transparent: true,
-      opacity: 0.35,
+      opacity: 0.55,
     }),
   );
   this.earthSystemGroup.add(this.moonOrbitLine);

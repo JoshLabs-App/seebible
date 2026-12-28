@@ -49,17 +49,17 @@ export const JOURNEY_END_LEVEL = 7.2;
  * 镜头一直朝前飞，这几站的方位只决定人拖画面转头时从哪里算起）。其余各站的方位只是让曲线平滑过渡，单测核对与路径一致。
  */
 export const JOURNEY_SHOTS: readonly JourneyShot[] = [
+  // 叙事按尺度层级走（2026-12-27 JOSHUA 定）：地月系统 → 太阳系全景 → 银河系全景 → 星系群 → 无限，
+  // 不再逐颗行星近距离飞掠；镜头方位全程缓慢漂移（推拉缩放为主，主体居中），不环绕摆动。
   { id: 'earth', level: 1.7, atSec: 0, az: 0.6, phi: 1.01, verseId: 'ps24_1', captionZh: '地球 · 直径 12,742 公里', captionEn: 'Earth · 12,742 km across' },
-  { id: 'moon', level: 1.8, atSec: 11, az: 1.62, phi: 1.16, verseId: 'ps8_3', captionZh: '月球 · 约 38 万公里 · 光行 1.3 秒', captionEn: 'The Moon · 384,400 km · 1.3 light-seconds' },
-  { id: 'sun', level: 1.88, atSec: 22, az: 3.15, phi: 1.535, verseId: 'gen1_16', captionZh: '太阳 · 约 1.5 亿公里 · 光行 8 分 20 秒', captionEn: 'The Sun · 150 million km · 8.3 light-minutes' },
-  { id: 'solar', level: 2.45, atSec: 92, az: 3.7, azPortrait: 4.75, phi: 0.98, verseId: 'ps19_1', captionZh: '八大行星 · 海王星约 45 亿公里 · 光行 4 小时', captionEn: 'Eight planets · Neptune 4.5 billion km · 4 light-hours' },
-  { id: 'stars', level: 2.86, atSec: 116, az: 3.65, phi: 1.02, verseId: 'ps147_4', captionZh: '最近的恒星 · 约 4.2 光年', captionEn: 'The nearest star · 4.2 light-years' },
-  { id: 'milkyway', level: 3.45, atSec: 157, az: 3.604, phi: 0.9, verseId: 'isa40_26', captionZh: '银河系 · 直径约 10 万光年', captionEn: 'The Milky Way · 100,000 light-years across' },
-  { id: 'localgroup', level: 4.25, atSec: 186, az: 4.6, phi: 0.98, verseId: 'neh9_6', captionZh: '仙女座星系 · 约 250 万光年', captionEn: 'Andromeda · 2.5 million light-years' },
-  { id: 'galaxies', level: 5.0, atSec: 204, az: 5.7, phi: 1.04, verseId: 'ps33_6', captionZh: '拉尼亚凯亚超星系团 · 约 5 亿光年', captionEn: 'Laniakea Supercluster · 500 million light-years' },
-  { id: 'web', level: 5.7, atSec: 222, az: 6.744, phi: 1.092, verseId: 'ps145_3', captionZh: '可观测宇宙 · 直径约 930 亿光年', captionEn: 'The observable universe · 93 billion light-years' },
-  { id: 'beyond', level: 6.4, atSec: 240, az: 6.744, phi: 1.092, verseId: 'col1_17', captionZh: '', captionEn: '' },
-  { id: 'infinity', level: 7.2, atSec: 256, az: 6.744, phi: 1.092, verseId: 'ps90_2', captionZh: '', captionEn: '' },
+  { id: 'moon', level: 1.86, atSec: 18, az: 0.8, phi: 1.0, verseId: 'ps8_3', captionZh: '地月系统 · 月球距地 38.4 万公里 · 光行 1.3 秒 · 公转 27.3 天', captionEn: 'Earth and Moon · 384,400 km apart · 1.3 light-seconds · 27.3-day orbit' },
+  { id: 'solar', level: 2.45, atSec: 78, az: 1.05, azPortrait: 4.75, phi: 0.98, verseId: 'ps19_1', captionZh: '太阳系全景 · 八大行星轨道 · 地球距太阳 1 AU · 光行 8 分 20 秒', captionEn: 'The solar system · eight orbits · Earth 1 AU from the Sun · 8 min 20 s of light' },
+  { id: 'milkyway', level: 3.45, atSec: 138, az: 3.604, phi: 0.9, verseId: 'isa40_26', captionZh: '银河系 · 直径约 10 万光年', captionEn: 'The Milky Way · 100,000 light-years across' },
+  { id: 'localgroup', level: 4.25, atSec: 172, az: 4.6, phi: 0.98, verseId: 'neh9_6', captionZh: '本星系群 · 仙女座约 250 万光年', captionEn: 'The Local Group · Andromeda 2.5 million light-years' },
+  { id: 'galaxies', level: 5.0, atSec: 194, az: 5.7, phi: 1.04, verseId: 'ps33_6', captionZh: '拉尼亚凯亚超星系团 · 约 5 亿光年', captionEn: 'Laniakea Supercluster · 500 million light-years' },
+  { id: 'web', level: 5.7, atSec: 212, az: 6.744, phi: 1.092, verseId: 'ps145_3', captionZh: '可观测宇宙 · 直径约 930 亿光年', captionEn: 'The observable universe · 93 billion light-years' },
+  { id: 'beyond', level: 6.4, atSec: 230, az: 6.744, phi: 1.092, verseId: 'col1_17', captionZh: '', captionEn: '' },
+  { id: 'infinity', level: 7.2, atSec: 246, az: 6.744, phi: 1.092, verseId: 'ps90_2', captionZh: '', captionEn: '' },
 ] as const;
 
 /**
@@ -67,13 +67,13 @@ export const JOURNEY_SHOTS: readonly JourneyShot[] = [
  * sunrise：太阳从地球边缘出来的那一下（镜头往回挪一点）。
  */
 export const JOURNEY_PASSES: readonly JourneyPass[] = [
-  { id: 'sunrise', level: 1.905, atSec: 26.5, az: 3.02, phi: 1.5 },
-  { id: 'mars', level: 1.98, atSec: 33, stop: true },
-  { id: 'belt', level: 2.04, atSec: 40 },
-  { id: 'jupiter', level: 2.12, atSec: 53, stop: true },
-  { id: 'saturn', level: 2.22, atSec: 64, stop: true },
-  { id: 'uranus', level: 2.31, atSec: 73, stop: true },
-  { id: 'neptune', level: 2.38, atSec: 81, stop: true },
+  // 只管拉远节奏的层级路标：不再逐颗行星停靠/飞掠，「跳到下一站」只跳尺度层级（JOURNEY_SHOTS）
+  { id: 'mars', level: 1.98, atSec: 30 },
+  { id: 'belt', level: 2.04, atSec: 38 },
+  { id: 'jupiter', level: 2.12, atSec: 48 },
+  { id: 'saturn', level: 2.22, atSec: 56 },
+  { id: 'uranus', level: 2.31, atSec: 63 },
+  { id: 'neptune', level: 2.38, atSec: 70 },
 ] as const;
 
 /**
@@ -81,10 +81,10 @@ export const JOURNEY_PASSES: readonly JourneyPass[] = [
  * 层级由深空路径预先算好（pathDistanceTable.ts），不能「跳到下一站」停在这里。
  */
 export const JOURNEY_DEEP_KEYS: readonly JourneyPass[] = [
-  { id: 'antares', level: PATH_ANTARES_LEVEL, atSec: 130 },
-  { id: 'm7', level: PATH_M7_LEVEL, atSec: 135.5 },
-  { id: 'nebulae', level: PATH_NEBULAE_LEVEL, atSec: 143 },
-  { id: 'arm', level: PATH_ARM_LEVEL, atSec: 149.5 },
+  { id: 'antares', level: PATH_ANTARES_LEVEL, atSec: 108 },
+  { id: 'm7', level: PATH_M7_LEVEL, atSec: 114 },
+  { id: 'nebulae', level: PATH_NEBULAE_LEVEL, atSec: 122 },
+  { id: 'arm', level: PATH_ARM_LEVEL, atSec: 130 },
 ] as const;
 
 /** 经文比「到站」提前多少秒开始淡入；淡出用多少秒；每行之间错开多少秒（逐行淡显） */

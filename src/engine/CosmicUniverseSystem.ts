@@ -117,10 +117,11 @@ export class CosmicUniverseSystem {
   /** @internal */ tmpCamNorm = new THREE.Vector3();
   /** @internal */ readonly defaultSunDir = new THREE.Vector3(0.75, 0.32, 0.58).normalize();
   /** @internal */ extraOrbitPhase = 0;
-  /** 公转、月球用的慢时钟起点；宇宙之旅开始或重看时归零，行星排布每次都一样 */
-  private orbitEpochSec = 0;
+  /** 公转时钟累积值：全景附近加速，让行星运作看得见（见 updateAndRender） */
+  private orbitClockSec = 0;
   private lastElapsedSec = 0;
   private earthSpinAngle = 0;
+  private moonOrbitAngle = 4.02;
   /** 宇宙之旅画面开着时为 true：镜头极角不再被「太阳系必须斜着看」的规则改写 */
   public exactPhi = false;
   private exactPhiWeight = 0;
@@ -336,7 +337,8 @@ export class CosmicUniverseSystem {
 
   /** 宇宙之旅开始或重看：公转时钟归零、地球转回迦南朝前，行星排布和开场画面每次都一样 */
   public resetStageClock(elapsedSec: number): void {
-    this.orbitEpochSec = elapsedSec;
+    void elapsedSec;
+    this.orbitClockSec = 0;
     this.earthSpinAngle = 0;
     this.extraOrbitPhase = 0;
   }
@@ -449,7 +451,11 @@ export class CosmicUniverseSystem {
     // 离开太阳系：整个太阳系缩成身后的一个点（之后由近邻恒星里的那颗「太阳」接着画）
     const solarScale = Math.pow(0.02, smooth01(2.46, 2.62, cosmicLevel));
     const zoomZ = this.solarZoom(cosmicLevel, camRadius);
-    const orbitSec = (elapsedSec - this.orbitEpochSec) * ORBIT_CALM;
+    // 公转时钟：平时极慢（构图稳定），到太阳系全景附近加速到看得见行星绕太阳走
+    // （地球约 92 秒一圈、水星约 22 秒；周期比真实，整体加速，界面说明卡明示）
+    const orbitRate = THREE.MathUtils.lerp(ORBIT_CALM, 1, smooth01(2.28, 2.45, cosmicLevel) * (1 - smooth01(2.52, 2.66, cosmicLevel)));
+    this.orbitClockSec += dtSec * orbitRate;
+    const orbitSec = this.orbitClockSec;
     this.solarRenderer.getEarthLocalPosition(orbitSec, this.extraOrbitPhase, this.tmpEarthLocal);
     // 太阳系整组绕竖轴转一个角，使「地球指向太阳」的方向在世界里固定为 SUN_DIR：光线方向全程不变
     const rho = Math.atan2(this.tmpEarthLocal.z, this.tmpEarthLocal.x) - Math.atan2(-SUN_DIR.z, -SUN_DIR.x);
@@ -536,9 +542,14 @@ export class CosmicUniverseSystem {
     // 自转改成累加角：原来是「时间 × 权重」，拖动层级时权重一变地球会猛转
     this.earthSpinAngle += dtSec * 0.012 * smooth01(1.6, 1.9, cosmicLevel);
     this.earthMesh.rotation.y = this.earthSpinAngle;
+    // 地轴倾角示意（23.4°）：地月系统层最明显，拉远到太阳系全景后收回
+    this.earthMesh.rotation.z = 0.408 * smooth01(1.55, 1.85, cosmicLevel) * (1 - smooth01(2.1, 2.45, cosmicLevel));
 
-    // 月球按真实大小比例（地球的 0.27 倍），距离压近到能和地球同框；位置几乎不动（真实的月球 27 天才绕一圈）
-    const moonTheta = SUN_THETA + 4.02 + orbitSec * 0.5;
+    // 月球按真实大小比例（地球的 0.27 倍），距离压近到能和地球同框；地月系统层把公转加速到看得见运作
+    // （约 25 秒一圈，真实 27.3 天，说明卡明示加速示意），累加角避免拖层级时跳位
+    const moonRate = 0.25 * smooth01(1.5, 1.8, cosmicLevel) * (1 - smooth01(2.05, 2.35, cosmicLevel)) + 0.015;
+    this.moonOrbitAngle += dtSec * moonRate;
+    const moonTheta = SUN_THETA + this.moonOrbitAngle;
     this.moonMesh.position.set(Math.sin(moonTheta) * 20, 1.6, Math.cos(moonTheta) * 20);
 
     this.earthSystemGroup.visible = earthOpacity > 0.004;
@@ -577,13 +588,15 @@ export class CosmicUniverseSystem {
       );
       this.imperialOverlay.update(elapsedSec, atlasRouteVis);
       this.thematicOverlay.update(elapsedSec, atlasRouteVis);
-      this.moonOrbitLine.visible = false;
+      this.moonOrbitLine.visible = cosmicLevel >= 1.45 && cosmicLevel <= 2.15;
     }
 
     // 3.3 银河：固定在银河坐标的原点，不缩放；离得很远时换成和别的星系一样的画法
     this.milkyWayRenderer.group.visible = mwOpacity > 0.004;
     if (this.milkyWayRenderer.group.visible) {
-      this.milkyWayRenderer.update(elapsedSec, mwOpacity, smooth01(4.5, 7.3, Math.log(Math.max(1, deepDist))), this.camera);
+      // 银河全景附近让星盘缓慢转起来（太阳一圈约 2.3 亿年，动画加速示意，说明卡明示）
+      const galaxySpin = 0.011 * smooth01(2.95, 3.3, cosmicLevel) * (1 - smooth01(3.85, 4.25, cosmicLevel));
+      this.milkyWayRenderer.update(elapsedSec, mwOpacity, smooth01(4.5, 7.3, Math.log(Math.max(1, deepDist))), this.camera, galaxySpin);
     }
 
     // 3.4 银河系之外：本星系群 → 宇宙网 → 终点一点微光

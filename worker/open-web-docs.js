@@ -277,7 +277,7 @@ function clampDim(raw, fallback, min, max) {
 
 const NON_EMBEDDABLE_PREFIXES = ['/admin', '/api'];
 const OEMBED_PASSTHROUGH_PARAMS = [
-  'book', 'b', 'ch', 'chapter', 'verse', 'scene', 'era', 'route', 'landmark',
+  'book', 'b', 'ch', 'chapter', 'verse', 'scene', 'era', 'route', 'landmark', 'markers', 'selected',
   'tab', 'lang', 'theme', 'hud', 'bottomOffset', 'topOffset', 'audio', 'v', 'view',
 ];
 

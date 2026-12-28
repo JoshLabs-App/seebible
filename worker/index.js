@@ -364,7 +364,7 @@ export default {
           '/data/persons/persons-index.json',
           '/assetlib/catalog-index.json',
         ],
-        embedParams: '?embed=1&hud=0&book=gen&ch=33&tab=museum&theme=light|dark&lang=zh-CN|zh-TW|en&bottomOffset=0',
+        embedParams: '?embed=1&hud=0&book=gen&ch=33&tab=museum&theme=light|dark&lang=zh-CN|zh-TW|en&bottomOffset=0&markers=<url-encoded JSON [{id,lat,lng,title,level?,kind?}]>&selected=<marker id>',
       };
       return new Response(request.method === 'HEAD' ? null : JSON.stringify(payload, null, 2), {
         status: 200,
@@ -458,6 +458,7 @@ export default {
       'verse',
       'place',
       'journey',
+      'markers',
     ].some((k) => url.searchParams.has(k));
 
     if (isReadMethod && pathname === '/' && !wantsMarkdown && !hasMapOrEmbedParam && !isNativePack) {

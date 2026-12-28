@@ -23,7 +23,7 @@ import {
 } from '../../engine/seamless/thematicOverlayTypes';
 
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { useMuseumLandings } from './useSiteDeepLink'; import { useEmbedLandmarkPeek } from './useEmbedLandmarkPeek';
+import { useMuseumLandings } from './useSiteDeepLink'; import { useEmbedLandmarkPeek } from './useEmbedLandmarkPeek'; import { hasEmbedMarkersParam, useEmbedMarkers } from './useEmbedMarkers';
 import type { Museum3DFocusRequest } from '../../data/archaeology/museumSiteCameras';
 import type { MuseumMapPick } from '../../data/archaeology/museumMapPick';
 import type { ChapterCartridge } from '../../cartridges/types';
@@ -169,7 +169,7 @@ export function SeamlessAtlasView({
     () => resolveInitialSeamlessState(savedView, queryParams),
     [savedView, queryParams],
   );
-  const { hasDeepLinkOverride } = initCfg; const embedLandmark = embedMode && Boolean(queryParams.landmarkId || queryParams.routeId); // 嵌入页按地点（D-542）或按路线（D-548）打开
+  const { hasDeepLinkOverride } = initCfg; const embedLandmark = embedMode && Boolean(queryParams.landmarkId || queryParams.routeId || hasEmbedMarkersParam()); // 嵌入页按地点（D-542）、按路线（D-548）或带宿主标点打开：都落在地图页
 
   const [exitingToSpace, setExitingToSpace] = useState(false);
   const [activeEra, setActiveEra] = useState<BibleEraId | 'all'>(() => initCfg.initialEra);
@@ -184,7 +184,7 @@ export function SeamlessAtlasView({
   const hasExplicitAtlasTarget = useMemo(() => {
     if (initialTargetId) return true;
     const s = typeof window !== 'undefined' ? window.location.search : '';
-    return /[?&](era|route|landmark|site)=/.test(s);
+    return /[?&](era|route|landmark|site|markers)=/.test(s);
   }, [initialTargetId]);
   const [journeyViewMode, setJourneyViewMode] = useState<'showcase' | 'atlas'>(() => (hasExplicitAtlasTarget || shortPathLanding ? 'atlas' : 'showcase'));
   const [showcaseIdx, setShowcaseIdx] = useState<number>(() => {
@@ -232,7 +232,7 @@ export function SeamlessAtlasView({
   ); /* 诗歌、书信这类不移动的章：镜头停在作者或收信人所在地，右边胶囊也写那里（分幕写的是写信的地方） */ const [shotStillPlace, setShotStillPlace] = useState<string | null>(null);
 
   const skipInitialJourneyFlyRef = useRef<boolean>(
-    Boolean(hasExplicitAtlasTarget && savedView?.camera && !initialTargetId && !hasDeepLinkOverride && !queryParams.tab),
+    Boolean(hasEmbedMarkersParam() || (hasExplicitAtlasTarget && savedView?.camera && !initialTargetId && !hasDeepLinkOverride && !queryParams.tab)), // 带宿主标点开图：本章路线稍后下载好也别把镜头从标点拉走
   );
   const isFirstBookChapterMountRef = useRef(true);
   const museumFocusActiveRef = useRef(false);
@@ -619,7 +619,7 @@ export function SeamlessAtlasView({
     onOpenMuseumCard: (cityId: string, cardId: string) => { setMuseumPick(null); museumFocusActiveRef.current = false; setMuseumFocus(null); setMuseumCityId(cityId); setMuseumCardId(cardId); actions.selectTab('museum'); },
   };
 
-  const peek = useEmbedLandmarkPeek(embedLandmark, activeTab === 'journey' && journeyViewMode === 'atlas' && !selectedLandmark && !museumPick && !activeStageCartridge, shortPathLanding, book.id, chapter); // 嵌入页按地点 / 路线打开：先只出底部小条（D-542、D-548）
+  const peek = useEmbedLandmarkPeek(embedLandmark, activeTab === 'journey' && journeyViewMode === 'atlas' && !selectedLandmark && !museumPick && !activeStageCartridge, shortPathLanding, book.id, chapter); useEmbedMarkers({ ready: mapFirstFrameReady, engineRef, onActivate: () => { skipInitialJourneyFlyRef.current = true; setTakenOver(true); setJourneyViewMode('atlas'); setActiveTab('journey'); } }); // 嵌入页按地点 / 路线小条（D-542、D-548）+ 宿主嵌入标点（网址 markers / kandao:set-markers，无标点不启动）
   return (
     <div
       className={`seamless-atlas-shell${exitingToSpace ? ' is-exiting-space' : ''}${embedMode ? ' is-embedded' : ''}${hideStageDock ? ' is-dock-hidden' : ''}${isEarlyGenesisStage ? ' has-site-note' : ''}${peek.on ? ' is-landmark-peek' : ''}`}

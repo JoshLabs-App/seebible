@@ -6,6 +6,7 @@ export const JOURNEY_STRINGS = {
   replay: { zh: '重看', en: 'Replay' },
   replayAgain: { zh: '再看一次', en: 'Watch again' },
   backToEarth: { zh: '回到地球', en: 'Back to Earth' },
+  returnToScene: { zh: '返回现场', en: 'Back to the scene' },
   soundOn: { zh: '打开声音', en: 'Turn sound on' },
   soundOff: { zh: '关闭声音', en: 'Turn sound off' },
   details: { zh: '展开资料与工具（飞行先停住）', en: 'Show details and tools (the flight holds)' },
@@ -19,4 +20,19 @@ export const JOURNEY_STRINGS = {
   skyNoteTail: { zh: '按星表实测位置与亮度绘制，不是照片', en: 'plotted from measured catalog positions and brightness, not a photograph' },
   region: { zh: '宇宙之旅', en: 'Cosmic journey' },
   controls: { zh: '旅程控制', en: 'Journey controls' },
+  earthMoonGuideTitle: { zh: '地月系统', en: 'Earth and Moon' },
+  earthMoonGuideBody: {
+    zh: '月球绕地球公转：距地约 38.4 万公里，光行 1.3 秒，公转一圈 27.3 天（动画加速示意，轨道距离压缩）。地球自转轴倾斜约 23.4°，四季由此而来。',
+    en: 'The Moon orbits Earth at about 384,400 km — 1.3 light-seconds — once every 27.3 days (sped up here; orbit distance compressed). Earth’s axis tilts about 23.4°, giving the seasons.',
+  },
+  solarGuideTitle: { zh: '太阳系运作全景', en: 'The solar system at work' },
+  solarGuideBody: {
+    zh: '八大行星绕太阳公转，内行星快、外行星慢（周期比为真实值，整体加速示意）。地球轨道已高亮：日地距离 1 AU = 1.496 亿公里，光行 8 分 20 秒。轨道距离压缩示意，数字为真实值；行星大小互为真实比例，太阳缩小示意。',
+    en: 'Eight planets orbit the Sun, inner ones faster (true period ratios, sped up). Earth’s orbit is highlighted: 1 AU = 149.6 million km, light takes 8 min 20 s. Orbit distances are compressed; the numbers are real. Planet sizes are to scale with each other; the Sun is shrunk.',
+  },
+  galaxyGuideTitle: { zh: '银河系运作与我们的位置', en: 'The Milky Way and where we are' },
+  galaxyGuideBody: {
+    zh: '棒旋星系：中央棒与旋臂缓慢旋转（太阳绕银心一圈约 2.3 亿年，动画加速示意）。圆圈标记是太阳系，位于猎户臂，距银心约 2.6 万光年；银河直径约 10 万光年，标记位置按此比例。',
+    en: 'A barred spiral: the central bar and arms turn slowly (the Sun takes about 230 million years per orbit; sped up here). The ring marks our solar system on the Orion Arm, about 26,000 light-years from the center of a galaxy some 100,000 light-years across.',
+  },
 } as const;

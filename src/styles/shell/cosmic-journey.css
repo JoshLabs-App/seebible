@@ -378,3 +378,146 @@ html[data-cosmic-journey='playing'] .scale-ruler[data-mode='cosmos']:not(.is-dra
   height: 100%;
   pointer-events: none;
 }
+
+/* —— 运作全景说明卡 + HIG 播放栏（2026-12-27）：半透明深色材质（门禁禁 backdrop-filter，用分层半透明+描边+投影模拟毛玻璃）、44pt 以上触控目标、主按钮突出 —— */
+.cosmic-scale-guide {
+  position: absolute;
+  left: max(16px, var(--safe-left, 0px));
+  top: calc(max(var(--safe-top, 0px), 0px) + 72px);
+  width: min(320px, calc(100% - 120px));
+  padding: 14px 16px;
+  border-radius: 20px;
+  border: 1px solid color-mix(in srgb, var(--cosmic-hud-text) 18%, transparent);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--cosmic-hud-text) 14%, transparent), color-mix(in srgb, var(--cosmic-abyss) 58%, transparent) 55%);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--cosmic-hud-text) 22%, transparent), 0 12px 40px color-mix(in srgb, var(--cosmic-abyss) 55%, transparent);
+  pointer-events: none;
+  animation: cosmic-journey-line-in 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+.cosmic-scale-guide strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--cosmic-hud-gold);
+  margin-bottom: 6px;
+}
+.cosmic-scale-guide p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: color-mix(in srgb, var(--cosmic-hud-text) 92%, transparent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 播放控制栏：iOS 毛玻璃胶囊，安全区内边距 */
+.cosmic-journey-controls {
+  bottom: calc(max(var(--safe-bottom), var(--cosmic-shell-lift)) + 18px);
+  gap: 12px;
+  opacity: 0.62;
+}
+.cosmic-journey-buttons {
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 36px;
+  border: 1px solid color-mix(in srgb, var(--cosmic-hud-text) 18%, transparent);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--cosmic-hud-text) 16%, transparent), color-mix(in srgb, var(--cosmic-abyss) 56%, transparent) 55%);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--cosmic-hud-text) 26%, transparent), 0 16px 48px color-mix(in srgb, var(--cosmic-abyss) 60%, transparent);
+}
+.cosmic-journey-btn {
+  width: 48px;
+  height: 48px;
+  min-width: 44px;
+  min-height: 44px;
+  border-color: transparent;
+  background: color-mix(in srgb, var(--cosmic-hud-text) 10%, transparent);
+  color: color-mix(in srgb, var(--cosmic-hud-text) 94%, transparent);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.cosmic-journey-btn.is-main {
+  width: 64px;
+  height: 64px;
+  border-color: transparent;
+  background: var(--cosmic-hud-gold);
+  color: var(--cosmic-abyss);
+  box-shadow: 0 8px 28px color-mix(in srgb, var(--cosmic-hud-gold) 45%, transparent);
+}
+.cosmic-journey-btn:hover { border-color: transparent; }
+.cosmic-journey-btn:focus-visible {
+  outline: 2px solid var(--cosmic-hud-gold);
+  outline-offset: 3px;
+}
+.cosmic-journey-btn:active {
+  transform: scale(0.92);
+  filter: brightness(1.18);
+}
+.cosmic-journey-progress {
+  width: min(240px, 56cqw);
+  height: 3px;
+  border-radius: 2px;
+}
+.cosmic-journey-progress span { border-radius: 2px; }
+.cosmic-journey-pill {
+  min-height: 48px;
+  padding: 0 22px;
+  font-size: 15px;
+  background: color-mix(in srgb, var(--cosmic-abyss) 46%, transparent);
+}
+.cosmic-journey-pill:active { transform: scale(0.96); }
+
+/* 遥测放大：不小于 12pt、对比达标 */
+.cosmic-journey-tele {
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: color-mix(in srgb, var(--cosmic-hud-text) 90%, transparent);
+}
+.cosmic-journey-tele-ahead { opacity: 1; }
+.cosmic-journey-verse-wrap {
+  bottom: calc(max(var(--safe-bottom), var(--cosmic-shell-lift)) + 158px);
+}
+.cosmic-journey-scale { font-size: 12px; }
+
+@container app (max-width: 520px) {
+  .cosmic-scale-guide {
+    left: 12px;
+    top: calc(max(var(--safe-top, 0px), 0px) + 64px);
+    width: min(252px, calc(100% - 108px));
+    padding: 10px 12px;
+    border-radius: 18px;
+  }
+  .cosmic-scale-guide p { font-size: 11px; line-height: 1.55; }
+  .cosmic-scale-guide strong { font-size: 12.5px; margin-bottom: 4px; }
+  .cosmic-journey-tele { font-size: 12.5px; }
+  .cosmic-journey-scale { font-size: 11.5px; }
+  .cosmic-journey-verse-wrap {
+    bottom: calc(max(var(--safe-bottom), var(--cosmic-shell-lift)) + 152px);
+  }
+  .cosmic-journey-btn { width: 48px; height: 48px; }
+  .cosmic-journey-btn.is-main { width: 60px; height: 60px; }
+}
+
+/* 返回现场：左上明确入口，HIG 尺寸毛玻璃胶囊，任意层级可见 */
+.cosmic-journey-return {
+  position: absolute;
+  top: calc(max(var(--safe-top, 0px), 12px) + 8px);
+  left: 14px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 24px;
+  border: 1px solid color-mix(in srgb, var(--cosmic-hud-text) 20%, transparent);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--cosmic-hud-text) 16%, transparent), color-mix(in srgb, var(--cosmic-abyss) 58%, transparent) 55%);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--cosmic-hud-text) 26%, transparent), 0 12px 36px color-mix(in srgb, var(--cosmic-abyss) 55%, transparent);
+  color: color-mix(in srgb, var(--cosmic-hud-text) 96%, transparent);
+  font-size: 15px;
+  cursor: pointer;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+.cosmic-journey-return:active { transform: scale(0.96); filter: brightness(1.18); }
+.cosmic-journey-return:focus-visible { outline: 2px solid var(--cosmic-hud-gold); outline-offset: 3px; }

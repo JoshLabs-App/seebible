@@ -34,7 +34,7 @@ import {
   rulerUToCosmicLevel,
 } from '../data/scaleRulerSpec';
 import { requestRailHandoff, settleRailHandoff } from '../state/scaleRailHandoff';
-import { cosmicDetailsOpen, disarmJourney, journeyStatus, noteRailGrab, noteRailRelease } from '../state/cosmicJourney';
+import { cosmicDetailsOpen, disarmJourney, journeyReturnRequest, journeyStatus, noteRailGrab, noteRailRelease, takeJourneyReturnToScene } from '../state/cosmicJourney';
 import { AltitudeScaleRuler, rulerStopLabel } from './AltitudeScaleRuler';
 import { CosmosKindTag } from './CosmosKindTag';
 import { SfIcon } from './SfIcons';
@@ -306,6 +306,13 @@ export function CosmicTelemetryHud({
     disarmJourney();
     requestRailHandoff('ground', () => onReturnToSeamless(target));
   };
+
+  // 宇宙之旅「返回现场」：慢速倒放回地球后发来请求，这里交回圣地地图原状态
+  useEffect(() => {
+    if (journeyReturnRequest.value > 0 && takeJourneyReturnToScene()) {
+      handToGround({ zoom: 8.0, pitch: 36 });
+    }
+  }, [journeyReturnRequest.value]);
 
   const handleRulerStop = (stopId: string) => {
     setScrubU(null);
