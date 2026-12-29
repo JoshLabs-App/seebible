@@ -41,6 +41,10 @@ const MODEL_BY_CARD: Record<string, string> = {
   pool_of_bethesda: 'museum/pool-of-bethesda',
   pool_of_siloam: 'museum/pool-of-siloam',
   second_temple_walls_and_gates: 'museum/second-temple-walls-and-gates',
+  cap_house_of_peter_insula: 'museum/cap-house-of-peter-insula',
+  cap_octagonal_memorial_church: 'museum/cap-octagonal-memorial-church',
+  cap_first_century_basalt_synagogue: 'museum/cap-first-century-basalt-synagogue',
+  lachish_siege_ramp_gate: 'museum/lachish-siege-ramp-gate',
 };
 
 /** 模型只做了展品卡里的一部分时，查看层用这里的名字，不写整张卡的名字 */

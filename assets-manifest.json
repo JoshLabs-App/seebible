@@ -38582,10 +38582,31 @@
       "batch": "public-models"
     },
     {
+      "path": "public/models/museum/cap-first-century-basalt-synagogue.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/cap-first-century-basalt-synagogue.glb",
+      "sha256": "8f93fc9edc206fa06b80ef70394e8685ed8cc02382a79932df82ab9acfabfd6b",
+      "size": 444168,
+      "batch": "public-models"
+    },
+    {
       "path": "public/models/museum/cap-fourth-century-limestone-synagogue.glb",
       "r2Key": "seebible/repo-assets/public/models/museum/cap-fourth-century-limestone-synagogue.glb",
       "sha256": "c955f2276b714b23bb8f5c3b785d8f9004595651ced2802e4dd29c22b05fdce5",
       "size": 1008056,
+      "batch": "public-models"
+    },
+    {
+      "path": "public/models/museum/cap-house-of-peter-insula.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/cap-house-of-peter-insula.glb",
+      "sha256": "09340fb1455400df236e43aae23aa14f6feec6bbaf8c3b6fbb0b6f3cec458e20",
+      "size": 622616,
+      "batch": "public-models"
+    },
+    {
+      "path": "public/models/museum/cap-octagonal-memorial-church.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/cap-octagonal-memorial-church.glb",
+      "sha256": "bc68326d6d896380da30bc641006601cf328ba38113db076221cf2bae1ca087d",
+      "size": 531396,
       "batch": "public-models"
     },
     {
@@ -38642,6 +38663,13 @@
       "r2Key": "seebible/repo-assets/public/models/museum/jericho-stone-revetment-mudbrick.glb",
       "sha256": "562a7906898e770c7ff39ea2e1c66bf48ef9de7e87ba1c37b05ed12d10f3bd78",
       "size": 1151780,
+      "batch": "public-models"
+    },
+    {
+      "path": "public/models/museum/lachish-siege-ramp-gate.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/lachish-siege-ramp-gate.glb",
+      "sha256": "b75f557d7cd47db13769641fed94e37a67acf04cc925dc7a2c2827a13e0292f7",
+      "size": 609232,
       "batch": "public-models"
     },
     {
