@@ -45,6 +45,8 @@ const MODEL_BY_CARD: Record<string, string> = {
   cap_octagonal_memorial_church: 'museum/cap-octagonal-memorial-church',
   cap_first_century_basalt_synagogue: 'museum/cap-first-century-basalt-synagogue',
   lachish_siege_ramp_gate: 'museum/lachish-siege-ramp-gate',
+  bethlehem_herodium_backdrop: 'museum/bethlehem-herodium-backdrop',
+  tel_dan_gate: 'museum/tel-dan-gate',
 };
 
 /** 模型只做了展品卡里的一部分时，查看层用这里的名字，不写整张卡的名字 */

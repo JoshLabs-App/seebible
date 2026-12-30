@@ -59034,6 +59034,20 @@
       "sha256": "a0de50680a91a958c9f0d04f30470585cbdf939167e7978714524ba6fb434843",
       "size": 96586,
       "batch": "public-cosmic-textures"
+    },
+    {
+      "path": "public/models/museum/bethlehem-herodium-backdrop.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/bethlehem-herodium-backdrop.glb",
+      "sha256": "42a71c562fc9ae4a045d2b61f6cc672ae78e80613ae3b74cc0cecca66435b969",
+      "size": 448868,
+      "batch": "public-models"
+    },
+    {
+      "path": "public/models/museum/tel-dan-gate.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/tel-dan-gate.glb",
+      "sha256": "fdbdbe57ea72cd90dee4288942db88050d876eb3ab0dc4a81adced6014b3b5af",
+      "size": 479632,
+      "batch": "public-models"
     }
   ]
 }
