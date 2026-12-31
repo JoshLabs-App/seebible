@@ -160,3 +160,108 @@ export function buildPriestScaleFigure(
   g.add(turban);
   return g;
 }
+
+/** 辅助：构建陈设饼桌（出 25:23–30：皂荚木包金，长 2 肘 × 宽 1 肘 × 高 1.5 肘，四环二杠，桌上常摆陈设饼十二个——列上 24:5–9） */
+export function buildShowbreadTable(
+  mats: MaterialKit,
+  geometries: THREE.BufferGeometry[],
+): THREE.Group {
+  const g = new THREE.Group();
+  const trackG = <T extends THREE.BufferGeometry>(geo: T): T => {
+    geometries.push(geo);
+    return geo;
+  };
+
+  // 桌面（长沿 z 轴 2 肘、宽 1 肘、厚 0.12 肘），桌身高 1.5 肘
+  const top = new THREE.Mesh(trackG(new THREE.BoxGeometry(1.0, 0.12, 2.0)), mats.gold);
+  top.position.y = 1.44;
+  top.castShadow = true;
+  g.add(top);
+  // 桌框与牙边（出 25:25：一掌宽的框子与金牙边）
+  const frame = new THREE.Mesh(trackG(new THREE.BoxGeometry(1.1, 0.18, 2.1)), mats.goldBright);
+  frame.position.y = 1.3;
+  g.add(frame);
+  const legGeo = trackG(new THREE.BoxGeometry(0.14, 1.38, 0.14));
+  for (const lx of [-0.4, 0.4]) {
+    for (const lz of [-0.85, 0.85]) {
+      const leg = new THREE.Mesh(legGeo, mats.gold);
+      leg.position.set(lx, 0.69, lz);
+      g.add(leg);
+    }
+  }
+  // 四环与二杠（出 25:26–28：皂荚木包金）
+  const ringGeo = trackG(new THREE.TorusGeometry(0.11, 0.03, 8, 14));
+  for (const lz of [-0.85, 0.85]) {
+    for (const lx of [-0.52, 0.52]) {
+      const ring = new THREE.Mesh(ringGeo, mats.goldBright);
+      ring.position.set(lx, 1.18, lz);
+      ring.rotation.y = Math.PI * 0.5;
+      g.add(ring);
+    }
+  }
+  const poleGeo = trackG(new THREE.CylinderGeometry(0.045, 0.045, 2.9, 8));
+  poleGeo.rotateX(Math.PI * 0.5);
+  for (const lx of [-0.56, 0.56]) {
+    const pole = new THREE.Mesh(poleGeo, mats.acacia);
+    pole.position.set(lx, 1.18, 0);
+    g.add(pole);
+  }
+  // 陈设饼十二个：两摞各六个（利 24:6）
+  const loafGeo = trackG(new THREE.CylinderGeometry(0.3, 0.32, 0.09, 12));
+  for (const stackZ of [-0.5, 0.5]) {
+    for (let i = 0; i < 6; i++) {
+      const loaf = new THREE.Mesh(loafGeo, mats.linen);
+      loaf.position.set(0, 1.56 + i * 0.1, stackZ);
+      g.add(loaf);
+    }
+  }
+  return g;
+}
+
+/** 辅助：构建金香坛（出 30:1–3：皂荚木包金，见方 1 肘 × 高 2 肘，四角出坛角，金牙边，四环二杠） */
+export function buildIncenseAltar(
+  mats: MaterialKit,
+  geometries: THREE.BufferGeometry[],
+): { group: THREE.Group; ember: THREE.Mesh } {
+  const g = new THREE.Group();
+  const trackG = <T extends THREE.BufferGeometry>(geo: T): T => {
+    geometries.push(geo);
+    return geo;
+  };
+
+  const body = new THREE.Mesh(trackG(new THREE.BoxGeometry(1.0, 2.0, 1.0)), mats.gold);
+  body.position.y = 1.0;
+  body.castShadow = true;
+  g.add(body);
+  const crown = new THREE.Mesh(trackG(new THREE.BoxGeometry(1.14, 0.12, 1.14)), mats.goldBright);
+  crown.position.y = 2.02;
+  g.add(crown);
+  const hornGeo = trackG(new THREE.ConeGeometry(0.11, 0.34, 8));
+  for (const hx of [-0.42, 0.42]) {
+    for (const hz of [-0.42, 0.42]) {
+      const horn = new THREE.Mesh(hornGeo, mats.goldBright);
+      horn.position.set(hx, 2.2, hz);
+      g.add(horn);
+    }
+  }
+  const ringGeo = trackG(new THREE.TorusGeometry(0.1, 0.028, 8, 14));
+  for (const hz of [-0.34, 0.34]) {
+    for (const hx of [-0.53, 0.53]) {
+      const ring = new THREE.Mesh(ringGeo, mats.goldBright);
+      ring.position.set(hx, 0.72, hz);
+      ring.rotation.y = Math.PI * 0.5;
+      g.add(ring);
+    }
+  }
+  const poleGeo = trackG(new THREE.CylinderGeometry(0.04, 0.04, 2.2, 8));
+  poleGeo.rotateX(Math.PI * 0.5);
+  for (const hx of [-0.57, 0.57]) {
+    const pole = new THREE.Mesh(poleGeo, mats.acacia);
+    pole.position.set(hx, 0.72, 0);
+    g.add(pole);
+  }
+  const ember = new THREE.Mesh(trackG(new THREE.CylinderGeometry(0.3, 0.34, 0.1, 12)), mats.ember);
+  ember.position.y = 2.12;
+  g.add(ember);
+  return { group: g, ember };
+}

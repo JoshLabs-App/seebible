@@ -10,7 +10,7 @@ import type {
   StructureViewMode,
 } from '../../engine/BiblicalStructures3D';
 import { createMaterialKit } from './sharedMaterials';
-import { buildArkOfCovenant, buildMenorah, buildPriestScaleFigure } from './sacredProps';
+import { buildArkOfCovenant, buildIncenseAltar, buildMenorah, buildPriestScaleFigure, buildShowbreadTable } from './sacredProps';
 
 export function buildSolomonTemple3D(pal: ArchColorPalette): BuiltBiblicalStructure {
   const root = new THREE.Group();
@@ -188,10 +188,19 @@ export function buildSolomonTemple3D(pal: ArchColorPalette): BuiltBiblicalStruct
   oracleWall.position.set(-32, baseY + 10, 0);
   southShell.add(oracleWall);
 
+  // 至圣所一组按需生成：进到幔前一站（或剖面/拆解视图）才构建，进站前不占资源
+  const mostHolyGroup = new THREE.Group();
+  root.add(mostHolyGroup);
+  let templeArk: ReturnType<typeof buildArkOfCovenant> | null = null;
+  const ensureMostHoly = () => {
+    if (!templeArk) buildMostHoly();
+  };
+
   const bigCherubBodyGeo = trackG(new THREE.CylinderGeometry(0.9, 1.3, 8.2, 12));
   const bigCherubHeadGeo = trackG(new THREE.SphereGeometry(1.05, 12, 12));
   const bigWingGeo = trackG(new THREE.BoxGeometry(0.45, 3.2, 4.9));
 
+  const buildMostHoly = () => {
   for (const side of [-1, 1]) {
     const cg = new THREE.Group();
     cg.position.set(-43.5, baseY + 0.24, side * 5.0);
@@ -206,13 +215,46 @@ export function buildSolomonTemple3D(pal: ArchColorPalette): BuiltBiblicalStruct
       w.position.set(0.4, 7.2, wz);
       cg.add(w);
     }
-    root.add(cg);
+    mostHolyGroup.add(cg);
   }
 
-  const templeArk = buildArkOfCovenant(mats, geos);
+  templeArk = buildArkOfCovenant(mats, geos);
   templeArk.group.scale.setScalar(1.35);
   templeArk.group.position.set(-42.0, baseY + 0.25, 0);
-  root.add(templeArk.group);
+  mostHolyGroup.add(templeArk.group);
+  };
+
+  // ── 5b) 圣所陈设：陈设饼桌（北侧，王上 7:48）、金香坛（幔前，出 30；王上 7:49）与幔子（代下 3:14） ──
+  const showbread = buildShowbreadTable(mats, geos);
+  showbread.position.set(-8, baseY + 0.24, -6.4);
+  root.add(showbread);
+
+  const incense = buildIncenseAltar(mats, geos);
+  incense.group.position.set(-28.6, baseY + 0.24, 0);
+  root.add(incense.group);
+  flames.push(incense.ember);
+
+  // 幔子：蓝色、紫色、朱红色线与细麻织成、绣基路伯（代下 3:14），两幅可向两侧展开/合上
+  const veilGroup = new THREE.Group();
+  veilGroup.position.set(-31.4, baseY, 0);
+  root.add(veilGroup);
+  const veilPanelGeo = trackG(new THREE.BoxGeometry(0.18, 20, 9.6));
+  const veilPanelL = new THREE.Mesh(veilPanelGeo, mats.tapestryVeil);
+  veilPanelL.position.set(0, 10, -5.0);
+  const veilPanelR = new THREE.Mesh(veilPanelGeo, mats.tapestryVeil);
+  veilPanelR.position.set(0, 10, 5.0);
+  veilGroup.add(veilPanelL, veilPanelR);
+  const veilRodGeo = trackG(new THREE.CylinderGeometry(0.16, 0.16, 20.4, 10));
+  veilRodGeo.rotateX(Math.PI * 0.5);
+  const veilRod = new THREE.Mesh(veilRodGeo, mats.gold);
+  veilRod.position.y = 20.1;
+  veilGroup.add(veilRod);
+  let veilOpen = false;
+  let veilSlide = 0;
+  const setVeilOpen = (open: boolean) => {
+    veilOpen = open;
+    if (open) ensureMostHoly();
+  };
 
   // ── 6) 内院三大宏伟铜器：十二铜牛铸铜海 + 大铜祭坛 + 十盆座 ──
   const seaGroup = new THREE.Group();
@@ -315,9 +357,11 @@ export function buildSolomonTemple3D(pal: ArchColorPalette): BuiltBiblicalStruct
       roofShell.visible = true;
       roofShell.position.set(0, 0, 0);
     } else if (mode === 'cutaway') {
+      ensureMostHoly();
       southShell.visible = false;
       roofShell.visible = false;
     } else {
+      ensureMostHoly();
       southShell.visible = false;
       roofShell.visible = true;
       roofShell.position.set(0, 18, 0);
@@ -338,11 +382,18 @@ export function buildSolomonTemple3D(pal: ArchColorPalette): BuiltBiblicalStruct
       tpl_veil_empty: { pos: [-26, 22, 36], target: [-42, 12, 0], preferCutaway: true },
     },
     setViewMode,
+    setVeilOpen,
+    setZone: (zone: 'courtyard' | 'holy' | 'mostHoly') => {
+      if (zone === 'mostHoly') ensureMostHoly();
+    },
     update: (t: number) => {
       flames.forEach((f, idx) => {
         f.scale.set(1, 1 + Math.sin(t * 7 + idx * 1.3) * 0.14, 1);
       });
-      templeArk.glowMesh.scale.setScalar(1 + Math.sin(t * 2.0) * 0.08);
+      if (templeArk) templeArk.glowMesh.scale.setScalar(1 + Math.sin(t * 2.0) * 0.08);
+      veilSlide += ((veilOpen ? 1 : 0) - veilSlide) * 0.045;
+      veilPanelL.position.z = -5.0 - veilSlide * 4.4;
+      veilPanelR.position.z = 5.0 + veilSlide * 4.4;
     },
     dispose: () => {
       geos.forEach((g) => g.dispose());

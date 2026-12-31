@@ -6,20 +6,33 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { SfIcon } from '../../components/SfIcons';
 import { museumModelTitle, museumModelUrl } from '../../data/archaeology/museumModels';
 import { resolveAssetUrl } from '../../utils/assetUrl';
+import { useLazyComponent } from './seamlessHelpers';
 import '../../styles/seamless/museum-detail.css';
 import '../../styles/seamless/museum-3d.css';
 
 export function Museum3DButton({ cardId, nameZh }: { cardId: string; nameZh: string }) {
   const url = museumModelUrl(cardId);
   const [open, setOpen] = useState(false);
-  if (!url) return null;
+  const [tourOpen, setTourOpen] = useState(false);
+  const isSolomonTemple = cardId === 'solomon_temple_complex';
+  const TourView = useLazyComponent(isSolomonTemple && tourOpen, () => import('./TempleTourViewer').then((m) => m.TempleTourViewer));
+  if (!url && !isSolomonTemple) return null;
   return (
     <>
-      <button type="button" className="museum-card-open-hint" onClick={() => setOpen(true)}>
-        <SfIcon name="cube" size={13} />
-        <span>3D 转着看</span>
-      </button>
-      {open && <Museum3DViewer url={url} nameZh={museumModelTitle(cardId, nameZh)} onClose={() => setOpen(false)} />}
+      {isSolomonTemple && (
+        <button type="button" className="museum-card-open-hint" onClick={() => setTourOpen(true)}>
+          <SfIcon name="museum" size={13} />
+          <span>进入重建</span>
+        </button>
+      )}
+      {url && (
+        <button type="button" className="museum-card-open-hint" onClick={() => setOpen(true)}>
+          <SfIcon name="cube" size={13} />
+          <span>{isSolomonTemple ? '外观示意' : '3D 转着看'}</span>
+        </button>
+      )}
+      {open && url && <Museum3DViewer url={url} nameZh={museumModelTitle(cardId, nameZh)} onClose={() => setOpen(false)} />}
+      {tourOpen && TourView && <TourView onClose={() => setTourOpen(false)} />}
     </>
   );
 }

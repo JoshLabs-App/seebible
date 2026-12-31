@@ -55,6 +55,10 @@ export interface BuiltBiblicalStructure {
   setViewMode: (mode: StructureViewMode) => void;
   update: (elapsedSec: number) => void;
   dispose: () => void;
+  /** 可选（所罗门圣殿导览）：幔子展开/合上 */
+  setVeilOpen?: (open: boolean) => void;
+  /** 可选（所罗门圣殿导览）：按导览分区按需生成内部陈设 */
+  setZone?: (zone: 'courtyard' | 'holy' | 'mostHoly') => void;
 }
 
 export interface BuildStructureOptions {
