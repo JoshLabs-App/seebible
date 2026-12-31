@@ -238,11 +238,11 @@ export function buildSolomonTemple3D(pal: ArchColorPalette): BuiltBiblicalStruct
   const veilGroup = new THREE.Group();
   veilGroup.position.set(-31.4, baseY, 0);
   root.add(veilGroup);
-  const veilPanelGeo = trackG(new THREE.BoxGeometry(0.18, 20, 9.6));
+  const veilPanelGeo = trackG(new THREE.BoxGeometry(0.18, 20, 10.4));
   const veilPanelL = new THREE.Mesh(veilPanelGeo, mats.tapestryVeil);
-  veilPanelL.position.set(0, 10, -5.0);
+  veilPanelL.position.set(0, 10, -4.9);
   const veilPanelR = new THREE.Mesh(veilPanelGeo, mats.tapestryVeil);
-  veilPanelR.position.set(0, 10, 5.0);
+  veilPanelR.position.set(0, 10, 4.9);
   veilGroup.add(veilPanelL, veilPanelR);
   const veilRodGeo = trackG(new THREE.CylinderGeometry(0.16, 0.16, 20.4, 10));
   veilRodGeo.rotateX(Math.PI * 0.5);
@@ -392,8 +392,8 @@ export function buildSolomonTemple3D(pal: ArchColorPalette): BuiltBiblicalStruct
       });
       if (templeArk) templeArk.glowMesh.scale.setScalar(1 + Math.sin(t * 2.0) * 0.08);
       veilSlide += ((veilOpen ? 1 : 0) - veilSlide) * 0.045;
-      veilPanelL.position.z = -5.0 - veilSlide * 4.4;
-      veilPanelR.position.z = 5.0 + veilSlide * 4.4;
+      veilPanelL.position.z = -4.9 - veilSlide * 4.6;
+      veilPanelR.position.z = 4.9 + veilSlide * 4.6;
     },
     dispose: () => {
       geos.forEach((g) => g.dispose());

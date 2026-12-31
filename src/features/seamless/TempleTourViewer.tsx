@@ -28,8 +28,8 @@ const STOPS: TourStop[] = [
     caption: '内院正中是大铜祭坛，长二十肘、宽二十肘、高十肘；右前方是铸成的铜海，立在十二只铜牛背上，海口径十肘。',
     grade: '经文写明',
     ref: '历代志下 4:1–2',
-    pos: [88, 7.5, 0],
-    target: [48, 9, 0],
+    pos: [99, 15, 30],
+    target: [40, 9, -2],
     zone: 'courtyard',
   },
   {
@@ -37,8 +37,8 @@ const STOPS: TourStop[] = [
     caption: '殿廊前立着两根铜柱，右边的名叫雅斤，左边的名叫波阿斯，柱高十八肘。主殿本身长六十肘、宽二十肘、高三十肘。',
     grade: '经文写明',
     ref: '列王纪上 6:2；7:15–21',
-    pos: [37, 10.5, 0],
-    target: [12, 12, 0],
+    pos: [54, 12.5, 15],
+    target: [14, 13, 0],
     zone: 'courtyard',
   },
   {
@@ -46,8 +46,8 @@ const STOPS: TourStop[] = [
     caption: '圣所长四十肘。两旁各有五个金灯台，北侧摆着陈设饼桌，桌上常摆陈设饼十二个；正前方幔子旁边是金香坛。',
     grade: '经文写明',
     ref: '列王纪上 6:17；7:48–49；利未记 24:5–8',
-    pos: [5, 9.6, 0],
-    target: [-30, 9.2, 0],
+    pos: [14, 11, 0],
+    target: [-34, 9.5, 0],
     zone: 'holy',
   },
   {
@@ -55,8 +55,8 @@ const STOPS: TourStop[] = [
     caption: '幔子用蓝色、紫色、朱红色线和细麻织成，上面绣着基路伯。幔子后面是至圣所，长宽高都是二十肘，约柜安放在两个大基路伯的翅膀底下。可以展开幔子，望向至圣所。',
     grade: '经文写明',
     ref: '历代志下 3:14；列王纪上 6:20；8:6–7',
-    pos: [-21, 9.6, 0],
-    target: [-44, 10, 0],
+    pos: [-12, 10.5, 0],
+    target: [-44, 11, 0],
     zone: 'mostHoly',
   },
 ];
@@ -101,12 +101,12 @@ export function TempleTourViewer({ onClose }: { onClose: () => void }) {
 
         const scene = new Scene();
         scene.background = pal.stageBg.clone();
-        const camera = new PerspectiveCamera(50, Math.max(300, host.clientWidth) / Math.max(260, host.clientHeight), 0.5, 500);
-        scene.add(new HemisphereLight(pal.linen.getHex(), pal.stageFloor.getHex(), 1.5));
+        const camera = new PerspectiveCamera(56, Math.max(300, host.clientWidth) / Math.max(260, host.clientHeight), 0.5, 500);
+        scene.add(new HemisphereLight(pal.linen.getHex(), pal.stageFloor.getHex(), 1.65));
         const sun = new DirectionalLight(pal.linen.getHex(), 2.2);
         sun.position.set(60, 90, 60);
         scene.add(sun);
-        const inner = new PointLight(pal.goldBright.getHex(), 2.2, 90, 1.2);
+        const inner = new PointLight(pal.goldBright.getHex(), 3.4, 90, 1.2);
         inner.position.set(-10, 12, 0);
         scene.add(inner);
         scene.add(built.group);
