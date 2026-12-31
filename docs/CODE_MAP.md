@@ -484,7 +484,8 @@
 | `src/features/seamless/SeamlessSettingsSheet.tsx` | 无缝 3D 圣地地图右上角「设置」面板： |
 | `src/features/seamless/SeamlessTopHeader.tsx` | 无缝 3D 圣经世界顶栏控制栏（听看页左上角书卷与章号胶囊、旅程页路线书卷条、声景开关与罗盘按钮）。 |
 | `src/features/seamless/SpecialStagePortal.tsx` | 真实 3D 圣地大地图 ⇄ 特别章 3D 奇观舞台 懒加载桥接器（零首包膨胀） |
-| `src/features/seamless/TempleImageTour.tsx` | 所罗门圣殿「效果图导览」（质量修正，D-593）：主入口导览。 |
+| `src/features/seamless/TempleImageTour.tsx` | 所罗门圣殿「效果图导览」（D-593 主入口；第二期 D-594 补细节与结构）： |
+| `src/features/seamless/TempleStructure.tsx` | 所罗门圣殿「整体与结构」（第二期）：平面图、纵剖面图、南立面图。 |
 | `src/features/seamless/TempleTourViewer.tsx` | 所罗门圣殿程序化重建导览（第一期）：零 GLB 下载，引擎微包按需加载。 |
 | `src/features/seamless/TribesAllotmentTour.tsx` | 十二支派「分地」旅程卡（路线页底部，样子同路线卡与现场聚焦条）： |
 | `src/features/seamless/TribesAtlasControls.tsx` | 十二支派分地：地图左侧的「十二支派」按钮 + 支派列表抽屉（动态懒加载，仅在打开「十二支派分地疆界」图层时出现）。 |
@@ -499,6 +500,7 @@
 | `src/features/seamless/stagePanelState.ts` | 「本章演出」浮层的开合状态。 |
 | `src/features/seamless/tableau/ChapterTableau.tsx` | 章节场景大画面（过红海等）：地图飞到经文地点后，从地图上那一点推进成一幅分层大画面，随经节换景。 |
 | `src/features/seamless/tableau/tableauLayout.ts` | 场景大画面的摆放算法（与 scripts/tableau/preview_tableau.py 同一套规则）。 |
+| `src/features/seamless/templeTourData.ts` | 所罗门圣殿导览数据（第二期）：4 站 + 10 个器具/部位细节。 |
 | `src/features/seamless/useAskBibleReadTab.ts` | 「读经」Tab 与地标卡「AskBible 读经」跳转状态管理 |
 | `src/features/seamless/useAskBibleSync.ts` | AskBible 统一通行证自动免登、今日读经计划与阅读进度云同步 Hook |
 | `src/features/seamless/useCastKeepOutU.ts` | 右侧远近拉杆给人物栏让位（D-538）。 |

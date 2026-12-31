@@ -101,3 +101,122 @@
   font-weight: 600;
   box-shadow: var(--shadow-card);
 }
+
+/* 第二期：细看特写 + 整体与结构三视图，颜色只用令牌 */
+.temple-detail-list {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.temple-detail-list-label {
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+}
+.temple-detail-chip {
+  min-height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.temple-detail-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.temple-detail-block-label {
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-top: 4px;
+}
+.temple-detail-scripture {
+  margin: 0;
+  padding-left: 10px;
+  border-left: 3px solid var(--border-subtle);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.temple-structure-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 14px 16px 0;
+}
+.temple-structure-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 16px 0;
+}
+.temple-structure-tabs button {
+  min-height: 36px;
+  padding: 0 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.temple-structure-tabs button.is-active {
+  background: var(--text-primary);
+  color: var(--bg-sheet);
+}
+.temple-structure-stage {
+  margin: 10px 12px 0;
+  padding: 8px;
+  border-radius: 12px;
+  background: var(--bg-canvas);
+}
+.temple-structure-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.temple-structure-zone {
+  cursor: pointer;
+}
+.temple-structure-zone > rect,
+.temple-structure-zone > circle {
+  stroke: var(--text-secondary);
+  stroke-width: 1.2;
+}
+.temple-structure-zone:hover > rect,
+.temple-structure-zone:hover > circle {
+  stroke: var(--text-primary);
+  stroke-width: 2.4;
+}
+.tsz-mostholy { fill: var(--text-primary); fill-opacity: 0.16; }
+.tsz-holy { fill: var(--text-primary); fill-opacity: 0.07; }
+.tsz-porch { fill: var(--text-primary); fill-opacity: 0.11; }
+.tsz-side { fill: var(--text-primary); fill-opacity: 0.045; }
+.tsz-court { fill: var(--text-primary); fill-opacity: 0.03; stroke-dasharray: 6 4; }
+.tsz-bronze { fill: var(--text-secondary); fill-opacity: 0.55; }
+.tsz-ark { fill: var(--text-primary); fill-opacity: 0.85; }
+.tsz-roof, .tsz-wall { fill: var(--text-secondary); }
+.tsz-window { fill: var(--bg-canvas); stroke: var(--text-secondary); stroke-width: 1; }
+.tsz-cherub { fill: var(--text-secondary); fill-opacity: 0.5; }
+.tsz-gold rect, .tsz-gold circle { fill: var(--text-secondary); fill-opacity: 0.75; }
+.tsz-hatchbg { fill: var(--bg-canvas); }
+.tsz-hatchline { stroke: var(--text-secondary); stroke-width: 1; }
+.tsz-outline { stroke: var(--text-secondary); stroke-width: 1.2; }
+.ts-text { fill: var(--text-primary); font-size: 15px; font-weight: 600; }
+.ts-text-sm { fill: var(--text-secondary); font-size: 12.5px; }
+.ts-dim line { stroke: var(--text-secondary); stroke-width: 1; }
+.ts-dim text { fill: var(--text-secondary); font-size: 12px; }
+.ts-ground { stroke: var(--text-secondary); stroke-width: 1.5; }
+.ts-veil { stroke: var(--text-primary); stroke-width: 2.5; stroke-dasharray: 5 4; opacity: 0.65; }
+.ts-tier { stroke: var(--border-subtle); stroke-width: 1; }
+.ts-compass line { stroke: var(--text-secondary); stroke-width: 1.5; }
+.ts-compass path { fill: var(--text-secondary); }
