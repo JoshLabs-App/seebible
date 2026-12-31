@@ -4,6 +4,8 @@
  * 尺寸以列王纪上 6–7 章、历代志下 3–4 章为准，米制换算（1 肘约 0.457 米）标注为学者重建口径。
  * 经文未记的部分（祭司内院范围、至圣所上方空间用途、殿廊高度异文）在图注里逐项分清，
  * 不画成事实。点图上的分区可跳到导览对应站（整体经站点到细节）。
+ * 视觉为羊皮古卷样板（D-595，规格见 docs/MUSEUM-DIAGRAM-STYLE.md）：纸面由 CSS 程序纹理生成，
+ * 墨线经 feTurbulence 位移出手工绘感——滤镜只作用于图形，绝不作用于文字，标注永远清晰可读。
  */
 import { useState } from 'preact/hooks';
 import { SfIcon } from '../../components/SfIcons';
@@ -32,6 +34,7 @@ function Zone({ stop, label, onJump, children }: ZoneProps) {
       role="button"
       aria-label={'跳到导览：' + label}
       onClick={() => onJump(stop)}
+      filter="url(#ts-rough)"
     >
       <title>{label} · 点按跳到这一站</title>
       {children}
@@ -39,9 +42,33 @@ function Zone({ stop, label, onJump, children }: ZoneProps) {
   );
 }
 
+/** 羊皮古卷手绘感滤镜定义（三视图共用同一 id，每幅图只挂一份）。 */
+function ParchmentDefs() {
+  return (
+    <defs>
+      <filter id="ts-rough" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.011 0.017" numOctaves="2" seed="7" result="n" />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="5" />
+      </filter>
+    </defs>
+  );
+}
+
+/** 古地图式双线框：外粗内细，绕整幅图一圈，只描边不拦点按。 */
+function ParchmentFrame({ w, h }: { w: number; h: number }) {
+  return (
+    <g aria-hidden="true" style="pointer-events:none">
+      <rect x={10} y={10} width={w - 20} height={h - 20} className="ts-frame ts-frame-outer" />
+      <rect x={19} y={19} width={w - 38} height={h - 38} className="ts-frame ts-frame-inner" />
+    </g>
+  );
+}
+
 function PlanView({ onJump }: { onJump: (s: number) => void }) {
   return (
     <svg viewBox="0 0 980 620" className="temple-structure-svg" role="img" aria-label="所罗门圣殿平面图">
+      <ParchmentDefs />
+      <ParchmentFrame w={980} h={620} />
       {/* 祭司内院（范围为重建示意） */}
       <Zone stop={0} label="祭司内院与铜祭坛" onJump={onJump}>
         <rect x={672} y={110} width={288} height={400} className="tsz-court" />
@@ -68,7 +95,7 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
       </text>
       {/* 盆座：殿前南北各五 */}
       {[0, 1, 2, 3, 4].map((i) => (
-        <g key={'ln' + i}>
+        <g key={'ln' + i} filter="url(#ts-rough)">
           <rect x={752 + i * 44} y={168} width={24} height={24} className="tsz-bronze" />
           <rect x={752 + i * 44} y={420} width={24} height={24} className="tsz-bronze" />
         </g>
@@ -77,9 +104,11 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
         盆座十个（南北各五）
       </text>
       {/* 旁屋（北、南、西三面，下宽五肘、中六肘、上七肘，图按上层七肘外轮廓） */}
-      <rect x={170} y={191} width={490} height={49} className="tsz-side" />
-      <rect x={170} y={380} width={490} height={49} className="tsz-side" />
-      <rect x={121} y={191} width={49} height={238} className="tsz-side" />
+      <g filter="url(#ts-rough)">
+        <rect x={170} y={191} width={490} height={49} className="tsz-side" />
+        <rect x={170} y={380} width={490} height={49} className="tsz-side" />
+        <rect x={121} y={191} width={49} height={238} className="tsz-side" />
+      </g>
       <text x={415} y={221} textAnchor="middle" className="ts-text-sm">
         旁屋三层
       </text>
@@ -126,12 +155,13 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
         铜柱
       </text>
       {/* 约柜位置 */}
-      <rect x={205} y={288} width={44} height={44} className="tsz-ark" />
+      <rect x={205} y={288} width={44} height={44} className="tsz-ark" filter="url(#ts-rough)" />
       <text x={227} y={313} textAnchor="middle" className="ts-text-sm">
         柜
       </text>
       {/* 朝向 */}
       <g className="ts-compass">
+        <circle cx={60} cy={122} r={30} className="ts-compass-ring" />
         <line x1={60} y1={150} x2={60} y2={104} />
         <path d="M60 92 L52 110 L68 110 Z" />
         <text x={60} y={84} textAnchor="middle" className="ts-text-sm">
@@ -184,12 +214,17 @@ function SectionView({ onJump }: { onJump: (s: number) => void }) {
           <rect width="9" height="9" className="tsz-hatchbg" />
           <line x1="0" y1="0" x2="0" y2="9" className="tsz-hatchline" />
         </pattern>
+        <filter id="ts-rough" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.011 0.017" numOctaves="2" seed="7" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="5" />
+        </filter>
       </defs>
+      <ParchmentFrame w={980} h={620} />
       {/* 基座与地面 */}
-      <rect x={130} y={480} width={560} height={22} className="tsz-side" />
+      <rect x={130} y={480} width={560} height={22} className="tsz-side" filter="url(#ts-rough)" />
       <line x1={60} y1={502} x2={940} y2={502} className="ts-ground" />
       {/* 至圣所上方空间（用途为学者推定） */}
-      <rect x={170} y={270} width={140} height={70} fill="url(#ts-hatch)" className="tsz-outline" />
+      <rect x={170} y={270} width={140} height={70} fill="url(#ts-hatch)" className="tsz-outline" filter="url(#ts-rough)" />
       <text x={240} y={300} textAnchor="middle" className="ts-text-sm">
         上方空间
       </text>
@@ -207,21 +242,21 @@ function SectionView({ onJump }: { onJump: (s: number) => void }) {
         <rect x={590} y={270} width={70} height={210} className="tsz-porch" />
       </Zone>
       {/* 屋顶 */}
-      <rect x={162} y={254} width={506} height={16} className="tsz-roof" />
+      <rect x={162} y={254} width={506} height={16} className="tsz-roof" filter="url(#ts-rough)" />
       {/* 隔墙与幔子 */}
-      <rect x={310} y={340} width={8} height={140} className="tsz-wall" />
+      <rect x={310} y={340} width={8} height={140} className="tsz-wall" filter="url(#ts-rough)" />
       <line x1={322} y1={340} x2={322} y2={480} className="ts-veil" />
       <text x={330} y={330} className="ts-text-sm">
         幔子
       </text>
       {/* 约柜与大基路伯（高十肘） */}
-      <rect x={212} y={446} width={56} height={34} className="tsz-ark" />
-      <path d="M240 446 C 205 400, 182 402, 178 372 C 205 388, 226 392, 240 410 C 254 392, 275 388, 302 372 C 298 402, 275 400, 240 446 Z" className="tsz-cherub" />
+      <rect x={212} y={446} width={56} height={34} className="tsz-ark" filter="url(#ts-rough)" />
+      <path d="M240 446 C 205 400, 182 402, 178 372 C 205 388, 226 392, 240 410 C 254 392, 275 388, 302 372 C 298 402, 275 400, 240 446 Z" className="tsz-cherub" filter="url(#ts-rough)" />
       <text x={240} y={530} textAnchor="middle" className="ts-text-sm">
         大基路伯高 10 肘，翅膀遮掩约柜
       </text>
       {/* 圣所陈设示意：灯台与香坛 */}
-      <g className="tsz-gold">
+      <g className="tsz-gold" filter="url(#ts-rough)">
         <rect x={352} y={428} width={10} height={52} />
         <rect x={560} y={428} width={10} height={52} />
         <circle cx={357} cy={420} r={7} />
@@ -286,6 +321,8 @@ function SectionView({ onJump }: { onJump: (s: number) => void }) {
 function ElevationView({ onJump }: { onJump: (s: number) => void }) {
   return (
     <svg viewBox="0 0 980 600" className="temple-structure-svg" role="img" aria-label="所罗门圣殿南立面图">
+      <ParchmentDefs />
+      <ParchmentFrame w={980} h={600} />
       <line x1={60} y1={470} x2={940} y2={470} className="ts-ground" />
       {/* 主体：左至圣所段 / 中圣所段 / 右殿廊段（自南望，殿门在东端） */}
       <Zone stop={3} label="至圣所（西段）" onJump={onJump}>
@@ -298,7 +335,7 @@ function ElevationView({ onJump }: { onJump: (s: number) => void }) {
         <rect x={590} y={260} width={70} height={210} className="tsz-porch" />
       </Zone>
       {/* 屋顶压顶 */}
-      <rect x={162} y={244} width={506} height={16} className="tsz-roof" />
+      <rect x={162} y={244} width={506} height={16} className="tsz-roof" filter="url(#ts-rough)" />
       {/* 高窗一排 */}
       {[345, 415, 485].map((x) => (
         <rect key={x} x={x} y={282} width={28} height={20} className="tsz-window" />
@@ -307,7 +344,7 @@ function ElevationView({ onJump }: { onJump: (s: number) => void }) {
         高窗
       </text>
       {/* 南旁屋三层（每层高五肘） */}
-      <g>
+      <g filter="url(#ts-rough)">
         <rect x={196} y={365} width={398} height={105} className="tsz-side" />
         <line x1={196} y1={400} x2={594} y2={400} className="ts-tier" />
         <line x1={196} y1={435} x2={594} y2={435} className="ts-tier" />
@@ -331,7 +368,7 @@ function ElevationView({ onJump }: { onJump: (s: number) => void }) {
         殿廊
       </text>
       {/* 廊前铜柱（南柱雅斤，含柱头高共 23 肘） */}
-      <g className="tsz-bronze">
+      <g className="tsz-bronze" filter="url(#ts-rough)">
         <rect x={742} y={309} width={20} height={161} />
         <rect x={734} y={290} width={36} height={19} />
         <rect x={730} y={282} width={44} height={8} />

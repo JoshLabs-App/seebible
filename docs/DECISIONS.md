@@ -1889,3 +1889,10 @@
 - **为什么**：用户 2026-12-31 拍板：效果图形态认可；细节要写清是经文所描述的还是学者的认为；还要有整体架构图，可以看细节、也可以看整体、看结构。
 - **落点**：数据 `src/features/seamless/templeTourData.ts`（4 站＋10 细节），结构图 `src/features/seamless/TempleStructure.tsx`，导览 `src/features/seamless/TempleImageTour.tsx`，特写图 `public/temple-tour/details/`（10 张，本项目生成的复原效果图）。
 - **日期**：2026-12-31
+
+## D-595
+- **标题**：结构示意图视觉样板——羊皮古卷风（所罗门圣殿三视图先行，定为全馆规格）
+- **决定**：①所罗门圣殿平面／纵剖面／南立面三视图换羊皮古卷质感：纸面由 CSS 渐变层叠程序生成（斑驳＋双向纤维＋斜向渐变＋烧边内影），零图片资源；墨线走深褐古墨，图内加古地图式双线框与罗盘细圈；图形经 feTurbulence＋feDisplacementMap（scale 5）出手工绘感，滤镜绝不作用于文字与尺寸线。②准确性一条不让：肘制比例、分区、尺寸线、朝向、图注分级（经文写明／重建示意／异文，承 D-594）全部原样保留，图仍标「结构示意图」。③色板以 `--parch-*` 令牌进 `src/styles/tokens.css`（纸面不随明暗主题翻转），业务代码不许硬编码颜色（check-contracts 照旧）。④视觉规格全文落 `docs/MUSEUM-DIAGRAM-STYLE.md`（色板、线条、字体、纹理生成方式、体积上限：单图新增样式 ≤2KB gzip、网络新增请求 0），定为全馆样板：会幕、希律等后续结构图照此规格，不再各画各的。
+- **为什么**：用户 2026-12-31 指出三视图「好像不好看」，要求做得更好看，并以此为样板生成羊皮古卷地图的感觉；同时守 D-593 质量门与轻量优先（手机秒开、不许重资源）。
+- **落点**：`src/features/seamless/TempleStructure.tsx`（双线框、罗盘圈、图形滤镜）、`src/styles/seamless/temple-tour.css`（纸面与墨线）、`src/styles/tokens.css`（`--parch-*`）、`docs/MUSEUM-DIAGRAM-STYLE.md`（规格）。
+- **日期**：2026-12-31

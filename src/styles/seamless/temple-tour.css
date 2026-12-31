@@ -174,50 +174,64 @@
   background: var(--text-primary);
   color: var(--bg-sheet);
 }
+/* 结构示意图：羊皮古卷样板（D-595，规格见 docs/MUSEUM-DIAGRAM-STYLE.md）：纸面 CSS 程序纹理零图片，墨线走 --parch-*，文字不加滤镜。 */
 .temple-structure-stage {
   margin: 10px 12px 0;
-  padding: 8px;
-  border-radius: 12px;
-  background: var(--bg-canvas);
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--parch-bronze) 38%, transparent);
+  background:
+    radial-gradient(120% 90% at 18% 8%, var(--parch-blotch) 0, transparent 55%),
+    radial-gradient(100% 80% at 85% 92%, var(--parch-blotch) 0, transparent 52%),
+    radial-gradient(60% 45% at 68% 22%, var(--parch-blotch) 0, transparent 70%),
+    repeating-linear-gradient(93deg, color-mix(in srgb, var(--parch-blotch) 30%, transparent) 0 1px, transparent 1px 13px),
+    repeating-linear-gradient(2deg, color-mix(in srgb, var(--parch-blotch) 30%, transparent) 0 1px, transparent 1px 19px),
+    linear-gradient(155deg, var(--parch-base) 0%, var(--parch-base) 58%, color-mix(in srgb, var(--parch-base) 82%, var(--parch-bronze)) 135%);
+  box-shadow: inset 0 0 26px color-mix(in srgb, var(--parch-bronze) 38%, transparent), inset 0 0 5px color-mix(in srgb, var(--parch-bronze) 38%, transparent);
 }
 .temple-structure-svg {
   width: 100%;
   height: auto;
   display: block;
+  font-family: var(--font-serif-title);
 }
 .temple-structure-zone {
   cursor: pointer;
 }
 .temple-structure-zone > rect,
 .temple-structure-zone > circle {
-  stroke: var(--text-secondary);
-  stroke-width: 1.2;
+  stroke: var(--parch-ink);
+  stroke-width: 1.4;
 }
 .temple-structure-zone:hover > rect,
 .temple-structure-zone:hover > circle {
-  stroke: var(--text-primary);
-  stroke-width: 2.4;
+  stroke: var(--parch-ink);
+  stroke-width: 2.6;
 }
-.tsz-mostholy { fill: var(--text-primary); fill-opacity: 0.16; }
-.tsz-holy { fill: var(--text-primary); fill-opacity: 0.07; }
-.tsz-porch { fill: var(--text-primary); fill-opacity: 0.11; }
-.tsz-side { fill: var(--text-primary); fill-opacity: 0.045; }
-.tsz-court { fill: var(--text-primary); fill-opacity: 0.03; stroke-dasharray: 6 4; }
-.tsz-bronze { fill: var(--text-secondary); fill-opacity: 0.55; }
-.tsz-ark { fill: var(--text-primary); fill-opacity: 0.85; }
-.tsz-roof, .tsz-wall { fill: var(--text-secondary); }
-.tsz-window { fill: var(--bg-canvas); stroke: var(--text-secondary); stroke-width: 1; }
-.tsz-cherub { fill: var(--text-secondary); fill-opacity: 0.5; }
-.tsz-gold rect, .tsz-gold circle { fill: var(--text-secondary); fill-opacity: 0.75; }
-.tsz-hatchbg { fill: var(--bg-canvas); }
-.tsz-hatchline { stroke: var(--text-secondary); stroke-width: 1; }
-.tsz-outline { stroke: var(--text-secondary); stroke-width: 1.2; }
-.ts-text { fill: var(--text-primary); font-size: 15px; font-weight: 600; }
-.ts-text-sm { fill: var(--text-secondary); font-size: 12.5px; }
-.ts-dim line { stroke: var(--text-secondary); stroke-width: 1; }
-.ts-dim text { fill: var(--text-secondary); font-size: 12px; }
-.ts-ground { stroke: var(--text-secondary); stroke-width: 1.5; }
-.ts-veil { stroke: var(--text-primary); stroke-width: 2.5; stroke-dasharray: 5 4; opacity: 0.65; }
-.ts-tier { stroke: var(--border-subtle); stroke-width: 1; }
-.ts-compass line { stroke: var(--text-secondary); stroke-width: 1.5; }
-.ts-compass path { fill: var(--text-secondary); }
+.ts-frame { fill: none; stroke: var(--parch-ink); }
+.ts-frame-outer { stroke-width: 2.4; }
+.ts-frame-inner { stroke-width: 0.8; }
+.tsz-mostholy { fill: var(--parch-gold); fill-opacity: 0.30; }
+.tsz-holy { fill: var(--parch-gold); fill-opacity: 0.13; }
+.tsz-porch { fill: var(--parch-gold); fill-opacity: 0.20; }
+.tsz-side { fill: var(--parch-ink); fill-opacity: 0.05; }
+.tsz-court { fill: var(--parch-ink); fill-opacity: 0.03; stroke-dasharray: 7 5; }
+.tsz-bronze { fill: var(--parch-bronze); fill-opacity: 0.82; }
+.tsz-ark { fill: var(--parch-ink); fill-opacity: 0.9; }
+.tsz-roof, .tsz-wall { fill: color-mix(in srgb, var(--parch-ink) 80%, var(--parch-base)); }
+.tsz-window { fill: var(--parch-base); stroke: color-mix(in srgb, var(--parch-ink) 80%, var(--parch-base)); stroke-width: 1; }
+.tsz-cherub { fill: var(--parch-gold); fill-opacity: 0.55; }
+.tsz-gold rect, .tsz-gold circle { fill: var(--parch-gold); fill-opacity: 0.85; }
+.tsz-hatchbg { fill: var(--parch-gold); fill-opacity: 0.07; }
+.tsz-hatchline { stroke: color-mix(in srgb, var(--parch-ink) 80%, var(--parch-base)); stroke-width: 1; }
+.tsz-outline { stroke: color-mix(in srgb, var(--parch-ink) 80%, var(--parch-base)); stroke-width: 1.2; }
+.ts-text { fill: var(--parch-ink); font-size: 16px; font-weight: 700; letter-spacing: 0.04em; }
+.ts-text-sm { fill: color-mix(in srgb, var(--parch-ink) 80%, var(--parch-base)); font-size: 12.5px; }
+.ts-dim line { stroke: color-mix(in srgb, var(--parch-ink) 72%, transparent); stroke-width: 1; }
+.ts-dim text { fill: color-mix(in srgb, var(--parch-ink) 80%, var(--parch-base)); font-size: 12px; }
+.ts-ground { stroke: var(--parch-ink); stroke-width: 2; }
+.ts-veil { stroke: var(--parch-gold); stroke-width: 2.5; stroke-dasharray: 5 4; opacity: 0.8; }
+.ts-tier { stroke: color-mix(in srgb, var(--parch-ink) 72%, transparent); stroke-width: 1; }
+.ts-compass line { stroke: var(--parch-ink); stroke-width: 1.5; }
+.ts-compass path { fill: var(--parch-ink); }
+.ts-compass-ring { fill: none; stroke: color-mix(in srgb, var(--parch-ink) 80%, var(--parch-base)); stroke-width: 1; }

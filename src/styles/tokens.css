@@ -292,6 +292,12 @@
   --cast-cb: 1;
   --cast-cs: 1;
   --stage-play-h: 112px;
+  /* 羊皮古卷色板（D-595，docs/MUSEUM-DIAGRAM-STYLE.md）：纸面实物色，不随主题翻转；派生色在 temple-tour.css 里用 color-mix 现算 */
+  --parch-base: #e9dcbc;
+  --parch-blotch: #926a341a;
+  --parch-ink: #43301c;
+  --parch-bronze: #7d5a2e;
+  --parch-gold: #96702c;
 }
 
 /* 安全区与底栏派生令牌（O-38 / D-373）：同时挂在 :root 与电脑网页的手机 / iPad 框上。
