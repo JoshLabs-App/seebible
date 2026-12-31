@@ -191,7 +191,7 @@ export const TOUR_STOPS: ImageStop[] = [
       '复原效果图：从东南高空斜俯视所罗门圣殿全院，主殿与殿廊铜柱、带烟的铜祭坛、铜海、十个盆座、内院墙与院门及院外山地树木都在画面中',
     detailIds: [],
     hotspots: [
-      { id: 'hs-holy', label: '圣所', shortLabel: '圣所', x: 20, y: 10, labelSide: 'bottom', main: true, target: { type: 'stop', stop: 3 } },
+      { id: 'hs-holy', label: '圣所', shortLabel: '圣所', x: 22, y: 27, labelSide: 'bottom', main: true, target: { type: 'stop', stop: 3 } },
       { id: 'hs-pillars', label: '雅斤与波阿斯', shortLabel: '铜柱', x: 38, y: 15, labelSide: 'right', main: true, target: { type: 'detail', id: 'pillars' } },
       { id: 'hs-sea', label: '铜海', shortLabel: '铜海', x: 27, y: 45, labelSide: 'top', main: true, target: { type: 'detail', id: 'bronze-sea' } },
       { id: 'hs-altar', label: '铜祭坛', shortLabel: '铜祭坛', x: 53, y: 42, labelSide: 'right', main: true, target: { type: 'detail', id: 'bronze-altar' } },
