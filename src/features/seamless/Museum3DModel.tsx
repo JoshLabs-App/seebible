@@ -14,25 +14,34 @@ export function Museum3DButton({ cardId, nameZh }: { cardId: string; nameZh: str
   const url = museumModelUrl(cardId);
   const [open, setOpen] = useState(false);
   const [tourOpen, setTourOpen] = useState(false);
+  const [imageTourOpen, setImageTourOpen] = useState(false);
   const isSolomonTemple = cardId === 'solomon_temple_complex';
   const TourView = useLazyComponent(isSolomonTemple && tourOpen, () => import('./TempleTourViewer').then((m) => m.TempleTourViewer));
+  const ImageTourView = useLazyComponent(isSolomonTemple && imageTourOpen, () => import('./TempleImageTour').then((m) => m.TempleImageTour));
   if (!url && !isSolomonTemple) return null;
   return (
     <>
       {isSolomonTemple && (
-        <button type="button" className="museum-card-open-hint" onClick={() => setTourOpen(true)}>
+        <button type="button" className="museum-card-open-hint" onClick={() => setImageTourOpen(true)}>
           <SfIcon name="museum" size={13} />
-          <span>进入重建</span>
+          <span>进入导览</span>
         </button>
       )}
-      {url && (
+      {isSolomonTemple && (
+        <button type="button" className="museum-card-open-hint" onClick={() => setTourOpen(true)}>
+          <SfIcon name="cube" size={13} />
+          <span>3D 示意模型</span>
+        </button>
+      )}
+      {url && !isSolomonTemple && (
         <button type="button" className="museum-card-open-hint" onClick={() => setOpen(true)}>
           <SfIcon name="cube" size={13} />
-          <span>{isSolomonTemple ? '外观示意' : '3D 转着看'}</span>
+          <span>3D 转着看</span>
         </button>
       )}
       {open && url && <Museum3DViewer url={url} nameZh={museumModelTitle(cardId, nameZh)} onClose={() => setOpen(false)} />}
       {tourOpen && TourView && <TourView onClose={() => setTourOpen(false)} />}
+      {imageTourOpen && ImageTourView && <ImageTourView onClose={() => setImageTourOpen(false)} />}
     </>
   );
 }

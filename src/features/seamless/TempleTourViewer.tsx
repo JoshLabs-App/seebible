@@ -199,10 +199,10 @@ export function TempleTourViewer({ onClose }: { onClose: () => void }) {
 
   const stop = STOPS[stopIdx];
   return (
-    <div className="museum-3d-layer" role="dialog" aria-label="所罗门圣殿程序化重建导览">
+    <div className="museum-3d-layer" role="dialog" aria-label="所罗门圣殿 3D 示意模型">
       <figure>
         <div ref={hostRef} className="museum-3d-stage temple-tour-stage" />
-        {state !== 'ready' && <div className="museum-3d-status">{state === 'failed' ? '重建暂时打不开' : '正在生成程序化重建…'}</div>}
+        {state !== 'ready' && <div className="museum-3d-status">{state === 'failed' ? '示意模型暂时打不开' : '正在生成 3D 示意模型…'}</div>}
         <button type="button" className="temple-tour-back" onClick={onClose}>
           <SfIcon name="chevron-left" size={14} />
           <span>返回</span>
@@ -213,6 +213,7 @@ export function TempleTourViewer({ onClose }: { onClose: () => void }) {
               第 {stopIdx + 1} 站 · {stop.name}
             </strong>
             <span className="temple-tour-grade">{stop.grade}</span>
+            <span className="temple-tour-grade">3D 示意模型 · 非精细复原</span>
           </div>
           <span>{stop.caption}</span>
           <span className="temple-tour-ref">{stop.ref} · 尺寸按经文肘制（1 肘约 0.457 米，此换算为多数学者如此重建）</span>

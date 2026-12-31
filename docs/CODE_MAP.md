@@ -484,6 +484,7 @@
 | `src/features/seamless/SeamlessSettingsSheet.tsx` | 无缝 3D 圣地地图右上角「设置」面板： |
 | `src/features/seamless/SeamlessTopHeader.tsx` | 无缝 3D 圣经世界顶栏控制栏（听看页左上角书卷与章号胶囊、旅程页路线书卷条、声景开关与罗盘按钮）。 |
 | `src/features/seamless/SpecialStagePortal.tsx` | 真实 3D 圣地大地图 ⇄ 特别章 3D 奇观舞台 懒加载桥接器（零首包膨胀） |
+| `src/features/seamless/TempleImageTour.tsx` | 所罗门圣殿「效果图导览」（质量修正，D-593）：主入口导览。 |
 | `src/features/seamless/TempleTourViewer.tsx` | 所罗门圣殿程序化重建导览（第一期）：零 GLB 下载，引擎微包按需加载。 |
 | `src/features/seamless/TribesAllotmentTour.tsx` | 十二支派「分地」旅程卡（路线页底部，样子同路线卡与现场聚焦条）： |
 | `src/features/seamless/TribesAtlasControls.tsx` | 十二支派分地：地图左侧的「十二支派」按钮 + 支派列表抽屉（动态懒加载，仅在打开「十二支派分地疆界」图层时出现）。 |

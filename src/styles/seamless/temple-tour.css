@@ -67,3 +67,37 @@
   opacity: 0.45;
   cursor: default;
 }
+
+/* 效果图导览（D-593）：静态图慢速推近，只放大不晃动 */
+.temple-image-stage {
+  position: relative;
+  height: min(62cqh, 520px);
+  overflow: hidden;
+  background: var(--bg-canvas);
+}
+.temple-image-kenburns {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  animation: temple-kenburns 16s ease-out forwards;
+}
+@keyframes temple-kenburns {
+  from { transform: scale(1); }
+  to { transform: scale(1.07); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .temple-image-kenburns { animation: none; }
+}
+.temple-image-kind {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--bg-sheet);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  box-shadow: var(--shadow-card);
+}
