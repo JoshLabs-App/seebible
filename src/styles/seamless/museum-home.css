@@ -323,3 +323,61 @@
     grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
   }
 }
+
+/* 整馆一期首屏（D-599）：主行动 + 时代定位条 */
+.mh-action {
+  margin: 14px 0 4px;
+}
+.mh-action-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--bg-sheet-elevated);
+  border: 1px solid var(--border-accent);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.mh-action-kicker {
+  color: var(--accent-ochre);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+.mh-action-main strong {
+  font-family: var(--font-serif-title);
+  font-size: 18px;
+}
+.mh-action-sub {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+.mh-era-strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 0 2px;
+  scrollbar-width: none;
+}
+.mh-era-strip::-webkit-scrollbar {
+  display: none;
+}
+.mh-era-chip {
+  flex: 0 0 auto;
+  display: inline-flex;
+  gap: 6px;
+  align-items: baseline;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-accent);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 13px;
+  cursor: pointer;
+}
+.mh-era-count {
+  color: var(--text-secondary);
+  font-size: 12px;
+}

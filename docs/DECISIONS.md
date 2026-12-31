@@ -1917,3 +1917,11 @@
 - **为什么**：用户 2026-12-31 实看全景站反馈「字都挡住内容了」——原标签是实心大胶囊、长名、居中压在器具上，六个成排遮挡画面主体。
 - **落点**：数据 `src/features/seamless/templeTourData.ts`（TourHotspot 加 shortLabel/labelSide/main，锚点重核），导览 `src/features/seamless/TempleImageTour.tsx`（档位状态＋过滤渲染＋开关按钮），样式 `src/styles/seamless/temple-tour.css`（热点瘦身与开关样式，颜色只用令牌与 color-mix 派生）。
 - **日期**：2026-12-31
+
+## D-599
+- **标题**：整馆一期落地——展品规格成文、全馆卡打标、博物馆首屏改造
+- **决定**：①规格成文 `docs/MUSEUM-EXHIBIT-STANDARD.md`：形态四层（真文物／建筑／器具／场景）与各自质量门、默认层四件套（图＋证据信号＋一句受约束说明＋经文；效果图说明禁用「这就是」句式）、标注分级（经文写明／多数学者如此重建／经文有异文，与考古确定度并行不混用）、三层看法双开关（A：对象自身有可核对部件／分区才给整体—站点—细节三层；B：成套只给回链不自动加深）、导览级验收清单。②全馆打标：`museum:pack` 给每张展馆卡派生四标签——时代站（七站，eraPhases 首项映射）、形态层（category 映射）、开关 A（建筑层）、开关 B（器具层）；标签是导航用派生值，单卡覆写走生成脚本 ERA_STATION_OVERRIDE，不改档案原件。计数口径对齐：展馆卡以 home.json 全量 291 张为准（定版讨论时的 208 是分包口径，作废）。③首屏改造：主行动一个——有圣殿导览进度显示「继续参观 · 第 X 站」（导览把当前站写 localStorage），无进度显示固定起点「所罗门圣殿导览」＋「本周一件」（12 件轮换池按周轮换）；其下一行七站时代定位条（站名＋件数），点站进该站全部展品列表；再下才是原有货架与搜索。本批原拟号 D-598，因全景标签批已先用 D-598，改号 D-599。
+- **为什么**：整馆定版（2026-12-31 四方讨论，Muse 定版）一期三件事：规格成文、全馆卡打标（实测全量 291）、首屏改造；前一条执行线未交卷，本批补完。Gemini 视觉一轮仍缺席（CLI 未登录），不阻塞一期，视觉规格先按 D-595 既定样板执行。
+- **落点**：`docs/MUSEUM-EXHIBIT-STANDARD.md`（新）、`scripts/gen-museum-packs.mjs`（打标派生）、`src/data/archaeology/museumHome.ts`（HomeCard 标签字段、七站表、本周一件轮换、导览进度键）、`src/features/seamless/TempleImageTour.tsx`（写导览进度）、`src/features/seamless/MuseumHome.tsx`（主行动＋时代条＋本周一件）、`src/features/seamless/MuseumLists.tsx`（EraList）、`src/styles/seamless/museum-home.css`。
+- **日期**：2026-12-31
+

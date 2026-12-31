@@ -10,20 +10,20 @@ import { SfIcon } from '../../components/SfIcons';
 import { COSMOS_HALL_ENTRY, COSMOS_HALL_ID, COSMOS_SOURCES_ID, hallText } from '../../data/cosmos/cosmosHallEntry';
 import type { CosmosExhibit } from '../../data/cosmos/cosmosExhibits';
 import { museumHallForLandmark } from '../../data/archaeology/museumHallByLandmark';
-import { loadMuseumHome, parseRef, searchMuseum, type HomeScene, type MuseumHomeData } from '../../data/archaeology/museumHome';
+import { loadMuseumHome, MUSEUM_ERA_STATIONS, parseRef, searchMuseum, TEMPLE_TOUR_PROGRESS_KEY, weeklyPickCard, type HomeScene, type MuseumEraStationId, type MuseumHomeData } from '../../data/archaeology/museumHome';
 import type { Museum3DFocusRequest } from '../../data/archaeology/museumSiteCameras';
 import { APOSTLES_ALBUM_ID } from '../../state/apostleMission';
 import { resolveAssetUrl } from '../../utils/assetUrl';
 import '../../styles/seamless/museum-catalog.css';
 import '../../styles/seamless/apostles-album.css';
 import '../../styles/seamless/museum-home.css';
-import { ArtifactList, PeopleList, SceneList } from './MuseumLists';
+import { ArtifactList, EraList, PeopleList, SceneList } from './MuseumLists';
 import { MuseumPhotoPage } from './MuseumPhotoWall';
 import { ActionButton } from './MuseumPickSection';
 import { ArtifactTile, HallEntryTile, PersonTile, SceneTile, ShelfHead } from './MuseumTiles';
 import { useLazyComponent } from './seamlessHelpers';
 
-type Layer = { kind: 'people' | 'cards' | 'scenes' | 'apostles' } | { kind: 'hall'; cityId: string; cardId?: string } | { kind: 'cosmos'; exhibitId?: string } | { kind: 'cosmos-sources' };
+type Layer = { kind: 'people' | 'cards' | 'scenes' | 'apostles' } | { kind: 'hall'; cityId: string; cardId?: string } | { kind: 'cosmos'; exhibitId?: string } | { kind: 'cosmos-sources' } | { kind: 'era'; station: MuseumEraStationId };
 
 interface MuseumHomeProps {
   /** 从地图、文物详情指定要开的展馆（或十二使徒专题）；开好后回调 onTargetOpened 清掉 */
@@ -133,6 +133,24 @@ export function MuseumHome({ targetCityId, targetCardId, onTargetOpened, onFocus
   };
   useEffect(load, []);
 
+  // 整馆一期首屏（D-599）：导览进度（继续参观精确到站）、本周一件、时代站计数
+  const [tourProgress] = useState<{ stop: number; total: number } | null>(() => {
+    try {
+      const raw = localStorage.getItem(TEMPLE_TOUR_PROGRESS_KEY);
+      if (!raw) return null;
+      const v = JSON.parse(raw) as { stop?: number; total?: number };
+      return typeof v.stop === 'number' && typeof v.total === 'number' && v.stop > 0 ? { stop: v.stop, total: v.total } : null;
+    } catch {
+      return null;
+    }
+  });
+  const weeklyCard = data ? weeklyPickCard(data.cards) : undefined;
+  const eraCounts = useMemo(() => {
+    const m = new Map<MuseumEraStationId, number>();
+    for (const c of data?.cards ?? []) m.set(c.eraStation, (m.get(c.eraStation) ?? 0) + 1);
+    return m;
+  }, [data]);
+
   const q = query.trim();
   const found = useMemo(() => (data && q ? searchMuseum(data, q) : null), [data, q]);
 
@@ -189,6 +207,10 @@ export function MuseumHome({ targetCityId, targetCardId, onTargetOpened, onFocus
       return AlbumView && <AlbumView onBack={back} onFocusSiteIn3D={onFocusSiteIn3D} onReadSiteScripture={onReadSiteScripture} />;
     }
     if (!data) return null;
+    if (l.kind === 'era') {
+      const st = MUSEUM_ERA_STATIONS.find((s) => s.id === l.station);
+      return <EraList stationName={st?.nameZh ?? ''} cards={data.cards.filter((c) => c.eraStation === l.station)} onBack={back} />;
+    }
     if (l.kind === 'people') return <PeopleList people={data.people} onBack={back} onOpenApostles={() => open({ kind: 'apostles' })} />;
     if (l.kind === 'cards') return <ArtifactList cards={data.cards} onBack={back} onOpenHall={(cityId) => open({ kind: 'hall', cityId })} />;
     return <SceneList scenes={data.scenes} onBack={back} onOpen={setScene} />;
@@ -230,6 +252,33 @@ export function MuseumHome({ targetCityId, targetCardId, onTargetOpened, onFocus
 
             {data && !found && (
               <>
+                <section className="mh-action" aria-label="参观起点">
+                  <button
+                    type="button"
+                    className="mh-action-main"
+                    onClick={() => open({ kind: 'hall', cityId: 'jerusalem', cardId: 'solomon_temple_complex' })}
+                  >
+                    <span className="mh-action-kicker">{tourProgress ? '继续参观' : '从这里开始'}</span>
+                    <strong>{tourProgress ? `所罗门圣殿导览 · 第 ${tourProgress.stop} 站` : '所罗门圣殿导览'}</strong>
+                    <span className="mh-action-sub">{tourProgress ? '上次看到这里，点开接着看' : '全景总览、八站场景与结构图，约 3 分钟'}</span>
+                  </button>
+                </section>
+                <nav className="mh-era-strip" aria-label="按时代定位">
+                  {MUSEUM_ERA_STATIONS.map((s) => (
+                    <button key={s.id} type="button" className="mh-era-chip" onClick={() => open({ kind: 'era', station: s.id })}>
+                      <span>{s.nameZh}</span>
+                      <span className="mh-era-count">{eraCounts.get(s.id) ?? 0}</span>
+                    </button>
+                  ))}
+                </nav>
+                {!tourProgress && weeklyCard && (
+                  <section className="mh-shelf" aria-label="本周一件">
+                    <ShelfHead title="本周一件" sub="每周轮换一件，点开看它长什么样" />
+                    <div className="mh-row">
+                      <ArtifactTile c={weeklyCard} />
+                    </div>
+                  </section>
+                )}
                 <section className="mh-shelf" aria-label="人物">
                   <ShelfHead title="人物" sub="先认识这个人，再看他留下的文物" more={`${data.people.length} 位`} onMore={() => open({ kind: 'people' })} />
                   <div className="mh-row">

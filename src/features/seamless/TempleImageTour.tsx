@@ -6,9 +6,10 @@
  * 分级口径：经文写明 / 多数学者如此重建 / 经文有异文，不许混排成事实口吻。
  * 程序化 3D 为次级入口「3D 示意模型」（TempleTourViewer）。
  */
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { SfIcon } from '../../components/SfIcons';
 import { TEMPLE_DETAILS, TOUR_STOPS, type TempleDetail } from './templeTourData';
+import { TEMPLE_TOUR_PROGRESS_KEY } from '../../data/archaeology/museumHome';
 import { TempleStructure } from './TempleStructure';
 import '../../styles/seamless/museum-3d.css';
 import '../../styles/seamless/temple-tour.css';
@@ -72,6 +73,14 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
   const [detailId, setDetailId] = useState<string | null>(null);
   const [structureOpen, setStructureOpen] = useState(false);
   const stop = TOUR_STOPS[stopIdx];
+  // 导览进度落本地，供博物馆首屏「继续参观」精确到站（D-599）
+  useEffect(() => {
+    try {
+      localStorage.setItem(TEMPLE_TOUR_PROGRESS_KEY, JSON.stringify({ stop: stopIdx, total: TOUR_STOPS.length, ts: Date.now() }));
+    } catch {
+      /* 存不下就不存，导览照常 */
+    }
+  }, [stopIdx]);
   const detail = detailId ? TEMPLE_DETAILS[detailId] : null;
   const goTo = (idx: number) => {
     setStopIdx(idx);

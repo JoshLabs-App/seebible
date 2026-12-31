@@ -95,6 +95,41 @@ function buildShelf(home) {
 }
 
 /** 博物馆首页三排货架与三个完整列表（D-524）：人物、考古、场景各一份轻量目录，小图在 /museum-thumbs */
+
+// 整馆一期打标（D-599，规则全文见 docs/MUSEUM-EXHIBIT-STANDARD.md）：
+// 时代站（七站）由卡片 eraPhases 首项派生；形态层由 category 派生；
+// 开关 A（可给整体/站点/细节三层看法）= 建筑层；开关 B（成套回链）= 圣所器具层。
+// 标签是导航用派生值，单卡覆写在 ERA_STATION_OVERRIDE 里改，不改档案原件。
+const ERA_STATION_BY_PHASE = {
+  flood_babel_horizon: 'patriarchs', patriarchal_ur_haran: 'patriarchs', shinar_early: 'patriarchs', salem_site: 'patriarchs', n_early: 'patriarchs',
+  e_sojourn: 'exodus', e_exodus: 'exodus', red_sea_to_sinai: 'exodus', wilderness_tabernacle_camp: 'exodus', conquest_jordan_jericho: 'exodus', shiloh_tabernacle_judges: 'exodus',
+  first_temple: 'kingdom', w_judah: 'kingdom', se_kings: 'kingdom', sc_kings: 'kingdom', e_kingdom: 'kingdom', n_assyria: 'kingdom', neo_assyrian_nineveh: 'kingdom', se_early: 'kingdom',
+  neo_babylonian_empire: 'exile', n_babylon: 'exile', persian_cyrus_fall: 'exile', return_second_temple: 'exile', achaemenid_susa_persia: 'exile', sc_persian: 'exile',
+  second_temple_herod: 'second_temple', hellenistic_hasmonean: 'second_temple', sc_hasmonean: 'second_temple', se_second_temple: 'second_temple', m_scrolls: 'second_temple',
+  nativity_bethlehem: 'jesus', galilee_hidden_years: 'jesus', gospel_first_century: 'jesus', w_gospel: 'jesus', se_gospels: 'jesus', sc_roman: 'jesus',
+  w_acts: 'church', w_early: 'church', paul_greece_corinth: 'church', paul_ephesus_asia: 'church', paul_voyage_and_rome: 'church', patmos_seven_churches: 'church',
+  rc_nt: 'church', rc_second: 'church', rc_late: 'church', m_papyri: 'church', m_codices: 'church', m_print: 'church',
+  byzantine_memorial: 'church', bh_byzantine: 'church', bh_constantine: 'church', bh_ethiopia: 'church', r_late: 'church', r_medieval: 'church', r_modern: 'church',
+};
+const ERA_STATION_OVERRIDE = {};
+const LAYER_BY_CATEGORY = {
+  temple: 'building', wall_gate: 'building', palace_quarter: 'building', water: 'building',
+  sacred_vessel: 'vessel',
+  inscription: 'artifact', manuscript: 'artifact', relief: 'artifact', small_find: 'artifact',
+  site_outside: 'scene',
+};
+function eraStationOf(c) {
+  if (ERA_STATION_OVERRIDE[c.id]) return ERA_STATION_OVERRIDE[c.id];
+  for (const ph of c.eraPhases ?? []) {
+    const s = ERA_STATION_BY_PHASE[ph];
+    if (s) return s;
+  }
+  return 'church';
+}
+function layerOf(c) {
+  return LAYER_BY_CATEGORY[c.category] ?? 'artifact';
+}
+
 async function buildHome(people, packs) {
   const cfg = readJson(join(ARCH_DIR, 'museumHome.json'));
   const { getPersonVariants } = await importTs('src/data/personAssets.ts');
@@ -130,6 +165,10 @@ async function buildHome(people, packs) {
       ...(whoBy.has(c.id) ? { who: whoBy.get(c.id).join('、') } : {}),
       refs: c.scriptureRefs.join('；'),
       image: c.imageUrl,
+      eraStation: eraStationOf(c),
+      layer: layerOf(c),
+      ...(layerOf(c) === 'building' ? { viewA: true } : {}),
+      ...(layerOf(c) === 'vessel' ? { setB: true } : {}),
     })),
   );
   const hasArt = (id) => existsSync(join(ROOT, 'public/banners/landmarks', `${id}.webp`));

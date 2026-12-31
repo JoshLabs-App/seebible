@@ -172,3 +172,16 @@ export function SceneList({ scenes, onBack, onOpen }: { scenes: MuseumHomeData['
     </ListPage>
   );
 }
+
+/** 按时代站看展品（D-599）：时代定位条点一站进来，就是这一站的全部展馆卡 */
+export function EraList({ stationName, cards, onBack }: { stationName: string; cards: HomeCard[]; onBack: () => void }) {
+  return (
+    <ListPage title={stationName} count={`${cards.length} 件`} onBack={onBack} filters={null}>
+      <div className="mh-grid is-cards">
+        {cards.map((c) => (
+          <ArtifactTile key={`${c.cityId}/${c.id}`} c={c} />
+        ))}
+      </div>
+    </ListPage>
+  );
+}
