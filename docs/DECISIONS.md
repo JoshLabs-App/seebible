@@ -1903,3 +1903,10 @@
 - **为什么**：用户 2026-12-31：「就用它们的来生成，不就好了，他们已经有提供一个固定的视角，感觉了」——先有一张定视角的全景看清整体，再进站点与细节。
 - **落点**：全景图 `public/temple-tour/solomon-panorama.webp`；数据 `src/features/seamless/templeTourData.ts`（TOUR_STOPS 首站＋TourHotspot 类型），导览 `src/features/seamless/TempleImageTour.tsx`（热点层），结构图 `src/features/seamless/TempleStructure.tsx`（站号顺延＋看全景按钮），样式 `src/styles/seamless/temple-tour.css`。
 - **日期**：2026-12-31
+
+## D-597
+- **标题**：圣殿对标自建第一批——导览扩站（全景＋8 站）、「祭司的一天」时辰线、时刻变体图
+- **决定**：①对标口径（用户 2026-12-31 拍板「只对标自建，不联系」）：参考站 WeLoveCareU 只作功能对标与考据参照，其画面、代码、文案一律不复制；对标清单存目标工作区 temple-benchmark/CHECKLIST.md（15 项逐项核现状、成本与纳入批次）。明确不做：步行漫游、游戏／训练、人物模式开关、实时光照滑杆。②导览在原 4 站之后追加 4 站：洗濯·铜海与盆座、至圣所·约柜（隔幔望入的复原图，并注明平日无人能进、只有大祭司赎罪日一年一次）、旁屋·旋梯与府库、黄昏·晚祭与祝福；前站顺序不动，结构图跳站下标不破。③每站加「祭司的一天」时辰线：时辰签＋一句供职叙事（清晨除灰早祭→洗濯→进殿整理灯台陈设饼→早晚烧香→黄昏晚祭祝福），把对方「祭司的一天」叙事价值用图文实现，不做人物模式。④时刻光照用图呈现：第 1 站加清晨／白昼／黄昏三图切换，第 3 站（圣所内）加白昼／黄昏·点灯两图切换；新图 6 张均为本项目新生成复原效果图（92–180KB／张），逐张全尺寸自检达效果图档，图注口径不变（复原效果图，非实物照片）。
+- **为什么**：用户 2026-12-31 定「充分用好这个网站」对标学习，并拍板只自建不联系；对标拆解后按「用户感知价值÷成本」排批，第一批先补导览深度与时刻感这两项感知最强、成本可控的。
+- **落点**：数据 `src/features/seamless/templeTourData.ts`（ImageStop 加 timeLabel/dayLine/variants，新站 4 个），导览 `src/features/seamless/TempleImageTour.tsx`（时刻切换行＋时辰线渲染、切站重置变体），样式 `src/styles/seamless/temple-tour.css`（文件末尾追加），新图 `public/temple-tour/solomon-stop1-dawn.webp`、`solomon-stop1-dusk.webp`、`solomon-stop3-evening.webp`、`solomon-stop5-sea.webp`、`solomon-stop7-side.webp`、`solomon-stop8-blessing.webp`。
+- **日期**：2026-12-31

@@ -272,3 +272,37 @@
 .ts-compass line { stroke: var(--parch-ink); stroke-width: 1.5; }
 .ts-compass path { fill: var(--parch-ink); }
 .ts-compass-ring { fill: none; stroke: color-mix(in srgb, var(--parch-ink) 80%, var(--parch-base)); stroke-width: 1; }
+
+/* D-597：祭司的一天时辰线 + 时刻变体切换 */
+.temple-day-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background: var(--bg-canvas);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.temple-day-time {
+  flex: none;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--parch-gold);
+  color: var(--text-on-accent);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.temple-variant-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.temple-detail-chip.is-active {
+  background: var(--parch-gold);
+  border-color: var(--parch-gold);
+  color: var(--text-on-accent);
+}

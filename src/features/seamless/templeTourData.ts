@@ -4,6 +4,8 @@
  * 「多数学者如此重建」还是「经文有异文」，不许混排成事实口吻。
  * 经文原文用和合本；效果图均为复原效果图，细部与经文冲突处在 note 里注明艺术复原成分，
  * 图不作考据证据，尺寸与形制以经文与图注为准。
+ * D-597（对标自建第一批）：导览扩到 9 站（全景 + 8），每站加「祭司的一天」时辰线
+ * （timeLabel/dayLine）；第 1、3 站加时刻变体图（清晨/白昼/黄昏，用图呈现时刻，不上实时光照）。
  */
 
 export type Grade = '经文写明' | '多数学者如此重建' | '经文有异文';
@@ -143,6 +145,12 @@ export interface TourHotspot {
   target: TourHotspotTarget;
 }
 
+export interface StopVariant {
+  label: string;
+  image: string;
+  imageAlt: string;
+}
+
 export interface ImageStop {
   name: string;
   caption: string;
@@ -151,6 +159,12 @@ export interface ImageStop {
   image: string;
   imageAlt: string;
   detailIds: string[];
+  /** 「祭司的一天」时辰签（如 清晨），与 dayLine 成对出现。 */
+  timeLabel?: string;
+  /** 这一站在祭司一日供职里的位置，一句叙事。 */
+  dayLine?: string;
+  /** 同一站的时刻变体图（清晨/白昼/黄昏），第一项为默认。 */
+  variants?: StopVariant[];
   /** 站号显示覆盖（如第 0 站全景）；不填时按在 TOUR_STOPS 中的序号显示（全景占 0 号，后续站顺延为 1–4）。 */
   numberLabel?: string;
   hotspots?: TourHotspot[];
@@ -185,6 +199,25 @@ export const TOUR_STOPS: ImageStop[] = [
     image: '/temple-tour/solomon-stop1-courtyard.webp',
     imageAlt: '复原效果图：圣殿内院，铜祭坛与立在铜牛背上的铜海，背景是殿廊与两根铜柱',
     detailIds: ['bronze-altar', 'bronze-sea', 'laver-stands'],
+    timeLabel: '清晨',
+    dayLine: '祭司的一天从清晨开始：先除去坛上的灰，再献上清晨当献的羔羊。',
+    variants: [
+      {
+        label: '清晨',
+        image: '/temple-tour/solomon-stop1-dawn.webp',
+        imageAlt: '复原效果图：清晨的圣殿内院，铜祭坛上小火与轻烟，一位祭司提着灰铲走开，晨光斜照殿廊铜柱',
+      },
+      {
+        label: '白昼',
+        image: '/temple-tour/solomon-stop1-courtyard.webp',
+        imageAlt: '复原效果图：圣殿内院，铜祭坛与立在铜牛背上的铜海，背景是殿廊与两根铜柱',
+      },
+      {
+        label: '黄昏',
+        image: '/temple-tour/solomon-stop1-dusk.webp',
+        imageAlt: '复原效果图：黄昏的圣殿内院，铜祭坛火焰在暮色里发亮，院中灯火初上',
+      },
+    ],
   },
   {
     name: '圣所入口',
@@ -194,6 +227,8 @@ export const TOUR_STOPS: ImageStop[] = [
     image: '/temple-tour/solomon-stop2-porch.webp',
     imageAlt: '复原效果图：圣殿殿廊入口，两根带石榴柱头的铜柱与包金的殿门',
     detailIds: ['pillars', 'doors'],
+    timeLabel: '上午',
+    dayLine: '供职的祭司进殿，先经过殿廊前的两根铜柱。',
   },
   {
     name: '圣所内',
@@ -203,6 +238,20 @@ export const TOUR_STOPS: ImageStop[] = [
     image: '/temple-tour/solomon-stop3-holy.webp',
     imageAlt: '复原效果图：圣所内部，香柏木雕刻包金墙面、两旁金灯台、陈设饼桌与幔子前的金香坛',
     detailIds: ['menorah', 'showbread', 'incense-altar'],
+    timeLabel: '上午',
+    dayLine: '进到圣所，整理金灯台、添油剪花；安息日更换陈设饼。',
+    variants: [
+      {
+        label: '白昼',
+        image: '/temple-tour/solomon-stop3-holy.webp',
+        imageAlt: '复原效果图：圣所内部，香柏木雕刻包金墙面、两旁金灯台、陈设饼桌与幔子前的金香坛',
+      },
+      {
+        label: '黄昏 · 点灯',
+        image: '/temple-tour/solomon-stop3-evening.webp',
+        imageAlt: '复原效果图：黄昏的圣所，金灯台全部点着，灯光照着包金的雕花墙、陈设饼桌与幔子前的金香坛，一位祭司在旁整理灯盏',
+      },
+    ],
   },
   {
     name: '幔前',
@@ -212,5 +261,55 @@ export const TOUR_STOPS: ImageStop[] = [
     image: '/temple-tour/solomon-stop4-veil.webp',
     imageAlt: '复原效果图：绣着基路伯的蓝紫朱红幔子与幔子前的金香坛',
     detailIds: ['veil', 'incense-altar', 'ark-cherubim'],
+    timeLabel: '清晨与黄昏',
+    dayLine: '早晚两次，祭司在幔子前的金香坛上烧香。',
+  },
+  {
+    name: '洗濯 · 铜海与盆座',
+    caption:
+      '铜海是给祭司洗濯的；十个铜盆座分列殿前两边，盆里的水用来洗燔祭牲。律法吩咐：祭司进殿、近坛供职，先要洗手洗脚。',
+    grade: '经文写明',
+    ref: '历代志下 4:6；出埃及记 30:17–21',
+    image: '/temple-tour/solomon-stop5-sea.webp',
+    imageAlt: '复原效果图：铜海立在十二只铜牛背上，旁边是带铜轮的铜盆座，一位祭司正在盆边洗手',
+    detailIds: ['bronze-sea', 'laver-stands'],
+    timeLabel: '清晨',
+    dayLine: '祭司供职，先要洗手洗脚，然后才可以进殿、近坛。',
+  },
+  {
+    name: '至圣所 · 约柜',
+    caption:
+      '幔子后面是至圣所，约柜安放在两个大基路伯的翅膀底下，柜里惟有摩西放的两块石版。这一站是隔着幔子望进去的复原图——照律法，平日连祭司也不能进去。',
+    grade: '经文写明',
+    ref: '列王纪上 8:6–9；利未记 16',
+    image: '/temple-tour/details/detail-ark-cherubim.webp',
+    imageAlt: '复原效果图：至圣所内两个大基路伯翅膀张开，遮掩着下面的约柜',
+    detailIds: ['ark-cherubim', 'veil'],
+    timeLabel: '一年一次',
+    dayLine: '平日没有人进至圣所；只有大祭司在赎罪日一年一次独自进去，带着血为自己和百姓赎罪。',
+  },
+  {
+    name: '旁屋 · 旋梯与府库',
+    caption:
+      '主殿三面围着三层旁屋，下层宽五肘，中层六肘，上层七肘，一层比一层宽；从旁边的门进去，有旋梯可以上到中层和上层。所罗门把大卫分别为圣的金银器皿，都收进耶和华殿的府库。',
+    grade: '经文写明',
+    ref: '列王纪上 6:5–8；7:51',
+    image: '/temple-tour/solomon-stop7-side.webp',
+    imageAlt: '复原效果图：主殿外侧三层旁屋，一层比一层宽，旁边有旋梯与上行的门',
+    detailIds: [],
+    timeLabel: '白昼',
+    dayLine: '旁屋是守殿的人歇息、存放器具的地方，府库收藏献给耶和华的金银器皿。',
+  },
+  {
+    name: '黄昏 · 晚祭与祝福',
+    caption:
+      '黄昏献上另一只羔羊和素祭、奠祭，一天两次的常献祭就完成了。祭司在殿前举手为百姓祝福，用的是耶和华吩咐的话：「愿耶和华赐福给你，保护你。愿耶和华使他的脸光照你，赐恩给你。愿耶和华向你仰脸，赐你平安。」',
+    grade: '经文写明',
+    ref: '出埃及记 29:38–41；民数记 6:22–27',
+    image: '/temple-tour/solomon-stop8-blessing.webp',
+    imageAlt: '复原效果图：黄昏时祭司们在殿前台阶上举手祝福，院中的百姓低头领受，铜祭坛的火在旁燃烧',
+    detailIds: ['bronze-altar'],
+    timeLabel: '黄昏',
+    dayLine: '一天的供职在祝福里结束：祭司举手，百姓低头。',
   },
 ];

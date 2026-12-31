@@ -1,5 +1,5 @@
 /**
- * 所罗门圣殿「效果图导览」（D-593 主入口；第二期 D-594 补细节与结构；D-596 补第 0 站全景）：
+ * 所罗门圣殿「效果图导览」（D-593 主入口；第二期 D-594 补细节与结构；D-596 补第 0 站全景；D-597 对标自建第一批扩站与时刻）：
  * 第 0 站全景总览（东南高空斜俯视，图上名称热点可点跳站/细看）+ 4 站复原效果图慢速推近 + 经文解说与分级标注；
  * 每站可点开器具/部位「细看」特写（特写效果图 + 经文原文 + 学者说明，逐细节分级）；
  * 「看结构」打开平面/纵剖面/南立面三视图，点分区跳回对应站。
@@ -45,19 +45,27 @@ function TempleDetailView({ detail, onClose }: { detail: TempleDetail; onClose: 
 
 export function TempleImageTour({ onClose }: { onClose: () => void }) {
   const [stopIdx, setStopIdx] = useState(0);
+  const [variantIdx, setVariantIdx] = useState(0);
   const [detailId, setDetailId] = useState<string | null>(null);
   const [structureOpen, setStructureOpen] = useState(false);
   const stop = TOUR_STOPS[stopIdx];
   const detail = detailId ? TEMPLE_DETAILS[detailId] : null;
+  const goTo = (idx: number) => {
+    setStopIdx(idx);
+    setVariantIdx(0);
+  };
+  const shownVariant = stop.variants ? stop.variants[Math.min(variantIdx, stop.variants.length - 1)] : undefined;
+  const shownImage = shownVariant ? shownVariant.image : stop.image;
+  const shownAlt = shownVariant ? shownVariant.imageAlt : stop.imageAlt;
   return (
     <div className="museum-3d-layer" role="dialog" aria-label="所罗门圣殿复原效果图导览">
       <figure>
         <div className={'temple-image-stage' + (stop.hotspots ? ' has-hotspots' : '')}>
           <img
-            key={stop.image}
+            key={shownImage}
             className={'temple-image-kenburns' + (stop.hotspots ? ' is-static' : '')}
-            src={stop.image}
-            alt={stop.imageAlt}
+            src={shownImage}
+            alt={shownAlt}
             draggable={false}
           />
           {stop.hotspots?.map((h) => (
@@ -69,7 +77,7 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
               aria-label={'全景热点：' + h.label}
               onClick={() => {
                 if (h.target.type === 'detail') setDetailId(h.target.id);
-                else setStopIdx(h.target.stop);
+                else goTo(h.target.stop);
               }}
             >
               <span className="temple-hotspot-dot" />
@@ -89,6 +97,12 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
             </strong>
             <span className="temple-tour-grade">{stop.grade}</span>
           </div>
+          {stop.dayLine && (
+            <div className="temple-day-line">
+              <span className="temple-day-time">{stop.timeLabel}</span>
+              <span>{stop.dayLine}</span>
+            </div>
+          )}
           <span>{stop.caption}</span>
           <span className="temple-tour-ref">
             {stop.ref} · 尺寸按经文肘制（1 肘约 0.457 米，此换算为多数学者如此重建）· 本站画面为复原效果图，非实物照片；可旋转查看的版本见「3D 示意模型」
@@ -103,8 +117,23 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
               ))}
             </div>
           )}
+          {stop.variants && (
+            <div className="temple-variant-row">
+              <span className="temple-detail-list-label">时刻：</span>
+              {stop.variants.map((v, i) => (
+                <button
+                  key={v.label}
+                  type="button"
+                  className={'temple-detail-chip' + (i === variantIdx ? ' is-active' : '')}
+                  onClick={() => setVariantIdx(i)}
+                >
+                  {v.label}
+                </button>
+              ))}
+            </div>
+          )}
           <div className="temple-tour-actions">
-            <button type="button" disabled={stopIdx === 0} onClick={() => setStopIdx(stopIdx - 1)}>
+            <button type="button" disabled={stopIdx === 0} onClick={() => goTo(stopIdx - 1)}>
               上一站
             </button>
             <button type="button" onClick={() => setStructureOpen(true)}>
@@ -114,7 +143,7 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
               type="button"
               className="is-primary"
               disabled={stopIdx === TOUR_STOPS.length - 1}
-              onClick={() => setStopIdx(stopIdx + 1)}
+              onClick={() => goTo(stopIdx + 1)}
             >
               下一站
             </button>
@@ -126,7 +155,7 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
         <TempleStructure
           onClose={() => setStructureOpen(false)}
           onJumpToStop={(idx) => {
-            setStopIdx(idx);
+            goTo(idx);
             setStructureOpen(false);
           }}
         />
