@@ -43,8 +43,31 @@ function TempleDetailView({ detail, onClose }: { detail: TempleDetail; onClose: 
   );
 }
 
+type LabelMode = 'main' | 'all' | 'off';
+const LABEL_MODE_KEY = 'kd-temple-labels';
+const LABEL_MODE_TEXT: Record<LabelMode, string> = { main: '主要', all: '全部', off: '隐藏' };
+const LABEL_MODE_NEXT: Record<LabelMode, LabelMode> = { main: 'all', all: 'off', off: 'main' };
+function readLabelMode(): LabelMode {
+  try {
+    const v = window.localStorage.getItem(LABEL_MODE_KEY);
+    return v === 'all' || v === 'off' ? v : 'main';
+  } catch {
+    return 'main';
+  }
+}
+
 export function TempleImageTour({ onClose }: { onClose: () => void }) {
   const [stopIdx, setStopIdx] = useState(0);
+  const [labelMode, setLabelMode] = useState<LabelMode>(readLabelMode);
+  const cycleLabelMode = () => {
+    const next = LABEL_MODE_NEXT[labelMode];
+    setLabelMode(next);
+    try {
+      window.localStorage.setItem(LABEL_MODE_KEY, next);
+    } catch {
+      /* 存不下就只记本次 */
+    }
+  };
   const [variantIdx, setVariantIdx] = useState(0);
   const [detailId, setDetailId] = useState<string | null>(null);
   const [structureOpen, setStructureOpen] = useState(false);
@@ -68,22 +91,29 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
             alt={shownAlt}
             draggable={false}
           />
-          {stop.hotspots?.map((h) => (
-            <button
-              key={h.id}
-              type="button"
-              className="temple-hotspot"
-              style={{ left: h.x + '%', top: h.y + '%' }}
-              aria-label={'全景热点：' + h.label}
-              onClick={() => {
-                if (h.target.type === 'detail') setDetailId(h.target.id);
-                else goTo(h.target.stop);
-              }}
-            >
-              <span className="temple-hotspot-dot" />
-              <span>{h.label}</span>
+          {stop.hotspots && (
+            <button type="button" className="temple-labels-toggle" onClick={cycleLabelMode} aria-label={'名称标示档位，当前：' + LABEL_MODE_TEXT[labelMode]}>
+              标示：{LABEL_MODE_TEXT[labelMode]}
             </button>
-          ))}
+          )}
+          {stop.hotspots
+            ?.filter((h) => labelMode === 'all' || (labelMode === 'main' && h.main))
+            .map((h) => (
+              <button
+                key={h.id}
+                type="button"
+                className="temple-hotspot"
+                style={{ left: h.x + '%', top: h.y + '%' }}
+                aria-label={'全景热点：' + h.label}
+                onClick={() => {
+                  if (h.target.type === 'detail') setDetailId(h.target.id);
+                  else goTo(h.target.stop);
+                }}
+              >
+                <span className="temple-hotspot-dot" />
+                <span className={'temple-hotspot-chip is-' + h.labelSide}>{h.shortLabel}</span>
+              </button>
+            ))}
           <span className="temple-image-kind">复原效果图</span>
         </div>
         <button type="button" className="temple-tour-back" onClick={onClose}>

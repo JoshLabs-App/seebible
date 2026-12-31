@@ -97,34 +97,81 @@
 .temple-image-kenburns.is-static {
   animation: none;
 }
+/* 全景热点（D-598 瘦身）：按钮只是 44px 热区（透明），圆点落在器具上，短名片偏移到旁边空地，半透明底 */
 .temple-hotspot {
   position: absolute;
   transform: translate(-50%, -50%);
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  min-height: 28px;
-  padding: 0 10px;
-  border: 1px solid var(--border-subtle);
-  border-radius: 999px;
-  background: var(--text-primary);
-  color: var(--bg-sheet);
-  font-size: 11.5px;
-  font-weight: 700;
-  white-space: nowrap;
-  box-shadow: var(--shadow-card);
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  background: transparent;
   cursor: pointer;
   z-index: 3;
 }
-.temple-hotspot:active {
-  transform: translate(-50%, -50%) scale(0.96);
-}
 .temple-hotspot-dot {
-  width: 7px;
-  height: 7px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
-  background: var(--bg-sheet);
-  flex: none;
+  transform: translate(-50%, -50%);
+  background: var(--text-primary);
+  border: 2px solid var(--bg-sheet);
+  box-shadow: var(--shadow-card);
+}
+.temple-hotspot:active .temple-hotspot-dot {
+  transform: translate(-50%, -50%) scale(1.25);
+}
+.temple-hotspot-chip {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text-primary) 76%, transparent);
+  color: var(--bg-sheet);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.temple-hotspot-chip.is-right {
+  left: calc(50% + 9px);
+  transform: translateY(-50%);
+}
+.temple-hotspot-chip.is-left {
+  left: auto;
+  right: calc(50% + 9px);
+  transform: translateY(-50%);
+}
+.temple-hotspot-chip.is-top {
+  top: auto;
+  bottom: calc(50% + 9px);
+  transform: translateX(-50%);
+}
+.temple-hotspot-chip.is-bottom {
+  top: calc(50% + 9px);
+  transform: translateX(-50%);
+}
+/* 「标示」开关（照参考站名称标示）：主要/全部/隐藏三档循环，档位存 localStorage */
+.temple-labels-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  min-height: 30px;
+  padding: 0 11px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg-sheet) 88%, transparent);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
 }
 .temple-image-kind {
   position: absolute;

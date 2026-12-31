@@ -1910,3 +1910,10 @@
 - **为什么**：用户 2026-12-31 定「充分用好这个网站」对标学习，并拍板只自建不联系；对标拆解后按「用户感知价值÷成本」排批，第一批先补导览深度与时刻感这两项感知最强、成本可控的。
 - **落点**：数据 `src/features/seamless/templeTourData.ts`（ImageStop 加 timeLabel/dayLine/variants，新站 4 个），导览 `src/features/seamless/TempleImageTour.tsx`（时刻切换行＋时辰线渲染、切站重置变体），样式 `src/styles/seamless/temple-tour.css`（文件末尾追加），新图 `public/temple-tour/solomon-stop1-dawn.webp`、`solomon-stop1-dusk.webp`、`solomon-stop3-evening.webp`、`solomon-stop5-sea.webp`、`solomon-stop7-side.webp`、`solomon-stop8-blessing.webp`。
 - **日期**：2026-12-31
+
+## D-598
+- **标题**：全景站名称标签瘦身＋「标示」三档开关——标签不再成排压住器具
+- **决定**：①热点改「圆点＋偏移短名片」：按钮本体只作 44×44px 透明热区（点击热区不缩小），圆点（9px）落在器具本体上，短名片（10.5px、半透明底）按每件预设方向偏移到器具旁边的空地/边缘（圣所名片落殿顶、铜柱名片落院外山坡侧、铜海名片落廊前台阶、铜祭坛与盆座名片落空铺地、院门名片落院内铺地），不再用长名大胶囊成排压住器具；长名只留无障碍标签（短名：铜柱／盆座／院门）。②锚点逐个按全景原图重核（圣所 20,10／铜柱 38,15／铜海 27,45／铜祭坛 53,42／盆座 68,28／院门 83,70）。③加「标示」开关（照参考站名称标示做法）：主要／全部／隐藏三档循环，档位存 localStorage（`kd-temple-labels`）；390 宽下默认「主要」只显 4 个（圣所／铜柱／铜海／铜祭坛），盆座与院门在「全部」档出现。④全景站说明文字同步：点图上的名称标签跳站/细看的口径不变。
+- **为什么**：用户 2026-12-31 实看全景站反馈「字都挡住内容了」——原标签是实心大胶囊、长名、居中压在器具上，六个成排遮挡画面主体。
+- **落点**：数据 `src/features/seamless/templeTourData.ts`（TourHotspot 加 shortLabel/labelSide/main，锚点重核），导览 `src/features/seamless/TempleImageTour.tsx`（档位状态＋过滤渲染＋开关按钮），样式 `src/styles/seamless/temple-tour.css`（热点瘦身与开关样式，颜色只用令牌与 color-mix 派生）。
+- **日期**：2026-12-31

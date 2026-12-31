@@ -139,9 +139,17 @@ export type TourHotspotTarget = { type: 'detail'; id: string } | { type: 'stop';
 
 export interface TourHotspot {
   id: string;
+  /** 完整名称（无障碍标签与细看页用）。 */
   label: string;
+  /** 图上短名片显示的短名，避免长名成排压住器具。 */
+  shortLabel: string;
+  /** 圆点锚点（图内百分比，落在器具本体上）。 */
   x: number;
   y: number;
+  /** 短名片相对圆点的偏移方向，名片落在器具旁边的空地/边缘，不压器具主体。 */
+  labelSide: 'top' | 'bottom' | 'left' | 'right';
+  /** 「标示：主要」档显示的四个主要热点；其余只在「标示：全部」时出现。 */
+  main?: boolean;
   target: TourHotspotTarget;
 }
 
@@ -183,12 +191,12 @@ export const TOUR_STOPS: ImageStop[] = [
       '复原效果图：从东南高空斜俯视所罗门圣殿全院，主殿与殿廊铜柱、带烟的铜祭坛、铜海、十个盆座、内院墙与院门及院外山地树木都在画面中',
     detailIds: [],
     hotspots: [
-      { id: 'hs-holy', label: '圣所', x: 19, y: 21, target: { type: 'stop', stop: 3 } },
-      { id: 'hs-pillars', label: '雅斤与波阿斯', x: 36, y: 30, target: { type: 'detail', id: 'pillars' } },
-      { id: 'hs-sea', label: '铜海', x: 30, y: 42, target: { type: 'detail', id: 'bronze-sea' } },
-      { id: 'hs-altar', label: '铜祭坛', x: 47, y: 37, target: { type: 'detail', id: 'bronze-altar' } },
-      { id: 'hs-lavers', label: '十个盆座', x: 68, y: 31, target: { type: 'detail', id: 'laver-stands' } },
-      { id: 'hs-court', label: '内院与院门', x: 85, y: 67, target: { type: 'stop', stop: 1 } },
+      { id: 'hs-holy', label: '圣所', shortLabel: '圣所', x: 20, y: 10, labelSide: 'bottom', main: true, target: { type: 'stop', stop: 3 } },
+      { id: 'hs-pillars', label: '雅斤与波阿斯', shortLabel: '铜柱', x: 38, y: 15, labelSide: 'right', main: true, target: { type: 'detail', id: 'pillars' } },
+      { id: 'hs-sea', label: '铜海', shortLabel: '铜海', x: 27, y: 45, labelSide: 'top', main: true, target: { type: 'detail', id: 'bronze-sea' } },
+      { id: 'hs-altar', label: '铜祭坛', shortLabel: '铜祭坛', x: 53, y: 42, labelSide: 'right', main: true, target: { type: 'detail', id: 'bronze-altar' } },
+      { id: 'hs-lavers', label: '十个盆座', shortLabel: '盆座', x: 68, y: 28, labelSide: 'bottom', target: { type: 'detail', id: 'laver-stands' } },
+      { id: 'hs-court', label: '内院与院门', shortLabel: '院门', x: 83, y: 70, labelSide: 'left', target: { type: 'stop', stop: 1 } },
     ],
   },
   {
