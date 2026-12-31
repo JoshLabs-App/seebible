@@ -1,6 +1,6 @@
 /**
- * 所罗门圣殿「效果图导览」（D-593 主入口；第二期 D-594 补细节与结构）：
- * 4 站复原效果图慢速推近 + 经文解说与分级标注；
+ * 所罗门圣殿「效果图导览」（D-593 主入口；第二期 D-594 补细节与结构；D-596 补第 0 站全景）：
+ * 第 0 站全景总览（东南高空斜俯视，图上名称热点可点跳站/细看）+ 4 站复原效果图慢速推近 + 经文解说与分级标注；
  * 每站可点开器具/部位「细看」特写（特写效果图 + 经文原文 + 学者说明，逐细节分级）；
  * 「看结构」打开平面/纵剖面/南立面三视图，点分区跳回对应站。
  * 分级口径：经文写明 / 多数学者如此重建 / 经文有异文，不许混排成事实口吻。
@@ -52,14 +52,30 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
   return (
     <div className="museum-3d-layer" role="dialog" aria-label="所罗门圣殿复原效果图导览">
       <figure>
-        <div className="temple-image-stage">
+        <div className={'temple-image-stage' + (stop.hotspots ? ' has-hotspots' : '')}>
           <img
             key={stop.image}
-            className="temple-image-kenburns"
+            className={'temple-image-kenburns' + (stop.hotspots ? ' is-static' : '')}
             src={stop.image}
             alt={stop.imageAlt}
             draggable={false}
           />
+          {stop.hotspots?.map((h) => (
+            <button
+              key={h.id}
+              type="button"
+              className="temple-hotspot"
+              style={{ left: h.x + '%', top: h.y + '%' }}
+              aria-label={'全景热点：' + h.label}
+              onClick={() => {
+                if (h.target.type === 'detail') setDetailId(h.target.id);
+                else setStopIdx(h.target.stop);
+              }}
+            >
+              <span className="temple-hotspot-dot" />
+              <span>{h.label}</span>
+            </button>
+          ))}
           <span className="temple-image-kind">复原效果图</span>
         </div>
         <button type="button" className="temple-tour-back" onClick={onClose}>
@@ -69,7 +85,7 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
         <figcaption className="temple-tour-panel">
           <div className="temple-tour-head">
             <strong>
-              第 {stopIdx + 1} 站 · {stop.name}
+              {stop.numberLabel ?? '第 ' + stopIdx + ' 站'} · {stop.name}
             </strong>
             <span className="temple-tour-grade">{stop.grade}</span>
           </div>
@@ -77,14 +93,16 @@ export function TempleImageTour({ onClose }: { onClose: () => void }) {
           <span className="temple-tour-ref">
             {stop.ref} · 尺寸按经文肘制（1 肘约 0.457 米，此换算为多数学者如此重建）· 本站画面为复原效果图，非实物照片；可旋转查看的版本见「3D 示意模型」
           </span>
-          <div className="temple-detail-list">
-            <span className="temple-detail-list-label">细看这一站：</span>
-            {stop.detailIds.map((id) => (
-              <button key={id} type="button" className="temple-detail-chip" onClick={() => setDetailId(id)}>
-                {TEMPLE_DETAILS[id].name}
-              </button>
-            ))}
-          </div>
+          {stop.detailIds.length > 0 && (
+            <div className="temple-detail-list">
+              <span className="temple-detail-list-label">细看这一站：</span>
+              {stop.detailIds.map((id) => (
+                <button key={id} type="button" className="temple-detail-chip" onClick={() => setDetailId(id)}>
+                  {TEMPLE_DETAILS[id].name}
+                </button>
+              ))}
+            </div>
+          )}
           <div className="temple-tour-actions">
             <button type="button" disabled={stopIdx === 0} onClick={() => setStopIdx(stopIdx - 1)}>
               上一站

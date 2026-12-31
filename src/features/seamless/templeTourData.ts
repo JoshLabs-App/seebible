@@ -1,5 +1,5 @@
 /**
- * 所罗门圣殿导览数据（第二期）：4 站 + 10 个器具/部位细节。
+ * 所罗门圣殿导览数据（第二期 + 全景站）：第 0 站全景总览 + 4 站 + 10 个器具/部位细节。
  * 分级口径（用户 2026-12-31 定）：每个细节必须分清是「经文写明」、
  * 「多数学者如此重建」还是「经文有异文」，不许混排成事实口吻。
  * 经文原文用和合本；效果图均为复原效果图，细部与经文冲突处在 note 里注明艺术复原成分，
@@ -132,6 +132,17 @@ export const TEMPLE_DETAILS: Record<string, TempleDetail> = {
   },
 };
 
+/** 全景图上的名称热点：x/y 为图内百分比坐标（左上为 0,0），点按跳到对应站或器具细看页。 */
+export type TourHotspotTarget = { type: 'detail'; id: string } | { type: 'stop'; stop: number };
+
+export interface TourHotspot {
+  id: string;
+  label: string;
+  x: number;
+  y: number;
+  target: TourHotspotTarget;
+}
+
 export interface ImageStop {
   name: string;
   caption: string;
@@ -140,9 +151,32 @@ export interface ImageStop {
   image: string;
   imageAlt: string;
   detailIds: string[];
+  /** 站号显示覆盖（如第 0 站全景）；不填时按在 TOUR_STOPS 中的序号显示（全景占 0 号，后续站顺延为 1–4）。 */
+  numberLabel?: string;
+  hotspots?: TourHotspot[];
 }
 
 export const TOUR_STOPS: ImageStop[] = [
+  {
+    name: '全景总览',
+    numberLabel: '第 0 站',
+    caption:
+      '从东南高空斜看全院：主殿在西、殿门朝东，铜祭坛在内院中部偏东，铜海在殿的东南边，十个盆座分列南北，内院墙与院门围着石铺的院子，院外是耶路撒冷的山地与橄榄树。器具的位置按经文，院墙范围与地貌是重建示意。点图上的名称标签，可以跳到对应的一站或器具细看。',
+    grade: '多数学者如此重建',
+    ref: '列王纪上 6:2–3；7:15–49；历代志下 4:1–6',
+    image: '/temple-tour/solomon-panorama.webp',
+    imageAlt:
+      '复原效果图：从东南高空斜俯视所罗门圣殿全院，主殿与殿廊铜柱、带烟的铜祭坛、铜海、十个盆座、内院墙与院门及院外山地树木都在画面中',
+    detailIds: [],
+    hotspots: [
+      { id: 'hs-holy', label: '圣所', x: 19, y: 21, target: { type: 'stop', stop: 3 } },
+      { id: 'hs-pillars', label: '雅斤与波阿斯', x: 36, y: 30, target: { type: 'detail', id: 'pillars' } },
+      { id: 'hs-sea', label: '铜海', x: 30, y: 42, target: { type: 'detail', id: 'bronze-sea' } },
+      { id: 'hs-altar', label: '铜祭坛', x: 47, y: 37, target: { type: 'detail', id: 'bronze-altar' } },
+      { id: 'hs-lavers', label: '十个盆座', x: 68, y: 31, target: { type: 'detail', id: 'laver-stands' } },
+      { id: 'hs-court', label: '内院与院门', x: 85, y: 67, target: { type: 'stop', stop: 1 } },
+    ],
+  },
   {
     name: '院门 · 祭坛方向',
     caption: '内院正中是大铜祭坛，长二十肘、宽二十肘、高十肘；右前方是铸成的铜海，立在十二只铜牛背上，海口径十肘。',

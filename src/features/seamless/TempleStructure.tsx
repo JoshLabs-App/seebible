@@ -70,14 +70,14 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
       <ParchmentDefs />
       <ParchmentFrame w={980} h={620} />
       {/* 祭司内院（范围为重建示意） */}
-      <Zone stop={0} label="祭司内院与铜祭坛" onJump={onJump}>
+      <Zone stop={1} label="祭司内院与铜祭坛" onJump={onJump}>
         <rect x={672} y={110} width={288} height={400} className="tsz-court" />
       </Zone>
       <text x={811} y={138} textAnchor="middle" className="ts-text-sm">
         祭司内院（范围为重建示意）
       </text>
       {/* 铜祭坛 20×20 */}
-      <Zone stop={0} label="铜祭坛" onJump={onJump}>
+      <Zone stop={1} label="铜祭坛" onJump={onJump}>
         <rect x={742} y={240} width={140} height={140} className="tsz-bronze" />
       </Zone>
       <text x={812} y={305} textAnchor="middle" className="ts-text">
@@ -87,7 +87,7 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
         20 × 20 肘
       </text>
       {/* 铜海 Ø10（殿的东南） */}
-      <Zone stop={0} label="铜海" onJump={onJump}>
+      <Zone stop={1} label="铜海" onJump={onJump}>
         <circle cx={702} cy={458} r={34} className="tsz-bronze" />
       </Zone>
       <text x={702} y={463} textAnchor="middle" className="ts-text-sm">
@@ -119,13 +119,13 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
         旁屋
       </text>
       {/* 主殿三区：至圣所 20 / 圣所 40 / 殿廊 10，宽 20 */}
-      <Zone stop={3} label="至圣所" onJump={onJump}>
+      <Zone stop={4} label="至圣所" onJump={onJump}>
         <rect x={170} y={240} width={140} height={140} className="tsz-mostholy" />
       </Zone>
-      <Zone stop={2} label="圣所" onJump={onJump}>
+      <Zone stop={3} label="圣所" onJump={onJump}>
         <rect x={310} y={240} width={280} height={140} className="tsz-holy" />
       </Zone>
-      <Zone stop={1} label="殿廊与铜柱" onJump={onJump}>
+      <Zone stop={2} label="殿廊与铜柱" onJump={onJump}>
         <rect x={590} y={240} width={70} height={140} className="tsz-porch" />
       </Zone>
       <text x={240} y={266} textAnchor="middle" className="ts-text">
@@ -147,7 +147,7 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
         10 肘
       </text>
       {/* 铜柱（廊前，图中放大示意） */}
-      <Zone stop={1} label="雅斤与波阿斯" onJump={onJump}>
+      <Zone stop={2} label="雅斤与波阿斯" onJump={onJump}>
         <circle cx={676} cy={266} r={13} className="tsz-bronze" />
         <circle cx={676} cy={354} r={13} className="tsz-bronze" />
       </Zone>
@@ -232,13 +232,13 @@ function SectionView({ onJump }: { onJump: (s: number) => void }) {
         （用途推定）
       </text>
       {/* 三区主体 */}
-      <Zone stop={3} label="至圣所" onJump={onJump}>
+      <Zone stop={4} label="至圣所" onJump={onJump}>
         <rect x={170} y={340} width={140} height={140} className="tsz-mostholy" />
       </Zone>
-      <Zone stop={2} label="圣所" onJump={onJump}>
+      <Zone stop={3} label="圣所" onJump={onJump}>
         <rect x={318} y={270} width={272} height={210} className="tsz-holy" />
       </Zone>
-      <Zone stop={1} label="殿廊" onJump={onJump}>
+      <Zone stop={2} label="殿廊" onJump={onJump}>
         <rect x={590} y={270} width={70} height={210} className="tsz-porch" />
       </Zone>
       {/* 屋顶 */}
@@ -325,13 +325,13 @@ function ElevationView({ onJump }: { onJump: (s: number) => void }) {
       <ParchmentFrame w={980} h={600} />
       <line x1={60} y1={470} x2={940} y2={470} className="ts-ground" />
       {/* 主体：左至圣所段 / 中圣所段 / 右殿廊段（自南望，殿门在东端） */}
-      <Zone stop={3} label="至圣所（西段）" onJump={onJump}>
+      <Zone stop={4} label="至圣所（西段）" onJump={onJump}>
         <rect x={170} y={260} width={140} height={210} className="tsz-mostholy" />
       </Zone>
-      <Zone stop={2} label="圣所（中段）" onJump={onJump}>
+      <Zone stop={3} label="圣所（中段）" onJump={onJump}>
         <rect x={310} y={260} width={280} height={210} className="tsz-holy" />
       </Zone>
-      <Zone stop={1} label="殿廊（东段）" onJump={onJump}>
+      <Zone stop={2} label="殿廊（东段）" onJump={onJump}>
         <rect x={590} y={260} width={70} height={210} className="tsz-porch" />
       </Zone>
       {/* 屋顶压顶 */}
@@ -461,6 +461,11 @@ export function TempleStructure({
           <span>
             按经文肘制比例绘制（1 肘约 0.457 米，此换算为多数学者如此重建）。点图上的分区，可以跳到导览对应的一站细看。
           </span>
+          <div className="temple-tour-actions">
+            <button type="button" className="is-primary" onClick={() => onJumpToStop(0)}>
+              看全景总览
+            </button>
+          </div>
           {VIEW_NOTES[view].map((n) => (
             <span key={n} className="temple-tour-ref">
               {n}

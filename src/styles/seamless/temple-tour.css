@@ -89,6 +89,43 @@
 @media (prefers-reduced-motion: reduce) {
   .temple-image-kenburns { animation: none; }
 }
+/* 全景站（D-596）：整图按原比例完整显示、不推近，热点坐标才对得准 */
+.temple-image-stage.has-hotspots {
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+.temple-image-kenburns.is-static {
+  animation: none;
+}
+.temple-hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  background: var(--text-primary);
+  color: var(--bg-sheet);
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  z-index: 3;
+}
+.temple-hotspot:active {
+  transform: translate(-50%, -50%) scale(0.96);
+}
+.temple-hotspot-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bg-sheet);
+  flex: none;
+}
 .temple-image-kind {
   position: absolute;
   right: 12px;
