@@ -150,7 +150,8 @@
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  padding: 14px 16px 0;
+  padding: 14px 16px 0 124px;
+  min-height: 34px;
 }
 .temple-structure-tabs {
   display: flex;

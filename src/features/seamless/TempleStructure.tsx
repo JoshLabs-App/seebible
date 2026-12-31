@@ -44,7 +44,7 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
     <svg viewBox="0 0 980 620" className="temple-structure-svg" role="img" aria-label="所罗门圣殿平面图">
       {/* 祭司内院（范围为重建示意） */}
       <Zone stop={0} label="祭司内院与铜祭坛" onJump={onJump}>
-        <rect x={672} y={110} width={278} height={400} className="tsz-court" />
+        <rect x={672} y={110} width={288} height={400} className="tsz-court" />
       </Zone>
       <text x={811} y={138} textAnchor="middle" className="ts-text-sm">
         祭司内院（范围为重建示意）
@@ -61,19 +61,19 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
       </text>
       {/* 铜海 Ø10（殿的东南） */}
       <Zone stop={0} label="铜海" onJump={onJump}>
-        <circle cx={706} cy={452} r={35} className="tsz-bronze" />
+        <circle cx={702} cy={458} r={34} className="tsz-bronze" />
       </Zone>
-      <text x={706} y={457} textAnchor="middle" className="ts-text-sm">
+      <text x={702} y={463} textAnchor="middle" className="ts-text-sm">
         铜海
       </text>
       {/* 盆座：殿前南北各五 */}
       {[0, 1, 2, 3, 4].map((i) => (
         <g key={'ln' + i}>
-          <rect x={700 + i * 52} y={168} width={26} height={26} className="tsz-bronze" />
-          <rect x={700 + i * 52} y={420} width={26} height={26} className="tsz-bronze" />
+          <rect x={752 + i * 44} y={168} width={24} height={24} className="tsz-bronze" />
+          <rect x={752 + i * 44} y={420} width={24} height={24} className="tsz-bronze" />
         </g>
       ))}
-      <text x={826} y={160} textAnchor="middle" className="ts-text-sm">
+      <text x={840} y={160} textAnchor="middle" className="ts-text-sm">
         盆座十个（南北各五）
       </text>
       {/* 旁屋（北、南、西三面，下宽五肘、中六肘、上七肘，图按上层七肘外轮廓） */}
@@ -99,10 +99,10 @@ function PlanView({ onJump }: { onJump: (s: number) => void }) {
       <Zone stop={1} label="殿廊与铜柱" onJump={onJump}>
         <rect x={590} y={240} width={70} height={140} className="tsz-porch" />
       </Zone>
-      <text x={240} y={305} textAnchor="middle" className="ts-text">
+      <text x={240} y={266} textAnchor="middle" className="ts-text">
         至圣所
       </text>
-      <text x={240} y={326} textAnchor="middle" className="ts-text-sm">
+      <text x={240} y={362} textAnchor="middle" className="ts-text-sm">
         20 × 20 肘
       </text>
       <text x={450} y={305} textAnchor="middle" className="ts-text">
@@ -228,7 +228,7 @@ function SectionView({ onJump }: { onJump: (s: number) => void }) {
         <circle cx={565} cy={420} r={7} />
         <rect x={338} y={440} width={16} height={40} />
       </g>
-      <text x={450} y={300} textAnchor="middle" className="ts-text">
+      <text x={450} y={398} textAnchor="middle" className="ts-text">
         圣所（长 40 肘 · 高 30 肘）
       </text>
       <text x={240} y={415} textAnchor="middle" className="ts-text-sm">
@@ -333,7 +333,8 @@ function ElevationView({ onJump }: { onJump: (s: number) => void }) {
       {/* 廊前铜柱（南柱雅斤，含柱头高共 23 肘） */}
       <g className="tsz-bronze">
         <rect x={742} y={309} width={20} height={161} />
-        <path d="M736 309 L768 309 L762 282 L742 282 Z" />
+        <rect x={734} y={290} width={36} height={19} />
+        <rect x={730} y={282} width={44} height={8} />
       </g>
       <text x={752} y={262} textAnchor="middle" className="ts-text-sm">
         雅斤（南柱）
