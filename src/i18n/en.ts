@@ -79,6 +79,37 @@ export const EN_MESSAGES: I18nMessages = {
     shareBodyText: 'Real 3D Holy Land elevation & 66-book historical Bible atlas',
     shareInvoked: 'Share sheet opened or link copied',
     shareFallback: (url) => `Copy link: ${url}`,
+    copyShareList: 'Copy & Share',
+    copyShareListCopied: 'Copied',
+    copyShareListFailed: 'Copy failed - please copy manually',
+    shareListText: `[Bible Apps · Install List]
+All five apps on one page: https://askbible.me/apps
+
+Xundao · Quiet Bible Reading
+Quietly, back to Scripture. Read, listen, daily verses and reading plans.
+App Store: https://apps.apple.com/app/id6771996188
+Google Play: https://play.google.com/store/apps/details?id=me.askbible
+Web: https://xd.askbible.me/web
+
+Tingdao · Sermons in Chinese
+Bible studies and Sunday sermons from around the world, in Chinese; arranged by Bible book, so you can listen while you read.
+App Store: https://apps.apple.com/app/id6812104595
+Web: https://td.askbible.me/web/
+
+Chadao · Group Bible Study
+An inductive Bible study tool for small-group leaders: read, prepare, lead and schedule, all in one place.
+App Store: https://apps.apple.com/app/id6815240486
+Web: https://cd.askbible.me/web/
+
+Kandao · 3D Bible Maps
+Real 3D Holy Land elevation, all 32 historical routes of the Bible and miniature scenes of 7 great eras - walk into the scene with the text.
+Web: https://kd.askbible.me/web
+Android download: https://kd.askbible.me/download
+
+Hymns (TovCore)
+See the theology of a hymn, the way films are rated. The web version has more features.
+App Store: https://apps.apple.com/app/id6821242796
+Web: https://sg.askbible.me/web/`,
     installTitle: 'Add to Home Screen',
     installDefaultHint: 'Use your browser Share menu -> Add to Home Screen for an app-like experience',
     installPrompted: 'Install prompt opened',

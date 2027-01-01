@@ -79,6 +79,10 @@ export interface I18nMessages {
     shareBodyText: string;
     shareInvoked: string;
     shareFallback: (url: string) => string;
+    copyShareList: string;
+    copyShareListCopied: string;
+    copyShareListFailed: string;
+    shareListText: string;
     installTitle: string;
     installDefaultHint: string;
     installPrompted: string;

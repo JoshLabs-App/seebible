@@ -79,6 +79,37 @@ export const ZH_MESSAGES: I18nMessages = {
     shareBodyText: '真实 3D 圣地高程与全圣经 66 卷历史地图',
     shareInvoked: '已唤起分享或复制链接',
     shareFallback: (url) => `请复制 ${url}`,
+    copyShareList: '复制分享',
+    copyShareListCopied: '已复制',
+    copyShareListFailed: '复制失败，请手动复制',
+    shareListText: `【圣经系列软件 · 安装清单】
+五款软件一页装齐：https://askbible.me/apps
+
+寻到 · 安静读圣经
+安静地，回到经文。读经、听经、每日金句与读经计划。
+App Store：https://apps.apple.com/app/id6771996188
+Google Play：https://play.google.com/store/apps/details?id=me.askbible
+网页版：https://xd.askbible.me/web
+
+听到 · 中文讲道
+世界各地的查经与主日讲道，用中文听；按圣经书卷编排，可边听边读。
+App Store：https://apps.apple.com/app/id6812104595
+网页版：https://td.askbible.me/web/
+
+查到 · 小组查经
+给小组长用的归纳法查经工具：读经、备课、带组、排期，一套做完。
+App Store：https://apps.apple.com/app/id6815240486
+网页版：https://cd.askbible.me/web/
+
+看到 · 3D 圣经地图
+真实 3D 圣地高程、全圣经 32 条历史路线与 7 大时代微缩实景，跟着经文走进现场。
+网页版：https://kd.askbible.me/web
+安卓下载：https://kd.askbible.me/download
+
+诗歌（TovCore）
+像电影评级一样，看一首诗歌的神学。网页版功能更全。
+App Store：https://apps.apple.com/app/id6821242796
+网页版：https://sg.askbible.me/web/`,
     installTitle: '添加到手机桌面',
     installDefaultHint: '浏览器点分享或菜单，选择「添加到主屏幕」，即可像原生 App 一样桌面直开',
     installPrompted: '已唤起系统安装',

@@ -132,6 +132,7 @@ export function ExplorePageView({
   const [checkingUpdate, setCheckingUpdate] = useState<boolean>(false);
   const [checkUpdateMsg, setCheckUpdateMsg] = useState<string>('');
   const [shareMsg, setShareMsg] = useState<string>('');
+  const [copyShareState, setCopyShareState] = useState<'idle' | 'copied' | 'failed'>('idle');
 
   const displayName = accountSession?.user.name?.trim() || accountSession?.user.email || '';
   const initial = displayName ? displayName.charAt(0).toUpperCase() : '';
@@ -172,6 +173,37 @@ export function ExplorePageView({
         }
       })
       .finally(() => setCheckingUpdate(false));
+  };
+
+  const handleCopyShareList = async () => {
+    triggerHaptic('selection');
+    const text = i18n.value.settings.shareListText;
+    let ok = false;
+    try {
+      if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      }
+    } catch {
+      ok = false;
+    }
+    if (!ok) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch {
+        ok = false;
+      }
+    }
+    setCopyShareState(ok ? 'copied' : 'failed');
+    window.setTimeout(() => setCopyShareState('idle'), 2000);
   };
 
   return (
@@ -565,6 +597,19 @@ export function ExplorePageView({
               );
             })}
           </div>
+          <button
+            type="button"
+            className="explore-share-list-btn"
+            onClick={() => {
+              void handleCopyShareList();
+            }}
+          >
+            {copyShareState === 'copied'
+              ? i18n.value.settings.copyShareListCopied
+              : copyShareState === 'failed'
+                ? i18n.value.settings.copyShareListFailed
+                : i18n.value.settings.copyShareList}
+          </button>
         </section>
       </div>
     </main>

@@ -185,6 +185,28 @@
   color: var(--text-on-accent);
 }
 
+.explore-share-list-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid var(--accent-ochre);
+  background: var(--accent-ochre);
+  color: var(--text-on-accent);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.explore-share-list-btn:active {
+  transform: scale(0.98);
+}
+
 /* 旅程目录抽屉（底栏「旅程」Tab） */
 .journey-catalog-drawer {
   position: absolute;
