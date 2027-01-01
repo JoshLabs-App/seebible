@@ -47,6 +47,10 @@ const MODEL_BY_CARD: Record<string, string> = {
   lachish_siege_ramp_gate: 'museum/lachish-siege-ramp-gate',
   bethlehem_herodium_backdrop: 'museum/bethlehem-herodium-backdrop',
   tel_dan_gate: 'museum/tel-dan-gate',
+  megiddo_stables: 'museum/megiddo-stables',
+  beersheba_horned_altar: 'museum/beersheba-horned-altar',
+  qumran_cave_4: 'museum/qumran-cave-4',
+  jacobs_well_sychar: 'museum/jacobs-well-sychar',
 };
 
 /** 模型只做了展品卡里的一部分时，查看层用这里的名字，不写整张卡的名字 */

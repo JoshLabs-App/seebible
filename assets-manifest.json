@@ -59048,6 +59048,34 @@
       "sha256": "fdbdbe57ea72cd90dee4288942db88050d876eb3ab0dc4a81adced6014b3b5af",
       "size": 479632,
       "batch": "public-models"
+    },
+    {
+      "path": "public/models/museum/megiddo-stables.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/megiddo-stables.glb",
+      "sha256": "1e20ef31717d8866ee7a179ddebc3470e5f8f80385ea5c7a8bd3b1ed9316c429",
+      "size": 553836,
+      "batch": "public-models"
+    },
+    {
+      "path": "public/models/museum/beersheba-horned-altar.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/beersheba-horned-altar.glb",
+      "sha256": "dc3e2e6410ebe8a057d52ad66c2a36308dd092c6f14591afd65251c52ed9375c",
+      "size": 406624,
+      "batch": "public-models"
+    },
+    {
+      "path": "public/models/museum/qumran-cave-4.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/qumran-cave-4.glb",
+      "sha256": "0b49c35bafdec22eecc28a6093f834c217a07d9e69f39fced6d1b493944f0adb",
+      "size": 558652,
+      "batch": "public-models"
+    },
+    {
+      "path": "public/models/museum/jacobs-well-sychar.glb",
+      "r2Key": "seebible/repo-assets/public/models/museum/jacobs-well-sychar.glb",
+      "sha256": "fbca8e53bfc6187b9bbd1a3f5df0abb039b0b02534447fb14ced83a1fe461651",
+      "size": 411872,
+      "batch": "public-models"
     }
   ]
 }
