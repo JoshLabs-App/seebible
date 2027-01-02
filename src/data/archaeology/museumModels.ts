@@ -51,6 +51,7 @@ const MODEL_BY_CARD: Record<string, string> = {
   beersheba_horned_altar: 'museum/beersheba-horned-altar',
   qumran_cave_4: 'museum/qumran-cave-4',
   jacobs_well_sychar: 'museum/jacobs-well-sychar',
+  shiloh_tabernacle_platform: 'museum/shiloh-tabernacle-platform',
 };
 
 /** 模型只做了展品卡里的一部分时，查看层用这里的名字，不写整张卡的名字 */
